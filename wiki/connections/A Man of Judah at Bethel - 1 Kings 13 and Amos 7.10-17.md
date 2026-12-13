@@ -43,3 +43,11 @@ the prophet's own account of his call (7:14–15). See [[Bethel]], [[Bethel from
 
 Sources: stored WEB 1 Kings 13:1–18. WEB Amos 1:1; 3:14; 7:10–17; 9:1; 2 Kings 14:23–24 checked at bible-api.com
 (`translation=web`), 2026-12-11.
+
+### 2 Kings 14:23–29 now ingested
+
+[[Jeroboam the Son of Joash]] is the king to whom Amaziah of Bethel sends his report (Amos 7:10). Kings records his reign
+as saved and his death as *slept with his fathers* (14:29); the priest reports Amos as saying *Jeroboam will die by the
+sword* (Amos 7:11), where Amos's own words were against *the house of Jeroboam* (7:9). **Flagged**, not resolved, on
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 2 Kings
+14:23–29. WEB Amos 7:9–11 checked at bible-api.com (`translation=web`), 2026-12-13.

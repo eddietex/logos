@@ -1333,6 +1333,16 @@ goes *to beg the king for her house and for her land* (8:3). The king's answer c
 47:4; Ruth 1:1; 2 Samuel 9:7; 2 Kings 8:1–6. WEB Nehemiah 5:11 checked at bible-api.com, 2026-12-12. Hebrew WLC,
 2026-12-12.
 
+### *He restored the border of Israel* — 2 Kings 14:25
+
+*Hēšîḇ ʾeṯ-gəḇûl Yiśrāʾēl*: the largest restoration of the northern kingdom's land in Kings, *from the entrance of
+Hamath*, Numbers 34's northern point, *to the sea of the Arabah*, Moses' name for the Salt Sea (Deuteronomy 3:17).
+Three reigns in a row bring something back with the same verb: Jehoash's cities (13:25), Azariah's Elath (14:22), and
+Jeroboam's border, Damascus, and Hamath (14:25, 28). Amos turns the span into the reach of an invader (Amos 6:14). See
+[[Jeroboam the Son of Joash]] and
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1840,6 +1850,7 @@ goes *to beg the king for her house and for her land* (8:3). The king's answer c
 - [[Naboth's Vineyard]] — 1 Kings 21:3, 15–19; *the inheritance of my fathers*; *Have you killed and also taken
   possession?*
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–6; *stay for a while wherever you can*; seven years among the Philistines; *Restore all that was hers*.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *he restored the border of Israel from the entrance of Hamath to the sea of the Arabah*.
 
 ## Related themes
 

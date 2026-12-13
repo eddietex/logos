@@ -17,7 +17,7 @@ tags: [connection]
 - [[Jehoahaz and Jehoash of Israel]] — **2 Kings 13:3–5** — *Yahweh's anger burned against Israel, and he delivered them
   into the hand of Hazael … Jehoahaz begged Yahweh, and Yahweh listened to him; for he saw the oppression of Israel, how
   the king of Syria oppressed them. Yahweh gave Israel a savior* — *wayyittēn YHWH ləYiśrāʾēl môšîaʿ* (stored WEB; WLC)
-- **2 Kings 14:26–27** *(not yet ingested; stored WEB)* — *For Yahweh saw the affliction of Israel, that it was very
+- [[Jeroboam the Son of Joash]] — **2 Kings 14:26–27** — *For Yahweh saw the affliction of Israel, that it was very
   bitter … but he saved them by the hand of Jeroboam the son of Joash.*
 - **Nehemiah 9:27** *(not yet ingested; WEB checked)* — *Therefore you delivered them into the hand of their
   adversaries … when they cried to you, you heard from heaven; and according to your manifold mercies you gave them
@@ -69,3 +69,15 @@ Sources: stored WEB Exodus 3:9; Judges 2:14–18; 3:9–11, 15, 30; 4:3; 2 Kings
 2026-12-13: lemmas 2734, 639, 3068, 3478 together in nine verses, with 5414 and 3027 only Judges 2:14 and 2 Kings 13:3;
 3906 with 3905 only Exodus 3:9 and 2 Kings 13:4; 3467 with 5414 (*gave … savior*) as noun and verb only 2 Kings 13:5 and
 Nehemiah 9:27; 3467 with 6965 at Judges 2:16, 18; 3:9, 15.
+
+### 2 Kings 14:26–27 now ingested
+
+In [[Jeroboam the Son of Joash]] the sequence is told a second time, with its first terms missing: no anger, no handing over, no plea.
+*Yahweh saw the affliction of Israel* (*ʿŏnî*, the word of Exodus 3:7 and Deuteronomy 26:7; *rāʾâ* with *ʿŏnî* in Kings
+only here), *there was no helper*, and *he saved them by the hand of Jeroboam the son of Joash* — *wayyôšîʿēm bəyaḏ*,
+the verb of 13:5's *savior*, and with *bəyaḏ* directly after it otherwise only Gideon's *save Israel by my hand*
+(Judges 6:36, 37). The reason is negative: *Yahweh didn't say that he would blot out the name of Israel* (14:27). Of the
+candidates for 13:5's savior, Jeroboam is the one Kings names as saving; whether he is that savior remains reported,
+not adopted. See [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]. Source: stored WEB
+Exodus 3:7; Deuteronomy 26:7; Judges 6:36–37; 2 Kings 13:5; 14:26–27. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.

@@ -24,7 +24,8 @@ tags: [connection]
   which he made Israel to sin. He didn't depart from them.*
 - [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:29, 31** — *However, Jehu didn't depart from the sins of Jeroboam the son of Nebat …
   the golden calves that were in Bethel and that were in Dan* (stored WEB)
-- **2 Kings 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24, 28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
+- **2 Kings 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(13:2–11 in [[Jehoahaz and Jehoash of Israel]]; 14:24 in
+  [[Jeroboam the Son of Joash]]; the rest not yet ingested; WEB checked for all but 15:24, 28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
   sin a great sin*
 - **2 Kings 23:15** *(not yet ingested; WEB checked)* — *the altar that was at Bethel … which Jeroboam the son of
@@ -160,3 +161,11 @@ house of Jeroboam … but walked in them* (13:6); Jehoash *didn't depart from al
 Jeroboam*, where the refrain's language first attaches to his house. The second use interrupts a deliverance: a savior is
 given, *Nevertheless* the sins remain. Jehoahaz begs Yahweh in the idiom Jeroboam asked the man of God to use (1 Kings
 13:6); see [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]. Source: stored WEB 1 Kings 13:6, 34; 2 Kings 13:2–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:24 — the second Jeroboam
+
+In [[Jeroboam the Son of Joash]] the refrain is spoken of a king with the first Jeroboam's own name: *He didn't depart from all the sins of
+Jeroboam the son of Nebat* (14:24), with the *mikkol*, *from all*, of his father's verdict (13:11). The refrain's next
+words are not a punishment but a deliverance: the border restored, Israel saved *by the hand of Jeroboam* (14:25–27).
+As at 13:5–6, the sins and the saving stand side by side, and Kings does not relate them. Source: stored WEB 2 Kings
+13:5–11; 14:24–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

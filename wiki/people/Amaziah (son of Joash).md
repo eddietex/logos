@@ -81,6 +81,8 @@ bible-api.com (`translation=web`), 2026-12-11 and 2026-12-13. Hebrew WLC (OpenSc
 - [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]
 - [[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]]
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] — 14:19
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:23; *in the fifteenth year of Amaziah*, the synchronism for Jeroboam's
+  accession, flagged against 15:1.
 
 ## Related people
 - [[Joash (son of Ahaziah)]] — his father (12:21)

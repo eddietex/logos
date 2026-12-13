@@ -231,6 +231,16 @@ sins of Jeroboam the son of Nebat … but he walked in them* (13:11). His name p
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1 Kings 13:34; 2 Kings 13:2, 6, 11, 13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The sins of Jeroboam the son of Nebat* in his namesake's verdict — 2 Kings 14:24
+
+The second king of the name is judged by the first: [[Jeroboam (son of Joash)]] *didn't depart from all the sins of
+Jeroboam the son of Nebat, with which he made Israel to sin* (14:24). It is the only verse of the later reign that names
+both, and the only one that gives the first Jeroboam his patronymic. Of the four uses of *shut up and left at large* in
+Kings, the first was against this Jeroboam's house (1 Kings 14:10); the last describes Israel saved under the second
+(14:26). See [[Jeroboam the Son of Joash]] and
+[[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]. Source: stored WEB 1 Kings 14:10;
+2 Kings 14:23–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -302,6 +312,8 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29, 31; *Jehu didn't depart from the sins of Jeroboam*; the golden calves in Bethel and Dan.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:2, 6, 11; *the sins of the house of Jeroboam*.
 - [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *the sins of Jeroboam the son of Nebat*, in his namesake's verdict.
+- [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]
 
 ## Related people
 

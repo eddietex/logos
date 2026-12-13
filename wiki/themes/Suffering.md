@@ -377,6 +377,15 @@ affliction and with water of affliction, until I come in peace* (22:27) — *lə
 [[Struck on the Cheek - 1 Kings 22.24, Micah 5.1, Isaiah 50.6, and John 18.22]]. Source: stored WEB 1 Kings 22:24–27;
 Job 16:10. WEB Isaiah 30:20; 50:6; Micah 5:1 checked at bible-api.com (), 2026-12-12.
 
+### *The affliction of Israel, that it was very bitter* — 2 Kings 14:26
+
+*ʿŎnî*, *affliction*, is the word of Israel in Egypt (Exodus 3:7) and of Leah's naming of Reuben (Genesis 29:32), and
+*no helper* (*ʾên ʿōzēr*) the cry of the psalms and Lamentations (Psalm 72:12; Lamentations 1:7). Kings gives the
+suffering only as what Yahweh saw, without describing it; the verse has no cry, no plea, and no repentance, only the
+seeing. *Mōreh*, *very bitter*, is tagged in the WLC as from *mārâ*, *rebel*; the WEB reads *bitter*. See [[Jeroboam the Son of Joash]].
+Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -631,6 +640,7 @@ Job 16:10. WEB Isaiah 30:20; 50:6; Micah 5:1 checked at bible-api.com (), 2026-1
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *you were afflicted in all in which my father was afflicted*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:39; *I will afflict the offspring of David for this, but not forever*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:24–27; struck on the cheek; *bread of affliction and … water of affliction*.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:26; *the affliction of Israel, that it was very bitter … no helper for Israel*.
 
 ## Related themes
 

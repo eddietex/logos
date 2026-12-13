@@ -618,6 +618,17 @@ not anything Israel did. See [[The Death of Elisha]] and
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *Yahweh saw the affliction of Israel … there was no helper* — 2 Kings 14:26–27
+
+The second reason Kings gives in two chapters for mercy to the house of Jehu, and the first with no plea before it. At
+13:4 Yahweh *saw the oppression* when Jehoahaz begged; at 14:26 he *saw the affliction of Israel, that it was very
+bitter*, and no one has asked. *Saw the affliction* (*rāʾâ … ʿŏnî*) is the exodus phrase (Exodus 3:7; Deuteronomy
+26:7), in Kings only here. *Shut up and left at large … no helper* takes up the Song of Moses, where Yahweh *will have
+compassion on his servants, when he sees that their power is gone* (Deuteronomy 32:36). The mercy falls on a reign
+judged evil, under a king who keeps Jeroboam's sins (14:24). See [[Jeroboam the Son of Joash]] and
+[[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -785,6 +796,7 @@ files, 2026-12-13.
 - [[The Blinded Arameans]] — 2 Kings 6:21–23; *You shall not strike them*; *Set bread and water before them*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *for he saw the oppression of Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *had compassion on them*; *would not destroy them*; *as yet*.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:26–27; *Yahweh saw the affliction of Israel*; *no helper*; *he saved them*.
 
 ## Related themes
 

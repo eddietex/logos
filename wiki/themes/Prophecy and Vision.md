@@ -793,6 +793,17 @@ struck him three times* (13:25). Kings does not say the king knew the number mat
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *Which he spoke by his servant Jonah the son of Amittai* — 2 Kings 14:25
+
+Kings' fulfilment formula, *according to Yahweh's word, which he spoke by his servant*, is used of Ahijah (1 Kings
+14:18; 15:29), Elijah (9:36; 10:10), and *all his servants the prophets* (17:23; 24:2). At 14:25 it is used for a word
+of restoration that Scripture never gives: Jonah's oracle is known only by the border it restored. It is the one such
+notice in which the word fulfilled is good for a king judged evil. Two more prophets date their books to the same reign,
+Hosea and Amos (Hosea 1:1; Amos 1:1), and neither is named in Kings. See [[Jeroboam the Son of Joash]],
+[[Jonah the Son of Amittai - 2 Kings 14.25 and Jonah 1.1]], and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1115,6 +1126,7 @@ files, 2026-12-13.
   to Yahweh's word, which he spoke to Elijah*.
 - [[The Death of Elisha]] — 2 Kings 13:15–19, 25; *Yahweh's arrow of victory*; *now you will strike Syria just three
   times*; fulfilled three times.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *according to Yahweh … word, which he spoke by his servant Jonah*.
 
 ## Related themes
 

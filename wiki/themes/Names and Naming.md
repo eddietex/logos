@@ -657,6 +657,15 @@ under the name God gave. See [[Elijah on Mount Carmel]] and
 [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB Genesis 35:10; 1 Kings 11:31;
 18:31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
+### *To blot out the name of Israel from under the sky* — 2 Kings 14:27
+
+*Māḥâ* with *šēm* and *under the sky* is in the WLC only here and twice in Deuteronomy: Yahweh's *blot out their name
+from under the sky* after the calf (Deuteronomy 9:14), withdrawn at Moses' intercession, and the curse on the man who
+turns away (29:20). Kings says Yahweh had not said it of Israel — a name kept, for the present. In Kings *māḥâ* is
+otherwise only the wiping of Jerusalem *as a man wipes a dish* (21:13). See [[Jeroboam the Son of Joash]] and
+[[Blot Out - The Flood, Amalek, and God's Book]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -889,6 +898,7 @@ under the name God gave. See [[Elijah on Mount Carmel]] and
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:3–5, 12; a house *for the name*; *šālôm* beside *Šəlōmōh*.
 - [[Hiram's Bronze Work]] — 1 Kings 7:21; *called its name Jachin … called its name Boaz*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:31; *Israel shall be your name*.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *Yahweh didn't say that he would blot out the name of Israel from under the sky*.
 
 ## Related themes
 

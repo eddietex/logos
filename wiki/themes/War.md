@@ -1554,6 +1554,13 @@ the division — the wars of Rehoboam, Abijam, and Asa with Israel are named, no
 Judah's king starts it. See [[Amaziah King of Judah]] and
 [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 1 Kings 14:30; 15:7, 16; 2 Kings 14:1–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *His might, how he fought* — 2 Kings 14:28
+
+The reign's wars are in the source formula only, as Jehoash's war with Amaziah was first (13:12): *his might, how he
+fought, and how he recovered Damascus, and Hamath*. No battle is narrated. The recovery of Damascus reverses the house
+of Jehu's long losses to Hazael (10:32–33; 13:3, 22). See [[Jeroboam the Son of Joash]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1851,6 +1858,7 @@ Judah's king starts it. See [[Amaziah King of Judah]] and
 - [[The Death of Elisha]] — 2 Kings 13:17–25; *the arrow of victory over Syria*; Moabite bands; *recovered the cities of
   Israel*.
 - [[Amaziah King of Judah]] — 2 Kings 14:7–14; the Valley of Salt; *let us look one another in the face*; Beth Shemesh; the wall broken.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *his might, how he fought*; Damascus and Hamath recovered.
 
 ## Related themes
 

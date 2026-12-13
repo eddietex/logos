@@ -125,3 +125,9 @@ Jehu the son of Hanani, which is included in the book of the kings of Israel* (2
 stored WEB 1 Kings 16:27; 22:32–33, 45. WEB 2 Kings 13:12; 14:15, 28; 2 Chronicles 20:34 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### 2 Kings 14:28 — Jeroboam son of Joash
+
+In [[Jeroboam the Son of Joash]] the formula carries the only account of the reign's wars: *the rest of the acts of Jeroboam, and all that
+he did, and his might, how he fought, and how he recovered Damascus, and Hamath … for Israel* (14:28). It is the third
+northern formula in two chapters with *gəḇûrâ* and *nilḥam* (13:12; 14:15, 28), and Kings narrates none of the
+fighting it names. Source: stored WEB 1 Kings 14:19; 2 Kings 13:12; 14:15, 28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

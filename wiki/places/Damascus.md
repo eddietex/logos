@@ -110,6 +110,15 @@ wars of 2 Kings 10–13; Amos names *the house of Hazael* and *the palaces of Be
 See [[Hazael Kills Ben Hadad]] and [[Hazael]]. Source: stored WEB Genesis 15:2; 24:10; 1 Kings 19:15; 2 Kings 6:13–14;
 8:7–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *How he recovered Damascus* — 2 Kings 14:28
+
+The city that had oppressed Israel *all the days of Jehoahaz* (13:22) is *recovered … for Israel* by
+[[Jeroboam (son of Joash)]] — *hēšîḇ*, *brought back*, the verb of the restored border (14:25) and of Jehoash's
+recovered cities (13:25). Kings gives it only in the source formula, with *his might, how he fought*, and joins
+*Hamath* to it, *which had belonged to Judah* — under David, who *put garrisons in Syria of Damascus* (2 Samuel 8:6) —
+a phrase whose Hebrew is obscure, recorded, not resolved. See [[Jeroboam the Son of Joash]]. Source: stored WEB 2 Samuel 8:5–6; 2 Kings
+13:22–25; 14:25–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
@@ -126,6 +135,7 @@ See [[Hazael Kills Ben Hadad]] and [[Hazael]]. Source: stored WEB Genesis 15:2; 
 - [[Naaman Healed]] — 2 Kings 5:12; *Abanah and Pharpar, the rivers of Damascus*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Elisha came to Damascus*; *every good thing of Damascus*; Hazael
   reigns.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *how he recovered Damascus, and Hamath*.
 
 ## Related places
 
@@ -137,6 +147,7 @@ See [[Hazael Kills Ben Hadad]] and [[Hazael]]. Source: stored WEB Genesis 15:2; 
 - [[Zobah]] — whose king its Arameans came to help (2 Samuel 8:5)
 - [[Pharpar]] and [[Amana]] — its rivers (2 Kings 5:12)
 - [[House of Rimmon]] — the king of Syria's temple, placed here by inference (2 Kings 5:18)
+- [[Hamath]] — recovered with it (2 Kings 14:28)
 
 ## Events here
 
@@ -154,3 +165,4 @@ See [[Hazael Kills Ben Hadad]] and [[Hazael]]. Source: stored WEB Genesis 15:2; 
 - Naaman sets its rivers against the Jordan — 2 Kings 5:12, [[Naaman Healed]]
 - Elisha comes to the city; the sick Ben Hadad sends Hazael to him; the king dies, *and Hazael reigned in his place*
   — 2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
+- Recovered for Israel by Jeroboam son of Joash — 2 Kings 14:28, [[Jeroboam the Son of Joash]]

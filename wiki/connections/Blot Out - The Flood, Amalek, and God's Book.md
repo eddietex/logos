@@ -144,3 +144,13 @@ back from blotting out Amalek's memory, Saul *set up a monument for himself*, a 
 Absalom's pillar raised *to keep my name in memory* (2 Samuel 18:18, WEB checked at bible-api.com; WLC). See
 [[Saul Rejected over Amalek]]. Source: stored WEB Genesis 6:7; Deuteronomy 25:17–19; 1 Samuel 15:2–12. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-20.
+
+### 2 Kings 14:27 now ingested — what Yahweh did not say
+
+In [[Jeroboam the Son of Joash]]: *Yahweh didn't say that he would blot out the name of Israel from under the sky*. *Māḥâ* with *šēm* and
+*mittaḥaṯ haššāmāyim* is in the WLC only here and at Deuteronomy 9:14 and 29:20 (29:19 Hebrew) — the threat after the
+calf, withdrawn at Moses' intercession, and the curse on the apostate. Kings borrows the sentence to deny it of Israel
+under Jeroboam son of Joash. In Kings the verb is otherwise only Jerusalem's sentence, *I will wipe Jerusalem as a man
+wipes a dish* (21:13, stored WEB; not yet ingested), and Israel's end is told with another verb, *removed them out of
+his sight* (17:18, 23). Source: stored WEB Deuteronomy 9:14; 29:20; 2 Kings 14:27; 17:18, 23; 21:13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

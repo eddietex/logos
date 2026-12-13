@@ -39690,3 +39690,79 @@ Jeremiah 31:29–30, 38; 49:16; 52:14; Ezekiel 18:20; Isaiah 16:1; 42:11; Obadia
 Daniel 9:11, 13; Malachi 4:4; 2 Chronicles 8:17; 23:18; 30:16; 35:12; Amos 1:11–12; Proverbs 16:18 checked at
 bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
 pages).
+
+## [2026-12-13] ingest | 2 Kings 14.23-29 — Jeroboam the Son of Joash
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 14:23–29.
+Created [[Jeroboam the Son of Joash]]. WLC checks: *ʿāṣûr* with *ʿāzûḇ* (6113, 5800) only Deuteronomy 32:36; 1 Kings
+14:10; 21:21; 2 Kings 9:8; 14:26, and *ʾep̄es* with *ʿāṣûr* only Deuteronomy 32:36 and 2 Kings 14:26; *ʾên ʿōzēr* in
+seven verses (2 Kings 14:26; Psalm 22:12 WLC; 72:12; 107:12; Isaiah 63:5; Lamentations 1:7; Daniel 11:45); *rāʾâ* with
+*ʿŏnî* in fifteen verses, in Kings only 14:26; *māḥâ* with *šēm* and *šāmayim* only Deuteronomy 9:14; 29:19 (WLC); 2
+Kings 14:27, and *māḥâ* in Kings only 14:27; 21:13; *hôšîaʿ* directly before *bəyaḏ* only Judges 6:36, 37; 2 Kings
+14:27; *yām hāʿărāḇâ* only Deuteronomy 3:17; 4:49; Joshua 3:16; 12:3; 2 Kings 14:25; *Gath Hepher* (1662) only Joshua
+19:13; 2 Kings 14:25; *ʾĂmittay* (573) only 2 Kings 14:25 and Jonah 1:1; *Jeroboam son of Joash* (3379 + 1121 + 3101)
+only 2 Kings 14:23, 27; Hosea 1:1; Amos 1:1; *sûr* directly before *mikkol* only Deuteronomy 28:14; 1 Kings 15:5; 2 Kings
+13:11; 14:24; *dibber bəyaḏ ʿaḇdô* fulfilment notices 1 Kings 14:18; 15:29; 2 Kings 9:36; 10:10; 14:25; 17:23; 24:2, and
+with *ʾĕlōhê Yiśrāʾēl* only 14:25; *lîhûḏâ bəYiśrāʾēl* only 14:28; Damascus with Hamath only 2 Kings 14:28; Isaiah 10:9;
+Jeremiah 49:23; Ezekiel 47:16, 17; 48:1; *šāḵaḇ* with *ʿim malkê* and no *qāḇar* only 14:29; *ʾarbāʿîm wəʾaḥaṯ šānâ*
+only 1 Kings 14:21; 2 Chronicles 12:13; 2 Kings 14:23; *mōreh* at 14:26 tagged 4784.
+
+New: passage [[Jeroboam the Son of Joash]]; people [[Jonah (person)]] and [[Zechariah (son of Jeroboam)]]; connections
+[[Jonah the Son of Amittai - 2 Kings 14.25 and Jonah 1.1]] (`parallel`),
+[[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]] (`phrase`), and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]] (`tension`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, Compassion and Mercy,
+Redemption, Prophecy and Vision, Sin, Land and Sojourning, and War extended, Suffering and Names and Naming added; key
+people Jeroboam son of Joash, Jeroboam son of Nebat, and Amaziah extended, Jonah and Zechariah added; key places
+Samaria and Damascus extended, Hamath, Arabah and the Salt Sea, and Gath Hepher added); people
+[[Jeroboam (son of Joash)]] ("ahead" note replaced by a section), [[Jeroboam (son of Nebat)]] (a section),
+[[Amaziah (son of Joash)]], [[Joash (son of Jehoahaz)]], and [[Jehu (son of Nimshi)]] (appears-in bullets), and
+[[The Young Prophet (at Ramoth Gilead)]] (the Jonah tradition linked); places [[Hamath]] ("not yet ingested" note
+replaced by a section), [[Damascus]], [[Arabah]], [[The Salt Sea]], [[Samaria]], and [[Gath Hepher]] (a section each);
+themes [[Compassion and Mercy]], [[Kingship and Empire]], [[Redemption]], [[Prophecy and Vision]], [[Sin]],
+[[Suffering]], [[Names and Naming]], [[Land and Sojourning]], and [[War]] (a section and key passage each); connections
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]] and
+[[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]] (*not yet ingested* bullets now
+linked, a section each), [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]] (bullet annotated, a section),
+[[Blot Out - The Flood, Amalek, and God's Book]], [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[To the Fourth Generation - 2 Kings 10.30 and 15.12]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]], and
+[[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]] (a section each). Indexes: [[books/index|Books]] (2 Kings
+32 / 58); people (Jonah new in F–M, Zechariah new in N–Z; Jeroboam son of Joash rewritten; Jeroboam son of Nebat, Jehu,
+Joash son of Jehoahaz, Amaziah extended); places (Hamath, Damascus, Arabah, The Salt Sea, Samaria, Gath Hepher extended);
+themes (the nine above); connections (In the Days of Jeroboam and Jonah the Son of Amittai new in I–N, Shut Up and Left
+at Large new in O–S; the nine above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 658
+passages, 627 people, 700 places, 88 themes, 1445 connections).
+
+Judgment calls: boundary kept as planned, 14:23–29. Title kept from the plan, the text's own name for the king; no
+collision. Jonah filed as `Jonah (person)` under the book-collision rule; Zechariah as `Zechariah (son of Jeroboam)`,
+the patronymic the text gives (15:8), with no `(person)` since the qualifier already disambiguates from the book. No
+page for Amittai (named twice, only as Jonah's father), filed on Jonah's page. *The sea of the Arabah* filed on
+[[The Salt Sea]] and [[Arabah]] rather than given its own page, by Deuteronomy 3:17. Jonah of 2 Kings 14:25 and of Jonah
+1:1 taken as one man on name and patronymic, and recorded as such on the new connection page, not argued. [[God]] not
+revised, following the practice of the 2 Kings ingests. No page for Lo Debar's reading in Amos 6:13 beyond a mention;
+[[Lo Debar]] is linked from the passage page only as a reported reading. Kept on the passage page rather than given
+connection pages: *rāʾâ … ʿŏnî* (Genesis 29:32; Exodus 3:7; Deuteronomy 26:7), folded into the Savior page's new
+section; *ʾên ʿōzēr* in the psalms; *hēšîḇ* in three successive reigns (13:25; 14:22, 25, 28).
+
+Contradictions flagged, recorded, not resolved: the synchronisms of 14:23 against 15:1 and 15:8 (Amaziah dies about
+Jeroboam's fifteenth year, not his twenty-seventh; Zechariah's accession more than fifty years after Jeroboam's, who
+reigned forty-one) — on the passage page, [[Jeroboam (son of Joash)]], and [[Zechariah (son of Jeroboam)]]; *Jeroboam
+will die by the sword*, as the priest of Bethel reports Amos (Amos 7:11), against *Jeroboam slept with his fathers*
+(14:29) — on [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]] and
+[[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]].
+
+Reported, not adopted: Jeroboam as the savior of 13:5; the young prophet of 9:1–4, or the widow of Zarephath's son, as
+Jonah; co-regencies; *lîhûḏâ bəYiśrāʾēl* as corrupt, or as *for Judah and Israel*; Amos 6:13's *lōʾ dāḇār* and
+*qarnayim* as Lo Debar and Karnaim; any meaning in the missing burial of 14:29; Amittai's name as from *ʾĕmeṯ*; Amos's
+*house of Jeroboam* sharpened by the priest into *Jeroboam*.
+
+Versification: WEB and WLC agree in 14:23–29; no written/read variants in the pericope. Translation notes (*slave and
+free* for *ʿāṣûr wəʿāzûḇ*; *very bitter* for *mōreh*; *which had belonged to Judah* for *lîhûḏâ*) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Jonah 1:1–3; Hosea 1:1; Amos 1:1; 6:13–14; 7:9–11; Psalm 72:12; Lamentations 1:7;
+Isaiah 63:5; 2 Chronicles 26:2; Matthew 12:39–41; Luke 11:29–30 checked at bible-api.com; nothing fetched into `raw/`
+this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

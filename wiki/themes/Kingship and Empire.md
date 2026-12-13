@@ -1792,6 +1792,18 @@ Amaziah is killed by a conspiracy whose members are not named, and *all the peop
 [[Amaziah King of Judah]] and [[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]].
 Source: stored WEB 2 Kings 14:1–22; 21:24; 23:30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Forty-one years … his might, how he fought* — 2 Kings 14:23–29
+
+The longest reign of a king of Israel in Kings is the shortest told: seven verses, a frame, an evil verdict, a
+restored border, a reason, a source formula, and a successor. Everything the king does is in two clauses — *he restored
+the border* (14:25) and *how he recovered Damascus, and Hamath* (14:28) — and both are credited elsewhere: the border to
+*Yahweh … word, which he spoke by his servant Jonah*, the saving to Yahweh, *by the hand of Jeroboam* (14:25–27). The
+king is the hand, not the cause. His closing has *slept with his fathers, even with the kings of Israel* without burial
+(14:29), and *Zechariah his son* is the fourth generation of 10:30. The synchronism disagrees with 15:1 and 15:8;
+**flagged**, not reconciled. See [[Jeroboam the Son of Joash]] and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2175,6 +2187,8 @@ Source: stored WEB 2 Kings 14:1–22; 21:24; 23:30. Hebrew WLC (OpenScriptures m
   son reigned in his place*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two frames; *his might*; *Jeroboam sat on his throne*.
 - [[Amaziah King of Judah]] — 2 Kings 14:1–22; two measures; a king taken alive; a second closing; *all the people of Judah* make the king.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:23–29; forty-one years; the border restored; *by the hand of Jeroboam*; the fourth generation
+  named.
 
 ## Related themes
 

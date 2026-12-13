@@ -220,6 +220,12 @@ king's house, and the hostages (14:14) — the only time in Kings that the templ
 is buried there *with the kings of Israel* in his second closing (14:16). See [[Amaziah King of Judah]]. Source:
 stored WEB 2 Kings 14:14–16.
 
+### *Began to reign in Samaria for forty-one years* — 2 Kings 14:23–29
+
+[[Jeroboam (son of Joash)]] reigns in Samaria forty-one years, the longest reign in the city's history in Kings (14:23).
+His closing has *slept with his fathers, even with the kings of Israel* (14:29), the phrase that at 13:13 and 14:16 went
+with burial *in Samaria*; here no burial is told. See [[Jeroboam the Son of Joash]]. Source: stored WEB 2 Kings 13:13; 14:16, 23–29.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -255,6 +261,7 @@ stored WEB 2 Kings 14:14–16.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36; the house of Baal destroyed there; Jehu buried there after twenty-eight years.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1–13; two reigns and two burials; *the Asherah also remained in Samaria*.
 - [[Amaziah King of Judah]] — 2 Kings 14:14, 16; the treasures and hostages brought there; Jehoash buried there.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:23; Jeroboam reigns there forty-one years.
 
 ## Related places
 
@@ -307,3 +314,4 @@ stored WEB 2 Kings 14:14–16.
 - Jehoahaz and Jehoash reign and are buried; the Asherah remains — 2 Kings 13:1–13,
   [[Jehoahaz and Jehoash of Israel]]
 - The treasures of Yahweh's house and hostages from Jerusalem brought there — 2 Kings 14:14, [[Amaziah King of Judah]]
+- Jeroboam son of Joash reigns forty-one years — 2 Kings 14:23, [[Jeroboam the Son of Joash]]

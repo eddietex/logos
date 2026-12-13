@@ -61,10 +61,25 @@ the families of [[Canaan (son of Ham)]]. So verse 21's far point lies in the Can
 Genesis 10, though it lies beyond any border Israel held for long. The spies are said to have walked
 the whole promised frontier and back in forty days. See tension 3 of [[The Twelve Spies]].
 
-Later texts (WEB and tags; *not yet ingested*): Jeroboam II's restoration from the entrance of Hamath (2 Kings 14:25), Assyrian conquest (2
-Kings 18:34; Isaiah 10:9), and Ezekiel's northern border (Ezekiel 47:16–20).
+### *From the entrance of Hamath to the sea of the Arabah* — 2 Kings 14:25, 28
+
+The phrase of Numbers 34:8 and 1 Kings 8:65 returns as a border restored: [[Jeroboam (son of Joash)]] *restored the
+border of Israel from the entrance of Hamath to the sea of the Arabah*, by the word of Jonah son of Amittai (14:25).
+The source formula then names the city itself: *how he recovered Damascus, and Hamath, which had belonged to Judah, for
+Israel* (14:28) — *lîhûḏâ bəYiśrāʾēl*, in the WLC only here, and obscure. The WEB's reading looks back to David, to
+whom Toi king of Hamath sent his son (2 Samuel 8:9–10); other readings are reported, not adopted. Damascus and Hamath
+stand together again in Isaiah 10:9, Jeremiah 49:23, and Ezekiel's border (47:16–17; 48:1). Amos, in the same reign,
+makes the entrance of Hamath the north end of an invader's reach (Amos 6:14). See [[Jeroboam the Son of Joash]] and
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]]. Source: stored
+WEB 2 Samuel 8:9–10; 2 Kings 14:25, 28. WEB Amos 6:14 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+Later texts (WEB and tags; *not yet ingested*): Assyrian conquest (2 Kings 18:34; Isaiah 10:9), and Ezekiel's northern
+border (Ezekiel 47:16–20).
 
 ## Appears in
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
+  Judah*, recovered.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:65; the north end of the assembly at the feast.
 - [[David's Victories and Officials]] — 2 Samuel 8:9–10; *Toi king of Hamath* sends his son to David.
 - [[The Nations Left to Test Israel]] — Judges 3:3; the northern limit of the Hivites.
@@ -80,8 +95,11 @@ Kings 18:34; Isaiah 10:9), and Ezekiel's northern border (Ezekiel 47:16–20).
 - [[Canaan]] — whose north it marks
 - [[The Wilderness of Zin]] — the south end of the same verse
 - [[Zobah]] — whose king *had wars with Toi* (2 Samuel 8:10)
+- [[Damascus]] — recovered with it (2 Kings 14:28)
 
 ## Events here
 
 - All Israel gathered *from the entrance of Hamath* to Solomon's feast — 1 Kings 8:65
 - The spies reach *the entrance of Hamath* — Numbers 13:21
+- Jeroboam son of Joash restores Israel's border from its entrance, and recovers the city — 2 Kings 14:25, 28,
+  [[Jeroboam the Son of Joash]]

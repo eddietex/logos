@@ -110,3 +110,11 @@ clause added before it, *For the whole house of Ahab will perish*, *wəʾāḇa�
 *sweep away*. It is the only use of the idiom spoken to the man who will carry it out, at his anointing: *You must strike
 your master Ahab's house* (9:7). The sixth and last use in the WLC. Source: stored WEB 1 Kings 21:21–22; 2 Kings 9:7–9.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 14:26 now ingested
+
+[[Jeroboam the Son of Joash]] has the companion phrase without the idiom: *shut up and left at large* (*ʿāṣûr
+wəʿāzûḇ*), the WEB's *slave and free*, returned from the dynastic sentences to the Song of Moses' sense, everyone in
+Israel, in need and seen by Yahweh. The five uses are traced on
+[[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]. Source: stored WEB Deuteronomy
+32:36; 2 Kings 14:26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

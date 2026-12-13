@@ -233,6 +233,8 @@ Source: stored WEB 2 Kings 10:30; 13:1–13.
 - [[Joash Repairs the Temple]] — 2 Kings 12:1; *in the seventh year of Jehu*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1; *Jehoahaz the son of Jehu*.
 - [[Amaziah King of Judah]] — 2 Kings 14:8; *Jehoash, the son of Jehoahaz son of Jehu*.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:23–29; the third generation's reign, and the fourth named,
+  *Zechariah his son reigned in his place* (14:29).
 
 ## Related people
 

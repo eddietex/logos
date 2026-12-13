@@ -148,3 +148,12 @@ another reading, reported, not adopted. *ʾAḥărê šəḵaḇ-hammeleḵ ʿim
 Chronicles' copy (2 Chronicles 26:2). In the same chapter Jehoash of Israel *slept with his fathers, and was buried in
 Samaria with the kings of Israel* a second time (14:16; 13:13). Source: stored WEB 2 Kings 12:21; 13:13; 14:16–22. WEB
 2 Chronicles 26:2 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:29 — *even with the kings of Israel*, without a burial
+
+[[Jeroboam the Son of Joash]] has the closing anticipated in the 13:9, 13 section above: *Jeroboam slept with his
+fathers, even with the kings of Israel* (14:29). At 13:13 and 14:16 *with the kings of Israel* went with *was buried in
+Samaria*; here it goes with *slept*, and no burial is told. In the WLC it is the only closing in which *slept with his
+fathers* is followed directly by *with the kings of* and no *buried*. Why is not said; that the burial was simply
+omitted is the plain reading, and nothing more is claimed. Source: stored WEB 2 Kings 13:13; 14:16, 29. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

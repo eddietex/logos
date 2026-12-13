@@ -27,7 +27,7 @@ the word later used of prophets by those who despise them (Jeremiah 29:26; Hosea
 
 **Identity.** *Hannaʿar hannaʿar hannāḇîʾ* (9:4), the noun doubled only here in the WLC, has been read as a copyist's
 repetition, or as *the young man, the servant of the prophet*, making him Elisha's attendant. Later Jewish tradition
-identifies him with Jonah son of Amittai, *the prophet* of 2 Kings 14:25. All reported, none adopted: 9:1 calls him one
+identifies him with Jonah son of Amittai, *the prophet* of 2 Kings 14:25 (see [[Jonah (person)]]). All reported, none adopted: 9:1 calls him one
 of the sons of the prophets, and Kings gives him no name.
 
 Source: stored WEB Judges 3:19–20; 2 Kings 9:1–14; 14:25. WEB Jeremiah 29:26; Hosea 9:7 checked at bible-api.com

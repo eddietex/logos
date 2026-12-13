@@ -82,6 +82,13 @@ an image that depends entirely on the reader knowing nothing lives in it.
 
 **Joshua 12:1–24 — the list of kings.** *The sea of the Arabah, even the Salt Sea* bounds Sihon's Arabah on the south (12:3), as in Deuteronomy 3:17. See [[The Kings Struck Down]].
 
+### *The sea of the Arabah* — 2 Kings 14:25
+
+Under Moses' name for it, *the sea of the Arabah* (Deuteronomy 3:17), the Salt Sea is the south end of the border
+[[Jeroboam (son of Joash)]] restores *from the entrance of Hamath* (14:25). The pair does not appear elsewhere: the
+northern limit is Numbers 34's, the southern one is the end of the Jordan valley. See [[Jeroboam the Son of Joash]] and [[Arabah]]. Source:
+stored WEB Deuteronomy 3:17; 2 Kings 14:25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Borders of Judah]] — Joshua 15:1–12.
@@ -98,6 +105,7 @@ an image that depends entirely on the reader knowing nothing lives in it.
 - [[The Destruction of Sodom and Gomorrah]] — Genesis 19:24–26; the region supplies the chapter its
   sulfur, its bitumen, and the salt that [[Lot's Wife]] becomes
 - [[The Kings Struck Down]] — Joshua 12:1–24; the southern end of Sihon's Arabah.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *the sea of the Arabah*, the south end of the restored border.
 
 ## Related places
 
@@ -115,3 +123,4 @@ an image that depends entirely on the reader knowing nothing lives in it.
   sea's southwestern foot, throws up standing columns of rock salt as the softer marl erodes from
   around them; Josephus claims to have seen the pillar (*Antiquities* 1.11.4). See
   [[Remember Lot's Wife]].
+- The south end of the border restored by Jeroboam son of Joash — 2 Kings 14:25, [[Jeroboam the Son of Joash]]

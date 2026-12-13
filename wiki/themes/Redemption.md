@@ -529,6 +529,17 @@ manifold mercies you gave them saviors*. Who he was is not told; Joash (13:25), 
 reported, not adopted. See [[Jehoahaz and Jehoash of Israel]] and [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB Judges 3:9, 15; 2 Kings 13:5,
 14, 25; 14:27. WEB Nehemiah 9:27 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He saved them by the hand of Jeroboam the son of Joash* — 2 Kings 14:27
+
+The savior of 13:5 was given and unnamed; at 14:27 the saving is told with a name. *Wayyôšîʿēm bəyaḏ*, *saved … by the
+hand of*, with the verb directly before *bəyaḏ*, is in the WLC otherwise only Gideon's *If you will save Israel by my
+hand* (Judges 6:36, 37); in the other order it is Yahweh's word of David, *By the hand of my servant David, I will save
+my people Israel* (2 Samuel 3:18). The saving rests on what Yahweh *didn't say* — *that he would blot out the name of
+Israel from under the sky* — and so it is a reprieve: *as yet* (13:23), until *Yahweh removed Israel out of his sight*
+(17:18). Whether Jeroboam is the savior of 13:5 is reported, not adopted. See [[Jeroboam the Son of Joash]] and
+[[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -620,6 +631,7 @@ reported, not adopted. See [[Jehoahaz and Jehoash of Israel]] and [[Yahweh Gave 
 - [[Samuel's Farewell Address]] — 1 Samuel 12:10–11, 21; Yahweh delivers; *tōhû* cannot.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:29; *As Yahweh lives, who has redeemed my soul out of all adversity*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:5; *Yahweh gave Israel a savior*, unnamed.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *he saved them by the hand of Jeroboam the son of Joash*.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

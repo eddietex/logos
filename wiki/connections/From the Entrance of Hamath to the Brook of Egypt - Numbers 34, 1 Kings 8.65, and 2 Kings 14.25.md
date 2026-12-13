@@ -16,8 +16,8 @@ tags: [connection]
   Hamath*
 - [[Solomon Blesses the Assembly]] — **1 Kings 8:65** — *a great assembly, from the entrance of Hamath to the brook of
   Egypt*
-- **2 Kings 14:25** *(not yet ingested; WEB checked)* — Jeroboam II *restored the border of Israel from the entrance
-  of Hamath to the sea of the Arabah*
+- [[Jeroboam the Son of Joash]] — **2 Kings 14:25** — Jeroboam son of Joash *restored the border of Israel from the
+  entrance of Hamath to the sea of the Arabah* (stored WEB)
 - **2 Kings 24:7** *(not yet ingested; WEB checked)* — *the king of Babylon had taken, from the brook of Egypt to the
   river Euphrates, all that belonged to the king of Egypt*
 - **1 Chronicles 13:5; 2 Chronicles 7:8** *(not yet ingested; WEB checked)* — David's and Solomon's assemblies
@@ -71,3 +71,12 @@ Sources: stored WEB Numbers 13:21; 34:5, 8; Joshua 13:5; 15:4, 47; Judges 3:3; 1
 13:21; 34:8; Joshua 13:5; Judges 3:3; 1 Kings 8:65; 2 Kings 14:25; Amos 6:14; 1 Chronicles 13:5; 2 Chronicles 7:8;
 Ezekiel 47:20; 48:1; *naḥal* (5158) with *miṣrayim* (4714) at Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings
 24:7; Isaiah 27:12; 2 Chronicles 7:8; both together only 1 Kings 8:65 and 2 Chronicles 7:8, 2026-12-11.
+
+### 2 Kings 14:25 now ingested
+
+In [[Jeroboam the Son of Joash]] the phrase marks territory again, for the first time since Numbers: a border *restored* (*hēšîḇ*), by a
+prophet's word, under a king judged evil. *The sea of the Arabah* (*yām hāʿărāḇâ*) is in the WLC only here and in
+Deuteronomy 3:17; 4:49; Joshua 3:16; 12:3, Moses' and Joshua's name for the Salt Sea, so the restored span is the
+north and east of the land down the Jordan rift, not Numbers' south-west to the brook of Egypt. The source formula adds
+the recovery of Hamath itself, with Damascus (14:28). Source: stored WEB Deuteronomy 3:17; 4:49; Joshua 3:16; 12:3;
+2 Kings 14:25–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

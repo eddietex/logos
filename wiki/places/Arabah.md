@@ -100,6 +100,15 @@ Source: stored WEB Deuteronomy 1:1–5.
 
 **Joshua 12:1–24 — the list of kings.** The east-bank Arabah belongs to Sihon's realm down to the Salt Sea (12:1, 3), and *the Arabah* is also one of the western regions Joshua gives the tribes (8). See [[The Kings Struck Down]].
 
+### *To the sea of the Arabah* — 2 Kings 14:25
+
+[[Jeroboam (son of Joash)]] *restored the border of Israel from the entrance of Hamath to the sea of the Arabah*. *Yām
+hāʿărāḇâ* is Moses' and Joshua's name for the Salt Sea (Deuteronomy 3:17; 4:49; Joshua 3:16; 12:3), in the WLC only in
+those four verses and here; the restored border runs down the Jordan rift to its southern sea. Amos gives the same
+south end as *the brook of the Arabah* (Amos 6:14). See [[Jeroboam the Son of Joash]] and [[The Salt Sea]]. Source: stored WEB Deuteronomy
+3:17; 4:49; Joshua 3:16; 12:3; 2 Kings 14:25. WEB Amos 6:14 checked at bible-api.com, 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:7; Rechab and Baanah carry Ishbosheth's head *by the way of the Arabah all
   night*.
@@ -119,6 +128,7 @@ Source: stored WEB Deuteronomy 1:1–5.
 - [[Leave Horeb and Possess the Land]] — Deuteronomy 1:7
 - [[The Words of Moses Beyond the Jordan]] — Deuteronomy 1:1–5
 - [[The Kings Struck Down]] — Joshua 12:1–24; on both banks.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *the sea of the Arabah*, the south end of the restored border.
 
 ## Related places
 - [[Moab (place)]] — setting of the address.
@@ -131,3 +141,4 @@ Source: stored WEB Deuteronomy 1:1–5.
 - Abner and his surviving men march through the Arabah all night retreating from Gibeon to Mahanaim — 2 Samuel 2:29,
   [[The Battle at the Pool of Gibeon]]
 - Ishbosheth's killers walk it all night with his head — 2 Samuel 4:7, [[The Murder of Ishbosheth]]
+- Its sea the southern limit of the border Jeroboam son of Joash restores — 2 Kings 14:25, [[Jeroboam the Son of Joash]]

@@ -1004,6 +1004,15 @@ depart from all the sins of Jeroboam* (13:11). The second comes in the middle of
 Kings 13:34. See [[Jehoahaz and Jehoash of Israel]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 1
 Kings 13:34; 2 Kings 13:2–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He didn't depart from all the sins of Jeroboam the son of Nebat* — 2 Kings 14:24
+
+The northern verdict, given to the king who bears the first Jeroboam's name, with *mikkol*, *from all*, as for his
+father (13:11). In the WLC *sûr* directly followed by *mikkol* is otherwise only Moses' *you shall not turn aside from any
+of the words* (Deuteronomy 28:14) and David's *didn't turn away from anything that he commanded him* (1 Kings 15:5): the
+measure of obedience, turned. The verdict does not stop the deliverance that follows (14:25–27). See [[Jeroboam the Son of Joash]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1340,6 +1349,7 @@ Kings 13:34; 2 Kings 13:2–11. Hebrew WLC (OpenScriptures morphhb), all 39 file
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *He did that which was evil in Yahweh's sight*; *in the way of the kings of Israel*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:27; *did that which was evil in Yahweh's sight, as did Ahab's house*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:2, 6, 11; *the sins of the house of Jeroboam*; *Nevertheless they didn't depart*.
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *he didn't depart from all the sins of Jeroboam the son of Nebat*.
 
 ## Related themes
 

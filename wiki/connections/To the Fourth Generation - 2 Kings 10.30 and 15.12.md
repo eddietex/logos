@@ -63,3 +63,12 @@ against 10:30's *your descendants shall sit on the throne of Israel* (*yēšə�
 formula in the WLC that joins *slept with his fathers* to *sat on his throne*; the second closing of the same reign uses
 the usual *reigned in his place* (14:16). Whether the narrator chose the verb for the promise is not said. Source:
 stored WEB 2 Kings 10:30; 13:1–13; 14:16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 14:23–29 — the third generation, and the fourth named
+
+[[Jeroboam the Son of Joash]] gives the third generation's reign: forty-one years, the longest of the dynasty and of any
+king of Israel, evil by the northern measure (14:24), yet the reign in which Israel is *saved* (14:27). Its last words
+name the fourth, *Zechariah his son reigned in his place* (14:29); see [[Zechariah (son of Jeroboam)]]. Amos's word
+*against the house of Jeroboam with the sword* (Amos 7:9, WEB checked) falls in this reign and will be borne out in the
+fourth generation (15:10). Source: stored WEB 2 Kings 10:30; 14:23–29; 15:8–12. WEB Amos 7:9 checked at bible-api.com
+(`translation=web`), 2026-12-13.

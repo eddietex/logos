@@ -86,6 +86,8 @@ Source: stored WEB 2 Kings 10:30; 13:1–25; 14:8–16. Hebrew WLC (OpenScriptur
 - [[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]]
 - [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]
 - [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]] — 14:14
+- [[Jeroboam the Son of Joash]] — 2 Kings 14:23, 27; *Jeroboam the son of Joash*, his son's name in the frame and in
+  the saving.
 
 ## Related people
 - [[Jehoahaz (son of Jehu)]] — his father (13:9–10)
