@@ -955,6 +955,18 @@ incense there (26:16). See [[The Upper Gate]] and [[Jotham King of Judah]]. Sour
 Chronicles 23:20; 26:16; 27:2–3; Jeremiah 20:2; Ezekiel 9:2 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Because of the king of Assyria* — 2 Kings 16:8, 10–18
+
+Yahweh's house is emptied and rearranged. Its silver and gold go to Assyria (16:8). An altar copied from Damascus is set
+where *the bronze altar, which was before Yahweh* stood, and the bronze altar is moved *from between his altar and
+Yahweh's house* to the north side (16:10–14). Hiram's bases lose their panels and basins, and Solomon's sea is set down
+from its bronze oxen onto a pavement of stone (16:17; 1 Kings 7:23–39). *The covered way for the Sabbath* and *the
+king's entry outside* are changed *because of the king of Assyria* (16:18). The pattern for the new altar comes from
+Damascus, where the tabernacle's had come from the mountain (Exodus 25:9, 40). See [[Ahaz King of Judah]],
+[[After Their Pattern - Exodus 25.9, 40, 2 Kings 16.10, and 1 Chronicles 28.11-19]], and
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB Exodus
+25:9, 40; 1 Kings 7:23–39; 2 Kings 16:8–18.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1139,6 +1151,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The End of Joash's Reign]] — 2 Kings 12:18; the dedicated things and the gold of Yahweh's house sent to Hazael.
 - [[Amaziah King of Judah]] — 2 Kings 14:14; the vessels of Yahweh's house taken to Samaria.
 - [[Jotham King of Judah]] — 2 Kings 15:35; *He built the upper gate of Yahweh's house*.
+- [[Ahaz King of Judah]] — 2 Kings 16:8, 10–18; the treasuries; the altar from Damascus; the bronze altar moved; the bases and the sea.
 
 ## Related themes
 

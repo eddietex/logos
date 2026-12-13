@@ -215,6 +215,7 @@ here.
 - [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24)
 
 ## Cross-references
+- [[Ahaz King of Judah]] (16:1–3) — the other king of Judah with no mother named, who *walked in the way of the kings of Israel*
 - [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]
 - [[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]
 - [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]

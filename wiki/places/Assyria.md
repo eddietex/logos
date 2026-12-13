@@ -61,6 +61,17 @@ captive to Assyria* (15:29) — *ʾaššûrâ*, *to Assyria*, the first deportat
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], [[Pul (king of Assyria)]], and [[Tiglath Pileser]].
 Source: stored WEB 2 Kings 15:19–29. WEB Hosea 5:13; 7:11 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *I am your servant and your son* — 2 Kings 16:7–18
+
+Ahaz becomes Assyria's vassal by his own message: *I am your servant and your son. Come up and save me*, with the
+treasuries of Yahweh's house and the king's house *for a present* (16:7–8). *The king of Assyria listened*, took
+Damascus, carried its people to Kir, and killed Rezin (16:9); Ahaz went to Damascus *to meet* him (16:10), and the
+changes to the temple's Sabbath way and the king's entry were made *because of the king of Assyria* (16:18). Isaiah had
+said *Yahweh will bring on you … the king of Assyria* (Isaiah 7:17). Chronicles: *gave him trouble, but didn't
+strengthen him* (2 Chronicles 28:20), **flagged as a tension** on [[Ahaz King of Judah]]. See
+[[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]. Source: stored WEB 2 Kings 16:7–18. WEB 2 Chronicles
+28:16–21; Isaiah 7:17 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -71,6 +82,7 @@ Source: stored WEB 2 Kings 15:19–29. WEB Hosea 5:13; 7:11 checked at bible-api
   Ishmaelite territory runs from Havilah to Shur *"as you go toward Assyria"*
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north
 - [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]
+- [[Ahaz King of Judah]] — 2 Kings 16:7–10, 18; *your servant and your son*; *because of the king of Assyria*.
 
 ## Related places
 
@@ -81,9 +93,11 @@ Source: stored WEB 2 Kings 15:19–29. WEB Hosea 5:13; 7:11 checked at bible-api
   bearing for
 - [[Egypt]] — the power at the other end of the Fertile Crescent, between which Israel spends its
   political life
+- [[Kir]] — where its king carried the people of Damascus (2 Kings 16:9)
 
 ## Events here
 
 - Nineveh, Rehoboth Ir, Calah, and Resen are built — Genesis 10:11–12, [[The Table of Nations]]
 - Pul paid by Menahem — 2 Kings 15:19–20
 - The north of Israel deported to Assyria — 2 Kings 15:29
+- Ahaz hires its king; Damascus taken; changes to Yahweh's house *because of the king of Assyria* — 2 Kings 16:7–18, [[Ahaz King of Judah]]

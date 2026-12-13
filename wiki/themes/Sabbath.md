@@ -307,6 +307,16 @@ the temple (11:5–9). The day of rest supplies the hour when both companies are
 named in Kings only at 4:23 and 16:18. See [[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB 2 Kings 4:23; 11:5–9; 16:18. WEB 2 Chronicles
 23:4, 8 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The covered way for the Sabbath* — 2 Kings 16:18
+
+*He removed the covered way for the Sabbath that they had built in the house, and the king's entry outside to Yahweh's
+house, because of the king of Assyria* (16:18). *Mêsaḵ haššabbāṯ* (written *mysk*, read *mûsaḵ*) is in the WLC only
+here; *covered way*, *covered place*, or *canopy* are proposed, and what it was for — a royal stand for the Sabbath
+assembly, or a covered passage for the guard that changed on the Sabbath (11:5–9) — is not said. *Hēsēḇ*, *turned* or
+*changed*, may not mean *removed*. All reported, not adopted. It is the fourth verse of Kings to name the Sabbath (4:23;
+11:5–9; 16:18). See [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 4:23; 11:5–9; 16:18. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13: lemma 4329 only 2 Kings 16:18; lemma 7676 in 2 Kings at 4:23; 11:5, 7, 9; 16:18.
+
 ## Key passages
 
 - [[Ziba and Shimei]] — 2 Samuel 16:14; *he refreshed himself there*, the Sabbath's verb.
@@ -392,6 +402,7 @@ named in Kings only at 4:23 and 16:18. See [[Athaliah Overthrown and Joash Crown
 - [[The Year of Release and the Open Hand]] — Deuteronomy 15:1–11; the seventh-year *šəmiṭṭâ* applied to debts.
 - [[Plucking a Neighbor's Grain - Deuteronomy 23.24-25 and the Sabbath Grain Fields]] — Deuteronomy 23:25 as the permission behind the disciples' plucking; the objection recorded is the Sabbath alone (Matthew 12:1–2; Mark 2:23–24).
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:5–9; *a third of you, who come in on the Sabbath*; *all who go out on the Sabbath*.
+- [[Ahaz King of Judah]] — 2 Kings 16:18; *the covered way for the Sabbath*, changed *because of the king of Assyria*.
 
 ## Related themes
 

@@ -224,3 +224,16 @@ whose; the three readings are set out on
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. The son has a page,
 [[Mesha's Son]], and his father, [[Mesha (king of Moab)]]. Source: stored WEB Genesis 22:2; Judges 11:31; 2 Kings
 3:26–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 1060 with 5930 only 2 Kings 3:27.
+
+### 2 Kings 16:3 now ingested — Ahaz
+
+*He walked in the way of the kings of Israel, yes, and made his son to pass through the fire, according to the
+abominations of the nations whom Yahweh cast out from before the children of Israel* (16:3). The first king of Judah or
+Israel Kings charges with it; the only king it showed doing it before is Mesha of Moab (3:27). Kings names no god, no
+place, and no son. *Heʿĕḇîr bāʾēš* of a child is in the WLC at Deuteronomy 18:10; 2 Kings 16:3; 17:17; 21:6; 23:10; 2
+Chronicles 33:6; Ezekiel 20:31. Chronicles' copy has *burned his children in the fire* (*wayyaḇʿēr*, plural) *in the
+valley of the son of Hinnom* (2 Chronicles 28:3), which reads the phrase as burning; whether Kings' *pass through* means
+the same or a rite short of death is not settled here, as above. The table row for 2 Kings 16:3 stands. See
+[[Ahaz King of Judah]]. Source: stored WEB Deuteronomy 18:10; 2 Kings 3:27; 16:3; 17:17; 21:6; 23:10. WEB 2 Chronicles
+28:3; 33:6; Ezekiel 20:31 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-13.

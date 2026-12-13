@@ -432,6 +432,17 @@ they *came up to Jerusalem to wage war* and besieged it, *but could not overcome
 [[Jotham King of Judah]] and [[The Upper Gate]]. Source: stored WEB 2 Kings 15:33–37; 16:5. WEB 2 Chronicles 27:3;
 Isaiah 7:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Came up to Jerusalem to wage war* — 2 Kings 16:2, 5
+
+Ahaz *reigned sixteen years in Jerusalem* (16:2), and in his reign Rezin and Pekah *came up to Jerusalem to wage war.
+They besieged Ahaz, but could not overcome him* (16:5) — in Isaiah's words, *could not prevail against it* (Isaiah 7:1),
+the city. The siege that Yahweh *began* in Jotham's days (15:37) does not take the city; Ahaz's payment to Assyria takes
+Damascus instead (16:7–9). Within the city, the court of Yahweh's house is rearranged: an altar from Damascus, the
+bronze altar moved aside, the bases and the sea set down (16:10–18). Chronicles has Ahaz make *altars in every corner of
+Jerusalem* and bury him *in the city, even in Jerusalem*, outside the royal tombs (2 Chronicles 28:24, 27). See
+[[Ahaz King of Judah]] and [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]. Source: stored WEB 2 Kings 15:37;
+16:2–18. WEB 2 Chronicles 28:24, 27; Isaiah 7:1 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -522,6 +533,7 @@ Isaiah 7:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]
 - [[Azariah King of Judah]] — 2 Kings 15:2; *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem*.
 - [[Jotham King of Judah]] — 2 Kings 15:33, 35; *he reigned sixteen years in Jerusalem*; *the upper gate of Yahweh's house*.
+- [[Ahaz King of Judah]] — 2 Kings 16:2, 5; sixteen years; besieged and not overcome.
 
 ## Related places
 
@@ -601,3 +613,4 @@ Isaiah 7:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 - Azariah reigns fifty-two years; struck with leprosy, he lives in a separate house while Jotham judges the people —
   2 Kings 15:1–7, [[Azariah King of Judah]]
 - Jotham reigns sixteen years and builds the upper gate of Yahweh's house — 2 Kings 15:32–38, [[Jotham King of Judah]]
+- Besieged by Rezin and Pekah, who *could not overcome* Ahaz — 2 Kings 16:5, [[Ahaz King of Judah]]

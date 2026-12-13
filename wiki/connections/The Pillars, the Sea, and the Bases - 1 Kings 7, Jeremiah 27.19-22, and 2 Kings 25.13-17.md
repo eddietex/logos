@@ -10,7 +10,7 @@ tags: [connection]
 - [[Hiram's Bronze Work]] — **1 Kings 7:15–47** — the two pillars, *the molten sea*, and the ten bases cast; *Solomon
   left all the vessels unweighed, because there were so many of them* (7:47)
 - **1 Chronicles 22:3, 14** *(not yet ingested; WEB checked)* — David's *brass in abundance without weight*
-- **2 Kings 16:17** *(not yet ingested; WEB checked)* — *King Ahaz cut off the panels of the bases, and removed the
+- [[Ahaz King of Judah]] — **2 Kings 16:17** — *King Ahaz cut off the panels of the bases, and removed the
   basin from off them, and took down the sea from off the bronze oxen that were under it, and put it on a pavement of
   stone*
 - **Jeremiah 27:19–22** *(not yet ingested; WEB checked)* — *concerning the pillars, concerning the sea, concerning
@@ -74,3 +74,17 @@ See [[The Dwelling of God]], [[Judgment]], and [[Prophecy and Vision]].
 Source: stored WEB 1 Kings 7:15–47. Checked at bible-api.com (`translation=web`), 2026-12-10: 1 Chronicles 22:3, 14; 2
 Kings 16:17; 25:13–17; Jeremiah 27:19–22; 52:17–23. Also checked: 2 Kings 16:10, 18; Jeremiah 27:16; Ezra 1:7.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 2 Kings 16:17 now ingested
+
+*King Ahaz cut off the panels of the bases, and removed the basin from off them, and took down the sea from off the
+bronze oxen that were under it, and put it on a pavement of stone* (16:17). *Misgərôṯ*, *panels*, is Hiram's word for
+them (1 Kings 7:28–29); *wayqaṣṣēṣ*, *cut off*, returns when Nebuchadnezzar *cut in pieces all the vessels of gold*
+(24:13), and in Chronicles' account of Ahaz cutting up the vessels of God's house (2 Chronicles 28:24). *Marṣep̄eṯ
+ʾăḇānîm*, *a pavement of stone*, is in the WLC only here. The Hebrew has *the basin* in the singular, with a
+written/read difference in the conjunction before it. The verse gives no reason; the next ends *because of the king of
+Assyria* (16:18), and whether that reason reaches back to the bronze, as tribute or for its metal, is not said —
+reported, not adopted. The bases and the sea survive to be broken by the Chaldeans (25:13, 16). See
+[[Ahaz King of Judah]]. Source: stored WEB 1 Kings 7:23–39; 2 Kings 16:17–18; 24:13; 25:13, 16. WEB 2 Chronicles 28:24
+checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13:
+*marṣep̄eṯ* only 2 Kings 16:17; *wayqaṣṣēṣ* only 2 Kings 16:17; 24:13; 2 Chronicles 28:24.

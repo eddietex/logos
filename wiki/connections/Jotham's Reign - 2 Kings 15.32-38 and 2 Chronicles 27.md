@@ -58,3 +58,9 @@ Micah's begins with it (Micah 1:1).
 Sources: stored WEB 2 Kings 15:5, 27–38; 16:1–9. WEB 2 Chronicles 26:9–10, 16–23; 27:1–9; 28:1–8; Isaiah 1:1; 7:1; Micah
 1:1 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
+
+### The next reign
+
+Ahaz's reign, where both books tell the war with Rezin and Pekah, is set side by side on
+[[Ahaz's Reign - 2 Kings 16.1-20 and 2 Chronicles 28]]. Kings has the allies fail before Jerusalem (16:5); Chronicles
+has Judah defeated in the field (28:5–8). See [[Ahaz King of Judah]].

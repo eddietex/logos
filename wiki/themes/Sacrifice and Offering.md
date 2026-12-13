@@ -1180,6 +1180,18 @@ himself *sacrificed and burned incense in the high places, on the hills, and und
 people's sacrifices Kings sets the king's building at Yahweh's house, *He built the upper gate* (15:35), with no word
 between them. See [[Jotham King of Judah]]. Source: stored WEB 2 Kings 15:4, 35; 16:4.
 
+### *Made his son to pass through the fire*; *on the great altar* — 2 Kings 16:3, 12–15
+
+Two kinds of offering in one reign. *He made his son to pass through the fire, according to the abominations of the
+nations* (16:3) — Chronicles, *burned his children in the fire* (2 Chronicles 28:3); whether the phrase means death or a
+rite of dedication is argued, reported, not decided. Then the altar from Damascus: *the king came near to the altar, and
+offered on it*, his burnt offering, meal offering, drink offering, and the blood of his peace offerings (16:12–13), and
+he orders the whole daily service moved to it: *the morning burnt offering, the evening meal offering, the king's burnt
+offering … with the burnt offering of all the people of the land* (16:15). The bronze altar is kept *for me to inquire
+by*. The service itself is Israel's; the altar is copied from Damascus. See [[Ahaz King of Judah]],
+[[Child Sacrifice and the Redemption of the Firstborn]], and [[The Bronze Altar]]. Source: stored WEB 2 Kings 16:3,
+12–15. WEB 2 Chronicles 28:3 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1490,6 +1502,7 @@ between them. See [[Jotham King of Judah]]. Source: stored WEB 2 Kings 15:4, 35;
 - [[Joash Repairs the Temple]] — 2 Kings 12:4, 16; the valuation money; the freewill gift; *the money for the trespass offerings, and the money for the sin offerings … was the priests'*.
 - [[Azariah King of Judah]] — 2 Kings 15:4; *the people still sacrificed and burned incense in the high places*.
 - [[Jotham King of Judah]] — 2 Kings 15:35; *the people still sacrificed and burned incense in the high places*.
+- [[Ahaz King of Judah]] — 2 Kings 16:3, 12–15; a son through the fire; the king's offerings; the daily service moved to *the great altar*.
 
 ## Related themes
 

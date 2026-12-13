@@ -302,6 +302,7 @@ the usual proposal, reported, not adopted.
 - [[Burial and the Grave]] — brought back on horses; buried with his fathers, with no *slept* (14:20)
 
 ## Cross-references
+- [[Ahaz King of Judah]] (16:2, 6) — *like David his father*, negated; Elath lost to Rezin
 - [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
 - [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]]
 - [[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]]

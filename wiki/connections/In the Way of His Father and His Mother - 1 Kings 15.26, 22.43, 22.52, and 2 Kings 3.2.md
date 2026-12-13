@@ -134,3 +134,14 @@ Between them Ahaz breaks the chain: *He didn't do that which was right in Yahweh
 son follows the father except where the father fell (26:16). Source: stored WEB 2 Kings 14:3; 15:3, 34; 16:2; 18:3. WEB
 2 Chronicles 26:16; 27:2 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-13.
+
+### 2 Kings 16:2–3 — Ahaz, measured by David and by the kings of Israel
+
+*He didn't do that which was right in Yahweh his God's eyes, like David his father. But he walked in the way of the
+kings of Israel* (16:2–3). After three kings measured by their fathers (14:3; 15:3, 34), the measure returns to David,
+and the good verdict is given in the negative — *wəlōʾ-ʿāśâ hayyāšār*, in the WLC only here and in Chronicles' copy (2
+Chronicles 28:1). The second measure is *the way of the kings of Israel*, said in Kings only of Ahaz and of Jehoram,
+whose marriage to Ahab's daughter Kings gives as the reason (8:18); for Ahaz it gives none. Both are the kings of Judah
+whose mothers Kings does not name (8:16–17; 16:1–2). See [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 8:16–18;
+14:3; 15:3, 34; 16:1–3. WEB 2 Chronicles 28:1 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

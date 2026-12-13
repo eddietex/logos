@@ -290,6 +290,7 @@ word. Chronicles, telling the same reign, sends a seer to say the word, and the 
 
 ## Cross-references
 
+- [[Ahaz King of Judah]] (2 Kings 16:8) — the other *šōḥaḏ* from the two treasuries; see [[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]
 - [[Circumcision, the Sign of the Covenant]] (Genesis 17:14) — *he has broken my covenant*
 - [[Justice, Sabbaths, and Feasts]] (Exodus 23:8) — *You shall take no bribe*
 - [[The Covenant Renewed]] (Exodus 34:13) — *cut down their Asherah poles*

@@ -1082,6 +1082,16 @@ kept: *The money for the trespass offerings, and the money for the sin offerings
 [[Restitution to the Neighbor and for Holy Things]]. Source: stored WEB Leviticus 7:7; 10:11; Numbers 18:9; Deuteronomy
 33:10; 2 Kings 12:2–16.
 
+### *Urijah the priest did so* — 2 Kings 16:10–16
+
+The first priest Kings names since Jehoiada (12:2–16) builds an altar to the king's drawing before the king is home, and
+serves at it as the king commands: *According to all that king Ahaz had sent from Damascus, so Urijah the priest made
+it*; *Urijah the priest did so, according to all that king Ahaz commanded* (16:11, 16). The first sentence has the shape
+of Noah's and Moses' obedience to God (Genesis 6:22; Exodus 40:16). The king offers on the altar himself (16:12–13), and
+no priest objects; Chronicles' Azariah and eighty priests *resisted* Uzziah at the incense altar (2 Chronicles 26:17–18). Kings passes no
+judgment on Urijah. See [[Urijah the priest]] and [[Ahaz King of Judah]]. Source: stored WEB Genesis 6:22; Exodus 40:16;
+2 Kings 12:2–16; 16:10–16. WEB 2 Chronicles 26:17–18 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1342,6 +1352,7 @@ kept: *The money for the trespass offerings, and the money for the sin offerings
   consecrated him*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:9–18; *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; *The priest appointed officers over Yahweh's house*.
 - [[Joash Repairs the Temple]] — 2 Kings 12:2–16; *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'*.
+- [[Ahaz King of Judah]] — 2 Kings 16:10–16; Urijah builds the altar from Damascus and does *according to all that king Ahaz commanded*.
 
 ## Related themes
 

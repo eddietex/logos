@@ -12,7 +12,7 @@ tags: [connection]
   tree.* Stored WEB.
 - [[Rehoboam's Reign in Judah]] — **1 Kings 14:23** — *For they also built for themselves high places, sacred pillars,
   and Asherah poles on every high hill and under every green tree.* Stored WEB.
-- **2 Kings 16:4; 2 Chronicles 28:4** *(not yet ingested; WEB checked)* — Ahaz *sacrificed and burned incense in the
+- [[Ahaz King of Judah]] — **2 Kings 16:4**; 2 Chronicles 28:4 *(not yet ingested; WEB checked)* — Ahaz *sacrificed and burned incense in the
   high places, on the hills, and under every green tree.*
 - **2 Kings 17:10** *(not yet ingested; WEB checked)* — the indictment of the northern kingdom: *they set up for
   themselves pillars and Asherah poles on every high hill, and under every green tree.*
@@ -59,3 +59,14 @@ of Israel's. The thread runs through the two kingdoms equally: Judah first (1 Ki
 Sources: stored WEB Deuteronomy 12:2–5; 1 Kings 14:21–24. WEB 2 Kings 16:4; 17:10; 18:4; 2 Chronicles 28:4; Isaiah
 57:5; Jeremiah 2:20; 3:6, 13; 17:2; Ezekiel 6:13 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11; occurrence claims cover all 39 files.
+
+### 2 Kings 16:4 now ingested — the king himself
+
+*He sacrificed and burned incense in the high places, on the hills, and under every green tree* (16:4). The shorter
+form, *under every green tree* without *on every high hill*, and *on the hills* (*wəʿal-haggəḇāʿôṯ*) in its place. For
+four reigns Kings had *the people* sacrificing at the high places while the king was judged right (12:3; 14:4; 15:4,
+35); here the verbs have the king for their subject, and the phrase that Deuteronomy used of the places to be destroyed
+(12:2) and Kings of Rehoboam's Judah (1 Kings 14:23) is used for the first time of a king. Chronicles copies it word for
+word (2 Chronicles 28:4) and adds high places *in every city of Judah* (28:25). See [[Ahaz King of Judah]]. Source:
+stored WEB Deuteronomy 12:2; 1 Kings 14:23; 2 Kings 12:3; 14:4; 15:4, 35; 16:4. WEB 2 Chronicles 28:4, 25 checked at
+bible-api.com (`translation=web`), 2026-12-13.

@@ -169,3 +169,11 @@ more sentence of the reign, *In those days, Yahweh began to send Rezin … and P
 feet after his (1 Kings 15:23). See [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB 1
 Kings 15:23; 2 Kings 15:36–37; 16:19. WEB 2 Chronicles 27:7 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 16:19 — Ahaz, *which he did*
+
+*Now the rest of the acts of Ahaz which he did, aren't they written in the book of the chronicles of the kings of
+Judah?* (16:19). The short form again, without *wəḵol*, and here the WEB prints it so. Chronicles: *the rest of his
+acts, and all his ways, first and last* in *the book of the kings of Judah and Israel* (2 Chronicles 28:26). See
+[[Ahaz King of Judah]]. Source: stored WEB 2 Kings 15:36; 16:19. WEB 2 Chronicles 28:26 checked at bible-api.com
+(`translation=web`), 2026-12-13.

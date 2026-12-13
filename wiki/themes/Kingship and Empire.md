@@ -1847,6 +1847,17 @@ deed, a gate of Yahweh's house, and one omen, *Yahweh began to send* two kings a
 [[Jotham King of Judah]] and [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB 2 Kings 14:3;
 15:3, 5, 32–38; 18:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I am your servant and your son* — 2 Kings 16:1–20
+
+The frame without a mother, and a verdict that is the good king's formula negated: *He didn't do that which was right in
+Yahweh his God's eyes, like David his father* (16:2). After three kings measured by their fathers, David returns as the
+measure and is failed. Then a king of Judah names himself another king's vassal: *I am your servant and your son. Come
+up and save me* (16:7) — *ʿaḇdəḵā ûḇinḵā*, in the WLC only here — and pays for it from both treasuries; he goes *to
+meet* his overlord at Damascus, and changes the entrances of Yahweh's house *because of the king of Assyria* (16:10,
+18). In 16:10–17 the narrator writes *king Ahaz*, title first, seven times, and the king commands the priest, the altar,
+and the daily offerings. See [[Ahaz King of Judah]] and [[Ahaz's Reign - 2 Kings 16.1-20 and 2 Chronicles 28]]. Source:
+stored WEB 2 Kings 16:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2236,6 +2247,7 @@ deed, a gate of Yahweh's house, and one omen, *Yahweh began to send* two kings a
 - [[Zechariah and Shallum]] — 2 Kings 15:8–15; six months and a month; two kings killed in Samaria; the end of Jehu's house.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–31; Menahem's kingdom confirmed by Pul's hand; Pekahiah killed by his captain; Pekah by Hoshea.
 - [[Jotham King of Judah]] — 2 Kings 15:32–38; the regent reigns sixteen years; measured by his father; the upper gate; Rezin and Pekah sent.
+- [[Ahaz King of Judah]] — 2 Kings 16:1–20; not right like David; *I am your servant and your son*; *king Ahaz* commands the altar.
 
 ## Related themes
 

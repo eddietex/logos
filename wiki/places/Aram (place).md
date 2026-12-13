@@ -200,6 +200,18 @@ sent against Judah, in the same words. See [[Rezin (king of Syria)]], [[Jotham K
 [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB 2 Kings 10:32; 13:24–25; 15:37. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Rezin king of Syria … recovered Elath to Syria* — 2 Kings 16:5–9
+
+Syria's last war in Kings. Rezin and Pekah besiege Jerusalem and cannot overcome Ahaz; Rezin *recovered Elath to Syria*
+— or, as is widely proposed, *to Edom*, the two names differing by one letter in Hebrew; the written text has *the
+Syrians* settling there, the margin *the Edomites* (16:5–6). Ahaz pays the king of Assyria *to save me out of the hand
+of the king of Syria*, and Damascus is taken, its people carried *to Kir*, and Rezin killed (16:7–9) — the people of
+Aram sent, by Amos's account, back to where Yahweh had brought them from (Amos 1:5; 9:7). Chronicles has Ahaz sacrifice
+*to the gods of Damascus … Because the gods of the kings of Syria helped them* (2 Chronicles 28:23). See
+[[Ahaz King of Judah]] and [[Captive to Kir - Amos 1.5, 9.7, and 2 Kings 16.9]]. Source: stored WEB 2 Kings 16:5–9. WEB
+2 Chronicles 28:23; Amos 1:5; 9:7 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -229,11 +241,13 @@ sent against Judah, in the same words. See [[Rezin (king of Syria)]], [[Jotham K
 - [[The Death of Elisha]] — 2 Kings 13:17–25; *the arrow of victory over Syria*; *Hazael king of Syria died*; *recovered
   the cities of Israel*.
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Rezin the king of Syria*.
+- [[Ahaz King of Judah]] — 2 Kings 16:5–9; Rezin's siege; Elath; Damascus taken.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
   [[Helam]]
 - [[House of Rimmon]] — where its king worships (2 Kings 5:18)
+- [[Kir]] — where its people were carried, and where Amos says they came from (16:9; Amos 9:7)
 
 ## Events here
 - Recalled origin of Balaam — [[Balaam's First Two Oracles]].
@@ -268,3 +282,4 @@ sent against Judah, in the same words. See [[Rezin (king of Syria)]], [[Jotham K
 - The arrow of victory over it shot from Elisha's window; Hazael dies; its king Ben Hadad beaten three times and the
   cities of Israel recovered — 2 Kings 13:17–25, [[The Death of Elisha]]
 - Its king Rezin sent by Yahweh, with Pekah, against Judah — 2 Kings 15:37, [[Jotham King of Judah]]
+- Rezin besieges Jerusalem and takes Elath; Damascus falls to Assyria and its people go to Kir — 2 Kings 16:5–9, [[Ahaz King of Judah]]

@@ -1033,6 +1033,16 @@ as Hazael was against Israel (10:32; 13:3). Isaiah names the alliance *Syria, Ep
 7:5). See [[Rezin (king of Syria)]] and [[Jotham King of Judah]]. Source: stored WEB 2 Kings 10:32; 13:3; 15:19–29, 37.
 WEB Isaiah 7:5 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *According to the abominations of the nations*; *the king of Assyria* — 2 Kings 16:3, 7–10
+
+The nations enter Ahaz's reign in three ways. As a standard: *according to the abominations of the nations whom Yahweh
+cast out from before the children of Israel* (16:3), Deuteronomy's list made a verdict (Deuteronomy 18:9–10). As a
+patron: *I am your servant and your son* to the king of Assyria (16:7). And as a model: an altar copied from Damascus
+for Yahweh's house (16:10). Amos had made Damascus the first nation of his oracles and sent its people to Kir (Amos
+1:5); Kings has the king of Assyria carry them there at Ahaz's request (16:9). See [[Ahaz King of Judah]] and
+[[Captive to Kir - Amos 1.5, 9.7, and 2 Kings 16.9]]. Source: stored WEB Deuteronomy 18:9–10; 2 Kings 16:3–10. WEB Amos
+1:5 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1429,6 +1439,7 @@ WEB Isaiah 7:5 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[The End of Joash's Reign]] — 2 Kings 12:17–18; the king of Syria at Gath and at Jerusalem.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north and deports its people.
 - [[Jotham King of Judah]] — 2 Kings 15:37; Rezin the king of Syria, sent by Yahweh against Judah.
+- [[Ahaz King of Judah]] — 2 Kings 16:3, 7–10; *the abominations of the nations*; Assyria hired; an altar from Damascus.
 
 ## Related themes
 

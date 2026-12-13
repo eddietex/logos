@@ -551,6 +551,17 @@ after Jotham no king is buried *in the city of David his father*. Chronicles dro
 Source: stored WEB 1 Kings 11:43; 15:24; 22:50; 2 Kings 15:38; 16:20. WEB 2 Chronicles 27:9 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Buried with his fathers in David's city* — 2 Kings 16:20
+
+*Ahaz slept with his fathers, and was buried with his fathers in David's city* (16:20): the last of thirteen burials in
+Kings *in David's city*, from David's own (1 Kings 2:10). After him the formula changes — Hezekiah's burial is not told
+(20:21), Manasseh and Amon lie *in the garden of Uzza* (21:18, 26), Josiah *in his own tomb* (23:30). Chronicles: *they
+buried him in the city, even in Jerusalem, because they didn't bring him into the tombs of the kings of Israel* (2
+Chronicles 28:27). **Flagged** on [[Ahaz King of Judah]]: Kings' *with his fathers* against Chronicles' exclusion from
+the royal tombs; both recorded. See [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source:
+stored WEB 1 Kings 2:10; 2 Kings 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicles 28:27 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -715,6 +726,7 @@ Source: stored WEB 1 Kings 11:43; 15:24; 22:50; 2 Kings 15:38; 16:20. WEB 2 Chro
 - [[Amaziah King of Judah]] — 2 Kings 14:16, 20, 22; brought back on horses; buried with his fathers, with no *slept*.
 - [[Azariah King of Judah]] — 2 Kings 15:7; *slept with his fathers; and they buried him with his fathers in David's city*.
 - [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
+- [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last; Chronicles' *not into the tombs of the kings*, flagged.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

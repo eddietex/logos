@@ -1282,6 +1282,17 @@ talents of silver* is the sum Hanun of Ammon paid to hire Aramean chariots again
 does not judge the tax. See [[Menahem, Pekahiah, and Pekah]]. Source: stored WEB Leviticus 27:3; 1 Kings 15:18; 2 Kings 12:18; 15:19–20. WEB 1
 Chronicles 19:6 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Sent it for a present to the king of Assyria* — 2 Kings 16:8
+
+*Ahaz took the silver and gold that was found in Yahweh's house, and in the treasures of the king's house, and sent it
+for a present to the king of Assyria* (16:8). The word is *šōḥaḏ*, the law's word for a bribe (Exodus 23:8; Deuteronomy
+16:19), used in Kings only here and of Asa's payment from the same two treasuries (1 Kings 15:19). It works: *The king
+of Assyria listened to him* (16:9). Chronicles: *it didn't help him* (2 Chronicles 28:21). See
+[[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB Exodus 23:8; Deuteronomy 16:19;
+1 Kings 15:18–19; 2 Kings 16:8–9. WEB 2 Chronicles 28:21 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1661,6 +1672,7 @@ Chronicles 19:6 checked at bible-api.com (`translation=web`), 2026-12-13.
   Hazael.
 - [[Amaziah King of Judah]] — 2 Kings 14:14; *all the gold and silver, and all the vessels*; the hostages.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20; a thousand talents to Pul; fifty shekels a man.
+- [[Ahaz King of Judah]] — 2 Kings 16:8; the treasuries sent *for a present*, *šōḥaḏ*.
 
 ## Related themes
 

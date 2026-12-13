@@ -40050,3 +40050,87 @@ above. WEB from the stored books; 1 Chronicles 3:12–13; 5:17; 6:12; 8:35–36;
 21–23; 27:1–9; 28:1–27; Ezra 2:48; Nehemiah 3:4, 26–29; 7:50; Isaiah 1:1; 7:1–9; 8:6; 9:11–12; 14:28; Jeremiah 20:2;
 36:10; Ezekiel 9:2; 14:13; Hosea 1:1; 5:8–10; Amos 8:11; Micah 1:1 checked at bible-api.com; nothing fetched into `raw/`
 this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 16.1-20 — Ahaz King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 16:1–20.
+Created [[Ahaz King of Judah]]. WLC checks: *wəlōʾ ʿāśâ hayyāšār* only 2 Kings 16:2 and 2 Chronicles 28:1; *kəḏāwiḏ
+ʾāḇîw* in five verses (1 Kings 11:6, 33; 15:11; 2 Kings 14:3; 16:2); *derek malḵê Yiśrāʾēl* in five (2 Kings 8:18; 16:3;
+2 Chronicles 21:6, 13; 28:2); the hiphil of lemma 5674 with *bāʾēš* of a child at Deuteronomy 18:10; 2 Kings 16:3;
+17:17; 21:6; 23:10; 2 Chronicles 33:6; Ezekiel 20:31; *kəṯōʿăḇôṯ haggôyim* only 2 Kings 16:3 and 2 Chronicles 28:3;
+33:2; *wəlōʾ yāḵōl/yāḵəlû ləhillāḥēm* only 2 Kings 16:5 and Isaiah 7:1; lemma 359 (*Elath*) in six verses; *ʿaḇdəḵā
+ûḇinḵā* only 16:7; lemma 7810 (*šōḥaḏ*) in twenty-one verses, in Kings only 1 Kings 15:19 and 2 Kings 16:8; lemma 7024
+(*Kir*) in five verses, *qîrâ* only 2 Kings 16:9 and Amos 1:5; *Dûmeśeq* only 16:10; lemma 8403 (*taḇnîṯ*) in seventeen
+verses, with lemma 1823 (*dəmûṯ*) only 16:10; lemma 223 (*Uriah/Urijah*) in thirty-three verses, at least four men;
+*kəḵōl ʾăšer* … *kēn ʿāśâ* only Genesis 6:22; Exodus 40:16; 2 Kings 16:11; *wayyaʿal ʿālāyw* (hiphil) only Exodus 40:29;
+2 Kings 16:12; 2 Chronicles 1:6; 3:5, 14; Ezra 3:3, in Kings only 16:12; *mizbaḥ hannəḥōšeṯ* in nine verses; *yereḵ
+hammizbēaḥ ṣāpônâ* only Leviticus 1:11 and 16:14; *hammizbēaḥ haggāḏôl* only Joshua 22:10 and 16:15; *ʿōlaṯ habbōqer*
+only Leviticus 9:17; Numbers 28:23; 16:15; *minḥaṯ hāʿereḇ* only 16:15 and Ezra 9:4–5; lemma 1239 (*bāqar*) in seven
+verses; *marṣep̄eṯ*, lemma 4329 (*mêsaḵ*), and *məḇôʾ hammeleḵ* only in this pericope; *wayqaṣṣēṣ* only 16:17; 24:13; 2
+Chronicles 28:24; *bəʿîr Dāwiḏ* at thirteen royal burials in Kings, the last 16:20; lemma 7676 in 2 Kings at 4:23; 11:5,
+7, 9; 16:18. Written/read differences at 16:6 (*Syrians*/*Edomites*), 16:15, 16:17, and 16:18.
+
+New: passage [[Ahaz King of Judah]]; person [[Urijah the priest]]; places [[Kir]] and [[The Bronze Altar]]; connections
+[[Ahaz's Reign - 2 Kings 16.1-20 and 2 Chronicles 28]] (`parallel`),
+[[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]] (`parallel`),
+[[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]] (`verbal-parallel`),
+[[Captive to Kir - Amos 1.5, 9.7, and 2 Kings 16.9]] (`prophecy-fulfillment`), and
+[[After Their Pattern - Exodus 25.9, 40, 2 Kings 16.10, and 1 Chronicles 28.11-19]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, War,
+Sacrifice and Offering, Wealth and Possessions, The Nations, Burial and the Grave, Priesthood, Sabbath, and The Dwelling
+of God extended; key people Pekah, Tiglath Pileser, Rezin, Ahaz, and David extended, Urijah and Hezekiah added; key
+places Jerusalem, Elath, Damascus, Assyria, Aram, and Zion extended, Kir and The Bronze Altar added); people
+[[Ahaz (son of Jotham)]] (the "ahead" note replaced by a section; timeline, appears-in, related people, themes),
+[[Rezin (king of Syria)]], [[Pekah]], and [[Tiglath Pileser]] (the "ahead" notes trimmed; a section each; timelines),
+[[Hezekiah]] (a section; timeline), and [[Jotham (son of Azariah)]] (appears-in); places [[Jerusalem]], [[Zion]],
+[[Aram (place)]], [[Assyria]], [[Damascus]], and [[Elath]] (a section each); themes [[Kingship and Empire]],
+[[Idolatry]], [[Sacrifice and Offering]], [[The Dwelling of God]], [[Priesthood]], [[War]], [[The Nations]],
+[[Wealth and Possessions]], [[Sabbath]], and [[Burial and the Grave]] (a section and key passage each); connections
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]],
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]], and
+[[Went Up to the Altar to Burn Incense - 1 Samuel 2.28, 1 Kings 9.25, and 12.33]] ("not yet ingested" bullet linked; a
+section each), and [[Child Sacrifice and the Redemption of the Firstborn]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]],
+[[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]], [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]], and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] (a section each); passages
+[[Jotham King of Judah]] and [[Menahem, Pekahiah, and Pekah]] ("not yet ingested" cross-references linked),
+[[Abijam and Asa of Judah]], [[Amaziah King of Judah]], and [[Jehoram King of Judah]] (a cross-reference each). Indexes:
+[[books/index|Books]] (2 Kings 37 / 58); people (Urijah new in N–Z; Ahaz, Pekah, Rezin, Tiglath Pileser, Hezekiah,
+Jotham revised); places (Kir and The Bronze Altar new; six extended); themes (the ten above); connections (four new in
+A–C, one in O–S; eleven extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 663 passages, 640
+people, 704 places, 88 themes, 1458 connections).
+
+Judgment calls: boundary kept as planned, 16:1–20, one pericope rather than split at 16:10, because the altar panel
+closes *because of the king of Assyria* (16:18) and belongs with the appeal to him. Title kept from the plan; no
+collision. Urijah qualified *the priest*, the WEB's title, because lemma 223 names at least four men; Isaiah's *Uriah
+the priest* (Isaiah 8:2) noted without identifying the two. Kir unqualified: the one other *Kir* (Isaiah 15:1, *Kir of
+Moab*) is taken as Kir Hareseth, which has its own page. New place page for the bronze altar, after *The Upper Gate*,
+because the pericope moves it and it recurs from Exodus to Ezekiel. No pages for Ahaz's son (unnamed) or for Remaliah.
+Isaiah 7 given its connection page now, as the 15:37 log entry deferred it to 16:5. [[God]] and [[David]] not revised
+beyond the book page's key-people line, following the practice of the 2 Kings ingests.
+
+Contradictions flagged, recorded, not resolved: Ahaz twenty at accession with sixteen years against Hezekiah's
+twenty-five at his (18:2); Hoshea's accession *in the twelfth year of Ahaz* (17:1) against Pekah's twenty years (already
+flagged; recorded again); the king of Assyria *listened* (16:9) against *didn't strengthen him* (2 Chronicles 28:20–21),
+flagged as a tension; *buried with his fathers in David's city* (16:20) against *they didn't bring him into the tombs of
+the kings* (2 Chronicles 28:27). Recorded as differences, not contradictions: the war as a failed siege (Kings, Isaiah)
+and as a defeat in the field (Chronicles); the altar from Damascus (Kings) and sacrifice to the gods of Damascus
+(Chronicles).
+
+Reported, not adopted: *pass through the fire* as sacrifice or as dedication; *to Syria* emended to *to Edom* at 16:6;
+Urijah as Isaiah's Uriah; *to inquire by* as divination from sacrifices or as *to consider*; the bronze of 16:17 sent as
+tribute; the senses of 16:18; *Iauḫazi* of the Assyrian tribute list as Ahaz; the date of Damascus' fall; Kir east of
+the Tigris.
+
+Versification: WEB and WLC agree in 16:1–20. Translation notes (the WEB follows the written *Syrians* at 16:6; *which he
+did* without *and all that he did* at 16:19; *Urijah* in Kings, *Uriah* in Isaiah) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 1:6; 4:1; 7:7; 16:7; 26:2, 17–18; 28:1–27; 29:1, 3, 18; Isaiah 7:1–17;
+8:1–4; 14:28–29; 15:1; 22:6; Amos 1:1, 5; 9:7; 1 Chronicles 28:11–19; Ezekiel 9:2; 20:31; 34:11; Jeremiah 7:31; 26:20;
+Ezra 8:33; 9:4–5; Nehemiah 8:4; Psalm 27:4 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

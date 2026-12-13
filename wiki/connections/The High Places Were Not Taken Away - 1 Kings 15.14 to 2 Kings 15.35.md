@@ -119,3 +119,11 @@ It is followed directly, with no conjunction, by the king's one deed, *He built 
 replaces the clause with a sentence of the same shape — *However he didn't enter into Yahweh's temple. The people still
 acted corruptly* (2 Chronicles 27:2). See [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB
 2 Kings 12:3; 14:4; 15:4, 34–35; 16:4. WEB 2 Chronicles 27:2 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 16:4 — after the formula: the king himself
+
+The formula ended with Jotham. The next verdict does not need it: *He sacrificed and burned incense in the high places,
+on the hills, and under every green tree* (16:4) — the people's two participles of the exception, *məzabbəḥîm
+ûməqaṭṭərîm*, turned into the king's two finite verbs, *wayzabbēaḥ wayqaṭṭēr*. The exception becomes the charge.
+Hezekiah *removed the high places* (18:4). See [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 15:35; 16:4; 18:4.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

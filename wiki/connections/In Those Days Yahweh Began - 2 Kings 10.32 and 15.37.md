@@ -54,3 +54,13 @@ Sources: stored WEB Exodus 8:21; Leviticus 26:22; Deuteronomy 2:25; Joshua 3:7; 
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: *hēḥēl YHWH* and *bayyāmîm hāhēm hēḥēl* at 2
 Kings 10:32 and 15:37 only; the hiphil of lemma 7971 at Exodus 8:17; Leviticus 26:22; 2 Kings 15:37; Ezekiel 14:13; Amos
 8:11 only.
+
+### 2 Kings 16:5–9 now ingested — the sending arrives
+
+What Yahweh *began* in Jotham's days arrives under Ahaz: *Then Rezin king of Syria and Pekah son of Remaliah king of
+Israel came up to Jerusalem to wage war. They besieged Ahaz, but could not overcome him* (16:5). Unlike Hazael in Jehu's
+days, who *struck them in all the borders of Israel* (10:32–33), Rezin takes only Elath (16:6), and the king of Syria is
+himself killed by the king of Assyria (16:9). Kings does not say that the sending ended, or why it failed against the
+city; Isaiah's account of the same siege supplies a word to the king, *It shall not stand* (Isaiah 7:7). See
+[[Ahaz King of Judah]] and [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]. Source: stored WEB 2 Kings
+10:32–33; 15:37; 16:5–9. WEB Isaiah 7:7 checked at bible-api.com (`translation=web`), 2026-12-13.

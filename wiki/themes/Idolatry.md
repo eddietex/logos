@@ -997,6 +997,18 @@ The people still acted corruptly* (2 Chronicles 27:2). See [[Jotham King of Juda
 35; 16:4; 18:4. WEB 2 Chronicles 27:2 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He walked in the way of the kings of Israel* — 2 Kings 16:3–4
+
+The verdict that had read *the high places were not taken away. The people still sacrificed* for four reigns (12:3;
+14:4; 15:4, 35) now has the king as its subject: *He sacrificed and burned incense in the high places, on the hills, and
+under every green tree* (16:4). Before it, *he walked in the way of the kings of Israel* — said in Kings only of him and
+of Jehoram, Ahab's son-in-law (8:18) — and *made his son to pass through the fire, according to the abominations of the
+nations* (16:3). The altar from Damascus is not called idolatry in Kings; Chronicles says *he sacrificed to the gods of
+Damascus* (2 Chronicles 28:23). See [[Ahaz King of Judah]],
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]], and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 2 Kings 8:18; 12:3; 14:4;
+15:4, 35; 16:3–4, 10–16. WEB 2 Chronicles 28:23 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1194,6 +1206,7 @@ The people still acted corruptly* (2 Chronicles 27:2). See [[Jotham King of Juda
 - [[Zechariah and Shallum]] — 2 Kings 15:9; *as his fathers had done*; *the sins of Jeroboam the son of Nebat*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain three times; *all his days*.
 - [[Jotham King of Judah]] — 2 Kings 15:35; *the high places were not taken away*, the last time.
+- [[Ahaz King of Judah]] — 2 Kings 16:3–4; the way of the kings of Israel; a son through the fire; the king in the high places.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

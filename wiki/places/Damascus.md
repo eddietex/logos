@@ -119,6 +119,18 @@ recovered cities (13:25). Kings gives it only in the source formula, with *his m
 a phrase whose Hebrew is obscure, recorded, not resolved. See [[Jeroboam the Son of Joash]]. Source: stored WEB 2 Samuel 8:5–6; 2 Kings
 13:22–25; 14:25–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Went up against Damascus, and took it* — 2 Kings 16:9–12
+
+Paid by Ahaz, *the king of Assyria went up against Damascus, and took it, and carried its people captive to Kir, and
+killed Rezin* (16:9), as Amos had said, *I will break the bar of Damascus … the people of Syria shall go into captivity
+to Kir* (Amos 1:5). The city that took Asa's *present* against Israel (1 Kings 15:18–20) falls to Ahaz's. Ahaz goes
+there *to meet Tiglath Pileser*, *saw the altar that was at Damascus*, and has it copied for Yahweh's house (16:10–12);
+the name is spelled *Dûmeśeq* in 16:10, there only in the WLC. Chronicles: *he sacrificed to the gods of Damascus, which
+struck him* (2 Chronicles 28:23). See [[Ahaz King of Judah]], [[Captive to Kir - Amos 1.5, 9.7, and 2 Kings 16.9]], and
+[[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]. Source: stored WEB 1 Kings 15:18–20; 2 Kings 16:9–12.
+WEB 2 Chronicles 28:23; Amos 1:5 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
@@ -136,6 +148,7 @@ a phrase whose Hebrew is obscure, recorded, not resolved. See [[Jeroboam the Son
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Elisha came to Damascus*; *every good thing of Damascus*; Hazael
   reigns.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *how he recovered Damascus, and Hamath*.
+- [[Ahaz King of Judah]] — 2 Kings 16:9–12; taken by Assyria; its people to Kir; its altar copied.
 
 ## Related places
 
@@ -148,6 +161,8 @@ a phrase whose Hebrew is obscure, recorded, not resolved. See [[Jeroboam the Son
 - [[Pharpar]] and [[Amana]] — its rivers (2 Kings 5:12)
 - [[House of Rimmon]] — the king of Syria's temple, placed here by inference (2 Kings 5:18)
 - [[Hamath]] — recovered with it (2 Kings 14:28)
+- [[Kir]] — where its people were carried (16:9)
+- [[The Bronze Altar]] — moved aside for the altar copied from it (16:14)
 
 ## Events here
 
@@ -166,3 +181,4 @@ a phrase whose Hebrew is obscure, recorded, not resolved. See [[Jeroboam the Son
 - Elisha comes to the city; the sick Ben Hadad sends Hazael to him; the king dies, *and Hazael reigned in his place*
   — 2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
 - Recovered for Israel by Jeroboam son of Joash — 2 Kings 14:28, [[Jeroboam the Son of Joash]]
+- Taken by the king of Assyria; its people carried to Kir; Rezin killed; Ahaz sees its altar — 2 Kings 16:9–12, [[Ahaz King of Judah]]

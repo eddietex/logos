@@ -177,3 +177,14 @@ founder, to whom it was said, *When your days are fulfilled, and you sleep with 
 offspring after you* (2 Samuel 7:12). Chronicles has *they buried him in David's city* (2 Chronicles 27:9). Source:
 stored WEB 2 Samuel 7:12; 1 Kings 11:43; 15:24; 22:50; 2 Kings 15:38. WEB 2 Chronicles 27:9 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 16:20 — Ahaz, the last in David's city
+
+*Ahaz slept with his fathers, and was buried with his fathers in David's city, and Hezekiah his son reigned in his
+place* (16:20). The full formula, without Jotham's *his father*. In Kings he is the last of thirteen kings buried *in
+David's city*; his son *slept with his fathers* with no burial told (20:21). Chronicles: *they buried him in the city,
+even in Jerusalem, because they didn't bring him into the tombs of the kings of Israel* (2 Chronicles 28:27) — the only
+king of Judah of whom Kings says *buried with his fathers* and Chronicles says he was kept out of the kings' tombs.
+**Flagged** on [[Ahaz King of Judah]]; both recorded. Whether *with his fathers* in burial names the family tomb or only
+the city is the question the two texts raise; it is not decided here. Source: stored WEB 2 Kings 15:38; 16:20; 20:21.
+WEB 2 Chronicles 28:27 checked at bible-api.com (`translation=web`), 2026-12-13.

@@ -16,7 +16,7 @@ tags: [connection]
   incense*
 - [[The Man of God from Judah]] — **1 Kings 13:1–5** — *Jeroboam was standing by the altar to burn incense*; the
   altar split and the king's hand withered
-- **2 Kings 16:12–13** *(not yet ingested; WEB checked)* — Ahaz at his new altar from Damascus
+- [[Ahaz King of Judah]] — **2 Kings 16:12–13** — Ahaz at his new altar from Damascus
 
 ## Analysis
 
@@ -52,3 +52,15 @@ prophet's word against the altar. See [[Priesthood]], [[Sacrifice and Offering]]
 Sources: stored WEB 1 Samuel 2:27–28; 1 Kings 9:25; 12:32–33; 13:1. WEB 2 Kings 16:12–13 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11: lemmas 5927 + 4196 + 6999 (hiphil)
 only at 1 Samuel 2:28; 1 Kings 9:25; 12:33.
+
+### 2 Kings 16:12–13 now ingested
+
+*When the king had come from Damascus, the king saw the altar; and the king came near to the altar, and offered on it.
+He burned his burnt offering and his meal offering, poured his drink offering, and sprinkled the blood of his peace
+offerings on the altar* (16:12–13). The verbs of this page's three verses are here, but not in their combination:
+*wayyaʿal ʿālāyw*, *offered up on it* (the causative of *ʿālâ*), and *wayyaqṭēr*, *burned*, stand in two verses, and the
+altar is named in 16:12. Ahaz, like Solomon (1 Kings 9:25) and Jeroboam (12:32–33), is a king who offers at an altar he
+had made; like Jeroboam's, his altar's design is his own, *from Damascus* as Jeroboam's feast was *devised of his own
+heart* (12:33). Kings condemns Jeroboam's and says nothing of Ahaz's beyond the verdict of 16:2. See
+[[Ahaz King of Judah]] and [[After Their Pattern - Exodus 25.9, 40, 2 Kings 16.10, and 1 Chronicles 28.11-19]]. Source:
+stored WEB 1 Kings 9:25; 12:32–33; 2 Kings 16:2, 10–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

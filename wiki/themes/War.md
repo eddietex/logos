@@ -1587,6 +1587,16 @@ Ammonites, *and prevailed against them* (2 Chronicles 27:5). See [[Jotham King o
 [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]. Source: stored WEB 2 Kings 15:37; 16:5. WEB 2 Chronicles 27:5
 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *They besieged Ahaz, but could not overcome him* — 2 Kings 16:5–9
+
+The war Yahweh *began* to send under Jotham (15:37): Rezin and Pekah *came up to Jerusalem to wage war. They besieged
+Ahaz, but could not overcome him* (16:5); Rezin takes Elath (16:6). Ahaz answers not with battle but with payment, and
+the king of Assyria takes Damascus and kills Rezin (16:7–9). Chronicles tells the war as defeat — a hundred twenty
+thousand killed by Pekah in a day, two hundred thousand captives (2 Chronicles 28:5–8). Isaiah's word in the same war
+was *Be careful, and keep calm. Don't be afraid* (Isaiah 7:4). See [[Ahaz King of Judah]] and
+[[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]. Source: stored WEB 2 Kings 15:37; 16:5–9. WEB 2 Chronicles
+28:5–8; Isaiah 7:4 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1888,6 +1898,7 @@ checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Zechariah and Shallum]] — 2 Kings 15:16; Tiphsah struck *because they didn't open*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the north and Gilead taken by Tiglath Pileser.
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send Rezin the king of Syria and Pekah … against Judah*.
+- [[Ahaz King of Judah]] — 2 Kings 16:5–9; Jerusalem besieged and not taken; Elath lost; Damascus taken by Assyria.
 
 ## Related themes
 

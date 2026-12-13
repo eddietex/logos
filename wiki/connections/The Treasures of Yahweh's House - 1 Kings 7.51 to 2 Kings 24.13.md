@@ -20,7 +20,7 @@ tags: [connection]
   found in the treasures of Yahweh's house, and of the king's house* to Hazael.
 - [[Amaziah King of Judah]] — **2 Kings 14:14** — Jehoash of Israel *took all the gold and silver, and all the
   vessels that were found in Yahweh's house and in the treasures of the king's house*.
-- **2 Kings 16:8** *(not yet ingested; WEB checked)* — Ahaz sent *the silver and gold that was found in Yahweh's house,
+- [[Ahaz King of Judah]] — **2 Kings 16:8** — Ahaz sent *the silver and gold that was found in Yahweh's house,
   and in the treasures of the king's house* to the king of Assyria.
 - **2 Kings 18:15–16** *(not yet ingested; WEB checked)* — Hezekiah gave *all the silver that was found in Yahweh's
   house, and in the treasures of the king's house*, and *cut off the gold from the doors of Yahweh's temple*.
@@ -110,3 +110,14 @@ hostages, *bənê hattaʿărûḇôṯ*, *sons of pledges*, a phrase in the WLC 
 same two treasuries were emptied to Hazael (12:18); his son loses them in battle. Chronicles adds *with Obed-Edom*
 (2 Chronicles 25:24). Source: stored WEB 2 Kings 12:18; 14:14. WEB 2 Chronicles 25:24 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 16:8 now ingested — *for a present* to Assyria
+
+*Ahaz took the silver and gold that was found in Yahweh's house, and in the treasures of the king's house, and sent it
+for a present to the king of Assyria* (16:8). The two treasuries again, as under Asa (1 Kings 15:18), Joash (12:18), and
+Amaziah (14:14); the word *šōḥaḏ*, as for Asa's, and in Kings for no other payment. *The king of Assyria listened to
+him* (16:9); Chronicles, *it didn't help him* (2 Chronicles 28:21), and adds the princes' houses to the sources (28:21).
+Under the same king the bronze of the court is stripped (16:17). See [[Ahaz King of Judah]] and
+[[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]. Source: stored WEB 1 Kings 15:18–19; 2 Kings 12:18;
+14:14; 16:8–9, 17. WEB 2 Chronicles 28:21 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

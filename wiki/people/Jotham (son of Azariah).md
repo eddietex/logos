@@ -82,6 +82,7 @@ Source: stored WEB 1 Kings 15:24; 22:50; 2 Kings 10:32; 14:3, 22; 15:5, 32–38;
 - [[Jotham King of Judah]] — 2 Kings 15:32–38; *He did that which was right in Yahweh's eyes*; *He built the upper gate of Yahweh's house*.
 - [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]
 - [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]
+- [[Ahaz King of Judah]] — 2 Kings 16:1; *Ahaz the son of Jotham*; the war *begun* in his days arrives (16:5).
 
 ## Related people
 - [[Azariah (son of Amaziah)]] — his father (15:5, 7)

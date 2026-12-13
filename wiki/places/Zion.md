@@ -181,6 +181,16 @@ David's city* (2 Chronicles 27:9). See [[Jotham King of Judah]]. Source: stored 
 16:20. WEB 2 Chronicles 27:9 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### Ahaz buried — 2 Kings 16:20
+
+*Ahaz slept with his fathers, and was buried with his fathers in David's city* (16:20) — without *his father*, which
+Jotham's burial had (15:38). He is the last king of Kings buried *in David's city*: thirteen burials, David to Ahaz, use
+the phrase, and none after; Hezekiah's burial is not told (20:21), Manasseh and Amon lie *in the garden of Uzza* (21:18,
+26), Josiah *in his own tomb* (23:30). **Flagged** on [[Ahaz King of Judah]]: Chronicles says *they buried him in the
+city, even in Jerusalem, because they didn't bring him into the tombs of the kings of Israel* (2 Chronicles 28:27).
+Source: stored WEB 2 Kings 15:38; 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicles 28:27 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -207,6 +217,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Amaziah King of Judah]] — 2 Kings 14:20; *buried at Jerusalem with his fathers in David's city*.
 - [[Azariah King of Judah]] — 2 Kings 15:7; *they buried him with his fathers in David's city*.
 - [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
+- [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last.
 
 ## Related places
 
@@ -239,3 +250,4 @@ morphhb), all 39 files, 2026-12-13.
 - Amaziah buried there — 2 Kings 14:20, [[Amaziah King of Judah]]
 - Azariah buried *with his fathers in David's city* — 2 Kings 15:7, [[Azariah King of Judah]]
 - Jotham buried *with his fathers in his father David's city* — 2 Kings 15:38, [[Jotham King of Judah]]
+- Ahaz buried *with his fathers in David's city*, the last king of Kings buried there — 2 Kings 16:20, [[Ahaz King of Judah]]
