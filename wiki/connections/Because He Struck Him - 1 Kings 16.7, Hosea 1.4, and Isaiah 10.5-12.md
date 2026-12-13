@@ -10,7 +10,8 @@ tags: [connection]
 - [[Nadab and Baasha of Israel]] — **1 Kings 15:29; 16:7** — Baasha destroys Jeroboam's house *according to the
   saying of Yahweh*; then Yahweh's word comes against him *in being like the house of Jeroboam, and because he struck
   him* (stored WEB)
-- **2 Kings 9:7; 10:30** *(not yet ingested; WEB checked)* — Jehu son of Nimshi commissioned, *You must strike your
+- [[Jehu Anointed King]] and [[Jehu Destroys the Worship of Baal]] — **2 Kings 9:7; 10:30** — Jehu son of Nimshi
+  commissioned, *You must strike your
   master Ahab's house*, and commended, *Because you have done well in executing that which is right in my eyes … your
   descendants shall sit on the throne of Israel to the fourth generation*
 - **Hosea 1:4** *(not yet ingested; WEB checked)* — *I will avenge the blood of Jezreel on the house of Jehu, and will
@@ -74,5 +75,19 @@ all his great men, his familiar friends, and his priests* (10:6–11); and on th
 were not of Ahab's house in the male line (10:13–14). The narrator credits the end of the house to Yahweh's word, *until
 he had destroyed him, according to Yahweh's word* (10:17), as he credited Baasha's (1 Kings 15:29); Jehu claims *zeal
 for Yahweh* (10:16). Which of the killings Hosea means, or whether he means all of them, the text does not say. The
-verdict within Kings follows at 10:30–31 (not yet ingested). Source: stored WEB 1 Kings 15:29; 2 Kings 10:6–17. WEB
+verdict within Kings follows at 10:30–31 (see below). Source: stored WEB 1 Kings 15:29; 2 Kings 10:6–17. WEB
 Hosea 1:4 checked at bible-api.com (`translation=web`), 2026-12-12.
+
+### 2 Kings 10:29–31 now ingested — the verdict within Kings
+
+[[Jehu Destroys the Worship of Baal]] gives the verdict in three voices. The narrator: *Jehu didn't depart from the sins
+of Jeroboam* (10:29). Yahweh: *Because you have done well in executing that which is right in my eyes, and have done to
+Ahab's house according to all that was in my heart, your descendants shall sit on the throne of Israel to the fourth
+generation* (10:30). The narrator: *But Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31).
+*Hĕṭîḇ* with *lēḇāḇ* is in the WLC only here and in Yahweh's word to David, *you did well that it was in your heart*
+(1 Kings 8:18; 2 Chronicles 6:8). So Kings commends the act against Ahab's house in Yahweh's own voice — unlike
+Baasha's, which it counts against him (1 Kings 16:7) — and faults the man's heart toward the law. Hosea's *I will
+avenge the blood of Jezreel on the house of Jehu* (Hosea 1:4) still stands outside Kings. The readings this page sets
+out are unchanged; the commendation is now in the stored text, and none of them is adopted. See
+[[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source: stored WEB 1 Kings 8:18; 16:7; 2 Kings 10:29–31. WEB
+Hosea 1:4 checked at bible-api.com, 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -10,7 +10,7 @@ tags: [connection]
 - [[Ahab King over Israel]] — **1 Kings 16:32–33** — *He raised up an altar for Baal in the house of Baal, which he
   had built in Samaria. Ahab made the Asherah.* No pillar is named.
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — *for he put away the pillar of Baal that his father had made.*
-- **2 Kings 10:26–28** *(not yet ingested; stored WEB)* — *They brought out the pillars that were in the house of
+- [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:26–28** — *They brought out the pillars that were in the house of
   Baal, and burned them. They broke down the pillar of Baal, and broke down the house of Baal, and made it a latrine,
   to this day. Thus Jehu destroyed Baal out of Israel.*
 
@@ -55,3 +55,11 @@ from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 202
 1168 (*baʿal*) in one verse only at 2 Kings 3:2; 10:26, 27; 4676 in Kings at 1 Kings 14:23; 2 Kings 3:2; 10:26, 27;
 17:10; 18:4; 23:14; 4676 with 5493 at 2 Kings 3:2; 18:4; 2 Chronicles 14:2; 4676 with 7665 at Exodus 23:24; 34:13;
 Deuteronomy 7:5; 12:3; 2 Kings 18:4; 23:14; Jeremiah 43:13; 2 Chronicles 14:2; 31:1.
+
+### 2 Kings 10:26–27 now ingested — the plural and the suffix
+
+[[Jehu Destroys the Worship of Baal]] adds one textual detail to reading 3. At 10:26 the noun is plural, *maṣṣəḇôṯ*,
+but the verb's object suffix is singular: *wayyiśrəp̄ûhā*, *and they burned it*. The WEB follows the noun, *burned
+them*. That the burned object was a single wooden pole — since a stone pillar is broken, not burned — is reported, not
+adopted. Either way 10:27's *the pillar of Baal* is broken down with *nāṯaṣ*, not *šibbar*, and the tension with 3:2 is
+left where it stood. Source: stored WEB 2 Kings 3:2; 10:26–27. Hebrew WLC (OpenScriptures morphhb), 2026-12-13.

@@ -39119,3 +39119,89 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; 2 Chronicles 21:17; 22:1, 7–9; Jeremiah 24:1–2; 35:1–19; 39:6; 41:4–9; 52:10; Hosea
 1:4; 1 Chronicles 2:55 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
 (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 10.18-36 — Jehu Destroys the Worship of Baal
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 10:18–36.
+Created [[Jehu Destroys the Worship of Baal]]. WLC checks: *ʿāḇaḏ* (5647) with *baʿal* (1168) in seventeen verses, five
+in 2 Kings 10; *ʿoqbâ* (6122) only 2 Kings 10:19; niphal *pāqaḏ* (6485) in twelve verses, among them Numbers 31:49 and
+1 Kings 20:39; *zeḇaḥ* directly followed by *gāḏôl* only Judges 16:23; 2 Kings 10:19; Ezekiel 39:17; Nehemiah 12:43;
+*ʾāḇaḏ* (6) with *ʿāḇaḏ* in seven verses; *nəḇîʾê habbaʿal* in seven, *kōhēn* with Baal in six; *ʿăṣārâ* (6116) in
+eleven, with *qiddēš* only 2 Kings 10:20; Joel 1:14; 2:15; *peh lāpeh* only 2 Kings 10:21; 21:16; *meltāḥâ* (4458) only
+10:22; *ʿaḇdê YHWH* in six verses; *šəmōnîm ʾîš* in six; *rāṣîm* with *šālîšîm* and *ʿîr bêṯ-habbaʿal* only 10:25;
+*maṣṣēḇâ* with *śārap̄* only Deuteronomy 7:5; 12:3; 2 Kings 10:26; Jeremiah 43:13, with *nāṯaṣ* in five; Ketiv
+*maḥărāʾôṯ* (4280) only 10:27; *šāmaḏ* with Baal only 10:28; *ʿēḡel* with *zāhāḇ* in four; hiphil *yāṭaḇ* (2895) with
+*lēḇāḇ* only 1 Kings 8:18; 2 Kings 10:30; 2 Chronicles 6:8; *bənê rəḇîʿîm* of generations only 2 Kings 10:30; 15:12;
+*šāmar*, *lāleḵeṯ*, *tôrâ* in eight verses; *tôrâ* in Kings at 1 Kings 2:3, then 2 Kings 10:31; *qāṣâ* (7096) in five;
+Aroer with Arnon in eight; *gəḇûrâ* with *sēp̄er* in eleven.
+
+New: person [[Jehoahaz (son of Jehu)]]; connections [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]
+(`literary-parallel`), [[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]]
+(`law-and-narrative`), [[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]] (`phrase`),
+[[From One End to Another - 2 Kings 10.21 and 21.16]] (`verbal-parallel`), and
+[[To the Fourth Generation - 2 Kings 10.30 and 15.12]] (`prophecy-fulfillment`). No new places or themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Judgment, Kingship and Empire,
+and Deception extended, Law and Obedience added; key people Jehu, Hazael, Jehonadab, and Ahab extended, Baal (deity),
+Jeroboam (son of Nebat), Jehoahaz (son of Jehu), and the three eastern tribes added; key places Samaria and The Jordan
+extended, House of Baal (Samaria), Bethel, Dan (city), Gilead, Aroer, The Arnon, and Bashan added); people
+[[Jehu (son of Nimshi)]] (the "ahead" paragraph replaced by a section; a new "ahead" for 15:8–12),
+[[Jehonadab (son of Rechab)]] (its "ahead" line replaced by a section), [[Hazael]] (10:32–33 moved out of "ahead" into
+a section), [[Ahab (son of Omri)]], [[Baal (deity)]] (and its *ahead* clause), [[Jeroboam (son of Nebat)]],
+[[Prophets of Baal (of Elijah's time)]] (a section each), [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]] (a
+paragraph and appears-in line each); places [[Samaria]] (its "ahead" replaced by a section),
+[[House of Baal (Samaria)]] (its "ahead" replaced by a section), [[Bethel]], [[Dan (city)]], [[The Jordan]],
+[[Gilead]], [[Aroer]], [[The Arnon]], and [[Bashan]] (a section each); themes [[Idolatry]], [[Deception]],
+[[Judgment]], [[Law and Obedience]], and [[Kingship and Empire]] (a section and key passage each); connections
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]],
+[[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]],
+[[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]],
+[[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]],
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]],
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]],
+[[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]], and
+[[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]] (a section each; *not yet ingested* markers on 10:18–36
+replaced by links). Indexes: [[books/index|Books]] (2 Kings 25 / 58); people (Ahab, Baal (deity) in A–E; Jehu,
+Jehonadab, Hazael, Jeroboam (son of Nebat), Gad (son of Jacob), Manasseh in F–M, Jehoahaz (son of Jehu) new in F–M;
+Prophets of Baal (of Elijah's time) and Reuben in N–Z); places (Samaria, House of Baal (Samaria), Bethel, Dan (city),
+The Jordan, Gilead, Aroer, The Arnon, Bashan); themes (the five above); connections (A Great Sacrifice, Destroy the
+Places, and From One End to Another new in D–H, Sanctify a Solemn Assembly new in O–S, To the Fourth Generation new in
+T–Z; the twelve above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 651 passages, 611
+people, 695 places, 88 themes, 1424 connections).
+
+Judgment calls: boundary kept as planned, 10:18–36 — the purge with its verdict, the loss of the east, and the closing
+formula, since *However* (10:29) answers the purge and the formula closes the same reign; 11:1 turns to Judah. Title
+kept from the plan; no collision. [[Jehoahaz (son of Jehu)]] given a page now, qualified by patronymic against Jehoahaz
+son of Josiah (23:30–31) and the *Jehoahaz* of 2 Chronicles 21:17. The Gadites, Reubenites, and Manassites filed on the
+tribe pages, as the wiki does for tribes. No page for Jehu's prophets, worshipers, and priests of Baal — one act —
+but [[Prophets of Baal (of Elijah's time)]] notes that they are other men; no pages for the keeper of the wardrobe, the
+eighty men, or the guard and captains. The subject of *as soon as he had finished offering the burnt offering* (10:25)
+read as Jehu, the nearest singular subject. [[Elijah the Tishbite]] not revised: not named in the pericope. [[God]] not
+revised, following the practice of the 2 Kings ingests so far. Themes chosen: Idolatry, Deception, Judgment, Law and
+Obedience, Kingship and Empire. Kept on the passage page rather than given connection pages: *ʿoqbâ* and Jacob;
+*meltāḥâ*; *ʿaḇdê YHWH*; the eighty men and Jeremiah 41:5; *ʿîr bêṯ-habbaʿal*; *qāṣâ*; *gəḇûrâ* in the source formula;
+*hĕṭîḇ* and David (filed on the *Because He Struck Him* page).
+
+Contradiction flagged and corrected in the open: none against existing pages. Recorded, not resolved: *the pillar of
+Baal* broken at 10:27 beside the one Jehoram put away (3:2), carried on the existing *Pillar* page; Yahweh's *you have
+done well … according to all that was in my heart* (10:30) beside the narrator's *took no heed … with all his heart*
+(10:31) and Hosea 1:4, carried on the *Because He Struck Him* page; the plural *pillars* with the singular suffix
+*burned it* (10:26).
+
+Flagged, recorded, and left open: how the prophets of Baal were renewed after Kishon; whether the robes were vestments
+or markers; whom Jehu meant his burnt offering for; what *the city of the house of Baal* was; how the commendation of
+10:30 reached Jehu; why Jehu kept the calves; what Jehonadab did inside. Reported, not adopted: *ʿîr* read as *dəḇîr*,
+or a citadel (10:25); the burned object a wooden pole or Asherah (10:26); the robes as vestments or as markers (10:22);
+Jehu keeping the calves for Jeroboam's reason; *qāḇāl-ʿām* at 15:10 read as *at Ibleam*.
+
+WEB and WLC agree in versification for 10:18–36. One Ketiv/Qere: 10:27, Ketiv *ləmaḥărāʾôṯ*, Qere *ləmôṣāʾôṯ*.
+Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Joel 1:14; 2:15; Amos 1:3; 5:21; Isaiah 1:13; Jeremiah 9:2–4; 41:5; Hosea 1:1, 4;
+12:3; Psalm 78:9–10; Ezekiel 39:17; Nehemiah 12:43; 2 Chronicles 21:17; 23:17 checked at bible-api.com; nothing
+fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

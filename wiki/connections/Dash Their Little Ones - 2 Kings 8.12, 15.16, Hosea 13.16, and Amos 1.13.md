@@ -57,3 +57,11 @@ does not say.
 Sources: stored WEB 2 Kings 8:12; 10:32–33; 12:17; 13:7; 15:16. WEB Hosea 10:14; 13:16; Amos 1:3–5, 13; Isaiah 13:16;
 Nahum 3:10; Psalm 137:9 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-12.
+
+### 2 Kings 10:32–33 now ingested
+
+The first of Hazael's wars on Israel's land after Elisha's tears is now [[Jehu Destroys the Worship of Baal]]: *Hazael
+struck them in all the borders of Israel* (10:32), the whole east bank from Aroer to Bashan (10:33). Kings gives no
+details of the fighting, and none of the four acts of 8:12 is narrated there; Amos's *threshed Gilead with threshing
+instruments of iron* (Amos 1:3) names the region. Source: stored WEB 2 Kings 8:12; 10:32–33. WEB Amos 1:3 checked at
+bible-api.com, 2026-12-13.

@@ -11,7 +11,7 @@ tags: [connection]
   greeted him, and said to him, "Is your heart right, as my heart is with your heart?" Jehonadab answered, "It is." "If
   it is, give me your hand." He gave him his hand; and he took him up to him into the chariot. He said, "Come with me,
   and see my zeal for Yahweh."* (stored WEB)
-- **2 Kings 10:23** *(not yet ingested; stored WEB)* — *Jehu went with Jehonadab the son of Rechab into the house of
+- [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:23** — *Jehu went with Jehonadab the son of Rechab into the house of
   Baal.*
 - **Jeremiah 35:1–19** *(not yet ingested; WEB checked)* — *We will drink no wine; for Jonadab the son of Rechab, our
   father, commanded us … You shall not build a house, sow seed, plant a vineyard, or have any; but all your days you
@@ -56,3 +56,11 @@ Sources: stored WEB 2 Samuel 4:2–12; 2 Kings 10:15–16, 23, 30–31. WEB Jere
 bible-api.com (`translation=web`), 2026-12-12; not stored. Nehemiah 3:14 from the WLC only. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12: lemma 3082 at 2 Samuel 13:5; 2 Kings 10:15, 23; Jeremiah 35:8, 14, 16, 18; lemma
 3122 at 2 Samuel 13:3, 32, 35; Jeremiah 35:6, 10, 19; lemma 7394 in thirteen verses.
+
+### 2 Kings 10:23 now ingested
+
+In [[Jehu Destroys the Worship of Baal]] Jehonadab goes into the house of Baal with Jehu, and Kings gives him nothing to
+do there. The worshipers are told to search their ranks so that *none of the servants of Yahweh are here*; the two who
+came in together are not searched (10:23). He is not named at the killing or the verdict (10:25–31), and the verdict's
+words are the ones this page set beside his: *right in my eyes … all that was in my heart* (10:30), and *took no heed …
+with all his heart* (10:31). Source: stored WEB 2 Kings 10:23–31.

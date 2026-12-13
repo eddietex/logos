@@ -119,6 +119,14 @@ and all Chinneroth* (15:20). Dan had one of Jeroboam's two calves (12:29); Kings
 house was touched. The same northern towns, without Dan, are taken by Tiglath Pileser (2 Kings 15:29, WEB checked). See
 [[Abijam and Asa of Judah]] and [[Ijon]]. Source: stored WEB 1 Kings 12:29; 15:20.
 
+### *The golden calves that were in Bethel and that were in Dan* — 2 Kings 10:29
+
+*However, Jehu didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin, the golden
+calves that were in Bethel and that were in Dan* (2 Kings 10:29). The king who destroyed Baal out of Israel the verse
+before (10:28) keeps the calves, and the two towns are named together as at their founding (1 Kings 12:29). See
+[[Jehu Destroys the Worship of Baal]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB
+1 Kings 12:29; 2 Kings 10:28–29.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 15; *from Dan even to Beersheba*, the count and the dead.
 
@@ -133,6 +141,7 @@ house was touched. The same northern towns, without Dan, are taken by Tiglath Pi
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:29–30; the second calf; *the people went even as far as Dan*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:20; struck by Ben Hadad's captains.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29; *the golden calves that were in Bethel and that were in Dan*, kept by Jehu.
 
 ## Related places
 
@@ -150,3 +159,4 @@ house was touched. The same northern towns, without Dan, are taken by Tiglath Pi
 - Jeroboam sets a golden calf there — 1 Kings 12:29–30, [[Jeroboam's Golden Calves]]
 - The length of the land at peace under Solomon — 1 Kings 4:25
 - Struck by Ben Hadad's captains, at Asa's request — 1 Kings 15:20
+- Its calf kept by Jehu after Baal is destroyed — 2 Kings 10:29, [[Jehu Destroys the Worship of Baal]]

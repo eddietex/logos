@@ -74,3 +74,10 @@ David cuts off his head (17:51). Goliath had *cursed David by his gods* (17:43).
 does not compare the two. See [[David Kills Goliath]] and
 [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]]. Source: stored WEB 1 Samuel 5:3–4; 17:43, 49, 51;
 Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
+
+### A third house — 2 Kings 10:18–27
+
+Another foreign god's house is filled for *a great sacrifice* and brought down with its worshipers inside: Baal's in
+Samaria, under Jehu (2 Kings 10:19–27). *Zeḇaḥ gāḏôl* links it to Dagon's festival at Gaza (Judges 16:23). See
+[[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]] and [[Jehu Destroys the Worship of Baal]]. Source: stored
+WEB Judges 16:23–30; 2 Kings 10:19–27.

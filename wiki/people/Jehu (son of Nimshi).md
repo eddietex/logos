@@ -122,10 +122,36 @@ him, according to Yahweh's word, which he spoke to Elijah* (10:17). The chapter'
 [[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]]. Source: stored WEB Numbers 25:11–13; 1 Kings
 18:40; 19:2, 10, 14; 2 Kings 9:32; 10:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
-**Ahead — not yet ingested.** The assembly for Baal and its slaughter (10:18–28); *you have done well … your descendants
-shall sit on the throne of Israel to the fourth generation*, and *Jehu took no heed to walk in the law of Yahweh … with
-all his heart* (10:30–31); twenty-eight years (10:36); Hosea's *I will avenge the blood of Jezreel on the house of Jehu*
-(Hosea 1:4, WEB checked).
+### *Jehu will serve him much* — 2 Kings 10:18–36
+
+In Samaria he announces himself Baal's better servant: *Ahab served Baal a little; but Jehu will serve him much*
+(10:18). The narrator does not let it stand a verse: *Jehu did deceptively*, *bəʿoqbâ* — the root of Jacob's name, and
+the only use of the noun in the WLC — *intending to destroy the worshipers of Baal* (10:19). He calls a *great
+sacrifice* and a *solemn assembly for Baal* in the language of Yahweh's feasts, threatens death on anyone *absent*,
+fills the house of Baal *from one end to another*, has robes brought out for the worshipers, goes in with
+[[Jehonadab (son of Rechab)]], and has the worshipers make sure *none of the servants of Yahweh are here with you*
+(10:19–23). Eighty men wait outside, each pledged *his life … for the life of him* (10:24). He finishes the burnt
+offering himself — the subject of *as soon as he had finished offering the burnt offering* is singular — and sends in
+the guard: the worshipers are killed, the pillars burned, the pillar and the house broken down and made *a latrine, to
+this day* (10:25–27). *Thus Jehu destroyed Baal out of Israel* (10:28).
+
+The verdict comes in three voices. The narrator: *However, Jehu didn't depart from the sins of Jeroboam … the golden
+calves that were in Bethel and that were in Dan* (10:29). Yahweh: *Because you have done well in executing that which is
+right in my eyes, and have done to Ahab's house according to all that was in my heart, your descendants shall sit on
+the throne of Israel to the fourth generation* (10:30) — *you did well* with *heart* is otherwise Yahweh's word to David
+on the temple (1 Kings 8:18). The narrator again: *But Jehu took no heed to walk in the law of Yahweh, the God of
+Israel, with all his heart* (10:31). Then [[Hazael]] takes everything east of the Jordan, *from Aroer, which is by the
+valley of the Arnon, even Gilead and Bashan* — the land Moses gave Reuben and Gad, described in the words of the gift
+(10:32–33). *All his might* is cited from the chronicles; he sleeps with his fathers, is buried in Samaria, and
+[[Jehoahaz (son of Jehu)]] reigns after him; *twenty-eight years* (10:34–36). Hosea will set *the blood of Jezreel on
+the house of Jehu* (Hosea 1:4, WEB checked); Kings does not reconcile the commendation with it, and neither does the
+wiki. See [[Jehu Destroys the Worship of Baal]], [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]],
+[[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]], and
+[[To the Fourth Generation - 2 Kings 10.30 and 15.12]]. Source: stored WEB Genesis 27:36; Deuteronomy 3:12; 1 Kings
+8:18; 2 Kings 10:18–36; 15:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+**Ahead — not yet ingested (stored WEB).** The fourth generation, Zechariah son of Jeroboam, killed after six months:
+*This was Yahweh's word which he spoke to Jehu … So it came to pass* (15:8–12).
 
 ## Timeline / key events
 
@@ -140,6 +166,10 @@ all his heart* (10:30–31); twenty-eight years (10:36); Hosea's *I will avenge 
 - Writes to Samaria; the seventy heads brought in baskets and laid at the gate; *You are righteous … who killed all
   these?*; strikes the rest of Ahab's house in Jezreel; slaughters Ahaziah's forty-two kinsmen at Beth Eked; takes
   Jehonadab into his chariot; destroys what remains to Ahab in Samaria — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]
+- Calls a great sacrifice and a solemn assembly for Baal as a ruse; fills the house of Baal; kills its worshipers;
+  breaks down the house and makes it a latrine; *destroyed Baal out of Israel*; keeps the calves at Bethel and Dan;
+  promised four generations; *took no heed … with all his heart*; loses the east to Hazael; dies after twenty-eight
+  years and is buried in Samaria — 2 Kings 10:18–36, [[Jehu Destroys the Worship of Baal]]
 
 ## Appears in
 
@@ -175,6 +205,16 @@ all his heart* (10:30–31); twenty-eight years (10:36); Hosea's *I will avenge 
 - [[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]]
 - [[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]]
 - [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36; *Jehu will serve him much*; *Jehu did deceptively*; *Thus
+  Jehu destroyed Baal out of Israel*; *to the fourth generation*; *took no heed*.
+- [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]
+- [[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]]
+- [[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]]
+- [[From One End to Another - 2 Kings 10.21 and 21.16]]
+- [[To the Fourth Generation - 2 Kings 10.30 and 15.12]]
+- [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
+- [[Your Life for His Life - Exodus 21.23, Joshua 2.14, 1 Kings 20.39-42, and 2 Kings 10.24]]
+- [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
 
 ## Related people
 
@@ -196,6 +236,9 @@ all his heart* (10:30–31); twenty-eight years (10:36); Hosea's *I will avenge 
   sons* (9:25–26)
 - [[Jehonadab (son of Rechab)]] — who comes to meet him; taken into his chariot to see his zeal (10:15–16)
 - [[Phinehas (son of Eleazar)]] — *jealous for his God* (Numbers 25:13), the zeal Jehu claims (10:16)
+- [[Baal (deity)]] — whom he claims he *will serve … much*, and destroys *out of Israel* (10:18, 28)
+- [[Jeroboam (son of Nebat)]] — whose sins he did not depart from (10:29, 31)
+- [[Jehoahaz (son of Jehu)]] — his son, who reigns after him (10:35)
 
 ## Themes associated
 
@@ -205,3 +248,6 @@ all his heart* (10:30–31); twenty-eight years (10:36); Hosea's *I will avenge 
 - [[Vengeance]]
 - [[Retribution]]
 - [[Righteousness]]
+- [[Idolatry]]
+- [[Deception]]
+- [[Law and Obedience]]

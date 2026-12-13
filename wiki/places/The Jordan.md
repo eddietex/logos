@@ -480,6 +480,19 @@ garments and equipment which the Syrians had cast away in their haste* (7:15). T
 line the army crossed going home toward Damascus; the text says no more. See [[The Lepers and the Lifting of the Siege]].
 Source: stored WEB 2 Kings 7:14–15.
 
+### *From the Jordan eastward* — 2 Kings 10:33
+
+*In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all the borders of Israel; from the
+Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer, which is by
+the valley of the Arnon, even Gilead and Bashan* (2 Kings 10:32–33). The whole east bank is lost to [[Hazael]] in Jehu's
+reign, described in the words in which Moses gave it — *from Aroer, which is by the valley of the Arnon, and half the
+hill country of Gilead … I gave to the Reubenites and to the Gadites*; *all Bashan … I gave to the half-tribe of
+Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy
+3:12–13; 2 Kings 10:32–33.
+
+Here: the boundary from which the loss is measured.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:8; *he came down to meet me at the Jordan, and I swore to him by Yahweh*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; crossed at the start of the census.
@@ -598,6 +611,7 @@ Source: stored WEB 2 Kings 7:14–15.
 - [[Made to Float - Deuteronomy 11.4, 2 Kings 6.6, and Lamentations 3.54]]
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:15; *They went after them to the Jordan*; the path *full of
   garments and equipment*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 
 ## Related places
 
@@ -634,3 +648,4 @@ Source: stored WEB 2 Kings 7:14–15.
 - The sons of the prophets cut beams beside it to build; a borrowed axe head sinks in it, and Elisha makes the iron
   float — 2 Kings 6:1–7, [[The Floating Axe Head]]
 - The fleeing Syrian army's trail of thrown-away gear followed to it — 2 Kings 7:15, [[The Lepers and the Lifting of the Siege]]
+- Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]

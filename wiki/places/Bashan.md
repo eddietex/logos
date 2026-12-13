@@ -123,6 +123,19 @@ Source: stored WEB Numbers 21:21–35.
 *The region of Argob, which is in Bashan* (4:13), and *the country of … Og king of Bashan* (4:19): Bashan is in two of
 [[Solomon's Twelve Officers]]' districts, the sixth and the twelfth. Source: stored WEB 1 Kings 4:13, 19.
 
+### *Even Gilead and Bashan* — 2 Kings 10:33
+
+*In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all the borders of Israel; from the
+Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer, which is by
+the valley of the Arnon, even Gilead and Bashan* (2 Kings 10:32–33). The whole east bank is lost to [[Hazael]] in Jehu's
+reign, described in the words in which Moses gave it — *from Aroer, which is by the valley of the Arnon, and half the
+hill country of Gilead … I gave to the Reubenites and to the Gadites*; *all Bashan … I gave to the half-tribe of
+Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy
+3:12–13; 2 Kings 10:32–33.
+
+Here: the northern end of the loss, the last word of the list.
+
 ## Appears in
 
 - [[The Eastern Tribes Sent Home]] — Joshua 22:1–9.
@@ -148,6 +161,7 @@ Source: stored WEB Numbers 21:21–35.
 - [[Sihon and Og]] — Numbers 21:21–35
 - [[The Kings Struck Down]] — Joshua 12:1–24; Og's kingdom.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Argob in Bashan; *Og king of Bashan*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 
 ## Related places
 - [[Heshbon]] — Sihon’s center.
@@ -157,3 +171,4 @@ Source: stored WEB Numbers 21:21–35.
 - Og’s kingdom, approached after the Jazer campaign (33). Following battle at Edrei, Israel kills Og, his sons, and his people and possesses his land (35). See [[Sihon and Og]].
 - Og's kingdom given to the eastern tribes (33). See [[Reuben, Gad, and the Land Beyond the Jordan]].
 - Divided between Solomon's sixth and twelfth provisioning districts — 1 Kings 4:13, 19
+- Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]

@@ -73,3 +73,10 @@ children of Israel* under Ahab, the other a remnant reserved by Yahweh. The repe
 also appears in the same chapter, unnamed (20:13), after Elijah's *I, even I only, am left*. See
 [[Ahab's Wars with Ben Hadad]] and [[The Prophet (at the siege of Samaria)]]. Source: stored WEB 1 Kings 19:18; 20:13,
 15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:23 — the servants of Yahweh outside
+
+When Jehu fills the house of Baal he has the worshipers search, *that none of the servants of Yahweh are here with you,
+but only the worshipers of Baal* (2 Kings 10:23). Horeb's seven thousand *have not bowed to Baal* (1 Kings 19:18); in
+Samaria the servants of Yahweh are those not inside the house. Kings does not number them or connect the two verses.
+See [[Jehu Destroys the Worship of Baal]]. Source: stored WEB 1 Kings 19:18; 2 Kings 10:23.

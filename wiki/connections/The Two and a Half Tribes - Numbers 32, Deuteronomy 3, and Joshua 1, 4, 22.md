@@ -134,3 +134,17 @@ discourage Israel, and the generation that crossed is not left in the wilderness
 what Numbers 34 calls Canaan, raises a question the later books keep returning to: whether a tribe on the
 other bank is fully part of Israel. Joshua 22 is the first time that question is fought over. See
 [[Land and Sojourning]] and [[Brotherhood]].
+
+### 2 Kings 10:32–33 — the east bank lost
+
+In Jehu's reign *Hazael struck them in all the borders of Israel; from the Jordan eastward, all the land of Gilead, the
+Gadites, and the Reubenites, and the Manassites, from Aroer, which is by the valley of the Arnon, even Gilead and
+Bashan* (2 Kings 10:32–33). The loss is described in the words of Moses' gift: *from Aroer, which is by the valley of
+the Arnon, and half the hill country of Gilead … I gave to the Reubenites and to the Gadites*; *all Bashan … I gave to
+the half-tribe of Manasseh* (Deuteronomy 3:12–13). *Aroer* with *the Arnon* is in the WLC in eight verses, and the
+others are all the conquest and its memory (Deuteronomy 2:36; 3:12; 4:48; Joshua 12:2; 13:9, 16; Judges 11:26). The
+verse before is the verdict that Jehu *took no heed to walk in the law of Yahweh … with all his heart* (10:31) — the
+charge Joshua gave these tribes when he sent them home, *take diligent heed … to walk in all his ways … with all your
+heart* (Joshua 22:5). Kings does not draw the line between the charge and the loss. See
+[[Jehu Destroys the Worship of Baal]] and [[Hazael]]. Source: stored WEB Deuteronomy 2:36; 3:12–13; 4:48; Joshua 12:2;
+13:9, 16; 22:5; Judges 11:26; 2 Kings 10:31–33. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

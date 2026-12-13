@@ -54,8 +54,7 @@ evil that you will do to the children of Israel* (8:12); this is its beginning. 
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:17;
 2 Kings 8:12–13, 28–29; 9:14.
 
-**Ahead — not yet ingested.** *Hazael struck
-them in all the borders of Israel … all the land of Gilead* (10:32–33); he takes Gath and sets his face toward
+**Ahead — not yet ingested.** He takes Gath and sets his face toward
 Jerusalem, and is bought off (12:17–18); Yahweh gives Israel into his hand and his son Ben Hadad's *continually*, and he
 oppresses Israel all the days of Jehoahaz (13:3, 22); Amos: *I will send a fire into the house of Hazael* (Amos 1:4, WEB
 checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22.
@@ -69,6 +68,19 @@ Hazael; the first two of the three swords of 1 Kings 19:17 are in the field at o
 [[Jehu Kills Joram and Ahaziah]] and [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
 Source: stored WEB 1 Kings 19:17; 2 Kings 9:14–15.
 
+### *Hazael struck them in all the borders of Israel* — 2 Kings 10:32–33
+
+In Jehu's reign the sword named first at Horeb turns on Israel's land: *In those days Yahweh began to cut away parts
+of Israel; and Hazael struck them in all the borders of Israel; from the Jordan eastward, all the land of Gilead, the
+Gadites, and the Reubenites, and the Manassites, from Aroer, which is by the valley of the Arnon, even Gilead and
+Bashan* (10:32–33). Yahweh is the subject of *cut away*, Hazael of *struck*. The loss is the whole of Moses' gift east
+of the Jordan, named in the gift's own words (Deuteronomy 3:12), and it comes in the next breath after Jehu is promised
+four generations (10:30). Amos remembers how: *they have threshed Gilead with threshing instruments of iron* (Amos 1:3,
+WEB checked). Elisha had wept for *the evil that you will do to the children of Israel* (8:12). See
+[[Jehu Destroys the Worship of Baal]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB Deuteronomy 3:12;
+2 Kings 8:12; 10:30–33.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Syria, whose sword will fall first — 1 Kings 19:15–17,
@@ -80,6 +92,8 @@ Source: stored WEB 1 Kings 19:17; 2 Kings 9:14–15.
   [[Ahaziah King of Judah]]
 - The enemy against whom Israel keeps Ramoth Gilead when Jehu conspires — 2 Kings 9:14–15,
   [[Jehu Kills Joram and Ahaziah]]
+- Strikes Israel in all its borders and takes the land east of the Jordan, from Aroer to Bashan, in Jehu's reign —
+  2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]
 
 ## Appears in
 
@@ -94,6 +108,7 @@ Source: stored WEB 1 Kings 19:17; 2 Kings 9:14–15.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–15; *because of Hazael king of Syria*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:32–33; *Hazael struck them in all the borders of Israel*.
 
 ## Related people
 
@@ -103,6 +118,7 @@ Source: stored WEB 1 Kings 19:17; 2 Kings 9:14–15.
 - [[Ben Hadad (of Elisha's time)]] — the master who sends him, and in whose place he reigns (2 Kings 8:7–15)
 - [[Jehoram (son of Ahab)]] and [[Ahaziah (son of Jehoram)]] — the kings of Israel and Judah who fight him at Ramoth
   Gilead (2 Kings 8:28–29)
+- [[Jehoahaz (son of Jehu)]] — who inherits the loss, and whom he oppresses all his days (10:35; 13:22)
 
 ## Themes associated
 

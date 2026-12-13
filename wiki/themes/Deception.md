@@ -770,6 +770,19 @@ as true of the sickness only, as a foreknowledge of what Hazael will say, or as 
 *lying spirit* of 1 Kings 22:22 (all reported, none adopted); the Ketiv, *You will not surely recover*, has no such
 problem. See [[Hazael Kills Ben Hadad]]. Source: stored WEB 2 Kings 8:7–15; 1 Kings 22:22.
 
+### *Jehu did deceptively* — 2 Kings 10:18–25
+
+A deception the narrator names before it works. Jehu's words are a lie — *Ahab served Baal a little; but Jehu will
+serve him much* (10:18) — and the next verse says so: *But Jehu did deceptively, intending to destroy the worshipers of
+Baal* (10:19). *Bəʿoqbâ*, *with craftiness*: the noun is in the WLC only here, and its root is Jacob's, *he has
+supplanted me these two times* (Genesis 27:36). The ruse uses the forms of worship — a great sacrifice, a solemn
+assembly, robes, a search for intruders, a burnt offering finished — and the worshipers' own obedience gathers them
+into one house. Unlike the deceptions of Genesis, this one is sprung by a king on his own subjects, and it ends in
+their deaths; the narrator names it and does not judge it, and Yahweh's verdict on the reign speaks of *Ahab's house*,
+not of the means (10:30). See [[Jehu Destroys the Worship of Baal]] and
+[[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]. Source: stored WEB Genesis 27:36; 2 Kings 10:18–30.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1049,6 +1062,7 @@ problem. See [[Hazael Kills Ben Hadad]]. Source: stored WEB 2 Kings 8:7–15; 1 
   with you?*
 - [[The Blinded Arameans]] — 2 Kings 6:19; *This is not the way, neither is this the city*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 14; *Go, tell him, "You will surely recover"*; *He told me that you would surely recover*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:19; *But Jehu did deceptively, intending to destroy the worshipers of Baal*.
 
 ## Related themes
 

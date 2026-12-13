@@ -312,6 +312,13 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
 **Joshua 12:1–24 — the list of kings.** *The Reubenites* receive the east bank from Moses (12:6) — the tribe, not the patriarch. See [[The Kings Struck Down]].
 
+**2 Kings 10:32–33 — the east bank lost.** *The Reubenites* are named among the lands [[Hazael]] takes in Jehu's reign:
+*from the Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer,
+which is by the valley of the Arnon, even Gilead and Bashan* (10:33) — the tribe, not the patriarch, and the territory
+Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
+2 Kings 10:32–33.
+
 ## Timeline / key events
 
 - Born to Leah, the firstborn of the twelve; *"see, a son"* — Genesis 29:32,
@@ -454,6 +461,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:30; the law against taking the father's wife, without his name.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the tribe receives the east bank.
 - [[The Song of Deborah]] — Judges 5:15–16; stays *among the sheepfolds*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
 
 ## Related people
 

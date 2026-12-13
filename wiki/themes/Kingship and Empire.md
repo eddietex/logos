@@ -1723,6 +1723,17 @@ royal kin of Judah are killed on the road (10:13–14). See [[The Slaughter of A
 [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 4:6; 18:3; 2 Kings
 10:1–14.
 
+### *To the fourth generation* — 2 Kings 10:30–36
+
+A northern dynasty given a term. *Your descendants shall sit on the throne of Israel to the fourth generation* (10:30):
+*bənê rəḇîʿîm*, in the WLC of generations only here and at the fulfilment, *So it came to pass* (15:12). David's house
+was promised *forever* (2 Samuel 7:16); Jehu's is promised four reigns after his own, and kept to the letter. The reign
+closes on the formula without an opening one — Jehu came by anointing and conspiracy, not accession: *all his might*
+in the chronicles of the kings of Israel, burial in Samaria, [[Jehoahaz (son of Jehu)]] after him, *twenty-eight years*
+(10:34–36). See [[Jehu Destroys the Worship of Baal]] and [[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
+Source: stored WEB 2 Samuel 7:16; 2 Kings 10:30–36; 15:12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2099,6 +2110,7 @@ royal kin of Judah are killed on the road (10:13–14). See [[The Slaughter of A
   of Judah's accession dated after his burial.
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; *We will not make any man king*; the heirs killed by their
   guardians; the court purged.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:30, 34–36; *your descendants shall sit on the throne of Israel to the fourth generation*.
 
 ## Related themes
 

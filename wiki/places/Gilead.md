@@ -260,6 +260,19 @@ WEB reads it, the prophet is a sojourner in the land east of the Jordan. The Gre
 not say it is in Gilead. See [[Elijah Fed by Ravens]] and [[A Stranger and a Foreigner - The Sojourner's Confession]].
 Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings 17:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *All the land of Gilead* — 2 Kings 10:33
+
+*In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all the borders of Israel; from the
+Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer, which is by
+the valley of the Arnon, even Gilead and Bashan* (2 Kings 10:32–33). The whole east bank is lost to [[Hazael]] in Jehu's
+reign, described in the words in which Moses gave it — *from Aroer, which is by the valley of the Arnon, and half the
+hill country of Gilead … I gave to the Reubenites and to the Gadites*; *all Bashan … I gave to the half-tribe of
+Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy
+3:12–13; 2 Kings 10:32–33.
+
+Here: named twice in the verse; Amos remembers that Syria *threshed Gilead with threshing instruments of iron* (Amos 1:3, WEB checked).
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
@@ -313,6 +326,7 @@ Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings 17:1–3. Hebrew WLC (
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; where some Hebrews flee.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Ramoth Gilead; *the land of Gilead*.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; Elijah *one of the settlers of Gilead*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)
@@ -346,4 +360,5 @@ Source: stored WEB Genesis 23:4; Leviticus 25:23; 1 Kings 17:1–3. Hebrew WLC (
 - Divided between Solomon's sixth and twelfth provisioning districts — 1 Kings 4:13, 19
 - Elijah the Tishbite, *one of the settlers of Gilead*, swears the drought to Ahab — 1 Kings 17:1,
   [[Elijah Fed by Ravens]]
+- Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]
 

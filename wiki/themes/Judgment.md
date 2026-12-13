@@ -1536,6 +1536,17 @@ Beth Eked (10:13–14), and the narrator does not say this was commanded. See [[
 [[Seized and Slaughtered - 1 Kings 18.40 and 2 Kings 10.14]]. Source: stored WEB Numbers 21:35; Joshua 10:28–40; 1 Kings
 21:21–22, 29; 2 Kings 9:7–10; 10:1–17.
 
+### *Yahweh began to cut away parts of Israel* — 2 Kings 10:25–33
+
+Two judgments in one chapter, one done by Jehu and one done to Israel. The worshipers of Baal are struck *with the edge
+of the sword* in Baal's house (10:25). Then, after the promise of four generations, *Yahweh began to cut away parts of
+Israel; and Hazael struck them in all the borders of Israel* (10:32): Yahweh the subject, Hazael the agent, and the
+loss the whole east bank Moses gave (10:33; Deuteronomy 3:12–13). Kings sets the loss after the verdict that Jehu *took
+no heed to walk in the law of Yahweh … with all his heart* (10:31) and does not say *because*. See
+[[Jehu Destroys the Worship of Baal]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB Deuteronomy 3:12–13;
+2 Kings 10:25–33.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2027,6 +2038,7 @@ Beth Eked (10:13–14), and the narrator does not say this was commanded. See [[
   Jezebel*; *so that they won't say, "This is Jezebel"*.
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; Ahab's seventy sons, his court, and *all who remained to Ahab*
   destroyed; forty-two of Judah's kin slaughtered at Beth Eked.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:25, 32–33; the worshipers of Baal struck; *Yahweh began to cut away parts of Israel*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

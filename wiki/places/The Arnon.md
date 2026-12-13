@@ -72,6 +72,19 @@ Source: stored WEB Numbers 21:10–20.
 
 **Joshua 12:1–24 — the list of kings.** The east-bank conquest is measured *from the valley of the Arnon to Mount Hermon* (12:1), and Sihon ruled from Aroer on its edge and *the middle of the valley* (2). See [[The Kings Struck Down]].
 
+### *By the valley of the Arnon* — 2 Kings 10:33
+
+*In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all the borders of Israel; from the
+Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer, which is by
+the valley of the Arnon, even Gilead and Bashan* (2 Kings 10:32–33). The whole east bank is lost to [[Hazael]] in Jehu's
+reign, described in the words in which Moses gave it — *from Aroer, which is by the valley of the Arnon, and half the
+hill country of Gilead … I gave to the Reubenites and to the Gadites*; *all Bashan … I gave to the half-tribe of
+Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy
+3:12–13; 2 Kings 10:32–33.
+
+Here: the southern edge of the loss, as it was the southern edge of the gift.
+
 ## Appears in
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:13, 18, 22, 26; the southern bound of the disputed land, and Moab's border.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
@@ -88,6 +101,7 @@ Source: stored WEB Numbers 21:10–20.
 
 - [[The Journey to Moab]] — Numbers 21:10–20
 - [[The Kings Struck Down]] — Joshua 12:1–24; the southern limit of the east bank.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 
 ## Related places
 
@@ -100,3 +114,4 @@ Source: stored WEB Numbers 21:10–20.
 
 - Named in the journey and well-song unit — [[The Journey to Moab]].
 - Southern limit of the land taken from Sihon and Og, recalled (12:1–2).
+- Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]

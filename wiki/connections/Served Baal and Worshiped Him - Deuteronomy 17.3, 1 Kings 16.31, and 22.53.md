@@ -44,7 +44,8 @@ walked *in the way of his father, and in the way of his mother* (22:52). The one
 different Baal: in sickness he sends *to inquire of Baal Zebub, the god of Ekron* (2 Kings 1:2), now ingested as
 [[Ahaziah Inquires of Baal Zebub]]. Ahab's
 other son *put away the pillar of Baal that his father had made* (2 Kings 3:2), and Jehu says *Ahab served Baal a
-little; but Jehu will serve him much*, as a ruse (2 Kings 10:18, WEB checked; not yet ingested) — the verb *ʿāḇaḏ* with
+little; but Jehu will serve him much*, as a ruse (2 Kings 10:18, now ingested as
+[[Jehu Destroys the Worship of Baal]]) — the verb *ʿāḇaḏ* with
 Baal once more, in the mouth of the man who will destroy his house. See
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 1 Kings
 16:31–33; 22:51–53. WEB 2 Kings 1:2; 3:2; 10:18 checked at bible-api.com (`translation=web`), 2026-12-12.
@@ -69,3 +70,13 @@ named in the verdict, and the text does not say how the two are related (see [[B
 because there is no God in Israel?* (1:3, 6, 16), puts the capital case of Deuteronomy 17:3 as a question rather than a
 sentence of stoning; the sentence that follows is Yahweh's own, *you will surely die* (1:4). Source: stored WEB
 Deuteronomy 17:3–5; 1 Kings 22:53; 2 Kings 1:2–16.
+
+### 2 Kings 10:18–23 now ingested — the verb five times
+
+In [[Jehu Destroys the Worship of Baal]] *ʿāḇaḏ* with Baal is in five verses (10:18, 19, 21, 22, 23), more than in any
+other chapter of the WLC; the seventeen verses in all are Judges 2:11, 13; 3:7; 10:6, 10; 1 Samuel 7:4; 12:10; 1 Kings
+16:31; 22:53 (WLC 22:54); 2 Kings 10:18, 19, 21, 22, 23; 17:16; 21:3; and 2 Chronicles 33:3. The participle names the
+worshipers, *ʿōḇəḏê habbaʿal*, *Baal's servers*, against *ʿaḇdê YHWH*, *the servants of Yahweh* (10:23). Jehu calls
+Ahab's service *a little*; *worshiped* (*hištaḥăwâ*), the pair's other verb, is not used in the chapter. Source: stored
+WEB 2 Kings 10:18–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas 5647 and 1168 in one
+verse as listed.

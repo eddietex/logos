@@ -914,6 +914,20 @@ whether that grants it. See [[Naaman Healed]], [[Rimmon (deity)]], [[House of Ri
 [[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB Exodus 20:5; 2 Kings
 5:17–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Thus Jehu destroyed Baal out of Israel* — 2 Kings 10:18–29
+
+The fullest purge of a foreign cult in the northern kingdom, and its limit in the next verse. Jehu gathers Baal's
+prophets, worshipers, and priests into the house of Baal by a feigned *great sacrifice* and *solemn assembly*, has them
+killed there, burns the pillars, breaks down the pillar and the house, and makes it a latrine (10:18–27): the law's
+verbs for the nations' cult objects, *break down* and *burn* (Deuteronomy 7:5; 12:3), and its *destroy … the places in
+which the nations … served their gods* (12:2) in the narrator's *to destroy the worshipers of Baal* (10:19). *Thus Jehu
+destroyed Baal out of Israel* (10:28). *However, Jehu didn't depart from the sins of Jeroboam … the golden calves that
+were in Bethel and that were in Dan* (10:29): the imported god is removed and the native images kept, and the Asherah
+remains in Samaria (13:6). See [[Jehu Destroys the Worship of Baal]],
+[[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]], and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Deuteronomy 7:5; 12:2–3; 2 Kings
+10:18–29; 13:6.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1101,6 +1115,8 @@ whether that grants it. See [[Naaman Healed]], [[Rimmon (deity)]], [[House of Ri
   Jeroboam*.
 - [[Naaman Healed]] — 2 Kings 5:17–18; *neither burnt offering nor sacrifice to other gods, but to Yahweh*; *I bow
   myself in the house of Rimmon*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–29; *Ahab served Baal a little; but Jehu will serve him much*; *Thus Jehu destroyed Baal out of
+  Israel*; the golden calves kept.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

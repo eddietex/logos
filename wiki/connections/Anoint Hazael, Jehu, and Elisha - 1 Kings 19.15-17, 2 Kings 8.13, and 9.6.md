@@ -85,3 +85,12 @@ a script (9:1–3), and the young man anoints Jehu in an inner room at Ramoth Gi
 must strike your master Ahab's house* (9:7). The flag above stands: Kings does not say that Elijah's commission passed
 to Elisha, or that a messenger's oil counts as Elijah's anointing; it records who poured. Source: stored WEB 1 Kings
 19:15–17; 2 Kings 9:1–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:28–33 — the second sword ends, the first turns on Israel
+
+Jehu's sword ends with the house of Baal: *Thus Jehu destroyed Baal out of Israel* (10:28). In the same reign the first
+sword returns on Israel's land: *In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all
+the borders of Israel*, from the Jordan to Bashan (10:32–33). Horeb's order was Hazael, then Jehu, then Elisha (1 Kings
+19:17); in the narrative Hazael's war on Israel begins before Jehu's purge (8:28–29) and goes on after it, and the
+third sword, Elisha's, is not narrated as a killing. See [[Jehu Destroys the Worship of Baal]]. Source: stored WEB
+1 Kings 19:17; 2 Kings 8:28–29; 10:28–33.

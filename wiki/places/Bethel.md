@@ -209,6 +209,14 @@ calf cult. See [[Elisha Mocked at Bethel]], [[A Lion by the Way - 1 Kings 13.24,
 [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB 1
 Kings 12:29; 13:24; 2 Kings 2:3, 19–24.
 
+### *The golden calves that were in Bethel and that were in Dan* — 2 Kings 10:29
+
+*However, Jehu didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin, the golden
+calves that were in Bethel and that were in Dan* (2 Kings 10:29). The king who destroyed Baal out of Israel the verse
+before (10:28) keeps the calves, and the two towns are named together as at their founding (1 Kings 12:29). See
+[[Jehu Destroys the Worship of Baal]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB
+1 Kings 12:29; 2 Kings 10:28–29.
+
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; first town on Samuel's yearly circuit.
@@ -265,6 +273,7 @@ Kings 12:29; 13:24; 2 Kings 2:3, 19–24.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:2–3; *Yahweh has sent me as far as Bethel*; the sons of the prophets there.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:23–24; youths come out of the city and mock Elisha; two bears from the
   woods.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29; *the golden calves that were in Bethel and that were in Dan*, kept by Jehu.
 
 ## Related places
 
@@ -313,3 +322,4 @@ Kings 12:29; 13:24; 2 Kings 2:3, 19–24.
   [[Elijah Taken Up to Heaven]]
 - Youths of the city mock Elisha, *Go up, you baldy!*; he curses them in Yahweh's name, and two bears maul forty-two —
   2 Kings 2:23–24, [[Elisha Mocked at Bethel]]
+- Its calf kept by Jehu after Baal is destroyed — 2 Kings 10:29, [[Jehu Destroys the Worship of Baal]]

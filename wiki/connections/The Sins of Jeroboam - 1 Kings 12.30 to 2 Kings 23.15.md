@@ -22,8 +22,9 @@ tags: [connection]
   sin*, after *the way of his father, and … the way of his mother*
 - [[Jehoram King of Israel]] — **2 Kings 3:3** — *Nevertheless he held to the sins of Jeroboam the son of Nebat, with
   which he made Israel to sin. He didn't depart from them.*
-- **2 Kings 10:29, 31; 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24,
-  28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
+- [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:29, 31** — *However, Jehu didn't depart from the sins of Jeroboam the son of Nebat …
+  the golden calves that were in Bethel and that were in Dan* (stored WEB)
+- **2 Kings 13:2, 6, 11; 14:24; 15:9, 18, 24, 28** *(not yet ingested; WEB checked for all but 15:24, 28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - **2 Kings 17:21–22** *(not yet ingested; WEB checked)* — *Jeroboam drove Israel from following Yahweh, and made them
   sin a great sin*
 - **2 Kings 23:15** *(not yet ingested; WEB checked)* — *the altar that was at Bethel … which Jeroboam the son of
@@ -138,3 +139,14 @@ Baal and keep Jeroboam. See
 [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]] and [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]. Source:
 stored WEB 1 Kings 15:26, 34; 16:19, 26, 31; 22:52; 2 Kings 3:2–3; 10:28–29; 17:22. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 10:29–31 now ingested — the calves named
+
+[[Jehu Destroys the Worship of Baal]] gives the refrain twice and, the first time, names what the sins were: *the
+golden calves that were in Bethel and that were in Dan* (10:29), the towns as at their founding (1 Kings 12:29).
+*ʿĒḡel* with *zāhāḇ* in one verse is in the WLC only at Exodus 32:24; 1 Kings 12:28; 2 Kings 10:29; and 2 Chronicles
+13:8. It follows *Thus Jehu destroyed Baal out of Israel* (10:28) with *raq*, *only, however*: the king who did the most
+against Baal kept Jeroboam's calves, as Jehoram did on a smaller scale (3:2–3). The second refrain is joined to the law:
+*Jehu took no heed to walk in the law of Yahweh … He didn't depart from the sins of Jeroboam* (10:31). Source: stored
+WEB Exodus 32:24; 1 Kings 12:28–29; 2 Kings 3:2–3; 10:28–31. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.

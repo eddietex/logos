@@ -211,6 +211,16 @@ Jeroboam the son of Nebat, and like the house of Baasha* (9:9; 1 Kings 21:22). *
 1 Kings 16:3, 7; 21:22, and 2 Kings 9:9. See [[Jehu Anointed King]]. Source: stored WEB 1 Kings 16:3, 7; 21:22; 2 Kings
 9:9. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *Jehu didn't depart from the sins of Jeroboam* — 2 Kings 10:29–31
+
+The refrain falls on the king who has just destroyed Baal: *However, Jehu didn't depart from the sins of Jeroboam the
+son of Nebat, with which he made Israel to sin, the golden calves that were in Bethel and that were in Dan* (10:29), and
+again two verses later (10:31). The calves are named with their towns, as when he set them up (1 Kings 12:29);
+*ʿēḡel* with *zāhāḇ* in one verse is in the WLC only at Exodus 32:24, 1 Kings 12:28, here, and 2 Chronicles 13:8. Baal
+is gone from Israel and Jeroboam's gods remain, as under Jehoram (3:2–3). See [[Jehu Destroys the Worship of Baal]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus 32:24; 1 Kings 12:28–29; 2 Kings
+3:2–3; 10:28–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -277,6 +287,7 @@ Jeroboam the son of Nebat, and like the house of Baasha* (9:9; 1 Kings 21:22). *
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam the son of Nebat*.
 - [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
 - [[Jehu Anointed King]] — 2 Kings 9:9; *like the house of Jeroboam the son of Nebat*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29, 31; *Jehu didn't depart from the sins of Jeroboam*; the golden calves in Bethel and Dan.
 
 ## Related people
 

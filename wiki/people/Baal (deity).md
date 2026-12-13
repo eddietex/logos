@@ -61,8 +61,8 @@ and went and served Baal, and worshiped him. He raised up an altar for Baal in t
 Samaria* (16:31–32). In Judges *the Baals* were served by the people (Judges 2:11; 3:7); here a king of Israel serves
 Baal, in the singular and with the article, *habbaʿal*, and builds him a house in the capital. The verbs are the law's,
 *has gone and served other gods, and worshiped them* (Deuteronomy 17:3). His altar stands with an Asherah (16:33), as
-Joash's did at Ophrah (Judges 6:25). Ahead, not yet ingested: Jehu destroys the house of Baal and *Baal out of Israel*
-(2 Kings 10:18–28, WEB checked). See [[Ahab King over Israel]],
+Joash's did at Ophrah (Judges 6:25). Jehu destroys the house of Baal and *Baal out of Israel* (2 Kings 10:18–28;
+see below). See [[Ahab King over Israel]],
 [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]], and
 [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB Deuteronomy 17:3; Judges 2:11;
 3:7; 6:25; 1 Kings 16:31–33.
@@ -129,6 +129,24 @@ down then (10:27) — flagged, not resolved. See [[Jehoram King of Israel]] and
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB Deuteronomy 7:5; 1
 Kings 16:32–33; 2 Kings 3:2; 10:19–27.
 
+### *Thus Jehu destroyed Baal out of Israel* — 2 Kings 10:18–28
+
+Baal's worship in Israel ends in its own house. *Ahab served Baal a little; but Jehu will serve him much* (10:18): Jehu
+summons *all the prophets of Baal, all of his worshipers, and all of his priests* to *a great sacrifice to Baal*,
+proclaims *a solemn assembly for Baal*, and fills *the house of Baal* *from one end to another* (10:19–21). *ʿĀḇaḏ*,
+*serve*, with Baal, is in five verses of this chapter, more than in any other (10:18, 19, 21, 22, 23); the worshipers
+are *ʿōḇəḏê habbaʿal*, *Baal's servers*, set against *the servants of Yahweh* who must not be among them (10:23). They
+are killed, *the pillars that were in the house of Baal* burned, *the pillar of Baal* and the house broken down, and the
+house made *a latrine, to this day* (10:25–27). *Wayyašmēḏ yēhûʾ ʾeṯ-habbaʿal miyyiśrāʾēl*, *Thus Jehu destroyed Baal
+out of Israel* (10:28) — *šāmaḏ* with Baal only here in the WLC. The verdict is on the cult, not on the calves: the
+next verse keeps Jeroboam's (10:29), and the Asherah of Samaria remains (13:6, stored WEB, not yet ingested). Baal
+returns in Judah: the house of Baal in Jerusalem falls with Athaliah (11:18), and Manasseh *raised up altars for Baal …
+as Ahab king of Israel did* (21:3). See [[Jehu Destroys the Worship of Baal]],
+[[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]],
+[[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]], and
+[[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]]. Source: stored WEB 2 Kings 10:18–29; 11:18; 13:6;
+21:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -146,6 +164,8 @@ Kings 16:32–33; 2 Kings 3:2; 10:19–27.
   [[Ahaziah King of Israel]]
 - Ahaziah sends in sickness to *Baal Zebub, the god of Ekron* — 2 Kings 1:2, [[Ahaziah Inquires of Baal Zebub]]
 - His pillar, made by Ahab, put away by Jehoram — 2 Kings 3:2, [[Jehoram King of Israel]]
+- His prophets, worshipers, and priests gathered by Jehu's ruse into the house of Baal and killed; the house broken
+  down and made a latrine; *destroyed … out of Israel* — 2 Kings 10:18–28, [[Jehu Destroys the Worship of Baal]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -168,6 +188,12 @@ Kings 16:32–33; 2 Kings 3:2; 10:19–27.
   Israel?*
 - [[Jehoram King of Israel]] — 2 Kings 3:2; *he put away the pillar of Baal that his father had made*.
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–28; *Ahab served Baal a little*; *a great sacrifice to Baal*;
+  *Thus Jehu destroyed Baal out of Israel*.
+- [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]
+- [[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]]
+- [[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]]
+- [[From One End to Another - 2 Kings 10.21 and 21.16]]
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).

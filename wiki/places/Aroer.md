@@ -69,6 +69,19 @@ the middle of the valley of Gad, and to Jazer* (24:5). *The city that is in the 
 for the Arnon-valley Aroer (Joshua 13:9, 16; compare Deuteronomy 2:36), and *the valley of Gad* places it in Gad's
 allotment; this is the Transjordan Aroer, not [[Aroer (Negev)]]. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *From Aroer, which is by the valley of the Arnon* — 2 Kings 10:33
+
+*In those days Yahweh began to cut away parts of Israel; and Hazael struck them in all the borders of Israel; from the
+Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer, which is by
+the valley of the Arnon, even Gilead and Bashan* (2 Kings 10:32–33). The whole east bank is lost to [[Hazael]] in Jehu's
+reign, described in the words in which Moses gave it — *from Aroer, which is by the valley of the Arnon, and half the
+hill country of Gilead … I gave to the Reubenites and to the Gadites*; *all Bashan … I gave to the half-tribe of
+Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy
+3:12–13; 2 Kings 10:32–33.
+
+Here: the southern edge of the loss; *Aroer* with *the Arnon* is in the WLC in eight verses, the other seven the conquest of Sihon's land and Jephthah's answer to Ammon (Deuteronomy 2:36; 3:12; 4:48; Joshua 12:2; 13:9, 16; Judges 11:26).
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; the first camp of the census, *in the middle of the valley of Gad*.
 - [[Jephthah's Vow]] — Judges 11:33; the start of the twenty cities.
@@ -80,6 +93,7 @@ allotment; this is the Transjordan Aroer, not [[Aroer (Negev)]]. See [[David's C
 - [[The Defeat of Sihon Recounted]] — Deuteronomy 2:24–37.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
 - [[The Kings Struck Down]] — Joshua 12:1–24; Sihon's southern edge.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 
 ## Related places
 - [[The Arnon]] — the valley by which Deuteronomy 3:12 and Joshua 13:16 place one Aroer.
@@ -88,3 +102,4 @@ allotment; this is the Transjordan Aroer, not [[Aroer (Negev)]]. See [[David's C
 
 ## Events here
 - Built by Gad (34). See [[Reuben, Gad, and the Land Beyond the Jordan]].
+- Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]

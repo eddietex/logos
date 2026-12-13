@@ -326,6 +326,16 @@ Athaliah's house in Judah is the one branch untouched; her turn is next (11:1, n
 [[The Slaughter of Ahab's House]] and [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]]. Source: stored WEB
 1 Kings 21:21, 29; 2 Kings 8:18, 26; 10:1–17; 11:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Ahab served Baal a little* — 2 Kings 10:18–30
+
+Dead, and measured once more. Jehu's ruse begins with him: *Ahab served Baal a little; but Jehu will serve him much*
+(10:18). The man whose verdict was that he *went and served Baal, and worshiped him* (1 Kings 16:31) is called a small
+servant of Baal by the man about to destroy Baal's worshipers. The house of Baal he built (16:32) is filled with them,
+broken down, and made a latrine (10:21–27). Yahweh's commendation of Jehu names his house a last time: *you have … done
+to Ahab's house according to all that was in my heart* (10:30). See [[Jehu Destroys the Worship of Baal]] and
+[[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB 1 Kings 16:31–32; 2 Kings
+10:18–30.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -361,6 +371,8 @@ Athaliah's house in Judah is the one branch untouched; her turn is next (11:1, n
   9:16–26, [[Jehu Kills Joram and Ahaziah]]
 - His seventy sons slaughtered in Samaria and their heads laid at Jezreel's gate; all that remained of his house, his
   great men, friends, and priests struck in Jezreel and Samaria — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]
+- *(After his death)* *Ahab served Baal a little*, Jehu's ruse; his house of Baal destroyed — 2 Kings 10:18–30,
+  [[Jehu Destroys the Worship of Baal]]
 
 ## Appears in
 
@@ -438,6 +450,7 @@ Athaliah's house in Judah is the one branch untouched; her turn is next (11:1, n
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; *Ahab had seventy sons*; *Ahab's house*; *all who remained to
   Ahab*.
 - [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]]
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18, 30; *Ahab served Baal a little*; *Ahab's house*.
 
 ## Related people
 

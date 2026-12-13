@@ -295,6 +295,14 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
 **Joshua 12:1–24 — the list of kings.** *The half-tribe of Manasseh* receives part of the east bank from Moses (12:6). See [[The Kings Struck Down]].
 
+**2 Kings 10:32–33 — the east bank lost.** *The Manassites* — here the eastern half-tribe, unqualified are named among the lands [[Hazael]] takes in Jehu's reign:
+*from the Jordan eastward, all the land of Gilead, the Gadites, and the Reubenites, and the Manassites, from Aroer,
+which is by the valley of the Arnon, even Gilead and Bashan* (10:33) — the tribe, not the patriarch, and the territory
+Moses gave, described in the words of the gift — *all Bashan … I gave to the half-tribe of Manasseh* (Deuteronomy
+3:12–13). See [[Jehu Destroys the Worship of Baal]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12–13;
+2 Kings 10:32–33.
+
 ## Timeline / key events
 
 - Born to [[Asenath]] in the seven years of plenty, before the famine — Genesis 41:50,
@@ -376,6 +384,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The March from Sinai]] — Numbers 10:23; in the third camp, under Gamaliel.
 - [[The Twelve Spies]] — Numbers 13:11; Gaddi, and *the tribe of Joseph* attached to Manasseh
 - [[The Kings Struck Down]] — Joshua 12:1–24; the eastern half-tribe.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
 
 ## Related people
 

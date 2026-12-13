@@ -58,6 +58,15 @@ Ahab's report to Jezebel is the last time they are mentioned: *how he had killed
 [[Elijah at Horeb]] and [[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]]. Source:
 stored WEB 1 Kings 18:13; 19:1–2, 10, 14. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Not these men — 2 Kings 10:19
+
+A generation after Kishon, Jehu calls *all the prophets of Baal, all of his worshipers, and all of his priests* to the
+house of Baal in Samaria, and has them killed there (10:19–25). They are not this page's prophets, who died at the
+brook Kishon (1 Kings 18:40); Kings does not say how Baal's prophets were renewed in Israel between the two
+slaughters. *Nəḇîʾê habbaʿal* is in the WLC in seven verses: 1 Kings 18:19, 22, 25, 40; 2 Kings 10:19; Jeremiah 2:8;
+23:13. See [[Jehu Destroys the Worship of Baal]]. Source: stored WEB 1 Kings 18:19–40; 2 Kings 10:19–25. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Summoned by Elijah through Ahab to Mount Carmel, four hundred fifty, with four hundred prophets of the Asherah, *who
@@ -75,6 +84,7 @@ stored WEB 1 Kings 18:13; 19:1–2, 10, 14. Hebrew WLC (OpenScriptures morphhb),
 - [[Cuttings for the Dead - Leviticus 19.28, 21.5, and Deuteronomy 14.1]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
 - [[Elijah at Horeb]] — 1 Kings 19:1–2; *he had killed all the prophets with the sword*; *as the life of one of them*.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:19; named only to be distinguished from Jehu's prophets of Baal.
 
 ## Related people
 

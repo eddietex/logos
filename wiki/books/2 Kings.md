@@ -432,6 +432,25 @@ and Jehu destroys *all who remained to Ahab in Samaria … according to Yahweh's
 [[By Tomorrow About This Time - 1 Kings 19.2, 20.6, and 2 Kings 10.6]], and
 [[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]].
 
+[[Jehu Destroys the Worship of Baal]] (10:18–36) closes the purge and the reign. *Ahab served Baal a little; but Jehu
+will serve him much* (10:18) is a ruse the narrator names at once, *Jehu did deceptively* (10:19). A *great sacrifice*
+and a *solemn assembly for Baal* — the language of Yahweh's feasts, *sanctify* and *assembly* paired elsewhere only in
+Joel — fill the [[House of Baal (Samaria)]] *from one end to another*, an idiom Kings uses again only of Manasseh's
+Jerusalem filled with blood (10:20–21; 21:16). With [[Jehonadab (son of Rechab)]] beside him and the servants of Yahweh
+searched out, Jehu finishes the burnt offering himself and sends in the guard; the worshipers are killed, the pillars
+burned, the pillar and the house broken down and made *a latrine, to this day* (10:23–27; Ketiv *privies*, Qere
+*outgoings*). *Thus Jehu destroyed Baal out of Israel* (10:28). Then the verdict in three voices: the calves at
+[[Bethel]] and [[Dan (city)]] kept (10:29); Yahweh's *you have done well … to the fourth generation* (10:30), fulfilled
+at 15:12; and *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31), the first king's verdict in
+Kings to name the law. [[Hazael]] takes the whole east bank, *from Aroer, which is by the valley of the Arnon, even
+Gilead and Bashan*, in the words of Moses' gift (10:32–33; Deuteronomy 3:12–13), and Jehu dies after twenty-eight years,
+[[Jehoahaz (son of Jehu)]] after him (10:34–36). The pillar Jehoram put away (3:2) beside the one broken here (10:27) stays
+flagged. See [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]],
+[[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]],
+[[Sanctify a Solemn Assembly - 2 Kings 10.20 and Joel 1.14, 2.15]],
+[[From One End to Another - 2 Kings 10.21 and 21.16]], and
+[[To the Fourth Generation - 2 Kings 10.30 and 15.12]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -480,7 +499,7 @@ merge, or reorder them freely.
 - [x] [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–29
 - [x] [[The Death of Jezebel]] — 2 Kings 9:30–37
 - [x] [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17
-- [ ] Jehu Destroys the Worship of Baal — 2 Kings 10:18–36
+- [x] [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36
 - [ ] Athaliah Overthrown and Joash Crowned — 2 Kings 11:1–21
 - [ ] Joash Repairs the Temple — 2 Kings 12:1–16
 - [ ] The End of Joash's Reign — 2 Kings 12:17–21
@@ -517,7 +536,8 @@ merge, or reorder them freely.
 
 ## Key themes
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
-  6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18)
+  6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18);
+  *Thus Jehu destroyed Baal out of Israel*; the golden calves kept (10:28–29)
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
   *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8); *returned to be healed in Jezreel* (8:29)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
@@ -531,7 +551,8 @@ merge, or reorder them freely.
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12); *the whole house of Ahab will perish*;
   *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26); Jezebel thrown down; *the skull,
   the feet, and the palms of her hands* (9:33–37); seventy heads at the gate; *until he left him no one remaining*; the
-  forty-two at Beth Eked (10:7–17)
+  forty-two at Beth Eked (10:7–17);
+  the worshipers of Baal killed in his house; *Yahweh began to cut away parts of Israel* (10:25, 32)
 - [[Vengeance]] — *that I may avenge the blood of my servants the prophets* (9:7); *see my zeal for Yahweh* (10:16)
 - [[Righteousness]] — *You are righteous*, said over two heaps of heads; *Is your heart right?* (10:9, 15)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
@@ -542,7 +563,8 @@ merge, or reorder them freely.
   of Judah; Edom *made a king over themselves* (8:16–24); a frame opened and not closed, and the first queen mother
   named (8:25–29); a king anointed in an inner room; *Jehu is king* (9:1–13); two kings killed in one day; *This is
   treason, Ahaziah!*; an accession dated after a burial (9:14–29); *We will not make any man king*; a dynasty ended by
-  letter (10:1–17)
+  letter (10:1–17);
+  *to the fourth generation*; *all his might*; twenty-eight years (10:30, 34–36)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
@@ -577,7 +599,8 @@ merge, or reorder them freely.
   the king of Syria inquires of Yahweh (8:8); Edom revolts *from under the hand of Judah* (8:20–22)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
-  the city* (6:19); *He told me that you would surely recover* (8:14)
+  the city* (6:19); *He told me that you would surely recover* (8:14);
+  *Jehu did deceptively*, the feigned sacrifice to Baal (10:18–19)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27); *It happened like
   that to him* (7:20); *I will repay you in this plot of ground* (9:26); *as dung on the face of the field* (9:37)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
@@ -600,6 +623,7 @@ merge, or reorder them freely.
 - [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24); *bury her; for she is a king's
   daughter*; *so that they won't say, "This is Jezebel"* (9:34–37)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
+- [[Law and Obedience]] — *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -653,7 +677,8 @@ merge, or reorder them freely.
   his army flees (7:6–7); sick in Damascus, inquires of Yahweh, dies (8:7–15)
 - [[Hazael]] — sent with forty camels' burden; *who is but a dog*; told he will be king; *reigned in his place*
   (8:8–15); *Hazael king of Syria*, at war with Joram and Ahaziah at Ramoth Gilead (8:28–29); against whom Israel keeps
-  Ramoth Gilead (9:14–15)
+  Ramoth Gilead (9:14–15);
+  *struck them in all the borders of Israel* (10:32–33)
 - [[Two Mothers (of Elisha's time)]] — *Help, my lord, O king!*; the boiled son and the hidden one (6:26–29)
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2); trampled
   in the gate (7:17–20)
@@ -671,12 +696,16 @@ merge, or reorder them freely.
 - [[Jehu (son of Nimshi)]] — *To which of us all?*; anointed in an inner room at Ramoth Gilead; charged to strike Ahab's
   house; *Jehu is king* (9:2–13); conspires; *he drives furiously*; *What peace?*; shoots Joram; *Strike him also*
   (9:14–27); *Who is on my side?*; *Throw her down!*; *This is Yahweh's word* (9:32–36); two letters to Samaria; *You
-  are righteous*; *Take them alive!*; *see my zeal for Yahweh* (10:1–17)
-- [[Jehonadab (son of Rechab)]] — *Is your heart right?*; *It is*; rides in Jehu's chariot (10:15–16)
+  are righteous*; *Take them alive!*; *see my zeal for Yahweh* (10:1–17);
+  *Jehu will serve him much*; destroys Baal out of Israel; keeps the calves; *to the fourth generation*;
+  *took no heed*; twenty-eight years (10:18–36)
+- [[Jehonadab (son of Rechab)]] — *Is your heart right?*; *It is*; rides in Jehu's chariot (10:15–16);
+  goes into the house of Baal with Jehu (10:23)
 - [[The Young Prophet (at Ramoth Gilead)]] — *the young man, even the young man, the prophet*; pours the oil, speaks the
   oracle, and flees; *this mad fellow* (9:1–11)
 - [[Ahab (son of Omri)]] — *your master Ahab's house*; *the whole house of Ahab will perish* (9:7–9); *when you and I
-  rode together after Ahab his father* (9:25); *Ahab had seventy sons*; *all who remained to Ahab* (10:1, 17)
+  rode together after Ahab his father* (9:25); *Ahab had seventy sons*; *all who remained to Ahab* (10:1, 17);
+  *Ahab served Baal a little* (10:18)
 - [[Jezebel (daughter of Ethbaal)]] — *at the hand of Jezebel*; *the dogs will eat Jezebel* (9:7, 10); *the prostitution
   of your mother Jezebel and her witchcraft* (9:22); paints her eyes; *Do you come in peace, Zimri?*; thrown down;
   *this cursed woman … a king's daughter* (9:30–37); *the children of the queen* (10:13)
@@ -684,13 +713,19 @@ merge, or reorder them freely.
 - [[Ethbaal]] — *for she is a king's daughter*, unnamed (9:34)
 - [[Bidkar]] — *Bidkar his captain*, who rode with Jehu behind Ahab (9:25)
 - [[Naboth the Jezreelite]] — *the blood of Naboth, and the blood of his sons*; his plot (9:21–26)
+- [[Baal (deity)]] — his prophets, worshipers, and priests gathered and killed; *destroyed … out of Israel* (10:18–28)
+- [[Jeroboam (son of Nebat)]] — *the sins of Jeroboam*, the golden calves in Bethel and Dan (10:29, 31)
+- [[Jehoahaz (son of Jehu)]] — *reigned in his place* (10:35)
+- [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]] — *the Gadites, and the Reubenites, and the Manassites*, whose
+  land Hazael takes (10:33)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
 - [[Samaria]] — the upper room; *the king of Samaria* (1:2–3); *the prophet who is in Samaria* (5:3); *in the middle of
   Samaria* (6:20); besieged; the wall; *in the gate of Samaria* (6:24–7:1); the lepers at the gate; the captain
   trampled in it (7:3–20); Ahab's seventy sons there; *We will not make any man king*; the rest of Ahab's house
-  destroyed (10:1–17)
+  destroyed (10:1–17);
+  the house of Baal destroyed there; Jehu buried there (10:18–28, 35)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
 - [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20); revolts from Judah and makes its own king (8:20–22)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
@@ -702,7 +737,8 @@ merge, or reorder them freely.
   besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15); *the Syrians wounded Joram* (8:28–29)
 - [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
-  water* (6:2–6); the end of the Syrians' trail (7:15)
+  water* (6:2–6); the end of the Syrians' trail (7:15);
+  *from the Jordan eastward*, the land lost to Hazael (10:33)
 - [[Damascus]] — *the rivers of Damascus* (5:12); Elisha comes there; Hazael takes the throne (8:7–15)
 - [[Pharpar]] and [[Amana]] — *Abanah and Pharpar*, the rivers set against the Jordan (5:12)
 - [[House of Rimmon]] — where the king of Syria worships (5:18)
@@ -725,3 +761,7 @@ merge, or reorder them freely.
 - [[Ibleam]] — *which is by Ibleam* (9:27)
 - [[Beth Eked]] — *the shearing house of the shepherds*; the pit (10:12–14)
 - [[Megiddo]] — *He fled to Megiddo, and died there* (9:27)
+- [[House of Baal (Samaria)]] — filled, its worshipers killed, broken down and made a latrine (10:21–27)
+- [[Bethel]] and [[Dan (city)]] — *the golden calves that were in Bethel and that were in Dan* (10:29)
+- [[Gilead]], [[Aroer]], [[The Arnon]], and [[Bashan]] — *from Aroer, which is by the valley of the Arnon, even Gilead
+  and Bashan* (10:33)

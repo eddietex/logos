@@ -25,7 +25,14 @@ he thought of what he was shown. The only other narrative in the WLC where a man
 Ahab's taking up Ben Hadad (1 Kings 20:33). See [[The Slaughter of Ahab's House]] and
 [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]].
 
-**Ahead — not yet ingested.** He goes with Jehu into the house of Baal (2 Kings 10:23).
+### *Jehu went with Jehonadab the son of Rechab into the house of Baal* — 2 Kings 10:23
+
+He is named once more, at the center of the ruse: *Jehu went with Jehonadab the son of Rechab into the house of Baal.
+Then he said to the worshipers of Baal, "Search, and see that none of the servants of Yahweh are here with you, but
+only the worshipers of Baal"* (10:23). The worshipers are made to search their own ranks; the two men who came in
+together are not searched. Kings gives him no word and no act inside the house, and does not name him again — not at
+the killing (10:25), not at the verdict (10:29–31). He is a witness to the zeal Jehu asked him to see (10:16). See
+[[Jehu Destroys the Worship of Baal]]. Source: stored WEB 2 Kings 10:16, 23–31.
 
 ### The house of the Rechabites — Jeremiah 35 *(not yet ingested; WEB checked)*
 
@@ -46,7 +53,7 @@ bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScrip
 ## Timeline / key events
 - Meets Jehu on the road to Samaria; *Is your heart right?*; gives his hand; taken into the chariot to *see my zeal for
   Yahweh* — 2 Kings 10:15–16, [[The Slaughter of Ahab's House]]
-- *(Not yet ingested)* Enters the house of Baal with Jehu — 2 Kings 10:23
+- Enters the house of Baal with Jehu — 2 Kings 10:23, [[Jehu Destroys the Worship of Baal]]
 - *(Not yet ingested)* Remembered as the father whose command the Rechabites keep — Jeremiah 35:6–19
 
 ## Appears in
@@ -54,6 +61,7 @@ bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScrip
 - [[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]]
 - [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]]
 - [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]] — Jehu *greeted* him (10:15)
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:23; goes into the house of Baal with Jehu.
 
 ## Related people
 - [[Jehu (son of Nimshi)]] — who asks after his heart and takes him into the chariot (10:15–16)
@@ -64,3 +72,4 @@ bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScrip
 - [[Righteousness]] — *Is your heart right?* (10:15)
 - [[Law and Obedience]] — his sons' obedience to his command, set against Judah's (Jeremiah 35:14–16)
 - [[Land and Sojourning]] — *all your days you shall dwell in tents* (Jeremiah 35:7)
+- [[Idolatry]] — present at the destruction of Baal's worshipers (10:23)

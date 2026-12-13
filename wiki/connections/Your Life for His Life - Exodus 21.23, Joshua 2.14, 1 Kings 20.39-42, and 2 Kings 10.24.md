@@ -15,7 +15,7 @@ tags: [connection]
 - [[A Prophet Condemns Ahab]] — **1 Kings 20:39, 42** — *If by any means he is missing, then your life shall be for his
   life*; *your life will take the place of his life, and your people take the place of his people* — *nap̄šəḵā taḥaṯ
   nap̄šô* (stored WEB; WLC)
-- **2 Kings 10:24** *(not yet ingested; WEB checked)* — Jehu to his eighty men: *If any of the men whom I bring into
+- [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:24** — Jehu to his eighty men: *If any of the men whom I bring into
   your hands escape, he who lets him go, his life shall be for the life of him* — *nap̄šô taḥaṯ nap̄šô* (WLC)
 
 ## Analysis
@@ -29,7 +29,7 @@ security for an outcome he cannot fully control.
 | **Joshua 2:14** | the spies, to Rahab | her household's safety, if she keeps silent | Rahab's house is spared at Jericho (Joshua 6:22–25) |
 | **1 Kings 20:39** | a soldier, in a prophet's invented case | a prisoner he was set to guard | *he was gone*; the king holds him to the pledge |
 | **1 Kings 20:42** | Ahab, by Yahweh's sentence | Ben Hadad, whom he let go | Ahab dies in battle against Ben Hadad's army (22:31–35); the text does not cite 20:42 |
-| **2 Kings 10:24** | Jehu's eighty men | the worshipers of Baal shut in the house of Baal | *Let no one escape*; they are struck with the sword (10:25, WEB checked; not yet ingested) |
+| **2 Kings 10:24** | Jehu's eighty men | the worshipers of Baal shut in the house of Baal | *Let no one escape*; they are struck with the sword (10:25) |
 
 **The guard's rule.** In 1 Kings 20:39 and 2 Kings 10:24 the formula is a guard's rule: whoever lets a prisoner get
 away dies in his place. In the WLC the second-person form, *nap̄šəḵā taḥaṯ nap̄šô*, is found only in 1 Kings 20:39,
@@ -61,3 +61,13 @@ city* (22:36). *Your life will take the place of his life, and your people take 
 the outcome: the king dies and the people are scattered while Ben Hadad lives. But the narrator does not cite 20:42 at
 the death, and the formula *according to Yahweh's word* (22:38) is attached to the dogs of Elijah's word (21:19). The
 fit is recorded, not asserted. Source: stored WEB 1 Kings 20:34, 42; 21:19; 22:31–38.
+
+### 2 Kings 10:19–25 now ingested — *if he is missing*
+
+In [[Jehu Destroys the Worship of Baal]] the guard's rule comes with the parable's other verb. The prophet's soldier was
+told *If by any means he is missing* — *hippāqēḏ yippāqēḏ*, the niphal of *pāqaḏ* (1 Kings 20:39). Jehu's summons uses
+the same verb of the worshipers: *ʾîš ʾal-yippāqēḏ*, *Let no one be absent … Whoever is absent, he shall not live*
+(10:19). The niphal of *pāqaḏ* is in the WLC in twelve verses, these two among them. In the parable a missing prisoner
+costs the guard his life; in Jehu's order a missing worshiper is threatened with death, then every one who comes is
+killed, and the guards outside are bound by the formula not to let one escape (10:24–25). Source: stored WEB 1 Kings
+20:39; 2 Kings 10:19–25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

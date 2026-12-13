@@ -11,7 +11,7 @@ tags: [connection]
   Samaria.* (stored WEB)
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — *he put away the pillar of Baal that his father had made*; the house is
   not named
-- **2 Kings 10:18–28** *(not yet ingested; WEB checked)* — *Ahab served Baal a little; but Jehu will serve him much*;
+- [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:18–28** — *Ahab served Baal a little; but Jehu will serve him much*;
   *the house of Baal was filled from one end to another*; *they … broke down the house of Baal, and made it a latrine,
   to this day. Thus Jehu destroyed Baal out of Israel.*
 - **2 Kings 11:18** *(not yet ingested; WEB checked)* — in Jerusalem: *All the people of the land went to the house of
@@ -61,3 +61,13 @@ house is still *filled from one end to another* (10:21), its pillars are brought
 Baal* is broken down with it (10:26–27). How the pillar Jehoram removed relates to the one Jehu broke is set out on
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]], not resolved. See
 [[Jehoram King of Israel]]. Source: stored WEB 1 Kings 16:32; 2 Kings 3:2; 10:21–27.
+
+### 2 Kings 10:18–28 now ingested
+
+The breaking is now on [[Jehu Destroys the Worship of Baal]], against the stored WEB and the WLC. The house is filled
+*peh lāpeh*, *from one end to another* (10:21), an idiom used in the WLC only here and of Manasseh's Jerusalem (21:16);
+it has a wardrobe (10:22) and an *ʿîr*, the WEB's *inner shrine* (10:25); it is broken down with *nāṯaṣ*, the law's verb
+for altars (10:27; Deuteronomy 12:3); and the Ketiv calls what it became *maḥărāʾôṯ*, *privies*, the Qere *môṣāʾôṯ*.
+The stored WEB confirms the wording the analysis above checked online. The Jerusalem house (11:18) is still ahead. See [[From One End to Another - 2 Kings 10.21 and 21.16]] and
+[[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]. Source: stored WEB Deuteronomy 12:3; 2 Kings 10:18–28;
+21:16.

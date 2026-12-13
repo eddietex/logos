@@ -195,8 +195,15 @@ word, which he spoke to Elijah* (10:12, 17). The city Omri bought and Ahab ruled
 without a siege. See [[The Slaughter of Ahab's House]]. Source: stored WEB 1 Kings 16:24, 29; 2 Kings 6:24–7:20;
 10:1–17.
 
-**Ahead — not yet ingested.** The house of Baal in Samaria emptied and torn down (10:18–28); Jehu buried in Samaria
-(10:35).
+### *They buried him in Samaria* — 2 Kings 10:18–36
+
+Jehu gathers *all the people* in Samaria and calls every worshiper of Baal in Israel to the capital, where Ahab had
+built Baal's house (10:18–21; 1 Kings 16:32). The house is filled, its worshipers killed, its pillars burned, and the
+house broken down and made *a latrine, to this day* (10:21–27). The city that ended Ahab's house by letter loses his
+temple by the sword. Jehu, who came to Samaria as a usurper, is buried there as a king, *slept with his fathers* —
+*The time that Jehu reigned over Israel in Samaria was twenty-eight years* (10:35–36). See
+[[Jehu Destroys the Worship of Baal]] and [[House of Baal (Samaria)]]. Source: stored WEB 1 Kings 16:32; 2 Kings
+10:18–36.
 
 ## Appears in
 
@@ -230,6 +237,7 @@ without a siege. See [[The Slaughter of Ahab's House]]. Source: stored WEB 1 Kin
   gatekeepers; the camp plundered; prices *in the gate of Samaria*; the captain trampled in the gate.
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:1–17; Ahab's seventy sons there; its leaders submit by letter; Jehu
   destroys the rest of Ahab's house in it.
+- [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36; the house of Baal destroyed there; Jehu buried there after twenty-eight years.
 
 ## Related places
 
@@ -277,3 +285,5 @@ without a siege. See [[The Slaughter of Ahab's House]]. Source: stored WEB 1 Kin
   for a shekel; the captain trampled in the gate — 2 Kings 7:3–20, [[The Lepers and the Lifting of the Siege]]
 - Its rulers, elders, and guardians submit to Jehu by letter and slaughter Ahab's seventy sons; Jehu destroys the rest
   of Ahab's house there — 2 Kings 10:1–17, [[The Slaughter of Ahab's House]]
+- Jehu's assembly for Baal; the worshipers killed in the house of Baal; the house broken down; Jehu buried — 2 Kings
+  10:18–36, [[Jehu Destroys the Worship of Baal]]
