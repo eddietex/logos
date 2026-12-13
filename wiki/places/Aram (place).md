@@ -150,6 +150,16 @@ the camp of the Syrians* (7:16). See [[The Lepers and the Lifting of the Siege]]
 [[Flee When No One Pursues - Leviticus 26.17, 36, Proverbs 28.1, and 2 Kings 7.6-7]]. Source: stored WEB 1 Kings
 10:29; 2 Kings 7:4–16.
 
+### *You will be king over Syria* — 2 Kings 8:7–15
+
+*Benhadad the king of Syria was sick* (8:7). The king of Syria inquires of Israel's God through Israel's prophet,
+*Will I recover from this sickness?* (8:8), and is answered with his death and his successor: *Yahweh has shown me that
+you will be king over Syria* (8:13), said to Hazael, in the words of the commission at Horeb, *limeleḵ ʿal-ʾărām*
+(1 Kings 19:15). Syria's next king is named by Israel's God before he takes the throne, and the evil he will do to
+Israel is named with it (8:12). *Then Hazael reigned in his place* (8:15). See [[Hazael Kills Ben Hadad]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:15;
+2 Kings 8:7–15.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -172,6 +182,7 @@ the camp of the Syrians* (7:16). See [[The Lepers and the Lifting of the Siege]]
   besieged Samaria*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4–16; *the camp of the Syrians*, abandoned at a sound and
   plundered.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Benhadad the king of Syria*; *you will be king over Syria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -201,3 +212,5 @@ the camp of the Syrians* (7:16). See [[The Lepers and the Lifting of the Siege]]
   [[Famine in Besieged Samaria]]
 - Its army hears chariots and horses, flees in the twilight to the Jordan, and leaves its camp to be plundered —
   2 Kings 7:6–16, [[The Lepers and the Lifting of the Siege]]
+- Its sick king inquires of Yahweh by Elisha; Hazael told he will be its king, and reigns in Ben Hadad's place —
+  2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]

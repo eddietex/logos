@@ -1658,6 +1658,16 @@ Here a king of the same house — very likely Ahab's son — gives a field back.
 [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]. Source: stored WEB 1 Samuel 8:14; 1 Kings
 21:16; 2 Kings 6:26–27; 8:3–6.
 
+### *You will be king over Syria* — 2 Kings 8:13–15
+
+Israel's prophet names Syria's next king, in the words of the commission at Horeb, *limeleḵ ʿal-ʾărām* (1 Kings 19:15),
+and without oil (8:13). *Then Hazael reigned in his place* (8:15) — the ordinary formula of succession, used too of
+Baasha and Zimri, who killed their kings and reigned in their place (1 Kings 15:28; 16:10). The servant who called
+himself *a dog* takes the throne the day after he is told of it. Whether he killed his master to take it is the majority
+reading; the text does not name the hand. See [[Hazael Kills Ben Hadad]] and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 2 Kings 8:7–15; 1 Kings 15:28; 16:10;
+19:15.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2026,6 +2036,7 @@ Here a king of the same house — very likely Ahab's son — gives a field back.
 - [[Jehoram King of Israel]] — 2 Kings 3:1–3; the frame, *twelve years*; a graded verdict; no closing frame.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:26–31; *If Yahweh doesn't help you, where could I get help for you?*; no verdict.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; a woman cries to the king, and he restores her house and field.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:13–15; *you will be king over Syria*; *Hazael reigned in his place*.
 
 ## Related themes
 

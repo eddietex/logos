@@ -11,8 +11,8 @@ tags: [connection]
   king over Israel; and anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your place. He who escapes
   from the sword of Hazael, Jehu will kill; and he who escapes from the sword of Jehu, Elisha will kill.*
 - [[The Call of Elisha]] — **1 Kings 19:19** — *Elijah went over to him, and put his mantle on him*
-- **2 Kings 8:7–15** — Elisha at Damascus: *Yahweh has shown me that you will be king over Syria* (8:13); Hazael smothers
-  Ben Hadad, *and Hazael reigned in his place* (8:15) (WEB checked; *not yet ingested*)
+- [[Hazael Kills Ben Hadad]] — **2 Kings 8:7–15** — Elisha at Damascus: *Yahweh has shown me that you will be king over
+  Syria* (8:13); a wet cloth on Ben Hadad's face, *and Hazael reigned in his place* (8:15)
 - **2 Kings 9:1–10** — Elisha sends one of the sons of the prophets to Ramoth Gilead: *pour it on his head, and say,
   "Yahweh says, 'I have anointed you king over Israel'"* (9:3, 6) (WEB checked; *not yet ingested*)
 
@@ -53,3 +53,15 @@ WLC *šālaḵ* with *ʾadderet* is only here. No oil, no word of office, and no
 attendant's *šāraṯ*. Whether the mantle is the anointing, a sign of it, or something other than it is not said, and
 the flag above stands. See [[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB 1 Kings
 19:15–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 8:7–15 now ingested
+
+The second commission is told in [[Hazael Kills Ben Hadad]]. *Elisha came to Damascus* (8:7) — the city, not *the wilderness of
+Damascus* of 19:15 — and the text gives no reason. Hazael comes to him, sent by his sick master; Elisha does not go
+looking for him. The words of Horeb return, *meleḵ ʿal-ʾărām* (8:13; *limeleḵ ʿal-ʾărām*, 19:15), but the verb does
+not: there is no *māšaḥ*, no oil, and no command. Elisha says *Yahweh has shown me that you will be king* — a
+foretelling, not an act. The sword of Hazael is named in the same breath: *the evil that you will do to the children of
+Israel* (8:12). Whether this is the anointing of 19:15, a substitute for it, or something the text leaves undone, it
+does not say, and the flag above stands. Hazael reigns the next day (8:15). See
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB 1 Kings 19:15–17;
+2 Kings 8:7–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

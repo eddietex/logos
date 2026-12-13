@@ -762,6 +762,14 @@ text's. See [[The Blinded Arameans]] and
 [[The Man Whom You Seek - Judges 4.22, 2 Samuel 17.3, and 2 Kings 6.19]]. Source: stored WEB Deuteronomy 27:18;
 Judges 4:22; 2 Kings 6:19.
 
+### *He told me that you would surely recover* — 2 Kings 8:10–14
+
+Hazael is told two things and passes on one (8:14). What he says is true to the words he was given; what he keeps back
+is the half that matters. The prophet's own answer — *Go, tell him, "You will surely recover"* (8:10, Qere) — is read
+as true of the sickness only, as a foreknowledge of what Hazael will say, or as a commissioned false word like the
+*lying spirit* of 1 Kings 22:22 (all reported, none adopted); the Ketiv, *You will not surely recover*, has no such
+problem. See [[Hazael Kills Ben Hadad]]. Source: stored WEB 2 Kings 8:7–15; 1 Kings 22:22.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1040,6 +1048,7 @@ Judges 4:22; 2 Kings 6:19.
 - [[Gehazi's Greed]] — 2 Kings 5:22, 25; *My master has sent me*; *Your servant went nowhere*; *Didn't my heart go
   with you?*
 - [[The Blinded Arameans]] — 2 Kings 6:19; *This is not the way, neither is this the city*.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 14; *Go, tell him, "You will surely recover"*; *He told me that you would surely recover*.
 
 ## Related themes
 

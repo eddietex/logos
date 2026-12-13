@@ -19,8 +19,8 @@ tags: [connection]
   look at such a dead dog as I am?* *(stored WEB)*.
 - [[Ziba and Shimei]] — **2 Samuel 16:9** — Abishai of Shimei: *Why should this dead dog curse my lord the king? Please let me go over and take
   off his head.* *(stored WEB)*.
-- **2 Kings 8:13** — Hazael to Elisha: *But what is your servant, who is but a dog, that he could do this great thing?*
-  *(WEB checked; not yet ingested)*.
+- [[Hazael Kills Ben Hadad]] — **2 Kings 8:13** — Hazael to Elisha: *But what is your servant, who is but a dog, that he could do this
+  great thing?* *(stored WEB)*.
 - [[A Living Dog and the Praise of the Dead]] — **Ecclesiastes 9:4** — *a living dog is better than a dead lion*.
 
 ## Analysis
@@ -95,3 +95,14 @@ him declining to strike a man of Saul's house who is in his power. See [[Ziba an
 The two men of this page meet the king at the same river on the same day. The *dead dog* of 16:9 falls down before him
 and is sworn his life (19:18–23). The *dead dog* of 9:8 says *all my father's house were but dead men* (*ʾanšê-māweṯ*)
 *before my lord the king* (19:28), and is given half his land. Neither uses the word *dog* again. See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 2 Kings 8:13 now ingested
+
+Hazael's words are Mephibosheth's form: *mâ ʿaḇdəḵā*, *what is your servant*, as a question, is in the WLC only at
+2 Samuel 9:8 and 2 Kings 8:13, and both go on to the dog — *such a dead dog as I am*; *hakkeleḇ*, *the dog*. Hazael's
+dog is not dead. The question is *that he could do this great thing* (*haddāḇār haggāḏôl hazzeh*, otherwise only
+1 Samuel 12:16, of Yahweh's thunder), and *this great thing* is the list of atrocities of 8:12. It can be heard as
+horror or as disbelief at his rise; Elisha answers it with the kingdom, as Saul answered David's *dead dog* with *you
+will surely be king* (1 Samuel 24:20). Mephibosheth, abased, was given his grandfather's land; Hazael, abased, takes his
+master's throne the next day (8:15). See [[Hazael Kills Ben Hadad]]. Source: stored WEB 1 Samuel 12:16; 24:20; 2 Samuel 9:8; 2 Kings
+8:12–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

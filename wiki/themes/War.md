@@ -1487,6 +1487,16 @@ ambush on the plan of Ai (7:12; Joshua 8:6); two chariots follow a road *full of
 [[The Edge of the Camp - Judges 7.11-22 and 2 Kings 7.5-8]], and
 [[Flee When No One Pursues - Leviticus 26.17, 36, Proverbs 28.1, and 2 Kings 7.6-7]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *The evil that you will do to the children of Israel* — 2 Kings 8:12
+
+Elisha's list is the stock list of a sack: strongholds burned, young men killed with the sword, *little ones* dashed in
+pieces, *pregnant women* ripped up. *Rāṭaš*, *dash*, is in six verses of the WLC, all of war; *bāqaʿ* with *hārôṯ* in
+four (2 Kings 8:12; 15:16; Hosea 13:16; Amos 1:13). Amos charges Ammon with the same act in Gilead as a crime (1:13);
+Hosea foretells it on Samaria as a sentence (13:16); Menahem of Israel does it at Tiphsah (2 Kings 15:16). Kings does
+not narrate Hazael doing these four things; it narrates his wars (10:32–33; 12:17; 13:3–7, 22). See [[Hazael Kills Ben Hadad]] and
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB 2 Kings 8:7–15; 10:32–33; 12:17; 13:3–7, 22;
+15:16. WEB Hosea 13:16; Amos 1:13 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1776,6 +1786,7 @@ ambush on the plan of Ai (7:12; Joshua 8:6); two chariots follow a road *full of
 - [[Famine in Besieged Samaria]] — 2 Kings 6:24–25; *gathered all his army, and went up and besieged Samaria*; the famine of the
   siege.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6–16; the Syrian camp abandoned at a sound; a feared ambush; the camp plundered.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:12; strongholds, young men, little ones, pregnant women; *the evil that you will do*.
 
 ## Related themes
 

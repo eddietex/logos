@@ -1331,6 +1331,14 @@ the boy, standing by his mother: *this is the woman, and this is her son, whom E
 [[The Shunammite's Land Restored]] and [[To Kill and to Make Alive - Deuteronomy 32.39, 1 Samuel 2.6, and 2 Kings 5.7]].
 Source: stored WEB 2 Kings 4:32–35; 5:7; 8:1–5. Hebrew WLC, 2026-12-12.
 
+### *You will surely recover … he will surely die* — 2 Kings 8:10
+
+*Ḥāyōh tiḥyeh … môṯ yāmûṯ*: the two absolute infinitives set side by side, life and death in one answer. *Ḥāyōh tiḥyeh*
+is in the WLC only here and in Hazael's report (8:14); *môṯ yāmûṯ*, with the qal, only here, in Saul's oath over
+Jonathan (1 Samuel 14:39), and in Nathan's word on David's child (2 Samuel 12:14). The written text (Ketiv) has *You
+will not surely recover*. The man who carries the answer is the one who makes the second half true (8:15). See [[Hazael Kills Ben Hadad]].
+Source: stored WEB 2 Kings 8:7–15; 1 Samuel 14:39; 2 Samuel 12:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1871,6 +1879,7 @@ Source: stored WEB 2 Kings 4:32–35; 5:7; 8:1–5. Hebrew WLC, 2026-12-12.
 - [[Death in the Pot]] — 2 Kings 4:40–41; *Man of God, there is death in the pot!*; *nothing harmful in the pot*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–4; *Why do we sit here until we die?*; *if they kill us, we will only die*.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:5; *how he had restored to life him who was dead*; the son present before the king.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 15; *You will surely recover … he will surely die*; *so that he died*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

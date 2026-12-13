@@ -19,31 +19,60 @@ first of three to be anointed — Hazael, Jehu, Elisha — and the first of thre
 Hazael, Jehu will kill; and he who escapes from the sword of Jehu, Elisha will kill* (19:17). See
 [[Elijah at Horeb]].
 
-**Ahead — not yet ingested.** Elijah does not anoint him. He next appears as Ben Hadad's servant sent to Elisha at
-Damascus with forty camels' burden of gifts; Elisha weeps, tells him *the evil that you will do to the children of
-Israel* and *Yahweh has shown me that you will be king over Syria*; the next day he smothers his master *and Hazael
-reigned in his place* (2 Kings 8:7–15, WEB checked). *In those days Yahweh began to cut away parts of Israel; and Hazael
-struck them in all the borders of Israel* (2 Kings 10:32, WEB checked). See
-[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
+Source: stored WEB 1 Kings 19:15–17. Occurrences from the WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 
-Source: stored WEB 1 Kings 19:15–17. WEB 2 Kings 8:7–15; 10:32 checked at bible-api.com (`translation=web`),
-2026-12-11. Occurrences from the WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+### *Yahweh has shown me that you will be king over Syria* — 2 Kings 8:7–15
+
+Elijah does not anoint him. He next appears as the sick king's man in Damascus, sent to Elisha with *a present in your
+hand* — *every good thing of Damascus, forty camels' burden* — to ask *Will I recover from this sickness?* in his master's
+name, *Your son Benhadad* (8:8–9). He is given no title and no father; he calls himself *your servant* to Elisha (8:13),
+and Ben Hadad is *his master* (8:14). Elisha answers *You will surely recover; however Yahweh has shown me that he
+will surely die* (8:10), then fixes his face on him *until he was ashamed* — the Hebrew does not say whose face or whose
+shame — and weeps (8:11). *Why do you weep, my lord?* The answer is a list of what Hazael will do to Israel: strongholds
+set on fire, young men killed with the sword, little ones dashed in pieces, pregnant women ripped up (8:12). His reply,
+*what is your servant, who is but a dog, that he could do this great thing?*, can be heard as horror or as disbelief at
+his own rise; Elisha answers it with rank, *Yahweh has shown me that you will be king over Syria* (8:13) — the words of
+Horeb (1 Kings 19:15) without oil. He goes back and gives his master the first half of the answer only, *He told me that
+you would surely recover* (8:14). *On the next day* someone — the text does not name him, and most read Hazael — dips a
+thick cloth in water and spreads it on the king's face, *so that he died. Then Hazael reigned in his place* (8:15).
+
+*Ḥăzāʾēl* is commonly glossed *God has seen* or *God sees* (reported). An inscription of Shalmaneser III is commonly read
+to call him *son of a nobody* who seized the throne (reported, not checked). See [[Hazael Kills Ben Hadad]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]], and
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]. Source: stored WEB 1 Kings 19:15; 2 Kings 8:7–15.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+**Ahead — not yet ingested.** Joram of Israel and Ahaziah of Judah fight him at Ramoth Gilead (8:28–29); *Hazael struck
+them in all the borders of Israel … all the land of Gilead* (10:32–33); he takes Gath and sets his face toward
+Jerusalem, and is bought off (12:17–18); Yahweh gives Israel into his hand and his son Ben Hadad's *continually*, and he
+oppresses Israel all the days of Jehoahaz (13:3, 22); Amos: *I will send a fire into the house of Hazael* (Amos 1:4, WEB
+checked). Source: stored WEB 2 Kings 8:28–29; 10:32–33; 12:17–18; 13:3, 22.
 
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Syria, whose sword will fall first — 1 Kings 19:15–17,
   [[Elijah at Horeb]]
+- Sent by the sick Ben Hadad to Elisha with forty camels' burden; told the king will die and he will reign; wept over
+  by Elisha; *who is but a dog*; reports half the answer; the king dies under a wet cloth, *and Hazael reigned in his
+  place* — 2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
 
 ## Appears in
 
 - [[Elijah at Horeb]] — 1 Kings 19:15–17; *anoint Hazael to be king over Syria*; *the sword of Hazael*.
 - [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:8–15; *Your son Benhadad*; *who is but a dog*; *you will be king over Syria*;
+  *reigned in his place*.
+- [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]
+- [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]
+- [[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]]
 
 ## Related people
 
 - [[Elijah the Tishbite]] — commissioned to anoint him (19:15)
 - [[Jehu (son of Nimshi)]] — whose sword follows his (19:17)
-- [[Elisha]] — who will tell him he will be king (2 Kings 8:13, ahead)
+- [[Elisha]] — who weeps over him and tells him he will be king (2 Kings 8:10–13)
+- [[Ben Hadad (of Elisha's time)]] — the master who sends him, and in whose place he reigns (2 Kings 8:7–15)
 
 ## Themes associated
 
@@ -51,3 +80,5 @@ Source: stored WEB 1 Kings 19:15–17. WEB 2 Kings 8:7–15; 10:32 checked at bi
 - [[Prophecy and Vision]]
 - [[The Nations]]
 - [[War]]
+- [[Deception]]
+- [[Mourning and Lament]]

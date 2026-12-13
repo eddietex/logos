@@ -612,6 +612,14 @@ torn robe shows it, and is followed at once by an oath to kill the prophet (6:31
 meant. See [[Famine in Besieged Samaria]] and [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]. Source: stored WEB 1 Kings
 21:27–29; 2 Kings 6:30–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Then the man of God wept* — 2 Kings 8:11–12
+
+The only verse in which Elisha weeps. He weeps before he speaks, and over what has not happened yet: *Because I know the
+evil that you will do to the children of Israel* (8:12). He does not mourn a death, and he does not tear his clothes.
+At his own deathbed a king of Israel weeps over him (13:14). Jesus *saw the city and wept over it*, and foretold its
+children dashed to the ground (Luke 19:41–44, WEB checked); the New Testament does not cite 2 Kings 8. See [[Hazael Kills Ben Hadad]] and
+[[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]. Source: stored WEB 2 Kings 8:7–15; 13:14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -754,6 +762,7 @@ meant. See [[Famine in Besieged Samaria]] and [[Sackcloth on His Flesh - 1 Kings
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:12; *My father, my father*; the clothes torn in two for a master taken alive.
 - [[The Shunammite's Son]] — 2 Kings 4:27–28; *her soul is troubled within her*; *Did I ask you for a son?*
 - [[Famine in Besieged Samaria]] — 2 Kings 6:30; *he tore his clothes*; *sackcloth underneath on his body*.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:11–12; *the man of God wept*; *Why do you weep, my lord?*
 
 ## Related themes
 

@@ -724,6 +724,18 @@ narrated; *at the end of seven years* she returns (8:3). See [[The Shunammite's 
 [[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]. Source: stored WEB Genesis 41; 2 Kings
 5:14; 8:1–3.
 
+### *Yahweh has shown me* — 2 Kings 8:10–13
+
+Elisha is shown two things and says both: the sick king *will surely die*, and the servant asking *will be king over
+Syria* (8:10, 13). *Hirʾanî YHWH*, *Yahweh has shown me*, is the language of the visions of Amos (7:1, 4; 8:1) and
+Jeremiah (24:1; 38:21); in Kings it is only here. At Shunem Elisha had said *Yahweh has hidden it from me* (4:27). What
+he foresees he does not prevent. He weeps, names *the evil that you will do*, and tells its doer he will reign (8:11–13).
+The answer he gives for the king, *You will surely recover; however … he will surely die* (8:10), is read in the Qere as
+a double word and in the Ketiv as a single one (*You will not surely recover*). See [[Hazael Kills Ben Hadad]],
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]], and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 2 Kings 8:7–15. WEB Amos 7:1; Jeremiah 24:1
+checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1036,6 +1048,7 @@ narrated; *at the end of seven years* she returns (8:3). See [[The Shunammite's 
   *tomorrow*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:16–20; *according to Yahweh's word*; *as the man of God had said*; the word repeated in full.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–2; the seven-year famine foretold; *according to the man of God's word*.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:10–13; *Yahweh has shown me*, twice; a death and a kingdom foretold.
 
 ## Related themes
 

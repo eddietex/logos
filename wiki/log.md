@@ -38562,3 +38562,86 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Psalm 71:19; 105:16–17; 106:21; Nehemiah 5:1–5, 7, 11; Esther 6:1–4; Jeremiah 32:44;
 34:14, 17; 42:15–17, 22; 44:12; Ezekiel 36:29; Haggai 1:11; 1 Chronicles 21:12 checked at bible-api.com; nothing
 fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 8.7-15 — Hazael Kills Ben Hadad
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 8:7–15.
+Created [[Hazael Kills Ben Hadad]]. WLC checks: *ḥāyâ* + *ḥŏlî* in four verses (2 Kings 1:2; 8:8, 9; Isaiah 38:9);
+*ḥāyōh tiḥyeh* only 8:10, 14 (*ḥāyōh yiḥyeh* Ezekiel 18:9, 17, 19, 21; 33:13); qal *môṯ yāmûṯ* only 1 Samuel 14:39;
+2 Samuel 12:14; 2 Kings 8:10; Ketiv *lōʾ* / Qere *lô* at 8:10; hiphil *rāʾâ* + 1cs + Yahweh in 2 Kings 8:10, 13; Amos
+7:1, 4; 8:1; Jeremiah 24:1; 38:21; Ezekiel 11:25; Zechariah 2:3 (WEB 1:20), with 2 Samuel 15:25, Numbers 23:3, Jeremiah
+11:18, and Zechariah 3:1 in other senses, in Kings only 8:10, 13; *ʿaḏ-bōš* / *ʿaḏ-bôš* only Judges 3:25; 2 Kings 2:17;
+8:11; *bāḵâ* with Elisha as subject only 8:11 (*bāḵâ* + Elisha's name only 13:14, Joash weeping); *miḇṣār* + *ʾēš* only
+8:12; *rāṭaš* in six verses (2 Kings 8:12; Hosea 10:14; 14:1; Isaiah 13:16, 18; Nahum 3:10), with *ʿôlēl* in four
+(Hosea 10:14 and Isaiah 13:18 drop out), *ʿôlēl* + *nāp̄aṣ* only Psalm 137:9; *bāqaʿ* + *hārôṯ* in four (2 Kings 8:12;
+15:16; Hosea 14:1; Amos 1:13); *mâ ʿaḇdəḵā* as a question only 2 Samuel 9:8 and 2 Kings 8:13, both with *keleḇ*;
+*haddāḇār haggāḏôl hazzeh* only 1 Samuel 12:16 and 2 Kings 8:13; *kol-ṭûḇ* + *gāmāl* only Genesis 24:10 and 2 Kings 8:9;
+*minḥâ* + *gāmāl* only 8:9; *binḵā ben-hăḏaḏ* only 8:9; *maḵbēr* only 8:15; *ṭāḇal* + *mayim* in five verses (Leviticus
+14:6, 51; Numbers 19:18; Joshua 3:15; 2 Kings 8:15); *dûš* in Kings and Amos only 2 Kings 13:7 and Amos 1:3; Hazael's
+name in twenty-one verses, Ben Hadad's in twenty-four.
+
+New: connections [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]] (`verbal-parallel`) and
+[[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]] (`thematic-parallel`). No new person, place, or
+theme pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Healing, Prophecy and Vision, Kingship and
+Empire, War, Life and Death, Mourning and Lament, The Nations, and Deception extended; key people Elisha and Ben Hadad
+(of Elisha's time) extended, Hazael added; key places Aram (place) and Damascus extended); people [[Hazael]] ("ahead"
+paragraph replaced by a full section and a shorter "ahead" for 8:28–13:25), [[Ben Hadad (of Elisha's time)]] (filing
+note settled; new section; "ahead" reference at 7:15 resolved), and [[Elisha]] ("ahead" section split: new 8:7–15
+section, Jehu's anointing kept ahead); places [[Damascus]] ("ahead" reference resolved; new section) and
+[[Aram (place)]] (new section); themes [[Prophecy and Vision]], [[Kingship and Empire]], [[Healing]], [[Life and Death]],
+[[Deception]], [[Mourning and Lament]], [[War]], and [[The Nations]] (new section and key passage each); connections
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]], and
+[[A Dead Dog - David at En Gedi, Mephibosheth, and Shimei]] ("not yet ingested" entries linked; a section each),
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]] (a section). Indexes:
+[[books/index|Books]] (2 Kings 18 / 58); people (Ben Hadad (of Elisha's time) and Elisha in A–E; Hazael in F–M, its
+"ahead" text replaced); places (Damascus, Aram (place)); themes (the eight above); connections (Dash Their Little Ones
+and He Wept Over What Was Coming new in D–H; Anoint Hazael in A–C, A Dead Dog in D–H, and Will the Child Recover and
+Yahweh Has Hidden It in T–Z extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 644 passages, 605
+people, 691 places, 88 themes, 1398 connections).
+
+Judgment calls: boundary kept as planned, 8:7–15 (8:16 opens Jehoram of Judah's regnal frame). Title kept from the plan,
+*Hazael Kills Ben Hadad*, although 8:15 does not name who took the cloth; the majority reading, flagged on the page. No
+collision. The sick king filed on [[Ben Hadad (of Elisha's time)]], as that page anticipated: the narrative runs on from
+the siege of 6:24 with no change of reign; a filing decision, not an identification. *Benhadad the son of Hazael*
+(13:3, 24–25) will take his own page when reached. No pages for the extra-biblical Shalmaneser III or Hadad-ezer
+(Adad-idri); both reported on the passage page and not checked. [[Elijah the Tishbite]] listed as not present and not
+revised. [[God]] not revised, following the practice of the 2 Kings ingests so far. Themes chosen: Prophecy and Vision,
+Kingship and Empire, Healing, Life and Death, Deception, Mourning and Lament, War, The Nations. Kept on the passage page
+rather than given connection pages: *ʿaḏ-bōš* (Judges 3:25; 2 Kings 2:17); *kol-ṭûḇ* with camels (Genesis 24:10);
+*your son* as a client's word (1 Samuel 25:8; 2 Kings 16:7); *môṯ yāmûṯ* (1 Samuel 14:39; 2 Samuel 12:14); *ṭāḇal* and
+Naaman (5:14); *reigned in his place* of usurpers (1 Kings 15:28; 16:10); *haddāḇār haggāḏôl hazzeh* (1 Samuel 12:16).
+The Luke 19 page is filed as a thematic parallel and explicitly not as an allusion; the Septuagint and Luke's Greek
+were not checked. Linked from new or revised pages but not revised: [[A Wife for Isaac]], [[Abraham's Servant]],
+[[Two Presents to a Feared Brother - Jacob's Minchah to Esau and to Egypt]], [[Naaman Healed]],
+[[Famine in Besieged Samaria]], [[Elisha Heals the Waters of Jericho]], [[Ehud and Eglon]],
+[[David's Kindness to Mephibosheth]], [[Nathan's Parable]], [[Nadab and Baasha of Israel]], [[Elah, Zimri, and Omri]],
+[[Ahaziah Inquires of Baal Zebub]], [[Elijah at Horeb]], [[Judgment]], and
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]].
+
+Contradiction flagged and corrected in the open: none found against existing pages. The table on
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]] gives the outcome
+as *Hazael smothers him*, and the connection [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]
+said *Hazael smothers Ben Hadad*; both are the majority reading of an unnamed subject at 8:15. The Anoint Hazael bullet
+was rewritten to *a wet cloth on Ben Hadad's face*; the Will the Child Recover table was left as written, and its new
+section records that the text does not name the hand.
+
+Flagged, recorded, and left open: why Elisha came to Damascus; whether he took the forty camels; the Ketiv/Qere at 8:10
+and the readings of the Qere; who looked and who was ashamed at 8:11; *dog* as horror or disbelief; who took the cloth
+at 8:15; whether Elisha's word to Hazael counts as the anointing of 1 Kings 19:15. Tension recorded, not resolved: *You
+will surely recover … he will surely die* (Qere), carried by the man who makes it true; the prophet weeps over the evil
+and tells its doer he will reign. Reported, not adopted: Elisha sent by Elijah's commission; the readings of the Qere and
+of 8:11; *dog* as disbelief; the king taking the cloth himself; *maḵbēr* as cognate with *kəḇîr*; Eliezer of Damascus as
+the servant of Genesis 24; *Ḥăzāʾēl* as *God has seen*; Shalmaneser III's *son of a nobody*; the Tel Dan stele as
+Hazael's.
+
+Ketiv/Qere at 8:10 (*lōʾ* / *lô*). WEB and WLC agree in versification. Translation notes: *recover* for *ḥāyâ*; *settled
+his gaze steadfastly on him, until he was ashamed* for *wayyaʿămēḏ ʾeṯ-pānāyw wayyāśem ʿaḏ-bōš*; *thick cloth* for
+*maḵbēr*.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Isaiah 13:16; 38:9; Jeremiah 24:1; Hosea 10:14; 13:16; Amos 1:3–5, 13; 7:1; Nahum
+3:10; Psalm 137:9; Luke 19:41–44 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh`
+clean (baseline 50 not-yet-started book pages).

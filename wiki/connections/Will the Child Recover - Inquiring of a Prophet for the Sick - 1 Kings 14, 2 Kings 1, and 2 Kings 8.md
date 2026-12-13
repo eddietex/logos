@@ -14,9 +14,8 @@ tags: [connection]
   honey to *inquire* of Ahijah *what will become of the child*
 - [[Ahaziah Inquires of Baal Zebub]] — **2 Kings 1:2–17** — Ahaziah, *sick*, sends *to inquire of Baal Zebub, the god
   of Ekron, whether I will recover of this sickness*; Elijah meets the messengers
-- **2 Kings 8:7–15** *(not yet ingested; WEB checked)* — Ben Hadad, *sick*, sends Hazael with *a present … forty
-  camels'
-  burden* to *inquire of Yahweh by* Elisha, *Will I recover from this sickness?*
+- [[Hazael Kills Ben Hadad]] — **2 Kings 8:7–15** — Ben Hadad, *sick*, sends Hazael with *a present … forty camels' burden* to
+  *inquire of Yahweh by* Elisha, *Will I recover from this sickness?*
 
 ## Analysis
 
@@ -79,3 +78,15 @@ Ahab, *Please inquire first for Yahweh's word* (1 Kings 22:5). And as in the oth
 *according to Yahweh's word which Elijah had spoken* (1:17). See [[Ahaziah Inquires of Baal Zebub]] and
 [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. Source: stored WEB 1 Kings 14:1–6; 22:5;
 2 Kings 1:2–17; 8:8–9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### The king of Syria who sent to Yahweh — 2 Kings 8:7–15, now ingested
+
+The third scene asks Ahaziah's question in Ahaziah's words, *haʾeḥyeh mēḥŏlî zeh* (8:8, 9; 1:2) — *ḥāyâ* with *ḥŏlî* is
+in the WLC only in those verses and Isaiah 38:9 — and reverses his address: Israel's king sent to the god of Ekron, and
+Syria's king sends to Israel's God. The gift is the largest in the set, *every good thing of Damascus, forty camels'
+burden* (8:9), and the text does not say that Elisha took it. The answer is death, as in every scene in the set, but it
+is given doubled — *You will surely recover; however Yahweh has shown me that he will surely die* (8:10; the Ketiv reads
+*not*) — and the messenger passes on only the first half (8:14). The sickness is again only the occasion. The oracle is
+about the successor, and the successor is the man who asked it. Ben Hadad does not die of the sickness: a wet cloth is
+spread on his face (8:15). See [[Hazael Kills Ben Hadad]]. Source: stored WEB 2 Kings 1:2; 8:7–15. WEB Isaiah 38:9 checked at
+bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

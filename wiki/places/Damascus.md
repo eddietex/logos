@@ -76,8 +76,8 @@ Israel. See [[Abijam and Asa of Judah]] and [[Ben Hadad (son of Tabrimmon)]]. So
 At Horeb Yahweh sends Elijah back: *Go, return on your way to the wilderness of Damascus. When you arrive, anoint
 Hazael to be king over Syria* (19:15). *Midbar dammeśeq* is a name the WLC has only here; the text does not say where
 it lies or why Elijah is to go there. The city that has been the seat of Rezon and of Ben Hadad (11:24; 15:18) is now
-where an Israelite prophet is sent to name its next king. Elisha, not Elijah, will come *to Damascus* and tell Hazael
-he will reign (2 Kings 8:7–13, WEB checked; ahead). See [[Elijah at Horeb]] and [[Hazael]]. Source: stored WEB 1 Kings
+where an Israelite prophet is sent to name its next king. Elisha, not Elijah, comes *to Damascus* and tells Hazael
+he will reign (2 Kings 8:7–13; see the section below). See [[Elijah at Horeb]] and [[Hazael]]. Source: stored WEB 1 Kings
 11:24; 15:18; 19:15. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
 ### *Streets for yourself in Damascus* — 1 Kings 20:34
@@ -97,6 +97,19 @@ Rimmon* where he worships (5:18) is placed in Damascus by inference — see [[Ho
 Jordan, asks for Israel's earth to take back with him (5:17). See [[Naaman Healed]]. Source: stored WEB 2 Kings
 5:10–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Elisha came to Damascus* — 2 Kings 8:7–15
+
+The first scene of Kings set inside the city. *Wayyāḇōʾ ʾĕlîšāʿ dammeśeq* (8:7): the Israelite prophet whom an army of
+Syria went to take at Dothan (6:13–14) comes to its capital, and the sick king hears it as news, *The man of God has
+come here*. The present sent out to him is *every good thing of Damascus, forty camels' burden* (8:9) — *kol-ṭûḇ*, *every
+good thing*, with camels, in the WLC only here and in the gifts Abraham's servant took to Aram Naharaim (Genesis 24:10);
+Abram's steward was *Eliezer of Damascus* (Genesis 15:2), but whether he is that servant the text does not say. The
+commission of 1 Kings 19:15 sent Elijah *to the wilderness of Damascus*; in the city, Elisha tells Hazael *you will be
+king over Syria* (8:13), and *Hazael reigned in his place* (8:15). From here Damascus is Hazael's, and the seat of the
+wars of 2 Kings 10–13; Amos names *the house of Hazael* and *the palaces of Ben Hadad* together (Amos 1:4, WEB checked).
+See [[Hazael Kills Ben Hadad]] and [[Hazael]]. Source: stored WEB Genesis 15:2; 24:10; 1 Kings 19:15; 2 Kings 6:13–14;
+8:7–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Appears in
 
 - [[David's Victories and Officials]] — 2 Samuel 8:5–6; its Arameans help Hadadezer, are struck, and are garrisoned.
@@ -111,6 +124,8 @@ Jordan, asks for Israel's earth to take back with him (5:17). See [[Naaman Heale
 - [[Elijah at Horeb]] — 1 Kings 19:15; *the wilderness of Damascus*, where Elijah is sent to anoint Hazael.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *You shall make streets for yourself in Damascus*.
 - [[Naaman Healed]] — 2 Kings 5:12; *Abanah and Pharpar, the rivers of Damascus*.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Elisha came to Damascus*; *every good thing of Damascus*; Hazael
+  reigns.
 
 ## Related places
 
@@ -137,3 +152,5 @@ Jordan, asks for Israel's earth to take back with him (5:17). See [[Naaman Heale
 - Ben Hadad, defeated at Aphek, grants Ahab *streets* in Damascus by covenant — 1 Kings 20:34,
   [[Ahab's Wars with Ben Hadad]]
 - Naaman sets its rivers against the Jordan — 2 Kings 5:12, [[Naaman Healed]]
+- Elisha comes to the city; the sick Ben Hadad sends Hazael to him; the king dies, *and Hazael reigned in his place*
+  — 2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]

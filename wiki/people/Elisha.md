@@ -317,10 +317,27 @@ without his being there, as his word ended the siege without him (7:16–20). Se
 2 Kings 7:16–20; 8:1–6. WEB Psalm 105:16 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The man of God wept* — 2 Kings 8:7–15
+
+*Elisha came to Damascus* (8:7). The text gives no reason; that he came to carry out Elijah's commission, *anoint Hazael
+to be king over Syria* (1 Kings 19:15), is a common inference (reported, not adopted). The sick Ben Hadad sends Hazael
+with forty camels' burden to *inquire of Yahweh by him* (8:8–9); whether Elisha takes the gift, after refusing Naaman's
+on oath (5:16), is not said. His answer is double — *Go, tell him, "You will surely recover;" however Yahweh has shown me
+that he will surely die* (8:10; the Ketiv reads *not*) — and *Yahweh has shown me*, the vision language of Amos and
+Jeremiah, is in Kings only here, twice (8:10, 13). At Shunem he had said *Yahweh has hidden it from me* (4:27). He fixes
+his face *until he was ashamed*, *and the man of God wept* (8:11): the only verse in which Elisha weeps. *Because I know
+the evil that you will do to the children of Israel* — strongholds, young men, little ones, pregnant women (8:12). To
+Hazael's *who is but a dog*, he answers *Yahweh has shown me that you will be king over Syria* (8:13), and says no more:
+no oil, no command, no rebuke. See [[Hazael Kills Ben Hadad]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]], and
+[[Yahweh Has Hidden It from Me - Genesis 18.17, 2 Kings 4.27, and Amos 3.7]]. Source: stored WEB 1 Kings 19:15; 2 Kings
+4:27; 5:16; 8:7–15. WEB Amos 7:1; Jeremiah 24:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ### Ahead — not yet ingested
 
-He tells Hazael he will be king over Syria
-(2 Kings 8:13), and sends the prophet who anoints Jehu (2 Kings 9:1–3). See
+He sends the prophet who anoints Jehu (2 Kings 9:1–3). See
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
 
 ## Timeline / key events
@@ -365,6 +382,9 @@ He tells Hazael he will be king over Syria
   trampled *as the man of God had said* — 2 Kings 7:16–20, [[The Lepers and the Lifting of the Siege]]
 - Warns the Shunammite of a seven-year famine, *Yahweh has called for a famine*; his *great things* told to the king by
   Gehazi as she arrives; her land restored — 2 Kings 8:1–6, [[The Shunammite's Land Restored]]
+- At Damascus, asked by Hazael for the sick Ben Hadad *Will I recover?*; *You will surely recover; however … he will
+  surely die*; weeps; names the evil Hazael will do; *you will be king over Syria* — 2 Kings 8:7–13,
+  [[Hazael Kills Ben Hadad]]
 
 ## Appears in
 
@@ -467,6 +487,10 @@ He tells Hazael he will be king over Syria
   has done*.
 - [[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]
 - [[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–13; *Yahweh has shown me*; *the man of God wept*; *you will be king over
+  Syria*.
+- [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]
+- [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]
 
 ## Related people
 
@@ -477,7 +501,8 @@ He tells Hazael he will be king over Syria
   at Gilgal and cry *death in the pot* (4:38–40); very likely the hundred men he feeds (4:43–44); who outgrow their
   place before him, take him with them to the Jordan, and one of whom he spares a borrowed axe head (6:1–7)
 - [[Joshua (son of Nun)]] — *Moses' servant* before he was Moses' successor; the same verb, *šāraṯ*
-- [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17)
+- [[Hazael]] and [[Jehu (son of Nimshi)]] — the two kings named with him, and the swords before his (19:15–17); Hazael,
+  whom he weeps over and tells he will be king over Syria (2 Kings 8:10–13)
 - [[Jehoram (son of Ahab)]] and [[Jehoshaphat (son of Asa)]] — the king he will not look at, and the king for whose
   sake he speaks (2 Kings 3:13–14)
 - [[Mesha (king of Moab)]] — the king whose land his word gives into the kings' hand (3:18)
@@ -494,7 +519,8 @@ He tells Hazael he will be king over Syria
   sends an army to Dothan to take him (6:8–14)
 - [[King's Captain (at Samaria)]] — who says *if Yahweh made windows in heaven*, and is told he will see and not eat
   (7:2)
-- [[Ben Hadad (of Elisha's time)]] — whose siege of Samaria he sits through, and whose lifting he foretells (6:24–7:1)
+- [[Ben Hadad (of Elisha's time)]] — whose siege of Samaria he sits through, and whose lifting he foretells (6:24–7:1);
+  who sends to him from his sickbed, and whose death he foresees (8:7–10)
 
 ## Themes associated
 

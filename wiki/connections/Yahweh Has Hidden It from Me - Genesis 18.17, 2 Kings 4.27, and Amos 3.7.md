@@ -70,3 +70,14 @@ the prophet's *heart* going, 6:12 has a foreign king's servant crediting the pro
 revealing *his secret to his servants the prophets* (Amos 3:7). See
 [[The Room of the Bed - Exodus 8.3, 2 Samuel 4.7, Ecclesiastes 10.20, and 2 Kings 6.12]]. Source: stored WEB 2 Kings
 6:9–12. WEB Amos 3:7 checked at bible-api.com, 2026-12-12.
+
+### *Yahweh has shown me* — 2 Kings 8:10, 13
+
+The other side of 4:27. At Damascus Elisha says twice *hirʾanî YHWH*, *Yahweh has shown me* — that the king *will
+surely die*, and that Hazael *will be king over Syria* (8:10, 13). The hiphil of *rāʾâ* with Yahweh as subject and the
+prophet as object is the language of the visions of Amos, *Thus the Lord Yahweh showed me* (7:1, 4; 8:1, WEB checked),
+and Jeremiah (24:1; 38:21); in Kings it is only here. At Shunem the thing hidden was a mother's grief; at Damascus the
+thing shown is a slaughter in Israel (8:12), and Elisha weeps at it (8:11). Amos's *he reveals his secret to his servants
+the prophets* (3:7) stands at the head of the book whose first oracle is *I will send a fire into the house of Hazael*
+(1:4, WEB checked). See [[Hazael Kills Ben Hadad]]. Source: stored WEB 2 Kings 4:27; 8:10–13. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-12.

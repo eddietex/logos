@@ -311,6 +311,22 @@ David restored Saul's land to Mephibosheth (2 Samuel 9:7). Whether the scene com
 [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]], and
 [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]].
 
+[[Hazael Kills Ben Hadad]] (8:7–15) is where Horeb's first commission, *anoint Hazael to be king over Syria* (1 Kings
+19:15), comes due — in [[Damascus]], through [[Elisha]], and without oil. *Elisha came to Damascus*, and the sick king,
+filed on [[Ben Hadad (of Elisha's time)]], sends [[Hazael]] with forty camels' burden of *every good thing of Damascus*
+to *inquire of Yahweh by him, saying, "Will I recover from this sickness?"* (8:7–9) — Ahaziah's question to Baal Zebub
+(1:2), put now by a Syrian king to Israel's God. *Go, tell him, "You will surely recover;" however Yahweh has shown me
+that he will surely die* (8:10); the written text reads *not* for *to him*, and the page records both. Elisha stares
+*until he was ashamed*, weeps, and names *the evil that you will do to the children of Israel* — strongholds burned,
+young men killed, little ones dashed, pregnant women ripped up (8:11–12). *What is your servant, who is but a dog, that
+he could do this great thing?* — *Yahweh has shown me that you will be king over Syria* (8:13). Hazael reports the first
+half, and *on the next day* a wet cloth on the king's face, *so that he died. Then Hazael reigned in his place* (8:14–15);
+who held the cloth the text does not name. See
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]],
+[[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]], and
+[[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -352,7 +368,7 @@ merge, or reorder them freely.
 - [x] [[Famine in Besieged Samaria]] — 2 Kings 6:24–7:2
 - [x] [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–20
 - [x] [[The Shunammite's Land Restored]] — 2 Kings 8:1–6
-- [ ] Hazael Kills Ben Hadad — 2 Kings 8:7–15
+- [x] [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15
 - [ ] Jehoram King of Judah — 2 Kings 8:16–24
 - [ ] Ahaziah King of Judah — 2 Kings 8:25–29
 - [ ] Jehu Anointed King — 2 Kings 9:1–13
@@ -398,20 +414,21 @@ merge, or reorder them freely.
 - [[Idolatry]] — the king inquires of *Baal Zebub, the god of Ekron*; *Is it because there is no God in Israel?* (1:2–3,
   6, 16); *neither burnt offering nor sacrifice to other gods*; *the house of Rimmon* (5:17–18)
 - [[Healing]] — *whether I will recover of this sickness*; *you will surely die* (1:2, 4); *heal him of his leprosy*;
-  *his flesh was restored like the flesh of a little child* (5:3–14)
+  *his flesh was restored like the flesh of a little child* (5:3–14); *Will I recover from this sickness?* (8:8)
 - [[Prophecy and Vision]] — the sentence said three times and fulfilled, *according to Yahweh's word which Elijah had
   spoken* (1:4, 6, 16–17); *Didn't my heart go with you?* (5:26); *the words that you speak in your bedroom* (6:12);
   *the sound of his master's feet*; *Tomorrow about this time* (6:32–7:1); *according to Yahweh's word*; *as the man of
-  God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2)
+  God had said* (7:16–20); a seven-year famine foretold; *according to the man of God's word* (8:1–2);
+  *Yahweh has shown me*, a death and a kingdom (8:10, 13)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12)
 - [[Compassion and Mercy]] — *let my life … be precious in your sight*; the third captain spared (1:13–15); *You shall
   not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27); *Restore all that was
-  hers* (8:6)
+  hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
-  plundered (7:6–16)
+  plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
@@ -425,11 +442,12 @@ merge, or reorder them freely.
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
 - [[Holiness]] — *a holy man of God* (4:9)
 - [[Life and Death]] — the son dead at noon, and warmed back to life (4:20, 34–35); *there is death in the pot!* (4:40); *if they kill us, we
-  will only die* (7:4); *how he had restored to life him who was dead* (8:5)
+  will only die* (7:4); *how he had restored to life him who was dead* (8:5);
+  *You will surely recover … he will surely die* (8:10)
 - [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33); *Yahweh, please open his eyes*; *strike this
   people with blindness* (6:17–20)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27); torn clothes over *sackcloth underneath on his
-  body* (6:30)
+  body* (6:30); *the man of God wept* (8:11)
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44); a donkey's head for eighty pieces of silver;
   flour for a shekel *tomorrow* (6:25; 7:1), and sold so (7:16); *Yahweh has called for a famine … for seven years*;
@@ -437,10 +455,11 @@ merge, or reorder them freely.
 - [[Festivals and First Fruits]] — *bread of the first fruits*, brought to the man of God and given to the people (4:42)
 - [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
   as snow* (5:27); four lepers at the gate (7:3)
-- [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15)
+- [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15);
+  the king of Syria inquires of Yahweh (8:8)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
-  the city* (6:19)
+  the city* (6:19); *He told me that you would surely recover* (8:14)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27); *It happened like
   that to him* (7:20)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
@@ -477,7 +496,8 @@ merge, or reorder them freely.
   you?* (5:26); *I will go*; *Where did it fall?*; makes the iron float (6:3–7); warns the king; *Don't be afraid*; prays for sight and
   blindness; *Set bread and water before them* (6:9–22); *this son of a murderer*; *Tomorrow about this time*; *you
   will see it with your eyes, but will not eat of it* (6:32–7:2); the word fulfilled in his absence (7:16–20); warns the
-  Shunammite of seven years of famine; his *great things* told to the king (8:1–5)
+  Shunammite of seven years of famine; his *great things* told to the king (8:1–5);
+  at Damascus, weeps, and tells Hazael he will reign (8:7–13)
 - [[King of Edom (of Jehoshaphat's time)]] — the third king, unnamed (3:9, 12, 26)
 - [[Mesha's Son]] — *his oldest son who would have reigned in his place* (3:27)
 - [[Prophet's Widow (of Elisha's time)]] — *Your servant has nothing in the house, except a pot of oil* (4:1–7)
@@ -501,7 +521,9 @@ merge, or reorder them freely.
 - [[Elisha's Servant (at Dothan)]] — *Alas, my master! What shall we do?*; his eyes opened to the fire (6:15–17)
 - [[Rimmon (deity)]] — *the house of Rimmon* (5:18)
 - [[Ben Hadad (of Elisha's time)]] — *gathered all his army, and went up and besieged Samaria* (6:24); not named when
-  his army flees (7:6–7)
+  his army flees (7:6–7); sick in Damascus, inquires of Yahweh, dies (8:7–15)
+- [[Hazael]] — sent with forty camels' burden; *who is but a dog*; told he will be king; *reigned in his place*
+  (8:8–15)
 - [[Two Mothers (of Elisha's time)]] — *Help, my lord, O king!*; the boiled son and the hidden one (6:26–29)
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2); trampled
   in the gate (7:17–20)
@@ -522,11 +544,11 @@ merge, or reorder them freely.
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
 - [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2); whose bands stop raiding (6:23); whose army
-  besieges Samaria (6:24), and flees from its camp (7:6–16)
+  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15)
 - [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
   water* (6:2–6); the end of the Syrians' trail (7:15)
-- [[Damascus]] — *the rivers of Damascus* (5:12)
+- [[Damascus]] — *the rivers of Damascus* (5:12); Elisha comes there; Hazael takes the throne (8:7–15)
 - [[Pharpar]] and [[Amana]] — *Abanah and Pharpar*, the rivers set against the Jordan (5:12)
 - [[House of Rimmon]] — where the king of Syria worships (5:18)
 - [[The Hill Country of Ephraim]] — where Gehazi's invented young men came from (5:22)

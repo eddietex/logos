@@ -992,6 +992,13 @@ foreigners the northern prophets were sent to (Luke 4:25–27). See [[Naaman Hea
 [[Many Lepers in Israel - 2 Kings 5 and Luke 4.27, 17.12-19]]. Source: stored WEB 2 Kings 5:1–19. WEB Luke 4:25–27
 checked at bible-api.com, 2026-12-12.
 
+### *Inquire of Yahweh by him* — 2 Kings 8:7–13
+
+A king of Syria, sick in Damascus, sends to *inquire of Yahweh* by an Israelite prophet (8:8). In 2 Kings 1 a king of
+Israel, sick in Samaria, sent to inquire of Baal Zebub, and was asked *Is it because there is no God in Israel?* (1:3).
+The king of Syria calls himself the prophet's *son* (8:9). Yahweh, through the prophet, names Syria's next king (8:13).
+See [[Hazael Kills Ben Hadad]] and [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. Source: stored WEB 2 Kings 8:7–15; 1:2–3.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1383,6 +1390,7 @@ checked at bible-api.com, 2026-12-12.
 - [[The Campaign Against Moab]] — 2 Kings 3:4–27; Moab's tribute and rebellion; Edom in the alliance; the land ruined
   and not retaken.
 - [[Naaman Healed]] — 2 Kings 5:1–19; a Syrian commander healed; *no God in all the earth, but in Israel*.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:8–13; the king of Syria inquires of Yahweh; *you will be king over Syria*.
 
 ## Related themes
 

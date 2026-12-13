@@ -226,6 +226,15 @@ child* (5:14) — the verb of Moses' hand made whole (Exodus 4:7). The prophet i
 [[His Flesh Restored - Exodus 4.7, 2 Kings 5.14, and Job 33.25]]. Source: stored WEB Exodus 4:7; Numbers 12:14–15;
 Deuteronomy 32:39; 2 Kings 5:3–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Will I recover from this sickness?* — 2 Kings 8:7–10
+
+The third king in Kings to send and ask whether the sick will live (after 1 Kings 14 and 2 Kings 1), and the second to
+ask it in these words: *haʾeḥyeh mēḥŏlî zeh* (8:8, 9; Ahaziah's, 1:2). He is a king of Syria, and he asks Israel's God.
+The answer is the one the others got: *he will surely die* (8:10) — after *You will surely recover* in the Qere, which
+some read as true of the sickness and not of the man (reported, not adopted). He is not healed, and he does not die of
+the sickness. See [[Hazael Kills Ben Hadad]] and
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]]. Source: stored WEB 2 Kings 8:7–15.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -273,6 +282,8 @@ Deuteronomy 32:39; 2 Kings 5:3–14. Hebrew WLC (OpenScriptures morphhb), all 39
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:2–4, 17; *whether I will recover of this sickness*; *you will surely die*.
 - [[Naaman Healed]] — 2 Kings 5:1–19; *Am I God … to heal a man of his leprosy?*; *his flesh was restored like the
   flesh of a little child*.
+- [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–10; *Will I recover from this sickness?*; *You will surely recover; however … he will surely
+  die*.
 
 ## Related themes
 
