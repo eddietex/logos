@@ -1,0 +1,72 @@
+---
+type: person
+also_known_as: [Isaiah, Isaiah the prophet, Isaiah the son of Amoz, Yəšaʿyāhû ben-ʾĀmôṣ]
+tags: [person]
+---
+# Isaiah (person)
+
+Prophet in Jerusalem, *Isaiah the prophet the son of Amoz* (2 Kings 19:2). Qualified *(person)* because a book of the
+same name is in [[books/index|Books]]; the book page, [[Isaiah]], keeps the bare name.
+
+## Overview
+
+### *To Isaiah the prophet the son of Amoz* — 2 Kings 19:1–7
+
+Kings brings him in without a call and without any earlier mention: the reader meets him when [[Hezekiah]], in
+sackcloth, sends [[Eliakim (son of Hilkiah)]], [[Shebna]], and *the elders of the priests* to him, all in sackcloth,
+with *Today is a day of trouble, of rebuke, and of rejection … lift up your prayer for the remnant that is left*
+(19:2–4). The king says *Yahweh your God* to him twice (19:4). Kings does not record Isaiah praying. It records his
+answer, an oracle given to the servants to carry back: *Tell your master this: "Yahweh says, 'Don't be afraid of the
+words that you have heard, with which the servants of the king of Assyria have blasphemed me. Behold, I will put a
+spirit in him, and he will hear news, and will return to his own land. I will cause him to fall by the sword in his
+own land'"* (19:6–7). *Don't be afraid*, *ʾal-tîrāʾ*, is what he had told Hezekiah's father at the conduit of the
+upper pool (Isaiah 7:4). Chronicles tells it differently: *Hezekiah the king and Isaiah the prophet the son of Amoz,
+prayed because of this, and cried to heaven* (2 Chronicles 32:20); recorded on the passage page as a difference, not a
+contradiction. See [[Hezekiah Sends to Isaiah]].
+
+**The name.** *Yəšaʿyāhû*, lemma 3470, is in the WLC in thirty-six verses: the prophet in thirteen verses of 2 Kings
+19–20, sixteen of Isaiah, and 2 Chronicles 26:22; 32:20, 32; four other men in 1 Chronicles 3:21; 25:3, 15; 26:25,
+whom the WEB calls *Jeshaiah*. *Amoz*, lemma 531, is in thirteen verses, always as his father; no page. The name is
+built on *yāšaʿ*, *save*, with the divine name; reported as the ordinary reading.
+
+**Ahead — not yet ingested (WEB checked or stored).** He answers Hezekiah's prayer with the long oracle against
+Sennacherib (19:20–34); tells the sick king *you will die* and then *I will add to your days fifteen years*, with the
+shadow on the steps (20:1–11); and questions the envoys from Babylon and foretells the exile (20:14–19). Chronicles
+says he *wrote* *the rest of the acts of Uzziah* (2 Chronicles 26:22) and that Hezekiah's acts are *written in the
+vision of Isaiah the prophet* (32:32). The book under his name dates *the vision of Isaiah the son of Amoz* to *the
+days of Uzziah, Jotham, Ahaz, and Hezekiah* (Isaiah 1:1), and tells his meeting with Ahaz at the conduit (Isaiah
+7:1–9). Already in the wiki: that meeting on [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]] and
+[[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]. Many other connection pages quote the book of Isaiah; they
+are not listed here, since they cite the book, not the man.
+
+Source: stored WEB 2 Kings 16:5–9; 18:17; 19:1–37; 20:1–21. WEB Isaiah 1:1; 7:1–9; 37:1–7; 2 Chronicles 26:22; 32:20,
+32 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13: lemma 3470 in thirty-six verses; lemma 531 in thirteen.
+
+## Timeline / key events
+- *(Isaiah 7, not yet ingested)* Meets Ahaz at the conduit of the upper pool: *Don't be afraid* — Isaiah 7:1–9
+- Sent to by Hezekiah in sackcloth; answers *Don't be afraid*, and the king of Assyria will return to his land and fall by the sword there — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
+- 2 Kings 19:20–20:19; 2 Chronicles 32:20, 32; Isaiah 37–39 *(not yet ingested)* — the oracle against Sennacherib; the illness and the sign; the envoys from Babylon
+
+## Appears in
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; the oracle.
+- [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]
+- [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] — 2 Chronicles 32:20
+- [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]] — Isaiah 7:3–4 (ahead)
+- [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]] — Isaiah 7:1–9 (ahead)
+- [[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]]
+- [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]] — 2 Chronicles 26:22
+
+## Related people
+- [[Hezekiah]] — the king who sends to him (19:2)
+- [[Ahaz (son of Jotham)]] — the king he met at the conduit (Isaiah 7:3)
+- [[Eliakim (son of Hilkiah)]] and [[Shebna]] — sent to him in sackcloth (19:2)
+- [[Sennacherib]] — the *him* of his oracle (19:7)
+- [[Rabshakeh]] — whose words he says Yahweh heard (19:4–6)
+- [[Elisha]] — the prophet kings of Israel sent to and went to before him (3:11–12; 6:32; 13:14)
+
+## Themes associated
+- [[Prophecy and Vision]] — the oracle of 19:6–7
+- [[Prayer]] — *lift up your prayer for the remnant* (19:4); praying with the king (2 Chronicles 32:20)
+- [[Mediation and Advocacy]] — the prophet asked to pray for the people (19:4)
+- [[Faith]] — *Don't be afraid* (19:6; Isaiah 7:4)

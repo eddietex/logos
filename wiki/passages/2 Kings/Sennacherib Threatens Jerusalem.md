@@ -329,12 +329,14 @@ with him, but Yahweh our God is with us* (2 Chronicles 32:8), and letters added 
 - [[The Fall]] (Genesis 3:13) — *The serpent deceived me*
 - [[The Brothers' First Journey to Egypt]] (Genesis 42:2) — *that we may live, and not die*
 - [[Nathan's Parable]] (2 Samuel 12:13) — *I have sinned*
-- 2 Kings 19:1–37; 20:1–6, 20 *(stored WEB; not yet ingested)*; Isaiah 7:3–4; 10:5–11; 11:2; 20:1; 22:15–25; 30:1–3; 31:1–3; 36:1–22; 37:1–2; 42:3; Ezekiel 29:6–7; Jeremiah 2:28; 39:3, 13; Psalm 79:10; Ezra 4:7; Daniel 2:4; Nehemiah 13:24; 2 Chronicles 28:24; 32:1–23, 30; Matthew 12:20 *(WEB checked)*
+- [[Hezekiah Sends to Isaiah]] (19:1–7) — the king's torn clothes and sackcloth; *all the words of Rabshakeh*; *blasphemed me*
+- 2 Kings 19:8–37; 20:1–6, 20 *(stored WEB; not yet ingested)*; Isaiah 7:3–4; 10:5–11; 11:2; 20:1; 22:15–25; 30:1–3; 31:1–3; 36:1–22; 37:1–2; 42:3; Ezekiel 29:6–7; Jeremiah 2:28; 39:3, 13; Psalm 79:10; Ezra 4:7; Daniel 2:4; Nehemiah 13:24; 2 Chronicles 28:24; 32:1–23, 30; Matthew 12:20 *(WEB checked)*
 
 ## Notes
 
 **Boundary.** 18:13–37, as planned: from the new date, *the fourteenth year*, to the officials' report to Hezekiah. 19:1
-opens on the king's response, *When king Hezekiah heard it*, and begins the next pericope. The tribute (18:14–16) could
+opens on the king's response, *When king Hezekiah heard it*, and begins the next pericope,
+[[Hezekiah Sends to Isaiah]]. The tribute (18:14–16) could
 have been read as the close of the previous pericope, but it is dated by 18:13 and is the first act of the campaign, so
 it stays here.
 

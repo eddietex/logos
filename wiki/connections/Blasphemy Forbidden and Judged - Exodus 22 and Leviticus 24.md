@@ -10,6 +10,7 @@ tags: [connection]
 - [[Laws of Holiness and Compassion]] — Exodus 22:28.
 - [[The Blasphemer and One Law for All]] — Leviticus 24:10–23.
 - [[Naboth's Vineyard]] — 1 Kings 21:10, 13; the charge *You cursed God and the king!*
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:6; *the servants of the king of Assyria have blasphemed me*.
 
 ## Analysis
 
@@ -26,6 +27,17 @@ a human ruler has the blasphemy penalty: the Leviticus ruling names Yahweh.
 
 Sources: stored WEB Exodus 22:28 and Leviticus 24:10–23; paraphrases throughout.
 No claim about exact Hebrew wording is needed for this comparison.
+
+### Blasphemy by a foreign king — 2 Kings 19:6
+
+Exodus 22 and Leviticus 24 legislate for Israel and the sojourner in its midst. In 2 Kings 19 the blasphemer is
+outside any court Israel could convene: *the words … with which the servants of the king of Assyria have blasphemed
+me* (19:6). The verb is *gādap̄*, lemma 1442, not the *nāqaḇ* and *qālal* of Leviticus 24:11, 16
+(WLC); it is in seven verses of the WLC, the first Numbers 15:30, *the same blasphemes Yahweh*, then 2 Kings
+19:6, 22; Isaiah 37:6, 23; Ezekiel 20:27; and Psalm 44:16. No human judge is named: Yahweh answers it himself, *I will
+cause him to fall by the sword in his own land* (19:7). See [[Hezekiah Sends to Isaiah]]. Source: stored WEB Numbers
+15:30; 2 Kings 19:1–7. WEB Ezekiel 20:27; Psalm 44:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 1442.
 
 ## Significance
 

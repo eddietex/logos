@@ -40571,3 +40571,73 @@ copy of the OpenScriptures download), as listed above. WEB from the stored books
 20:1; 22:15–25; 30:1–3; 31:1–3; 36:1–22; 37:1–2; 42:3; Ezekiel 29:6–7; Jeremiah 2:28; 39:3, 13; 49:23; Psalm 79:10;
 Ezra 4:7; Daniel 2:4; Nehemiah 13:24; 2 Chronicles 28:24; 32:1–23, 30; 34:8; Matthew 12:20 checked at bible-api.com;
 nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 19.1-7 — Hezekiah Sends to Isaiah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 19:1–7.
+Created [[Hezekiah Sends to Isaiah]]. WLC checks: lemmas 7167, 899, 8242 together in six verses (2 Samuel 3:31; 1
+Kings 21:27; 2 Kings 6:30; 19:1; Isaiah 37:1; Esther 4:1); lemmas 3680 and 8242 in eight; lemma 3470 in thirty-six
+verses (four of them other men, *Jeshaiah*); lemma 531 in thirteen; *ziqnê hakkōhănîm* only 2 Kings 19:2; Isaiah 37:2;
+Jeremiah 19:1; *yôm ṣārâ* in fifteen verses, among them Genesis 35:3; lemma 8433 in twenty-eight (sixteen in
+Proverbs); lemma 5007 in five (2 Kings 19:3; Isaiah 37:3; Ezekiel 35:12; Nehemiah 9:18, 26); lemma 4866 only 2 Kings
+19:3; Isaiah 37:3; Hosea 13:13; lemmas 2778 and 2416 together only 1 Samuel 17:26, 36; 2 Kings 19:4, 16; Isaiah 37:4,
+17 (plural *ḥayyîm* in 1 Samuel, singular *ḥay* in Kings and Isaiah); lemma 2778 in 2 Kings only 19:4, 16, 22, 23;
+lemmas 194 and 7611 only 2 Kings 19:4; Isaiah 37:4; Amos 5:15; lemmas 5375 and 8605 only 2 Kings 19:4; Isaiah 37:4;
+Jeremiah 7:16; 11:14; *haššəʾērîṯ hannimṣāʾâ* only 2 Kings 19:4; Isaiah 37:4; lemma 7611 in 2 Kings only 19:4, 31;
+21:14; *naʿărê meleḵ-ʾaššûr* only 2 Kings 19:6; Isaiah 37:6; lemma 1442 in seven verses, the first Numbers 15:30;
+*šāmaʿ šəmûʿâ* adjacent only 2 Kings 19:7; Isaiah 37:7; 2 Kings 19:1–7 and Isaiah 37:1–7 compared word by word.
+
+Created: passage [[Hezekiah Sends to Isaiah]]; person [[Isaiah (person)]]; connections
+[[The Children Have Come to the Birth - 2 Kings 19.3, Hosea 13.13, and Isaiah 66.9]] (`verbal-parallel`) and
+[[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prayer, Mourning and Lament, Prophecy and
+Vision, Faith, Retribution, Language and Speech, Providence, and Priesthood extended, The Names of God and Mediation
+and Advocacy added; key people Hezekiah, Sennacherib, Rabshakeh, and Eliakim/Shebna extended, Isaiah added; key places
+Jerusalem and Assyria extended); persons [[Hezekiah]] (a section; the *not yet ingested* timeline line split and
+linked; appears-in, related people, themes), [[Eliakim (son of Hilkiah)]], [[Shebna]], [[Rabshakeh]], and
+[[Sennacherib]] (a section each; *not yet ingested* lines split and linked); places [[Jerusalem]] and [[Assyria]] (a
+section and appears-in each; an event for Jerusalem); themes [[Prayer]], [[Mourning and Lament]],
+[[Prophecy and Vision]], [[Faith]], [[The Names of God]], [[Mediation and Advocacy]], [[Retribution]], [[Providence]],
+[[Priesthood]], and [[Language and Speech]] (a section and key passage each); connections
+[[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]] (the 19:4 bullet linked; a section on the Hebrew of 2 Kings,
+which the page had withheld as unchecked), [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]] and
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (bullets split and linked; a comparison table each),
+[[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]],
+[[To Preserve a Remnant - Shearith from Genesis 45 to Romans 11]],
+[[Blasphemy Forbidden and Judged - Exodus 22 and Leviticus 24]],
+[[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]],
+[[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]], and
+[[A Prophet Who Prays - The First Nabi in Scripture]] (a passage bullet and a section each); the forward references to
+19:1 in [[Sennacherib Threatens Jerusalem]] linked. Indexes: [[books/index|Books]] (2 Kings 43 / 58); people (one new
+in F–M; Hezekiah, Eliakim, Rabshakeh, Sennacherib, and Shebna extended); places (two extended); themes (ten extended);
+connections (one new each in A–C and I–N; nine extended); and [[index|Wiki Index]] counts (16 / 66 started, 15
+complete; 669 passages, 661 people, 714 places, 88 themes, 1479 connections).
+
+Judgment calls: boundary kept as planned, 19:1–7; 19:8 turns to the Rabshakeh's return and the letter. Title kept from
+the plan; no collision now, but Isaiah 37:1–7 will need the *(Book)* qualifier on both pages if it gets the same
+title. The prophet is [[Isaiah (person)]] under the book-name rule, though *Isaiah the son of Amoz* would also have
+disambiguated him; the rule is mechanical, and the other bearers of lemma 3470 are *Jeshaiah* in the WEB. No pages for
+Amoz (a father only, as Hilkiah and Asaph) or for *the elders of the priests* (a group). Isaiah's page lists only his
+appearances as a man, not every page that quotes the book of Isaiah. Two connections created for the two rare phrases
+(*mašbēr*, three verses; *nāśāʾ təp̄illâ*, four); other echoes — sackcloth, the living God, the remnant, *gādap̄*, the
+spirit, *Don't be afraid* — added to existing pages rather than given new ones. The readings of *his own land* (19:7)
+against *a land like your own land* (18:32), and of Isaiah 66:9 as an answer to 19:3, are marked on their pages as the
+wiki's. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Flagged, recorded, not resolved: Chronicles' king and prophet praying together (2 Chronicles 32:20) against Kings'
+embassy and oracle, recorded as a difference. Left for later ingests: which event is *the news* of 19:7 (Tirhakah at
+19:9, or the loss of the army at 19:35); and Chronicles' *you remain under siege* (32:10) against *nor cast up a mound
+against it* (19:32), carried over from the previous entry for the ingest of Isaiah's answer. The earlier reserve on
+[[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]] about unchecked Hebrew is resolved in a new section, not
+overwritten.
+
+Reported, not adopted: *nəʾāṣâ* (19:3) as Yahweh's rejection of Judah or Assyria's contempt for Yahweh; *naʿărê*
+(19:6) as a slight on the envoys; Isaiah's name read against the *deliver* of 18:29–35.
+
+Versification: WEB and WLC agree in 19:1–7; no written/read variants. Lexical claims checked in the WLC (all 39
+morphhb files, from a cached copy of the OpenScriptures download), as listed above. WEB from the stored books; Isaiah
+1:1; 7:4; 37:1–7; 66:7–9; Hosea 13:13; Jeremiah 7:14, 16; 11:14; 19:1; Amos 5:15; Psalm 20:1; 44:16; 50:15; Nehemiah
+9:18; Ezekiel 20:27; 35:12; Jonah 3:6, 8; Esther 4:1; 1 Chronicles 21:16; 2 Chronicles 26:22; 32:20–22 checked at
+bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
+pages).

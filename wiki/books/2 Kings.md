@@ -733,6 +733,19 @@ differences. See [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah
 [[A Land Like Your Own Land - Deuteronomy 8.7-9 and 2 Kings 18.31-32]], and
 [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]].
 
+[[Hezekiah Sends to Isaiah]] (19:1–7) is the answer the previous pericope withheld. *When king Hezekiah heard it, he
+tore his clothes, covered himself with sackcloth, and went into Yahweh's house* (19:1), and sends Eliakim, Shebna, and
+*the elders of the priests*, in sackcloth, *to Isaiah the prophet the son of Amoz* (19:2), the prophet's first
+appearance in Kings: *Today is a day of trouble, of rebuke, and of rejection; for the children have come to the point
+of birth, and there is no strength to deliver them* (19:3); *It may be Yahweh your God will hear all the words of
+Rabshakeh … to defy the living God … Therefore lift up your prayer for the remnant that is left* (19:4).
+[[Isaiah (person)]] answers *Don't be afraid*, the word he gave Ahaz at the same conduit (Isaiah 7:4), and *I will put
+a spirit in him, and he will hear news, and will return to his own land. I will cause him to fall by the sword in his
+own land* (19:6–7), fulfilled at 19:37. Chronicles has king and prophet pray together instead (2 Chronicles 32:20);
+recorded as a difference. See [[The Children Have Come to the Birth - 2 Kings 19.3, Hosea 13.13, and Isaiah 66.9]],
+[[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]], and
+[[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -799,7 +812,7 @@ merge, or reorder them freely.
 - [x] [[The Resettlement of Samaria]] — 2 Kings 17:24–41
 - [x] [[Hezekiah King of Judah]] — 2 Kings 18:1–12
 - [x] [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37
-- [ ] Hezekiah Sends to Isaiah — 2 Kings 19:1–7
+- [x] [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–7
 - [ ] Hezekiah's Prayer — 2 Kings 19:8–19
 - [ ] Isaiah's Answer and the Fall of Sennacherib — 2 Kings 19:20–37
 - [ ] Hezekiah's Illness — 2 Kings 20:1–11
@@ -829,7 +842,7 @@ merge, or reorder them freely.
   me*, a death and a kingdom (8:10, 13); the script, the oracle, and the report; *this mad fellow* (9:3–12); *Yahweh
   laid this burden on him*; the word quoted in a fourth form and done *according to Yahweh's word* (9:25–26); *This is
   Yahweh's word, which he spoke by his servant Elijah the Tishbite* (9:36); *nothing will fall to the earth of Yahweh's
-  word*; *which he spoke to Elijah* (10:10, 17); *Yahweh's arrow of victory*; *now you will strike Syria just three times*, fulfilled three times (13:17–19, 25); *according to Yahweh … word, which he spoke by his servant Jonah* (14:25); *This was Yahweh's word which he spoke to Jehu … So it came to pass* (15:12); *Yahweh testified … by every prophet, and every seer*; *as he said by all his servants the prophets* (17:13, 23)
+  word*; *which he spoke to Elijah* (10:10, 17); *Yahweh's arrow of victory*; *now you will strike Syria just three times*, fulfilled three times (13:17–19, 25); *according to Yahweh … word, which he spoke by his servant Jonah* (14:25); *This was Yahweh's word which he spoke to Jehu … So it came to pass* (15:12); *Yahweh testified … by every prophet, and every seer*; *as he said by all his servants the prophets* (17:13, 23); *Isaiah the prophet the son of Amoz*; *he will hear news, and will return to his own land* (19:2, 7)
 - [[Judgment]] — fire from the sky on two captains and their fifties (1:10, 12); *the whole house of Ahab will perish*;
   *the dogs will eat Jezebel* (9:8–10); Ahab's son thrown on Naboth's plot (9:24–26); Jezebel thrown down; *the skull,
   the feet, and the palms of her hands* (9:33–37); seventy heads at the gate; *until he left him no one remaining*; the
@@ -868,9 +881,9 @@ merge, or reorder them freely.
   will only die* (7:4); *how he had restored to life him who was dead* (8:5);
   *You will surely recover … he will surely die* (8:10); *the illness of which he died*; *he revived, and stood up on his feet* (13:14, 20–21)
 - [[Prayer]] — *shut the door on them both, and prayed to Yahweh* (4:33); *Yahweh, please open his eyes*; *strike this
-  people with blindness* (6:17–20); *Jehoahaz begged Yahweh, and Yahweh listened to him* (13:4)
+  people with blindness* (6:17–20); *Jehoahaz begged Yahweh, and Yahweh listened to him* (13:4); *It may be Yahweh your God will hear*; *lift up your prayer for the remnant that is left* (19:4)
 - [[Mourning and Lament]] — *her soul is troubled within her* (4:27); torn clothes over *sackcloth underneath on his
-  body* (6:30); *the man of God wept* (8:11); *wept over him* (13:14); *with their clothes torn* (18:37)
+  body* (6:30); *the man of God wept* (8:11); *wept over him* (13:14); *with their clothes torn* (18:37); *he tore his clothes, covered himself with sackcloth*; *a day of trouble, of rebuke, and of rejection* (19:1–3)
 - [[Famine and Plenty]] — *there was a famine in the land*; stew from wild gourds, made safe with meal (4:38–41);
   twenty loaves for a hundred men, *and had some left over* (4:42–44); a donkey's head for eighty pieces of silver;
   flour for a shekel *tomorrow* (6:25; 7:1), and sold so (7:16); *Yahweh has called for a famine … for seven years*;
@@ -885,7 +898,7 @@ merge, or reorder them freely.
   the city* (6:19); *He told me that you would surely recover* (8:14);
   *Jehu did deceptively*, the feigned sacrifice to Baal (10:18–19); *Don't let Hezekiah deceive you* (18:29)
 - [[Retribution]] — *the leprosy of Naaman will cling to you and to your offspring forever* (5:27); *It happened like
-  that to him* (7:20); *I will repay you in this plot of ground* (9:26); *as dung on the face of the field* (9:37)
+  that to him* (7:20); *I will repay you in this plot of ground* (9:26); *as dung on the face of the field* (9:37); *I will cause him to fall by the sword in his own land* (19:7)
 - [[Oaths and Vows]] — *As Yahweh lives*, sworn to refuse and sworn to take (5:16, 20); *God do so to me* against
   Elisha's head (6:31)
 - [[Work]] — *each man … a beam*; timber felled at the Jordan to build a place to live (6:2–5); carpenters, builders, masons, stone cutters; timber and cut stone (12:11–12)
@@ -894,11 +907,11 @@ merge, or reorder them freely.
   (6:13–20)
 - [[Curse]] — *Give your son, that we may eat him today* (6:28–29; Deuteronomy 28:53–57); *this cursed woman* (9:34)
 - [[Hope]] — *Why should I wait for Yahweh any longer?* (6:33)
-- [[Faith]] — *if Yahweh made windows in heaven, could this thing be?* (7:2); *They know that we are hungry* (7:12); *like the neck of their fathers, who didn't believe in Yahweh their God* (17:14); *He trusted in Yahweh, the God of Israel* (18:5); *What confidence is this in which you trust?*; *Don't let Hezekiah make you trust in Yahweh* (18:19–30)
+- [[Faith]] — *if Yahweh made windows in heaven, could this thing be?* (7:2); *They know that we are hungry* (7:12); *like the neck of their fathers, who didn't believe in Yahweh their God* (17:14); *He trusted in Yahweh, the God of Israel* (18:5); *What confidence is this in which you trust?*; *Don't let Hezekiah make you trust in Yahweh* (18:19–30); *Don't be afraid of the words that you have heard* (19:6)
 - [[Guilt and Conscience]] — *We aren't doing right … punishment will overtake us* (7:9)
 - [[Land and Sojourning]] — *stay for a while wherever you can*; seven years in the land of the Philistines; *her house
   and … her land* (8:1–6); *he restored the border of Israel from the entrance of Hamath to the sea of the Arabah* (14:25); *he carried them captive to Assyria* (15:29); *carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (17:6); *carried away out of their own land to Assyria to this day* (17:23); *they possessed Samaria*; *the god of the land* (17:24, 26); *a land like your own land, a land of grain and new wine* (18:32)
-- [[Providence]] — *as he was telling … behold, the woman* (8:5); *they hid him from Athaliah, so that he was not slain* (11:2)
+- [[Providence]] — *as he was telling … behold, the woman* (8:5); *they hid him from Athaliah, so that he was not slain* (11:2); *I will put a spirit in him, and he will hear news* (19:7)
 - [[Covenant]] — *for David his servant's sake, as he promised him to give to him a lamp* (8:19); *a covenant between Yahweh and the king and the people, that they should be Yahweh's people* (11:4, 17); *because of his covenant with Abraham, Isaac, and Jacob* (13:23); *rejected … his covenant that he made with their fathers* (17:15); *with whom Yahweh had made a covenant*; *You shall not forget the covenant* (17:35, 38); *transgressed his covenant* (18:12)
 - [[Marriage]] — *for he married Ahab's daughter* (8:18); *for he was the son-in-law of Ahab's house* (8:27)
 - [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27); *the sins of the house of Jeroboam* (13:2, 6, 11); *he didn't depart from all the sins of Jeroboam the son of Nebat* (14:24); *the children of Israel had sinned*; *made them sin a great sin*; *walked in all the sins of Jeroboam* (17:7, 21–22)
@@ -907,7 +920,7 @@ merge, or reorder them freely.
   daughter*; *so that they won't say, "This is Jezebel"* (9:34–37); *buried him with his fathers in David's city*, with no *slept* (12:21); *buried in Samaria with the kings of Israel* (13:13); *Elisha died, and they buried him*; *Elisha's tomb* (13:20–21); *brought him on horses*; *with his fathers in David's city*, with no *slept* (14:20); *slept with his fathers; and they buried him with his fathers in David's city* (15:7); *buried with his fathers in his father David's city* (15:38); *buried with his fathers in David's city*, the last (16:20)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 - [[Law and Obedience]] — *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31); *written in the book of the law of Moses*; Deuteronomy 24:16 quoted (14:6); *keep my commandments and my statutes, according to all the law*; *Also Judah didn't keep the commandments* (17:13, 19); *the law of the god of the land*; *the statutes, or the ordinances, or the law, or the commandment*; *they did not listen* (17:26–40); *kept his commandments, which Yahweh commanded Moses*; *would not hear it or do it* (18:6, 12)
-- [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18); *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'* (12:2–16); *Urijah the priest did so, according to all that king Ahaz commanded* (16:10–16); a deported priest sent back to teach at Bethel; *priests of the high places* made *from among themselves* (17:27–32)
+- [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18); *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'* (12:2–16); *Urijah the priest did so, according to all that king Ahaz commanded* (16:10–16); a deported priest sent back to teach at Bethel; *priests of the high places* made *from among themselves* (17:27–32); *the elders of the priests, covered with sackcloth* (19:2)
 - [[Sabbath]] — *who come in on the Sabbath … who go out on the Sabbath* (11:5–9); *the covered way for the Sabbath* (16:18)
 - [[Adoption]] — Jehosheba hides and keeps her nephew (11:2–3)
 - [[The Dwelling of God]] — *repair the damage to the house*; the chest *beside the altar*; no new vessels made (12:4–14); the treasures of Yahweh's house sent to Hazael (12:18); the vessels of Yahweh's house taken to Samaria (14:14); *He built the upper gate of Yahweh's house* (15:35); the bronze altar moved aside; the bases and the sea taken down; the house changed *because of the king of Assyria* (16:14–18)
@@ -923,7 +936,9 @@ merge, or reorder them freely.
 - [[Vanity]] — *they followed vanity, and became vain* (17:15)
 - [[Remembrance]] — *You shall not forget the covenant that I have made with you* (17:38)
 - [[Walking with God]] — *he joined with Yahweh. He didn't depart from following him*; *Yahweh was with him* (18:6–7)
-- [[Language and Speech]] — *speak to your servants in the Syrian language … Don't speak with us in the Jews' language*; *the people stayed quiet* (18:26–36)
+- [[Language and Speech]] — *speak to your servants in the Syrian language … Don't speak with us in the Jews' language*; *the people stayed quiet* (18:26–36); *all the words of Rabshakeh*; *blasphemed me* (19:4–6)
+- [[The Names of God]] — *to defy the living God*, *ʾĕlōhîm ḥay* (19:4)
+- [[Mediation and Advocacy]] — the king asks the prophet to *lift up your prayer for the remnant* (19:4)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -1057,7 +1072,7 @@ merge, or reorder them freely.
 - [[Rezin (king of Syria)]] — sent by Yahweh with Pekah against Judah (15:37); besieges Jerusalem; takes Elath; killed (16:5–9)
 - [[Ahaz (son of Jotham)]] — *Ahaz his son reigned in his place* (15:38); king sixteen years; not right like David; a son through the fire; the appeal to Assyria; the altar from Damascus (16:1–20); his twelfth year dates Hoshea's accession, flagged (17:1); *Hezekiah the son of Ahaz* (18:1)
 - [[Urijah the priest]] — builds the altar from Ahaz's drawing, and serves at it as commanded (16:10–16)
-- [[Hezekiah]] — *Hezekiah his son reigned in his place* (16:20); king twenty-nine years; right *according to all that David his father had done*; the reform; *He trusted in Yahweh*; rebels against Assyria (18:1–8); submits at Lachish and pays; strips the temple doors; *Don't answer him* (18:14–16, 36)
+- [[Hezekiah]] — *Hezekiah his son reigned in his place* (16:20); king twenty-nine years; right *according to all that David his father had done*; the reform; *He trusted in Yahweh*; rebels against Assyria (18:1–8); submits at Lachish and pays; strips the temple doors; *Don't answer him* (18:14–16, 36); sackcloth and the temple; sends to Isaiah (19:1–4)
 - [[Pharaoh (of the Exodus)]] — *from under the hand of Pharaoh king of Egypt* (17:7)
 - [[Exiled Priest (at Bethel)]] — *taught them how they should fear Yahweh* (17:27–28)
 - [[The Samaritans]] — *the houses of the high places which the Samaritans had made* (17:29)
@@ -1066,9 +1081,10 @@ merge, or reorder them freely.
 - [[Molech]] — not named; the *-melech* gods (17:31)
 - [[Abi]] — *His mother's name was Abi the daughter of Zechariah* (18:2)
 - [[The Philistines]] — struck *to Gaza and its borders* (18:8)
-- [[Sennacherib]] — *came up against all the fortified cities of Judah, and took them* (18:13); the tribute (18:14)
-- [[Rabshakeh]], [[Tartan (of Hezekiah's time)]], and [[Rabsaris (of Hezekiah's time)]] — sent *with a great army*; the Rabshakeh speaks (18:17–35)
-- [[Eliakim (son of Hilkiah)]], [[Shebna]], and [[Joah (son of Asaph)]] — over the household, scribe, and recorder (18:18, 26, 37)
+- [[Sennacherib]] — *came up against all the fortified cities of Judah, and took them* (18:13); the tribute (18:14); *I will put a spirit in him … I will cause him to fall by the sword in his own land* (19:7)
+- [[Rabshakeh]], [[Tartan (of Hezekiah's time)]], and [[Rabsaris (of Hezekiah's time)]] — sent *with a great army*; the Rabshakeh speaks (18:17–35); *all the words of Rabshakeh … to defy the living God* (19:4)
+- [[Eliakim (son of Hilkiah)]], [[Shebna]], and [[Joah (son of Asaph)]] — over the household, scribe, and recorder (18:18, 26, 37); Eliakim and Shebna sent to Isaiah in sackcloth (19:2)
+- [[Isaiah (person)]] — *Isaiah the prophet the son of Amoz*; first in Kings at 19:2; *Don't be afraid*; the king of Assyria to return and fall by the sword in his own land (19:2–7)
 - [[Pharaoh (of Hezekiah's time)]] — *So is Pharaoh king of Egypt to all who trust on him* (18:21)
 
 ## Key places
@@ -1100,7 +1116,7 @@ merge, or reorder them freely.
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
 - [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26); Ahaziah
-  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16); *Hazael set his face to go up to Jerusalem*; *he went away from Jerusalem* (12:17–18); the wall broken from the gate of Ephraim to the corner gate; the conspiracy; Amaziah buried (14:13, 19–20); *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem* (15:2); *he reigned sixteen years in Jerusalem*; the upper gate of Yahweh's house (15:33, 35); Ahaz reigns sixteen years; besieged and not taken (16:2, 5); Hezekiah reigns there twenty-nine years (18:2); *with a great army to Jerusalem*; *that Yahweh should deliver Jerusalem out of my hand?* (18:17, 35)
+  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16); *Hazael set his face to go up to Jerusalem*; *he went away from Jerusalem* (12:17–18); the wall broken from the gate of Ephraim to the corner gate; the conspiracy; Amaziah buried (14:13, 19–20); *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem* (15:2); *he reigned sixteen years in Jerusalem*; the upper gate of Yahweh's house (15:33, 35); Ahaz reigns sixteen years; besieged and not taken (16:2, 5); Hezekiah reigns there twenty-nine years (18:2); *with a great army to Jerusalem*; *that Yahweh should deliver Jerusalem out of my hand?* (18:17, 35); *went into Yahweh's house*; *the remnant that is left* (19:1, 4)
 - [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
@@ -1134,7 +1150,7 @@ merge, or reorder them freely.
 - [[Gath Hepher]] — Jonah's town (14:25)
 - [[Tirzah (city)]] — *Menahem the son of Gadi went up from Tirzah*; Tiphsah struck *from Tirzah* (15:14, 16)
 - [[Tiphsah]] — *because they didn't open*; its pregnant women ripped up (15:16)
-- [[Assyria]] — *Pul the king of Assyria came against the land*; *he carried them captive to Assyria* (15:19–20, 29); Ahaz *your servant and your son*; *because of the king of Assyria* (16:7–9, 18); Shalmaneser; *carried Israel away to Assyria* (17:3–6); *So Israel was carried away out of their own land to Assyria to this day* (17:23); its king resettles Samaria (17:24–27); *He rebelled against the king of Assyria* (18:7, 11); Sennacherib; *the great king, the king of Assyria* (18:13–35)
+- [[Assyria]] — *Pul the king of Assyria came against the land*; *he carried them captive to Assyria* (15:19–20, 29); Ahaz *your servant and your son*; *because of the king of Assyria* (16:7–9, 18); Shalmaneser; *carried Israel away to Assyria* (17:3–6); *So Israel was carried away out of their own land to Assyria to this day* (17:23); its king resettles Samaria (17:24–27); *He rebelled against the king of Assyria* (18:7, 11); Sennacherib; *the great king, the king of Assyria* (18:13–35); *will return to his own land* (19:7)
 - [[Ijon]], [[Abel Beth Maacah]], [[Janoah (Naphtali)]], [[Kedesh]], [[Hazor]], and [[Galilee]] — taken by Tiglath Pileser (15:29)
 - [[Gilead]] — *fifty men of the Gileadites* (15:25); taken by Tiglath Pileser (15:29)
 - [[Argob]] — *with Argob and Arieh*, a man's name (15:25)

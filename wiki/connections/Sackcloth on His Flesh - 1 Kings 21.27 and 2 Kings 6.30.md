@@ -13,6 +13,7 @@ tags: [connection]
 - [[Famine in Besieged Samaria]] — **2 Kings 6:30–33** — *When the king heard the words of the woman, he tore his
   clothes … and the people looked, and behold, he had sackcloth underneath on his body.* … *Behold, this evil is from
   Yahweh. Why should I wait for Yahweh any longer?* (stored WEB)
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–2** — *When king Hezekiah heard it, he tore his clothes, covered himself with sackcloth, and went into Yahweh's house*; the embassy *covered with sackcloth* (stored WEB)
 
 ## Analysis
 
@@ -37,6 +38,18 @@ explicitly to the word over Naboth (9:25–26) and to Elijah (9:36), both ahead.
 
 **What differs.** Ahab fasts and is answered; his son swears to kill the prophet in the next verse (6:31). Ahab's
 sackcloth followed a prophet's word against him; his son's follows a mother's case, and no prophet has yet spoken.
+
+### The third king in sackcloth — 2 Kings 19:1–2
+
+Hezekiah tears his clothes and *covered himself with sackcloth*, *wayyiṯkas baśśāq* — not *on his flesh*, the phrase
+of the two kings above — and sends his officials and *the elders of the priests* in sackcloth too (19:1–2). Set beside
+the two kings of Omri's house: Ahab's sackcloth answered a prophet's sentence and was answered in turn (1 Kings
+21:29); the king of Samaria's was hidden under his robe, and he swore to kill the prophet (6:30–31); Hezekiah's is
+worn into *Yahweh's house* and sent to the prophet with a request for prayer, and is answered with *Don't be afraid*
+(19:6). The pairing is the wiki's; Kings does not compare the three. *Covered with sackcloth* with *kāsâ* is in eight
+verses of the WLC, among them the king of Nineveh, *covered himself with sackcloth, and sat in ashes* (Jonah 3:6). See
+[[Hezekiah Sends to Isaiah]]. Source: stored WEB 1 Kings 21:27–29; 2 Kings 6:30–31; 19:1–7. WEB Jonah 3:6 checked at
+bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

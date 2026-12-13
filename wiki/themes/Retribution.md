@@ -949,6 +949,13 @@ form *yûmāṯ*, *shall be put to death*, the verb of the law (WLC). See [[Amaz
 [[Visiting the Iniquity of the Fathers - Job 21.19, Jeremiah 31, and Ezekiel 18]]. Source: stored WEB Deuteronomy
 24:16; 2 Kings 10:1–11; 11:1; 14:5–6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I will cause him to fall by the sword in his own land* — 2 Kings 19:7
+
+The king who asked which god had delivered his land *out of my hand* (18:33–35) is sentenced to fall *in his own
+land*, *bəʾarṣô*, said twice in the verse with *will return to his own land* (19:7). The sentence is carried out in
+the house of his god (19:37, ahead). See [[Hezekiah Sends to Isaiah]] and [[Sennacherib]]. Source: stored WEB 2 Kings
+19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1323,6 +1330,7 @@ form *yûmāṯ*, *shall be put to death*, the verb of the law (WLC). See [[Amaz
 - [[The Death of Jezebel]] — 2 Kings 9:33–37; thrown down and trampled; *as dung on the face of the field on Jezreel's
   land*.
 - [[Amaziah King of Judah]] — 2 Kings 14:5–6; the killers executed, their children spared; *every man shall die for his own sin*.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *I will cause him to fall by the sword in his own land*.
 
 ## Related themes
 

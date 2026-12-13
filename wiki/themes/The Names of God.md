@@ -435,6 +435,15 @@ with *Yahweh* in it, so that the name is what is being defended. See [[Ahab's Wa
 [[Who Is Yahweh - Pharaoh's Question and the Knowledge of Yahweh]]. Source: stored WEB 1 Kings 20:13, 23, 28. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-12.
 
+### *To defy the living God* — 2 Kings 19:4
+
+The Rabshakeh had set Yahweh among *the gods of the nations* (18:33–35). Hezekiah's message calls him *the living
+God*, *ʾĕlōhîm ḥay*, with a singular adjective (19:4, 16; Isaiah 37:4, 17), where David's *the armies of the living
+God* has the plural, *ʾĕlōhîm ḥayyîm* (1 Samuel 17:26, 36); the verb *ḥārap̄*, *defy*, is with the title in all six
+verses. Twice he says *Yahweh your God* to the prophet (19:4). See [[Hezekiah Sends to Isaiah]] and
+[[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]]. Source: stored WEB 1 Samuel 17:26, 36; 2 Kings 18:33–35;
+19:1–7, 16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -691,6 +700,7 @@ WLC (OpenScriptures morphhb), 2026-12-12.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:24, 32, 36, 39; *call on Yahweh's name*; *the God of Abraham, of Isaac, and
   of Israel*; *Yahweh, he is God!*
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:13, 28; *you will know that I am Yahweh*; *Yahweh is a god of the hills*.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *to defy the living God*, *ʾĕlōhîm ḥay*; *Yahweh your God*.
 
 ## Related themes
 

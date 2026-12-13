@@ -8,9 +8,11 @@ tags: [connection]
 ## Passages involved
 
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:13–37** — the cities taken; the submission and tribute; the Rabshakeh at the conduit; the two speeches; silence and torn clothes
-- **2 Kings 19:1–20:19** *(not yet ingested; stored WEB)* — Isaiah consulted; the letter and the prayer; Isaiah's answer and the angel; the illness and the sign; the envoys from Babylon
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — sackcloth and the temple; the embassy to Isaiah; *Don't be afraid*; the spirit, the news, and the sword
+- **2 Kings 19:8–20:19** *(not yet ingested; stored WEB)* — the letter and the prayer; Isaiah's answer and the angel; the illness and the sign; the envoys from Babylon
 - **Isaiah 36:1–22** *(not yet ingested; WEB checked)* — the same scene, without the submission and tribute
-- **Isaiah 37–39** *(not yet ingested)* — the rest of the account, with Hezekiah's psalm in his illness (38:9–20), which Kings does not have
+- **Isaiah 37:1–7** *(not yet ingested; WEB checked)* — the same scene
+- **Isaiah 37:8–39:8** *(not yet ingested)* — the rest of the account, with Hezekiah's psalm in his illness (38:9–20), which Kings does not have
 
 ## Analysis
 
@@ -37,6 +39,23 @@ pay Assyria first; in Isaiah the reader does not. Which telling is the earlier, 
 Isaiah removed it, the texts do not say; the usual accounts are reported, not adopted. **Smaller differences.** Isaiah
 has one envoy for Kings' three; drops the second half of the land list, and *live, and not die*; names three cities for
 Kings' five. Recorded as differences, not contradictions.
+
+**Isaiah consulted (2 Kings 19:1–7 and Isaiah 37:1–7).** In the WLC the two are the same text but for one word and a
+few spellings and particles.
+
+| | 2 Kings 19:1–7 | Isaiah 37:1–7 |
+|---|---|---|
+| The king | torn clothes, sackcloth, Yahweh's house (19:1) | the same (37:1) |
+| The embassy | *Eliakim … Shebna the scribe, and the elders of the priests* (19:2) | the same, with the object marker before *Shebna*, and *sôp̄ēr* spelled full (37:2) |
+| The lament | *the children have come to the point of birth, and there is no strength to deliver them* (19:3) | the same Hebrew; the WEB renders it *to the birth … to give birth* (37:3) |
+| The words | *all the words of Rabshakeh* (19:4) | *the words of Rabshakeh*, without *kol* (37:4) |
+| The answer | *Isaiah said to them* (*lāhem*) (19:6) | *ʾălêhem* (37:6) |
+| His land | *will return to his own land*, *ləʾarṣô* (19:7) | *ʾel-ʾarṣô* (37:7) |
+
+**What it means.** Nothing of substance differs: no element of the scene is in one and not the other, as the
+submission and tribute of 2 Kings 18:14–16 were. See [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7.
+WEB Isaiah 37:1–7 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-13, compared word by word.
 
 ## Significance
 

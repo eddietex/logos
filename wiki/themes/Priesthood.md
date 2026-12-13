@@ -1103,6 +1103,14 @@ at 1 Kings 12:31, 13:33, and here. The text does not say whether the priest at B
 [[The Resettlement of Samaria]] and [[Exiled Priest (at Bethel)]]. Source: stored WEB Leviticus 10:11; Deuteronomy
 33:10; 1 Kings 12:31; 13:33; 2 Kings 17:27–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The elders of the priests, covered with sackcloth* — 2 Kings 19:2
+
+With the king's officials Hezekiah sends *the elders of the priests*, *ziqnê hakkōhănîm*, a phrase in the WLC only
+here, Isaiah 37:2, and Jeremiah 19:1, where Jeremiah takes *some of the elders of the people, and of the elders of the
+priests* to the potsherd gate. The priests go to the prophet, in sackcloth, with the court (19:2). See
+[[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. WEB Jeremiah 19:1 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1365,6 +1373,7 @@ at 1 Kings 12:31, 13:33, and here. The text does not say whether the priest at B
 - [[Joash Repairs the Temple]] — 2 Kings 12:2–16; *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'*.
 - [[Ahaz King of Judah]] — 2 Kings 16:10–16; Urijah builds the altar from Damascus and does *according to all that king Ahaz commanded*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:27–32; a deported priest sent back to teach at Bethel; *priests of the high places* made *from among themselves*.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2; *the elders of the priests, covered with sackcloth*, sent to Isaiah.
 
 ## Related themes
 

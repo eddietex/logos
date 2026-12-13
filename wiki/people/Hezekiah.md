@@ -102,12 +102,29 @@ year* against the Assyrian dating of the campaign. See [[Sennacherib Threatens J
 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *He tore his clothes, covered himself with sackcloth* — 2 Kings 19:1–7
+
+*When king Hezekiah heard it* — the Rabshakeh's words, from officials with torn clothes — *he tore his clothes,
+covered himself with sackcloth, and went into Yahweh's house* (19:1). He speaks for the first time since *I have
+offended you* (18:14), and to a prophet: Eliakim, Shebna, and *the elders of the priests*, in sackcloth, carry to
+[[Isaiah (person)]] *Today is a day of trouble, of rebuke, and of rejection; for the children have come to the point
+of birth, and there is no strength to deliver them. It may be Yahweh your God will hear all the words of Rabshakeh …
+to defy the living God … Therefore lift up your prayer for the remnant that is left* (19:3–4). Of the kings of Kings
+who put on sackcloth, Ahab fasts (1 Kings 21:27) and the king of Samaria swears to kill the prophet (6:30–31);
+Hezekiah goes into the temple and asks the prophet to pray. The answer is *Don't be afraid*, and the king of Assyria
+sent home to fall by the sword (19:6–7). Chronicles has the king and Isaiah pray together (2 Chronicles 32:20);
+recorded as a difference. See [[Hezekiah Sends to Isaiah]] and
+[[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]]. Source: stored WEB 1 Kings 21:27; 2 Kings 6:30–31;
+19:1–7. WEB 2 Chronicles 32:20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
 - Begins to reign in Hoshea's third year; right *according to all that David his father had done*; removes the high places; breaks Nehushtan; *He trusted in Yahweh*; rebels against Assyria; strikes the Philistines; Samaria falls in his sixth year — 2 Kings 18:1–12, [[Hezekiah King of Judah]]
 - Submits to Sennacherib at Lachish and pays the tribute; strips the temple doors; the Rabshakeh's two speeches; *Don't answer him* — 2 Kings 18:13–37, [[Sennacherib Threatens Jerusalem]]
-- 2 Kings 19:1–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, Isaiah consulted, the prayer and the deliverance, his illness and recovery, the envoys from Babylon.
+- Tears his clothes and puts on sackcloth; goes into Yahweh's house; sends to Isaiah, *lift up your prayer for the remnant that is left* — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
+- 2 Kings 19:8–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, the letter, the prayer and the deliverance, his illness and recovery, the envoys from Babylon.
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -129,6 +146,11 @@ year* against the Assyrian dating of the campaign. See [[Sennacherib Threatens J
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37; the submission and tribute; the trust the Rabshakeh questions; the command of silence.
 - [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]
 - [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]]
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–7; sackcloth and the temple; the embassy to Isaiah; *lift up your prayer for the remnant that is left*.
+- [[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]]
+- [[The Children Have Come to the Birth - 2 Kings 19.3, Hosea 13.13, and Isaiah 66.9]]
+- [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]]
+- [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
@@ -141,6 +163,7 @@ year* against the Assyrian dating of the campaign. See [[Sennacherib Threatens J
 - [[Sennacherib]] — the king of Assyria he submits to and pays (18:13–16)
 - [[Rabshakeh]] — who questions his trust (18:19–35)
 - [[Eliakim (son of Hilkiah)]], [[Shebna]], and [[Joah (son of Asaph)]] — his officials (18:18, 37)
+- [[Isaiah (person)]] — the prophet he sends to (19:2)
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah, named in a book that begins with kings (25:2–7)
@@ -150,3 +173,5 @@ year* against the Assyrian dating of the campaign. See [[Sennacherib Threatens J
 - [[Walking with God]] — *he joined with Yahweh. He didn't depart*; *Yahweh was with him* (18:6–7)
 - [[Wealth and Possessions]] — the tribute; the gold of the doors (18:14–16)
 - [[Language and Speech]] — *Don't answer him* (18:36)
+- [[Mourning and Lament]] — torn clothes and sackcloth (19:1)
+- [[Prayer]] — *lift up your prayer for the remnant that is left* (19:4)

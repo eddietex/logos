@@ -40,6 +40,7 @@ tags: [connection]
 - **Hebrews 7:25; Romans 8:34; 1 John 2:1** — the office continued in one person who *"always lives
   to make intercession"*
 - [[The Seventy Elders and the Quail]] — Numbers 11:17, 25–29
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:4** — *Therefore lift up your prayer for the remnant that is left* — a king asks the prophet to pray
 
 ## Analysis
 
@@ -167,6 +168,16 @@ dictate every outcome.
 ### The prophet who prays for his accuser — Numbers 12:13
 
 Numbers 12:6–8 sets prophets who receive by vision and dream below Moses, who receives *mouth to mouth*. Then the one Yahweh has just defended uses his access for the person who spoke against him: *Heal her, God, I beg you!* (13). Genesis 20:7 tied the title to intercession, and here the rank and the prayer sit five verses apart. See [[Miriam and Aaron Against Moses]].
+
+### A king asks the prophet to pray — 2 Kings 19:4
+
+Hezekiah sends to Isaiah, *It may be Yahweh your God will hear … Therefore lift up your prayer for the remnant that is
+left* (19:4): the arrangement of Genesis 20:7, *he is a prophet, and he will pray for you*, asked for by a king of
+Israel's own line. Kings does not show Isaiah praying; it shows his oracle (19:6–7). Chronicles has them pray together
+(2 Chronicles 32:20). *Lift up a prayer* is the phrase Yahweh forbids Jeremiah (Jeremiah 7:16; 11:14), listed above;
+see [[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]] and [[Hezekiah Sends to Isaiah]]. Source: stored
+WEB Genesis 20:7; 2 Kings 19:1–7. WEB Jeremiah 7:16; 11:14; 2 Chronicles 32:20 checked at bible-api.com
+(`translation=web`), 2026-12-13.
 
 ## Significance
 

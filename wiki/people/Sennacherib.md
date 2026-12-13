@@ -31,8 +31,19 @@ Kings 18:14, the silver does not. Reported, not adopted. Source: stored WEB 2 Ki
 36:1–22; 2 Chronicles 32:1–23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *I will cause him to fall by the sword in his own land* — 2 Kings 19:4–7
+
+Named in Hezekiah's message as *the king of Assyria his master*, who sent the Rabshakeh *to defy the living God*
+(19:4), he is the *him* of Isaiah's oracle: *Behold, I will put a spirit in him, and he will hear news, and will
+return to his own land. I will cause him to fall by the sword in his own land* (19:7). *His own land*, *ʾarṣô*, twice:
+the Rabshakeh had offered Judah *a land like your own land* (18:32). The sentence is carried out at 19:37 (not yet
+ingested), in the house of Nisroch his god. Which *news* is meant, Tirhakah (19:9) or the loss of the army (19:35), is
+left open. See [[Hezekiah Sends to Isaiah]] and [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]].
+Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - Takes the fortified cities of Judah; receives Hezekiah's submission and tribute at Lachish; sends the Rabshakeh to Jerusalem — 2 Kings 18:13–17, [[Sennacherib Threatens Jerusalem]]
+- The oracle against him: a spirit, news, the return, the sword in his own land — 2 Kings 19:7, [[Hezekiah Sends to Isaiah]]
 - 2 Kings 19:8–37; Isaiah 36–37; 2 Chronicles 32 *(not yet ingested)* — Libnah, the letter, the angel, Nineveh, and his death
 
 ## Appears in
@@ -40,13 +51,16 @@ morphhb), all 39 files, 2026-12-13.
 - [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]
 - [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]
 - [[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]]
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4, 7
 
 ## Related people
 - [[Hezekiah]] — the king of Judah who submits and pays (18:14–16)
 - [[Rabshakeh]], [[Tartan (of Hezekiah's time)]], and [[Rabsaris (of Hezekiah's time)]] — his officers (18:17)
 - [[Shalmaneser]] and [[Tiglath Pileser]] — earlier kings of Assyria in Kings
+- [[Isaiah (person)]] — whose oracle is against him (19:7)
 
 ## Themes associated
 - [[Kingship and Empire]] — *the great king, the king of Assyria*; the tribute (18:14, 19)
 - [[Pride and Self-Exaltation]] — *out of my hand* (18:33–35)
 - [[War]] — the fortified cities taken (18:13)
+- [[Retribution]] — *I will cause him to fall by the sword in his own land* (19:7)

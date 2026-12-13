@@ -109,6 +109,13 @@ against this land, and destroy it"* (18:25) is the empire's version of Isaiah's 
 (Isaiah 10:5). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37. WEB Isaiah 36:1–22 checked
 at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He will return to his own land* — 2 Kings 19:7
+
+Isaiah's oracle sends the king of Assyria home: *he will hear news, and will return to his own land. I will cause him
+to fall by the sword in his own land* (19:7). The Rabshakeh had promised Judah *a land like your own land* (18:32).
+See [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -127,6 +134,7 @@ at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures mor
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–27; its king resettles Samaria and sends back a priest
 - [[Hezekiah King of Judah]] — 2 Kings 18:7, 9–11; the rebellion; Samaria taken and Israel carried away
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37; Sennacherib's campaign; *the great king, the king of Assyria*
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *his own land*
 
 ## Related places
 

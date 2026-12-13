@@ -163,6 +163,7 @@ Connection pages filed under I–N, ignoring a leading *A*, *An*, or *The*. Part
 | [[Life Like a Shadow - Job 14.1-2 and Ecclesiastes 6.12]] | image | [[Though He Slay Me]] · [[From Dust to Dust]] · [[Who Knows What Is Good]] — Life’s passing shadow in Job’s plea and the Preacher’s questions |
 | [[Lift Up Your Eyes - Two Ways of Seeing the Land]] | parallel | Genesis 13:10–11 · Genesis 13:14–15 · Genesis 3:6 · Genesis 6:2 · Deuteronomy 34:1–4 · Matthew 4:8–10 · [[The Twelve Spies]] · [[The Death of Moses]] |
 | [[Lift Up Your Head - One Idiom and Two Verdicts]] | thread | Genesis 40:13, 19, 20 · Exodus 30:12 · Numbers 1:2 · Judges 8:28 · 2 Kings 25:27–30 · Psalm 3:3 · Psalm 27:6 · Psalm 110:7 · Jeremiah 52:31–34 · [[The Census in the Wilderness of Sinai]] |
+| [[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]] | verbal-parallel | [[Hezekiah Sends to Isaiah]] (2 Kings 19:4) · Isaiah 37:4 · Jeremiah 7:16 · Jeremiah 11:14 |
 | [[The Lifted Face and the Hidden Face - Numbers 6 and Deuteronomy 31]] | contrast | [[Yahweh Bless You and Keep You]] (Numbers 6:25–26) · Deuteronomy 31:17–18 · Exodus 33:11, 14, 19–20 · Genesis 4:5–7, 14 · Deuteronomy 10:17 · Job 42:8 |
 | [[Lifted Up - The Brass Serpent and the Son of Man]] | typology | Numbers 21:4–9 and John 3:14–17 · [[Hezekiah King of Judah]] (2 Kings 18) |
 | [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]] | verbal-parallel | [[David Mourns for Absalom]] (2 Samuel 18:28) · [[Sheba's Revolt]] (2 Samuel 20:21) · [[Ahijah's Torn Garment]] (1 Kings 11:26–27) |

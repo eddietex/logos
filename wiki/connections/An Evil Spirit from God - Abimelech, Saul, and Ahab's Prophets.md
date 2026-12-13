@@ -20,6 +20,7 @@ tags: [connection]
   and will be a lying spirit in the mouth of all his prophets.' … Now therefore, behold, Yahweh has put a lying spirit
   in the mouth of all these your prophets; and Yahweh has spoken evil concerning you.* WEB checked at bible-api.com,
   2026-11-21; not stored.
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:7** — *Behold, I will put a spirit in him, and he will hear news, and will return to his own land. I will cause him to fall by the sword in his own land.* Stored WEB.
 
 ## Analysis
 
@@ -54,6 +55,16 @@ text gives the cause: *that the violence done to the seventy sons of Jerubbaal m
 comes after the Spirit of Yahweh leaves him, two chapters after his rejection, and the text gives no cause in 16:14.
 Ahab's is told by Micaiah as a vision of Yahweh's court, and its purpose is stated: that Ahab *may go up and fall at
 Ramoth Gilead* (1 Kings 22:20).
+
+### A spirit put in the king of Assyria — 2 Kings 19:7
+
+*Hinənî nōṯēn bô rûaḥ*, *I will put a spirit in him* (19:7), with *nāṯan*, the verb of *Yahweh has put a lying spirit*
+(1 Kings 22:23). The spirit here is not called evil or lying, and it does not work through prophets: it works on the
+king, who *will hear news, and will return to his own land*. Like the others it is Yahweh's, and like Ahab's it is
+sent against a king and ends in his death, *I will cause him to fall by the sword in his own land*, carried out at
+19:37 (ahead). Unlike them it is sent for the sake of a third party, Jerusalem. See [[Hezekiah Sends to Isaiah]].
+Source: stored WEB 1 Kings 22:19–23; 2 Kings 19:1–7, 37. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
 
 ## Significance
 

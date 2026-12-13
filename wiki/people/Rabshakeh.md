@@ -28,9 +28,18 @@ and Rabsaris (Isaiah 36:2). Chronicles does not name him: *Sennacherib king of A
 19:1–37. WEB Isaiah 36:1–22; 2 Chronicles 32:1–23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *All the words of Rabshakeh* — 2 Kings 19:4–6
+
+He is not present in this pericope; his words are. Hezekiah's message calls them words sent *to defy the living God*,
+which Yahweh *has heard* (19:4), and Isaiah's oracle calls him and his company *the servants of the king of Assyria*,
+*naʿărê*, *lads* — after he had called Judah's captains *the least of my master's servants* (18:24) — who *have
+blasphemed me* (19:6). See [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - Speaks for the king of Assyria at the conduit of the upper pool, to the officials and then to the wall — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]
-- 2 Kings 19:4, 8 *(not yet ingested)* — *the words of Rabshakeh*; he returns to the king at Libnah
+- His words named as defiance of *the living God* and blasphemy — 2 Kings 19:4–6, [[Hezekiah Sends to Isaiah]]
+- 2 Kings 19:8 *(not yet ingested)* — he returns to the king at Libnah
 
 ## Appears in
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17–37
@@ -39,6 +48,8 @@ and Rabsaris (Isaiah 36:2). Chronicles does not name him: *Sennacherib king of A
 - [[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]]
 - [[A Land Like Your Own Land - Deuteronomy 8.7-9 and 2 Kings 18.31-32]]
 - [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4, 6
+- [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]]
 
 ## Related people
 - [[Sennacherib]] — his king (18:17)
@@ -53,3 +64,4 @@ and Rabsaris (Isaiah 36:2). Chronicles does not name him: *Sennacherib king of A
 - [[Deception]] — *Don't let Hezekiah deceive you* (18:29)
 - [[Idolatry]] — *Where are the gods of Hamath …?* (18:34)
 - [[Pride and Self-Exaltation]] — *Have I now come up without Yahweh …?* (18:25)
+- [[The Names of God]] — *to defy the living God* (19:4)

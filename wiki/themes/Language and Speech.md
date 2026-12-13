@@ -820,6 +820,15 @@ commandment was, "Don't answer him."* (18:36). See [[Sennacherib Threatens Jerus
 [[Jegar Sahadutha - The Only Aramaic in the Torah]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *The words which Yahweh your God has heard* — 2 Kings 19:4–6
+
+The Rabshakeh's speech was made to the wall (18:26–35). Hezekiah's message assumes another hearer, *It may be Yahweh
+your God will hear all the words of Rabshakeh … and will rebuke the words which Yahweh your God has heard* (19:4), and
+Isaiah's answer names the speech for what it was to that hearer: *the words … with which the servants of the king of
+Assyria have blasphemed me* (19:6). *Dəḇārîm*, *words*, three times and *šāmaʿ*, *hear*, five times in seven verses.
+See [[Hezekiah Sends to Isaiah]] and [[Blasphemy Forbidden and Judged - Exodus 22 and Leviticus 24]]. Source: stored
+WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1174,6 +1183,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:13–16, 22; *with one mouth*; *nothing but the truth in Yahweh's name*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:23; *mocked*, *qālas*; *Go up, you baldy!*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:26–36; Aramaic refused, *the Jews' language* used; the commanded silence.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4–6; *all the words of Rabshakeh*; *will rebuke the words*; *have blasphemed me*.
 
 ## Related themes
 

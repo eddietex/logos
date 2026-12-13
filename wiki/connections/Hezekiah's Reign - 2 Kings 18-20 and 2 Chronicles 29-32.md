@@ -10,7 +10,8 @@ tags: [connection]
 - [[Ahaz King of Judah]] — **2 Kings 16:20** — *Hezekiah his son reigned in his place*; Chronicles' copy at 2 Chronicles 28:27
 - [[Hezekiah King of Judah]] — **2 Kings 18:1–12** — the frame, the verdict, the reform in one verse, *He trusted in Yahweh*, the rebellion, the Philistines, and Samaria's fall told again
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:13–37** — Sennacherib, the submission and tribute, the Rabshakeh's two speeches
-- **2 Kings 19:1–20:21** *(not yet ingested; stored WEB)* — Isaiah, the deliverance, the illness, the envoys from Babylon, the closing frame
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — the embassy to Isaiah; Chronicles' *Hezekiah the king and Isaiah the prophet … prayed* (2 Chronicles 32:20)
+- **2 Kings 19:8–20:21** *(not yet ingested; stored WEB)* — the letter and the prayer, the deliverance, the illness, the envoys from Babylon, the closing frame
 - **2 Chronicles 29:1–31:21** *(not yet ingested; WEB checked)* — the same frame and verdict; the temple opened and cleansed; a Passover for all Israel; the reform carried into Ephraim and Manasseh; the priests' portions and the tithes
 - **2 Chronicles 32:1–33** *(not yet ingested; 32:1–23, 30 WEB checked)* — *After these things and this faithfulness, Sennacherib king of Assyria came*
 
@@ -77,6 +78,20 @@ in his sixth (18:10); Chronicles dates it by deeds, *after these things and this
 and Hezekiah's speech first; *intended to win them* (32:1) against *took them* (18:13). **Ahead:** Chronicles' *under
 siege* (32:10) against *nor cast up a mound against it* (2 Kings 19:32), for the ingest of Isaiah's answer. See
 [[Sennacherib Threatens Jerusalem]] and [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]].
+
+**Isaiah consulted (2 Kings 19:1–7 and 2 Chronicles 32:20).**
+
+| | 2 Kings 19:1–7 | 2 Chronicles 32:20 |
+|---|---|---|
+| The king | torn clothes and sackcloth; *went into Yahweh's house* (19:1) | — |
+| Isaiah | sent to, by an embassy in sackcloth: *lift up your prayer for the remnant that is left* (19:2–4) | *Hezekiah the king and Isaiah the prophet the son of Amoz, prayed because of this, and cried to heaven* |
+| The answer | Isaiah's oracle: *Don't be afraid … I will cause him to fall by the sword in his own land* (19:6–7) | the angel follows at once; *he returned with shame of face to his own land*, and is killed *with the sword* in his god's house (32:21) |
+
+**Recorded as a difference, not a contradiction.** Kings has the king ask the prophet to pray and shows the prophet
+answering with an oracle; Chronicles has the two pray together, in one verse, with no embassy and no oracle.
+Chronicles keeps no counterpart to Hezekiah's own prayer of 2 Kings 19:15–19 either, for the next ingest. See
+[[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. WEB 2 Chronicles 32:20–21 checked at bible-api.com
+(`translation=web`), 2026-12-13.
 
 ## Significance
 

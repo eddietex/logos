@@ -10,6 +10,7 @@ tags: [connection]
 - **Isaiah 7:1–4** *(not yet ingested; WEB checked)* — *Go out now to meet Ahaz … at the end of the conduit of the upper pool, on the highway of the fuller's field. Tell him, "Be careful, and keep calm. Don't be afraid"*
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:17** — *they came and stood by the conduit of the upper pool, which is in the highway of the fuller's field* (stored WEB; Isaiah 36:2 the same)
 - [[Ahaz King of Judah]] — **2 Kings 16:5–9** — Ahaz under Rezin and Pekah sends to Tiglath Pileser: *I am your servant and your son* (stored WEB)
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:6** — *Don't be afraid of the words that you have heard* — Isaiah's word to Hezekiah (stored WEB)
 
 ## Analysis
 
@@ -30,6 +31,15 @@ generation later, Assyria's spokesman tells Ahaz's son that no god can save him.
 Isaiah 36:2 does not mention Ahaz; the repetition of the place is in both texts, and the reading of it as a deliberate
 echo is the wiki's, recorded as such. Isaiah 7:9 is quoted from the WEB as checked; its *believe*, *taʾămînû*, and
 *established*, *tēʾāmēnû*, are one root.
+
+### *Don't be afraid*, twice — Isaiah 7:4 and 2 Kings 19:6
+
+The word Isaiah brought to Ahaz at the conduit, *ʾal-tîrāʾ*, *Don't be afraid* (Isaiah 7:4), is the word he sends
+Ahaz's son after the Rabshakeh has stood at the same conduit: *Don't be afraid of the words that you have heard*
+(19:6). The first king was told not to fear two kings and sent to Assyria (16:7); the second is told not to fear
+Assyria. The repetition is in the texts; reading it as one thread is the wiki's. See [[Hezekiah Sends to Isaiah]] and
+[[Isaiah (person)]]. Source: stored WEB 2 Kings 16:7; 19:1–7. WEB Isaiah 7:4 checked at bible-api.com
+(`translation=web`), 2026-12-13.
 
 ## Significance
 

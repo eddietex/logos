@@ -463,6 +463,13 @@ of my hand?* (18:35). The people *on the wall* are the audience of the second sp
 Source: stored WEB 2 Kings 18:13–37. WEB Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He went into Yahweh's house* — 2 Kings 19:1–4
+
+The king in sackcloth goes into the temple, and sends from the city to Isaiah (19:1–2). Hezekiah's *the remnant that
+is left*, *that is found* (19:4), is Jerusalem after *all the fortified cities of Judah* were taken (18:13). See
+[[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -556,6 +563,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Ahaz King of Judah]] — 2 Kings 16:2, 5; sixteen years; besieged and not overcome.
 - [[Hezekiah King of Judah]] — 2 Kings 18:2; Hezekiah reigns twenty-nine years
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17–37; the army at the conduit; *this altar in Jerusalem*; *that Yahweh should deliver Jerusalem*
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–4; *went into Yahweh's house*; *the remnant that is left*
 
 ## Related places
 
@@ -637,3 +645,4 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - Jotham reigns sixteen years and builds the upper gate of Yahweh's house — 2 Kings 15:32–38, [[Jotham King of Judah]]
 - Besieged by Rezin and Pekah, who *could not overcome* Ahaz — 2 Kings 16:5, [[Ahaz King of Judah]]
 - The Rabshakeh speaks to Hezekiah's officials and to the people on the wall, who answer not a word — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]
+- Hezekiah in sackcloth goes into Yahweh's house and sends to Isaiah — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]

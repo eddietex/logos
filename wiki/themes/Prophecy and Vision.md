@@ -825,6 +825,14 @@ turns of judgment. The written text of 17:13 has *his prophet*, the margin *the 
 Source: stored WEB 2 Kings 9:7; 17:13, 23; 21:10; 24:2. WEB Jeremiah 25:4–5; Zechariah 1:4–6 checked at bible-api.com
 (`translation=web`), 2026-12-13.
 
+### *Isaiah the prophet the son of Amoz* — 2 Kings 19:2–7
+
+Isaiah enters Kings without a call: the king sends to him (19:2). His answer is given to the messengers in the
+messenger form, *Tell your master this: "Yahweh says …"* (19:6), and it is a prediction with three parts: *he will
+hear news, and will return to his own land. I will cause him to fall by the sword in his own land* (19:7), carried out
+at 19:35–37 (ahead). See [[Hezekiah Sends to Isaiah]] and [[Isaiah (person)]]. Source: stored WEB 2 Kings 19:1–7.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1150,6 +1158,7 @@ Source: stored WEB 2 Kings 9:7; 17:13, 23; 21:10; 24:2. WEB Jeremiah 25:4–5; Z
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *according to Yahweh … word, which he spoke by his servant Jonah*.
 - [[Zechariah and Shallum]] — 2 Kings 15:12; *This was Yahweh's word which he spoke to Jehu … So it came to pass*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:13, 23; the prophets' warning to both kingdoms, and its fulfilment.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; *Yahweh says, "Don't be afraid … I will cause him to fall by the sword in his own land"*.
 
 ## Related themes
 

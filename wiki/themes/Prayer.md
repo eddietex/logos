@@ -737,6 +737,19 @@ oppression of Israel* (13:4), and no repentance follows (13:6). Chronicles gives
 (2 Chronicles 33:12). See [[Jehoahaz and Jehoash of Israel]] and [[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]]. Source: stored WEB Exodus 32:11; 1 Kings 13:6; 2
 Kings 13:4–6. WEB 2 Chronicles 33:12 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Lift up your prayer for the remnant that is left* — 2 Kings 19:1–4
+
+Hezekiah's first act at the Rabshakeh's words is to go *into Yahweh's house* in sackcloth (19:1), and his second is to
+ask a prophet to pray: *It may be Yahweh your God will hear all the words of Rabshakeh … and will rebuke the words
+which Yahweh your God has heard. Therefore lift up your prayer for the remnant that is left* (19:4). *Lift up a
+prayer*, *nāśāʾ təp̄illâ*, is in the WLC in four verses, the other two Yahweh's command to Jeremiah *Don't lift up a
+cry or prayer for them … for I will not hear you* (Jeremiah 7:16; 11:14). Kings records no prayer by Isaiah, only his
+oracle (19:6–7); Chronicles has *Hezekiah the king and Isaiah the prophet … prayed because of this, and cried to
+heaven* (2 Chronicles 32:20). See [[Hezekiah Sends to Isaiah]] and
+[[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]]. Source: stored WEB 2 Kings 19:1–7. WEB Jeremiah
+7:16; 11:14; 2 Chronicles 32:20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -998,6 +1011,7 @@ Kings 13:4–6. WEB 2 Chronicles 33:12 checked at bible-api.com (`translation=we
 - [[The Blinded Arameans]] — 2 Kings 6:17–20; *Yahweh, please open his eyes*; *Please strike this people with
   blindness*; *open these men's eyes*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *Jehoahaz begged Yahweh, and Yahweh listened to him*.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *It may be Yahweh your God will hear*; *lift up your prayer for the remnant that is left*.
 
 ## Related themes
 

@@ -636,6 +636,18 @@ Eliakim, Shebna, and Joah answer the Rabshakeh nothing and come to Hezekiah *qə
 king's own torn clothes and sackcloth follow (19:1). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings
 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He tore his clothes, covered himself with sackcloth* — 2 Kings 19:1–3
+
+The king follows his officials' torn clothes with his own, and sackcloth, and goes *into Yahweh's house* (19:1); the
+embassy he sends is *covered with sackcloth* too, priests and officials alike (19:2), and carries a lament: *Today is
+a day of trouble, of rebuke, and of rejection; for the children have come to the point of birth, and there is no
+strength to deliver them* (19:3). Torn clothes with sackcloth are together in the WLC in six verses (2 Samuel 3:31; 1
+Kings 21:27; 2 Kings 6:30; 19:1; Isaiah 37:1; Esther 4:1). The mourning here is not for a death but for a threat, and
+it is addressed: it goes to the temple and to the prophet. See [[Hezekiah Sends to Isaiah]],
+[[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]], and
+[[The Children Have Come to the Birth - 2 Kings 19.3, Hosea 13.13, and Isaiah 66.9]]. Source: stored WEB 2 Kings
+19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -781,6 +793,7 @@ king's own torn clothes and sackcloth follow (19:1). See [[Sennacherib Threatens
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:11–12; *the man of God wept*; *Why do you weep, my lord?*
 - [[The Death of Elisha]] — 2 Kings 13:14; *wept over him*; *My father, my father*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:37; the officials report *with their clothes torn*.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–3; the king's torn clothes and sackcloth; the embassy in sackcloth; *a day of trouble, of rebuke, and of rejection*.
 
 ## Related themes
 

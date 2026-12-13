@@ -15,10 +15,10 @@ tags: [connection]
 - [[David Comes to the Camp]] — **1 Samuel 17:26, 36** — *For who is this uncircumcised Philistine, that he should
   defy the armies of the living God?* and *This uncircumcised Philistine shall be as one of them, since he has defied
   the armies of the living God.* Stored WEB.
-- **2 Kings 19:4** — *It may be Yahweh your God will hear all the words of Rabshakeh, whom the king of Assyria his
-  master has sent to defy the living God.* WEB checked at bible-api.com; not stored; not yet ingested.
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:4** — *It may be Yahweh your God will hear all the words of Rabshakeh,
+  whom the king of Assyria his master has sent to defy the living God.* Stored WEB; Isaiah 37:4 the same.
 - **2 Kings 19:16** — *Hear the words of Sennacherib, which he has sent to defy the living God.* WEB checked at
-  bible-api.com; not stored; not yet ingested.
+  bible-api.com; stored since; not yet ingested.
 
 ## Analysis
 
@@ -38,6 +38,17 @@ of Israel, whom you have defied*, *ʾăšer ḥēraptā* (17:45, WLC); the ranks
 16, WEB). The WEB uses the same English phrase. The Hebrew of 2 Kings was not checked, so the wiki does not claim the
 same verb or the same title there; the identity is in the WEB's English only, until 2 Kings is reached. In both
 stories a foreign champion or king taunts Israel, and the reply is that the living God has been insulted. The stored text does not say whether 2 Kings means to echo 1 Samuel.
+
+### The Hebrew of 2 Kings 19, now checked
+
+The paragraph above withheld any claim about the Hebrew of 2 Kings, which had not been checked. With all 39 WLC files
+checked (2026-12-13): the verb is the same, *ḥārap̄*, lemma 2778, and it is with *ḥay*, *living*, in six verses only —
+1 Samuel 17:26, 36; 2 Kings 19:4, 16; Isaiah 37:4, 17. The title differs in one letter: 1 Samuel has the plural
+adjective, *ʾĕlōhîm ḥayyîm*, as Deuteronomy 5:26 and Jeremiah 10:10 do; 2 Kings 19 and Isaiah 37 have the singular,
+*ʾĕlōhîm ḥay*. In 2 Kings *ḥārap̄* is only in this chapter (19:4, 16, 22, 23). Hezekiah's words, *to defy the living
+God*, put the Rabshakeh's speech where David put Goliath's taunt: an insult to the God of Israel, not only to Israel.
+The texts still do not say that Kings echoes 1 Samuel; the shared verb and title are recorded, the intent is not
+claimed. See [[Hezekiah Sends to Isaiah]].
 
 ## Significance
 

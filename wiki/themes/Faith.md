@@ -492,6 +492,14 @@ narrator said *He trusted in Yahweh* paid Assyria from the temple treasury (18:1
 [[The Staff of a Bruised Reed - 2 Kings 18.21, Ezekiel 29.6-7, and Isaiah 42.3]]. Source: stored WEB 2 Kings 18:13–37.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Don't be afraid of the words that you have heard* — 2 Kings 19:6
+
+The Rabshakeh's question, *What confidence is this in which you trust?* (18:19), is not answered by argument. The king
+laments and asks for prayer (19:1–4), and the prophet's answer is *Don't be afraid*, *ʾal-tîrāʾ* (19:6), the word
+Isaiah gave Ahaz at the same conduit (Isaiah 7:4), when Ahaz's answer was to send to Assyria (16:7). See
+[[Hezekiah Sends to Isaiah]] and [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]]. Source: stored
+WEB 2 Kings 16:7; 18:19; 19:1–7. WEB Isaiah 7:4 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -683,6 +691,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Why Israel Was Exiled]] — 2 Kings 17:14; the fathers *who didn't believe*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:5; *He trusted in Yahweh, the God of Israel*; the only use of *bāṭaḥ* in Kings outside the Assyrian speeches.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:19–30; *What confidence is this in which you trust?*; the grounds of trust named and denied.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:6; *Don't be afraid of the words that you have heard*.
 
 ## Related themes
 

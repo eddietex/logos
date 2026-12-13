@@ -799,6 +799,14 @@ word or act of Yahweh is narrated in the chapter. As with Moses — hidden, then
 at hand (Exodus 2:1–10) — the rescue is worked by those the killer does not suspect. See [[Athaliah Overthrown and Joash Crowned]] and
 [[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB Exodus 2:1–10; 2 Kings 8:19; 11:1–3.
 
+### *I will put a spirit in him, and he will hear news* — 2 Kings 19:7
+
+Yahweh's means against the king of Assyria in the oracle are a spirit and a report: *Behold, I will put a spirit in
+him, and he will hear news, and will return to his own land* (19:7). The spirit is not called evil or lying (Judges
+9:23; 1 Kings 22:23); what it does is turn him home. Which news is meant the text leaves open. See
+[[Hezekiah Sends to Isaiah]] and [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]. Source: stored
+WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1034,6 +1042,7 @@ at hand (Exodus 2:1–10) — the rescue is worked by those the killer does not 
   chance.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:5; *as he was telling … behold, the woman*; the subject of the story arrives as it is told.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–3; *they hid him from Athaliah, so that he was not slain*; the lamp of David kept without a narrated word of Yahweh.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *I will put a spirit in him, and he will hear news, and will return to his own land*.
 
 ## Related themes
 

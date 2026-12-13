@@ -626,6 +626,16 @@ she has gone in to a king with words given her by someone else (1:11–14). See 
 [[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]], and
 [[Sit at My Right Hand - 1 Kings 2.19, Psalm 45.9, and Psalm 110.1]]. Source: stored WEB 1 Kings 2:13–25; 1:11–14.
 
+### *Lift up your prayer for the remnant* — 2 Kings 19:4
+
+The king asks the prophet to stand between: *It may be Yahweh your God will hear … Therefore lift up your prayer for
+the remnant that is left* (19:4). Kings has the prophet answer with an oracle and does not show him praying;
+Chronicles has the two pray together (2 Chronicles 32:20). Jeremiah is forbidden the same act in the same words
+(Jeremiah 7:16; 11:14). See [[Hezekiah Sends to Isaiah]],
+[[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]], and
+[[A Prophet Who Prays - The First Nabi in Scripture]]. Source: stored WEB 2 Kings 19:1–7. WEB Jeremiah 7:16; 11:14; 2
+Chronicles 32:20 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 
 - [[Absalom Returns to the King]] — 2 Samuel 14:29–33; Joab refuses twice, then carries Absalom's demand.
@@ -932,6 +942,7 @@ she has gone in to a king with words given her by someone else (1:11–14). See 
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11–27; a prophet and a mother plead before the king for Solomon.
 - [[The Death of Adonijah]] — 1 Kings 2:16–22; Bathsheba speaks to the king *for Adonijah*; *I will not deny you*;
   refused.
+- [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; the king asks the prophet, *lift up your prayer for the remnant that is left*.
 
 ## Related themes
 

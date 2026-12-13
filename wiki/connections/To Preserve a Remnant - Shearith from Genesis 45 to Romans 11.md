@@ -23,6 +23,7 @@ tags: [connection]
   ***šāʾar***, the root of ***šəʾērît***, without the noun
 - **Romans 9:27; 11:5** — *"even so then at this present time also there is a remnant according to
   the election of grace"*
+- [[Hezekiah Sends to Isaiah]] — **2 Kings 19:4** — *Therefore lift up your prayer for the remnant that is left* — ***haššəʾērîṯ hannimṣāʾâ***
 
 ## Analysis
 
@@ -78,6 +79,17 @@ Romans 11:4–5 does, and it is Paul's reading of this verse that the *remnant a
 comes from. See [[Elijah at Horeb]] and [[I Reserved Seven Thousand - 1 Kings 19.18 and Romans 11.2-5]]. Source:
 stored WEB 1 Kings 15:29; 16:11; 19:18. WEB Romans 11:4–5 checked at bible-api.com, 2026-12-11. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
+
+### The remnant that is left — 2 Kings 19:4
+
+*Haššəʾērîṯ hannimṣāʾâ*, literally *the remnant that is found*, a phrase only here and at Isaiah 37:4: after *all the
+fortified cities of Judah* were taken (18:13), the remnant is Jerusalem, and Hezekiah asks the prophet to pray for it.
+With *ʾûlay*, *it may be*, the noun is in the WLC in three verses only — here, Isaiah 37:4, and Amos 5:15, *It may be
+that Yahweh, the God of Armies, will be gracious to the remnant of Joseph*, already on this page. *Šəʾērîṯ* is in 2
+Kings three times, all of Judah: prayed for (19:4), promised, *out of Jerusalem a remnant will go out* (19:31, ahead),
+and cast off, *I will cast off the remnant of my inheritance* (21:14, ahead). See [[Hezekiah Sends to Isaiah]].
+Source: stored WEB 2 Kings 18:13; 19:1–7, 31; 21:14. WEB Amos 5:15 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 
