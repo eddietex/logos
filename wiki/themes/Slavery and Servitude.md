@@ -668,6 +668,16 @@ creditor intends, and ends the threat by paying him. See [[The Widow's Oil]],
 [[Ask of Your Neighbor - Exodus 3.22 and 2 Kings 4.3]]. Source: stored WEB Exodus 21:2; Leviticus 25:39–42;
 Deuteronomy 15:12; 2 Kings 4:1–7.
 
+### *Hoshea became his servant* — 2 Kings 17:3–4
+
+*Wayhî-lô Hôšēaʿ ʿeḇeḏ*: the king of Israel becomes the king of Assyria's *servant* (17:3), in the sentence Kings will
+use again of Jehoiakim and Nebuchadnezzar (24:1) — in the WLC only those two with a king as subject. Moab and Syria had
+*become servants to David, and brought tribute* (2 Samuel 8:2, 6); now Israel's king is the servant who brings it. When
+he stops, he is *seized … and bound in prison* (*wayyaʾasrēhû bêṯ keleʾ*, 17:4), the first of the kings of Israel and
+Judah Kings shows bound by a foreign king (23:33; 25:7). See [[The Fall of Samaria]] and
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB 2 Samuel 8:2, 6; 2 Kings 17:3–4; 23:33;
+24:1; 25:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -995,6 +1005,7 @@ Deuteronomy 15:12; 2 Kings 4:1–7.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–23; *a levy of bondservants*; *of the children of Israel Solomon made no bondservants*.
 - [[The Kingdom Divided]] — 1 Kings 12:4, 7, 18; *the hard service of your father*; Adoram stoned.
 - [[The Widow's Oil]] — 2 Kings 4:1, 7; *my two children to be slaves*; the debt paid.
+- [[The Fall of Samaria]] — 2 Kings 17:3–4; *Hoshea became his servant*; *bound him in prison*.
 
 ## Related themes
 

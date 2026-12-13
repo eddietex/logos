@@ -40134,3 +40134,78 @@ above. WEB from the stored books; 2 Chronicles 1:6; 4:1; 7:7; 16:7; 26:2, 17–1
 8:1–4; 14:28–29; 15:1; 22:6; Amos 1:1, 5; 9:7; 1 Chronicles 28:11–19; Ezekiel 9:2; 20:31; 34:11; Jeremiah 7:31; 26:20;
 Ezra 8:33; 9:4–5; Nehemiah 8:4; Psalm 27:4 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 17.1-6 — The Fall of Samaria
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 17:1–6. Created
+[[The Fall of Samaria]]. WLC checks: lemma 8022 (*Shalmaneser*) only 2 Kings 17:3; 18:9; lemma 8020 (*Shalman*) only
+Hosea 10:14; lemma 5471 (*So*) only 17:4; lemma 5623 (*Sargon*) only Isaiah 20:1; lemmas 2477 (*Halah*) and 2249
+(*Habor*) only 2 Kings 17:6; 18:11; 1 Chronicles 5:26; lemma 1470 (*Gozan*) in five verses; lemma 4074 (*Māḏāy*) in
+sixteen, *ʿārê Māḏāy* only 17:6; 18:11; *raq lōʾ kə-* with the evil verdict as in the existing connection (1 Kings
+21:25; 2 Kings 3:2; 17:2); *wayhî-lô … ʿeḇeḏ* with a king as subject only 17:3; 24:1; the causative of *šûḇ* with
+*minḥâ* as tribute only 17:3 and Psalm 72:10; *ʿeḇeḏ* and *minḥâ* in one verse at nine verses, as vassal tribute 2
+Samuel 8:2, 6; 1 Chronicles 18:2, 6; lemmas 4672 and 7195 only 2 Kings 17:4 and Jeremiah 11:9; *sent messengers* with
+*king of Assyria* in Kings only 16:7; 17:4; *kəšānâ bəšānâ* only 17:4, *šānâ bəšānâ* in eleven verses; *wayyaʾasrēhû* in
+eight verses; *bêṯ (hak)keleʾ* in seven; *ṣûr* with Samaria in five; *lāḵaḏ* with Samaria only 17:6; 18:10; the
+causative of *gālâ* with Israel and Assyria in five verses; lemma 4775 (*mārad*) in Kings only 18:7, 20; 24:1, 20;
+lemmas 4775, 7971, 4397, and 4714 only Ezekiel 17:15; lemma 1954 in fifteen verses. No written/read variants in 17:1–6.
+
+New: passage [[The Fall of Samaria]]; people [[Shalmaneser]] and [[So (king of Egypt)]]; places [[Halah]], [[Habor]],
+[[Gozan]], and [[Media]]; connections [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]] (`parallel`),
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]] (`thread`),
+[[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]] (`thread`), and
+[[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]] (`prophecy-fulfillment`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, War, Slavery and
+Servitude, Wealth and Possessions, The Nations, Land and Sojourning, and Judgment extended; key people Hoshea and Ahaz
+extended, Shalmaneser and So added; key places Samaria, Egypt, and Assyria extended, Halah, Habor, Gozan, and Media
+added); people [[Hoshea (son of Elah)]] (the "ahead" note replaced by a section; timeline, appears-in, related people,
+themes) and [[Ahaz (son of Jotham)]] (appears-in); places [[Samaria]], [[Assyria]], and [[Egypt]] (a section,
+appears-in, and event each) and [[The Euphrates]] ("not yet ingested" reference linked; appears-in); themes
+[[Kingship and Empire]], [[The Nations]], [[Slavery and Servitude]], [[Wealth and Possessions]], [[War]],
+[[Land and Sojourning]], and [[Judgment]] (a section and key passage each); connections
+[[Evil, but Not Like - 2 Kings 3.2 and 17.2]] and [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
+("not yet ingested" bullet linked; a section each), and [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]],
+[[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]], and
+[[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]] (a section each); passages
+[[Menahem, Pekahiah, and Pekah]], [[Ahaz King of Judah]], [[Solomon's Prayer of Dedication]], and
+[[Jehoram King of Israel]] ("not yet ingested" cross-references linked). Indexes: [[books/index|Books]] (2 Kings 38 /
+58); people (Shalmaneser and So new in N–Z; Hoshea and Ahaz revised); places (Halah, Habor, Gozan, and Media new;
+Samaria, Assyria, Egypt, and The Euphrates extended); themes (the seven above); connections (one new in A–C, two in O–S,
+one in T–Z; five extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 664 passages, 642 people, 708
+places, 88 themes, 1462 connections).
+
+Judgment calls: boundary kept as planned, 17:1–6; 17:7 (*wayhî kî*, *It was so because*) opens the reasons and stays
+with the next box. Title kept from the plan; no collision. *Shalmaneser* unqualified (one king of the name; Hosea's
+*Shalman* is a different lemma). *So* qualified *(king of Egypt)*, after *Pul (king of Assyria)* and *Rezin (king of
+Syria)*, because a bare *So* is illegible as a page name and one reading takes the word as the city Sais. The land of
+the Medes filed as [[Media]], the WEB's name for it (Esther 1:3; Daniel 8:20); Japheth's son *Madai* has no page and, if
+given one, keeps the bare name *Madai* without colliding. [[Halah]], [[Habor]], and [[Gozan]] each given a page, as
+Kings' other deportation sites (Kir) have been; *Hara* (1 Chronicles 5:26 only) left without a page until Chronicles is
+ingested. No pages for Elah, Hoshea's father, or for Sargon (Isaiah 20:1, not yet ingested). The second telling
+(18:9–12) given its connection page now, while it is still inside the unchecked *Hezekiah King of Judah* box.
+[[Prophecy and Vision]] linked from the prophecy-fulfillment page but not revised, as no prophet speaks in the pericope;
+[[God]] not revised, following the practice of the 2 Kings ingests.
+
+Contradictions flagged, recorded, not resolved: Hoshea's accession *in the twelfth year of Ahaz* (17:1) against Pekah's
+twenty years (15:27) with Ahaz's accession in Pekah's seventeenth (16:1); and against Hezekiah's accession *in the third
+year of Hoshea* (18:1) with Ahaz's sixteen years (16:2). *The twentieth year of Jotham* (15:30) recorded again. Recorded
+as differences, not contradictions: the besieger named only in the second telling (18:9), the taker unnamed (17:6) or
+plural (18:10); *the Habor, the river of Gozan* (Kings) against Habor and the river of Gozan listed separately, with
+Hara added (1 Chronicles 5:26); Isaiah 8:4's Damascus and Samaria together against Kings' two separate reigns.
+
+Reported, not adopted: co-regencies or other reckonings for 17:1; the rabbinic explanation of the softened verdict
+(Jeroboam's guards removed); *Shalman* as Shalmaneser, or as a Moabite king; Shalmaneser as Shalmaneser V; Sargon II as
+the taker of Samaria; *So* as Osorkon IV, an official, or Sais; 17:3–6 as summary rather than sequence; Hoshea seized
+when he came out to submit; the Habor as the Khabur, Gozan as Tell Halaf, Halah near Nineveh; Madai as the Medes'
+eponym; Obadiah 20's *ḥēl* as Halah; Hosea's *return to Egypt* as literal or figurative.
+
+Versification: WEB and WLC agree in 17:1–6. Hosea 12:1 and 13:16 are WLC 12:2 and 14:1. Translation notes (*seized* for
+*wayyaʿaṣərēhû*; *brought him tribute* for *wayyāšeḇ lô minḥâ*; *placed them* for *wayyōšeḇ ʾōṯām*, against 18:11's
+*wayyanḥēm*) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 1 Chronicles 5:26; 2 Chronicles 33:11, 13; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12;
+42:7; Jeremiah 11:9; 37:15; 52:11; Ezekiel 17:15; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel
+8:20; Obadiah 20 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline
+50 not-yet-started book pages).

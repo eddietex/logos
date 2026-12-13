@@ -1043,6 +1043,16 @@ for Yahweh's house (16:10). Amos had made Damascus the first nation of his oracl
 [[Captive to Kir - Amos 1.5, 9.7, and 2 Kings 16.9]]. Source: stored WEB Deuteronomy 18:9–10; 2 Kings 16:3–10. WEB Amos
 1:5 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Shalmaneser king of Assyria came up against him*; *So king of Egypt* — 2 Kings 17:3–6
+
+Two empires bracket the end of Israel. Assyria comes up three times — against Hoshea (17:3), through the land, and to
+Samaria (17:5) — and carries Israel *to Assyria*, to Halah, the Habor, Gozan, and *the cities of the Medes* (17:6).
+Egypt appears only as the address of Hoshea's messengers, *So king of Egypt* (17:4), and does not answer in the text.
+Hosea had put the two side by side: *They call to Egypt. They go to Assyria* (Hosea 7:11). The next verse of Kings names
+Egypt as the house of bondage Yahweh brought Israel out of (17:7). See [[The Fall of Samaria]], [[Shalmaneser]],
+[[So (king of Egypt)]], and [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]. Source: stored WEB 2 Kings
+17:3–7. WEB Hosea 7:11 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1440,6 +1450,7 @@ for Yahweh's house (16:10). Amos had made Damascus the first nation of his oracl
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north and deports its people.
 - [[Jotham King of Judah]] — 2 Kings 15:37; Rezin the king of Syria, sent by Yahweh against Judah.
 - [[Ahaz King of Judah]] — 2 Kings 16:3, 7–10; *the abominations of the nations*; Assyria hired; an altar from Damascus.
+- [[The Fall of Samaria]] — 2 Kings 17:3–6; Assyria takes Samaria; Egypt courted; Israel settled among the Medes.
 
 ## Related themes
 

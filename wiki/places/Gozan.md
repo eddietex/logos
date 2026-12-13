@@ -1,0 +1,43 @@
+---
+type: place
+also_known_as: [Gôzān, the river of Gozan]
+tags: [place]
+---
+# Gozan
+
+A city or district, with its river, where the king of Assyria settled Israel; later named by Sennacherib among the
+nations Assyria had destroyed. *Gôzān*, lemma 1470, is in the WLC in five verses: 2 Kings 17:6; 18:11; 19:12; 1
+Chronicles 5:26; and Isaiah 37:12. Guzana, modern Tell Halaf, on the Khabur, is the usual identification; reported, not
+adopted. Unqualified: no other place or person has the name.
+
+## Overview
+
+### *The Habor, the river of Gozan* — 2 Kings 17:6
+
+*… and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (17:6; again at
+18:11). In Kings, Gozan is first a river's name, *nəhar Gôzān*, set in apposition to the Habor; Chronicles too has *the
+river of Gozan*, as the last of four places (1 Chronicles 5:26). See [[Habor]], [[The Fall of Samaria]], and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]].
+
+**Ahead — not yet ingested (stored WEB).** In Sennacherib's message to Hezekiah the name returns as a conquered people:
+*Have the gods of the nations delivered them, which my fathers have destroyed, Gozan, Haran, Rezeph, and the children of
+Eden who were in Telassar?* (19:12; Isaiah 37:12). The place where Israel was settled is listed among the lands whose
+gods could not save them.
+
+Source: stored WEB 2 Kings 17:6; 18:11; 19:12. WEB 1 Chronicles 5:26; Isaiah 37:12 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+## Appears in
+- [[The Fall of Samaria]] — 2 Kings 17:6; *the river of Gozan*.
+- [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
+- [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] — 1 Chronicles 5:26.
+
+## Related places
+- [[Habor]] — the river named with it (17:6)
+- [[Halah]] and [[Media]] — named with it (17:6; 18:11)
+- [[Haran (city)]] — named with it in Sennacherib's list (19:12)
+- [[Assyria]] — the empire that settled Israel there
+
+## Events here
+- Israel settled on its river after the fall of Samaria — 2 Kings 17:6; 18:11
+- *(Not yet ingested)* Named among the nations Sennacherib's fathers destroyed — 2 Kings 19:12; Isaiah 37:12

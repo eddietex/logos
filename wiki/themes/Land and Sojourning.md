@@ -1353,6 +1353,18 @@ promised glory (Isaiah 9:1). See [[Menahem, Pekahiah, and Pekah]], [[The Land of
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 2 Kings 14:25; 15:29. WEB 1
 Chronicles 5:26; Isaiah 9:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Carried Israel away to Assyria* — 2 Kings 17:6
+
+The first deportation took the north and Gilead (15:29); this one takes *Israel*. *The king of Assyria … carried Israel
+away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (17:6).
+The verb is *gālâ*, the verb of exile; the second is *wayyōšeḇ ʾōṯām*, *and he settled them*, the causative of *yāšaḇ*,
+*dwell*: a people settled in a land not theirs, by a foreign king. Four places are named, [[Halah]], [[Habor]],
+[[Gozan]], and [[Media]], Halah and Habor named in Scripture only as places of exile (here, 18:11, and 1 Chronicles 5:26), and Gozan again in Sennacherib's boast (19:12). The next pericope closes on it: *So Israel was carried away out of their own land to Assyria to this day*
+(17:23). Ahijah had said it at the kingdom's start: *he will root up Israel out of this good land which he gave to their
+fathers, and will scatter them beyond the River* (1 Kings 14:15). See [[The Fall of Samaria]] and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Kings 14:15; 2 Kings 15:29; 17:6,
+23; 18:11; 19:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1862,6 +1874,7 @@ Chronicles 5:26; Isaiah 9:1 checked at bible-api.com (`translation=web`), 2026-1
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–6; *stay for a while wherever you can*; seven years among the Philistines; *Restore all that was hers*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *he restored the border of Israel from the entrance of Hamath to the sea of the Arabah*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the first deportation to Assyria.
+- [[The Fall of Samaria]] — 2 Kings 17:6; Israel carried to Assyria and settled in Halah, on the Habor, and in the cities of the Medes.
 
 ## Related themes
 

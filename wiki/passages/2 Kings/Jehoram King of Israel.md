@@ -162,6 +162,7 @@ both *Jehoram* and *Joram*, and the WEB follows the Hebrew in most places. See [
 - [[Ahaziah Inquires of Baal Zebub]] (2 Kings 1:17) — *Jehoram began to reign in his place*; the second date
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 - [[Evil, but Not Like - 2 Kings 3.2 and 17.2]]
+- [[The Fall of Samaria]] (17:2) — Hoshea, the second softened verdict, given no reason
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 - [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
@@ -169,7 +170,7 @@ both *Jehoram* and *Joram*, and the WEB follows the Hebrew in most places. See [
 - [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]
 - [[The Pillar Jacob Raised and the Pillars the Law Forbids]]
 - [[Love and Hold Fast After the Campaign - Deuteronomy 10-11 and Joshua 22]]
-- 2 Kings 3:13; 8:16–18, 25; 9:22–26, 29; 10:18–29; 12:3; 13:2; 14:4; 15:4, 35; 17:2, 22; 18:4–6; 21:1; 23:14 *(not
+- 2 Kings 3:13; 8:16–18, 25; 9:22–26, 29; 10:18–29; 12:3; 13:2; 14:4; 15:4, 35; 17:22; 18:4–6; 21:1; 23:14 *(not
   yet ingested; stored WEB)*
 
 ## Notes

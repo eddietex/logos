@@ -72,6 +72,17 @@ strengthen him* (2 Chronicles 28:20), **flagged as a tension** on [[Ahaz King of
 [[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]. Source: stored WEB 2 Kings 16:7–18. WEB 2 Chronicles
 28:16–21; Isaiah 7:17 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Carried Israel away to Assyria* — 2 Kings 17:1–6
+
+The third king of Assyria Kings names, [[Shalmaneser]], *came up against* Hoshea, *and Hoshea became his servant, and
+brought him tribute* (17:3). When *the king of Assyria found conspiracy in Hoshea* — messengers to So king of Egypt, the
+yearly tribute stopped — he *seized him, and bound him in prison*, came up *throughout all the land*, besieged Samaria
+three years, took it, *and carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of
+Gozan, and in the cities of the Medes* (17:4–6). The empire Menahem paid to turn back (15:19–20) and Ahaz paid to come
+up (16:7–9) now ends the kingdom of Israel. The places of settlement — [[Halah]], [[Habor]], [[Gozan]], and [[Media]] —
+are named here and in the second telling (18:11). See [[The Fall of Samaria]] and
+[[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 15:19–20; 16:7–9; 17:3–6; 18:9–11.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -83,6 +94,9 @@ strengthen him* (2 Chronicles 28:20), **flagged as a tension** on [[Ahaz King of
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20, 29; Pul paid; Tiglath Pileser takes the north
 - [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]
 - [[Ahaz King of Judah]] — 2 Kings 16:7–10, 18; *your servant and your son*; *because of the king of Assyria*.
+- [[The Fall of Samaria]] — 2 Kings 17:3–6; Shalmaneser; *carried Israel away to Assyria*.
+- [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
+- [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 
 ## Related places
 
@@ -94,6 +108,7 @@ strengthen him* (2 Chronicles 28:20), **flagged as a tension** on [[Ahaz King of
 - [[Egypt]] — the power at the other end of the Fertile Crescent, between which Israel spends its
   political life
 - [[Kir]] — where its king carried the people of Damascus (2 Kings 16:9)
+- [[Halah]], [[Habor]], [[Gozan]], and [[Media]] — where its king settled Israel (2 Kings 17:6)
 
 ## Events here
 
@@ -101,3 +116,4 @@ strengthen him* (2 Chronicles 28:20), **flagged as a tension** on [[Ahaz King of
 - Pul paid by Menahem — 2 Kings 15:19–20
 - The north of Israel deported to Assyria — 2 Kings 15:29
 - Ahaz hires its king; Damascus taken; changes to Yahweh's house *because of the king of Assyria* — 2 Kings 16:7–18, [[Ahaz King of Judah]]
+- Hoshea made Shalmaneser's servant; imprisoned; Samaria taken; Israel deported to Halah, the Habor, Gozan, and the cities of the Medes — 2 Kings 17:3–6, [[The Fall of Samaria]]

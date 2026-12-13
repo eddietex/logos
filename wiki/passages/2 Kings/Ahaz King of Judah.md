@@ -332,7 +332,8 @@ gives neither the fuller name nor a date.
 - [[The Burnt Offering]] (Leviticus 1:11) — *on the north side of the altar before Yahweh*
 - [[The Altar of Witness by the Jordan]] (Joshua 22:10) — the other *great altar*
 - [[The Campaign Against Moab]] (3:27) — Mesha's son on the wall
-- 2 Kings 17:1, 17; 18:1–2; 19:34; 20:21; 21:2, 6, 18, 26; 23:10, 30; 24:13; 25:13, 16 *(stored WEB; not yet ingested)*; 2 Chronicles 1:6; 4:1; 26:16–19; 28:1–27; 29:1; 33:2, 6; Isaiah 7:1–17; 8:1–4; 14:28–29; Amos 1:5; 9:7; 1 Chronicles 28:11–19; Ezekiel 20:31; Ezra 9:4–5 *(WEB checked)*
+- [[The Fall of Samaria]] (17:1) — *In the twelfth year of Ahaz*; Hoshea's accession, flagged against Ahaz's sixteen years and 18:1
+- 2 Kings 17:17; 18:1–2; 19:34; 20:21; 21:2, 6, 18, 26; 23:10, 30; 24:13; 25:13, 16 *(stored WEB; not yet ingested)*; 2 Chronicles 1:6; 4:1; 26:16–19; 28:1–27; 29:1; 33:2, 6; Isaiah 7:1–17; 8:1–4; 14:28–29; Amos 1:5; 9:7; 1 Chronicles 28:11–19; Ezekiel 20:31; Ezra 9:4–5 *(WEB checked)*
 
 ## Notes
 

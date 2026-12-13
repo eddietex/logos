@@ -89,6 +89,7 @@ checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScript
 - [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]
 - [[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]
 - [[After Their Pattern - Exodus 25.9, 40, 2 Kings 16.10, and 1 Chronicles 28.11-19]]
+- [[The Fall of Samaria]] — 2 Kings 17:1; *In the twelfth year of Ahaz*, Hoshea's accession, flagged against 15:27, 16:1–2, and 18:1
 
 ## Related people
 - [[Jotham (son of Azariah)]] — his father (15:38)

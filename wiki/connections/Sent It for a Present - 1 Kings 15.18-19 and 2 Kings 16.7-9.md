@@ -47,3 +47,12 @@ God* (2 Chronicles 16:7), and says of Ahaz's that *it didn't help him* (28:21). 
 Sources: stored WEB Exodus 23:8; Deuteronomy 10:17; 16:19; 1 Samuel 8:3; 1 Kings 15:17–20; 2 Kings 16:5–9. WEB 2
 Chronicles 16:7; 28:21 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-13: lemma 7810 in twenty-one verses, in Kings only 1 Kings 15:19 and 2 Kings 16:8.
+
+### 2 Kings 17:3–4 now ingested — tribute, and messengers the other way
+
+Ahaz *sent messengers to Tiglath Pileser* with the treasuries as *šōḥaḏ* (16:7–8). In [[The Fall of Samaria]], Hoshea
+pays the king of Assyria a different word, *minḥâ*, *tribute*, *year by year* (17:3–4), and then *sent messengers to So
+king of Egypt*. In Kings *sent messengers* with a king of Assyria is in those two verses only (16:7; 17:4). Ahaz's
+payment buys an answer; Hoshea's stopped payment brings the king of Assyria. See
+[[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]. Source: stored WEB 2 Kings 16:7–9; 17:3–4. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

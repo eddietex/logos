@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — *He did that which was evil in Yahweh's sight, but not like his
   father, and like his mother, for he put away the pillar of Baal that his father had made.*
-- **2 Kings 17:2** *(not yet ingested; stored WEB)* — Hoshea: *He did that which was evil in Yahweh's sight, yet not
+- [[The Fall of Samaria]] — **2 Kings 17:2** — Hoshea: *He did that which was evil in Yahweh's sight, yet not
   as the kings of Israel who were before him.*
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — *However the high places were not taken away.*
 - **2 Kings 12:3; 14:4; 15:4, 35** *(12:3, 14:4, and 15:4 now ingested — [[Joash Repairs the Temple]], [[Amaziah King of Judah]], [[Azariah King of Judah]]; 15:35 not yet; stored WEB)* — *However the high places were not taken away.
@@ -51,3 +51,13 @@ Sources: stored WEB 1 Kings 21:25, 29; 22:43; 2 Kings 3:1–3; 9:24; 10:11; 12:3
 from the Westminster Leningrad Codex (OpenScriptures morphhb), all 39 files, 2026-12-12: lemmas 7535 (*raq*), 3808,
 and 7451 in one verse only at 1 Kings 21:25; 2 Kings 3:2; 17:2; 7535 with 1116 and 5493 at 1 Kings 15:14; 2 Kings
 12:4; 14:4; 15:4, 35; 2 Chronicles 15:17; 389 with 1116 and 5493 at 1 Kings 22:44; 2 Chronicles 20:33.
+
+### 2 Kings 17:2 now ingested — Hoshea
+
+In [[The Fall of Samaria]] the second softened verdict stands alone in its frame. It is given no reason, as Jehoram's
+was (*he put away the pillar of Baal*, 3:2), and no *nevertheless* follows it, as Jehoram's *Nevertheless he held to the
+sins of Jeroboam* (3:3) did; Jeroboam is not named in Hoshea's verdict at all, and returns only as the people's measure,
+*The children of Israel walked in all the sins of Jeroboam which he did* (17:22, stored WEB; not yet ingested). The next
+verse after the verdict is the king of Assyria coming up against him (17:3). A rabbinic tradition explains the softening
+by Hoshea's removing Jeroboam's guards on the roads to Jerusalem; reported, not adopted. See [[Hoshea (son of Elah)]].
+Source: stored WEB 2 Kings 3:2–3; 17:1–3, 22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

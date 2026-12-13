@@ -21,7 +21,7 @@ tags: [connection]
   conspiracy which he made*
 - [[Menahem, Pekahiah, and Pekah]] — **2 Kings 15:25, 30** — *Pekah the son of Remaliah, his captain, conspired against him*; *Hoshea the son of
   Elah made a conspiracy against Pekah*
-- **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
+- [[The Fall of Samaria]] — **2 Kings 17:4** — *The king of Assyria found conspiracy in Hoshea*
 - [[The End of Joash's Reign]] — **2 Kings 12:20–21** — *His servants arose, and made a conspiracy, and struck Joash*
 - [[Amaziah King of Judah]] — **2 Kings 14:19**; and **21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and
   Amon of Judah
@@ -178,3 +178,15 @@ in peace. Hoshea is the last king of Israel to come to the throne by conspiracy,
 north is his own, found out by Assyria (17:4). See [[Pekah]], [[Pekahiah]], [[Hoshea (son of Elah)]], and
 [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]]. Source: stored WEB 2 Kings 12:20; 15:22–30;
 17:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 17:4 now ingested — the conspiracy turned outward
+
+In [[The Fall of Samaria]], *The king of Assyria found conspiracy in Hoshea* (*wayyimṣāʾ … bəHôšēaʿ qešer*, 17:4). It is
+the noun's last use in Samuel and Kings, and the only one in the thread whose object is not a king of Israel or Judah:
+what is called *conspiracy* is a vassal's embassy *to So king of Egypt* and a stopped tribute. *Found* and *conspiracy*
+together are in the WLC only here and at Jeremiah 11:9, *A conspiracy is found among the men of Judah*, where the
+conspiracy is against Yahweh's covenant (WEB checked). The man who came to the throne by *qešer* (15:30) is undone by
+it, and no one reigns in his place: the kingdom ends (17:5–6). The breaches of Judah's last kings against Babylon are
+called *mārad*, *rebel*, not *qešer* (24:1, 20); see [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source:
+stored WEB 2 Kings 15:30; 17:1–6; 24:1, 20. WEB Jeremiah 11:9 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

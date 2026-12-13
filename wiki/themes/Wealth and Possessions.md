@@ -1293,6 +1293,17 @@ of Assyria listened to him* (16:9). Chronicles: *it didn't help him* (2 Chronicl
 1 Kings 15:18–19; 2 Kings 16:8–9. WEB 2 Chronicles 28:21 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *As he had done year by year* — 2 Kings 17:3–4
+
+Hoshea *brought him tribute* (*wayyāšeḇ lô minḥâ*, 17:3), and then *offered no tribute to the king of Assyria, as he had
+done year by year* (*kəšānâ bəšānâ*, 17:4; with *kə-* only here in the WLC). *Minḥâ* is the word for the tribute brought
+to Solomon *year after year* (1 Kings 10:25) and for Moab's and Syria's to David (2 Samuel 8:2, 6); the causative of
+*šûḇ* with *minḥâ* as a king's tribute is in the WLC only here and at Psalm 72:10. Menahem's thousand talents kept the
+king of Assyria away (15:19–20) and Ahaz's treasuries brought him (16:8–9); Hoshea's yearly payment, stopped, brings him
+to Samaria (17:5). See [[The Fall of Samaria]]. Source: stored WEB 2 Samuel 8:2, 6; 1 Kings 10:25; 2 Kings 15:19–20;
+16:8–9; 17:3–5. WEB Psalm 72:10 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1673,6 +1684,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Amaziah King of Judah]] — 2 Kings 14:14; *all the gold and silver, and all the vessels*; the hostages.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20; a thousand talents to Pul; fifty shekels a man.
 - [[Ahaz King of Judah]] — 2 Kings 16:8; the treasuries sent *for a present*, *šōḥaḏ*.
+- [[The Fall of Samaria]] — 2 Kings 17:3–4; tribute *year by year*, and withheld.
 
 ## Related themes
 

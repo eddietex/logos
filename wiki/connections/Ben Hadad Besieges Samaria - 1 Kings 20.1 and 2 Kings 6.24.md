@@ -51,3 +51,10 @@ sieges end in deliverance; the third does not.
 
 Source: stored WEB 1 Kings 20:1–34; 22:1; 2 Kings 6:24–31; 7:3–16; 17:5; 18:9. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-12; occurrence claims cover those files.
+
+### 2 Kings 17:5 now ingested — the siege not lifted
+
+In [[The Fall of Samaria]], *the king of Assyria came up throughout all the land, went up to Samaria, and besieged it
+three years* (17:5). No prophet speaks in it, no king tears his clothes on the wall, and no sound of chariots empties a
+camp (contrast 6:26–30; 7:6–7): the next verse is *the king of Assyria took Samaria* (17:6). See
+[[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 6:26–30; 7:6–7; 17:5–6.

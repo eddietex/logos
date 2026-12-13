@@ -648,6 +648,16 @@ takes the treasures of Yahweh's house and the king's house, *including all the g
 his death his gold goes there. See [[Shishak]] and [[Rehoboam's Reign in Judah]]. Source: stored WEB 1 Kings 3:1;
 10:28; 11:40; 14:25–26.
 
+### *He had sent messengers to So king of Egypt* — 2 Kings 17:4
+
+Egypt's part in the fall of Samaria is one clause: *The king of Assyria found conspiracy in Hoshea; for he had sent
+messengers to So king of Egypt, and offered no tribute to the king of Assyria* (17:4). Kings does not say whether Egypt
+answered. Hosea had described the same movement between the two powers: *They call to Egypt. They go to Assyria* (Hosea
+7:11); *They make a covenant with Assyria, and oil is carried into Egypt* (12:1). The next verse of Kings names Egypt
+again, as the land Yahweh *brought them up out of* (17:7, not yet ingested). See [[So (king of Egypt)]],
+[[The Fall of Samaria]], and [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]. Source: stored WEB 2 Kings
+17:4–7. WEB Hosea 7:11; 12:1 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -1015,6 +1025,8 @@ his death his gold goes there. See [[Shishak]] and [[Rehoboam's Reign in Judah]]
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the kings of the Egyptians*, imagined by the Syrians as hired
   against them.
 - [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]]
+- [[The Fall of Samaria]] — 2 Kings 17:4; *he had sent messengers to So king of Egypt*.
+- [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 
 ## Related places
 
@@ -1137,3 +1149,4 @@ his death his gold goes there. See [[Shishak]] and [[Rehoboam's Reign in Judah]]
 - Jeroboam, in Egypt, hears of Solomon's death and is called back to Shechem — 1 Kings 12:2–3, [[The Kingdom Divided]]
 - Shishak goes up from Egypt against Jerusalem and carries off its treasures — 1 Kings 14:25–26,
   [[Rehoboam's Reign in Judah]]
+- Hoshea sends messengers to So king of Egypt, and is imprisoned by the king of Assyria — 2 Kings 17:4, [[The Fall of Samaria]]

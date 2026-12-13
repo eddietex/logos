@@ -241,6 +241,20 @@ Samaria, in the fortress of the king's house* (15:25), the *ʾarmôn* named else
 Zimri died (1 Kings 16:18). See [[Menahem, Pekahiah, and Pekah]] and [[The Fortress of the King's House - 1 Kings 16.18 and 2 Kings 15.25]].
 Source: stored WEB 1 Kings 16:18; 2 Kings 15:17–27.
 
+### *Went up to Samaria, and besieged it three years* — 2 Kings 17:1–6
+
+Hoshea *began to reign in Samaria over Israel for nine years* (17:1), the last king of Israel to reign in the city Omri
+built on the hill he bought *of Shemer for two talents of silver* (1 Kings 16:24). After Hoshea is imprisoned, *the king
+of Assyria came up throughout all the land, went up to Samaria, and besieged it three years. In the ninth year of Hoshea
+the king of Assyria took Samaria, and carried Israel away to Assyria* (17:5–6). It is the city's third siege in Kings
+and the only one not lifted: Ben Hadad's two ended in flight (1 Kings 20:1, 20; 2 Kings 6:24; 7:6–7). *Lāḵaḏ*, *took*,
+with Samaria as object is in the WLC only here and in the second telling, *Samaria was taken* (18:10). Kings does not
+narrate what was done to the city itself; Micah's *rubble heap of the field* (Micah 1:6) is the prophet's, not the
+narrator's. See [[The Fall of Samaria]], [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]], and
+[[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]]. Source: stored WEB 1 Kings 16:24;
+20:1, 20; 2 Kings 6:24; 7:6–7; 17:1–6; 18:9–10. WEB Micah 1:6 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -279,6 +293,9 @@ Source: stored WEB 1 Kings 16:18; 2 Kings 15:17–27.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23; Jeroboam reigns there forty-one years.
 - [[Zechariah and Shallum]] — 2 Kings 15:8–14; Zechariah's six months and Shallum's month; both killed there.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–27; three reigns; Pekahiah killed in the fortress of the king's house
+- [[The Fall of Samaria]] — 2 Kings 17:1–6; Hoshea's nine years; besieged three years and taken; Israel carried to Assyria.
+- [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
+- [[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]]
 
 ## Related places
 
@@ -335,3 +352,4 @@ Source: stored WEB 1 Kings 16:18; 2 Kings 15:17–27.
 - Zechariah reigns six months and is killed by Shallum; Shallum reigns a month and is killed there by Menahem — 2 Kings
   15:8–14, [[Zechariah and Shallum]]
 - Pekahiah killed by Pekah in the fortress of the king's house — 2 Kings 15:25
+- Hoshea reigns nine years; Samaria besieged three years and taken by the king of Assyria; Israel carried away — 2 Kings 17:1–6, [[The Fall of Samaria]]

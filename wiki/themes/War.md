@@ -1597,6 +1597,16 @@ was *Be careful, and keep calm. Don't be afraid* (Isaiah 7:4). See [[Ahaz King o
 [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]. Source: stored WEB 2 Kings 15:37; 16:5–9. WEB 2 Chronicles
 28:5–8; Isaiah 7:4 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Besieged it three years* — 2 Kings 17:5–6
+
+*The king of Assyria came up throughout all the land, went up to Samaria, and besieged it three years. In the ninth year
+of Hoshea the king of Assyria took Samaria* (17:5–6). Samaria's third siege in Kings, and the first it does not survive;
+the two sieges by Ben Hadad were lifted (1 Kings 20; 2 Kings 6:24–7:20). Kings narrates no battle, no defense, and no
+king on the wall: the siege, its length, and the taking. The second telling names Shalmaneser as the besieger and has
+*they* take it (18:9–10). See [[The Fall of Samaria]], [[Ben Hadad Besieges Samaria - 1 Kings 20.1 and 2 Kings 6.24]],
+and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 1 Kings 20:1–21; 2 Kings 6:24–7:20; 17:5–6;
+18:9–10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1899,6 +1909,7 @@ was *Be careful, and keep calm. Don't be afraid* (Isaiah 7:4). See [[Ahaz King o
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; the north and Gilead taken by Tiglath Pileser.
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send Rezin the king of Syria and Pekah … against Judah*.
 - [[Ahaz King of Judah]] — 2 Kings 16:5–9; Jerusalem besieged and not taken; Elath lost; Damascus taken by Assyria.
+- [[The Fall of Samaria]] — 2 Kings 17:5–6; the land overrun; Samaria besieged three years and taken.
 
 ## Related themes
 

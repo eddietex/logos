@@ -1858,6 +1858,17 @@ meet* his overlord at Damascus, and changes the entrances of Yahweh's house *bec
 and the daily offerings. See [[Ahaz King of Judah]] and [[Ahaz's Reign - 2 Kings 16.1-20 and 2 Chronicles 28]]. Source:
 stored WEB 2 Kings 16:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hoshea became his servant* — 2 Kings 17:1–6
+
+The last frame of a king of Israel opens with the usual synchronism, *In the twelfth year of Ahaz king of Judah* —
+flagged against 15:27, 16:1–2, and 18:1 — and a verdict softened without a reason, *yet not as the kings of Israel who
+were before him* (17:1–2). It is never closed. The king becomes another king's servant and tributary (17:3); his breach
+of service is called by the word for Israel's coups, *conspiracy* (17:4); he is *seized … and bound in prison*, and
+Kings gives him no source formula, no death, no burial, and no successor. The kingdom founded when all Israel *made him
+king* over Jeroboam (1 Kings 12:20) ends with its king in a foreign prison and its people in Assyria (17:4–6). See
+[[The Fall of Samaria]], [[Hoshea (son of Elah)]], and [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source:
+stored WEB 2 Kings 17:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2248,6 +2259,7 @@ stored WEB 2 Kings 16:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17–31; Menahem's kingdom confirmed by Pul's hand; Pekahiah killed by his captain; Pekah by Hoshea.
 - [[Jotham King of Judah]] — 2 Kings 15:32–38; the regent reigns sixteen years; measured by his father; the upper gate; Rezin and Pekah sent.
 - [[Ahaz King of Judah]] — 2 Kings 16:1–20; not right like David; *I am your servant and your son*; *king Ahaz* commands the altar.
+- [[The Fall of Samaria]] — 2 Kings 17:1–6; the last king of Israel, a vassal; *found conspiracy*; *bound him in prison*; the frame never closed.
 
 ## Related themes
 

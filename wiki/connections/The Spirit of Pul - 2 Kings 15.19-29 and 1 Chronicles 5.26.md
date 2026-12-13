@@ -52,3 +52,15 @@ Sources: stored WEB 2 Kings 15:19–29. WEB 1 Chronicles 5:6, 25–26 checked at
 Kings 15:19; 1 Chronicles 5:26; lemma 8407 in six verses; *wayyaglēm* at 2 Kings 15:29 and 1 Chronicles 5:26; lemmas 5782 and 7307 in one
 verse in nine (1 Chronicles 5:26; 2 Chronicles 21:16; 36:22; Ezra 1:1, 5; Jeremiah 51:1, 11; Haggai 1:14; Habakkuk
 2:19).
+
+### 2 Kings 17:6 now ingested — the same places
+
+In [[The Fall of Samaria]], the king of Assyria *carried Israel away to Assyria, and placed them in Halah, and on the
+Habor, the river of Gozan, and in the cities of the Medes* (17:6; again 18:11). Chronicles' deportation of Reuben, Gad,
+and half Manasseh goes *to Halah, Habor, Hara, and to the river of Gozan* (1 Chronicles 5:26). [[Halah]] and [[Habor]]
+are in the WLC only in these three verses, and [[Gozan]] in two more (19:12; Isaiah 37:12). Chronicles adds *Hara*,
+which Kings does not have, and lists *Habor* and *the river of Gozan* separately where Kings sets them in apposition; it
+does not name [[Media]]. The two deportations, in two different reigns by Kings' account, end in the same region;
+Chronicles places the eastern tribes where Kings places all Israel. Recorded as a difference, not flagged. Source:
+stored WEB 2 Kings 17:6; 18:11; 19:12. WEB 1 Chronicles 5:26; Isaiah 37:12 checked at bible-api.com (`translation=web`),
+2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
