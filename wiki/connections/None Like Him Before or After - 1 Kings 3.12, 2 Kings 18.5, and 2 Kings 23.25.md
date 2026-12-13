@@ -16,7 +16,7 @@ tags: [connection]
   kings like you for all your days.* Stored WEB.
 - **2 Chronicles 1:12** *(not yet ingested; WEB checked)* — *I will give you riches, wealth, and honor, such as none of
   the kings have had who have been before you had, and none after you will have.*
-- **2 Kings 18:5** *(not yet ingested; WEB checked)* — *He trusted in Yahweh, the God of Israel; so that after him was no
+- [[Hezekiah King of Judah]] — **2 Kings 18:5** — *He trusted in Yahweh, the God of Israel; so that after him was no
   one like him among all the kings of Judah, nor among them that were before him.*
 - **2 Kings 23:25** *(not yet ingested; WEB checked)* — *There was no king like him before him, who turned to Yahweh with
   all his heart, and with all his soul, and with all his might, according to all the law of Moses; and there was none
@@ -58,3 +58,14 @@ whole length, and lets each king's single excellence be read against the others.
 Sources: stored WEB Exodus 10:14; 11:6; Deuteronomy 6:5; 34:10; 1 Kings 3:3, 12–13; 11:4. 2 Chronicles 1:12; 2 Kings
 18:5; 23:25; Joel 2:2 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-10; occurrence claims cover those files.
+
+### 2 Kings 18:5 now ingested
+
+Hezekiah's form adds a clause the others lack: *nor among them that were before him*, *waʾăšer hāyû ləp̄ānāyw*, in the
+WLC only at 1 Kings 16:33 and 2 Kings 17:2 besides — of Ahab, who did evil *more than all the kings of Israel who were
+before him*, and of Hoshea, evil *yet not as the kings of Israel who were before him*. Three kings measured against
+their predecessors, two for evil and one for good. **Flagged on the passage page:** read flatly, *after him was no one
+like him* (18:5) and Josiah's *There was no king like him before him* (23:25) cannot both hold; the reading above, one
+excellence each, is recorded, not adopted as the text's own. The trust is followed through the next chapters on
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]. See [[Hezekiah King of Judah]]. Source: stored WEB 1 Kings
+16:33; 2 Kings 17:2; 18:5; 23:25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

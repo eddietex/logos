@@ -1607,6 +1607,13 @@ king on the wall: the siege, its length, and the taking. The second telling name
 and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 1 Kings 20:1–21; 2 Kings 6:24–7:20; 17:5–6;
 18:9–10.
 
+### *He struck the Philistines to Gaza* — 2 Kings 18:8–10
+
+Hezekiah's one war before Sennacherib is given one verse: *He struck the Philistines to Gaza and its borders, from the
+tower of the watchmen to the fortified city* (18:8), the merism of 17:9, in the WLC only in these two verses. Beside it
+Kings tells again the three-year siege of Samaria and its taking (18:9–10). See [[Hezekiah King of Judah]]. Source:
+stored WEB 2 Kings 17:9; 18:8–10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1910,6 +1917,7 @@ and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 1 Kin
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Yahweh began to send Rezin the king of Syria and Pekah … against Judah*.
 - [[Ahaz King of Judah]] — 2 Kings 16:5–9; Jerusalem besieged and not taken; Elath lost; Damascus taken by Assyria.
 - [[The Fall of Samaria]] — 2 Kings 17:5–6; the land overrun; Samaria besieged three years and taken.
+- [[Hezekiah King of Judah]] — 2 Kings 18:8–10; the Philistines struck; Samaria besieged and taken.
 
 ## Related themes
 

@@ -92,6 +92,13 @@ comment: one people removed, others brought in, and the cult of *the god of the 
 of the king. See [[The Resettlement of Samaria]]. Source: stored WEB 2 Kings 17:6, 24–27. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *He rebelled against the king of Assyria, and didn't serve him* — 2 Kings 18:7–11
+
+Ahaz had made Judah Assyria's servant (16:7). His son reverses it: *He rebelled against the king of Assyria, and didn't
+serve him* (18:7), in the verse that says *Yahweh was with him*. Four verses later the second telling of Samaria's fall
+shows what Assyria did to the last king who withheld its tribute (17:4; 18:9–11). See [[Hezekiah King of Judah]] and
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB 2 Kings 16:7; 17:4; 18:7–11.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -108,6 +115,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 - [[Why Israel Was Exiled]] — 2 Kings 17:23; *carried away out of their own land to Assyria to this day*
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–27; its king resettles Samaria and sends back a priest
+- [[Hezekiah King of Judah]] — 2 Kings 18:7, 9–11; the rebellion; Samaria taken and Israel carried away
 
 ## Related places
 
@@ -130,3 +138,4 @@ morphhb), all 39 files, 2026-12-13.
 - Hoshea made Shalmaneser's servant; imprisoned; Samaria taken; Israel deported to Halah, the Habor, Gozan, and the cities of the Medes — 2 Kings 17:3–6, [[The Fall of Samaria]]
 - Israel in Assyria *to this day* — 2 Kings 17:23, [[Why Israel Was Exiled]]
 - Its king brings men from five places into the cities of Samaria — 2 Kings 17:24, [[The Resettlement of Samaria]]
+- Hezekiah rebels against its king — 2 Kings 18:7, [[Hezekiah King of Judah]]

@@ -71,6 +71,17 @@ See [[Ahaz King of Judah]], [[Ahaz's Reign - 2 Kings 16.1-20 and 2 Chronicles 28
 Source: stored WEB 1 Kings 15:19; 2 Kings 8:16–18; 16:1–20; 17:1; 18:2. WEB 2 Chronicles 28:1–27; Isaiah 7:1–17; 14:28
 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hezekiah the son of Ahaz* — 2 Kings 18:1–3
+
+His son's frame names him once, *Hezekiah the son of Ahaz king of Judah* (18:1), and then measures the son by the
+standard the father failed: Ahaz *didn't do that which was right in the eyes of Yahweh his God, like David his father*
+(16:2); Hezekiah *did that which was right in Yahweh's eyes, according to all that David his father had done* (18:3).
+The son *removed the high places* where the father had *sacrificed and burned incense* (16:4; 18:4), and *rebelled
+against the king of Assyria, and didn't serve him* (18:7) where the father had written *I am your servant and your son*
+(16:7). Kings sets the two reigns side by side and makes no comment. The accession *in the third year of Hoshea* (18:1)
+against Ahaz's sixteen years is flagged on [[Hezekiah King of Judah]]. See
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB 2 Kings 16:2–7; 18:1–7.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 15:38, [[Jotham King of Judah]]
 - Begins in Pekah's seventeenth year, at twenty; sixteen years; not right like David — 2 Kings 16:1–2, [[Ahaz King of Judah]]
@@ -90,6 +101,7 @@ checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScript
 - [[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]
 - [[After Their Pattern - Exodus 25.9, 40, 2 Kings 16.10, and 1 Chronicles 28.11-19]]
 - [[The Fall of Samaria]] — 2 Kings 17:1; *In the twelfth year of Ahaz*, Hoshea's accession, flagged against 15:27, 16:1–2, and 18:1
+- [[Hezekiah King of Judah]] — 2 Kings 18:1; *Hezekiah the son of Ahaz*; the son measured by David where the father was not
 
 ## Related people
 - [[Jotham (son of Azariah)]] — his father (15:38)
@@ -101,6 +113,7 @@ checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScript
 - [[Hezekiah]] — his son, who reigns in his place (16:20)
 - [[David]] — *like David his father*, the measure he fails (16:2)
 - [[Jehoram (son of Jehoshaphat)]] — the other king of Judah with no mother named, who *walked in the way of the kings of Israel* (8:16–18)
+- [[Abi]] — his wife, Hezekiah's mother (18:2)
 
 ## Themes associated
 - [[Kingship and Empire]] — the son reigns in his place (15:38)

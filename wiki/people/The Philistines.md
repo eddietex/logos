@@ -426,6 +426,15 @@ camp, and *Omri went up from Gibbethon, and all Israel with him* (16:17); the si
 named again in Scripture. Kings never says whether Israel took it. See [[Elah, Zimri, and Omri]] and [[Gibbethon]].
 Source: stored WEB 1 Kings 15:27; 16:15–17.
 
+### *He struck the Philistines to Gaza* — 2 Kings 18:8
+
+*He struck the Philistines to Gaza and its borders, from the tower of the watchmen to the fortified city* (18:8). One
+verse, with no battle told. *Gaza* with *the Philistines* shares a verse in the WLC only here and at Judges 16:21, 1
+Samuel 6:17, Jeremiah 25:20, and 47:1. Chronicles had the Philistines take cities of the lowland and the Negev under
+Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. See [[Hezekiah King of Judah]] and
+[[Gaza]]. Source: stored WEB Judges 16:21; 1 Samuel 6:17; 2 Kings 18:8. WEB 2 Chronicles 28:18 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -466,6 +475,7 @@ Source: stored WEB 1 Kings 15:27; 16:15–17.
 - Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]
 - Hold Gibbethon against Israel's siege — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
 - Gibbethon still held when the army there makes Omri king and leaves — 1 Kings 16:15–17, [[Elah, Zimri, and Omri]]
+- Struck by Hezekiah *to Gaza and its borders* — 2 Kings 18:8, [[Hezekiah King of Judah]]
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:9; not present; *he saved us out of the hand of the Philistines*.
@@ -525,6 +535,7 @@ Source: stored WEB 1 Kings 15:27; 16:15–17.
   Philistines was then in Bethlehem*.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:27; *Gibbethon, which belonged to the Philistines*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:15; *Gibbethon, which belonged to the Philistines*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:8; struck *to Gaza and its borders*
 
 ## Related people
 

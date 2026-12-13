@@ -204,7 +204,8 @@ days of Jotham king of Judah, and in the days of Jeroboam king of Israel* (1 Chr
 - [[Athaliah Overthrown and Joash Crowned]] (11:19) — *the gate of the guard*, Chronicles' *upper gate*
 - [[Amaziah King of Judah]] (14:1–22) — *according to all that Joash his father had done*, the doubled verb
 - [[Ahaz King of Judah]] (16:1–20) — the war begun in Jotham's days; father and son sixteen years each
-- 2 Kings 18:2–4 *(stored WEB; not yet ingested)*; 2 Chronicles 23:20; 26:2, 16; 27:1–9; 28:1–8; Isaiah 1:1; 7:1–9; 8:6; 9:11–12; Hosea 1:1; Micah 1:1; 1 Chronicles 3:12–13; 5:17; Jeremiah 20:2; 36:10; Ezekiel 9:2; 14:13; Amos 8:11; Ezra 2:48 *(WEB checked)*
+- [[Hezekiah King of Judah]] (18:2–4) — the grandson; the high places removed
+- 2 Chronicles 23:20; 26:2, 16; 27:1–9; 28:1–8; Isaiah 1:1; 7:1–9; 8:6; 9:11–12; Hosea 1:1; Micah 1:1; 1 Chronicles 3:12–13; 5:17; Jeremiah 20:2; 36:10; Ezekiel 9:2; 14:13; Amos 8:11; Ezra 2:48 *(WEB checked)*
 
 ## Notes
 

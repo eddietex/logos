@@ -470,6 +470,16 @@ they not believe in me* (Numbers 14:11), *you didn't believe him, nor listen to 
 is joined to not listening in both places. See [[Why Israel Was Exiled]]. Source: stored WEB Numbers 14:11; Deuteronomy
 9:23; 2 Kings 17:14.
 
+### *He trusted in Yahweh, the God of Israel* — 2 Kings 18:5
+
+Kings praises one king above all others for trust. *Bāṭaḥ*, *to trust*, is in eight verses of Kings, all in Hezekiah's
+reign: once in the narrator's voice, *He trusted in Yahweh, the God of Israel; so that after him was no one like him
+among all the kings of Judah* (18:5), and seven times in the Assyrian speeches that question it, *on whom do you trust,
+that you have rebelled against me?* (18:20). The verse that follows defines the trust by its conduct: *he joined with
+Yahweh. He didn't depart from following him, but kept his commandments* (18:6). See [[Hezekiah King of Judah]] and
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]. Source: stored WEB 2 Kings 18:1–12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -659,6 +669,7 @@ is joined to not listening in both places. See [[Why Israel Was Exiled]]. Source
   eyes, but will not eat of it*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:12–20; the king's suspicion; the captain sees and does not eat.
 - [[Why Israel Was Exiled]] — 2 Kings 17:14; the fathers *who didn't believe*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:5; *He trusted in Yahweh, the God of Israel*; the only use of *bāṭaḥ* in Kings outside the Assyrian speeches.
 
 ## Related themes
 

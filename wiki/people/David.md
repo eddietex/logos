@@ -1586,6 +1586,17 @@ only* (1 Kings 12:20). The verse after it, *Also Judah didn't keep the commandme
 without the promise invoked for it at 8:19. See [[Why Israel Was Exiled]]. Source: stored WEB 1 Kings 12:20; 2 Kings
 8:19; 17:18–21.
 
+### *According to all that David his father had done* — 2 Kings 18:3, 7
+
+Hezekiah is the first king of Judah measured by *all* that David did: *kəḵōl ʾăšer-ʿāśâ Dāwiḏ ʾāḇîw*, with every word in
+the WLC only at 18:3. Asa was right *as David his father did* (1 Kings 15:11); Amaziah *yet not like David his father*
+(14:3); Ahaz not *like David his father* (16:2). Four verses later the narrator gives Hezekiah David's own words:
+*Yahweh was with him. Wherever he went, he prospered* (18:7). *Yahweh with him* and *hiśkîl* share a verse in the WLC
+only there and at 1 Samuel 18:14, *David behaved himself wisely in all his ways; and Yahweh was with him*. See
+[[Hezekiah King of Judah]] and [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]. Source: stored
+WEB 1 Samuel 18:14; 1 Kings 15:11; 2 Kings 14:3; 16:2; 18:3, 7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1988,6 +1999,7 @@ without the promise invoked for it at 8:19. See [[Why Israel Was Exiled]]. Sourc
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 - [[Amaziah King of Judah]] — 2 Kings 14:3, 20; *yet not like David his father*; *David's city*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:21; *he tore Israel from David's house*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:3, 7; *according to all that David his father had done*; *Yahweh was with him*
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

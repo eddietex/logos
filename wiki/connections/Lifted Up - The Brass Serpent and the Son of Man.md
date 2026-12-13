@@ -28,3 +28,12 @@ Sources: stored WEB Numbers 21:4–9; bible-api.com WEB John 3:14–17, verified
 
 The same episode can be read in its wilderness setting and as the comparison John expressly makes.
 See [[Faith]], [[Healing]], and [[Life and Death]].
+
+### The serpent's later history — 2 Kings 18:4
+
+Between Numbers and John the bronze serpent has one more appearance: Hezekiah *broke in pieces the bronze serpent that
+Moses had made, because in those days the children of Israel burned incense to it; and he called it Nehushtan* (18:4).
+John's comparison, *As Moses lifted up the serpent in the wilderness* (John 3:14), takes up the wilderness serpent that
+was looked at for life, not the bronze object that was kept and burned incense to. See [[Hezekiah King of Judah]] and
+[[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]. Source: stored WEB Numbers 21:8–9; 2 Kings 18:4. WEB
+John 3:14–15 checked at bible-api.com (`translation=web`), 2026-12-13.

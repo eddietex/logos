@@ -1612,6 +1612,15 @@ the king of Assyria answers with a teacher, not a sacrifice. See [[The Resettlem
 [[Wild Animals Sent Among You - Leviticus 26.22, Deuteronomy 32.24, 2 Kings 2.24, and 17.25]]. Source: stored WEB
 Leviticus 26:22; 2 Kings 17:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Because they didn't obey Yahweh their God's voice* — 2 Kings 18:11–12
+
+The second telling of the exile gives the reason in a sentence, where 17:7–23 gave it in seventeen verses: *because they
+didn't obey Yahweh their God's voice, but transgressed his covenant, even all that Moses the servant of Yahweh
+commanded, and would not hear it or do it* (18:12). *Didn't obey Yahweh's voice* is said in the WLC of the wilderness
+generation that died before the land (Joshua 5:6). See [[Hezekiah King of Judah]] and
+[[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB Joshua 5:6; 2 Kings 17:7–23; 18:11–12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2110,6 +2119,7 @@ Leviticus 26:22; 2 Kings 17:25–27. Hebrew WLC (OpenScriptures morphhb), all 39
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; the end of Israel narrated before its cause is given (17:7; 18:12).
 - [[Why Israel Was Exiled]] — 2 Kings 17:18–23; Israel removed out of Yahweh's sight; Judah warned.
 - [[The Resettlement of Samaria]] — 2 Kings 17:25–26; *Yahweh sent lions among them, which killed some of them*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:11–12; the exile's reason in one verse.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

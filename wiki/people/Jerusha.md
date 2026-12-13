@@ -20,7 +20,7 @@ or *inherit*, is the ordinary reading, reported, not adopted.
 **Named by her father.** The three queen mothers before her are named by their towns — [[Zibiah]] *of Beersheba*,
 [[Jehoaddin]] and [[Jecoliah]] *of Jerusalem* (12:1; 14:2; 15:2). Jerusha is named by her father, as Maacah *the
 daughter of Abishalom*, Azubah *the daughter of Shilhi*, and Athaliah *the daughter of Omri* were (1 Kings 15:2; 22:42;
-2 Kings 8:26), and as Hezekiah's mother, *Abi the daughter of Zechariah*, will be (18:2). Her son's own son, Ahaz, is
+2 Kings 8:26), and as Hezekiah's mother, *Abi the daughter of Zechariah*, is (18:2; see [[Abi]]). Her son's own son, Ahaz, is
 given no mother at all (16:2).
 
 **Which Zadok.** *Ṣāḏôq*, lemma 6659, is in the WLC in fifty verses and names several men — David's priest and the
@@ -52,6 +52,7 @@ lemma 6659 in fifty verses.
 - [[Azariah (son of Amaziah)]] — the king's father, and so her husband (15:32, 34)
 - [[Jecoliah]] — her husband's mother (15:2)
 - [[Ahaz (son of Jotham)]] — her grandson (15:38)
+- [[Abi]] — her grandson's wife, the next queen mother Kings names (18:2)
 
 ## Themes associated
 - [[Kingship and Empire]] — the queen mother named in the frame, by her father (15:33)

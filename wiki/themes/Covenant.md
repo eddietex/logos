@@ -971,6 +971,15 @@ they did not listen* (17:40). See [[The Resettlement of Samaria]] and
 Deuteronomy 4:23, 31; Proverbs 2:17; 2 Kings 17:34–40. WEB Psalm 44:17; Jeremiah 50:5 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Transgressed his covenant* — 2 Kings 18:12
+
+The second telling of Samaria's fall gives its reason in one verse: *because they didn't obey Yahweh their God's voice,
+but transgressed his covenant* (18:12). *ʿĀḇar* with *bərîṯ* is Deuteronomy's (17:2), Joshua's (7:11, 15; 23:16), and
+Yahweh's at Bochim, where both halves of 18:12 stand together: *this nation transgressed my covenant … and has not
+listened to my voice* (Judges 2:20). In Kings the phrase is only here. See [[Hezekiah King of Judah]] and
+[[The Angel at Bochim]]. Source: stored WEB Deuteronomy 17:2; Joshua 7:11, 15; 23:16; Judges 2:20; 2 Kings 18:12. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1312,6 +1321,7 @@ Deuteronomy 4:23, 31; Proverbs 2:17; 2 Kings 17:34–40. WEB Psalm 44:17; Jeremi
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:15, 20; the covenant rejected; *Yahweh rejected all the offspring of Israel*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:35–39; *with whom Yahweh had made a covenant*; *You shall not forget the covenant*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:12; *transgressed his covenant*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -59,3 +59,9 @@ him into the tombs of the kings* (Chronicles). Both recorded.
 
 Sources: stored WEB 2 Kings 6:22; 16:1–20. WEB 2 Chronicles 28:1–27; 29:1, 3; Isaiah 7:1 checked at bible-api.com
 (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### The next reign
+
+Hezekiah's reign is set side by side on [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Kings measures the
+son by the David the father failed to match (16:2; 18:3); Chronicles opens the son's reign with the temple doors the
+father shut (28:24; 29:3). See [[Hezekiah King of Judah]].

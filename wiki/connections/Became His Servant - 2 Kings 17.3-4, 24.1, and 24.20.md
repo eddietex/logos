@@ -11,7 +11,7 @@ tags: [connection]
 - [[David's Victories and Officials]] — **2 Samuel 8:2, 6** — *The Moabites became servants to David, and brought tribute*; *the Syrians became servants to David, and brought tribute*
 - [[Ahaz King of Judah]] — **2 Kings 16:7** — *I am your servant and your son. Come up and save me*
 - [[The Fall of Samaria]] — **2 Kings 17:3–4** — *Hoshea became his servant, and brought him tribute. The king of Assyria found conspiracy in Hoshea; for he had sent messengers to So king of Egypt, and offered no tribute … Therefore the king of Assyria seized him, and bound him in prison.*
-- **2 Kings 18:7, 20** *(not yet ingested; stored WEB)* — Hezekiah: *He rebelled against the king of Assyria, and didn't serve him*; *on whom do you trust, that you have rebelled against me?*
+- [[Hezekiah King of Judah]] — **2 Kings 18:7, 20** *(18:20 not yet ingested; stored WEB)* — Hezekiah: *He rebelled against the king of Assyria, and didn't serve him*; *on whom do you trust, that you have rebelled against me?*
 - **2 Kings 24:1** *(not yet ingested; stored WEB)* — *Jehoiakim became his servant three years. Then he turned and rebelled against him.*
 - **2 Kings 24:20; 25:7** *(not yet ingested; stored WEB)* — *Then Zedekiah rebelled against the king of Babylon*; *bound him in fetters, and carried him to Babylon*
 - **Ezekiel 17:15** *(not yet ingested; WEB checked)* — *But he rebelled against him in sending his ambassadors into Egypt, that they might give him horses and many people.*
@@ -63,3 +63,13 @@ Sources: stored WEB Genesis 14:4; 2 Samuel 8:2, 6; 2 Kings 16:7; 17:3–6; 18:7,
 lemma 4775 (*mārad*) in Kings only 2 Kings 18:7, 20; 24:1, 20, and in twenty-three verses in all; lemmas 4775, 7971,
 4397, and 4714 together only Ezekiel 17:15; *wayyaʾasrēhû* in eight verses (Judges 15:13; 2 Kings 17:4; 23:33; 25:7; 2
 Chronicles 33:11; 36:6; Jeremiah 39:7; 52:11).
+
+### 2 Kings 18:7 now ingested
+
+*Wayyimrōḏ bəmeleḵ-ʾAššûr wəlōʾ ʿăḇāḏô*: *mārad* and *ʿāḇaḏ* share a verse in the WLC only here and at Genesis 14:4, the
+kings who *served Chedorlaomer for twelve years, and in the thirteenth year, they rebelled*, where the thread begins.
+Hezekiah is the one king in the thread whose rebellion stands in a verse of praise, *Yahweh was with him. Wherever he
+went, he prospered*, and the narrator adds no verdict on it. Seven verses later Hezekiah says to the king of Assyria *I
+have offended you … That which you put on me, I will bear* (18:14), recorded without comment. See
+[[Hezekiah King of Judah]] and [[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]. Source: stored WEB Genesis
+14:4; 2 Kings 18:7, 14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

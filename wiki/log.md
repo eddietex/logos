@@ -40382,3 +40382,87 @@ above. WEB from the stored books; 2 Chronicles 30:6, 10–11; 33:22; Ezra 4:1–
 Jeremiah 7:31; 19:5; 27:5; 32:17; 50:5; Ezekiel 47:16; Amos 8:14; Zephaniah 1:5; 2:11; John 4:9, 12, 20–22; Luke 10:33;
 17:16–18 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 18.1-12 — Hezekiah King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 18:1–12.
+Created [[Hezekiah King of Judah]]. WLC checks: *kəḵōl ʾăšer-ʿāśâ Dāwiḏ ʾāḇîw* only 2 Kings 18:3; lemma 21 (*Abi*) only
+18:2 (Chronicles' *Abijah*, lemma 29, at 2 Chronicles 29:1); lemma 5180 (*Nehushtan*) only 18:4; lemmas 5175 and 5178
+only Numbers 21:9; 2 Kings 18:4; lemma 3807 (*kittaṯ*) in seventeen verses, among them Deuteronomy 9:21; lemmas 6999 and
+5175 only 18:4; lemma 982 (*bāṭaḥ*) in 117 verses, in Kings only 2 Kings 18:5, 19, 20, 21, 22, 24, 30; 19:10; lemma 986
+only 18:19; Ecclesiastes 9:4; Isaiah 36:4; lemmas 982 and 3068 in forty-four verses; *ʾăšer hāyû ləp̄ānāyw* only 1 Kings
+16:33; 2 Kings 17:2; 18:5; *YHWH ʿimmô* in eleven verses, with lemma 7919 only 1 Samuel 18:14; 2 Kings 18:7; lemma 7919 in
+Kings only 1 Kings 2:3; 2 Kings 18:7; lemmas 4775 and 5647 only Genesis 14:4; 2 Kings 18:7; lemmas 4026 and 5341 only 2
+Kings 17:9; 18:8; lemmas 5804 and 6430 in five verses; lemmas 5674 and 1285 in twenty-three verses, in Kings only 18:12;
+*lōʾ šāmʿû bəqôl YHWH* only Joshua 5:6; Psalm 106:25; Jeremiah 43:7; 2 Kings 18:12; *Mōšeh ʿeḇeḏ-YHWH* in seventeen
+verses, in Kings only 18:12; *wəšāmaʿnû wəʿāśînû* only Deuteronomy 5:27 and *wəlōʾ šāmʿû wəlōʾ ʿāśû* only 2 Kings 18:12;
+lemmas 5493 and 1116 in sixteen verses; lemmas 7665 and 4676 in nine; lemma 2148 in Kings only 2 Kings 14:29; 15:8, 11;
+18:2. No written/read variants in 18:1–12.
+
+New: passage [[Hezekiah King of Judah]]; person [[Abi]]; connections
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (`parallel`) and
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]] (`thread`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Kingship and Empire, War, Faith,
+Covenant, Law and Obedience, Names and Naming, Judgment, and Sacrifice and Offering extended, Walking with God added;
+key people Hezekiah, Ahaz, Hoshea, Shalmaneser, David, and Moses extended, Abi and The Philistines added; key places
+Jerusalem, Samaria, Assyria, and Halah/Habor/Gozan/Media extended, Gaza added); people [[Hezekiah]] (opening paragraph
+rewritten from placeholder; a section, timeline, appears-in, related people, and themes), [[Ahaz (son of Jotham)]],
+[[Hoshea (son of Elah)]], [[Shalmaneser]] (its *not yet ingested* timeline line linked), [[David]], [[Moses]], and
+[[The Philistines]] (a section and appears-in each), [[Jerusha]] (forward reference to Abi linked); places [[Gaza]],
+[[Samaria]], [[Jerusalem]], and [[Assyria]] (a section and appears-in each), [[Halah]], [[Habor]], [[Gozan]], and
+[[Media]] (appears-in); themes [[Faith]], [[Idolatry]], [[Walking with God]], [[Kingship and Empire]],
+[[Law and Obedience]], [[Covenant]], [[Names and Naming]], [[Sacrifice and Offering]], [[War]], and [[Judgment]] (a
+section and key passage each); connections
+[[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]],
+[[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]],
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]],
+[[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]],
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]], and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] ("not yet ingested" bullet linked; a section
+each), [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]] (a bullet and a section),
+[[I Will Be With You - The Promise of Presence]],
+[[Lifted Up - The Brass Serpent and the Son of Man]],
+[[The Pillar Jacob Raised and the Pillars the Law Forbids]], and
+[[Ahaz's Reign - 2 Kings 16.1-20 and 2 Chronicles 28]] (a section each); forward references to 2 Kings 18:1–12 linked
+in [[The Brass Serpent]], [[Rehoboam's Reign in Judah]], [[Abijam and Asa of Judah]], [[Naboth's Vineyard]],
+[[Solomon Asks for Wisdom]], [[Ahaz King of Judah]], [[The Fall of Samaria]], [[Why Israel Was Exiled]],
+[[Jotham King of Judah]], [[Idolatry]],
+[[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]],
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]], and
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Indexes: [[books/index|Books]]
+(2 Kings 41 / 58); people (Abi new in A–E; Hezekiah's summary rewritten; Ahaz, David, Hoshea, Moses, Shalmaneser, The
+Philistines extended); places (eight extended); themes (ten extended); connections (one new in D–H, one in O–S;
+fourteen extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 667 passages, 652 people, 711
+places, 88 themes, 1472 connections).
+
+Judgment calls: boundary kept as planned, 18:1–12; 18:9–12 kept with Hezekiah rather than read as a coda to chapter 17,
+because it is dated by his years; 18:13 opens a new date. Title kept from the plan; no collision. [[Abi]] given a page,
+unqualified (lemma 21 only here), on the model of [[Jerusha]]; no page for her father Zechariah, as none for Jerusha's
+father, and one would need a qualifier against [[Zechariah (son of Jeroboam)]]. No page for Nehushtan (no object page
+type; the connection carries it). The unnamed *king of Assyria* of 18:7, 11 filed with [[Shalmaneser]], without
+identifying them. *Bronze* (Kings) and *brass* (Numbers) noted as one Hebrew word. Two connections created: the
+Chronicles parallel, named for the whole reign (2 Kings 18–20 and 2 Chronicles 29–32) after the earlier reign pages,
+so that later Hezekiah ingests extend it rather than adding a second; and the *bāṭaḥ* thread, since the word is in
+Kings only in this reign. The David *Yahweh was with him … prospered* parallel and the *kittaṯ* echo of the golden calf
+added to existing pages ([[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]],
+[[I Will Be With You - The Promise of Presence]], [[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]])
+rather than given new ones. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Contradictions flagged, recorded, not resolved: Hezekiah's accession *in the third year of Hoshea* (18:1) against
+Hoshea's accession *in the twelfth year of Ahaz* (17:1) and Ahaz's sixteen years (16:2); *after him was no one like him*
+(18:5) against Josiah's *There was no king like him before him* (23:25). Recorded as differences, not contradictions:
+*Abi* and *Abijah* (2 Chronicles 29:1); the reform in one verse (Kings) and three chapters (Chronicles), with the temple
+cleansing, the Passover, and the northern reform only in Chronicles; the rebellion of 18:7 and the submission of 18:14,
+set side by side without comment; Hezekiah's Passover *since the time of Solomon* (2 Chronicles 30:26) and Josiah's
+*from the days of the judges* (2 Kings 23:22), left for Josiah's ingest. Ahead, not flagged here: *the fourteenth year*
+of 18:13 against the sixth of 18:10, for the next ingest.
+
+Reported, not adopted: a coregency of Ahaz and Hezekiah, or another reckoning of the accession; *Abi* as a short form of
+*Abijah*; the meaning of *Hezekiah*; *Nehushtan* as Hezekiah's contemptuous name or the people's; the identity of Abi's
+father with the Zechariah of 2 Chronicles 26:5 or Isaiah 8:2; Sargon II's claim to Samaria (on [[Shalmaneser]]).
+
+Versification: WEB and WLC agree in 18:1–12. Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy
+of the OpenScriptures download), as listed above. WEB from the stored books; 2 Chronicles 26:5; 28:16–27; 29–31; 32:1;
+Isaiah 8:2; 36:4–7; Jeremiah 17:5–7; 46:25; Psalm 118:8–9; John 3:14–15 checked at bible-api.com; nothing fetched into
+`raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

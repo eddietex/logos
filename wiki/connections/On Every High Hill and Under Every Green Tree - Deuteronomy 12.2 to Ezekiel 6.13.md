@@ -45,7 +45,7 @@ form with *high* (*gəḇōhâ*) — *every high hill and under every green tree
 Isaiah 57:5; Jeremiah 3:6, 13; and Ezekiel 6:13.
 
 The phrase does not appear in the reform accounts. Hezekiah *removed the high places, and broke the pillars, and cut
-down the Asherah* (2 Kings 18:4, WEB checked), the same three objects as 1 Kings 14:23, but the hills and trees are not
+down the Asherah* (2 Kings 18:4; see [[Hezekiah King of Judah]]), the same three objects as 1 Kings 14:23, but the hills and trees are not
 mentioned there.
 
 ## Significance

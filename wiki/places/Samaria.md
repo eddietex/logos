@@ -265,6 +265,14 @@ Testament uses the word *Samaritans*. They fear Yahweh and serve their own gods 
 [[The Resettlement of Samaria]], [[The Samaritans]], and [[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]].
 Source: stored WEB 1 Kings 13:32; 2 Kings 17:24–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *In the sixth year of Hezekiah … Samaria was taken* — 2 Kings 18:9–12
+
+The city's fall is told a second time, inside Hezekiah's reign: besieged *in the fourth year of king Hezekiah* by
+Shalmaneser, taken *at the end of three years … in the sixth year of Hezekiah* (18:9–10), and the people carried to the
+same four places, *because they didn't obey Yahweh their God's voice* (18:11–12). Placed between Hezekiah's rebellion
+(18:7) and Sennacherib's coming (18:13), Samaria stands as the precedent for Jerusalem; the reading is the wiki's. See
+[[Hezekiah King of Judah]] and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 18:7–13.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -307,6 +315,7 @@ Source: stored WEB 1 Kings 13:32; 2 Kings 17:24–41. Hebrew WLC (OpenScriptures
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]]
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–41; *the cities of Samaria instead of the children of Israel*; *the Samaritans*
+- [[Hezekiah King of Judah]] — 2 Kings 18:9–12; the fall told a second time
 
 ## Related places
 
@@ -365,3 +374,4 @@ Source: stored WEB 1 Kings 13:32; 2 Kings 17:24–41. Hebrew WLC (OpenScriptures
 - Pekahiah killed by Pekah in the fortress of the king's house — 2 Kings 15:25
 - Hoshea reigns nine years; Samaria besieged three years and taken by the king of Assyria; Israel carried away — 2 Kings 17:1–6, [[The Fall of Samaria]]
 - Resettled by the king of Assyria with men from five nations, who fear Yahweh and serve their own gods — 2 Kings 17:24–41, [[The Resettlement of Samaria]]
+- Besieged and taken, told again by Hezekiah's years — 2 Kings 18:9–10, [[Hezekiah King of Judah]]

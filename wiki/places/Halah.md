@@ -31,6 +31,7 @@ Source: stored WEB 2 Kings 17:6; 18:11. WEB 1 Chronicles 5:26; Obadiah 20 checke
 - [[The Fall of Samaria]] — 2 Kings 17:6; *placed them in Halah*.
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] — 1 Chronicles 5:26.
+- [[Hezekiah King of Judah]] — 2 Kings 18:11; the second telling
 
 ## Related places
 - [[Habor]], [[Gozan]], and [[Media]] — the other places named with it (17:6; 18:11)

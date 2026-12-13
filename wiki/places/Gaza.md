@@ -88,6 +88,12 @@ Solomon *had dominion over all on this side the River, from Tiphsah even to Gaza
 pulled down the house (Judges 16:21–30) is the southwestern corner of Solomon's dominion. See [[Tiphsah]] and
 [[From the River of Egypt to the Euphrates]]. Source: stored WEB Judges 16:21–30; 1 Kings 4:24.
 
+### *He struck the Philistines to Gaza and its borders* — 2 Kings 18:8
+
+Gaza returns in Kings as the far limit of Hezekiah's war: *to Gaza and its borders, from the tower of the watchmen to
+the fortified city* (18:8). As in Solomon's day (1 Kings 4:24), it marks the southwestern edge of a king of Judah's
+reach. See [[Hezekiah King of Judah]] and [[The Philistines]]. Source: stored WEB 1 Kings 4:24; 2 Kings 18:8.
+
 ## Appears in
 - [[The Ark Returns to Israel]] — 1 Samuel 6:17; one golden tumor for Gaza.
 - [[The Death of Samson]] — Judges 16:23–30; Dagon's feast and the fallen house, the city by context.
@@ -102,6 +108,7 @@ pulled down the house (Judges 16:21–30) is the southwestern corner of Solomon'
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[Around Seir and Past Moab and Ammon]] — Deuteronomy 2:1–23
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:24; *from Tiphsah even to Gaza*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:8; *to Gaza and its borders*
 
 ## Related places
 - [[Caphtor]]
@@ -115,3 +122,4 @@ pulled down the house (Judges 16:21–30) is the southwestern corner of Solomon'
 - Dagon's house pulled down on the lords and the people (city by context) — Judges 16:23–30 — [[The Death of Samson]]
 - Counted in the Philistine trespass offering — 1 Samuel 6:17, [[The Ark Returns to Israel]]
 - The southwestern limit of Solomon's dominion — 1 Kings 4:24
+- The limit of Hezekiah's war on the Philistines — 2 Kings 18:8, [[Hezekiah King of Judah]]

@@ -60,12 +60,22 @@ seventh, and the fall by Hezekiah's sixth and Hoshea's ninth (18:9–10). See
 Source: stored WEB 2 Kings 3:2; 15:27–30; 16:1–2; 17:1–6; 18:1, 9–11. WEB Hosea 1:1; 7:11 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *In the third year of Hoshea* — 2 Kings 18:1, 9–10
+
+Kings dates Hezekiah's accession by Hoshea's third year (18:1), the last synchronism in the book, and then tells the
+fall of Samaria again by both kings' years: *the fourth year of king Hezekiah, which was the seventh year of Hoshea*,
+and *the sixth year of Hezekiah, which was the ninth year of Hoshea king of Israel* (18:9–10). In the second telling
+Hoshea is named only in the dates: no servitude, conspiracy, or prison. The dates of 18:9–10 agree with 18:1 when an
+accession year is not counted; 18:1 against 17:1 and 16:2 is flagged on [[Hezekiah King of Judah]]. See
+[[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 16:2; 17:1–6; 18:1, 9–10.
+
 ## Timeline / key events
 - Conspires against Pekah, kills him, and reigns in his place — 2 Kings 15:30
 - Begins to reign *in the twelfth year of Ahaz*, nine years; evil, *yet not as the kings of Israel who were before him* — 17:1–2
 - Becomes Shalmaneser's servant and pays tribute — 17:3
 - Sends messengers to So king of Egypt; withholds tribute; seized and bound in prison — 17:4
 - Samaria besieged three years and taken in his ninth year; Israel carried to Assyria — 17:5–6
+- Hezekiah's accession dated by his third year; the siege and fall dated again by his seventh and ninth — 18:1, 9–10, [[Hezekiah King of Judah]]
 
 ## Appears in
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:30
@@ -76,6 +86,7 @@ Source: stored WEB 2 Kings 3:2; 15:27–30; 16:1–2; 17:1–6; 18:1, 9–11. WE
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 - [[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]]
+- [[Hezekiah King of Judah]] — 2 Kings 18:1, 9–10; named in the dates
 
 ## Related people
 - [[Pekah]] — the king he kills (15:30)
@@ -85,6 +96,7 @@ Source: stored WEB 2 Kings 3:2; 15:27–30; 16:1–2; 17:1–6; 18:1, 9–11. WE
 - [[Shalmaneser]] — the king of Assyria whose servant he became (17:3)
 - [[So (king of Egypt)]] — to whom he sent messengers (17:4)
 - [[Jehoram (son of Ahab)]] — the other king of Israel with a softened verdict (3:2)
+- [[Hezekiah]] — king of Judah from his third year (18:1)
 
 ## Themes associated
 - [[Kingship and Empire]] — the last coup in Israel (15:30)

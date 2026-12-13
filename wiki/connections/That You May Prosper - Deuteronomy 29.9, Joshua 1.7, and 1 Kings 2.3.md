@@ -16,6 +16,7 @@ tags: [connection]
 - [[David's Charge to Solomon]] — **1 Kings 2:2–3** — *You be strong therefore, and show yourself a man; and keep the
   instruction of Yahweh your God … according to that which is written in the law of Moses, that you may prosper in all
   that you do, and wherever you turn yourself.* Stored WEB.
+- [[Hezekiah King of Judah]] — **2 Kings 18:7** — *Yahweh was with him. Wherever he went, he prospered.*
 
 ## Analysis
 
@@ -58,3 +59,15 @@ Deuteronomy's charge to Israel and Joshua repeated to a king. See [[Law and Obed
 
 Sources: stored WEB Deuteronomy 17:18–20; 29:9; 31:7, 23; Joshua 1:6–9; 1 Samuel 4:9; 18:14; 1 Kings 2:2–3; 3:12. Hebrew from the
 WLC (OpenScriptures morphhb), all 39 files, checked 2026-12-10; occurrence claims cover those files.
+
+### 2 Kings 18:7 — the promise said to be kept
+
+*Hiśkîl* is in Kings only twice: David's charge, *that you may prosper in all that you do, and wherever you turn
+yourself* (1 Kings 2:3), and the narrator's verdict on Hezekiah, *bəḵōl ʾăšer-yēṣēʾ yaśkîl*, *Wherever he went, he
+prospered* (18:7). What David held out to Solomon on condition of keeping *the law of Moses*, Kings says Hezekiah had,
+in the verse after *kept his commandments, which Yahweh commanded Moses* (18:6). *Yahweh with him* and *hiśkîl* share a
+verse in the WLC only at 2 Kings 18:7 and 1 Samuel 18:14, of David. Chronicles gives the same verdict with the other
+verb, *with all his heart, and prospered* (*hiṣlîaḥ*, 2 Chronicles 31:21), Joshua's second word (1:8). See
+[[Hezekiah King of Judah]]. Source: stored WEB Joshua 1:8; 1 Samuel 18:14; 1 Kings 2:3; 2 Kings 18:6–7. WEB 2 Chronicles
+31:21 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.

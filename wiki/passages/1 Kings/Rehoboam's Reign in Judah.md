@@ -89,7 +89,7 @@ said of Jeroboam five verses earlier (14:9): each kingdom, in its first verdict,
 green tree* (14:23). *Gam hēmmâ*, *they too*: Judah does what Israel was just sentenced for, *their Asherah poles*
 (14:15), and what Jeroboam built at 12:31, *houses of high places*. The three, *bāmôṯ ûmaṣṣēḇôṯ waʾăšērîm*, stand
 together in the WLC only here and where they are taken down: Hezekiah *removed the high places, and broke the pillars,
-and cut down the Asherah* (2 Kings 18:4), and Chronicles' Asa and Hezekiah (2 Chronicles 14:3; 31:1; all WEB
+and cut down the Asherah* (2 Kings 18:4; [[Hezekiah King of Judah]]), and Chronicles' Asa and Hezekiah (2 Chronicles 14:3; 31:1; all WEB
 checked). What the first king of Judah's people built, the reforming kings unbuild. The law had named each: *you
 shall … dash their pillars in pieces, and burn their Asherah poles with fire* (Deuteronomy 12:3); *You shall not plant for
 yourselves an Asherah … Neither shall you set yourself up a sacred stone which Yahweh your God hates* (16:21–22). The

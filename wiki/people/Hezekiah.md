@@ -7,11 +7,13 @@ tags: [person]
 
 ## Overview
 
-King of Judah, whose reign is narrated in 2 Kings 18–20, Isaiah 36–39, and 2 Chronicles 29–32 — none
-of which has yet been ingested, so this page is a placeholder that grows as the wiki reaches him. He
-enters the wiki by name in an ingested passage in the heading of the second Solomonic collection of
-Proverbs: *"These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out"*
-(Proverbs 25:1). See [[The Glory of Kings]].
+King of Judah, son of [[Ahaz (son of Jotham)]] and [[Abi]], twenty-nine years from the third year of Hoshea, whose reign
+is narrated in 2 Kings 18–20, Isaiah 36–39, and 2 Chronicles 29–32. Kings gives him its highest verdict: *He trusted in
+Yahweh, the God of Israel; so that after him was no one like him among all the kings of Judah, nor among them that were
+before him* (2 Kings 18:5). The wiki reached his reign at [[Hezekiah King of Judah]] (18:1–12); the siege, the illness,
+and the envoys, and Isaiah's and Chronicles' accounts, are not yet ingested. He enters the wiki by name in an ingested
+passage in the heading of the second Solomonic collection of Proverbs: *"These also are proverbs of Solomon, which the
+men of Hezekiah king of Judah copied out"* (Proverbs 25:1). See [[The Glory of Kings]].
 
 **What the heading says, and what it does not.** It does not make Hezekiah an author. It credits the
 sayings of chapters 25–29 to [[Solomon]] and their transmission to *"the men of Hezekiah"* — people
@@ -40,11 +42,53 @@ have been changed *because of the king of Assyria* (16:14–18); Chronicles has 
 Yahweh's house* his father had shut (2 Chronicles 28:24; 29:3). See [[Ahaz (son of Jotham)]]. Source: stored WEB 2 Kings
 16:2, 14–20; 18:1–2. WEB 2 Chronicles 28:24; 29:1, 3 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *He trusted in Yahweh, the God of Israel* — 2 Kings 18:1–12
+
+**The frame.** *In the third year of Hoshea son of Elah king of Israel, Hezekiah the son of Ahaz king of Judah began to
+reign. He was twenty-five years old … and he reigned twenty-nine years in Jerusalem. His mother's name was Abi the
+daughter of Zechariah* (18:1–2). It is the last time Kings dates a king of Judah by a king of Israel. **Flagged:**
+Hoshea's third year falls in Ahaz's fourteenth or fifteenth (17:1), before Ahaz's sixteen years are out (16:2); with the
+twenty-five years already flagged on [[Ahaz King of Judah]]. Recorded, not reconciled; a coregency is the usual account,
+reported, not adopted.
+
+**The verdict.** *He did that which was right in Yahweh's eyes, according to all that David his father had done* (18:3),
+with every word in the WLC only here: the first king measured by *all* that David did. Seven verses of praise follow,
+the longest Kings gives a king. *He removed the high places, and broke the pillars, and cut down the Asherah* (18:4) —
+the first good king of Judah of whom the reservation *the high places were not taken away* is not said. *He also broke
+in pieces the bronze serpent that Moses had made, because in those days the children of Israel burned incense to it; and
+he called it Nehushtan* (18:4): *kittaṯ*, the verb of Moses crushing the calf (Deuteronomy 9:21). *He trusted in Yahweh,
+the God of Israel; so that after him was no one like him* (18:5): *bāṭaḥ*, in Kings only in his reign. *For he joined
+with Yahweh. He didn't depart from following him, but kept his commandments, which Yahweh commanded Moses* (18:6).
+*Yahweh was with him. Wherever he went, he prospered* (18:7), the words said otherwise only of David (1 Samuel 18:14).
+
+**Rebellion and war.** *He rebelled against the king of Assyria, and didn't serve him. He struck the Philistines to Gaza
+and its borders* (18:7–8). His father had called himself the Assyrian's *servant and son* (16:7). Kings gives no verdict
+on the rebellion, and seven verses later has him say *I have offended you* (18:14), recorded without comment.
+
+**Samaria in his sixth year.** The fall of the northern kingdom is told again inside his reign, dated by his fourth and
+sixth years (18:9–12): the end of the kingdom that *would not hear … or do* what Moses commanded, set beside the king
+who *kept his commandments, which Yahweh commanded Moses*. **Flagged:** *after him was no one like him* (18:5) against
+Josiah's *There was no king like him before him* (23:25); each names a different excellence, trust and turning to the
+law. Recorded, not resolved.
+
+**Chronicles.** 2 Chronicles 29–31 gives the reform three chapters: the temple opened *in the first year of his reign,
+in the first month* (29:3), a Passover for all Israel, the high places broken *also in Ephraim and Manasseh* (31:1), and
+the tithes; it has no Nehushtan. See [[Hezekiah King of Judah]],
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]],
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]],
+[[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]],
+[[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]],
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]], and
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]. Source: stored WEB Deuteronomy 9:21; 1 Samuel
+18:14; 2 Kings 16:2, 7; 17:1; 18:1–14; 23:25. WEB 2 Chronicles 29:1–3; 31:1 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
-- 2 Kings 18–20; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — his reign, reform, the
-  Assyrian siege of Jerusalem, his illness and recovery.
+- Begins to reign in Hoshea's third year; right *according to all that David his father had done*; removes the high places; breaks Nehushtan; *He trusted in Yahweh*; rebels against Assyria; strikes the Philistines; Samaria falls in his sixth year — 2 Kings 18:1–12, [[Hezekiah King of Judah]]
+- 2 Kings 18:13–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, the Assyrian
+  siege of Jerusalem, his illness and recovery, the envoys from Babylon.
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -55,12 +99,27 @@ Yahweh's house* his father had shut (2 Chronicles 28:24; 29:3). See [[Ahaz (son 
 - [[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 - [[Ahaz King of Judah]] — 2 Kings 16:20; *Hezekiah his son reigned in his place*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:1–12; the frame, the reform, *He trusted in Yahweh*, the rebellion, and Samaria's fall in his sixth year.
+- [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]
+- [[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]
+- [[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]
+- [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]]
+- [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
+- [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
+- [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
 - [[David]] — Solomon's father, and the ancestor of Judah's kings
 - [[Ahaz (son of Jotham)]] — his father (16:20)
+- [[Abi]] — his mother, *the daughter of Zechariah* (18:2)
+- [[Hoshea (son of Elah)]] — by whose third year his reign is dated (18:1, 9–10)
+- [[Moses]] — who made the bronze serpent he broke; whose commandments he kept (18:4, 6)
+- [[Shalmaneser]] — the king of Assyria who took Samaria in his sixth year (18:9)
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah, named in a book that begins with kings (25:2–7)
 - [[Wisdom]] — the court that preserved the Solomonic sayings
+- [[Faith]] — *He trusted in Yahweh, the God of Israel* (18:5)
+- [[Idolatry]] — the high places removed; Nehushtan broken (18:4)
+- [[Walking with God]] — *he joined with Yahweh. He didn't depart*; *Yahweh was with him* (18:6–7)

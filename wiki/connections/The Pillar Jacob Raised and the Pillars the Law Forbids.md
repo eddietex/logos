@@ -156,3 +156,10 @@ Asherah poles on every high hill, and under every green tree* (17:10) — *wayya
 he spoke with him*, and the pillar on Rachel's grave. The pillars Jacob set up and the pillars Israel set up *for
 themselves* share the verb and differ in the dative. Source: stored WEB Genesis 35:14, 20; 2 Kings 17:10. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *Broke the pillars* — 2 Kings 18:4
+
+Hezekiah *broke the pillars* (*šibbar ʾeṯ-hammaṣṣēḇōṯ*, 18:4), the verb of Deuteronomy's command, *dash their pillars in
+pieces* (*wəšibbartem ʾeṯ-maṣṣēḇōṯām*, Deuteronomy 12:3). The text gives no distinction between pillars to Yahweh and
+pillars to others. See [[Hezekiah King of Judah]]. Source: stored WEB Deuteronomy 12:3; 2 Kings 18:4. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.

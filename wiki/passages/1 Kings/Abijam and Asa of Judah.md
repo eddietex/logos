@@ -147,7 +147,7 @@ checked). Kidron, which Shimei was forbidden to cross (2:37), becomes Jerusalem'
 *But the high places were not taken away. Nevertheless the heart of Asa was perfect with Yahweh all his days* (15:14).
 The first of a refrain: in the WLC *the high places were not taken away* (*habbāmôṯ lōʾ sārû*) stands at 15:14; 22:43
 (WEB; 22:44 in the Hebrew); 2 Kings 12:3; 14:4; 15:4, 35; and in Chronicles at 2 Chronicles 15:17; 20:33. Each time it
-qualifies a good verdict, until Hezekiah *removed the high places* (2 Kings 18:4) and the Assyrian taunts him for it
+qualifies a good verdict, until Hezekiah *removed the high places* (2 Kings 18:4; [[Hezekiah King of Judah]]) and the Assyrian taunts him for it
 (18:22). Here the qualification is answered by the heart: the high places stayed, *nevertheless* the heart was whole. See
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] and
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]].

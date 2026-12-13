@@ -331,7 +331,7 @@ See [[Baal Peor and the Zeal of Phinehas]]. Source: stored WEB Numbers 25:1–18
 
 ### The brass serpent — Numbers 21:4–9
 
-Numbers 21:8–9 commands making and looking at a serpent, without commanding worship of it. In 2 Kings 18:4, incense offered to the same object leads to its destruction. The authorized sign and its later cultic use must be distinguished.
+Numbers 21:8–9 commands making and looking at a serpent, without commanding worship of it. In 2 Kings 18:4 ([[Hezekiah King of Judah]]), incense offered to the same object leads to its destruction. The authorized sign and its later cultic use must be distinguished.
 
 See [[The Brass Serpent]] and
 [[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]. Source: stored WEB Numbers 21:4–9; 2 Kings 18:4 verified in bible-api.com WEB, 2026-11-04.
@@ -1035,6 +1035,17 @@ description of any of these gods, only the peoples who made them. See [[The Rese
 stored WEB 2 Kings 17:24–41. WEB 2 Chronicles 33:22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He called it Nehushtan* — 2 Kings 18:4
+
+The first king of Judah to take away the high places also breaks an object Yahweh commanded: *the bronze serpent that
+Moses had made, because in those days the children of Israel burned incense to it* (18:4). *In those days* is literally
+*until those days*: the incense had gone on unbroken. The verb, *kittaṯ*, is Moses' for the calf he crushed (Deuteronomy
+9:21). With it go the three objects Judah set up under Rehoboam, high places, pillars, and Asherah (1 Kings 14:23). The
+name *Nəḥuštān* is in the WLC only here; whether it is Hezekiah's contempt or the people's name for the thing is
+reported, not adopted. See [[Hezekiah King of Judah]] and
+[[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]. Source: stored WEB Numbers 21:9; Deuteronomy 9:21; 1
+Kings 14:23; 2 Kings 18:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1235,6 +1246,7 @@ stored WEB 2 Kings 17:24–41. WEB 2 Chronicles 33:22 checked at bible-api.com (
 - [[Ahaz King of Judah]] — 2 Kings 16:3–4; the way of the kings of Israel; a son through the fire; the king in the high places.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7–17; the catalogue of the reasons for the fall.
 - [[The Resettlement of Samaria]] — 2 Kings 17:29–41; every nation's gods in the houses of the high places; *served their engraved images*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:4; the high places removed; the bronze serpent broken; *Nehushtan*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

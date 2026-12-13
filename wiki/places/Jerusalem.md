@@ -443,6 +443,14 @@ Jerusalem* and bury him *in the city, even in Jerusalem*, outside the royal tomb
 [[Ahaz King of Judah]] and [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]]. Source: stored WEB 2 Kings 15:37;
 16:2–18. WEB 2 Chronicles 28:24, 27; Isaiah 7:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *He reigned twenty-nine years in Jerusalem* — 2 Kings 18:2
+
+Hezekiah's frame places his twenty-nine years in Jerusalem (18:2). The reform of 18:4 is told without a place, but the
+Rabshakeh will say it centred worship on the city: *You shall worship before this altar in Jerusalem* (18:22).
+Chronicles tells the temple cleansed and a Passover kept *at Jerusalem* by all Israel (2 Chronicles 29–30). See
+[[Hezekiah King of Judah]] and [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB 2 Kings
+18:2, 4, 22. WEB 2 Chronicles 29:3; 30:1 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -534,6 +542,7 @@ Jerusalem* and bury him *in the city, even in Jerusalem*, outside the royal tomb
 - [[Azariah King of Judah]] — 2 Kings 15:2; *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem*.
 - [[Jotham King of Judah]] — 2 Kings 15:33, 35; *he reigned sixteen years in Jerusalem*; *the upper gate of Yahweh's house*.
 - [[Ahaz King of Judah]] — 2 Kings 16:2, 5; sixteen years; besieged and not overcome.
+- [[Hezekiah King of Judah]] — 2 Kings 18:2; Hezekiah reigns twenty-nine years
 
 ## Related places
 

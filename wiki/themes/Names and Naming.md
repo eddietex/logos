@@ -666,6 +666,14 @@ otherwise only the wiping of Jerusalem *as a man wipes a dish* (21:13). See [[Je
 [[Blot Out - The Flood, Amalek, and God's Book]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *He called it Nehushtan* — 2 Kings 18:4
+
+A name given to an object on the day it is destroyed. *Nəḥuštān* sounds like both *nāḥāš*, *serpent*, and *nəḥōšeṯ*,
+*bronze*, and is in the WLC only at 18:4. *He called it* (*wayyiqrāʾ lô*) has no stated subject: Hezekiah naming the
+thing *a bronze thing*, or the people's name for what they burned incense to. Both readings are reported, neither
+adopted. See [[Hezekiah King of Judah]]. Source: stored WEB 2 Kings 18:1–12. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -899,6 +907,7 @@ otherwise only the wiping of Jerusalem *as a man wipes a dish* (21:13). See [[Je
 - [[Hiram's Bronze Work]] — 1 Kings 7:21; *called its name Jachin … called its name Boaz*.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:31; *Israel shall be your name*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *Yahweh didn't say that he would blot out the name of Israel from under the sky*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:4; *he called it Nehushtan*.
 
 ## Related themes
 

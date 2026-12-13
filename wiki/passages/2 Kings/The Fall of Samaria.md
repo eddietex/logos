@@ -218,7 +218,8 @@ who sit in Samaria* (Amos 3:12). Kings' fulfilment formula for them is *as he sa
 - [[Micaiah Prophesies Against Ahab]] (1 Kings 22:27) — *Put this fellow in the prison*
 - [[Ahijah's Word Against Jeroboam]] (1 Kings 14:15) — *scatter them beyond the River*
 - [[Why Israel Was Exiled]] (2 Kings 17:7–23) — the reasons for the fall
-- 2 Kings 18:1, 9–12; 19:12; 23:33; 24:1, 20; 25:7, 27–29 *(stored WEB; not yet ingested)*; 1 Chronicles 5:26; 2 Chronicles 33:11; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12; Jeremiah 11:9; 52:11; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel 8:20 *(WEB checked)*
+- [[Hezekiah King of Judah]] (18:1, 9–12) — the second telling, dated by Hezekiah's years
+- 2 Kings 19:12; 23:33; 24:1, 20; 25:7, 27–29 *(stored WEB; not yet ingested)*; 1 Chronicles 5:26; 2 Chronicles 33:11; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12; Jeremiah 11:9; 52:11; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel 8:20 *(WEB checked)*
 
 ## Notes
 
@@ -226,7 +227,7 @@ who sit in Samaria* (Amos 3:12). Kings' fulfilment formula for them is *as he sa
 *It was so because* (*wayhî kî*), and runs to the summary of 17:23; 17:24 opens the resettlement. Both are next.
 
 **Title.** *The Fall of Samaria*, kept from the plan. No other passage page has the title. The second telling (18:9–12)
-falls inside the planned *Hezekiah King of Judah* (18:1–12) and will not need its own page title.
+falls inside [[Hezekiah King of Judah]] (18:1–12) and will not need its own page title.
 
 **Names and pages.** New person pages: [[Shalmaneser]], unqualified — lemma 8022 names one king, and no book, place, or
 other person shares the name; and [[So (king of Egypt)]], qualified by title after *Pul (king of Assyria)* and *Rezin

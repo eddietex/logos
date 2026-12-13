@@ -156,7 +156,7 @@ WLC in five verses: Joseph commended to Pharaoh as the *discreet and wise man* h
 41:33, 39); the *wise men of understanding* Moses took as judges (Deuteronomy 1:13); Israel among the peoples, *a wise
 and understanding people* if it keeps the statutes (Deuteronomy 4:6); and Solomon. *So that there has been no one like
 you before you, and after you none will arise like you.* The Kings formula of incomparability is used three times —
-Solomon's wisdom here, Hezekiah's trust (2 Kings 18:5), Josiah's turning (23:25) — and each makes the same claim about
+Solomon's wisdom here, Hezekiah's trust (2 Kings 18:5; [[Hezekiah King of Judah]]), Josiah's turning (23:25) — and each makes the same claim about
 a different gift; see [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]].
 
 *I have also given you that which you have not asked, both riches and honor* — *gam-ʿōšer gam-kāḇôḏ*. *ʿŌšer* with

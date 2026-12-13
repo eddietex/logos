@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[The Fall of Samaria]] — **2 Kings 17:3–6** — *Shalmaneser king of Assyria came up against him … Then the king of Assyria came up throughout all the land, went up to Samaria, and besieged it three years. In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away to Assyria, and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes.*
-- **2 Kings 18:9–12** *(not yet ingested; stored WEB)* — *In the fourth year of king Hezekiah, which was the seventh year of Hoshea son of Elah king of Israel, Shalmaneser king of Assyria came up against Samaria, and besieged it. At the end of three years they took it. In the sixth year of Hezekiah, which was the ninth year of Hoshea king of Israel, Samaria was taken. The king of Assyria carried Israel away to Assyria, and put them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes, because they didn't obey Yahweh their God's voice, but transgressed his covenant, even all that Moses the servant of Yahweh commanded, and would not hear it or do it.*
+- [[Hezekiah King of Judah]] — **2 Kings 18:9–12** — *In the fourth year of king Hezekiah, which was the seventh year of Hoshea son of Elah king of Israel, Shalmaneser king of Assyria came up against Samaria, and besieged it. At the end of three years they took it. In the sixth year of Hezekiah, which was the ninth year of Hoshea king of Israel, Samaria was taken. The king of Assyria carried Israel away to Assyria, and put them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes, because they didn't obey Yahweh their God's voice, but transgressed his covenant, even all that Moses the servant of Yahweh commanded, and would not hear it or do it.*
 
 ## Analysis
 
@@ -53,3 +53,13 @@ background of Judah's. The doubled account keeps the fall of Samaria in view whi
 Sources: stored WEB 2 Kings 17:1–23; 18:1–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 8022
 only 2 Kings 17:3; 18:9; *lāḵaḏ* with Samaria only 17:6; 18:10; lemmas 2477 and 2249 only 2 Kings 17:6; 18:11; 1
 Chronicles 5:26; *ʿārê Māḏāy* only 17:6; 18:11.
+
+### 2 Kings 18:9–12 now ingested
+
+Read in its reign, the second telling answers the first half of Hezekiah's verdict with its opposite. Hezekiah *kept his
+commandments, which Yahweh commanded Moses* (18:6); Israel would not do *all that Moses the servant of Yahweh commanded*
+(18:12). Hezekiah *rebelled against the king of Assyria* (18:7); the king of Assyria *carried Israel away* (18:11). The
+dates of 18:9–10 agree with 18:1 when an accession year is not counted; 18:1 against 17:1 and 16:2 is flagged on the
+passage page. The reason of 18:12 joins *didn't obey … voice* and *transgressed his covenant*, the two halves of Judges
+2:20, in Kings only here. See [[Hezekiah King of Judah]]. Source: stored WEB Judges 2:20; 2 Kings 16:2; 17:1; 18:1–12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

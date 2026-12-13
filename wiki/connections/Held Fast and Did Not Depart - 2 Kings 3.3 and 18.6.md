@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Jehoram King of Israel]] — **2 Kings 3:3** — *Nevertheless he held to the sins of Jeroboam the son of Nebat, with
   which he made Israel to sin. He didn't depart from them.*
-- **2 Kings 18:6** *(not yet ingested; stored WEB)* — Hezekiah: *For he joined with Yahweh. He didn't depart from
+- [[Hezekiah King of Judah]] — **2 Kings 18:6** — Hezekiah: *For he joined with Yahweh. He didn't depart from
   following him, but kept his commandments, which Yahweh commanded Moses.*
 - **Deuteronomy 10:20; 13:4** — *you shall cling to him* (stored WEB; see
   [[Love and Hold Fast After the Campaign - Deuteronomy 10-11 and Joshua 22]])
@@ -51,3 +51,12 @@ Sources: stored WEB Deuteronomy 10:20; 11:22; 13:4; 30:20; Joshua 22:5; 23:8; 1 
 morphhb), all 39 files, 2026-12-12: lemmas 1692 (*dāḇaq*) and 5493 (*sûr*) in one verse only at 2 Kings 3:3; 18:6;
 1692 in Kings at 1 Kings 11:2; 2 Kings 3:3; 5:27; 18:6; 1692 with 3068 at Deuteronomy 10:20; 11:22; 13:5, 18; 28:21;
 30:20; Joshua 22:5; 23:8; 2 Samuel 23:10; 1 Kings 11:2; 2 Kings 18:6; Jeremiah 13:11; Psalm 119:31.
+
+### 2 Kings 18:6 now ingested
+
+In its verse, the clinging is the explanation of the trust: *He trusted in Yahweh … For he joined with Yahweh* (18:5–6).
+The next clause names Moses, *kept his commandments, which Yahweh commanded Moses*, and six verses later the north is
+exiled for not doing *all that Moses the servant of Yahweh commanded* (18:12). Jehoram's *didn't depart* (3:3) and
+Hezekiah's are the two ends of the north's last century in Kings: the first verdict of 2 Kings on a king of Israel, and
+the verdict beside which Israel's fall is told again. See [[Hezekiah King of Judah]]. Source: stored WEB 2 Kings 3:3;
+18:5–12.

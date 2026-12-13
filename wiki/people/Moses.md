@@ -1749,6 +1749,17 @@ words to Israel and to Joshua: *that you may prosper in all that you do* (Deuter
 [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]. Source: stored WEB Deuteronomy 29:9; 31:7, 14,
 23; Joshua 23:6; 1 Kings 2:1–3. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The bronze serpent that Moses had made* — 2 Kings 18:4, 6, 12
+
+Moses is named three times in Hezekiah's first twelve verses. *He also broke in pieces the bronze serpent that Moses had
+made, because in those days the children of Israel burned incense to it; and he called it Nehushtan* (18:4): the object
+of Numbers 21:9, made at Yahweh's command, broken because it is worshiped, with *kittaṯ*, the verb Moses used of the
+calf he crushed (Deuteronomy 9:21). Hezekiah *kept his commandments, which Yahweh commanded Moses* (18:6), and Israel
+was exiled because it would not do *all that Moses the servant of Yahweh commanded* (18:12). *Moses the servant of
+Yahweh* is in the WLC in seventeen verses, from his death (Deuteronomy 34:5) through Joshua; in Kings only here. See
+[[Hezekiah King of Judah]] and [[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]. Source: stored WEB
+Numbers 21:9; Deuteronomy 9:21; 34:5; 2 Kings 18:4–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - [[The Death of Moses]] — Deuteronomy 34:1–12; shown the land from Nebo, dies at 120 by Yahweh's word, buried in an unknown grave, mourned thirty days.
@@ -2454,6 +2465,7 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[Amaziah King of Judah]] — 2 Kings 14:6; not present; *written in the book of the law of Moses*, with Deuteronomy
   24:16 quoted.
 - [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]]
+- [[Hezekiah King of Judah]] — 2 Kings 18:4, 6, 12; *the bronze serpent that Moses had made*; *Moses the servant of Yahweh*
 
 ## Related people
 

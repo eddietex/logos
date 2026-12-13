@@ -1878,6 +1878,16 @@ as Yahweh. The kings of Israel appear in the charge only as makers of *statutes*
 but the tribe of Judah only* (17:18) repeats the words of the division (1 Kings 12:20). See [[Why Israel Was Exiled]].
 Source: stored WEB 1 Kings 12:20; 14:8; 2 Kings 17:8, 18, 21.
 
+### *According to all that David his father had done* — 2 Kings 18:1–8
+
+The last synchronism in Kings dates Hezekiah by Hoshea's third year (18:1); after Samaria, the kings of Judah are dated
+by their own reigns alone. The verdict is the fullest Kings gives: right *according to all that David his father had
+done* (18:3), and *after him was no one like him among all the kings of Judah, nor among them that were before him*
+(18:5). The king who trusts Yahweh refuses the empire: *He rebelled against the king of Assyria, and didn't serve him*
+(18:7), reversing his father's *I am your servant and your son* (16:7). The accession date and the *no one like him* of
+18:5 against 23:25 are flagged on [[Hezekiah King of Judah]]. See
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB 2 Kings 16:7; 18:1–8; 23:25.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2270,6 +2280,7 @@ Source: stored WEB 1 Kings 12:20; 14:8; 2 Kings 17:8, 18, 21.
 - [[Ahaz King of Judah]] — 2 Kings 16:1–20; not right like David; *I am your servant and your son*; *king Ahaz* commands the altar.
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; the last king of Israel, a vassal; *found conspiracy*; *bound him in prison*; the frame never closed.
 - [[Why Israel Was Exiled]] — 2 Kings 17:21; the kingdom torn from David's house, told as the cause of its end.
+- [[Hezekiah King of Judah]] — 2 Kings 18:1–8; the last synchronism; David's full measure; none like him; rebellion against Assyria.
 
 ## Related themes
 

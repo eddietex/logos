@@ -1211,6 +1211,13 @@ The covenant quoted says *nor sacrifice to them … and you shall sacrifice to h
 Source: stored WEB Deuteronomy 12:31; 2 Kings 17:17, 31–36. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *The children of Israel burned incense to it* — 2 Kings 18:4
+
+*Məqaṭṭərîm*, the participle Kings has used of incense at the high places since Solomon (1 Kings 3:3; 2 Kings 15:4, 35;
+16:4; 17:11), here has as its object the bronze serpent Moses made (18:4). The incense had gone on *until those days*.
+See [[Hezekiah King of Judah]]. Source: stored WEB 1 Kings 3:3; 2 Kings 15:4, 35; 16:4; 17:11; 18:4. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1524,6 +1531,7 @@ Source: stored WEB Deuteronomy 12:31; 2 Kings 17:17, 31–36. Hebrew WLC (OpenSc
 - [[Ahaz King of Judah]] — 2 Kings 16:3, 12–15; a son through the fire; the king's offerings; the daily service moved to *the great altar*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:11, 17; children through the fire; incense in the high places.
 - [[The Resettlement of Samaria]] — 2 Kings 17:31–36; children burned to the gods of Sepharvaim; *you shall sacrifice to him*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:4; incense burned to the bronze serpent.
 
 ## Related themes
 

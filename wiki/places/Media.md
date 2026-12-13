@@ -36,6 +36,7 @@ Source: stored WEB Genesis 10:2; 2 Kings 17:6; 18:11. WEB Daniel 8:20 checked at
 - [[The Fall of Samaria]] — 2 Kings 17:6; *in the cities of the Medes*.
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[The Table of Nations]] — Genesis 10:2; *Madai*, son of Japheth.
+- [[Hezekiah King of Judah]] — 2 Kings 18:11; the second telling
 
 ## Related places
 - [[Halah]], [[Habor]], and [[Gozan]] — named with it (17:6; 18:11)

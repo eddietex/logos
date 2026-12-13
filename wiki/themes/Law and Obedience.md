@@ -1843,6 +1843,14 @@ to do forever more* (17:34, 37) are set against both. The answer to the law is *
 verdict already given on Israel (17:14). See [[The Resettlement of Samaria]]. Source: stored WEB 2 Kings 17:24–41.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Kept his commandments* and *would not hear it or do it* — 2 Kings 18:6, 12
+
+The pericope sets two obediences to Moses side by side. Hezekiah *kept his commandments, which Yahweh commanded Moses*
+(18:6); Israel was exiled *because they didn't obey Yahweh their God's voice … even all that Moses the servant of Yahweh
+commanded, and would not hear it or do it* (18:12). *Wəlōʾ šāmʿû wəlōʾ ʿāśû* answers the people's promise at Horeb, *we
+will hear it, and do it* (Deuteronomy 5:27), with both verbs denied. See [[Hezekiah King of Judah]]. Source: stored WEB
+Deuteronomy 5:27; 2 Kings 18:6, 12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2247,6 +2255,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Amaziah King of Judah]] — 2 Kings 14:6; *written in the book of the law of Moses*; Deuteronomy 24:16 quoted.
 - [[Why Israel Was Exiled]] — 2 Kings 17:13–19; *according to all the law*; the statutes of the nations against Yahweh's.
 - [[The Resettlement of Samaria]] — 2 Kings 17:26–40; *the law of the god of the land*; *the statutes, or the ordinances, or the law, or the commandment*; *they did not listen*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:6, 12; *kept his commandments, which Yahweh commanded Moses*; *would not hear it or do it*.
 
 ## Related themes
 

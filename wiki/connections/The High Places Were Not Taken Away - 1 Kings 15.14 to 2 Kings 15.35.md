@@ -14,7 +14,7 @@ tags: [connection]
 - [[Joash Repairs the Temple]] — **2 Kings 12:3** — Joash; the sentence as below
 - [[Amaziah King of Judah]] — **2 Kings 14:4**; [[Azariah King of Judah]] — **15:4**; and [[Jotham King of Judah]] — **15:35** — Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
-- **2 Kings 18:4, 22** *(not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
+- [[Hezekiah King of Judah]] — **2 Kings 18:4, 22** *(18:22 not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
   Assyrian taunts him for it
 - **2 Chronicles 15:17; 20:33** *(not yet ingested; WEB checked for 15:17)* — the Chronicles parallels for Asa and
   Jehoshaphat
@@ -127,3 +127,12 @@ on the hills, and under every green tree* (16:4) — the people's two participle
 ûməqaṭṭərîm*, turned into the king's two finite verbs, *wayzabbēaḥ wayqaṭṭēr*. The exception becomes the charge.
 Hezekiah *removed the high places* (18:4). See [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 15:35; 16:4; 18:4.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 18:4 now ingested
+
+*Hûʾ hēsîr ʾeṯ-habbāmôṯ*: the verb of the refrain, *sûr*, now active and with the king as subject, and the pronoun *hûʾ*
+set first, *he it was who removed*. The verdict it ends is the fullest of the series, *according to all that David his
+father had done* (18:3), where every king of the refrain was right with a reservation. *Sûr* with *bāmôṯ* is in the WLC
+in sixteen verses; in Kings the causative, a king removing them, is only Hezekiah's (18:4, 22) and Josiah's (23:19). See
+[[Hezekiah King of Judah]]. Source: stored WEB 2 Kings 18:3–4, 22; 23:19. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.

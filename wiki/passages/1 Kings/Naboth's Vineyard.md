@@ -178,7 +178,7 @@ Israel to sin*. See [[Everyone Who Urinates on a Wall - David's Vow and the Judg
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]].
 
 **The narrator's verdict (21:25–26).** *Raq lōʾ-hāyâ ḵəʾaḥʾāḇ*, *Surely there was none like Ahab.* The formula of
-incomparability is given in Kings to Solomon's wisdom (3:12–13), to Hezekiah's trust (2 Kings 18:5), and to Josiah's
+incomparability is given in Kings to Solomon's wisdom (3:12–13), to Hezekiah's trust (2 Kings 18:5; [[Hezekiah King of Judah]]), and to Josiah's
 turning (2 Kings 23:25, WEB checked); here it is given to Ahab's evil. *Whom Jezebel his wife stirred up* — *hēsattâ*,
 hiphil of *sûṯ*, *incite*, *entice*. It is Deuteronomy's verb for the one who *entices you secretly, saying, "Let's go
 and serve other gods"* (Deuteronomy 13:6, WLC 13:7), and the law of that chapter commands that such a one be stoned

@@ -247,3 +247,11 @@ be with us, as he was with our fathers* (1 Kings 8:57, stored WEB; not yet inges
 was spoken by the heir who would not reign; Benaiah's by a soldier, in the old king's hearing, to the king who would. See
 [[Solomon Anointed at Gihon]]. Source: stored WEB Joshua 1:5, 17; 3:7; 1 Samuel 20:13; 1 Kings 1:37; 8:57. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
+
+### *Yahweh was with him* — 2 Kings 18:7
+
+The narrator's *Yahweh was with him* (*wəhāyâ YHWH ʿimmô*) is said in these words in Kings only of Hezekiah. It joins
+the words of 1 Samuel 18:12, 14 — *because Yahweh was with him* — and in the WLC only at 1 Samuel 18:14 and here is the
+presence joined to *hiśkîl*, *prospered*. The king measured by *all that David his father had done* (18:3) is given
+David's presence formula four verses later. See [[Hezekiah King of Judah]]. Source: stored WEB 1 Samuel 18:12–14; 2
+Kings 18:3, 7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

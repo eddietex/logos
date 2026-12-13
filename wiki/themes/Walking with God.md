@@ -389,6 +389,15 @@ didn't depart from following him* (18:6) — in the WLC the only two verses wher
 [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB Deuteronomy 13:4; Joshua 23:8; 2 Kings
 3:3; 18:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *He joined with Yahweh. He didn't depart from following him* — 2 Kings 18:6–7
+
+Hezekiah's verdict uses Deuteronomy's verb for the covenant bond, *dāḇaq*, *cling* (Deuteronomy 10:20; 11:22; 30:20):
+*he joined with Yahweh. He didn't depart from following him* (18:6). In one verse with *sûr* it is in the WLC only here
+and at 3:3, where Jehoram *held to the sins of Jeroboam … He didn't depart from them*. Then *Yahweh was with him.
+Wherever he went, he prospered* (18:7), the presence said of David at 1 Samuel 18:14. See [[Hezekiah King of Judah]] and
+[[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB Deuteronomy 10:20; 11:22; 30:20; 1 Samuel
+18:14; 2 Kings 3:3; 18:6–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -469,6 +478,7 @@ didn't depart from following him* (18:6) — in the WLC the only two verses wher
   way of Jeroboam*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:11; *as they continued on and talked*, and Elijah taken from the road.
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam*; *He didn't depart from them*.
+- [[Hezekiah King of Judah]] — 2 Kings 18:6–7; *he joined with Yahweh*; *Yahweh was with him*.
 
 ## Related themes
 

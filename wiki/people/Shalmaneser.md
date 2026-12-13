@@ -44,10 +44,19 @@ settlements in Samaria (recalled, not checked). Several deportations under sever
 [[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]]. Source: stored WEB 2 Kings 17:24–27. WEB Ezra 4:2, 10
 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Shalmaneser king of Assyria came up against Samaria* — 2 Kings 18:9–11
+
+In the second telling of Samaria's fall Kings names him as the besieger, *in the fourth year of king Hezekiah*, and then
+does not say that he took it: *At the end of three years they took it* (*wayyilkəḏūhā*, 18:10). *The king of Assyria*
+who carries Israel away (18:11), and the one against whom Hezekiah *rebelled* (18:7), are not named; both are filed here
+without identifying them. The next king of Assyria Kings names is Sennacherib, in Hezekiah's fourteenth year (18:13).
+See [[Hezekiah King of Judah]] and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings
+18:7–13.
+
 ## Timeline / key events
 - Comes up against Hoshea; receives his submission and tribute — 2 Kings 17:3
 - *(Unnamed, 17:4–6)* finds Hoshea's conspiracy; imprisons him; besieges Samaria three years and takes it; deports Israel
-- *(Not yet ingested)* Named as the besieger of Samaria in Hezekiah's fourth year — 18:9
+- Named as the besieger of Samaria in Hezekiah's fourth year — 18:9, [[Hezekiah King of Judah]]
 - *(Unnamed, 17:24–27)* settles men from five places in the cities of Samaria; sends back a priest to teach them
 
 ## Appears in
@@ -55,12 +64,14 @@ checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 26–27; *the king of Assyria*, unnamed
+- [[Hezekiah King of Judah]] — 2 Kings 18:9; besieges Samaria; *the king of Assyria* of 18:7, 11, unnamed
 
 ## Related people
 - [[Hoshea (son of Elah)]] — his servant, who conspired against him (17:3–4)
 - [[So (king of Egypt)]] — the king to whom Hoshea sent (17:4)
 - [[Tiglath Pileser]] and [[Pul (king of Assyria)]] — the kings of Assyria before him in Kings (15:19, 29)
 - [[Exiled Priest (at Bethel)]] — the priest *the king of Assyria* sends back (17:27–28)
+- [[Hezekiah]] — king of Judah when he besieged Samaria (18:9)
 
 ## Themes associated
 - [[Kingship and Empire]] — the overlord of Israel's last king (17:3)

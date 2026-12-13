@@ -73,7 +73,7 @@ Source: stored WEB 1 Kings 16:29–34. WEB 2 Kings 17:2 checked at bible-api.com
 
 [[Naboth's Vineyard]] gives Ahab a second verdict, this time from the narrator in the middle of the story: *Surely
 there was none like Ahab* (*raq lōʾ-hāyâ ḵəʾaḥʾāḇ*, 21:25). Kings uses the same kind of formula for Solomon's wisdom
-(3:12–13), Hezekiah's trust (2 Kings 18:5), and Josiah's turning (2 Kings 23:25); only here is it used of evil. The
+(3:12–13), Hezekiah's trust (2 Kings 18:5; [[Hezekiah King of Judah]]), and Josiah's turning (2 Kings 23:25); only here is it used of evil. The
 comparison with *the Amorites* (21:26) is the one later made of Manasseh, *above all that the Amorites did* (2 Kings
 21:11, WEB checked); in the WLC *the Amorites* with *ʿāśâ* and *kōl* share verses only at 1 Kings 21:26 and 2 Kings 21:11
 among the Kings texts. The verdict then names Jezebel as the one who *stirred him up* (*hēsattâ*). See

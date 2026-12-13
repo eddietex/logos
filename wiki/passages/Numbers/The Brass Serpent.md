@@ -92,7 +92,7 @@ Source: stored WEB, `raw/bible/Numbers.md`. The complete six-verse unit follows.
   to live (6–9). Mercy is a thematic description of this rescue; it does not cancel the deaths
   already narrated.
 - [[Idolatry]] — Numbers 21:8–9 commands making and looking at a serpent, without commanding worship
-  of it. In 2 Kings 18:4, incense offered to the same object leads to its destruction. The
+  of it. In 2 Kings 18:4 ([[Hezekiah King of Judah]]), incense offered to the same object leads to its destruction. The
   authorized sign and its later cultic use must be distinguished.
 
 ## Cross-references
