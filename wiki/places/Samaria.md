@@ -273,6 +273,17 @@ same four places, *because they didn't obey Yahweh their God's voice* (18:11–1
 (18:7) and Sennacherib's coming (18:13), Samaria stands as the precedent for Jerusalem; the reading is the wiki's. See
 [[Hezekiah King of Judah]] and [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB 2 Kings 18:7–13.
 
+### *Have they delivered Samaria out of my hand?* — 2 Kings 18:34
+
+Six verses after its fall is told the second time (18:9–12), Samaria is in the Rabshakeh's list: *Where are the gods of
+Hamath … Have they delivered Samaria out of my hand?* (18:34). The Assyrian counts Samaria's god among the gods that
+failed; Kings has given its own reason, *because they didn't obey Yahweh their God's voice* (18:12). Isaiah's Assyrian
+makes the same comparison, *shall I not, as I have done to Samaria and her idols, so do to Jerusalem and her idols?*
+(Isaiah 10:11). See [[Sennacherib Threatens Jerusalem]] and
+[[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]]. Source: stored WEB 2 Kings 18:13–37. WEB
+Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -316,6 +327,7 @@ same four places, *because they didn't obey Yahweh their God's voice* (18:11–1
 - [[The Plunder of Samaria - Isaiah 8.4, Hosea 10.5-7, Micah 1.6, and 2 Kings 17.6]]
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–41; *the cities of Samaria instead of the children of Israel*; *the Samaritans*
 - [[Hezekiah King of Judah]] — 2 Kings 18:9–12; the fall told a second time
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Have they delivered Samaria out of my hand?*
 
 ## Related places
 
@@ -375,3 +387,4 @@ same four places, *because they didn't obey Yahweh their God's voice* (18:11–1
 - Hoshea reigns nine years; Samaria besieged three years and taken by the king of Assyria; Israel carried away — 2 Kings 17:1–6, [[The Fall of Samaria]]
 - Resettled by the king of Assyria with men from five nations, who fear Yahweh and serve their own gods — 2 Kings 17:24–41, [[The Resettlement of Samaria]]
 - Besieged and taken, told again by Hezekiah's years — 2 Kings 18:9–10, [[Hezekiah King of Judah]]
+- Named in the Rabshakeh's list: *Have they delivered Samaria out of my hand?* — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]

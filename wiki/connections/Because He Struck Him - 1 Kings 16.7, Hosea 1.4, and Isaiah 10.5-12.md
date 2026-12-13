@@ -43,6 +43,12 @@ in his heart to destroy*; and when Yahweh *has performed his whole work on Mount
 willful proud heart of the king of Assyria* (Isaiah 10:5–7, 12). The instrument is judged by its own intent, not by the
 use Yahweh makes of it.
 
+**The rod's own claim (2 Kings 18:25).** In [[Sennacherib Threatens Jerusalem]] the Rabshakeh says what Isaiah 10 says,
+from the other side: *Have I now come up without Yahweh against this place to destroy it? Yahweh said to me, "Go up
+against this land, and destroy it."* Isaiah's Assyria is sent but *doesn't mean so* (Isaiah 10:7); Kings' Assyria claims
+the sending as a weapon of argument. *Mibbalʿăḏê YHWH*, *without Yahweh*, is otherwise in the WLC the confession *who is
+God, besides Yahweh?* (2 Samuel 22:32). The verdict on the rod's boast is not given in this pericope.
+
 ## Significance
 
 - The three texts keep two claims together: Yahweh's word governs the fall of a house, and the man who brings it down

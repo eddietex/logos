@@ -150,9 +150,9 @@ true"* — **and it is about Joseph, not about him.**
 ## On the naming of this page
 
 `AGENTS.md` qualifies a figure known only by a title with the patriarch or period he appears with —
-[[Pharaoh (of Abram's time)]], [[Abimelech (of Isaac's time)]] — **because Genesis narrates several
-holders of each of those offices and a bare filename would silently collide.** That does not apply here:
-**Scripture has exactly one anonymous chief cupbearer**, and the one other biblical officer holding the
-title, the Assyrian *rab šāqê* of 2 Kings 18:17, **reaches the English Bible as a proper name,
-Rabshakeh**. **If a collision ever arises, the rule applies and both pages take qualifiers in the pass
-that creates the second.**
+[[Pharaoh (of Abram's time)]], [[Abimelech (of Isaac's time)]] — **because Genesis narrates several holders of each of
+those offices and a bare filename would silently collide.** That does not apply here: **Scripture has exactly one
+anonymous chief cupbearer**, and the one other biblical officer holding the title, the Assyrian *rab šāqê* of 2 Kings
+18:17, **reaches the English Bible as a proper name, Rabshakeh** — now [[Rabshakeh]], created unqualified on this
+reasoning. **If a collision ever arises, the rule applies and both pages take qualifiers in the pass that creates the
+second.**

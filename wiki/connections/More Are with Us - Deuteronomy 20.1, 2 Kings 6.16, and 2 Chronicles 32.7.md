@@ -35,9 +35,9 @@ Dothan it is *horses and chariots of fire*, shown, and only after prayer. Hezeki
 says *a greater one*, *raḇ*, and goes on: *An arm of flesh is with him, but Yahweh our God is with us to help us
 and to fight our battles* (32:8, WEB checked).
 
-**Sennacherib.** The Rabshakeh comes to Jerusalem *with a great army*, *ḥêl kāḇēḏ* (2 Kings 18:17), the phrase of the
-Syrian army at Dothan (6:14); and Hezekiah will pray *Open your eyes, Yahweh, and see* (19:16). See
-[[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]].
+**Sennacherib.** The Rabshakeh comes to Jerusalem *with a great army*, *ḥêl kāḇēḏ* (2 Kings 18:17;
+[[Sennacherib Threatens Jerusalem]]), the phrase of the Syrian army at Dothan (6:14); and Hezekiah will pray *Open your
+eyes, Yahweh, and see* (19:16). See [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]].
 
 ## Significance
 

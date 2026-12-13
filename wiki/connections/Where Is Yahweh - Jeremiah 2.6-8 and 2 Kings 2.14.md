@@ -41,6 +41,7 @@ is still present now that his prophet is gone.
 - With [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]], one thread through 2 Kings 1–5:
   the king acts as if there were no God in Israel (1:3); the new prophet asks where he is and is answered (2:14); the
   Aramean general confesses *there is no God in all the earth, but in Israel* (5:15).
+- The question asked of the nations' gods: [[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]].
 
 Source: stored WEB Exodus 3:6; Judges 6:13; 2 Kings 1:3; 2:14; 5:15. WEB Jeremiah 2:6–8; Psalm 42:3; Joel 2:17; Micah
 7:10; Malachi 2:17 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all

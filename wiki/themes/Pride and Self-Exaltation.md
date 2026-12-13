@@ -412,6 +412,15 @@ warning comes from an enemy king and is true, and Amaziah *would not listen* (14
 Deuteronomy 17:20; 2 Kings 14:10–11. WEB 2 Chronicles 26:16 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Out of my hand* — 2 Kings 18:25, 33–35
+
+The Rabshakeh's speech ends on the king's hand: *Have they delivered Samaria out of my hand? … that Yahweh should
+deliver Jerusalem out of my hand?* (18:34–35), and it claims Yahweh's sending, *Have I now come up without Yahweh
+against this place to destroy it?* (18:25). Isaiah answers the boast elsewhere, *Should an ax brag against him who chops
+with it?* (Isaiah 10:15; not yet ingested); Kings gives its verdict in the next chapter (19:22–28). See
+[[Sennacherib Threatens Jerusalem]] and [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]]. Source:
+stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
@@ -521,6 +530,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5; *exalted himself, saying, "I will be king"* (*mitnaśśēʾ*).
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:10–11; *the dust of Samaria*; *Don't let him who puts on his armor brag*.
 - [[Amaziah King of Judah]] — 2 Kings 14:10; *your heart has lifted you up*; *why should you meddle to your harm?*
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:25, 33–35; *Have I now come up without Yahweh …?*; *out of my hand*.
 
 ## Related themes
 

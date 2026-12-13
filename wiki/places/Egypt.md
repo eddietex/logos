@@ -658,6 +658,17 @@ again, as the land Yahweh *brought them up out of* (17:7, [[Why Israel Was Exile
 [[The Fall of Samaria]], and [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]. Source: stored WEB 2 Kings
 17:4–7. WEB Hosea 7:11; 12:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *The staff of this bruised reed, even in Egypt* — 2 Kings 18:21, 24
+
+The Rabshakeh's first guess at what Hezekiah trusts: *you trust in the staff of this bruised reed, even in Egypt. If a
+man leans on it, it will go into his hand, and pierce it. So is Pharaoh king of Egypt to all who trust on him* (18:21);
+and again, *put your trust on Egypt for chariots and for horsemen* (18:24). Kings never says Hezekiah sent to Egypt.
+Ezekiel uses the same image of Egypt, *a staff of reed to the house of Israel* (Ezekiel 29:6). See
+[[Sennacherib Threatens Jerusalem]], [[Pharaoh (of Hezekiah's time)]], and
+[[The Staff of a Bruised Reed - 2 Kings 18.21, Ezekiel 29.6-7, and Isaiah 42.3]]. Source: stored WEB 2 Kings 18:13–37.
+WEB Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -1029,6 +1040,7 @@ again, as the land Yahweh *brought them up out of* (17:7, [[Why Israel Was Exile
 - [[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]]
 - [[Why Israel Was Exiled]] — 2 Kings 17:7; *who brought them up out of the land of Egypt from under the hand of Pharaoh king of Egypt*, the ground of the charge
 - [[The Resettlement of Samaria]] — 2 Kings 17:36; *who brought you up out of the land of Egypt with great power and with an outstretched arm*
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:21, 24; *the staff of this bruised reed*
 
 ## Related places
 

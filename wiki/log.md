@@ -40466,3 +40466,108 @@ Versification: WEB and WLC agree in 18:1–12. Lexical claims checked in the WLC
 of the OpenScriptures download), as listed above. WEB from the stored books; 2 Chronicles 26:5; 28:16–27; 29–31; 32:1;
 Isaiah 8:2; 36:4–7; Jeremiah 17:5–7; 46:25; Psalm 118:8–9; John 3:14–15 checked at bible-api.com; nothing fetched into
 `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 18.13-37 — Sennacherib Threatens Jerusalem
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 18:13–37.
+Created [[Sennacherib Threatens Jerusalem]]. WLC checks: lemma 5576 (*Sennacherib*) in thirteen verses (2 Kings 18:13;
+19:16, 20, 36; Isaiah 36:1; 37:17, 21, 37; 2 Chronicles 32:1, 2, 9, 10, 22); lemmas 1219, 5892, 3063, 8610 only 2 Kings
+18:13; Isaiah 36:1; *ḥṭʾty* in Exodus 9:27; 10:16; 1 Samuel 15:24; 2 Samuel 12:13 among others; lemma 547 (*ʾōmnôṯ*) only
+2 Kings 18:16; lemmas 7112 and 1817 only 2 Kings 18:16; 2 Chronicles 28:24; lemma 8661 only 2 Kings 18:17; Isaiah 20:1;
+lemma 7249 only 2 Kings 18:17; Jeremiah 39:3, 13; lemma 7262 in sixteen verses, all in 2 Kings 18–19 and Isaiah 36–37;
+lemmas 2426 and 3515 only 2 Kings 18:17; Isaiah 36:2; lemmas 3526 and 7704 (and 4546 and 3526) only 2 Kings 18:17;
+Isaiah 7:3; 36:2; lemmas 8585 and 1295 only 2 Kings 18:17; 20:20; Isaiah 7:3; 36:2; lemmas 471 and 2518 in six verses;
+lemma 7644 in nine; lemmas 3098 and 623 in four; *hmlk hgdwl* only 2 Kings 18:19, 28; Isaiah 36:4, 13; lemmas 6098 and
+1369 only 2 Kings 18:20; Isaiah 11:2; 36:5; Job 12:13; Proverbs 8:14; lemmas 8193 and 1697 in twelve verses; lemmas
+4938 and 7070 only 2 Kings 18:21; Isaiah 36:6; Ezekiel 29:6; lemmas 7070 and 7533 only 2 Kings 18:21; Isaiah 36:6; 42:3;
+lemma 6148 in twenty-three verses, among them Genesis 43:9; 44:32; lemmas 1107 and 3068 in nine verses; lemma 762 only 2
+Kings 18:26; Isaiah 36:11; Ezra 4:7; Daniel 2:4; lemma 3066 in six verses; lemma 2755 only 2 Kings 6:25; 18:27 (both
+read otherwise in the Qere); lemma 7890 only 2 Kings 18:27; Isaiah 36:12; lemma 5377 in fourteen verses, the first
+Genesis 3:13; lemma 5496 in eighteen; lemmas 6213, 1293, 854 only 2 Kings 18:31; Isaiah 36:16; *ʾrṣ zyt* only
+Deuteronomy 8:8; 2 Kings 18:32; *dgn wtyrwš* in five verses; *wḥyw wlʾ tmtw* only 2 Kings 18:32; lemma 5337 nine times
+in 18:29–35; *ʾyh ʾlhy-* in eight verses, *ʾy ʾlhymw* only Deuteronomy 32:37; lemma 774 in six verses; lemma 2012 only 2
+Kings 18:34; 19:13; Isaiah 37:13; lemma 5755 in four; lemmas 2790 and 6030 only 2 Kings 18:36; Isaiah 36:21; lemmas 7167
+and 899 in twenty-nine verses. Written/read variants: two, both at 18:27.
+
+New: passage [[Sennacherib Threatens Jerusalem]]; people [[Sennacherib]], [[Rabshakeh]],
+[[Tartan (of Hezekiah's time)]], [[Rabsaris (of Hezekiah's time)]], [[Eliakim (son of Hilkiah)]], [[Shebna]],
+[[Joah (son of Asaph)]], and [[Pharaoh (of Hezekiah's time)]]; places [[Arpad]], [[Hena]], and
+[[The Conduit of the Upper Pool]]; connections
+[[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]] (`parallel`),
+[[The Staff of a Bruised Reed - 2 Kings 18.21, Ezekiel 29.6-7, and Isaiah 42.3]] (`verbal-parallel`),
+[[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]] (`verbal-parallel`),
+[[A Land Like Your Own Land - Deuteronomy 8.7-9 and 2 Kings 18.31-32]] (`verbal-parallel`), and
+[[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]] (`typological`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Faith, Kingship and Empire, Wealth and
+Possessions, War, Idolatry, The Nations, Redemption, Deception, Land and Sojourning, Pride and Self-Exaltation, and
+Mourning and Lament extended, Language and Speech added; key people Hezekiah extended, eight added; key places Lachish,
+Jerusalem, Egypt, Hamath, Assyria, Samaria, and Cuthah/Avva/Sepharvaim extended, The Conduit of the Upper Pool and
+Arpad/Hena added); person [[Hezekiah]] (a section; the *not yet ingested* timeline line split and linked; appears-in,
+related people, themes); places [[Lachish]], [[Jerusalem]], [[Egypt]], [[Hamath]], [[Samaria]], and [[Assyria]] (a
+section and appears-in each; events for four), [[Sepharvaim]] and [[Avva]] (*not yet ingested* lines linked; related
+places; events), [[Hamath]]'s two *not yet ingested* notes linked; themes [[Faith]], [[Kingship and Empire]],
+[[Wealth and Possessions]], [[War]], [[Idolatry]], [[The Nations]], [[Redemption]], [[Deception]],
+[[Language and Speech]], [[Land and Sojourning]], [[Pride and Self-Exaltation]], and [[Mourning and Lament]] (a section
+and key passage each); connections
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (bullet split and linked; a Kings/Chronicles table for
+18:13–37 and 32:1–19),
+[[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]],
+[[They Call to Egypt - Hosea 7.11, 12.1, and 2 Kings 17.4]],
+[[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]], and
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]] (*not yet ingested* bullets linked; a section each),
+[[Do Not Turn Away My Face - 1 Kings 2.16-20, Psalm 132.10, and 2 Chronicles 6.42]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] (bullets linked),
+[[Jegar Sahadutha - The Only Aramaic in the Torah]],
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]], and
+[[I Will Be Surety for Him - Judah's Pledge and the Guarantor in Scripture]] (a section each),
+[[Where Is Yahweh - Jeremiah 2.6-8 and 2 Kings 2.14]] (a see-also); forward references to 2 Kings 18:13–37 linked in
+[[Hezekiah King of Judah]], [[The Resettlement of Samaria]], [[Amaziah King of Judah]], [[The Shunammite's Son]],
+[[Famine in Besieged Samaria]], [[Solomon's Officials and Provisions]], [[The Chief Cupbearer]],
+[[More Are with Us - Deuteronomy 20.1, 2 Kings 6.16, and 2 Chronicles 32.7]], and
+[[Fields and Vineyards - The Way of the King in 1 Samuel 8 and Saul at Gibeah]]. Indexes: [[books/index|Books]]
+(2 Kings 42 / 58); people (one new in A–E, one in F–M, six in N–Z; Hezekiah extended); places (three new; eight
+extended); themes (twelve extended); connections (one new each in A–C, D–H, I–N, O–S, and T–Z; twelve extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 668 passages, 660 people, 714 places, 88 themes, 1477
+connections).
+
+Judgment calls: boundary kept as planned, 18:13–37; the tribute (18:14–16) kept here, not with 18:1–12, because it is
+dated by 18:13; 19:1 opens on Hezekiah's response. Title kept from the plan; no collision. [[Rabshakeh]] unqualified,
+following the decision already recorded on [[The Chief Cupbearer]] and in the Genesis 40 ingest (no second holder in
+Scripture); [[Tartan (of Hezekiah's time)]] and [[Rabsaris (of Hezekiah's time)]] qualified under the title rule,
+because each title has a second holder (Isaiah 20:1; Jeremiah 39:3, 13) — so the three officers of one verse take
+different forms, deliberately. [[Pharaoh (of Hezekiah's time)]] under the title rule, though he is only named in a
+simile, on the model of [[So (king of Egypt)]]; not identified with Tirhakah (19:9). [[Eliakim (son of Hilkiah)]]
+qualified against Eliakim/Jehoiakim (23:34); [[Joah (son of Asaph)]] against the other Joahs; [[Shebna]] unqualified,
+taking the more frequent spelling, with *Shebnah* in `also_known_as`. No pages for the fathers Hilkiah and Asaph
+(named only as fathers; Hilkiah would also need a qualifier against the high priest). *Ivvah* filed with [[Avva]],
+as that page already read lemma 5755. Place page for the conduit, since it recurs at Isaiah 7:3 and (as a conduit and
+pool) at 20:20. Five connections created: the Kings/Isaiah parallel, named for the whole shared span (18:13–20:19 and
+Isaiah 36–39) so later Hezekiah ingests extend it, as the Chronicles parallel is extended rather than duplicated; and
+four word-level threads whose wording is rare in the WLC (*qāneh rāṣûṣ*, *ʾayyēh ʾĕlōhê*, *ʾereṣ zêṯ*, *śəḏēh
+ḵôḇēs*). Other echoes — the *ʿāraḇ* wager, *mibbalʿăḏê YHWH* and Isaiah 10, Aramaic, the vine and fig tree, the
+treasuries — added to existing pages rather than given new ones. The Isaiah 7 reading at the conduit, and the reading
+of 18:32 as a counterfeit of Deuteronomy 8, are marked on their pages as the wiki's. [[God]] not revised, following the
+practice of the 2 Kings ingests.
+
+Flagged, recorded, not resolved: *the fourteenth year of king Hezekiah* (18:13), consistent within Kings (18:2, 10;
+20:6) but about twenty years short of the interval in the Assyrian records between Samaria's fall and Sennacherib's
+campaign — recorded as a difficulty against external dates, which closes the item the previous entry left for this
+ingest. Recorded as differences, not contradictions: the rebellion (18:7) and the submission (18:14); *took them*
+(18:13) and Chronicles' *intended to win them* (2 Chronicles 32:1); Isaiah's copy without the submission and tribute,
+Tartan and Rabsaris, the olive and honey and *live, and not die*, and Hena and Ivvah; *in Jerusalem* (18:22) absent at
+Isaiah 36:7; three hundred talents of silver (18:14) against eight hundred in Sennacherib's annals. Ahead, not flagged
+here: Chronicles' *you remain under siege in Jerusalem* (2 Chronicles 32:10) against *nor cast up a mound against it*
+(19:32), for the ingest of Isaiah's answer.
+
+Reported, not adopted: Tartan, Rabsaris, and Rabshakeh as Akkadian *turtānu*, *rab ša rēši*, and *rab šāqê*; *the great
+king* as *šarru rabû*; *ʾōmnôṯ* as doorposts; 18:13 as the date of the illness, or a coregency reckoning; Isaiah 22:15–25
+as the occasion of Shebna's change of office; Sennacherib's annals, the date 701 BC, and the Lachish reliefs; Arpad at
+Tell Rifaat; the conduit's site.
+
+Versification: WEB and WLC agree in 18:13–37. Lexical claims checked in the WLC (all 39 morphhb files, from a cached
+copy of the OpenScriptures download), as listed above. WEB from the stored books; Isaiah 7:1–9; 10:5–11, 15; 11:2;
+20:1; 22:15–25; 30:1–3; 31:1–3; 36:1–22; 37:1–2; 42:3; Ezekiel 29:6–7; Jeremiah 2:28; 39:3, 13; 49:23; Psalm 79:10;
+Ezra 4:7; Daniel 2:4; Nehemiah 13:24; 2 Chronicles 28:24; 32:1–23, 30; 34:8; Matthew 12:20 checked at bible-api.com;
+nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

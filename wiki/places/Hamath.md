@@ -74,16 +74,26 @@ makes the entrance of Hamath the north end of an invader's reach (Amos 6:14). Se
 WEB 2 Samuel 8:9–10; 2 Kings 14:25, 28. WEB Amos 6:14 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
-Later texts (WEB and tags; *not yet ingested*): Assyrian conquest (2 Kings 18:34; Isaiah 10:9), and Ezekiel's northern
-border (Ezekiel 47:16–20).
+Later texts: Assyrian conquest (2 Kings 18:34, ingested in [[Sennacherib Threatens Jerusalem]]; Isaiah 10:9, *not yet
+ingested*), and Ezekiel's northern border (Ezekiel 47:16–20; *not yet ingested*).
 
 ### *The men of Hamath made Ashima* — 2 Kings 17:24, 30
 
 Hamath, whose *entrance* had marked Israel's northern border and which Jeroboam son of Joash recovered (14:25, 28), now
 sends settlers into Israel's land: *the king of Assyria brought men from … Hamath*, and *the men of Hamath made Ashima*
 (17:24, 30). In the Rabshakeh's taunt it heads the list of cities whose gods did not save them, *Where are the gods of
-Hamath?* (18:34; not yet ingested). See [[The Resettlement of Samaria]] and [[Ashima]]. Source: stored WEB 2 Kings
-14:25, 28; 17:24, 30; 18:34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+Hamath, and of Arpad?* (18:34; see [[Sennacherib Threatens Jerusalem]]). See [[The Resettlement of Samaria]] and
+[[Ashima]]. Source: stored WEB 2 Kings 14:25, 28; 17:24, 30; 18:34. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
+### *Where are the gods of Hamath?* — 2 Kings 18:34
+
+The Rabshakeh's question begins with Hamath: *Where are the gods of Hamath, and of Arpad?* (18:34). [[Arpad]] stands
+beside it in five of its six WLC verses, and Isaiah's Assyrian says *Isn't Hamath like Arpad?* (Isaiah 10:9). The city
+whose men *made Ashima* in Samaria (17:30) is cited as one whose gods did not deliver it. See
+[[Sennacherib Threatens Jerusalem]] and [[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]].
+Source: stored WEB 2 Kings 18:13–37. WEB Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Appears in
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
@@ -97,6 +107,7 @@ Hamath?* (18:34; not yet ingested). See [[The Resettlement of Samaria]] and [[As
 
 - [[The Twelve Spies]] — Numbers 13:21; *the entrance of Hamath*
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; settlers from Hamath; *the men of Hamath made Ashima*
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Where are the gods of Hamath, and of Arpad?*
 
 ## Related places
 
@@ -113,3 +124,4 @@ Hamath?* (18:34; not yet ingested). See [[The Resettlement of Samaria]] and [[As
 - Jeroboam son of Joash restores Israel's border from its entrance, and recovers the city — 2 Kings 14:25, 28,
   [[Jeroboam the Son of Joash]]
 - Its men are settled in the cities of Samaria, and make Ashima — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]
+- Its gods named first among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]

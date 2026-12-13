@@ -183,14 +183,15 @@ borrowing, 4:3); Gehazi noticed and the prophet promised. *Tašleh* is the hiphi
 recalls her *do not lie* (4:16) in a different verb. It is the speech of the woman of 1 Kings 17:18 — *You have come
 to me … to kill my son!* — without the accusation of sin.
 
-Elisha sends Gehazi: *Tuck your cloak into your belt, take my staff in your hand, and go your way* — *ḥăḡōr
-moṯneyḵā*, the girding of the Passover (Exodus 12:11) and of Elijah running before Ahab (1 Kings 18:46); see
+Elisha sends Gehazi: *Tuck your cloak into your belt, take my staff in your hand, and go your way* — *ḥăḡōr moṯneyḵā*,
+the girding of the Passover (Exodus 12:11) and of Elijah running before Ahab (1 Kings 18:46); see
 [[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]]. *If you meet any man, don't greet
-him; and if anyone greets you, don't answer him again* — *lōʾ təḇārăḵennû*, *don't bless him*: the ordinary greeting
-is a blessing, and the errand admits none. Jesus sends the seventy with *Greet no one on the way* (Luke 10:4, WEB
-checked). See [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]. *Then lay my staff on the child's face* —
-*mišʿanṯî*, *my staff*, the word of *your rod and your staff, they comfort me* (Psalm 23:4, WEB checked) and of Egypt,
-*the staff of this bruised reed* (2 Kings 18:21); it is in eleven WLC verses, and not the *maṭṭeh* of Moses and Aaron.
+him; and if anyone greets you, don't answer him again* — *lōʾ təḇārăḵennû*, *don't bless him*: the ordinary greeting is
+a blessing, and the errand admits none. Jesus sends the seventy with *Greet no one on the way* (Luke 10:4, WEB checked).
+See [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]. *Then lay my staff on the child's face* — *mišʿanṯî*, *my
+staff*, the word of *your rod and your staff, they comfort me* (Psalm 23:4, WEB checked) and of Egypt, *the staff of
+this bruised reed* (2 Kings 18:21; [[Sennacherib Threatens Jerusalem]]); it is in eleven WLC verses, and not the
+*maṭṭeh* of Moses and Aaron.
 
 The mother will not be sent off with the servant: *As Yahweh lives, and as your soul lives, I will not leave you* —
 Elisha's own oath to Elijah, three times, word for word (2:2, 4, 6). *So he arose, and followed her* — *wayyāqom wayyēleḵ

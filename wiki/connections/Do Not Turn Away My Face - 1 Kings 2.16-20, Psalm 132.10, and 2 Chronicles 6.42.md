@@ -10,7 +10,7 @@ tags: [connection]
 - [[The Death of Adonijah]] — **1 Kings 2:16–20** — Adonijah to Bathsheba: *Now I ask one petition of you. Don't deny me
   … Please speak to Solomon the king (for he will not tell you 'no')*; Bathsheba to Solomon: *I ask one small petition
   of you; don't deny me.* Solomon: *Ask on, my mother; for I will not deny you.* Stored WEB.
-- **2 Kings 18:24; Isaiah 36:9** *(not yet ingested; WEB checked)* — the Rabshakeh: *How then can you turn away the face
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:24**; Isaiah 36:9 *(not yet ingested; WEB checked)* — the Rabshakeh: *How then can you turn away the face
   of one captain of the least of my master's servants …?*
 - **Psalm 132:10** *(not yet ingested; WEB checked)* — *For your servant David's sake, don't turn away the face of your
   anointed one.*

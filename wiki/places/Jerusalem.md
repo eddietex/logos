@@ -451,6 +451,18 @@ Chronicles tells the temple cleansed and a Passover kept *at Jerusalem* by all I
 [[Hezekiah King of Judah]] and [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB 2 Kings
 18:2, 4, 22. WEB 2 Chronicles 29:3; 30:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *That Yahweh should deliver Jerusalem out of my hand?* — 2 Kings 18:17–37
+
+The army comes *with a great army to Jerusalem* and stands at [[The Conduit of the Upper Pool]], outside the wall
+(18:17). The Rabshakeh's speech names the city three times: Hezekiah *has said to Judah and to Jerusalem, "You shall
+worship before this altar in Jerusalem"* (18:22), the one altar his reform left; *this city shall not be given into the
+hand of the king of Assyria*, which he puts in Hezekiah's mouth (18:30); and *that Yahweh should deliver Jerusalem out
+of my hand?* (18:35). The people *on the wall* are the audience of the second speech, and they answer *not a word*
+(18:36). Kings does not tell a siege; Chronicles has *you remain under siege in Jerusalem* (2 Chronicles 32:10), and
+19:32 will say he will not *cast up a mound against it* (not yet ingested). See [[Sennacherib Threatens Jerusalem]].
+Source: stored WEB 2 Kings 18:13–37. WEB Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -543,6 +555,7 @@ Chronicles tells the temple cleansed and a Passover kept *at Jerusalem* by all I
 - [[Jotham King of Judah]] — 2 Kings 15:33, 35; *he reigned sixteen years in Jerusalem*; *the upper gate of Yahweh's house*.
 - [[Ahaz King of Judah]] — 2 Kings 16:2, 5; sixteen years; besieged and not overcome.
 - [[Hezekiah King of Judah]] — 2 Kings 18:2; Hezekiah reigns twenty-nine years
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17–37; the army at the conduit; *this altar in Jerusalem*; *that Yahweh should deliver Jerusalem*
 
 ## Related places
 
@@ -623,3 +636,4 @@ Chronicles tells the temple cleansed and a Passover kept *at Jerusalem* by all I
   2 Kings 15:1–7, [[Azariah King of Judah]]
 - Jotham reigns sixteen years and builds the upper gate of Yahweh's house — 2 Kings 15:32–38, [[Jotham King of Judah]]
 - Besieged by Rezin and Pekah, who *could not overcome* Ahaz — 2 Kings 16:5, [[Ahaz King of Judah]]
+- The Rabshakeh speaks to Hezekiah's officials and to the people on the wall, who answer not a word — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]

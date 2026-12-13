@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[Hezekiah King of Judah]] — **2 Kings 18:5** — the narrator: *He trusted in Yahweh, the God of Israel; so that after him was no one like him among all the kings of Judah, nor among them that were before him.*
-- **2 Kings 18:19–24** *(not yet ingested; stored WEB)* — the Rabshakeh: *What confidence is this in which you trust? … Now on whom do you trust, that you have rebelled against me? … you trust in the staff of this bruised reed, even in Egypt … But if you tell me, "We trust in Yahweh our God;" isn't that he whose high places and whose altars Hezekiah has taken away …?*
-- **2 Kings 18:30** *(not yet ingested; stored WEB)* — *Don't let Hezekiah make you trust in Yahweh, saying, "Yahweh will surely deliver us."*
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:19–24** — the Rabshakeh: *What confidence is this in which you trust? … Now on whom do you trust, that you have rebelled against me? … you trust in the staff of this bruised reed, even in Egypt … But if you tell me, "We trust in Yahweh our God;" isn't that he whose high places and whose altars Hezekiah has taken away …?*
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:30** — *Don't let Hezekiah make you trust in Yahweh, saying, "Yahweh will surely deliver us."*
 - **2 Kings 19:10** *(not yet ingested; stored WEB)* — Sennacherib's message: *Don't let your God in whom you trust deceive you.*
 - **Isaiah 36:4–7, 15; 37:10** *(not yet ingested; 36:4–7 WEB checked)* — the same speeches in Isaiah's copy
 - **Jeremiah 17:5–7** *(not yet ingested; WEB checked)* — *Cursed is the man who trusts in man … and whose heart departs from Yahweh … Blessed is the man who trusts in Yahweh.*
@@ -49,6 +49,12 @@ Proverbs, Isaiah, and Jeremiah. Jeremiah sets the two halves of 18:5–6 against
 trusts in man … and whose heart departs (sûr) from Yahweh … Blessed is the man who trusts in Yahweh* (Jeremiah 17:5, 7).
 Hezekiah *trusted in Yahweh* and *didn't depart from following him*. The psalm's *It is better to take refuge in Yahweh,
 than to put confidence in princes* (Psalm 118:9) is the Rabshakeh's argument reversed.
+
+**Ingested: the question put (18:19–30).** The six uses in the Rabshakeh's mouth now stand in
+[[Sennacherib Threatens Jerusalem]]. The order of his guesses is words, Egypt, Yahweh, horses: each time a ground of
+trust is named and taken away, and the last is the narrator's own answer, Yahweh, met with the reform (18:22) and the
+claim that Yahweh sent Assyria (18:25). The king answers none of them; his one word is *Don't answer him* (18:36). See
+[[The Staff of a Bruised Reed - 2 Kings 18.21, Ezekiel 29.6-7, and Isaiah 42.3]].
 
 ## Significance
 

@@ -1046,6 +1046,16 @@ reported, not adopted. See [[Hezekiah King of Judah]] and
 [[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]. Source: stored WEB Numbers 21:9; Deuteronomy 9:21; 1
 Kings 14:23; 2 Kings 18:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Where are the gods of Hamath, and of Arpad?* — 2 Kings 18:33–35
+
+The Rabshakeh reasons from the gods of the conquered cities to Yahweh: *Has any of the gods of the nations ever
+delivered his land …? Where are the gods of Hamath, and of Arpad? Where are the gods of Sepharvaim, of Hena, and Ivvah?
+Have they delivered Samaria out of my hand?* (18:33–34). Three of those cities are the places whose people brought their
+gods into Samaria (17:24, 30–31). Moses' song and Jeremiah ask *where are your gods* of the gods Israel chose; the
+Assyrian asks it to make Yahweh one of them. See [[Sennacherib Threatens Jerusalem]] and
+[[Where Are the Gods - Deuteronomy 32.37, 2 Kings 18.34, and Jeremiah 2.28]]. Source: stored WEB 2 Kings 18:13–37.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1247,6 +1257,7 @@ Kings 14:23; 2 Kings 18:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 20
 - [[Why Israel Was Exiled]] — 2 Kings 17:7–17; the catalogue of the reasons for the fall.
 - [[The Resettlement of Samaria]] — 2 Kings 17:29–41; every nation's gods in the houses of the high places; *served their engraved images*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; the high places removed; the bronze serpent broken; *Nehushtan*.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *Where are the gods of Hamath …?*; Yahweh counted among the gods of the lands.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

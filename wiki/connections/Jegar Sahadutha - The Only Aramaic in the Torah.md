@@ -51,6 +51,11 @@ standing readings (an authentic old tradition; a narrator supplying the language
 associates with Arameans; a gloss) **are all arguments from outside the verse.** The wiki records the
 question and takes no position.
 
+**Ingested: Aramaic at the wall (2 Kings 18:26).** In [[Sennacherib Threatens Jerusalem]], *ʾărāmîṯ*, lemma 762, is the
+language Hezekiah's officials ask for and the Rabshakeh refuses; the word is in the WLC only there, in Isaiah 36:11, at
+Ezra 4:7, and at Daniel 2:4. Its opposite, *Yəhûḏîṯ*, *the Jews' language*, is in six verses (2 Kings 18:26, 28; Isaiah
+36:11, 13; 2 Chronicles 32:18; Nehemiah 13:24).
+
 ## Significance
 
 **The Old Testament contains Aramaic in four places and three of them are exilic or post-exilic** —

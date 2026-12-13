@@ -266,7 +266,8 @@ the Samaritans of the writer's own day into the settlers. Both are reported, not
 - [[Elijah on Mount Carmel]] (1 Kings 18:21, 31) — *How long will you waver*; *Israel shall be your name*
 - [[Naaman Healed]] (5:17) — earth from the land of Israel, to worship its God elsewhere
 - [[The Widow's Oil]] (4:1) — *your servant feared Yahweh*
-- 2 Kings 18:34; 19:13, 37; 23:15–20 *(stored WEB; not yet ingested)*; Ezra 4:1–3, 9–10; Isaiah 36:19; 37:13; Jeremiah 7:31; 19:5; 27:5; 32:17; Zephaniah 1:5; 2:11; Amos 8:14; Ezekiel 47:16; John 4:9, 12, 20–22; Luke 10:33; 17:16–18 *(WEB checked)*
+- [[Sennacherib Threatens Jerusalem]] (18:34) — *Where are the gods of Hamath … of Sepharvaim, of Hena, and Ivvah?*
+- 2 Kings 19:13, 37; 23:15–20 *(stored WEB; not yet ingested)*; Ezra 4:1–3, 9–10; Isaiah 36:19; 37:13; Jeremiah 7:31; 19:5; 27:5; 32:17; Zephaniah 1:5; 2:11; Amos 8:14; Ezekiel 47:16; John 4:9, 12, 20–22; Luke 10:33; 17:16–18 *(WEB checked)*
 
 ## Notes
 

@@ -22,7 +22,7 @@ tags: [connection]
   vessels that were found in Yahweh's house and in the treasures of the king's house*.
 - [[Ahaz King of Judah]] — **2 Kings 16:8** — Ahaz sent *the silver and gold that was found in Yahweh's house,
   and in the treasures of the king's house* to the king of Assyria.
-- **2 Kings 18:15–16** *(not yet ingested; WEB checked)* — Hezekiah gave *all the silver that was found in Yahweh's
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:15–16** — Hezekiah gave *all the silver that was found in Yahweh's
   house, and in the treasures of the king's house*, and *cut off the gold from the doors of Yahweh's temple*.
 - **2 Kings 24:13** *(not yet ingested; WEB checked)* — Nebuchadnezzar *carried out from there all the treasures of
   Yahweh's house, and the treasures of the king's house, and cut in pieces all the vessels of gold, which Solomon king
@@ -50,6 +50,13 @@ shields with bronze (14:27); after Nebuchadnezzar nothing is replaced, and the b
 **As Yahweh had said.** Only the last removal is called a fulfilment, *as Yahweh had said* (24:13). Kings gives
 Shishak no cause at all; Chronicles gives one (2 Chronicles 12:2–8; see
 [[Rehoboam's Reign - 1 Kings 14.21-31 and 2 Chronicles 11.5-12.16]]).
+
+**Ingested: Hezekiah's payment (2 Kings 18:14–16).** In [[Sennacherib Threatens Jerusalem]] Hezekiah gives *all the
+silver that was found in Yahweh's house, and in the treasures of the king's house*, his father's words (16:8), toward
+three hundred talents of silver and thirty of gold, and cuts the gold from the doors and *ʾōmnôṯ*, a word only here,
+*which Hezekiah king of Judah had overlaid*. *Qiṣṣēṣ* with the doors shares a verse in the WLC only with Ahaz's cutting
+of the vessels and shutting of the doors (2 Chronicles 28:24). Isaiah's copy omits the payment. Recorded: the treasury
+emptied by the king whose verdict is the best in Kings.
 
 ## Significance
 

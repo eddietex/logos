@@ -83,12 +83,31 @@ the tithes; it has no Nehushtan. See [[Hezekiah King of Judah]],
 18:14; 2 Kings 16:2, 7; 17:1; 18:1–14; 23:25. WEB 2 Chronicles 29:1–3; 31:1 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I have offended you* — 2 Kings 18:13–37
+
+In his fourteenth year [[Sennacherib]] takes *all the fortified cities of Judah*, and the king who *rebelled against the
+king of Assyria* (18:7) sends to him at [[Lachish]]: *I have offended you. Return from me. That which you put on me, I
+will bear* (18:14). *Ḥāṭāʾṯî*, *I have sinned*, is the word of Pharaoh to Moses and David to Nathan (Exodus 9:27; 2
+Samuel 12:13). He pays three hundred talents of silver and thirty of gold, *all the silver that was found in Yahweh's
+house*, as his father had (16:8), and cuts off the gold from the doors and doorposts *which Hezekiah king of Judah had
+overlaid* (18:15–16). Isaiah's copy of the chapter has none of this (Isaiah 36:1–2). The army comes anyway, and the
+[[Rabshakeh]] puts the narrator's word for him, *trust*, to him as a question six times: *What confidence is this in
+which you trust? … on whom do you trust, that you have rebelled against me?* (18:19–20). The reform itself is turned
+against him: Yahweh is the god *whose high places and whose altars Hezekiah has taken away* (18:22). To the people on
+the wall his name is said four times without a title: *Don't let Hezekiah deceive you … Don't let Hezekiah make you
+trust in Yahweh … Don't listen to Hezekiah* (18:29–32). He does not speak in this pericope after 18:14. His one recorded
+word is a command, *Don't answer him*, and the people keep it (18:36). Flagged on the passage page: *the fourteenth
+year* against the Assyrian dating of the campaign. See [[Sennacherib Threatens Jerusalem]] and
+[[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]. Source: stored WEB 2 Kings 18:13–37. WEB Isaiah
+36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
 - Begins to reign in Hoshea's third year; right *according to all that David his father had done*; removes the high places; breaks Nehushtan; *He trusted in Yahweh*; rebels against Assyria; strikes the Philistines; Samaria falls in his sixth year — 2 Kings 18:1–12, [[Hezekiah King of Judah]]
-- 2 Kings 18:13–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, the Assyrian
-  siege of Jerusalem, his illness and recovery, the envoys from Babylon.
+- Submits to Sennacherib at Lachish and pays the tribute; strips the temple doors; the Rabshakeh's two speeches; *Don't answer him* — 2 Kings 18:13–37, [[Sennacherib Threatens Jerusalem]]
+- 2 Kings 19:1–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, Isaiah consulted, the prayer and the deliverance, his illness and recovery, the envoys from Babylon.
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -107,6 +126,9 @@ the tithes; it has no Nehushtan. See [[Hezekiah King of Judah]],
 - [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37; the submission and tribute; the trust the Rabshakeh questions; the command of silence.
+- [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]]
+- [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
@@ -116,6 +138,9 @@ the tithes; it has no Nehushtan. See [[Hezekiah King of Judah]],
 - [[Hoshea (son of Elah)]] — by whose third year his reign is dated (18:1, 9–10)
 - [[Moses]] — who made the bronze serpent he broke; whose commandments he kept (18:4, 6)
 - [[Shalmaneser]] — the king of Assyria who took Samaria in his sixth year (18:9)
+- [[Sennacherib]] — the king of Assyria he submits to and pays (18:13–16)
+- [[Rabshakeh]] — who questions his trust (18:19–35)
+- [[Eliakim (son of Hilkiah)]], [[Shebna]], and [[Joah (son of Asaph)]] — his officials (18:18, 37)
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah, named in a book that begins with kings (25:2–7)
@@ -123,3 +148,5 @@ the tithes; it has no Nehushtan. See [[Hezekiah King of Judah]],
 - [[Faith]] — *He trusted in Yahweh, the God of Israel* (18:5)
 - [[Idolatry]] — the high places removed; Nehushtan broken (18:4)
 - [[Walking with God]] — *he joined with Yahweh. He didn't depart*; *Yahweh was with him* (18:6–7)
+- [[Wealth and Possessions]] — the tribute; the gold of the doors (18:14–16)
+- [[Language and Speech]] — *Don't answer him* (18:36)

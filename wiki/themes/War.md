@@ -1614,6 +1614,15 @@ tower of the watchmen to the fortified city* (18:8), the merism of 17:9, in the 
 Kings tells again the three-year siege of Samaria and its taking (18:9–10). See [[Hezekiah King of Judah]]. Source:
 stored WEB 2 Kings 17:9; 18:8–10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Counsel and strength for war* — 2 Kings 18:13–24
+
+*All the fortified cities of Judah* taken (18:13); *a great army* at the conduit of the upper pool (18:17); and a war
+fought in words. The Rabshakeh dismisses *counsel and strength for war*, *ʿēṣâ ūḡəḇûrâ*, as *vain words* — the pair that
+Isaiah 11:2 gives the spirit on the shoot of Jesse (18:20) — and offers *two thousand horses, if you are able on your
+part to set riders on them* (18:23). The officials ask that the parley be held where the soldiers on the wall cannot
+understand it, and the Rabshakeh speaks to the soldiers instead (18:26–28). See [[Sennacherib Threatens Jerusalem]].
+Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1918,6 +1927,7 @@ stored WEB 2 Kings 17:9; 18:8–10. Hebrew WLC (OpenScriptures morphhb), all 39 
 - [[Ahaz King of Judah]] — 2 Kings 16:5–9; Jerusalem besieged and not taken; Elath lost; Damascus taken by Assyria.
 - [[The Fall of Samaria]] — 2 Kings 17:5–6; the land overrun; Samaria besieged three years and taken.
 - [[Hezekiah King of Judah]] — 2 Kings 18:8–10; the Philistines struck; Samaria besieged and taken.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–24; the fortified cities taken; *counsel and strength for war*; two thousand horses.
 
 ## Related themes
 

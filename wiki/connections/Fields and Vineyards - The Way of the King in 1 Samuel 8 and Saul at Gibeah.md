@@ -88,7 +88,7 @@ Samuel's list comes back in a prophet's mouth, against his servant. *Is it a tim
 garments, and olive groves and vineyards, and sheep and cattle, and male servants and female servants?* (2 Kings 5:26).
 *Olive groves and vineyards* with *lāqaḥ*, *take*, are in the WLC only in Samuel's warning (*He will take your fields,
 your vineyards, and your olive groves*, 1 Samuel 8:14), in Elisha's question, and in the Rabshakeh's promise to *take
-you away to … a land of bread and vineyards, a land of olive trees* (2 Kings 18:32); Samuel also names *your male
-servants, your female servants* (8:16). Gehazi took silver and clothing; Elisha names what they become. See
-[[Gehazi's Greed]] and [[Gehazi]]. Source: stored WEB 1 Samuel 8:14–16; 2 Kings 5:26; 18:32. Hebrew WLC (OpenScriptures
-morphhb), all 39 files, 2026-12-12.
+you away to … a land of bread and vineyards, a land of olive trees* (2 Kings 18:32;
+[[Sennacherib Threatens Jerusalem]]); Samuel also names *your male servants, your female servants* (8:16). Gehazi took
+silver and clothing; Elisha names what they become. See [[Gehazi's Greed]] and [[Gehazi]]. Source: stored WEB 1 Samuel
+8:14–16; 2 Kings 5:26; 18:32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

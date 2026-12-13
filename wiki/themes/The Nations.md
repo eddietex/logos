@@ -1074,6 +1074,14 @@ This is the first place the Old Testament names *the Samaritans* (17:29). See [[
 [[The Samaritans]], and [[The Samaritans - 2 Kings 17.29, Ezra 4.2, and John 4.22]]. Source: stored WEB 2 Kings 17:8,
 24–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The gods of the nations* — 2 Kings 18:33–35
+
+*Hahaṣṣēl hiṣṣîlû ʾĕlōhê haggôyim*, *Has any of the gods of the nations ever delivered his land?* (18:33). The empire
+makes the nations a single class, conquered cities with failed gods — Hamath, Arpad, Sepharvaim, Hena, Ivvah, Samaria —
+and offers Judah a place in it, deported to *a land like your own land* (18:32). Egypt is the nation that fails as an
+ally (18:21). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1474,6 +1482,7 @@ This is the first place the Old Testament names *the Samaritans* (17:29). See [[
 - [[The Fall of Samaria]] — 2 Kings 17:3–6; Assyria takes Samaria; Egypt courted; Israel settled among the Medes.
 - [[Why Israel Was Exiled]] — 2 Kings 17:8–15; the nations cast out, and Israel carried away as they were.
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–41; five nations settled in Samaria; *these nations feared Yahweh, and also served their engraved images*.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *the gods of the nations*; Judah offered a place among the conquered.
 
 ## Related themes
 

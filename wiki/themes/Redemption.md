@@ -558,6 +558,14 @@ will deliver you out of the hand of all your enemies* (17:39), words found elsew
 Deuteronomy 9:29; Judges 8:34; 2 Kings 17:36–39. WEB Jeremiah 27:5; 32:17 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Has any of the gods of the nations ever delivered his land?* — 2 Kings 18:29–35
+
+*Nāṣal*, *deliver*, is said nine times in seven verses of the Rabshakeh's second speech (18:29–35), and every time it is
+denied: Hezekiah *will not be able to deliver you*; no god delivered Hamath or Samaria; *that Yahweh should deliver
+Jerusalem out of my hand?* He quotes the people's hope to refute it, *Yahweh will surely deliver us*, *haṣṣēl yaṣṣîlēnû*
+(18:30). The pericope ends before the answer. See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings
+18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -652,6 +660,7 @@ Deuteronomy 9:29; Judges 8:34; 2 Kings 17:36–39. WEB Jeremiah 27:5; 32:17 chec
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *he saved them by the hand of Jeroboam the son of Joash*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7; the Exodus as the ground of the charge.
 - [[The Resettlement of Samaria]] — 2 Kings 17:36, 39; *with great power and with an outstretched arm*; *he will deliver you*.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:29–35; *deliver* nine times, and always denied.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

@@ -1304,6 +1304,15 @@ to Samaria (17:5). See [[The Fall of Samaria]]. Source: stored WEB 2 Samuel 8:2,
 16:8–9; 17:3–5. WEB Psalm 72:10 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *All the silver that was found in Yahweh's house* — 2 Kings 18:14–16
+
+Three hundred talents of silver and thirty of gold: Hezekiah pays *all the silver that was found in Yahweh's house, and
+in the treasures of the king's house*, his father's formula (16:8), and cuts off the gold *from the doors of Yahweh's
+temple, and from the pillars which Hezekiah king of Judah had overlaid* (18:14–16). The overlay was his own; the
+stripping is too. The wealth buys nothing: the army comes anyway (18:17). See [[Sennacherib Threatens Jerusalem]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1685,6 +1694,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20; a thousand talents to Pul; fifty shekels a man.
 - [[Ahaz King of Judah]] — 2 Kings 16:8; the treasuries sent *for a present*, *šōḥaḏ*.
 - [[The Fall of Samaria]] — 2 Kings 17:3–4; tribute *year by year*, and withheld.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:14–16; the tribute; the temple doors stripped of gold.
 
 ## Related themes
 

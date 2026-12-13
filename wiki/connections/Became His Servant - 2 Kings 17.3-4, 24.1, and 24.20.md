@@ -11,7 +11,7 @@ tags: [connection]
 - [[David's Victories and Officials]] — **2 Samuel 8:2, 6** — *The Moabites became servants to David, and brought tribute*; *the Syrians became servants to David, and brought tribute*
 - [[Ahaz King of Judah]] — **2 Kings 16:7** — *I am your servant and your son. Come up and save me*
 - [[The Fall of Samaria]] — **2 Kings 17:3–4** — *Hoshea became his servant, and brought him tribute. The king of Assyria found conspiracy in Hoshea; for he had sent messengers to So king of Egypt, and offered no tribute … Therefore the king of Assyria seized him, and bound him in prison.*
-- [[Hezekiah King of Judah]] — **2 Kings 18:7, 20** *(18:20 not yet ingested; stored WEB)* — Hezekiah: *He rebelled against the king of Assyria, and didn't serve him*; *on whom do you trust, that you have rebelled against me?*
+- [[Hezekiah King of Judah]] and [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:7, 14, 20** — Hezekiah: *He rebelled against the king of Assyria, and didn't serve him*; *on whom do you trust, that you have rebelled against me?*
 - **2 Kings 24:1** *(not yet ingested; stored WEB)* — *Jehoiakim became his servant three years. Then he turned and rebelled against him.*
 - **2 Kings 24:20; 25:7** *(not yet ingested; stored WEB)* — *Then Zedekiah rebelled against the king of Babylon*; *bound him in fetters, and carried him to Babylon*
 - **Ezekiel 17:15** *(not yet ingested; WEB checked)* — *But he rebelled against him in sending his ambassadors into Egypt, that they might give him horses and many people.*
@@ -51,6 +51,11 @@ in Chronicles for Manasseh and Jehoiakim (2 Chronicles 33:11; 36:6). Of the king
 **The exception.** Hezekiah breaks off service and is not taken. Kings gives his reign the reason before it narrates the
 rebellion: *Yahweh was with him. Wherever he went, he prospered* (18:7). The thread does not say the rebellions of
 Hoshea, Jehoiakim, and Zedekiah failed because they rebelled; Kings gives its reasons elsewhere (17:7–23; 24:3–4, 20).
+
+**Ingested: the rebel submits (2 Kings 18:14).** Seven verses after *He rebelled against the king of Assyria, and didn't
+serve him* (18:7), Hezekiah sends to Lachish, *I have offended you. Return from me. That which you put on me, I will
+bear* (18:14), and pays. The Rabshakeh still names the rebellion as the charge (18:20). Kings sets the two side by side
+without a verdict. See [[Sennacherib Threatens Jerusalem]].
 
 ## Significance
 

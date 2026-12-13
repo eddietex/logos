@@ -42,6 +42,16 @@ for the choice. It appears next as the camp from which Sennacherib sends to Heze
 2 Kings 14:19; 18:14, 17; 19:8. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: *Lāḵîš* in Kings at
 2 Kings 14:19; 18:14, 17; 19:8 only.
 
+### *To the king of Assyria to Lachish* — 2 Kings 18:14, 17
+
+Sennacherib is at Lachish when Hezekiah sends his submission, *I have offended you* (18:14), and the army and the three
+officers are sent *from Lachish* to Jerusalem (18:17). Kings does not tell its siege; the Rabshakeh will find the king
+gone from it to Libnah (19:8; not yet ingested), and Chronicles has him *before Lachish, and all his power with him* (2
+Chronicles 32:9). **Outside the text.** Reliefs of the siege and capture of Lachish decorated Sennacherib's palace at
+Nineveh; reported, not adopted. See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37. WEB Isaiah
+36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-13.
+
 ## Appears in
 
 - [[The Cities of Judah]] — Joshua 15:20–63.
@@ -52,6 +62,7 @@ for the choice. It appears next as the camp from which Sennacherib sends to Heze
 - [[The Sun Stands Still at Gibeon]] — Joshua 10:1–15.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Amaziah King of Judah]] — 2 Kings 14:19; Amaziah flees there and is killed.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:14, 17; Sennacherib's headquarters, where Hezekiah's submission is sent
 
 ## Related places
 
@@ -62,6 +73,7 @@ for the choice. It appears next as the camp from which Sennacherib sends to Heze
 ## Events here
 
 - Japhia’s royal city, whose army joins the attack on Gibeon (3–5). Its later siege is outside this
+- Sennacherib receives Hezekiah's submission, and sends the army to Jerusalem — 2 Kings 18:14–17, [[Sennacherib Threatens Jerusalem]]
 unit.
 - Its king counted (12:11).
 - Amaziah, fleeing a conspiracy, is killed there — 2 Kings 14:19, [[Amaziah King of Judah]]

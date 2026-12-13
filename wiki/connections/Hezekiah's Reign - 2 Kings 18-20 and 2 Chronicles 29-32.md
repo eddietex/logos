@@ -9,9 +9,10 @@ tags: [connection]
 
 - [[Ahaz King of Judah]] — **2 Kings 16:20** — *Hezekiah his son reigned in his place*; Chronicles' copy at 2 Chronicles 28:27
 - [[Hezekiah King of Judah]] — **2 Kings 18:1–12** — the frame, the verdict, the reform in one verse, *He trusted in Yahweh*, the rebellion, the Philistines, and Samaria's fall told again
-- **2 Kings 18:13–20:21** *(not yet ingested; stored WEB)* — Sennacherib, the Rabshakeh, Isaiah, the deliverance, the illness, the envoys from Babylon, the closing frame
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:13–37** — Sennacherib, the submission and tribute, the Rabshakeh's two speeches
+- **2 Kings 19:1–20:21** *(not yet ingested; stored WEB)* — Isaiah, the deliverance, the illness, the envoys from Babylon, the closing frame
 - **2 Chronicles 29:1–31:21** *(not yet ingested; WEB checked)* — the same frame and verdict; the temple opened and cleansed; a Passover for all Israel; the reform carried into Ephraim and Manasseh; the priests' portions and the tithes
-- **2 Chronicles 32:1–33** *(not yet ingested; 32:1 WEB checked)* — *After these things and this faithfulness, Sennacherib king of Assyria came*
+- **2 Chronicles 32:1–33** *(not yet ingested; 32:1–23, 30 WEB checked)* — *After these things and this faithfulness, Sennacherib king of Assyria came*
 
 ## Analysis
 
@@ -55,7 +56,27 @@ its own terms; recorded, not flagged here, until Josiah's is ingested.
 
 **The dates.** Kings dates Sennacherib's coming to Hezekiah's fourteenth year (18:13), eight years after Samaria's fall
 in his sixth (18:10); Chronicles dates it by deeds, *after these things and this faithfulness* (32:1). The difficulty of
-18:13 against the other dates belongs to the next ingest.
+18:13 against the Assyrian dating of the campaign is recorded on [[Sennacherib Threatens Jerusalem]].
+
+**Sennacherib's coming (2 Kings 18:13–37 and 2 Chronicles 32:1–19).**
+
+| | 2 Kings 18:13–37 | 2 Chronicles 32:1–19 |
+|---|---|---|
+| Date | *in the fourteenth year of king Hezekiah* (18:13) | *After these things and this faithfulness* (32:1) |
+| The cities | *came up against all the fortified cities of Judah, and took them* (18:13) | *encamped against the fortified cities, and intended to win them for himself* (32:1) |
+| Hezekiah's first act | submits at Lachish; pays three hundred talents of silver and thirty of gold; strips the doors (18:14–16) | stops the springs, builds the wall, makes weapons; *An arm of flesh is with him, but Yahweh our God is with us* (32:2–8) |
+| The envoys | Tartan, Rabsaris, Rabshakeh, at the conduit of the upper pool (18:17) | *his servants*, unnamed; Sennacherib *before Lachish* (32:9) |
+| The question | *What confidence is this in which you trust?* (18:19) | *In whom do you trust, that you remain under siege in Jerusalem?* (32:10) |
+| The reform | *whose high places and whose altars Hezekiah has taken away … before this altar* (18:22) | the same, *before one altar, and you shall burn incense on it* (32:12) |
+| *Deceive* | *Don't let Hezekiah deceive you* (18:29) | *don't let Hezekiah deceive you, nor persuade you* (32:15) |
+| The gods | Hamath, Arpad, Sepharvaim, Hena, Ivvah, Samaria (18:34) | *the gods of the nations of the lands* (32:13–14), no names; letters (32:17) |
+| The language | *in the Jews' language*, to the wall (18:28) | *in the Jews' language to the people of Jerusalem who were on the wall, to frighten them* (32:18) |
+| Summary | — | *They spoke of the God of Jerusalem as of the gods of the peoples of the earth* (32:19) |
+
+**Recorded as differences, not contradictions.** Chronicles has no submission and no tribute, and puts the defence works
+and Hezekiah's speech first; *intended to win them* (32:1) against *took them* (18:13). **Ahead:** Chronicles' *under
+siege* (32:10) against *nor cast up a mound against it* (2 Kings 19:32), for the ingest of Isaiah's answer. See
+[[Sennacherib Threatens Jerusalem]] and [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]].
 
 ## Significance
 

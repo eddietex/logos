@@ -480,6 +480,18 @@ Yahweh. He didn't depart from following him, but kept his commandments* (18:6). 
 [[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]. Source: stored WEB 2 Kings 18:1–12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *What confidence is this in which you trust?* — 2 Kings 18:19–30
+
+The narrator's one word for Hezekiah becomes the enemy's question. The Rabshakeh uses *bāṭaḥ* six times, with the noun
+*biṭṭāḥôn*, *confidence*, once (18:19–24, 30), and names each ground of trust in turn to deny it: *vain words*, *counsel
+and strength for war*; Egypt, *the staff of this bruised reed … it will go into his hand, and pierce it*; Yahweh, whose
+altars Hezekiah removed; horses Judah cannot ride. Then, to the people, *Don't let Hezekiah make you trust in Yahweh,
+saying, "Yahweh will surely deliver us"* (18:30). The pericope does not answer. Before the speech, the king of whom the
+narrator said *He trusted in Yahweh* paid Assyria from the temple treasury (18:14–16). See
+[[Sennacherib Threatens Jerusalem]], [[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]], and
+[[The Staff of a Bruised Reed - 2 Kings 18.21, Ezekiel 29.6-7, and Isaiah 42.3]]. Source: stored WEB 2 Kings 18:13–37.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -670,6 +682,7 @@ Yahweh. He didn't depart from following him, but kept his commandments* (18:6). 
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:12–20; the king's suspicion; the captain sees and does not eat.
 - [[Why Israel Was Exiled]] — 2 Kings 17:14; the fathers *who didn't believe*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:5; *He trusted in Yahweh, the God of Israel*; the only use of *bāṭaḥ* in Kings outside the Assyrian speeches.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:19–30; *What confidence is this in which you trust?*; the grounds of trust named and denied.
 
 ## Related themes
 

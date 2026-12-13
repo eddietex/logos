@@ -12,7 +12,7 @@ tags: [connection]
 - **Hosea 9:3** *(not yet ingested; WEB checked)* — *They won't dwell in Yahweh's land; but Ephraim will return to Egypt, and they will eat unclean food in Assyria.*
 - [[The Fall of Samaria]] — **2 Kings 17:3–4** — *Hoshea became his servant, and brought him tribute. The king of Assyria found conspiracy in Hoshea; for he had sent messengers to So king of Egypt*
 - [[Ahaz King of Judah]] — **2 Kings 16:7** — *Ahaz sent messengers to Tiglath Pileser king of Assyria*
-- **2 Kings 18:21** *(not yet ingested; stored WEB)* — *you trust in the staff of this bruised reed, even in Egypt*
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:21** — *you trust in the staff of this bruised reed, even in Egypt*
 
 ## Analysis
 
@@ -41,6 +41,11 @@ Zedekiah: *he rebelled against him in sending his ambassadors into Egypt* (Ezeki
 will eat unclean food in Assyria.* The next verse of Kings makes the same reversal from the other end: the people
 carried to Assyria are the people Yahweh *brought … up out of the land of Egypt* (17:7, stored WEB; not yet ingested).
 Whether Hosea's *return to Egypt* is literal flight or a figure for renewed bondage is not settled here; recorded.
+
+**Ingested: the reed (2 Kings 18:21).** In [[Sennacherib Threatens Jerusalem]] the Rabshakeh names Egypt as Hezekiah's
+trust and calls it *the staff of this bruised reed*, which pierces the hand that leans on it. Kings does not say
+Hezekiah sent to Egypt; Hoshea's appeal to So (17:4) is the one Kings narrates. See
+[[The Staff of a Bruised Reed - 2 Kings 18.21, Ezekiel 29.6-7, and Isaiah 42.3]].
 
 ## Significance
 

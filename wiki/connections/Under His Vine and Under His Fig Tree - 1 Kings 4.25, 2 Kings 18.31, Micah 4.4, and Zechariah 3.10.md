@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25 (WLC 5:5); *Judah and Israel lived safely, every man under his
   vine and under his fig tree, from Dan even to Beersheba, all the days of Solomon*.
-- **2 Kings 18:31** *(not yet ingested; WEB checked)* — the Rabshakeh at Jerusalem's wall: *Make your peace with me, and
+- [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:31** — the Rabshakeh at Jerusalem's wall: *Make your peace with me, and
   come out to me; and everyone of you eat from his own vine, and everyone from his own fig tree*.
 - **Micah 4:4** *(not yet ingested; WEB checked)* — *But they will sit every man under his vine and under his fig tree;
   and no one will make them afraid: For the mouth of Yahweh of Armies has spoken*.
@@ -40,6 +40,11 @@ In 1 Kings 4 it is history: Solomon's reign had it, *from Dan even to Beersheba*
 price — surrender, eat your own fruit, *until I come and take you away to a land like your own land* (18:32, WEB
 checked). Micah and Zechariah promise it again as Yahweh's gift. The image passes from report, to counterfeit, to
 promise.
+
+**Ingested: the price of surrender (2 Kings 18:31–32).** In [[Sennacherib Threatens Jerusalem]] the phrase is the
+Rabshakeh's, and its Hebrew is *make a blessing with me*, *ʿăśû-ʾittî ḇərāḵâ*, in the WLC only there and in Isaiah
+36:16. Solomon's peace is offered for a season, *until I come and take you away to a land like your own land*. See
+[[A Land Like Your Own Land - Deuteronomy 8.7-9 and 2 Kings 18.31-32]].
 
 ## Significance
 

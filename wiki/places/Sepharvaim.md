@@ -21,12 +21,15 @@ Source: stored WEB 2 Kings 17:24, 31; 18:34; 19:13. WEB Isaiah 36:19; 37:13; Eze
 
 ## Appears in
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 31
-- *(Not yet ingested)* 2 Kings 18:34; 19:13 — its gods and its king, in Assyria's taunt
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Where are the gods of Sepharvaim?*
+- *(Not yet ingested)* 2 Kings 19:13 — its king, in Assyria's message
 
 ## Related places
 - [[Babel]], [[Cuthah]], [[Avva]], and [[Hamath]] — the other places of 17:24
 - [[Samaria]] — whose cities its people settle
+- [[Hena]] and [[Arpad]] — named with it in the taunt (18:34)
 
 ## Events here
 - Men from Sepharvaim are settled in the cities of Samaria, and burn their children to Adrammelech and Anammelech —
   2 Kings 17:24, 31, [[The Resettlement of Samaria]]
+- Its gods named among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]

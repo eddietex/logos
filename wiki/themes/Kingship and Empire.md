@@ -1888,6 +1888,16 @@ done* (18:3), and *after him was no one like him among all the kings of Judah, n
 18:5 against 23:25 are flagged on [[Hezekiah King of Judah]]. See
 [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB 2 Kings 16:7; 18:1–8; 23:25.
 
+### *I have offended you … That which you put on me, I will bear* — 2 Kings 18:13–19
+
+A king of Judah speaks the vassal's words to an emperor: *ḥāṭāʾṯî*, *I have sinned*, the word of confession, *Return
+from me. That which you put on me, I will bear* (18:14). The tribute is set by the overlord and paid from both
+treasuries (18:14–16). The empire's herald speaks in the prophet's form, *Thus says the great king, the king of Assyria*
+— *the great king* is in the WLC only in this speech and Isaiah's copy (18:19, 28) — and claims a divine commission,
+*Yahweh said to me, "Go up against this land, and destroy it"* (18:25). Three court offices answer him: over the
+household, scribe, and recorder (18:18). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2281,6 +2291,7 @@ done* (18:3), and *after him was no one like him among all the kings of Judah, n
 - [[The Fall of Samaria]] — 2 Kings 17:1–6; the last king of Israel, a vassal; *found conspiracy*; *bound him in prison*; the frame never closed.
 - [[Why Israel Was Exiled]] — 2 Kings 17:21; the kingdom torn from David's house, told as the cause of its end.
 - [[Hezekiah King of Judah]] — 2 Kings 18:1–8; the last synchronism; David's full measure; none like him; rebellion against Assyria.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–19; *I have offended you*; the tribute; *the great king, the king of Assyria*.
 
 ## Related themes
 

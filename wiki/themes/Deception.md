@@ -783,6 +783,14 @@ not of the means (10:30). See [[Jehu Destroys the Worship of Baal]] and
 [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]]. Source: stored WEB Genesis 27:36; 2 Kings 10:18–30.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Don't let Hezekiah deceive you* — 2 Kings 18:29–32
+
+The empire charges the king with deception: *ʾal-yaššîʾ lāḵem Ḥizqiyyāhû* (18:29). *Hiššîʾ* is in fourteen WLC verses,
+the first *The serpent deceived me* (Genesis 3:13). *When he persuades you*, *yassîṯ* (18:32), is the verb of Jezebel
+inciting Ahab (1 Kings 21:25). The speaker who calls the king a deceiver offers vines, fig trees, and *a land like your
+own land*, *until I come and take you away* (18:31–32). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2
+Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:8–10; *Is it well with you, my brother?*; the kiss and the sword.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:26–27; *my servant deceived me*; *He has slandered your servant*.
@@ -1063,6 +1071,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Blinded Arameans]] — 2 Kings 6:19; *This is not the way, neither is this the city*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 14; *Go, tell him, "You will surely recover"*; *He told me that you would surely recover*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:19; *But Jehu did deceptively, intending to destroy the worshipers of Baal*.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:29–32; *Don't let Hezekiah deceive you*; *when he persuades you*.
 
 ## Related themes
 

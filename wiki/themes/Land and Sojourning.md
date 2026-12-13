@@ -1383,6 +1383,15 @@ gods!* (1 Samuel 26:19) and Naaman's two mules' burden of earth (5:17). Kings re
 See [[The Resettlement of Samaria]] and [[Go, Serve Other Gods - Driven Out of Yahweh's Inheritance]]. Source: stored
 WEB 1 Samuel 26:19; 2 Kings 5:17; 17:23–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *A land like your own land* — 2 Kings 18:31–32
+
+The Rabshakeh offers deportation in the words of the promise: *a land like your own land, a land of grain and new wine,
+a land of bread and vineyards, a land of olive trees and of honey, that you may live, and not die* (18:32). *ʾEreṣ zêṯ*,
+*a land of olive trees*, is in the WLC only here and in Deuteronomy 8:8, of the good land. Until then, each man under
+his own vine and fig tree, as in Solomon's days (18:31; 1 Kings 4:25). See [[Sennacherib Threatens Jerusalem]] and
+[[A Land Like Your Own Land - Deuteronomy 8.7-9 and 2 Kings 18.31-32]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1895,6 +1904,7 @@ WEB 1 Samuel 26:19; 2 Kings 5:17; 17:23–28. Hebrew WLC (OpenScriptures morphhb
 - [[The Fall of Samaria]] — 2 Kings 17:6; Israel carried to Assyria and settled in Halah, on the Habor, and in the cities of the Medes.
 - [[Why Israel Was Exiled]] — 2 Kings 17:23; *out of their own land … to this day*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–28; *they possessed Samaria*; *the law of the god of the land*.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:31–32; *a land like your own land*; Deuteronomy's good land offered as exile.
 
 ## Related themes
 

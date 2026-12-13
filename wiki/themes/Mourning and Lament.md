@@ -629,6 +629,13 @@ reconcile it with his tears. No other mourning for Elisha is told. See [[The Dea
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *With their clothes torn* — 2 Kings 18:37
+
+Eliakim, Shebna, and Joah answer the Rabshakeh nothing and come to Hezekiah *qərûʿê ḇəḡāḏîm*, *with their clothes torn*,
+*and told him Rabshakeh's words* (18:37). The tearing is the grief at blasphemy and at a threat with no answer; the
+king's own torn clothes and sackcloth follow (19:1). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings
+18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -773,6 +780,7 @@ files, 2026-12-13.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:30; *he tore his clothes*; *sackcloth underneath on his body*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:11–12; *the man of God wept*; *Why do you weep, my lord?*
 - [[The Death of Elisha]] — 2 Kings 13:14; *wept over him*; *My father, my father*.
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:37; the officials report *with their clothes torn*.
 
 ## Related themes
 

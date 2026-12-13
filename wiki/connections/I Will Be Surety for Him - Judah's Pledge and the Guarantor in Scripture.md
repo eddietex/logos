@@ -182,6 +182,11 @@ something to lose, not a judgment on Judah, who pledged himself.
 
 See [[Thirty Excellent Things]]. Source: stored WEB Proverbs 6:1; 22:26–27; Job 17:3.
 
+**A wager at the wall (2 Kings 18:23).** *ʿĀraḇ*, Judah's word, *I'll be collateral for him* (Genesis 43:9), is the
+Rabshakeh's in the reflexive, *hiṯʿāreḇ nāʾ ʾeṯ-ʾăḏōnî*, *please give pledges to my master* (WEB), *make a wager with my
+master*: two thousand horses, *if you are able on your part to set riders on them*. The pledge that Judah gave for his
+brother becomes a bet the king of Judah cannot cover. See [[Sennacherib Threatens Jerusalem]].
+
 ## Significance
 
 **Genesis 43:9 is the point at which [[Judah]] takes over the cycle from [[Reuben]]**, and the book

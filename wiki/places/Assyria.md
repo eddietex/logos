@@ -99,6 +99,16 @@ serve him* (18:7), in the verse that says *Yahweh was with him*. Four verses lat
 shows what Assyria did to the last king who withheld its tribute (17:4; 18:9–11). See [[Hezekiah King of Judah]] and
 [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB 2 Kings 16:7; 17:4; 18:7–11.
 
+### *The great king, the king of Assyria* — 2 Kings 18:13–37
+
+[[Sennacherib]] takes *all the fortified cities of Judah* and receives Hezekiah's tribute (18:13–16), and his
+[[Rabshakeh]] speaks in the name of *the great king, the king of Assyria*, a title in the WLC only in this speech and
+Isaiah's copy (18:19, 28). *Deliver*, *out of the hand of the king of Assyria*, is the burden of the second speech: no
+god of Hamath, Arpad, Sepharvaim, Hena, Ivvah, or Samaria has done it (18:33–35). The claim *Yahweh said to me, "Go up
+against this land, and destroy it"* (18:25) is the empire's version of Isaiah's *Alas Assyrian, the rod of my anger*
+(Isaiah 10:5). See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings 18:13–37. WEB Isaiah 36:1–22 checked
+at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -116,6 +126,7 @@ shows what Assyria did to the last king who withheld its tribute (17:4; 18:9–1
 - [[Why Israel Was Exiled]] — 2 Kings 17:23; *carried away out of their own land to Assyria to this day*
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–27; its king resettles Samaria and sends back a priest
 - [[Hezekiah King of Judah]] — 2 Kings 18:7, 9–11; the rebellion; Samaria taken and Israel carried away
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37; Sennacherib's campaign; *the great king, the king of Assyria*
 
 ## Related places
 

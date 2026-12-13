@@ -14,7 +14,7 @@ tags: [connection]
 - [[Joash Repairs the Temple]] — **2 Kings 12:3** — Joash; the sentence as below
 - [[Amaziah King of Judah]] — **2 Kings 14:4**; [[Azariah King of Judah]] — **15:4**; and [[Jotham King of Judah]] — **15:35** — Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
-- [[Hezekiah King of Judah]] — **2 Kings 18:4, 22** *(18:22 not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
+- [[Hezekiah King of Judah]] and [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:4, 22** — Hezekiah *removed the high places*, and the
   Assyrian taunts him for it
 - **2 Chronicles 15:17; 20:33** *(not yet ingested; WEB checked for 15:17)* — the Chronicles parallels for Asa and
   Jehoshaphat

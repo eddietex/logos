@@ -809,6 +809,17 @@ is a curse whose words the text does not record (2:24). See [[Elisha Mocked at B
 1:8; 2:23–24. WEB Habakkuk 1:10 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-12.
 
+### *Don't speak with us in the Jews' language* — 2 Kings 18:26–36
+
+Two languages at one wall. The officials ask for *ʾărāmîṯ*, Aramaic, the language of diplomacy, *for we understand it*,
+and not *Yəhûḏîṯ*, *the Jews' language*, *in the hearing of the people who are on the wall* (18:26). The Rabshakeh
+refuses because the people are his audience, and *cried with a loud voice in the Jews' language* (18:28). *ʾĂrāmîṯ* is
+in the WLC only here, Isaiah 36:11, Ezra 4:7, and Daniel 2:4; *Yəhûḏîṯ* in six verses, the last Nehemiah 13:24. The
+answer to the speech is silence, by command: *the people stayed quiet, and answered him not a word; for the king's
+commandment was, "Don't answer him."* (18:36). See [[Sennacherib Threatens Jerusalem]] and
+[[Jegar Sahadutha - The Only Aramaic in the Torah]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–3; *His word was on my tongue*; four verbs of speech in two verses.
@@ -1162,6 +1173,7 @@ files, 2026-12-12.
 - [[Elijah at Horeb]] — 1 Kings 19:9–14; *a still small voice*; the same question and the same answer, twice.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:13–16, 22; *with one mouth*; *nothing but the truth in Yahweh's name*.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:23; *mocked*, *qālas*; *Go up, you baldy!*
+- [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:26–36; Aramaic refused, *the Jews' language* used; the commanded silence.
 
 ## Related themes
 

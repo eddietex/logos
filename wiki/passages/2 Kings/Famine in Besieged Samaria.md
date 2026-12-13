@@ -56,18 +56,19 @@ up and besieged Samaria*. *Qāḇaṣ*, *ʿālâ*, and *ṣûr* together are in 
 6:24, 25; and Shalmaneser's siege that ends the kingdom (17:5; 18:9). *Maḥănēhû*, *his camp*, from the root of the
 Syrian king's *taḥănōṯî*, *my camp* (6:8).
 
-**A donkey's head and dove's dung (6:25).** *Wayhî rāʿāḇ gāḏôl bəšōmərôn* — the second famine in Samaria in Kings;
-the first was Elijah's drought, *The famine was severe in Samaria* (1 Kings 18:2). *Wəhinnēh ṣārîm ʿālêhā*, *and
-behold, they were besieging it*. *ʿAḏ hĕyôṯ rōʾš-ḥămôr bišmōnîm kesep̄* — the donkey does not chew the cud or part the
-hoof (Leviticus 11:3; Deuteronomy 14:6), and its head is the least of it. *Wərōḇaʿ haqqaḇ*, *the fourth part of a kab*:
-*qaḇ* is in the WLC only here, a small dry measure (reported as about a litre and a quarter by the usual reckonings,
-not adopted). What is sold is written in the Ketiv *ḥărê-yônîm*, *dung of doves*, and read in the Qere *diḇyônîm*, a
-word found only here and taken for a euphemism (reported). The Ketiv's *ḥărê* is in the WLC only here and at the next
-siege of a capital, where the Rabshakeh says the men on Jerusalem's wall will *eat their own dung* (18:27), again
-written in the Ketiv and replaced in the Qere. Whether *dove's dung* is the thing itself, used for fuel or for food, or
-the name of a plant or a cheap pulse, is long disputed (reported, none adopted); the WEB prints it as it stands.
-*Baḥămiššâ-ḵāsep̄*, *for five of silver*. The famine is what Leviticus and Deuteronomy put at the end of a siege; see
-[[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]] and [[Curses for Disobedience]].
+**A donkey's head and dove's dung (6:25).** *Wayhî rāʿāḇ gāḏôl bəšōmərôn* — the second famine in Samaria in Kings; the
+first was Elijah's drought, *The famine was severe in Samaria* (1 Kings 18:2). *Wəhinnēh ṣārîm ʿālêhā*, *and behold,
+they were besieging it*. *ʿAḏ hĕyôṯ rōʾš-ḥămôr bišmōnîm kesep̄* — the donkey does not chew the cud or part the hoof
+(Leviticus 11:3; Deuteronomy 14:6), and its head is the least of it. *Wərōḇaʿ haqqaḇ*, *the fourth part of a kab*: *qaḇ*
+is in the WLC only here, a small dry measure (reported as about a litre and a quarter by the usual reckonings, not
+adopted). What is sold is written in the Ketiv *ḥărê-yônîm*, *dung of doves*, and read in the Qere *diḇyônîm*, a word
+found only here and taken for a euphemism (reported). The Ketiv's *ḥărê* is in the WLC only here and at the next siege
+of a capital, where the Rabshakeh says the men on Jerusalem's wall will *eat their own dung* (18:27;
+[[Sennacherib Threatens Jerusalem]]), again written in the Ketiv and replaced in the Qere. Whether *dove's dung* is the
+thing itself, used for fuel or for food, or the name of a plant or a cheap pulse, is long disputed (reported, none
+adopted); the WEB prints it as it stands. *Baḥămiššâ-ḵāsep̄*, *for five of silver*. The famine is what Leviticus and
+Deuteronomy put at the end of a siege; see [[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]]
+and [[Curses for Disobedience]].
 
 **Help, my lord, O king! (6:26).** *Ûmeleḵ yiśrāʾēl ʿōḇēr ʿal-haḥōmâ*, *passing by on the wall*, said twice (6:26,
 30), so that the people below can see him. *Wəʾiššâ ṣāʿăqâ ʾēlāyw lēʾmōr hôšîʿâ ʾăḏōnî hammeleḵ* — *hôšîʿâ*,
