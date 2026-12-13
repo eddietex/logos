@@ -392,6 +392,16 @@ a chest *beside the altar, on the right side as one comes into Yahweh's house*, 
 cutters, *timber and cut stone to repair the damage to Yahweh's house* (12:4–12). The house is filed under
 [[The Dwelling of God]]. See [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings 12:1–16.
 
+### *He went away from Jerusalem* — 2 Kings 12:17–21
+
+*Hazael set his face to go up to Jerusalem* (12:17) — *śîm pānîm* with the city's name, otherwise only Ezekiel's
+commission against it (Ezekiel 21:2). The city is not besieged: its king sends the dedicated things and *all the gold
+that was found in the treasures of Yahweh's house, and of the king's house*, *and he went away from Jerusalem*
+(12:18). Inside the city, at *the house of Millo, on the way that goes down to Silla*, the king is killed by his
+servants and buried *in David's city* (12:20–21). See [[The End of Joash's Reign]] and
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. Source: stored WEB 2 Kings
+12:17–21. WEB Ezekiel 21:2 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -476,6 +486,7 @@ cutters, *timber and cut stone to repair the damage to Yahweh's house* (12:4–1
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–20; *the city was quiet*.
 - [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]]
 - [[Joash Repairs the Temple]] — 2 Kings 12:1–16; *he reigned forty years in Jerusalem*; the temple repaired.
+- [[The End of Joash's Reign]] — 2 Kings 12:17–21; *set his face to go up to Jerusalem*; *he went away from Jerusalem*.
 
 ## Related places
 
@@ -546,3 +557,5 @@ cutters, *timber and cut stone to repair the damage to Yahweh's house* (12:4–1
 - Ahaziah of Judah reigns one year — 2 Kings 8:26, [[Ahaziah King of Judah]]
 - Ahaziah of Judah brought home dead in a chariot from Megiddo — 2 Kings 9:28, [[Jehu Kills Joram and Ahaziah]]
 - Jehoash reigns forty years; the temple repaired — 2 Kings 12:1–16, [[Joash Repairs the Temple]]
+- Hazael turned from the city with the temple and palace treasures; Jehoash killed at the house of Millo — 2 Kings
+  12:17–21, [[The End of Joash's Reign]]

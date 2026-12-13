@@ -489,6 +489,18 @@ to say it. *Dōmen*, *dung*, is in the WLC only of the unburied dead (2 Kings 9:
 WEB 2 Kings 9:10, 34–37. WEB Psalm 83:10; Jeremiah 8:2; 9:22; 16:4; 25:33 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *They buried him with his fathers in David's city* — 2 Kings 12:21
+
+Joash, killed by his servants, is *buried with his fathers in David's city* (12:21), but Kings does not say he *slept
+with his fathers*: the formula is left out for him, and for Amaziah after him, also killed by a conspiracy (14:20).
+Chronicles: *They buried him in David's city, but they didn't bury him in the tombs of the kings* (2 Chronicles 24:25)
+— the same exclusion it gives Jehoram (21:20), and the opposite of what it gives the priest, buried *in David's city
+among the kings* (24:16). Flagged on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not resolved.
+See [[The End of Joash's Reign]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 12:21; 14:20.
+WEB 2 Chronicles 21:20; 24:16, 25 checked at bible-api.com (`translation=web`), 2026-12-12 and 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -646,6 +658,8 @@ WEB 2 Kings 9:10, 34–37. WEB Psalm 83:10; Jeremiah 8:2; 9:22; 16:4; 25:33 chec
 - [[Jehoram King of Judah]] — 2 Kings 8:24; *buried with his fathers in David's city*; *not in the tombs of the kings* (2 Chronicles 21:20).
 - [[The Death of Jezebel]] — 2 Kings 9:34–37; *bury her; for she is a king's daughter*; nothing left to bury; *so that
   they won't say, "This is Jezebel"*.
+- [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*, not said to sleep with
+  them; *not in the tombs of the kings* (2 Chronicles 24:25).
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

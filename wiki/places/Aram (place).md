@@ -167,6 +167,12 @@ Judah at Ramoth Gilead; *the Syrians wounded Joram* (8:28), *the wounds which th
 The outcome of the battle is not given; Kings says only that the king of Israel was wounded. See [[Ahaziah King of Judah]]. Source:
 stored WEB 2 Kings 8:28–29.
 
+### *Hazael king of Syria went up* — 2 Kings 12:17–18
+
+Syria's king takes Gath in Philistia and turns toward Jerusalem, and is sent home with the treasures of Yahweh's house
+and of the king's house (12:17–18) — the second time a king of Judah has sent those treasures to a king of Syria (1
+Kings 15:18). See [[The End of Joash's Reign]]. Source: stored WEB 1 Kings 15:18; 2 Kings 12:17–18.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -191,6 +197,7 @@ stored WEB 2 Kings 8:28–29.
   plundered.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15; *Benhadad the king of Syria*; *you will be king over Syria*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *Hazael king of Syria*; *the Syrians wounded Joram*.
+- [[The End of Joash's Reign]] — 2 Kings 12:17–18; *Hazael king of Syria*.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
@@ -224,3 +231,4 @@ stored WEB 2 Kings 8:28–29.
   2 Kings 8:7–15, [[Hazael Kills Ben Hadad]]
 - Its king Hazael at war with Joram and Ahaziah at Ramoth Gilead; Joram wounded — 2 Kings 8:28–29,
   [[Ahaziah King of Judah]]
+- Its king Hazael takes Gath and is paid to turn from Jerusalem — 2 Kings 12:17–18, [[The End of Joash's Reign]]

@@ -94,6 +94,15 @@ them. One son is saved, *Joash the son of Ahaziah*, stolen away by Ahaziah's sis
 in the seventh year (11:12). Ahaziah is named only as the relation of others: *the mother of Ahaziah*, *sister of
 Ahaziah*, *the son of Ahaziah*. See [[Athaliah Overthrown and Joash Crowned]] and [[Joash (son of Ahaziah)]]. Source: stored WEB 2 Kings 11:1–2, 12.
 
+### *The holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers … had dedicated* — 2 Kings 12:18
+
+Named as one of three kings whose dedicated things Jehoash of Judah sends to Hazael to turn him from Jerusalem: *all
+the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers, kings of Judah, had dedicated, and his own holy
+things* (12:18). The three are named together in the WLC only here. Kings judged him as walking *in the way of Ahab's house* (8:27); this verse is the only notice that he dedicated anything
+to Yahweh's house, in a reign of one year. See [[The End of Joash's Reign]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15; 2 Kings 8:18,
+27; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoram — 2 Kings 8:24, [[Jehoram King of Judah]]
@@ -106,6 +115,7 @@ Ahaziah*, *the son of Ahaziah*. See [[Athaliah Overthrown and Joash Crowned]] an
   royal house — 2 Kings 10:4, 13–14, [[The Slaughter of Ahab's House]]
 - His death the occasion of his mother's massacre; his son Joash saved by his sister — 2 Kings 11:1–2,
   [[Athaliah Overthrown and Joash Crowned]]
+- Named among the kings whose dedicated things Jehoash sends to Hazael — 2 Kings 12:18, [[The End of Joash's Reign]]
 
 ## Appears in
 
@@ -122,6 +132,8 @@ Ahaziah*, *the son of Ahaziah*. See [[Athaliah Overthrown and Joash Crowned]] an
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:4, 13–14; *the two kings*; *the brothers of Ahaziah*.
 - [[Slaughtered at the Pit - 2 Kings 10.14 and Jeremiah 41.7]]
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–2; *her son was dead*; *Joash the son of Ahaziah*.
+- [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
+  had dedicated*.
 
 ## Related people
 

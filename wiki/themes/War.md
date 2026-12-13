@@ -1514,6 +1514,17 @@ told; *the Syrians wounded Joram*, as the father was struck at the same city (1 
 [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 19:17; 22:29, 34; 2 Kings
 3:7; 8:28.
 
+### *Hazael set his face to go up to Jerusalem* — 2 Kings 12:17–18
+
+Hazael *fought against Gath, and took it* — Gath's last appearance in Kings — and then *set his face to go up to
+Jerusalem* (12:17). No battle follows. The king of Judah sends the holy things and the gold, *and he went away from
+Jerusalem* (12:18), the verb of the advance (*ʿālâ*, *go up*) reversed by a preposition. A war averted by payment, as
+Asa's war was bought from Ben Hadad with the same treasures (1 Kings 15:18–19). Chronicles tells it as a battle lost
+(2 Chronicles 24:23–24), flagged on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]. See
+[[The End of Joash's Reign]] and
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. Source: stored WEB 1 Kings 15:18–19;
+2 Kings 12:17–18. WEB 2 Chronicles 24:23–24 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1806,6 +1817,7 @@ told; *the Syrians wounded Joram*, as the father was struck at the same city (1 
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:12; strongholds, young men, little ones, pregnant women; *the evil that you will do*.
 - [[Jehoram King of Judah]] — 2 Kings 8:21; surrounded at Zair; a night breakout; *the people fled to their tents*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:28; Ramoth Gilead against Hazael; *the Syrians wounded Joram*.
+- [[The End of Joash's Reign]] — 2 Kings 12:17–18; Gath taken; *set his face to go up to Jerusalem*; bought off.
 
 ## Related themes
 

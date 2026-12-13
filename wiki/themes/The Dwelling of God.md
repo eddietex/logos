@@ -927,6 +927,15 @@ made for Yahweh's house cups of silver, snuffers, basins, trumpets* (12:13) — 
 2 Samuel 5:11; 2 Kings 12:4–16; 22:5. WEB 1 Chronicles 22:2; 2 Chronicles 24:7 checked at bible-api.com
 (`translation=web`), 2026-12-13.
 
+### The treasures sent to Damascus — 2 Kings 12:18
+
+The house repaired in the first part of the reign (12:4–16) is emptied in the last: *the holy things* dedicated by
+Jehoshaphat, Jehoram, Ahaziah, and Jehoash himself, and *all the gold that was found in the treasures of Yahweh's
+house*, sent to Hazael (12:18). The building is kept and its treasury is spent, as under Asa (1 Kings 15:15, 18); Kings
+neither praises nor blames the payment. See [[The End of Joash's Reign]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15, 18; 2 Kings
+12:4–18.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1108,6 +1117,7 @@ made for Yahweh's house cups of silver, snuffers, basins, trumpets* (12:13) — 
   *the treasures of Yahweh's house* taken.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:15, 18; the dedicated things brought in, and the treasures sent to Ben Hadad.
 - [[Joash Repairs the Temple]] — 2 Kings 12:4–16; *repair the damage to the house*; the chest beside the altar; no new vessels made.
+- [[The End of Joash's Reign]] — 2 Kings 12:18; the dedicated things and the gold of Yahweh's house sent to Hazael.
 
 ## Related themes
 

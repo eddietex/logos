@@ -1255,6 +1255,15 @@ workmen (12:9–12). None of it goes to gold or silver vessels (12:13). The guil
 [[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]. Source: stored WEB Genesis
 23:16; Leviticus 27:2; Proverbs 16:2; 21:2; 2 Kings 12:4–16.
 
+### *All the gold that was found in the treasures* — 2 Kings 12:18
+
+Five verses after the silver for the repair is counted, weighed, and paid out (12:10–15), the gold goes the other way:
+*all the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers, kings of Judah, had dedicated, and his own
+holy things, and all the gold that was found in the treasures of Yahweh's house, and of the king's house*, sent to
+Hazael (12:18). What was dedicated over four reigns buys one withdrawal. The holy money that came in stayed in the
+house as repair; the holy things that had been given go out as tribute. See [[The End of Joash's Reign]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 2 Kings 12:4–18.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1630,6 +1639,8 @@ workmen (12:9–12). None of it goes to gold or silver vessels (12:13). The guil
   money … olive groves and vineyards?*
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:8, 16; silver, gold, and clothing hidden; the camp plundered.
 - [[Joash Repairs the Temple]] — 2 Kings 12:4–16; three streams of silver; the chest; *much money*; counted, weighed, paid out; no vessels made.
+- [[The End of Joash's Reign]] — 2 Kings 12:18; the holy things of four kings and *all the gold that was found*, sent to
+  Hazael.
 
 ## Related themes
 

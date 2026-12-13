@@ -114,3 +114,17 @@ a death by disease, *no burning for him*, and a burial *in David's city, but not
 21:19–20). The formula *buried with his fathers* stands in Kings for a king Chronicles keeps out of the royal tombs;
 flagged on [[Jehoram King of Judah]], not resolved. Source: stored WEB 1 Kings 22:50; 2 Kings 8:24. WEB 2 Chronicles
 21:19–20 checked at bible-api.com (`translation=web`), 2026-12-12.
+
+### 2 Kings 12:21 — Joash, buried with his fathers but not sleeping with them
+
+**Bears on the section on 1 Kings 22:40.** [[The End of Joash's Reign]] gives a king of Judah killed by conspirators
+the burial and the succession, but not the formula: *they buried him with his fathers in David's city; and Amaziah his
+son reigned in his place* (12:21), with no *wayyiškaḇ*. Amaziah, also killed by a conspiracy, is likewise *buried at
+Jerusalem with his fathers in David's city* and not said to sleep (14:20, stored WEB; not yet ingested). The note on 1
+Kings 22:40 concluded that the formula marks the passing of the throne to a son, not the manner of death. Joash's son
+does take the throne, and the formula is withheld; Ahab is killed by an enemy and given it. Both cases are kept: the
+formula is withheld from the kings of Judah so far killed by their own servants, and given to Ahab, killed in battle;
+whether *by their own servants* is the line, the later cases (Amon, 21:23–26) will test. Chronicles keeps Joash out of
+*the tombs of the kings* (2 Chronicles 24:25), as it did Jehoram, who in Kings *slept with his fathers* (8:24). Source:
+stored WEB 1 Kings 22:40; 2 Kings 8:24; 12:21; 14:20; 21:23–26. WEB 2 Chronicles 24:25 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

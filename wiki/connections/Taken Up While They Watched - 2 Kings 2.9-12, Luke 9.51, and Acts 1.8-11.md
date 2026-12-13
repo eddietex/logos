@@ -52,3 +52,11 @@ him going* (Acts 1:11).
 
 Source: stored WEB 2 Kings 2:9–15. WEB Luke 9:51, 54–55, 61–62; 24:51; Acts 1:2, 8–11; Malachi 4:5 checked at
 bible-api.com (`translation=web`), 2026-12-12. Acts 1:4–5 and the Septuagint's *analambanō* recalled, not checked.
+
+### Luke 9:51 — the second half of the verse
+
+The verse this page reads for *taken up* goes on: *he intently set his face to go to Jerusalem* (Luke 9:51, WEB
+checked). That phrase is followed on
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]], from Hazael's march in
+[[The End of Joash's Reign]] (2 Kings 12:17). Source: WEB Luke 9:51 checked at bible-api.com (`translation=web`),
+2026-12-13.

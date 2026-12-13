@@ -55,19 +55,31 @@ against the king: Solomon built Millo, and repaired the breach of his father Dav
 the occasion of Jeroboam's revolt, not its cause, and does not say what the revolt was. See [[Ahijah's Torn Garment]].
 Source: stored WEB 1 Kings 11:27. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *At the house of Millo, on the way that goes down to Silla* — 2 Kings 12:20
+
+Now ingested in [[The End of Joash's Reign]]. Joash's servants *struck Joash at the house of Millo, on the way that
+goes down to Silla* (12:20; WLC 12:21, *bêṯ millōʾ hayyōrēḏ sillāʾ*). The phrase *bêṯ millōʾ* is in the WLC only here
+and at Shechem (Judges 9:6, 20), where the WEB also has *the house of Millo*. The Millo that David
+built from and Solomon built is the place of a king's murder; what the *house* was — the Millo itself or a building on
+it — the text does not say. *Silla* is a hapax; see [[Silla]]. Source: stored WEB Judges 9:6, 20; 2 Kings 12:20.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:9; *David built around from Millo and inward*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15, 24; built by the levy; *Then he built Millo*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:27; *Solomon built Millo, and repaired the breach of his father David's city*.
+- [[The End of Joash's Reign]] — 2 Kings 12:20; *struck Joash at the house of Millo*.
 
 ## Related places
 - [[Zion]] — *the stronghold of Zion*, *David's city*, which David builds around from the Millo (5:7, 9)
 - [[Jerusalem]] — the city
 - [[Beth Millo (Shechem)]] — the only other place called *Millo* in the files checked
+- [[Silla]] — *the way that goes down to Silla*, from the house of Millo (2 Kings 12:20)
 
 ## Events here
 - David builds *from Millo and inward* after taking the stronghold — 2 Samuel 5:9.
 - Built by Solomon's levy, and again after Pharaoh's daughter moves — 1 Kings 9:15, 24, [[Solomon's Cities, Forced Labor, and Fleet]].
-- The scene of Joash's murder (2 Kings 12:20), and strengthened by Hezekiah (2 Chronicles 32:5) — not yet ingested.
+- The scene of Joash's murder — 2 Kings 12:20, [[The End of Joash's Reign]]
+- Strengthened by Hezekiah (2 Chronicles 32:5) — not yet ingested.
 - Solomon builds Millo and closes the breach of David's city, the occasion of Jeroboam's revolt — 1 Kings 11:27,
   [[Ahijah's Torn Garment]]

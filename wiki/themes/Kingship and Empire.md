@@ -1757,6 +1757,18 @@ don't you repair the damage to the house?* (12:7). Chronicles tells a fall after
 [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB 2 Kings 12:1–16. WEB 2 Chronicles 24:17–22
 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *His servants arose, and made a conspiracy* — 2 Kings 12:17–21
+
+The reign of the boy crowned in the temple ends with two acts that are not acts of rule. Threatened by Hazael, the king
+pays: *all the holy things … and all the gold that was found in the treasures of Yahweh's house, and of the king's
+house* go to Damascus, and the enemy goes away (12:17–18). Then *his servants arose, and made a conspiracy*, and two of
+them, named, kill him at the house of Millo (12:20–21). He is the first king of Judah killed by his own servants, and
+as with every king of Judah killed this way, his son reigns after him and no conspirator does: *Amaziah his son reigned
+in his place* (12:21). The source formula comes between the payment and the murder (12:19), so the frame is closed
+around the killing. See [[The End of Joash's Reign]],
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]], and
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]. Source: stored WEB 2 Kings 12:17–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2136,6 +2148,8 @@ checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:30, 34–36; *your descendants shall sit on the throne of Israel to the fourth generation*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:3, 12, 19–21; *while Athaliah reigned over the land*; *Long live the king!*; *He sat on the throne of the kings*.
 - [[Joash Repairs the Temple]] — 2 Kings 12:1–8; forty years; *all his days in which Jehoiada the priest instructed him*; the king calls the priests to account.
+- [[The End of Joash's Reign]] — 2 Kings 12:17–21; a king who pays rather than fights; killed by his servants; *Amaziah his
+  son reigned in his place*.
 
 ## Related themes
 

@@ -20,8 +20,8 @@ tags: [connection]
 - **2 Kings 15:10, 25, 30** *(not yet ingested; WEB checked)* — Shallum against Zechariah, Pekah against Pekahiah,
   Hoshea against Pekah
 - **2 Kings 17:4** *(not yet ingested; WEB checked)* — *The king of Assyria found conspiracy in Hoshea*
-- **2 Kings 12:20; 14:19; 21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Joash, Amaziah, and
-  Amon of Judah
+- [[The End of Joash's Reign]] — **2 Kings 12:20–21** — *His servants arose, and made a conspiracy, and struck Joash*
+- **2 Kings 14:19; 21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and Amon of Judah
 - **Amos 7:10** *(not yet ingested; WEB checked)* — *Amos has conspired against you in the middle of the house of
   Israel*
 
@@ -123,3 +123,19 @@ What she calls a conspiracy is a priest's covenant with the guard (11:4) to crow
 Kings does not use the verb *qāšar* of Jehoiada. The boy crowned that day dies by one: *His servants arose, and made a
 conspiracy, and struck Joash* (12:20, stored WEB; not yet ingested). Source: stored WEB 2 Kings 11:4, 14; 12:20. WEB 2
 Chronicles 23:13 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 12:20–21 now ingested — the first king of Judah killed by his servants
+
+In [[The End of Joash's Reign]] the verb comes with its own noun, *wayyiqšərû-qāšer*, *they conspired a conspiracy*
+(12:20, WLC 12:21) — the pairing is in the WLC in six verses: Zimri's formula (1 Kings 16:20), this, Amaziah's death
+(14:19; 2 Chronicles 25:27), and Shallum's and Hoshea's (15:15, 30). *Servants* with *qāšar* in Kings are Zimri, *his
+servant* (1 Kings 16:9), Joash's (here), and Amon's (21:23). The conspirators are named, Jozacar and Jehozabad, and
+neither reigns: *Amaziah his son reigned in his place* (12:21), and Amaziah kills *his servants who had slain the king
+his father* (14:5, stored WEB; not yet ingested). The judgment on the table above holds: in Judah conspiracy kills the
+king and leaves the house. Athaliah's *Treason! Treason!* on the day of the crowning (11:14) finds its object in the
+king she cried against. Chronicles gives the conspiracy a motive, *for the blood of the sons of Jehoiada the priest*,
+and a place, *on his bed* (2 Chronicles 24:25); Kings gives a place, *the house of Millo*, and no motive. Flagged on
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]. See also [[Jozacar (son of Shimeath)]] and
+[[Jehozabad (son of Shomer)]]. Source: stored WEB 1 Kings 16:9, 20; 2 Kings 11:14; 12:20–21; 14:5, 19; 15:15, 30;
+21:23. WEB 2 Chronicles 24:25 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.

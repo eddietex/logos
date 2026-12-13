@@ -39379,3 +39379,80 @@ above. WEB from the stored books; 2 Chronicles 15:3; 23:2–8; 24:1–22; 29:3; 
 Isaiah 40:12–13; 44:13; 58:12; 65:17; Jeremiah 3:16; 7:31; 35:4; 44:21; Ezekiel 18:25; 22:30; 27:9; Amos 9:11; Micah
 3:11; Esther 2:21; Mark 12:41–44; Luke 21:1–4 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 12.17-21 — The End of Joash's Reign
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 12:17–21.
+Created [[The End of Joash's Reign]]. WLC checks: *Gaṯ* (1661) in thirty-one verses, only 12:18 (WLC) in 2 Kings, and
+with *lāḵaḏ* only there; Gath absent from the WLC's lists that name Gaza with Ashdod, Ashkelon, or Ekron outside 1
+Samuel 6:17 (Judges 1:18; Jeremiah 25:20; 47:5; Zephaniah 2:4; Zechariah 9:5), and from Amos 1:6–8; *śîm pānîm* with
+an infinitive of going in five verses (2 Kings 12:18; Daniel 11:17; Jeremiah 42:15, 17; 44:12), with *Yərûšālāim* only
+2 Kings 12:18 and Ezekiel 21:7 (WLC), and directly with *ʾel*/*ʿal* in eight, all Ezekiel; Jehoshaphat, Jehoram, and
+Ahaziah together only 12:19 (WLC); *ʿālâ mēʿal* of withdrawal at 1 Kings 15:19; 2 Chronicles 16:3; 2 Kings 12:19
+(WLC); Jeremiah 21:2; *midraš* (4097) only 2 Chronicles 13:22; 24:27; *qāšar* with *qešer* in six (1 Kings 16:20; 2
+Kings 12:21; 14:19; 15:15, 30; 2 Chronicles 25:27); *ʿeḇeḏ* with *qāšar* in Kings at 1 Kings 16:9; 2 Kings 12:21;
+21:23; *Millo* (4407) in nine, *bêṯ millōʾ* as a phrase only Judges 9:6, 20 and here; *Sillāʾ* (5538) only here;
+*Šimʿāṯ* (8100) only here and 2 Chronicles 24:26; *Šōmēr* (7763) only here and 1 Chronicles 7:32; *Yəhôzāḇāḏ* (3075)
+in four; lemma 3108 (*Jozacar*) only 12:22 (WLC), whose text reads *Yôzāḇāḏ*; no *wayyiškaḇ* at 12:22 or 14:20 (WLC);
+*Ḥăzāʾēl* in twenty-one.
+
+New: passage [[The End of Joash's Reign]]; people [[Jozacar (son of Shimeath)]], [[Jehozabad (son of Shomer)]], and
+[[Amaziah (son of Joash)]]; place [[Silla]]; connections
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]] (`parallel`) and
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]] (`verbal-parallel`). No new themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, War, Wealth and
+Possessions, The Nations, Burial and the Grave, and The Dwelling of God extended; key people Joash, Hazael,
+Jehoshaphat, Jehoram, and Ahaziah extended, Jozacar, Jehozabad, and Amaziah added; key places Aram, Jerusalem, and Zion
+extended, Gath, Millo, and Silla added); people [[Joash (son of Ahaziah)]] (its "ahead" paragraph replaced by a
+section), [[Hazael]], [[Jehoshaphat (son of Asa)]], [[Jehoram (son of Jehoshaphat)]], and [[Ahaziah (son of Jehoram)]]
+(a section each), [[Jehoiada (priest)]] (appears in); places [[Gath]], [[Jerusalem]], [[Aram (place)]],
+[[Millo (Jerusalem)]], and [[Zion]] (a section each); themes [[Kingship and Empire]], [[War]],
+[[Wealth and Possessions]], [[The Dwelling of God]], [[The Nations]], and [[Burial and the Grave]] (a section and key
+passage each); connections
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]] and
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] (markers replaced by links; a section each),
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]],
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]], and
+[[Taken Up While They Watched - 2 Kings 2.9-12, Luke 9.51, and Acts 1.8-11]] (a section each). Indexes:
+[[books/index|Books]] (2 Kings 28 / 58); people (Amaziah new in A–E; Jehozabad and Jozacar new in F–M; Joash, Hazael,
+Jehoshaphat, Jehoram, and Ahaziah extended, Joash's "ahead" note replaced); places (Silla new; Gath, Jerusalem, Aram,
+Millo, Zion extended); themes (the six above); connections (The End of Joash new in D–H, Set His Face Toward Jerusalem
+new in O–S; the six above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 654 passages, 620
+people, 697 places, 88 themes, 1433 connections).
+
+Judgment calls: boundary kept as planned, 12:17–21, closing the frame opened at 12:1. Title kept from the plan, with
+*Joash*, the page name and the pericope's own name from 12:19. Both conspirators given pages and qualified by
+patronymic — Jozacar because the WLC reads *Jozabad* and Chronicles *Zabad*, names other men bear; Jehozabad because
+the WLC has three other men of the name. Amaziah given a page now, qualified *(son of Joash)* against the priest of
+Bethel and others, with his reign left as an "ahead" note. No pages for Shimeath, Shomer, or Chronicles' Shimrith.
+Silla given a place page as a hapax, like other single-mention places. The *house of Millo* filed under the existing
+[[Millo (Jerusalem)]], not a new page, and not connected to [[Beth Millo (Shechem)]] beyond the phrase. Yahweh's house
+filed under [[The Dwelling of God]] as before. Themes chosen: Kingship and Empire, War, Wealth and Possessions, The
+Dwelling of God, The Nations, Burial and the Grave; [[Retribution]] linked from the parallel page but not revised,
+since only Chronicles speaks of judgment. [[God]] not revised: Yahweh is the subject of no verb in the pericope. Kept on
+the passage page rather than given connection pages: *ʿālâ mēʿal* from Asa to Zedekiah (folded into the treasures
+thread instead); Gath's absence from the prophets' lists (on the Gath page); the *midraš* source of Chronicles.
+
+Contradictions flagged, recorded, not resolved — all tabled on
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]: Hazael paid off against a Syrian army that defeats
+Judah and is called judgment; no motive for the murder against *for the blood of the sons of Jehoiada*; *the house of
+Millo* against *on his bed*; *with his fathers in David's city* against *not in the tombs of the kings*; *Jozacar …
+son of Shimeath* and *Jehozabad … son of Shomer* against *Zabad … son of Shimeath the Ammonitess* and *Jehozabad … son
+of Shimrith the Moabitess*. Revision in the open: [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
+had concluded from Ahab (1 Kings 22:40) that the formula marks the son's succession rather than the manner of death;
+Joash's son succeeds and the formula is withheld, so both readings are kept and the later cases left to test them.
+
+Reported, not adopted: Chronicles' defeat and Kings' payment as two stages of one war; Hazael's campaign as the occasion
+of the murder; Gath no longer a Philistine city by Amos's time; *the way that goes down to Silla* as a road to lower
+ground; the WLC's *Jozabad* as a copying slip; *Jehozabad* as *Yahweh has given*; Luke 9:51 as drawing on the idiom
+through its Greek translation.
+
+Versification: WEB 12:17–21 is WLC 12:18–22; WEB Ezekiel 21:2 is WLC 21:7. Translation notes on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 16:2–3; 24:15–27; 26:6; 1 Chronicles 7:32; 18:1; 26:4; 2 Chronicles
+17:18; Ezekiel 21:2; Luke 9:51–53, 57; 13:22, 33; Daniel 11:17; Jeremiah 21:2; 25:20; 42:15–17; 44:12; Amos 1:6–8;
+6:2; Micah 1:10; Zephaniah 2:4; Zechariah 9:5–6 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

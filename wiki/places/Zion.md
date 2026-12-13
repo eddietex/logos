@@ -145,6 +145,16 @@ Chronicles 22:9, WEB checked); recorded on [[Ahaziah's Reign - 2 Kings 8.25-29, 
 resolved. See [[Jehu Kills Joram and Ahaziah]]. Source: stored WEB 2 Kings 9:28. WEB 2 Chronicles 22:9 checked at
 bible-api.com (`translation=web`), 2026-12-12.
 
+### Joash buried — 2 Kings 12:21
+
+*They buried him with his fathers in David's city; and Amaziah his son reigned in his place* (12:21) — without *slept
+with his fathers*, for a king killed by his servants. Chronicles: *They buried him in David's city, but they didn't
+bury him in the tombs of the kings* (2 Chronicles 24:25), as it said of Jehoram (21:20), while Jehoiada the priest was
+buried *in David's city among the kings* (24:16). Flagged on
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not resolved. See [[The End of Joash's Reign]].
+Source: stored WEB 2 Kings 12:21. WEB 2 Chronicles 21:20; 24:16, 25 checked at bible-api.com (`translation=web`),
+2026-12-12 and 2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -167,6 +177,7 @@ bible-api.com (`translation=web`), 2026-12-12.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
 - [[Jehoram King of Judah]] — 2 Kings 8:24; *buried with his fathers in David's city*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:28; *buried him in his tomb with his fathers in David's city*.
+- [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*.
 
 ## Related places
 
@@ -195,3 +206,4 @@ bible-api.com (`translation=web`), 2026-12-12.
 - Jehoram of Judah buried *with his fathers in David's city* — 2 Kings 8:24, [[Jehoram King of Judah]].
 - Ahaziah of Judah buried *in his tomb with his fathers in David's city* — 2 Kings 9:28,
   [[Jehu Kills Joram and Ahaziah]].
+- Joash of Judah buried *with his fathers in David's city* — 2 Kings 12:21, [[The End of Joash's Reign]].

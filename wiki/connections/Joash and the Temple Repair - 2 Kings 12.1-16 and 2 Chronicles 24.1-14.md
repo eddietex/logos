@@ -69,3 +69,12 @@ half-shekel of Exodus 30:13–16 — proclaimed through Judah and Jerusalem. See
 
 Sources: stored WEB Exodus 30:13–16; 2 Kings 12:1–21. WEB 2 Chronicles 23:2–8; 24:1–22 checked at bible-api.com
 (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### The end of the reign — 2 Kings 12:17–21
+
+The row *After* in the table above is now its own comparison:
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], from [[The End of Joash's Reign]]. Kings ends the
+reign with a payment to Hazael and a murder at the house of Millo, and gives no reason for either; Chronicles with
+Jehoiada's death, the king's turn, Zechariah's stoning, a Syrian army sent as judgment, and a murder for the blood of
+Jehoiada's sons. The verdict flagged above is not settled by either ending. Source: stored WEB 2 Kings 12:17–21. WEB 2
+Chronicles 24:15–27 checked at bible-api.com (`translation=web`), 2026-12-13.

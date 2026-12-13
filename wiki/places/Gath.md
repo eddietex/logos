@@ -126,6 +126,21 @@ his slaves from Gath*; and *Solomon was told that Shimei had gone from Jerusalem
 is the place a runaway from Israel goes. Whether its king is the Achish of David's day is not settled (see
 [[Achish (son of Maoch)]]). See [[The Death of Shimei]]. Source: stored WEB 1 Kings 2:39–41.
 
+### *Hazael … fought against Gath, and took it* — 2 Kings 12:17
+
+The city's last appearance in Kings, and its only one in 2 Kings: *Hazael king of Syria went up, and fought against
+Gath, and took it* (12:17). *Lāḵaḏ*, *take*, has Gath as its object in the WLC only here; Chronicles alone says David
+*took Gath and its towns out of the hand of the Philistines* (1 Chronicles 18:1), with another verb, and later has
+Uzziah break down *the wall of Gath* (2 Chronicles 26:6). Gath is in the WLC in thirty-one verses. After Kings the
+prophets name it twice — *go down to Gath of the Philistines* (Amos 6:2) and *Don't tell it in Gath* (Micah 1:10,
+David's words of 2 Samuel 1:20) — and their oracles against the Philistine cities list four and leave it out: Gaza,
+Ashdod, Ashkelon, and Ekron (Amos 1:6–8; Jeremiah 25:20; Zephaniah 2:4; Zechariah 9:5–6), against the five of the
+trespass offering (1 Samuel 6:17). That Gath had ceased to count as a Philistine city by then is an inference the lists
+invite and do not state; reported, not adopted. See [[The End of Joash's Reign]]. Source: stored WEB 1 Samuel 6:17;
+2 Samuel 1:20; 2 Kings 12:17. WEB 1 Chronicles 18:1; 2 Chronicles 26:6; Amos 1:6–8; 6:2; Micah 1:10; Jeremiah 25:20;
+Zephaniah 2:4; Zechariah 9:5–6 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:39–41; *Achish, son of Maacah, king of Gath*; Shimei's slaves run there, and he
   goes and brings them back.
@@ -143,6 +158,7 @@ is the place a runaway from Israel goes. Whether its king is the Achish of David
 - [[The Ark Among the Philistines]] — 1 Samuel 5:8–9; the second city struck.
 - [[The Land That Remains]] — Joshua 13:1–7.
 - [[The Whole Land Taken]] — Joshua 11:16–23.
+- [[The End of Joash's Reign]] — 2 Kings 12:17; *fought against Gath, and took it*.
 
 ## Related places
 - [[Ekron]] — where the ark is sent next (5:10).
@@ -167,3 +183,4 @@ is the place a runaway from Israel goes. Whether its king is the Achish of David
 - Six hundred Gittites under Ittai march out with David from Jerusalem — 2 Samuel 15:18–22, [[David Flees Jerusalem]]
 - War at Gath; the six-fingered man killed by Jonathan son of Shimeah; four *born to the giant in Gath* — 2 Samuel 21:20–22, [[The Philistine Giants Fall]]
 - Two of Shimei's slaves run to Achish there; Shimei goes and brings them back — 1 Kings 2:39–41, [[The Death of Shimei]]
+- Taken by Hazael king of Syria, who then sets his face toward Jerusalem — 2 Kings 12:17, [[The End of Joash's Reign]]

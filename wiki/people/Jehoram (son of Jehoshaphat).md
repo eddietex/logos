@@ -77,12 +77,22 @@ Named as a father once more, in the WLC *hammeleḵ Yôrām*, *king Joram*: his 
 Joash from Athaliah, his wife (11:2). Kings does not say whether Jehosheba was Athaliah's daughter. The lamp promised
 *for his children always* (8:19) is kept through his daughter. See [[Athaliah Overthrown and Joash Crowned]]. Source: stored WEB 2 Kings 8:19; 11:2.
 
+### *The holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers … had dedicated* — 2 Kings 12:18
+
+Named as one of three kings whose dedicated things Jehoash of Judah sends to Hazael to turn him from Jerusalem: *all
+the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers, kings of Judah, had dedicated, and his own holy
+things* (12:18). The three are named together in the WLC only here. Kings judged him as walking *in the way of the kings of Israel, as did Ahab's house* (8:18); this verse is the only notice
+that he dedicated anything to Yahweh's house. See [[The End of Joash's Reign]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15; 2 Kings 8:18,
+27; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoshaphat — 1 Kings 22:50, [[Jehoshaphat King of Judah]]
 - His second year given as the date of Jehoram of Israel's accession — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
 - Reigns eight years in Jerusalem; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's
   city — 2 Kings 8:16–24, [[Jehoram King of Judah]]
+- Named among the kings whose dedicated things Jehoash sends to Hazael — 2 Kings 12:18, [[The End of Joash's Reign]]
 
 ## Appears in
 
@@ -97,6 +107,8 @@ Joash from Athaliah, his wife (11:2). Kings does not say whether Jehosheba was A
 - [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]
 - [[Ahaziah King of Judah]] — 2 Kings 8:25, 29; *Ahaziah the son of Jehoram king of Judah*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2; *Jehosheba, the daughter of king Joram*.
+- [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
+  had dedicated*.
 
 ## Related people
 

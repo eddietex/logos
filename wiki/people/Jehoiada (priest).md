@@ -72,6 +72,8 @@ at a hundred and thirty and his burial *among the kings* (24:15–16); Kings tel
 - [[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]
 - [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]
 - [[A King Under Instruction - Proverbs 31.1-5 and Deuteronomy 17.17-20]]
+- [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]] — Kings does not mention him at the end of the reign;
+  Chronicles tells his death, his burial *among the kings*, and the stoning of his son.
 
 ## Related people
 - [[Joash (son of Ahaziah)]] — the king he hid, crowned, and instructed (11:4–12; 12:2)

@@ -51,11 +51,30 @@ stoning of Jehoiada's son Zechariah after the priest's death (2 Chronicles 24:2,
 on [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]], not reconciled. See
 [[Joash Repairs the Temple]] and [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]].
 
-**Ahead — not yet ingested (stored WEB).** He buys off Hazael with the temple treasures (12:17–18), and is killed by his
-servants in a conspiracy at the house of Millo (12:20–21) — the *qešer* Athaliah cried at his crowning (11:14).
-
 Source: stored WEB 2 Samuel 7:12; 2 Kings 8:19; 11:1–21; 12:1–21; 13:9–10; 14:3. WEB 2 Chronicles 24:1–22 checked at
 bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *His servants arose, and made a conspiracy, and struck Joash* — 2 Kings 12:17–21
+
+When [[Hazael]] takes Gath and *set his face to go up to Jerusalem*, the king does not fight: *Jehoash king of Judah
+took all the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers, kings of Judah, had dedicated, and his
+own holy things, and all the gold that was found in the treasures of Yahweh's house, and of the king's house, and sent
+it to Hazael king of Syria; and he went away from Jerusalem* (12:17–18). Asa had done the same with the same treasures
+for a king of Syria (1 Kings 15:18). The king who had kept the holy money for the house's repair (12:4–16) empties its
+treasuries to save the city.
+
+Then *his servants arose, and made a conspiracy, and struck Joash at the house of Millo, on the way that goes down to
+Silla* — [[Jozacar (son of Shimeath)]] and [[Jehozabad (son of Shomer)]] (12:20–21). He is the first king of Judah
+killed by his own servants; the noun is the one Athaliah cried on his crowning day, *qešer* (11:14). *They buried him
+with his fathers in David's city*, without the formula *slept with his fathers*, *and Amaziah his son reigned in his
+place* (12:21). Kings gives no reason for the payment, the murder, or either as judgment, and tells no turn in his
+reign. **Flagged:** Chronicles tells a turn after Jehoiada's death, the stoning of Zechariah, a Syrian army sent as
+judgment, a murder *for the blood of the sons of Jehoiada* on his bed, and a burial *not in the tombs of the kings* (2
+Chronicles 24:17–26). Recorded on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not reconciled.
+His son is measured by him (14:3) and kills his killers (14:5). See [[The End of Joash's Reign]].
+
+Source: stored WEB 1 Kings 15:18; 2 Kings 11:14; 12:17–21; 14:3, 5. WEB 2 Chronicles 24:15–27 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 - Saved from Athaliah's massacre by Jehosheba; hidden six years in Yahweh's house — 2 Kings 11:1–3,
@@ -64,7 +83,8 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
   [[Athaliah Overthrown and Joash Crowned]]
 - Reigns forty years; right *all his days in which Jehoiada the priest instructed him*; rebukes the priests and has the
   temple repaired — 2 Kings 12:1–16, [[Joash Repairs the Temple]]
-- *(Not yet ingested)* Buys off Hazael; killed by conspiracy — 2 Kings 12:17–21
+- Buys off Hazael with the holy things and the gold; killed by Jozacar and Jehozabad at the house of Millo; buried in
+  David's city — 2 Kings 12:17–21, [[The End of Joash's Reign]]
 
 ## Appears in
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–21; *Joash the son of Ahaziah*; *Long live the king!*; *Jehoash
@@ -83,6 +103,13 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 - [[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]]
 - [[A King Under Instruction - Proverbs 31.1-5 and Deuteronomy 17.17-20]]
 - [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]
+- [[The End of Joash's Reign]] — 2 Kings 12:17–21; *Jehoash king of Judah took all the holy things*; *His servants arose,
+  and made a conspiracy, and struck Joash*.
+- [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]
+- [[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]
+- [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
+- [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
+- [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
 
 ## Related people
 - [[Ahaziah (son of Jehoram)]] — his father (11:2)
@@ -92,6 +119,10 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 - [[Zibiah]] — his mother, *of Beersheba* (12:1)
 - [[Jehoram (son of Jehoshaphat)]] — his grandfather
 - [[David]] — his forefather; *the spears and shields that had been king David's* guard him (11:10)
+- [[Hazael]] — the king of Syria he pays off (12:17–18)
+- [[Jozacar (son of Shimeath)]] and [[Jehozabad (son of Shomer)]] — his servants, who killed him (12:21)
+- [[Amaziah (son of Joash)]] — his son, who reigned in his place (12:21)
+- [[Jehoshaphat (son of Asa)]] — his great-grandfather, whose dedicated things he sends away (12:18)
 - [[Joash (father of Gideon)]] — not this man
 
 ## Themes associated
@@ -100,3 +131,5 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 - [[Providence]] — preserved without a narrated word of Yahweh (11:1–3)
 - [[Priesthood]] — taught by a priest; rebukes the priests (12:2, 7)
 - [[The Dwelling of God]] — repairs the house he was hidden in (12:4–14)
+- [[Wealth and Possessions]] — the holy things and the gold sent to Hazael (12:18)
+- [[Burial and the Grave]] — buried *with his fathers*, not said to sleep with them (12:21)

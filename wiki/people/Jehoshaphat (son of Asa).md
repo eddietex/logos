@@ -141,6 +141,15 @@ resolved. His *peace with the king of Israel* (1 Kings 22:44) has become a marri
 [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]. Source: stored WEB 1 Kings 22:42–44; 2 Kings 3:1;
 8:16–18. WEB 2 Chronicles 18:1; 21:3 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *The holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers … had dedicated* — 2 Kings 12:18
+
+Named as one of three kings whose dedicated things Jehoash of Judah sends to Hazael to turn him from Jerusalem: *all
+the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers, kings of Judah, had dedicated, and his own holy
+things* (12:18). The three are named together in the WLC only here. His father Asa had *brought into Yahweh's house the things that his father had dedicated, and the things that he
+himself had dedicated* (1 Kings 15:15); Kings tells of no dedication by Jehoshaphat, and this verse is the only notice of one. See [[The End of Joash's Reign]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15; 2 Kings 8:18,
+27; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Succeeds his father Asa — 1 Kings 15:24, [[Abijam and Asa of Judah]]
@@ -156,6 +165,7 @@ resolved. His *peace with the king of Israel* (1 Kings 22:44) has become a marri
 - Joins Jehoram of Israel and the king of Edom against Moab, *I am as you are*; asks for a prophet; Elisha speaks for
   his sake — 2 Kings 3:7–14, [[The Campaign Against Moab]]
 - Named in his son's accession, *Jehoshaphat being king of Judah then* — 2 Kings 8:16, [[Jehoram King of Judah]]
+- Named among the kings whose dedicated things Jehoash sends to Hazael — 2 Kings 12:18, [[The End of Joash's Reign]]
 
 ## Appears in
 
@@ -183,6 +193,8 @@ resolved. His *peace with the king of Israel* (1 Kings 22:44) has become a marri
 - [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
 - [[Jehoram King of Judah]] — 2 Kings 8:16; *Jehoshaphat being king of Judah then*.
 - [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]
+- [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
+  had dedicated*.
 
 ## Related people
 

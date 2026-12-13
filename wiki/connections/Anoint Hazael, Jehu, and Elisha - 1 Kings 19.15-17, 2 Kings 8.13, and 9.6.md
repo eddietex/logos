@@ -94,3 +94,11 @@ the borders of Israel*, from the Jordan to Bashan (10:32–33). Horeb's order wa
 19:17); in the narrative Hazael's war on Israel begins before Jehu's purge (8:28–29) and goes on after it, and the
 third sword, Elisha's, is not narrated as a killing. See [[Jehu Destroys the Worship of Baal]]. Source: stored WEB
 1 Kings 19:17; 2 Kings 8:28–29; 10:28–33.
+
+### 2 Kings 12:17–18 — the first sword turned toward Judah
+
+In [[The End of Joash's Reign]] Hazael, whose sword Horeb put first (1 Kings 19:17), reaches past Israel: he takes Gath
+and *set his face to go up to Jerusalem* (12:17). The commission at Horeb was against Israel, and Judah is not named in
+it; Judah's king pays the holy things and the gold, *and he went away from Jerusalem* (12:18). See
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. Source: stored WEB 1 Kings 19:15–17;
+2 Kings 12:17–18.

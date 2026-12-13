@@ -1007,6 +1007,14 @@ its own deliverance from Egypt and Syria (Exodus 18:10; 2 Kings 13:5; 17:7). See
 [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Source: stored WEB Exodus 18:10; 2 Samuel 8:14;
 1 Kings 22:47; 2 Kings 8:20–22; 13:5; 17:7.
 
+### *Hazael king of Syria went up, and fought against Gath* — 2 Kings 12:17–18
+
+The king of Syria, last seen taking Israel's land east of the Jordan (10:32–33), is now in Philistia: he takes Gath and
+turns toward Jerusalem (12:17). A foreign king reaches across both Israelite kingdoms to the Philistine coast, and the
+house of David pays him to go (12:18). Gath, one of the five Philistine cities since Joshua and Samuel (Joshua 13:3; 1 Samuel 6:17), is named for the last
+time in Kings as his conquest. See [[The End of Joash's Reign]] and [[Gath]]. Source: stored WEB 2 Kings 10:32–33;
+12:17–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1400,6 +1408,7 @@ its own deliverance from Egypt and Syria (Exodus 18:10; 2 Kings 13:5; 17:7). See
 - [[Naaman Healed]] — 2 Kings 5:1–19; a Syrian commander healed; *no God in all the earth, but in Israel*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:8–13; the king of Syria inquires of Yahweh; *you will be king over Syria*.
 - [[Jehoram King of Judah]] — 2 Kings 8:20–22; Edom *made a king over themselves*, free *to this day*.
+- [[The End of Joash's Reign]] — 2 Kings 12:17–18; the king of Syria at Gath and at Jerusalem.
 
 ## Related themes
 

@@ -81,6 +81,20 @@ WEB checked). Elisha had wept for *the evil that you will do to the children of 
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 8:12; 10:30–33.
 
+### *Hazael set his face to go up to Jerusalem* — 2 Kings 12:17–18
+
+The last campaign Kings narrates for him before his death (13:24) reaches the far side of both kingdoms: *Hazael king of Syria went up, and
+fought against Gath, and took it; and Hazael set his face to go up to Jerusalem* (12:17). The road he took is not told.
+*Set his face* with *Jerusalem* is otherwise Yahweh's command to Ezekiel (Ezekiel 21:2); see
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]. He does not take the city. Jehoash of
+Judah sends him the dedicated things of four kings and *all the gold that was found in the treasures of Yahweh's house,
+and of the king's house*, *and he went away from Jerusalem* (12:18). The sword that fell first at Horeb (1 Kings 19:17)
+has cut away Israel's east (10:32–33) and is now turned from Judah with gold. Chronicles gives the campaign to *the
+army of the Syrians* without naming its king, and tells a battle in which *a small company of men* defeats *a very great
+army* (2 Chronicles 24:23–24); flagged on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]], not
+reconciled. See [[The End of Joash's Reign]]. Source: stored WEB 1 Kings 19:17; 2 Kings 10:32–33; 12:17–18; 13:24.
+WEB Ezekiel 21:2; 2 Chronicles 24:23–24 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Timeline / key events
 
 - Named at Horeb as the king Elijah is to anoint over Syria, whose sword will fall first — 1 Kings 19:15–17,
@@ -94,6 +108,8 @@ WEB checked). Elisha had wept for *the evil that you will do to the children of 
   [[Jehu Kills Joram and Ahaziah]]
 - Strikes Israel in all its borders and takes the land east of the Jordan, from Aroer to Bashan, in Jehu's reign —
   2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]
+- Takes Gath, sets his face to go up to Jerusalem, is paid with the holy things and the gold, and goes away —
+  2 Kings 12:17–18, [[The End of Joash's Reign]]
 
 ## Appears in
 
@@ -109,6 +125,11 @@ WEB checked). Elisha had wept for *the evil that you will do to the children of 
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:14–15; *because of Hazael king of Syria*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:32–33; *Hazael struck them in all the borders of Israel*.
+- [[The End of Joash's Reign]] — 2 Kings 12:17–18; *fought against Gath, and took it*; *set his face to go up to
+  Jerusalem*; *he went away from Jerusalem*.
+- [[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]]
+- [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]
+- [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]
 
 ## Related people
 
@@ -118,6 +139,7 @@ WEB checked). Elisha had wept for *the evil that you will do to the children of 
 - [[Ben Hadad (of Elisha's time)]] — the master who sends him, and in whose place he reigns (2 Kings 8:7–15)
 - [[Jehoram (son of Ahab)]] and [[Ahaziah (son of Jehoram)]] — the kings of Israel and Judah who fight him at Ramoth
   Gilead (2 Kings 8:28–29)
+- [[Joash (son of Ahaziah)]] — the king of Judah who pays him to go away (12:17–18)
 - [[Jehoahaz (son of Jehu)]] — who inherits the loss, and whom he oppresses all his days (10:35; 13:22)
 
 ## Themes associated
@@ -128,3 +150,4 @@ WEB checked). Elisha had wept for *the evil that you will do to the children of 
 - [[War]]
 - [[Deception]]
 - [[Mourning and Lament]]
+- [[Wealth and Possessions]]

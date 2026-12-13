@@ -484,6 +484,20 @@ is tabled. See [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 
 [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]], and
 [[The Chest Beside the Altar - 2 Kings 12.9, 2 Chronicles 24.8-11, and Mark 12.41-44]].
 
+[[The End of Joash's Reign]] (12:17–21) closes the forty years in five verses and gives no reasons. [[Hazael]] takes
+[[Gath]] — its last mention in Kings — and *set his face to go up to Jerusalem* (12:17); Jehoash sends him the holy
+things dedicated by Jehoshaphat, Jehoram, and Ahaziah and by himself, *and all the gold that was found in the treasures
+of Yahweh's house, and of the king's house*, *and he went away from Jerusalem* (12:18), as Asa paid a king of Syria
+with the same treasures (1 Kings 15:18–19). After the source formula, *his servants arose, and made a conspiracy*, and
+[[Jozacar (son of Shimeath)]] and [[Jehozabad (son of Shomer)]] kill him *at the house of Millo, on the way that goes
+down to Silla* — the first king of Judah killed by his own servants. He is buried *with his fathers in David's city*,
+not said to sleep with them, and [[Amaziah (son of Joash)]] reigns (12:20–21). Chronicles tells the same end as a fall
+and its punishment — Jehoiada's death, the Asherah poles, Zechariah stoned, a Syrian army sent as judgment, a murder for
+the blood of Jehoiada's sons, and no place in the tombs of the kings — and is tabled. See
+[[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]],
+[[Set His Face Toward Jerusalem - 2 Kings 12.17, Ezekiel 21.2, and Luke 9.51]], and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -535,7 +549,7 @@ merge, or reorder them freely.
 - [x] [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18–36
 - [x] [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:1–21
 - [x] [[Joash Repairs the Temple]] — 2 Kings 12:1–16
-- [ ] The End of Joash's Reign — 2 Kings 12:17–21
+- [x] [[The End of Joash's Reign]] — 2 Kings 12:17–21
 - [ ] Jehoahaz and Jehoash of Israel — 2 Kings 13:1–13
 - [ ] The Death of Elisha — 2 Kings 13:14–25
 - [ ] Amaziah King of Judah — 2 Kings 14:1–22
@@ -598,11 +612,11 @@ merge, or reorder them freely.
   treason, Ahaziah!*; an accession dated after a burial (9:14–29); *We will not make any man king*; a dynasty ended by
   letter (10:1–17);
   *to the fourth generation*; *all his might*; twenty-eight years (10:30, 34–36); a queen with no frame; the hidden heir crowned, anointed, and acclaimed, *Long live the king!*; *He sat on the
-  throne of the kings* (11:3, 12, 19); forty years; *all his days in which Jehoiada the priest instructed him*; *Why don't you repair the damage to the house?* (12:1–7)
+  throne of the kings* (11:3, 12, 19); forty years; *all his days in which Jehoiada the priest instructed him*; *Why don't you repair the damage to the house?* (12:1–7); a king who pays Hazael rather than fights; killed by his servants; the son succeeds (12:17–21)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
   plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21); Ramoth Gilead
-  against Hazael, *the Syrians wounded Joram* (8:28)
+  against Hazael, *the Syrians wounded Joram* (8:28); Gath taken; *set his face to go up to Jerusalem*; bought off (12:17–18)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27); *the money for the trespass offerings, and the money for the sin offerings … was the priests'* (12:16)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
@@ -610,7 +624,7 @@ merge, or reorder them freely.
 - [[Slavery and Servitude]] — *to take … my two children to be slaves* (4:1)
 - [[Wealth and Possessions]] — debt, borrowed vessels, oil sold, *the rest* to live on (4:1–7); talents, gold, and
   changes of clothing; *I will receive none* (5:5, 15–16); two talents taken by a lie; *Is it a time to receive money?*
-  (5:20–26); silver, gold, and clothing hidden (7:8); the holy money, the valuation money, the free gift; the chest; *much money*, counted and weighed out (12:4–12)
+  (5:20–26); silver, gold, and clothing hidden (7:8); the holy money, the valuation money, the free gift; the chest; *much money*, counted and weighed out (12:4–12); the holy things of four kings and *all the gold that was found*, sent to Hazael (12:18)
 - [[The Fear of God]] — *You know that your servant feared Yahweh* (4:1)
 - [[Hospitality]] — bread whenever he passes; the room on the roof (4:8–10); *a great feast* for an enemy army (6:23)
 - [[Barrenness]] — *she has no son, and her husband is old*, without the word *barren* (4:14)
@@ -630,7 +644,7 @@ merge, or reorder them freely.
 - [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
   as snow* (5:27); four lepers at the gate (7:3)
 - [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15);
-  the king of Syria inquires of Yahweh (8:8); Edom revolts *from under the hand of Judah* (8:20–22)
+  the king of Syria inquires of Yahweh (8:8); Edom revolts *from under the hand of Judah* (8:20–22); the king of Syria at Gath and at Jerusalem (12:17–18)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
   the city* (6:19); *He told me that you would surely recover* (8:14);
@@ -655,13 +669,13 @@ merge, or reorder them freely.
 - [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18); *in the way of Ahab's house* (8:27)
 - [[Light and Darkness]] — *a lamp for his children always* (8:19)
 - [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24); *bury her; for she is a king's
-  daughter*; *so that they won't say, "This is Jezebel"* (9:34–37)
+  daughter*; *so that they won't say, "This is Jezebel"* (9:34–37); *buried him with his fathers in David's city*, with no *slept* (12:21)
 - [[Blood]] — *the blood of Naboth, and the blood of his sons* (9:26)
 - [[Law and Obedience]] — *Jehu took no heed to walk in the law of Yahweh … with all his heart* (10:31)
 - [[Priesthood]] — *Jehoiada the priest*; *Don't let her be slain in Yahweh's house*; officers over the house (11:9–18); *Jehoiada the priest instructed him*; the priests rebuked and relieved of the repair; *the high priest*; *It was the priests'* (12:2–16)
 - [[Sabbath]] — *who come in on the Sabbath … who go out on the Sabbath* (11:5–9)
 - [[Adoption]] — Jehosheba hides and keeps her nephew (11:2–3)
-- [[The Dwelling of God]] — *repair the damage to the house*; the chest *beside the altar*; no new vessels made (12:4–14)
+- [[The Dwelling of God]] — *repair the damage to the house*; the chest *beside the altar*; no new vessels made (12:4–14); the treasures of Yahweh's house sent to Hazael (12:18)
 - [[Integrity]] — *they didn't demand an accounting … for they dealt faithfully* (12:15)
 
 ## Key people
@@ -680,7 +694,7 @@ merge, or reorder them freely.
   Ramoth Gilead, *returned to be healed in Jezreel* (8:28–29); *Is it peace, Jehu?*; *This is treason, Ahaziah!*; shot
   in his chariot and thrown on Naboth's plot (9:14–26); *I conspired against my master and killed him* (10:9)
 - [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17);
-  reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24); *Jehosheba, the daughter of king Joram* (11:2)
+  reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24); *Jehosheba, the daughter of king Joram* (11:2); his dedicated things sent to Hazael (12:18)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
@@ -717,20 +731,20 @@ merge, or reorder them freely.
 - [[Hazael]] — sent with forty camels' burden; *who is but a dog*; told he will be king; *reigned in his place*
   (8:8–15); *Hazael king of Syria*, at war with Joram and Ahaziah at Ramoth Gilead (8:28–29); against whom Israel keeps
   Ramoth Gilead (9:14–15);
-  *struck them in all the borders of Israel* (10:32–33)
+  *struck them in all the borders of Israel* (10:32–33); takes Gath; *set his face to go up to Jerusalem*; paid, and *went away* (12:17–18)
 - [[Two Mothers (of Elisha's time)]] — *Help, my lord, O king!*; the boiled son and the hidden one (6:26–29)
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned*; *if Yahweh made windows in heaven* (7:2); trampled
   in the gate (7:17–20)
 - [[Four Lepers (at Samaria)]] — *Why do we sit here until we die?*; the empty camp; *Today is a day of good news*
   (7:3–10)
 - [[The Hittites]] — *the kings of the Hittites*, imagined as hired against Syria (7:6)
-- [[Jehoshaphat (son of Asa)]] — *I am as you are* (3:7); *Jehoshaphat being king of Judah then* (8:16)
+- [[Jehoshaphat (son of Asa)]] — *I am as you are* (3:7); *Jehoshaphat being king of Judah then* (8:16); his dedicated things sent to Hazael (12:18)
 - [[Athaliah (daughter of Ahab)]] — *Ahab's daughter*, Jehoram of Judah's wife (8:18); *Athaliah the daughter of
   Omri*, Ahaziah's mother (8:26); *destroyed all the royal offspring*; reigns six years; *Treason! Treason!*; killed at the horses' entry
   (11:1–20)
 - [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24); one year; *son-in-law of Ahab's house*;
   with Joram at Ramoth Gilead, and down to Jezreel to see him (8:25–29); flees, is struck at the ascent of Gur, dies at
-  Megiddo; *the eleventh year* (9:16–29); *the brothers of Ahaziah*, forty-two, killed at Beth Eked (10:13–14); *her son was dead*; *Joash the son of Ahaziah* (11:1–2)
+  Megiddo; *the eleventh year* (9:16–29); *the brothers of Ahaziah*, forty-two, killed at Beth Eked (10:13–14); *her son was dead*; *Joash the son of Ahaziah* (11:1–2); his dedicated things sent to Hazael (12:18)
 - [[Omri (king of Israel)]] — *Athaliah the daughter of Omri king of Israel* (8:26)
 - [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24); *the spears and shields that had been king David's* (11:10)
 - [[Jehu (son of Nimshi)]] — *To which of us all?*; anointed in an inner room at Ramoth Gilead; charged to strike Ahab's
@@ -759,12 +773,14 @@ merge, or reorder them freely.
 - [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]] — *the Gadites, and the Reubenites, and the Manassites*, whose
   land Hazael takes (10:33)
 - [[Jehosheba]] — *the daughter of king Joram, sister of Ahaziah*; steals Joash away and hides him (11:2–3)
-- [[Joash (son of Ahaziah)]] — hidden six years; crowned, anointed, enthroned at seven (11:2–21); reigns forty years; right while Jehoiada instructs him; rebukes the priests; the temple repaired (12:1–16)
+- [[Joash (son of Ahaziah)]] — hidden six years; crowned, anointed, enthroned at seven (11:2–21); reigns forty years; right while Jehoiada instructs him; rebukes the priests; the temple repaired (12:1–16); pays off Hazael; killed by his servants at the house of Millo (12:17–21)
 - [[Jehoiada (priest)]] — the covenant, the guard, the crowning, Athaliah's death, the covenant of king and people
   (11:4–19); instructs the king; rebuked with the priests; the chest beside the altar (12:2–9)
 - [[The Carites]] — with the guard, under the captains (11:4, 19)
 - [[Mattan (priest of Baal)]] — killed before the altars (11:18)
 - [[Zibiah]] — *His mother's name was Zibiah of Beersheba* (12:1)
+- [[Jozacar (son of Shimeath)]] and [[Jehozabad (son of Shomer)]] — *his servants*, who struck Joash (12:21)
+- [[Amaziah (son of Joash)]] — *Amaziah his son reigned in his place* (12:21)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
@@ -781,7 +797,7 @@ merge, or reorder them freely.
 - [[Gilgal]] — where Elijah's last walk begins (2:1); *Elisha came again to Gilgal*, in the famine (4:38)
 - [[Baal Shalishah]] — *A man from Baal Shalishah came*, with the first fruits (4:42)
 - [[Aram (place)]] — *Syria*, whose bands take the girl captive (5:1–2); whose bands stop raiding (6:23); whose army
-  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15); *the Syrians wounded Joram* (8:28–29)
+  besieges Samaria (6:24), and flees from its camp (7:6–16); Hazael its king (8:13, 15); *the Syrians wounded Joram* (8:28–29); its king Hazael at Gath and paid off from Jerusalem (12:17–18)
 - [[Dothan]] — *Behold, he is in Dothan*; surrounded by night (6:13–14)
 - [[The Jordan]] — *Go and wash in the Jordan seven times* (5:10, 14); beams cut beside it; *the ax head fell into the
   water* (6:2–6); the end of the Syrians' trail (7:15);
@@ -795,14 +811,14 @@ merge, or reorder them freely.
 - [[Zair]] — where Jehoram crosses against Edom (8:21)
 - [[Libnah (city)]] — revolts *at the same time* (8:22)
 - [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17); *he reigned one year in Jerusalem* (8:26); Ahaziah
-  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16)
+  carried there dead (9:28); *the city was quiet* (11:20); *he reigned forty years in Jerusalem*; Yahweh's house repaired (12:1–16); *Hazael set his face to go up to Jerusalem*; *he went away from Jerusalem* (12:17–18)
 - [[Ramoth]] — *Ramoth Gilead*, against Hazael; *at Ramah* (8:28–29); where Jehu is anointed and acclaimed (9:1–13);
   *Joram was keeping Ramoth Gilead* (9:14)
 - [[Jezreel]] — where Joram returns to be healed and Ahaziah goes down to see him (8:29); *the plot of ground of
   Jezreel* (9:10); the watchman on the tower; Naboth's land, where Joram is shot (9:15–26); the gate, the window, and
   the wall; *the plot of Jezreel*, where Jezebel's body is left (9:30–37); two heaps of heads at its gate; the rest of
   Ahab's house struck (10:6–11)
-- [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28)
+- [[Zion]] — *David's city*, where Jehoram is buried (8:24); Ahaziah buried *in David's city* (9:28); Joash buried *with his fathers in David's city* (12:21)
 - [[The Garden House]] — *the way of the garden house*, Ahaziah's flight (9:27)
 - [[The Ascent of Gur]] — where Ahaziah is struck (9:27)
 - [[Ibleam]] — *which is by Ibleam* (9:27)
@@ -815,3 +831,5 @@ merge, or reorder them freely.
 - [[House of Baal (Jerusalem)]] — broken down by the people of the land (11:18)
 - [[Jachin and Boaz]] — *the king stood by the pillar, as the tradition was* (11:14)
 - [[Beersheba]] — *Zibiah of Beersheba* (12:1)
+- [[Gath]] — taken by Hazael (12:17), its last mention in Kings
+- [[Millo (Jerusalem)]] and [[Silla]] — *at the house of Millo, on the way that goes down to Silla* (12:20)

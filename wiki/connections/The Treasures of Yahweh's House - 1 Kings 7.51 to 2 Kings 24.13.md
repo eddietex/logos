@@ -16,8 +16,8 @@ tags: [connection]
   treasures of Yahweh's house, and the treasures of the king's house*, and sent it to Ben Hadad.
 - [[Joash Repairs the Temple]] — **2 Kings 12:4, 13** — *the money of the holy things*; no vessels of gold or silver made
   from it
-- **2 Kings 12:18** *(not yet ingested; WEB checked)* — Jehoash of Judah sent the holy things and *all the gold that
-  was found in the treasures of Yahweh's house, and of the king's house* to Hazael.
+- [[The End of Joash's Reign]] — **2 Kings 12:18** — Jehoash of Judah sent the holy things and *all the gold that was
+  found in the treasures of Yahweh's house, and of the king's house* to Hazael.
 - **2 Kings 14:14** *(not yet ingested; WEB checked)* — Jehoash of Israel *took all the gold and silver, and all the
   vessels that were found in Yahweh's house and in the treasures of the king's house*.
 - **2 Kings 16:8** *(not yet ingested; WEB checked)* — Ahaz sent *the silver and gold that was found in Yahweh's house,
@@ -84,3 +84,19 @@ take them (25:14–15); in Joash's reign none are added. Chronicles says the rem
 (2 Chronicles 24:14) — flagged on
 [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB 1 Kings 7:50; 2 Kings
 12:4–18; 25:14–15. WEB 2 Chronicles 24:14 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 12:18 now ingested — the dedicated things of four kings
+
+In [[The End of Joash's Reign]] the second payment to a king of Syria repeats the first in shape. Asa *brought into
+Yahweh's house the things that his father had dedicated, and the things that he himself had dedicated* (1 Kings 15:15),
+then sent *all the silver and the gold that was left* to Ben Hadad (15:18); Jehoash sends *all the holy things that
+Jehoshaphat and Jehoram and Ahaziah, his fathers, kings of Judah, had dedicated, and his own holy things, and all the
+gold that was found* to Hazael (12:18). The three predecessors are named together in the WLC only here, and for Jehoram
+and Ahaziah this is the only notice that they dedicated anything. Asa paid to bring a Syrian king against Israel;
+Jehoash pays to send one away from Jerusalem, and the verb is the one Asa used, *that he may depart from me*
+(*wəyaʿăleh mēʿālāy*, 1 Kings 15:19): *wayyaʿal mēʿal Yərûšālāim*, *he went away from Jerusalem*. Asa's payment
+was called *šōḥaḏ*, *a present* (15:19); Jehoash's is given no name at all, and Kings judges neither. The treasury Jehoash kept closed to new vessels (12:13) is the one he
+empties. Chronicles has no payment: a Syrian army defeats Judah and sends *all their plunder to the king of Damascus* (2
+Chronicles 24:23); flagged on [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]. Source: stored WEB 1
+Kings 15:15–19; 2 Kings 12:13–18. WEB 2 Chronicles 24:23 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
