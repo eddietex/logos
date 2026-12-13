@@ -81,3 +81,14 @@ mother. See
 [[Evil, but Not Like - 2 Kings 3.2 and 17.2]] and
 [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]. Source: stored WEB 2 Kings 3:2, 13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 8:18 — the way of the kings of Israel
+
+In [[Jehoram King of Judah]] a king of Judah is measured by neither David nor his father, though his father was
+Jehoshaphat, who *walked in all the way of Asa his father* (1 Kings 22:43). *He walked in the way of the kings of Israel,
+as did Ahab's house; for he married Ahab's daughter* (8:18). The standard is his wife's father's house. *Bəḏereḵ malḵê
+yiśrāʾēl* is in the WLC only at 8:18 and Ahaz (16:3), and in Chronicles (2 Chronicles 21:6, 13; *ways*, 28:2); with Ahaz
+he is also the one king of Judah in 2 Kings whose opening frame names no mother. The next king, whose mother is that
+daughter, is measured *in the way of Ahab's house* (8:27). See [[Athaliah (daughter of Ahab)]]. Source: stored WEB 1 Kings
+22:43; 2 Kings 8:17–18, 27; 16:2–3. WEB 2 Chronicles 21:6, 13; 28:2 checked at bible-api.com (`translation=web`),
+2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

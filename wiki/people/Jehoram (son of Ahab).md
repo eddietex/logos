@@ -148,6 +148,14 @@ he restores a woman's field with seven years' produce. Kings does not compare th
 [[Help, O King - 2 Samuel 14.4-5, 1 Kings 1.16, and 2 Kings 6.26-28]]. Source: stored WEB 1 Kings 21:16; 2 Kings
 6:26–31; 8:1–6.
 
+### *In the fifth year of Joram the son of Ahab* — 2 Kings 8:16
+
+His reign is the date of his namesake's: *In the fifth year of Joram the son of Ahab king of Israel … Jehoram the son of
+Jehoshaphat king of Judah began to reign* (8:16) — the reverse of 1:17, where his own accession was dated *in the second
+year of Jehoram the son of Jehoshaphat*. The WLC spells him *Yôrām* here. His sister, *Ahab's daughter*, is the king of
+Judah's wife (8:18). The synchronisms of 1:17, 3:1, 8:16, 8:25, and 9:29 do not agree as written; flagged on
+[[Jehoram King of Judah]], not resolved. Source: stored WEB 2 Kings 1:17; 3:1; 8:16–18, 25; 9:29.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -167,6 +175,7 @@ he restores a woman's field with seven years' produce. Kings does not compare th
 - Very likely *the king*, not named: asks Gehazi for Elisha's *great things*; hears the Shunammite's cry and her story;
   sends an officer to restore her house, field, and seven years' produce — 2 Kings 8:4–6,
   [[The Shunammite's Land Restored]]
+- His fifth year the date of Jehoram of Judah's accession — 2 Kings 8:16, [[Jehoram King of Judah]]
 
 ## Appears in
 
@@ -197,6 +206,7 @@ he restores a woman's field with seven years' produce. Kings does not compare th
 - [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; not named; *Please tell me all the great things that Elisha has
   done*; *Restore all that was hers*.
 - [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]]
+- [[Jehoram King of Judah]] — 2 Kings 8:16; *in the fifth year of Joram the son of Ahab*.
 
 ## Related people
 
@@ -217,6 +227,7 @@ he restores a woman's field with seven years' produce. Kings does not compare th
 - [[King's Captain (at Samaria)]] — *on whose hand the king leaned* (7:2)
 - [[Ben Hadad (of Elisha's time)]] — who besieges his capital (6:24)
 - [[Four Lepers (at Samaria)]] — whose news reaches his household (7:9–11)
+- [[Athaliah (daughter of Ahab)]] — his sister, by 2 Kings 8:18
 
 ## Themes associated
 

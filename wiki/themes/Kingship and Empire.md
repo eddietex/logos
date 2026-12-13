@@ -1668,6 +1668,15 @@ reading; the text does not name the hand. See [[Hazael Kills Ben Hadad]] and
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 2 Kings 8:7–15; 1 Kings 15:28; 16:10;
 19:15.
 
+### *Made a king over themselves* — 2 Kings 8:16–24
+
+The first full notice of a king of Judah in 2 Kings, and the frame complete: accession dated by the other kingdom, age,
+length, verdict, source, death, burial, heir (8:16–24). The verdict measures a king of Judah by *the kings of Israel* and
+*Ahab's house* (8:18), the standard Kings had kept for the north. And a subject kingdom takes back its kingship: *There
+was no king in Edom. A deputy ruled* (1 Kings 22:47); now *Edom … made a king over themselves*, and keeps him *to this
+day* (8:20–22), in the words of Israel's break with David's house (1 Kings 12:19). See [[Jehoram King of Judah]] and
+[[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]. Source: stored WEB 1 Kings 12:19; 22:47; 2 Kings 8:16–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2037,6 +2046,7 @@ reading; the text does not name the hand. See [[Hazael Kills Ben Hadad]] and
 - [[Famine in Besieged Samaria]] — 2 Kings 6:26–31; *If Yahweh doesn't help you, where could I get help for you?*; no verdict.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:3–6; a woman cries to the king, and he restores her house and field.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:13–15; *you will be king over Syria*; *Hazael reigned in his place*.
+- [[Jehoram King of Judah]] — 2 Kings 8:16–24; the first full notice of a king of Judah in 2 Kings; Edom *made a king over themselves*.
 
 ## Related themes
 

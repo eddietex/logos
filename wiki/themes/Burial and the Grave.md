@@ -468,6 +468,14 @@ king of Judah dies with no narrated death at all. See [[Jehoshaphat King of Juda
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 15:24; 22:34–37,
 50.
 
+### *Buried with his fathers in David's city* — 2 Kings 8:24
+
+*Joram slept with his fathers, and was buried with his fathers in David's city* (8:24) — his father's formula. Chronicles
+gives the same reign a different end: *His people made no burning for him … He departed without being missed; and they
+buried him in David's city, but not in the tombs of the kings* (2 Chronicles 21:19–20). Flagged on
+[[Jehoram King of Judah]], not resolved. Source: stored WEB 1 Kings 22:50; 2 Kings 8:24. WEB 2 Chronicles 21:19–20
+checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -622,6 +630,7 @@ king of Judah dies with no narrated death at all. See [[Jehoshaphat King of Juda
 - [[The Death of Ahab]] — 1 Kings 22:37–40; *they buried the king in Samaria*; the dogs at the blood, not the body;
   *slept with his fathers*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
+- [[Jehoram King of Judah]] — 2 Kings 8:24; *buried with his fathers in David's city*; *not in the tombs of the kings* (2 Chronicles 21:20).
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

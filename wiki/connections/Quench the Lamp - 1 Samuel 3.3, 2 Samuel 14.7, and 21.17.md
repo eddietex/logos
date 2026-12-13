@@ -65,3 +65,11 @@ Samuel 21:17; 1 Kings 11:36; 15:4; 2 Kings 8:19; 2 Chronicles 21:7; and Psalm 13
 let David *quench the lamp of Israel*; here the lamp is his line, kept *always* (*kol-hayyāmîm*), and the same oracle limits
 the affliction of his line to *not all the days* (11:39). No verb of quenching appears. Source: stored WEB 2 Samuel 21:17; 1
 Kings 11:36, 39. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
+
+### 2 Kings 8:19 now ingested
+
+In [[Jehoram King of Judah]], *to give to him a lamp for his children always* (*lāṯēṯ lô nîr ləḇānāyw kol-hayyāmîm*);
+Chronicles adds *and*, *to him and to his children* (2 Chronicles 21:7). It is the last of the lamps for David in Kings,
+and the WLC writes *nîr*. As at 11:36 and 15:4 no verb of quenching appears; the lamp is kept for a king measured by
+*Ahab's house* (8:18). Source: stored WEB 2 Kings 8:18–19. WEB 2 Chronicles 21:7 checked at bible-api.com
+(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

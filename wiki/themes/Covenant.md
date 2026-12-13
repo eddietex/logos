@@ -912,6 +912,16 @@ Like Asa's treaty with Ben Hadad son of Tabrimmon (15:19), it is a covenant betw
 Syria, made without consulting Yahweh. The verdict on it is the next pericope's (20:42, stored WEB). See
 [[Ahab's Wars with Ben Hadad]]. Source: stored WEB 1 Kings 15:19; 20:34, 42.
 
+### *As he promised him to give to him a lamp* — 2 Kings 8:19
+
+*However Yahweh would not destroy Judah, for David his servant's sake, as he promised him to give to him a lamp for his
+children always* (8:19). Kings names the promise, not the word *covenant*; Chronicles' copy does: *because of the
+covenant that he had made with David* (2 Chronicles 21:7). The same verb of refusing to destroy is used of Israel *because
+of his covenant with Abraham, Isaac, and Jacob* (2 Kings 13:23). See [[Jehoram King of Judah]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source: stored WEB 2 Kings 8:19; 13:23. WEB
+2 Chronicles 21:7 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1248,6 +1258,7 @@ Syria, made without consulting Yahweh. The verdict on it is the next pericope's 
 - [[Abijam and Asa of Judah]] — 1 Kings 15:19; *There is a treaty between me and you … break your treaty with Baasha*.
 - [[Elijah at Horeb]] — 1 Kings 19:10, 14; *the children of Israel have forsaken your covenant*, said at Horeb.
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:34; *So he made a covenant with him, and let him go*.
+- [[Jehoram King of Judah]] — 2 Kings 8:19; *as he promised him to give to him a lamp*; *because of the covenant* (2 Chronicles 21:7).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

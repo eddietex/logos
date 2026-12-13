@@ -17,7 +17,7 @@ tags: [connection]
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:47** — *There was no king in Edom. A deputy ruled*
 - [[The Campaign Against Moab]] — **2 Kings 3:9** — *the king of Israel went with the king of Judah and the king of
   Edom*
-- **2 Kings 8:20–22; 2 Chronicles 21:8–10** *(not yet ingested; WEB checked)* — *In his days Edom revolted from under
+- [[Jehoram King of Judah]] — **2 Kings 8:20–22; 2 Chronicles 21:8–10** *(now ingested; stored WEB)* — *In his days Edom revolted from under
   the hand of Judah, and made a king over themselves … So Edom revolted from under the hand of Judah to this day*
 
 ## Analysis
@@ -72,3 +72,14 @@ reach (3:26). The campaign's road is *the way of the wilderness of Edom* (3:8) �
 which is consistent with a land held by Judah's deputy as much as with an ally. Nothing in 2 Kings 3 decides between
 the readings above; the flag stands. The figure has a page, [[King of Edom (of Jehoshaphat's time)]], qualified by the
 king he marches with. Source: stored WEB 1 Kings 22:47; 2 Kings 3:8–26.
+
+### 2 Kings 8:20–22 — now ingested
+
+Now ingested in [[Jehoram King of Judah]]. The thread's last stage stands as quoted: *Edom revolted from under the hand of
+Judah, and made a king over themselves* (8:20), and Jehoram's crossing to [[Zair]] does not undo it — he is surrounded,
+breaks out by night, and *the people fled to their tents* (8:21), the formula of a defeated army going home; *So Edom
+revolted from under the hand of Judah to this day* (8:22). The sentence is the one Kings wrote for Israel's break with
+David's house (1 Kings 12:19); see [[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]. The flag on 2 Kings 3:9
+stands: the revolt makes *a king*, and whether the king of 3:9 was a deputy given the title is not decided by 8:20. Kings
+does not say how long the freedom lasted; Amaziah's war in the Valley of Salt (14:7) is ahead. Source: stored WEB 1 Kings
+12:19; 2 Kings 3:9; 8:20–22; 14:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

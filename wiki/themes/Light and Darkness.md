@@ -423,6 +423,13 @@ One tribe is kept for Solomon's son *that David my servant may have a lamp alway
 WLC writes *nîr*, filed by morphhb with *nēr*, *lamp*, the word of *the lamp of Israel* (2 Samuel 21:17) and *you are my
 lamp, Yahweh* (22:29); it comes back for David at 15:4 and 2 Kings 8:19 (not yet ingested). See [[Ahijah's Torn Garment]] and [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]. Source: stored WEB 2 Samuel 21:17; 22:29; 1 Kings 11:36. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *A lamp for his children always* — 2 Kings 8:19
+
+The last *lamp* for David in Kings: *as he promised him to give to him a lamp for his children always* (8:19), after
+1 Kings 11:36 and 15:4. The WLC writes *nîr*. It is given for the third time to a king who has not earned it, and this
+time it keeps Judah. See [[Jehoram King of Judah]] and
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]. Source: stored WEB 1 Kings 11:36; 15:4; 2 Kings 8:19.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:4; *as the light of the morning, when the sun rises, a morning without clouds*.
@@ -593,6 +600,7 @@ lamp, Yahweh* (22:29); it comes back for David at 15:4 and 2 Kings 8:19 (not yet
 - [[Samson at Gaza]] — Judges 16:2–3; *until morning light*, and Samson gone *at midnight*.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:12; *Yahweh has said that he would dwell in the thick darkness*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:36; *that David my servant may have a lamp always before me in Jerusalem*.
+- [[Jehoram King of Judah]] — 2 Kings 8:19; *a lamp for his children always*.
 
 ## Related themes
 

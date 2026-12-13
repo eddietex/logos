@@ -76,3 +76,9 @@ adopted.
 Sources: stored WEB 1 Kings 22:1–50. WEB 2 Chronicles 14:3, 5; 15:17; 17:1–19; 18:1; 19:1–11; 20:1–37; 21:1 checked at
 bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
+
+### The reign after
+
+His son's reign is compared the same way on [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]. The peace
+with Israel that this page records without a verdict in Kings (22:44) has become a marriage there: *for he married Ahab's
+daughter* (2 Kings 8:18). Source: stored WEB 1 Kings 22:44; 2 Kings 8:18.

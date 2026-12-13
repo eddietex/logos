@@ -999,6 +999,14 @@ Israel, sick in Samaria, sent to inquire of Baal Zebub, and was asked *Is it bec
 The king of Syria calls himself the prophet's *son* (8:9). Yahweh, through the prophet, names Syria's next king (8:13).
 See [[Hazael Kills Ben Hadad]] and [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]]. Source: stored WEB 2 Kings 8:7–15; 1:2–3.
 
+### *Edom revolted from under the hand of Judah* — 2 Kings 8:20–22
+
+Edom, held by David's house since David (2 Samuel 8:14) and ruled by a deputy under Jehoshaphat (1 Kings 22:47), *made a
+king over themselves*, and is free *to this day* (8:20–22). The phrase *from under the hand* is the one Israel used of
+its own deliverance from Egypt and Syria (Exodus 18:10; 2 Kings 13:5; 17:7). See [[Jehoram King of Judah]] and
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]. Source: stored WEB Exodus 18:10; 2 Samuel 8:14;
+1 Kings 22:47; 2 Kings 8:20–22; 13:5; 17:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1391,6 +1399,7 @@ See [[Hazael Kills Ben Hadad]] and [[No God in Israel - 1 Samuel 17.46, 1 Kings 
   and not retaken.
 - [[Naaman Healed]] — 2 Kings 5:1–19; a Syrian commander healed; *no God in all the earth, but in Israel*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:8–13; the king of Syria inquires of Yahweh; *you will be king over Syria*.
+- [[Jehoram King of Judah]] — 2 Kings 8:20–22; Edom *made a king over themselves*, free *to this day*.
 
 ## Related themes
 

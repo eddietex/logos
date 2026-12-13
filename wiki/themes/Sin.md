@@ -977,6 +977,16 @@ is the one the narrator uses at the fall of Samaria: *they didn't depart from th
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Deuteronomy 10:20; 2 Kings 3:3; 17:22.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *In the way of the kings of Israel* — 2 Kings 8:18
+
+*He did that which was evil in Yahweh's sight* (8:18) — the first king of Judah in 2 Kings to be given it, and measured
+not by David but by *the way of the kings of Israel, as did Ahab's house*, a phrase the WLC uses only of him and of Ahaz
+(16:3), and in Chronicles. Kings does not say what the way was. The revolts that follow (8:20–22) use *pāšaʿ*, the
+ordinary word for transgression; Kings does not connect them to the verdict, and Chronicles does (*because he had
+forsaken Yahweh*, 2 Chronicles 21:10). See [[Jehoram King of Judah]]. Source: stored WEB 2 Kings 8:18–22; 16:3. WEB
+2 Chronicles 21:10 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb),
+2026-12-12.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1310,6 +1320,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 - [[Ahaziah King of Israel]] — 1 Kings 22:52–53; *in which he made Israel to sin*; *provoked Yahweh, the God of Israel,
   to anger*.
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam … He didn't depart from them*.
+- [[Jehoram King of Judah]] — 2 Kings 8:18; *He did that which was evil in Yahweh's sight*; *in the way of the kings of Israel*.
 
 ## Related themes
 

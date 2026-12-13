@@ -288,6 +288,21 @@ without saying when. See [[The Campaign Against Moab]],
 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### *Edom revolted from under the hand of Judah* — 2 Kings 8:20–22
+
+In the days of Jehoshaphat's son, *Edom revolted from under the hand of Judah, and made a king over themselves* (8:20):
+the end of *There was no king in Edom. A deputy ruled* (1 Kings 22:47), and of Edom's service since David garrisoned it
+(2 Samuel 8:14). *Pāšaʿ* is Kings' verb for a subject people's break (1 Kings 12:19; 2 Kings 1:1; 3:5, 7), and *from under
+the hand* is elsewhere Israel's phrase for its own deliverance (Exodus 18:10; 2 Kings 13:5; 17:7). Jehoram crosses to
+[[Zair]] with his chariots and is surrounded by *the Edomites*; he breaks out by night, and *the people fled to their
+tents* (8:21), the end of a lost battle elsewhere in the WLC. *So Edom revolted from under the hand of Judah to this day*
+(8:22) — the sentence Kings wrote for Israel's revolt from David's house (1 Kings 12:19). Isaac's *you shall shake his
+yoke from off your neck* (Genesis 27:40) is the only text that foretells it; Kings does not cite it. See
+[[Jehoram King of Judah]], [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]], and
+[[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]]. Source: stored WEB Genesis 27:40; Exodus 18:10; 2 Samuel
+8:14; 1 Kings 12:19; 22:47; 2 Kings 1:1; 3:5, 7; 8:20–22; 13:5; 17:7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *all the Edomites became servants to David*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:9, 18, 22; *Doeg the Edomite* reports to Saul and kills the priests of Nob.
@@ -349,6 +364,7 @@ checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScript
 - [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]]
 - [[The Campaign Against Moab]] — 2 Kings 3:8–26; *the way of the wilderness of Edom*; *the king of Edom*; water *by
   the way of Edom*.
+- [[Jehoram King of Judah]] — 2 Kings 8:20–22; *Edom revolted from under the hand of Judah, and made a king over themselves*.
 
 ## Related places
 
@@ -367,6 +383,7 @@ checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScript
 - [[Midian]] — struck by an Edomite king in the field of Moab at Genesis 36:35, in the only battle
   the chapter records
 - [[Kir Hareseth]] — the Moabite city whose king tried to break through to Edom's (2 Kings 3:26)
+- [[Zair]] — where Jehoram of Judah crossed against it (2 Kings 8:21)
 
 ## Events here
 
@@ -394,4 +411,5 @@ checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScript
 - Ruled by a deputy, with no king, in Jehoshaphat's reign — 1 Kings 22:47, [[Jehoshaphat King of Judah]].
 - [[The Campaign Against Moab]] — the three kings march round by its wilderness; the water comes by its way (2 Kings
   3:8–20).
-
+- Revolts from Judah and makes its own king; Jehoram's night breakout at Zair; free *to this day* — 2 Kings 8:20–22,
+  [[Jehoram King of Judah]].

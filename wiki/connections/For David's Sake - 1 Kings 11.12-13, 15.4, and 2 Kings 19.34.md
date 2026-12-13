@@ -15,7 +15,7 @@ tags: [connection]
   may have a lamp always before me in Jerusalem*
 - [[Abijam and Asa of Judah]] — **1 Kings 15:4** — *Nevertheless for David's sake, Yahweh his God gave him a lamp
   in Jerusalem*
-- **2 Kings 8:19** *(not yet ingested; WEB checked)* — *However Yahweh would not destroy Judah, for David his
+- [[Jehoram King of Judah]] — **2 Kings 8:19** *(now ingested; stored WEB)* — *However Yahweh would not destroy Judah, for David his
   servant's sake, as he promised him to give to him a lamp for his children always*
 - **2 Kings 19:34; 20:6; Isaiah 37:35** *(not yet ingested; WEB checked)* — *For I will defend this city to save it,
   for my own sake, and for my servant David's sake*
@@ -77,3 +77,14 @@ David's sake, Yahweh his God gave him a lamp in Jerusalem, to set up his son aft
 obedience, *because David did that which was right in Yahweh's eyes … except only in the matter of Uriah the Hittite*
 (15:5). The narrator names the exception in the sentence that relies on the rule. Source: stored WEB 1 Kings 11:36;
 15:3–5.
+
+### 2 Kings 8:19 now ingested
+
+In [[Jehoram King of Judah]] the phrase follows the worst verdict yet on a king of Judah — *in the way of the kings of
+Israel, as did Ahab's house* (8:18) — and for the first time what it keeps is *Judah*: *However Yahweh would not destroy
+Judah, for David his servant's sake, as he promised him to give to him a lamp for his children always* (8:19). The lamp
+of 11:36 and 15:4 is named for the last time in Kings. Chronicles' copy replaces *for David his servant's sake* with
+*because of the covenant that he had made with David*, and *Judah* with *David's house* (2 Chronicles 21:7). The verb,
+*lōʾ-ʾāḇâ YHWH ləhašḥîṯ*, is traced on [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source:
+stored WEB 1 Kings 11:36; 15:4; 2 Kings 8:18–19. WEB 2 Chronicles 21:7 checked at bible-api.com (`translation=web`),
+2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

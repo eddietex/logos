@@ -38645,3 +38645,80 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Isaiah 13:16; 38:9; Jeremiah 24:1; Hosea 10:14; 13:16; Amos 1:3–5, 13; 7:1; Nahum
 3:10; Psalm 137:9; Luke 19:41–44 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh`
 clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-12] ingest | 2 Kings 8.16-24 — Jehoram King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 8:16–24.
+Created [[Jehoram King of Judah]]. WLC checks: *bəḏereḵ malḵê yiśrāʾēl* only 2 Kings 8:18; 16:3; 2 Chronicles 21:6, 13
+(plural *bəḏarḵê* at 28:2); *ʿāśû bêṯ ʾaḥʾāḇ* and *baṯ ʾaḥʾāḇ* only 2 Kings 8:18 and 2 Chronicles 21:6; *bêṯ ʾaḥʾāḇ*
+in sixteen verses; *ʾāḇâ* + *šāḥaṯ* in four (Deuteronomy 10:10; 2 Kings 8:19; 13:23; 2 Chronicles 21:7); *lōʾ ʾāḇâ YHWH*
+in five (Deuteronomy 10:10; 23:6; 2 Kings 8:19; 24:4; 2 Chronicles 21:7); *nîr*/*nēr* (5216) in 2 Kings only at 8:19;
+*pāšaʿ* + *ʾĕḏôm* only 2 Kings 8:20, 22; 2 Chronicles 21:8, 10; *pāšaʿ* + *ʿaḏ hayyôm hazzeh* in five (1 Kings 12:19;
+2 Kings 8:22; 2 Chronicles 10:19; 21:10; Ezekiel 2:3); *mittaḥaṯ yaḏ* in seven (Exodus 18:10; 2 Kings 8:20, 22; 13:5;
+17:7; 2 Chronicles 21:8, 10); *ṣāʿîr* as a place (6811) only 8:21; *nûs* + *ləʾōhālāyw* at 1 Samuel 4:10; 2 Samuel 18:17;
+19:9; 2 Kings 8:21; 14:12; 2 Chronicles 25:22; *śārê hāreḵeḇ* at 1 Kings 22:31–33; 2 Kings 8:21; 2 Chronicles 18:30–32;
+21:9; *sēp̄er diḇrê hayyāmîm ləmalḵê yəhûḏâ* in fifteen verses (four in 1 Kings, eleven in 2 Kings from 8:23 to 24:5);
+*Yəhôrām* (3088) at 8:16 and *Yôrām* (3141) at 8:21, 23, 24 for the king of Judah. Stored WEB: of the fifteen opening
+frames for kings of Judah in 2 Kings, only Jehoram's (8:17) and Ahaz's (16:2) name no mother.
+
+New: people [[Athaliah (daughter of Ahab)]] and [[Ahaziah (son of Jehoram)]]; place [[Zair]]; connections
+[[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]] (`parallel`),
+[[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]] (`verbal-parallel`), and
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]] (`thread`). No new theme pages.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, War, and The Nations
+extended, Covenant, Marriage, Sin, Light and Darkness, and Burial and the Grave added; key people Jehoram (son of
+Jehoshaphat) and Jehoram (son of Ahab) extended, Jehoshaphat (son of Asa), Athaliah (daughter of Ahab), Ahaziah (son of
+Jehoram), and David added; key places Edom extended, Zair, Libnah (city), Jerusalem, and Zion added); people
+[[Jehoram (son of Jehoshaphat)]] ("ahead" paragraph marked ingested; new section), [[Jehoram (son of Ahab)]],
+[[Jehoshaphat (son of Asa)]], [[Ahab (son of Omri)]], and [[David]] (a section each); places [[Edom]],
+[[Libnah (city)]], [[Jerusalem]], [[Zion]] (a section each), and [[Zior]] (a note on Zair); themes
+[[Kingship and Empire]], [[Covenant]], [[Marriage]], [[Sin]], [[Light and Darkness]], [[War]], [[The Nations]], and
+[[Burial and the Grave]] (new section and key passage each); connections
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]] ("not yet ingested" entries linked; a section each),
+[[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]], and
+[[Jehoshaphat's Reign - 1 Kings 22.41-50 and 2 Chronicles 17.1-21.1]] (a section each). Indexes:
+[[books/index|Books]] (2 Kings 19 / 58); people (Athaliah (daughter of Ahab) and Ahaziah (son of Jehoram) new in A–E,
+Ahab and David extended; Jehoram (son of Jehoshaphat) rewritten, its "ahead" text replaced, and Jehoram (son of Ahab) and
+Jehoshaphat (son of Asa) extended in F–M); places (Zair new; Edom, Libnah (city), Jerusalem, Zion, Zior extended); themes
+(the eight above); connections (Jehoram's Reign new in I–N, Revolted to This Day new in O–S, Yahweh Would Not new in
+T–Z; No King in Edom, In the Way of His Father, and Jehoshaphat's Reign in I–N, For David's Sake in D–H, and Quench the
+Lamp and Slept with His Fathers in O–S extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 645
+passages, 607 people, 692 places, 88 themes, 1401 connections).
+
+Judgment calls: boundary kept as planned, 8:16–24 (8:25 opens Ahaziah's notice). Title kept from the plan, on the
+pattern of [[Jehoram King of Israel]]; no collision. *Ahab's daughter* given a page now, though unnamed until 8:26, as
+[[Athaliah (daughter of Ahab)]]: the qualifier follows 8:18 and 2 Chronicles 21:6 rather than 8:26's *daughter of Omri*,
+and is needed because 1 Chronicles 8:26 and Ezra 8:7 have other Athaliahs; the identification of 8:18 with 8:26 and
+*daughter* as *granddaughter* are flagged on her page, and the next ingest (8:25–29) should extend that page, not create
+another. [[Ahaziah (son of Jehoram)]] created now from 8:24, qualified against [[Ahaziah (son of Ahab)]]; Chronicles'
+*Jehoahaz* (2 Chronicles 21:17) recorded as a name, not a second page. [[Zair]] given its own page rather than filed on
+[[Zior]]. No page for *Judah* as a place (the wiki has none; not created for this pass). [[Elijah the Tishbite]] listed as
+not present and not revised, though Chronicles' letter is discussed on the passage and parallel pages. [[God]] not
+revised, following the practice of the 2 Kings ingests so far. Themes chosen: Kingship and Empire, Covenant, Marriage,
+Sin, Light and Darkness, War, The Nations, Burial and the Grave. Kept on the passage page rather than given connection
+pages: the two frames without a mother (8:17; 16:2); *fled to his tents* (1 Samuel 4:10; 2 Kings 14:12); *the captains
+of the chariots* (1 Kings 22:31–33); Libnah's later history (19:8; 23:31; 24:18); Matthew 1:8.
+
+Contradiction flagged and corrected in the open: none found against existing pages. Flagged against Chronicles, not
+resolved: *buried with his fathers in David's city* (8:24) against *not in the tombs of the kings* (2 Chronicles 21:20);
+Elijah's letter (2 Chronicles 21:12–15) after his taking up (2 Kings 2:11; 3:11–14); *to Zair* against *with his
+captains* (2 Chronicles 21:9); Ahaziah and Jehoahaz (2 Chronicles 21:17; 22:1). Flagged within Kings: the synchronisms
+of 1:17, 3:1, 8:16, 8:25, and 9:29, and the clause *Jehoshaphat being king of Judah then*.
+
+Flagged, recorded, and left open: whose *people* fled at 8:21, and whether the battle was an escape or a victory; where
+Zair was; to whom Libnah went over; whether Kings means the revolts as the cost of the verdict. Reported, not adopted:
+co-regency at 8:16; the clause as a scribal repetition (the Greek not checked); Zair as Zior or Seir; the breakout
+reading; *daughter of Omri* as *granddaughter*; Athaliah as Jezebel's daughter; the burial harmonization; Jehoahaz as
+Ahaziah; the explanations of Elijah's letter.
+
+Ketiv/Qere at 8:17 (*šānâ* / *šānîm*), no difference in sense. WEB and WLC agree in versification. Translation notes:
+*Jehoshaphat being king of Judah then* for the bare *wîhôšāp̄āṭ meleḵ yəhûḏâ*; *the people fled to their tents*, which
+does not say whose people; *a lamp for his children* for *nîr ləḇānāyw* (Chronicles *ûləḇānāyw*).
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 18:1; 21:1–22:4; 28:2; Micah 6:16; Matthew 1:8 checked at bible-api.com;
+nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

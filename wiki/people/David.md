@@ -1548,6 +1548,17 @@ Jehoshaphat is measured by Asa, not by David (22:43), and David enters his notic
 fathers in his father David's city* (22:50), Asa's words (15:24). *His father David* is now five generations back. See
 [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 15:24; 22:43, 50.
 
+### *For David his servant's sake* — 2 Kings 8:19, 24
+
+The worst verdict yet on a king of Judah — *in the way of the kings of Israel, as did Ahab's house* (8:18) — is followed
+by David: *However Yahweh would not destroy Judah, for David his servant's sake, as he promised him to give to him a lamp
+for his children always* (8:19). It is the last *lamp* for David in Kings (1 Kings 11:36; 15:4), and the object kept is
+now *Judah*, not a king's line. Chronicles writes *because of the covenant that he had made with David* (2 Chronicles
+21:7). Jehoram is buried *with his fathers in David's city* (8:24). See [[Jehoram King of Judah]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source: stored WEB 1 Kings 11:36; 15:4;
+2 Kings 8:18–24. WEB 2 Chronicles 21:7 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1944,6 +1955,7 @@ fathers in his father David's city* (22:50), Asa's words (15:24). *His father Da
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3–5, 11, 24; the lamp *for David's sake*; *except only in the matter of Uriah the Hittite*.
 - [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:50; *buried with his fathers in his father David's city*.
+- [[Jehoram King of Judah]] — 2 Kings 8:19, 24; *for David his servant's sake*; the lamp; *David's city*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

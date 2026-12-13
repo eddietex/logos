@@ -106,3 +106,11 @@ Chronicles 21:1). Ten verses after Ahab, killed in battle and given the formula 
 with no death narrated. See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 15:24; 22:40, 50. WEB 2
 Chronicles 21:1 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### 2 Kings 8:24 — Jehoram of Judah
+
+*Joram slept with his fathers, and was buried with his fathers in David's city; and Ahaziah his son reigned in his place*
+(8:24) — his father's formula (1 Kings 22:50), without *his father* before *David's city*. Chronicles gives the same king
+a death by disease, *no burning for him*, and a burial *in David's city, but not in the tombs of the kings* (2 Chronicles
+21:19–20). The formula *buried with his fathers* stands in Kings for a king Chronicles keeps out of the royal tombs;
+flagged on [[Jehoram King of Judah]], not resolved. Source: stored WEB 1 Kings 22:50; 2 Kings 8:24. WEB 2 Chronicles
+21:19–20 checked at bible-api.com (`translation=web`), 2026-12-12.

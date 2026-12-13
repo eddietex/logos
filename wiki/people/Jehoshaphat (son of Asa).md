@@ -129,6 +129,18 @@ the campaign ends with *great wrath against Israel* (3:27), unexplained. See [[T
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]. Source: stored WEB 1 Kings 22:7,
 32–33, 50; 2 Kings 3:1–27. WEB 2 Chronicles 19:2 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *Jehoshaphat being king of Judah then* — 2 Kings 8:16
+
+His son's accession is dated *in the fifth year of Joram the son of Ahab*, with three bare words after the date,
+*wîhôšāp̄āṭ meleḵ yəhûḏâ*, *and Jehoshaphat king of Judah*. They are read as a co-regency, the son reigning in the
+father's lifetime, or as a scribe's repetition of the *meleḵ yəhûḏâ* around them (both reported, neither adopted). By
+3:1 and his twenty-five years (1 Kings 22:42) his own death falls in Joram's seventh or eighth year; flagged, not
+resolved. His *peace with the king of Israel* (1 Kings 22:44) has become a marriage: his son *married Ahab's daughter*
+(8:18), and is measured by Ahab's house, not by his father. Chronicles says he *allied himself with Ahab* (2 Chronicles
+18:1) and that he gave the kingdom to Jehoram *because he was the firstborn* (21:3). See [[Jehoram King of Judah]] and
+[[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]. Source: stored WEB 1 Kings 22:42–44; 2 Kings 3:1;
+8:16–18. WEB 2 Chronicles 18:1; 21:3 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Asa — 1 Kings 15:24, [[Abijam and Asa of Judah]]
@@ -143,6 +155,7 @@ the campaign ends with *great wrath against Israel* (3:27), unexplained. See [[T
 - Dies and is buried in David's city; Jehoram succeeds — 22:50
 - Joins Jehoram of Israel and the king of Edom against Moab, *I am as you are*; asks for a prophet; Elisha speaks for
   his sake — 2 Kings 3:7–14, [[The Campaign Against Moab]]
+- Named in his son's accession, *Jehoshaphat being king of Judah then* — 2 Kings 8:16, [[Jehoram King of Judah]]
 
 ## Appears in
 
@@ -168,6 +181,8 @@ the campaign ends with *great wrath against Israel* (3:27), unexplained. See [[T
 - [[The Campaign Against Moab]] — 2 Kings 3:7–14; *I will go up. I am as you are*; *Isn't there a prophet of Yahweh
   here?*; *were it not that I respect the presence of Jehoshaphat*.
 - [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
+- [[Jehoram King of Judah]] — 2 Kings 8:16; *Jehoshaphat being king of Judah then*.
+- [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]
 
 ## Related people
 
@@ -185,6 +200,7 @@ the campaign ends with *great wrath against Israel* (3:27), unexplained. See [[T
 - [[King of Edom (of Jehoshaphat's time)]] — the third king of the Moab campaign, whose title 1 Kings 22:47
   complicates
 - [[Mesha (king of Moab)]] — the king against whom he marched (2 Kings 3:4–27)
+- [[Athaliah (daughter of Ahab)]] — his son's wife, *Ahab's daughter* (2 Kings 8:18)
 
 ## Themes associated
 

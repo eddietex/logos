@@ -267,6 +267,17 @@ him a murderer himself, as *son of* can, the text leaves open (both reported). S
 [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]. Source: stored WEB 1 Kings 21:19, 27–29; 2 Kings
 6:30–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *As did Ahab's house; for he married Ahab's daughter* — 2 Kings 8:18
+
+Ahab's house becomes a measure for a king of Judah. Jehoram son of Jehoshaphat *walked in the way of the kings of
+Israel, as did Ahab's house; for he married Ahab's daughter* (8:18). *Baṯ-ʾaḥʾāḇ* is in the WLC only there and in
+Chronicles' copy (2 Chronicles 21:6); the daughter is not named until her son's notice, *Athaliah the daughter of Omri*
+(8:26). The reason is a marriage, as Ahab's own verdict gave *he took as wife Jezebel* (1 Kings 16:31). Micah will name
+*all the works of Ahab's house* as kept in Jerusalem (Micah 6:16). See [[Jehoram King of Judah]] and
+[[Athaliah (daughter of Ahab)]]. Source: stored WEB 1 Kings 16:31; 2 Kings 8:18, 26. WEB 2 Chronicles 21:6; Micah 6:16
+checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -293,6 +304,7 @@ him a murderer himself, as *son of* can, the text leaves open (both reported). S
 - Goes up to Ramoth Gilead disguised; struck by an arrow drawn *at random*; held up in his chariot until evening and
   dies; buried in Samaria; the dogs lick his blood at the pool; *slept with his fathers* — 1 Kings 22:29–40,
   [[The Death of Ahab]]
+- His house the measure of a king of Judah; his daughter Jehoram of Judah's wife — 2 Kings 8:18, [[Jehoram King of Judah]]
 
 ## Appears in
 
@@ -360,6 +372,7 @@ him a murderer himself, as *son of* can, the text leaves open (both reported). S
 - [[The Campaign Against Moab]] — 2 Kings 3:5, 13; *when Ahab was dead*; *the prophets of your father*.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:32; not named; *this son of a murderer*.
 - [[Sackcloth on His Flesh - 1 Kings 21.27 and 2 Kings 6.30]]
+- [[Jehoram King of Judah]] — 2 Kings 8:18; *as did Ahab's house; for he married Ahab's daughter*.
 
 ## Related people
 
@@ -390,6 +403,8 @@ him a murderer himself, as *son of* can, the text leaves open (both reported). S
 - [[Zedekiah (son of Chenaanah)]] — who makes him horns of iron (22:11)
 - [[Ahaziah (son of Ahab)]] — his son and successor (22:40)
 - [[Jehoram (son of Ahab)]] — his second son, who succeeds Ahaziah (2 Kings 1:17; 3:1)
+- [[Athaliah (daughter of Ahab)]] — his daughter, by 2 Kings 8:18; married to Jehoram of Judah
+- [[Jehoram (son of Jehoshaphat)]] — his son-in-law (2 Kings 8:18)
 
 ## Themes associated
 

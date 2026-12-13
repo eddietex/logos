@@ -358,6 +358,13 @@ scene of him in his own capital. Chronicles has his prayer *in Yahweh's house, b
 Jerusalem with joy* (2 Chronicles 20:5, 27). See [[Jehoshaphat King of Judah]]. Source: stored WEB 1 Kings 22:2–42. WEB
 2 Chronicles 20:5, 27 checked at bible-api.com (`translation=web`), 2026-12-12.
 
+### *He reigned eight years in Jerusalem* — 2 Kings 8:17
+
+Jehoram of Judah *reigned eight years in Jerusalem* (8:17); the city is named only in the formula. Chronicles has him
+make *the inhabitants of Jerusalem play the prostitute* (2 Chronicles 21:11, 13), and has *the inhabitants of Jerusalem*
+make his youngest son king (22:1). See [[Jehoram King of Judah]]. Source: stored WEB 2 Kings 8:17. WEB 2 Chronicles
+21:11, 13; 22:1 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -435,6 +442,7 @@ Jerusalem with joy* (2 Chronicles 20:5, 27). See [[Jehoshaphat King of Judah]]. 
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 25; *the city which Yahweh had chosen*; Shishak comes up against it.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:2–4, 10; *a lamp in Jerusalem … to establish Jerusalem*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:42; *he reigned twenty-five years in Jerusalem*.
+- [[Jehoram King of Judah]] — 2 Kings 8:17; *He reigned eight years in Jerusalem*.
 
 ## Related places
 
@@ -500,4 +508,4 @@ Jerusalem with joy* (2 Chronicles 20:5, 27). See [[Jehoshaphat King of Judah]]. 
   shields carried when the king goes into Yahweh's house — 1 Kings 14:21–28, [[Rehoboam's Reign in Judah]]
 - Abijam and Asa reign; *a lamp in Jerusalem* for David's sake — 1 Kings 15:1–24
 - Jehoshaphat reigns twenty-five years — 1 Kings 22:42, [[Jehoshaphat King of Judah]]
-
+- Jehoram of Judah reigns eight years — 2 Kings 8:17, [[Jehoram King of Judah]]

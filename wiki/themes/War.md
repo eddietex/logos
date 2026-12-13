@@ -1497,6 +1497,14 @@ not narrate Hazael doing these four things; it narrates his wars (10:32–33; 12
 [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB 2 Kings 8:7–15; 10:32–33; 12:17; 13:3–7, 22;
 15:16. WEB Hosea 13:16; Amos 1:13 checked at bible-api.com, 2026-12-12.
 
+### *The Edomites who surrounded him* — 2 Kings 8:21
+
+Jehoram crosses to [[Zair]] *and all his chariots with him*, is surrounded, *rose up by night, and struck the Edomites
+who surrounded him, and the captains of the chariots; and the people fled to their tents* (8:21). *Fled … to his tents*
+is otherwise in the WLC the end of a lost battle (1 Samuel 4:10; 2 Kings 14:12), and the outcome is Edom's (8:22): a
+breakout, not a victory, is the common reading (reported, not adopted). See [[Jehoram King of Judah]]. Source: stored
+WEB 1 Samuel 4:10; 2 Kings 8:20–22; 14:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1787,6 +1795,7 @@ not narrate Hazael doing these four things; it narrates his wars (10:32–33; 12
   siege.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6–16; the Syrian camp abandoned at a sound; a feared ambush; the camp plundered.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:12; strongholds, young men, little ones, pregnant women; *the evil that you will do*.
+- [[Jehoram King of Judah]] — 2 Kings 8:21; surrounded at Zair; a night breakout; *the people fled to their tents*.
 
 ## Related themes
 

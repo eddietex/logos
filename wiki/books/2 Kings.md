@@ -327,6 +327,23 @@ who held the cloth the text does not name. See
 [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]], and
 [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]].
 
+[[Jehoram King of Judah]] (8:16–24) is the first full notice 2 Kings gives a king of Judah, and the first in which
+a king of Judah is measured by the north. [[Jehoram (son of Jehoshaphat)]] begins to reign *in the fifth year of Joram
+the son of Ahab*, with the bare clause *Jehoshaphat being king of Judah then* read as a co-regency or a scribe's
+repetition (8:16; the synchronisms of 1:17, 3:1, 8:25, and 9:29 flagged); eight years in [[Jerusalem]], and no mother
+named (8:17). *He walked in the way of the kings of Israel, as did Ahab's house; for he married Ahab's daughter* (8:18) —
+[[Athaliah (daughter of Ahab)]], named at 8:26 — and the next sentence keeps Judah: *Yahweh would not destroy Judah, for
+David his servant's sake, as he promised him to give to him a lamp for his children always* (8:19), the last lamp in
+Kings. [[Edom]] *revolted from under the hand of Judah, and made a king over themselves*; Jehoram crosses to [[Zair]], is
+surrounded, breaks out by night, and *the people fled to their tents* — *to this day*, in the words of Israel's revolt
+from David's house (1 Kings 12:19); [[Libnah (city)]] revolts with it (8:20–22). The source is named for Judah for the
+first time in the book, and he is buried *with his fathers in David's city* (8:23–24); Chronicles adds the murdered
+brothers, Elijah's letter, and a burial *not in the tombs of the kings*, flagged. See
+[[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]],
+[[Revolted to This Day - 1 Kings 12.19 and 2 Kings 8.22]],
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]], and
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]].
+
 ## Structure
 
 1. **Elijah and Elisha** (1–8) — Ahaziah and Baal Zebub; the whirlwind and the mantle; Elisha at Jericho and Bethel;
@@ -369,7 +386,7 @@ merge, or reorder them freely.
 - [x] [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–20
 - [x] [[The Shunammite's Land Restored]] — 2 Kings 8:1–6
 - [x] [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–15
-- [ ] Jehoram King of Judah — 2 Kings 8:16–24
+- [x] [[Jehoram King of Judah]] — 2 Kings 8:16–24
 - [ ] Ahaziah King of Judah — 2 Kings 8:25–29
 - [ ] Jehu Anointed King — 2 Kings 9:1–13
 - [ ] Jehu Kills Joram and Ahaziah — 2 Kings 9:14–29
@@ -425,10 +442,11 @@ merge, or reorder them freely.
   not strike them* (6:22)
 - [[Kingship and Empire]] — *the king has said, "Come down!"*; the closing frame, and a successor *because he had no
   son* (1:9, 11, 17–18); *If Yahweh doesn't help you, where could I get help for you?* (6:27); *Restore all that was
-  hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15)
+  hers* (8:6); *you will be king over Syria*; *Hazael reigned in his place* (8:13, 15);
+  the first full notice of a king of Judah; Edom *made a king over themselves* (8:16–24)
 - [[War]] — the alliance, the march, the rout, the land ruined, the siege broken off (3:6–27); camps betrayed, Dothan
   surrounded, captives spared, the raids ended (6:8–23); Samaria besieged (6:24–25); the camp abandoned at a sound and
-  plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12)
+  plundered (7:6–16); strongholds, young men, little ones, pregnant women foretold (8:12); surrounded at Zair, a night breakout (8:21)
 - [[Signs and Wonders]] — water without wind or rain; the water *red as blood* (3:17–22); *made the iron float* (6:6); horses and chariots of fire; an army blinded and its eyes opened (6:17–20); *the Lord had made the army of the Syrians to hear* (7:6); *all the great things that Elisha has done* (8:4)
 - [[Sacrifice and Offering]] — *about the time of offering the sacrifice*; the firstborn on the wall (3:20, 27)
 - [[The Poor and the Vulnerable]] — a prophet's widow and her sons, and the creditor at the door (4:1); *Alas, my
@@ -456,7 +474,7 @@ merge, or reorder them freely.
 - [[Clean and Unclean]] — *Go and wash in the Jordan seven times … and you shall be clean* (5:10–14); *a leper, as white
   as snow* (5:27); four lepers at the gate (7:3)
 - [[The Nations]] — a Syrian commander: *no God in all the earth, but in Israel* (5:15);
-  the king of Syria inquires of Yahweh (8:8)
+  the king of Syria inquires of Yahweh (8:8); Edom revolts *from under the hand of Judah* (8:20–22)
 - [[Forgiveness]] — *In this thing may Yahweh pardon your servant* (5:18)
 - [[Deception]] — *My master has sent me*; *Your servant went nowhere* (5:22, 25); *This is not the way, neither is this
   the city* (6:19); *He told me that you would surely recover* (8:14)
@@ -475,6 +493,11 @@ merge, or reorder them freely.
 - [[Land and Sojourning]] — *stay for a while wherever you can*; seven years in the land of the Philistines; *her house
   and … her land* (8:1–6)
 - [[Providence]] — *as he was telling … behold, the woman* (8:5)
+- [[Covenant]] — *for David his servant's sake, as he promised him to give to him a lamp* (8:19)
+- [[Marriage]] — *for he married Ahab's daughter* (8:18)
+- [[Sin]] — *in the way of the kings of Israel, as did Ahab's house* (8:18)
+- [[Light and Darkness]] — *a lamp for his children always* (8:19)
+- [[Burial and the Grave]] — *buried with his fathers in David's city* (8:24)
 
 ## Key people
 - [[Ahaziah (son of Ahab)]] — falls through the lattice; sends to Baal Zebub; dies at Elijah's word (1:2–17)
@@ -488,8 +511,10 @@ merge, or reorder them freely.
   and who asks *My father, shall I strike them?* and feasts the Syrians (6:21–23); hears the mothers' case on the wall,
   wears sackcloth beneath, and swears against Elisha's head (6:26–31); suspects an ambush, *Go and see*; sets the
   captain over the gate (7:12–17); asks Gehazi for Elisha's *great things*, hears the Shunammite, and restores her land
-  (8:4–6)
-- [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17)
+  (8:4–6);
+  his fifth year the date of Jehoram of Judah's accession (8:16)
+- [[Jehoram (son of Jehoshaphat)]] — by whose second year the accession is dated (1:17);
+  reigns eight years; *in the way of the kings of Israel*; Edom and Libnah revolt; buried in David's city (8:16–24)
 - [[Mesha (king of Moab)]] — *a sheep breeder*; rebels; offers his firstborn on the wall (3:4–5, 26–27)
 - [[Elisha]] — *who poured water on the hands of Elijah*; the musician; the trenches (2:1–25; 3:11–19); *there is a prophet
   in Israel*; *Go and wash in the Jordan*; *I will receive none*; *Go in peace* (5:8–19); *Didn't my heart go with
@@ -530,6 +555,10 @@ merge, or reorder them freely.
 - [[Four Lepers (at Samaria)]] — *Why do we sit here until we die?*; the empty camp; *Today is a day of good news*
   (7:3–10)
 - [[The Hittites]] — *the kings of the Hittites*, imagined as hired against Syria (7:6)
+- [[Jehoshaphat (son of Asa)]] — *I am as you are* (3:7); *Jehoshaphat being king of Judah then* (8:16)
+- [[Athaliah (daughter of Ahab)]] — *Ahab's daughter*, Jehoram of Judah's wife (8:18)
+- [[Ahaziah (son of Jehoram)]] — *Ahaziah his son reigned in his place* (8:24)
+- [[David]] — *for David his servant's sake*; the lamp; *David's city* (8:19, 24)
 
 ## Key places
 - [[Moab (place)]] — *Moab rebelled against Israel* (1:1)
@@ -537,7 +566,7 @@ merge, or reorder them freely.
   Samaria* (6:20); besieged; the wall; *in the gate of Samaria* (6:24–7:1); the lepers at the gate; the captain
   trampled in it (7:3–20)
 - [[Ekron]] — *Baal Zebub, the god of Ekron* (1:2)
-- [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20)
+- [[Edom]] — *the way of the wilderness of Edom*; the water *by the way of Edom* (3:8, 20); revolts from Judah and makes its own king (8:20–22)
 - [[Kir Hareseth]] — *all they left was its stones*; the wall of the burnt offering (3:25–27)
 - [[Shunem]] — where Elisha turns in to eat bread (4:8); the Shunammite's house and field, restored (8:3–6)
 - [[Carmel (mountain)]] — where the Shunammite finds the man of God (4:25)
@@ -554,3 +583,7 @@ merge, or reorder them freely.
 - [[The Hill Country of Ephraim]] — where Gehazi's invented young men came from (5:22)
 - [[Egypt]] — *the kings of the Egyptians*, imagined (7:6)
 - [[The Land of the Philistines]] — where the Shunammite sojourns seven years (8:2–3)
+- [[Zair]] — where Jehoram crosses against Edom (8:21)
+- [[Libnah (city)]] — revolts *at the same time* (8:22)
+- [[Jerusalem]] — *He reigned eight years in Jerusalem* (8:17)
+- [[Zion]] — *David's city*, where Jehoram is buried (8:24)

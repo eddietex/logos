@@ -758,6 +758,15 @@ with a king. See [[Ahab King over Israel]], [[Jezebel (daughter of Ethbaal)]], a
 [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB Deuteronomy 7:3–4; 1 Kings
 11:1–5; 16:31; 21:25.
 
+### *For he married Ahab's daughter* — 2 Kings 8:18
+
+A king of Judah's verdict is given a marriage as its reason: *He walked in the way of the kings of Israel, as did Ahab's
+house; for he married Ahab's daughter* (8:18), as Ahab's was given *he took as wife Jezebel* (1 Kings 16:31) and
+Solomon's *his wives turned away his heart* (11:4). The marriage is the form Jehoshaphat's *peace with the king of
+Israel* took (1 Kings 22:44; *allied himself with Ahab*, 2 Chronicles 18:1). The wife is unnamed here; she is
+[[Athaliah (daughter of Ahab)]] by 8:26. See [[Jehoram King of Judah]]. Source: stored WEB 1 Kings 11:4; 16:31; 22:44;
+2 Kings 8:18, 26. WEB 2 Chronicles 18:1 checked at bible-api.com (`translation=web`), 2026-12-12.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1024,6 +1033,7 @@ with a king. See [[Ahab King over Israel]], [[Jezebel (daughter of Ethbaal)]], a
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–3; *loved many foreign women*; seven hundred wives and three
   hundred concubines; *his wives turned away his heart*.
 - [[Ahab King over Israel]] — 1 Kings 16:31; *he took as wife Jezebel the daughter of Ethbaal king of the Sidonians*.
+- [[Jehoram King of Judah]] — 2 Kings 8:18; *for he married Ahab's daughter*.
 
 ## Related themes
 
