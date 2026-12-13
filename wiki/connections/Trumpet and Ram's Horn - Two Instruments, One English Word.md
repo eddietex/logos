@@ -12,6 +12,7 @@ tags: [connection]
 - [[Gideon's Three Hundred]] — Judges 7:8; the three hundred keep the *šôpārôt* (now ingested).
 - [[The Sword of Yahweh and of Gideon]] — Judges 7:16–22; three hundred *šôpārôt* blown around the camp (now ingested).
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:28; Joab's *šôp̄ār* halting the pursuit of Israel (now ingested).
+- [[Jehu Anointed King]] — 2 Kings 9:13; the captains' *šôp̄ār*, *Jehu is king* (now ingested).
 
 - [[The Two Silver Trumpets]] — Numbers 10:1–10; *ḥăṣōṣərâ*
 - [[Israel at Mount Sinai]] — Exodus 19:13, 16, 19; *yôbēl* and *šôpār*
@@ -144,6 +145,16 @@ uproar?"* (1:41). The man who blew the horn to end three battles (2 Samuel 2:28;
 other side, at Adonijah's feast; it is the same phrase, *the sound of the trumpet*, as Absalom's signal (2 Samuel
 15:10). See [[Adonijah Takes Hold of the Altar]] and [[Joab Blew the Trumpet - 2 Samuel 2.28, 18.16, and 20.22]].
 Source: stored WEB 1 Kings 1:41; 2 Samuel 2:28; 15:10; 18:16; 20:22.
+
+### The horn for Jehu — 2 Kings 9:13
+
+In [[Jehu Anointed King]] the captains *blew the trumpet* — *wayyiṯqəʿû baššôp̄ār* — *saying, "Jehu is king"*
+(*mālaḵ yēhûʾ*, 9:13). *Mālaḵ* with the new king's name as the cry and the *šôp̄ār* stand together in the WLC only here
+and in Absalom's signal, *Absalom is king in Hebron* (2 Samuel 15:10). At Solomon's anointing the horn was blown with
+*Long live king Solomon* (1 Kings 1:34, 39). Jehu's horn, like Absalom's, proclaims a king while another reigns; unlike
+Absalom's, it follows a prophet's oil. See [[Garments Spread for a King - 2 Kings 9.13, Matthew 21.8, and Luke 19.36]].
+Source: stored WEB 2 Samuel 15:10; 1 Kings 1:34, 39; 2 Kings 9:13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.
 
 ## Significance
 

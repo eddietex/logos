@@ -64,6 +64,14 @@ Jehu. When it passed back from Syria to Israel after 1 Kings 22:3, Kings does no
 8:28–29; 9:1–4, 14. WEB 2 Chronicles 22:5–6 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Go to Ramoth Gilead* — 2 Kings 9:1–13
+
+Elisha sends the young prophet with the oil *to Ramoth Gilead* (9:1, 4). *The captains of the army were sitting* there
+(9:5) — Joram's army, holding the city against Hazael while the king is in Jezreel (9:14–15) — and one of them, Jehu, is
+taken into an inner room, anointed, and acclaimed king on the stairs (9:6–13). The city where Ahab went up to fall (1
+Kings 22:20) is where the man who ends his house is made king. When Israel took it back from Syria, Kings does not say.
+See [[Jehu Anointed King]]. Source: stored WEB 1 Kings 22:20; 2 Kings 9:1–15.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -74,6 +82,7 @@ Jehu. When it passed back from Syria to Israel after 1 Kings 22:3, Kings does no
 - [[The Death of Ahab]] — 1 Kings 22:29–36; the battle; the king of Israel struck.
 - [[Ahaziah King of Judah]] — 2 Kings 8:28–29; *to war against Hazael king of Syria at Ramoth Gilead*; *at Ramah*.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
+- [[Jehu Anointed King]] — 2 Kings 9:1–13; *go to Ramoth Gilead*; the captains of the army; Jehu anointed and acclaimed.
 
 ## Related places
 - [[Gilead]] · [[The Jordan]]
@@ -93,3 +102,5 @@ Jehu. When it passed back from Syria to Israel after 1 Kings 22:3, Kings does no
   22:29–36, [[The Death of Ahab]]
 - Joram of Israel and Ahaziah of Judah fight Hazael there; *the Syrians wounded Joram* — 2 Kings 8:28–29,
   [[Ahaziah King of Judah]]
+- Jehu anointed in an inner room by a young prophet Elisha sends, and acclaimed king by the captains of the army —
+  2 Kings 9:1–13, [[Jehu Anointed King]]

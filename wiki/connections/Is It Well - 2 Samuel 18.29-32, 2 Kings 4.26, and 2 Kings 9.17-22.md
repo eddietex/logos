@@ -94,3 +94,12 @@ servant and asks *Hăšālôm*, *Is all well?*; Gehazi answers *Šālôm*, *All 
 *My master has sent me* (5:21–22). At the Shunammite's door the one who said *šālôm* was hiding grief; here the one who
 says it is hiding greed. See [[Gehazi]] and [[Naaman the Syrian]]. Source: stored WEB 2 Kings 4:26; 5:21–22. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 9:11 now ingested
+
+The day of Jehu's five questions begins before the ride to Jezreel. In [[Jehu Anointed King]] the first is asked of
+Jehu by his fellow officers when the young prophet has fled: *Hăšālôm*, *Is all well? Why did this mad fellow come to
+you?* (9:11). Jehu does not answer *šālôm*; he deflects, *You know the man and how he talks*, and then tells them he has
+been anointed king (9:11–12). The question is asked, as at the Shunammite's door and on Naaman's road, of one who has
+something to hide; and the answer, when it comes, is the start of a death. The other four (9:17, 18, 22, 31) are not yet
+ingested. Source: stored WEB 2 Kings 9:11–12, 17–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

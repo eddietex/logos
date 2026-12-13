@@ -104,6 +104,18 @@ Unnamed, as in 3:2: Elisha sends Jehoram *to the prophets of your mother*. Her p
 the Asherah, who eat at Jezebel's table* (1 Kings 18:19), with the prophets of Baal she fed. See
 [[The Campaign Against Moab]]. Source: stored WEB 1 Kings 18:19; 2 Kings 3:2, 13.
 
+### *At the hand of Jezebel* — 2 Kings 9:7, 10
+
+Not on stage; named twice in the oracle spoken over Jehu. Yahweh will *avenge the blood of my servants the prophets,
+and the blood of all the servants of Yahweh, at the hand of Jezebel* (9:7) — the killing told only in report at 1 Kings
+18:4, 13 — and *The dogs will eat Jezebel on the plot of ground of Jezreel, and there shall be no one to bury her* (9:10),
+Elijah's sentence (21:23) with *ḥēleq*, *plot*, where 21:23 had *ḥēl*, *rampart*. The blood named is the prophets', not
+Naboth's. Revelation's *he has avenged the blood of his servants at her hand* (19:2) uses the same structure of the
+great prostitute, in the book that names a Jezebel at Thyatira (2:20). See [[Jehu Anointed King]] and
+[[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]]. Source: stored WEB 1 Kings
+18:4, 13; 21:23; 2 Kings 9:7, 10. WEB Revelation 2:20; 19:2 checked at bible-api.com, 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - Married to Ahab king of Israel — 1 Kings 16:31, [[Ahab King over Israel]]
@@ -115,6 +127,8 @@ the Asherah, who eat at Jezebel's table* (1 Kings 18:19), with the prophets of B
   [[Ahaziah King of Israel]]
 - *Not like his father, and like his mother*: Jehoram's verdict measures him by her, unnamed — 2 Kings 3:2,
   [[Jehoram King of Israel]]
+- Named in the oracle over Jehu: the prophets' blood avenged *at the hand of Jezebel*; the dogs to eat her on the plot
+  of Jezreel — 2 Kings 9:7, 10, [[Jehu Anointed King]]
 
 ## Appears in
 
@@ -135,6 +149,8 @@ the Asherah, who eat at Jezebel's table* (1 Kings 18:19), with the prophets of B
 - [[Jehoram King of Israel]] — 2 Kings 3:2; *but not like his father, and like his mother*.
 - [[The Pillar of Baal Put Away and Broken Down - 2 Kings 3.2 and 10.26-27]]
 - [[The Campaign Against Moab]] — 2 Kings 3:13; *the prophets of your mother*, unnamed.
+- [[Jehu Anointed King]] — 2 Kings 9:7, 10; *at the hand of Jezebel*; *the dogs will eat Jezebel*.
+- [[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]]
 
 ## Related people
 
@@ -150,6 +166,7 @@ the Asherah, who eat at Jezebel's table* (1 Kings 18:19), with the prophets of B
 - [[Ahaziah (son of Ahab)]] — Ahab's son, who walked *in the way of his mother* (22:52); her son is not stated
 - [[Jehoram (son of Ahab)]] — her son, *your mother Jezebel* (2 Kings 9:22); *not like his father, and like his
   mother* (3:2)
+- [[Jehu (son of Nimshi)]] — anointed to avenge the prophets' blood *at the hand of Jezebel* (2 Kings 9:7)
 
 ## Themes associated
 

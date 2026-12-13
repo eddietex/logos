@@ -75,6 +75,13 @@ The sentence once spoken against Baasha, *I will make your house like the house 
 turn the measure for Ahab's: *like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of
 Ahijah* (21:22). See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 16:3; 21:22.
 
+### *Like the house of Baasha the son of Ahijah* — 2 Kings 9:9
+
+Repeated in the oracle over Jehu, word for word from 1 Kings 21:22: *I will make Ahab's house like the house of Jeroboam
+the son of Nebat, and like the house of Baasha the son of Ahijah* (9:9). The man who destroyed Jeroboam's house by
+conspiracy (1 Kings 15:27–29) is now the second precedent for the next. See [[Jehu Anointed King]]. Source: stored WEB
+1 Kings 15:27–29; 21:22; 2 Kings 9:9.
+
 ## Timeline / key events
 
 - At war with Asa all their days; fortifies Ramah; withdraws to Tirzah when Ben Hadad strikes the north — 1 Kings
@@ -100,6 +107,7 @@ Ahijah* (21:22). See [[Naboth's Vineyard]]. Source: stored WEB 1 Kings 16:3; 21:
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:11–13; *Zimri destroyed all the house of Baasha*.
 - [[Provoked to Anger with Their Vanities - Deuteronomy 32.21, 1 Kings 16.13, 26, and Jeremiah 8.19]]
 - [[Naboth's Vineyard]] — 1 Kings 21:22; *like the house of Baasha the son of Ahijah*.
+- [[Jehu Anointed King]] — 2 Kings 9:9; *like the house of Baasha the son of Ahijah*.
 
 ## Related people
 

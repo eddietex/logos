@@ -38790,3 +38790,78 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; 2 Chronicles 18:33; 19:2; 21:5, 20; 22:1–9; Nehemiah 6:18; 13:28; Psalm 19:5 checked
 at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
 pages).
+
+## [2026-12-12] ingest | 2 Kings 9.1-13 — Jehu Anointed King
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 9:1–13.
+Created [[Jehu Anointed King]]. WLC checks: *pak* (6378) only 1 Samuel 10:1; 2 Kings 9:1, 3; *ʾaḥaḏ mibbənê
+hannəḇîʾîm* only 1 Kings 20:35; 2 Kings 9:1; *ʾĕlîšāʿ hannāḇîʾ* only 2 Kings 6:12; 9:1; *ḥeḏer bəḥeḏer* only 1 Kings
+20:30; 22:25; 2 Chronicles 18:24; 2 Kings 9:2; *nûs* with *deleṯ* only 2 Kings 9:3, 10; *hannaʿar hannaʿar* only 9:4;
+*dāḇār lî ʾēleḵā* only Judges 3:19, 20; 1 Kings 2:14; 2 Kings 9:5; *māšaḥ*, *meleḵ*, *ʿam*, and *YHWH* together only 1
+Samuel 15:1; 2 Kings 9:6; *nāqam*, *dām*, and *ʿeḇeḏ* together only Deuteronomy 32:43; 2 Kings 9:7; *my/his servants the
+prophets* in Kings at 9:7; 17:13, 23; 21:10; 24:2; *kəḇêṯ yārāḇʿām* only 1 Kings 16:3, 7; 21:22; 2 Kings 9:9; *ʾên*
+with *qōḇēr* (qal) only 2 Kings 9:10; Psalm 79:3; *məšuggāʿ* (7696) only Deuteronomy 28:34; 1 Samuel 21:15, 16; 2 Kings
+9:11; Jeremiah 29:26; Hosea 9:7; *śîaḥ* (7879) at 1 Samuel 1:16; 1 Kings 18:27; 2 Kings 9:11 and in Job, Psalms, and
+Proverbs; *gerem* (1634) only Genesis 49:14; 2 Kings 9:13; Job 40:18; Proverbs 17:22; 25:15; *beḡeḏ* with *taḥaṯ* only
+Leviticus 15:10; 16:32; 2 Kings 9:13; Isaiah 51:6; *mālaḵ* with *šôp̄ār* only 2 Samuel 15:10; 2 Kings 9:13; *hăšālôm* in
+2 Kings 9 at 9:11, 17, 18, 22, 31.
+
+New: person [[The Young Prophet (at Ramoth Gilead)]]; connections
+[[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]] (`verbal-parallel`),
+[[Anointed and Sent to Strike - 1 Samuel 15.1-3 and 2 Kings 9.6-7]] (`verbal-parallel`),
+[[I Have a Message for You - Judges 3.19-20, 1 Kings 2.14, and 2 Kings 9.5]] (`verbal-parallel`),
+[[This Mad Fellow - 1 Samuel 21.14-15, 2 Kings 9.11, Jeremiah 29.26, and Hosea 9.7]] (`word-study`), and
+[[Garments Spread for a King - 2 Kings 9.13, Matthew 21.8, and Luke 19.36]] (`thread`). No new places or themes.
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Judgment, and Kingship
+and Empire extended, Vengeance added; key people Elisha and Sons of the Prophets extended, Jehu (son of Nimshi), The
+Young Prophet (at Ramoth Gilead), Ahab (son of Omri), and Jezebel (daughter of Ethbaal) added; key places Ramoth and
+Jezreel extended); people [[Jehu (son of Nimshi)]] ("ahead" paragraph replaced by a section; a new "ahead" for 9:14–37
+and 10:30), [[Elisha]] ("ahead" section replaced), [[Sons of the Prophets]] (intro sentence revised; a section),
+[[Jezebel (daughter of Ethbaal)]], [[Ahab (son of Omri)]], [[Jeroboam (son of Nebat)]], [[Baasha]], and
+[[Jehoram (son of Ahab)]] (a section each); places [[Ramoth]] and [[Jezreel]] (a section each); themes
+[[Kingship and Empire]], [[Prophecy and Vision]], [[Judgment]], and [[Vengeance]] (a section and key passage each);
+connections [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]],
+[[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]],
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]],
+[[The Dogs Will Eat - 1 Kings 14.11, 16.4, 21.24, and 2 Kings 9.36]],
+[[Belt on the Waist - Exodus 12.11, 1 Kings 18.46, 2 Kings 4.29, and Luke 12.35]],
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]],
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]], and
+[[They Killed Your Prophets - 1 Kings 18.4, 19.10, Nehemiah 9.26, and Romans 11.3]] (passage entry linked where it was
+plain text, and a section each). Indexes: [[books/index|Books]] (2 Kings 21 / 58); people (The Young Prophet new in N–Z;
+Jehu, Jezebel, Jeroboam, and Jehoram (son of Ahab) extended in F–M; Elisha, Ahab, and Baasha in A–E; Sons of the
+Prophets in N–Z); places (Ramoth, Jezreel); themes (the four above); connections (Avenge the Blood and Anointed and Sent
+new in A–C, Garments Spread new in D–H, I Have a Message new in I–N, This Mad Fellow new in T–Z; the eight above
+extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 647 passages, 608 people, 692 places, 88
+themes, 1409 connections).
+
+Judgment calls: boundary kept as planned, 9:1–13 — Elisha's commission, the anointing, and the acclamation; 9:14 names
+the conspiracy and repeats 8:28–29 to open the ride to Jezreel. Title kept from the plan; no collision. The anointer
+given a person page, qualified by place on the pattern of [[The Wounded Prophet (at the wayside)]]; no page for Jehu's
+father Jehoshaphat son of Nimshi, for Nimshi, or for *the captains of the army*. Ehud, Eglon, Adonijah, Bathsheba,
+Saul, Samuel, David, Achish, and Absalom are named on the new connection pages but their person pages were not revised:
+none appears in 9:1–13. [[God]] not revised, following the practice of the 2 Kings ingests so far. Themes chosen:
+Kingship and Empire, Prophecy and Vision, Vengeance, Judgment. Given connection pages: the avenging of the servants'
+blood; the anointing followed by an order to strike; Ehud's *word for you*; *məšuggāʿ*; the garments under the king.
+Kept on the passage page rather than given connection pages: *ḥeḏer bəḥeḏer*; the three versions of the word (9:3,
+6–10, 12); *śîaḥ*; *gerem hammaʿălôṯ*; *my servants the prophets* in Kings.
+
+Contradiction flagged and corrected in the open: none found against existing pages. Recorded, not resolved: whose blood
+is avenged on Ahab's house — the prophets' and Yahweh's servants' (9:7) or Naboth's (1 Kings 21:19; 2 Kings 9:26);
+Yahweh's commendation of Jehu (10:30) against Hosea's *I will avenge the blood of Jezreel on the house of Jehu* (Hosea
+1:4), flagged ahead for 10:28–36.
+
+Flagged, recorded, and left open: the Horeb commission given to Elijah carried out by a man Elisha sends; why the young
+man must flee; whether the oracle of 9:6–10 was Elisha's or came in the room; what *gerem hammaʿălôṯ* names; the doubled
+*naʿar*. Reported, not adopted: Elisha acting as Elijah's heir; *hannaʿar hannaʿar* as dittography or *the prophet's
+servant*; the young man as Jonah son of Amittai (later tradition); the readings of *gerem hammaʿălôṯ*.
+
+No Ketiv/Qere in 9:1–13. WEB and WLC agree in versification (1 Samuel 21:14–15 WEB is WLC 21:15–16). Translation notes:
+*Put your belt on your waist* for *ḥăḡōr moṯneyḵā*; *an inner room* for *ḥeḏer bəḥeḏer*; *Is all well?* for *hăšālôm*;
+*the top of the stairs* for *gerem hammaʿălôṯ*; *Jehu is king* for *mālaḵ yēhûʾ*.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; Hosea 1:4; 9:7; Jeremiah 29:26; Psalm 93:1; Isaiah 52:7; Matthew 21:7–9; Mark
+11:7–10; Luke 19:35–38; John 10:20; Acts 26:24; Revelation 2:20; 6:10; 19:1–2 checked at bible-api.com; nothing fetched
+into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

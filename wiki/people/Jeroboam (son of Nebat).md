@@ -204,6 +204,13 @@ removal of a pillar of Baal: Baal touched, Jeroboam kept, as Jehu will do at ful
 [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB 2 Kings 3:2–3; 10:28–29. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Like the house of Jeroboam the son of Nebat* — 2 Kings 9:9
+
+His house is the measure a third time: the oracle over Jehu repeats Elijah's *I will make Ahab's house like the house of
+Jeroboam the son of Nebat, and like the house of Baasha* (9:9; 1 Kings 21:22). *Kəḇêṯ yārāḇʿām* is in the WLC only at
+1 Kings 16:3, 7; 21:22, and 2 Kings 9:9. See [[Jehu Anointed King]]. Source: stored WEB 1 Kings 16:3, 7; 21:22; 2 Kings
+9:9. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -269,6 +276,7 @@ removal of a pillar of Baal: Baal touched, Jeroboam kept, as Jehu will do at ful
 - [[Ahaziah King of Israel]] — 1 Kings 22:52; *in the way of Jeroboam the son of Nebat, in which he made Israel to sin*.
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam the son of Nebat*.
 - [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]
+- [[Jehu Anointed King]] — 2 Kings 9:9; *like the house of Jeroboam the son of Nebat*.
 
 ## Related people
 

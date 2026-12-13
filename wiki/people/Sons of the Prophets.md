@@ -11,7 +11,8 @@ nine times in 2 Kings (2:3, 5, 7, 15; 4:1, 38; 5:22; 6:1; 9:1), all in the Elija
 companies are placed at Bethel (2 Kings 2:3) and at Jericho (2:5), and one of them has a widow and children (4:1, [[The Widow's Oil]]).
 In a famine they sit before Elisha at Gilgal and are fed (4:38–41, [[Death in the Pot]]), and they are very likely the
 hundred men fed from twenty loaves (4:42–44, [[A Hundred Men Fed]]).
-Elisha later sends one of them to anoint Jehu (9:1). The 2 Kings references after 4:44 are not yet ingested.
+Elisha's last errand for one of them is the anointing of Jehu (9:1), the company's last appearance by name in
+Kings.
 
 Unqualified, because the phrase names one recurring company within one narrative span and no other page shares the
 name. The earlier *band of prophets* and *company of the prophets* of Samuel's time use different words (*ḥeḇel
@@ -118,6 +119,16 @@ say. See [[The Floating Axe Head]], [[The Place Is Too Small - 2 Kings 6.1-2 and
 [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]. Source: stored WEB 2 Kings 4:1, 38; 6:1–7. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *One of the sons of the prophets* — 2 Kings 9:1
+
+The company's last appearance by name in Scripture. *Elisha the prophet called one of the sons of the prophets* —
+*ʾaḥaḏ mibbənê hannəḇîʾîm*, in the WLC only here and at 1 Kings 20:35 — and sent him with a vial of oil to anoint Jehu
+(9:1–10). The first named act of a son of the prophets in Kings was a sentence on Ahab (1 Kings 20:35–42); the last is
+the anointing of the man who will destroy his house. The one sent is called *the young man, even the young man, the
+prophet* (9:4), and Jehu's officers call him *this mad fellow* (9:11). See [[Jehu Anointed King]] and
+[[The Young Prophet (at Ramoth Gilead)]]. Source: stored WEB 1 Kings 20:35–42; 2 Kings 9:1–11. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-12.
+
 ## Timeline / key events
 
 - One of them asks his fellow to strike him, and condemns Ahab with a parable — 1 Kings 20:35–42,
@@ -135,6 +146,8 @@ say. See [[The Floating Axe Head]], [[The Place Is Too Small - 2 Kings 6.1-2 and
   [[Gehazi's Greed]]
 - Outgrow their place before Elisha; go with him to the Jordan to cut beams and build; one loses a borrowed axe head,
   and Elisha makes it float — 2 Kings 6:1–7, [[The Floating Axe Head]]
+- One of them sent by Elisha with a vial of oil to anoint Jehu at Ramoth Gilead — 2 Kings 9:1–10,
+  [[Jehu Anointed King]]
 
 ## Appears in
 
@@ -156,6 +169,7 @@ say. See [[The Floating Axe Head]], [[The Place Is Too Small - 2 Kings 6.1-2 and
   For it was borrowed*.
 - [[The Place Is Too Small - 2 Kings 6.1-2 and Isaiah 49.19-20]]
 - [[It Was Borrowed - Exodus 22.14, 1 Samuel 1.28, and 2 Kings 6.5]]
+- [[Jehu Anointed King]] — 2 Kings 9:1; *one of the sons of the prophets*, sent to anoint Jehu.
 
 ## Related people
 
@@ -168,6 +182,7 @@ say. See [[The Floating Axe Head]], [[The Place Is Too Small - 2 Kings 6.1-2 and
 - [[Obadiah (steward of Ahab)]] — who hid a hundred of Yahweh's prophets and fed them with bread (18:4, 13)
 - [[Prophet's Widow (of Elisha's time)]] — the widow of one of them (4:1)
 - [[Gehazi]] — who invents two of them to get Naaman's silver (5:22)
+- [[The Young Prophet (at Ramoth Gilead)]] — one of them, who anoints Jehu (9:1–10)
 
 ## Themes associated
 

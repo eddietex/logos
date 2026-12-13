@@ -1687,6 +1687,18 @@ the only one who will reign herself, *Athaliah reigned over the land* (11:3). Se
 [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]. Source: stored WEB 2 Kings 8:23–29; 9:27–28;
 11:3.
 
+### *Jehu is king* — 2 Kings 9:1–13
+
+A king made in secret against a king on the throne. Elisha's messenger anoints Jehu in an inner room at Ramoth Gilead,
+*king over the people of Yahweh, even over Israel* (9:6), with the vial of Saul's anointing (1 Samuel 10:1); the captains
+spread their cloaks under him on the stairs, blow the horn, and cry *mālaḵ yēhûʾ*, *Jehu is king* (9:13) — the horn and
+the cry of Absalom's revolt (2 Samuel 15:10), and the only acclamation in the Old Testament with garments put under the
+new king. The reigning king, Joram, is in Jezreel, and is not named. The anointing carries a command, *You must strike
+your master Ahab's house* (9:7), as Samuel's word to Saul carried *Now go and strike Amalek* (1 Samuel 15:1–3). See
+[[Jehu Anointed King]], [[Anointed and Sent to Strike - 1 Samuel 15.1-3 and 2 Kings 9.6-7]], and
+[[Garments Spread for a King - 2 Kings 9.13, Matthew 21.8, and Luke 19.36]]. Source: stored WEB 1 Samuel 10:1; 15:1–3;
+2 Samuel 15:10; 2 Kings 9:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2058,6 +2070,7 @@ the only one who will reign herself, *Athaliah reigned over the land* (11:3). Se
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:13–15; *you will be king over Syria*; *Hazael reigned in his place*.
 - [[Jehoram King of Judah]] — 2 Kings 8:16–24; the first full notice of a king of Judah in 2 Kings; Edom *made a king over themselves*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:25–29; a frame opened and not closed; the first queen mother named in 2 Kings.
+- [[Jehu Anointed King]] — 2 Kings 9:1–13; a king anointed in an inner room and acclaimed by the army, *Jehu is king*.
 
 ## Related themes
 

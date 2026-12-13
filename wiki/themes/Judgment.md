@@ -1493,6 +1493,16 @@ text does not say the forty-two died, or give the reason for the judgment beyond
 [[Forty-Two - 2 Kings 2.24, 10.14, and Judges 12.6]]. Source: stored WEB Leviticus 26:22; 1 Kings 13:24; 20:36; 2
 Kings 2:23–24; 17:25. WEB Ezekiel 5:17; 14:15 checked at bible-api.com, 2026-12-12.
 
+### *The whole house of Ahab will perish* — 2 Kings 9:7–10
+
+Elijah's sentence on Ahab's house and on Jezebel (1 Kings 21:21–24), deferred *to his son's day* (21:29), is spoken
+again over the man who will carry it out: *everyone who urinates against a wall*, *like the house of Jeroboam … and like
+the house of Baasha*, *the dogs will eat Jezebel … and there shall be no one to bury her* (9:8–10). For the first time
+the sentence on a northern house is given to a named executor at his anointing, with a reason — *that I may avenge the
+blood of my servants the prophets* (9:7). See [[Jehu Anointed King]] and
+[[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]. Source: stored WEB 1 Kings 21:21–29; 2
+Kings 9:7–10.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -1977,6 +1987,8 @@ Kings 2:23–24; 17:25. WEB Ezekiel 5:17; 14:15 checked at bible-api.com, 2026-1
   the king dies at the word.
 - [[Elisha Mocked at Bethel]] — 2 Kings 2:24; two bears out of the woods maul forty-two of the youths who mocked the
   prophet.
+- [[Jehu Anointed King]] — 2 Kings 9:7–10; Elijah's sentence on Ahab's house and Jezebel repeated over the man anointed to carry it
+  out.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

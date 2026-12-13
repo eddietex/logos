@@ -17,9 +17,9 @@ tags: [connection]
 - [[Elijah at Horeb]] — **1 Kings 19:15–16** — *anoint Hazael to be king over Syria. Anoint Jehu the son of Nimshi to
   be king over Israel; and anoint Elisha … to be prophet in your place* — the commission the vial of 2 Kings 9 carries
   out for Jehu; see [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]
-- **2 Kings 9:1–3, 6** — Elisha to one of the sons of the prophets: *take this vial of oil in your hand … Then take the
+- [[Jehu Anointed King]] — **2 Kings 9:1–3, 6** — Elisha to one of the sons of the prophets: *take this vial of oil in your hand … Then take the
   vial of oil, and pour it on his head, and say, 'Yahweh says, "I have anointed you king over Israel"'*; *he poured the
-  oil on his head* (WEB checked; not yet ingested)
+  oil on his head* (stored WEB)
 
 ## Analysis
 
@@ -69,3 +69,15 @@ Sources: stored WEB Exodus 30:25–30; 1 Samuel 9:16, 27; 10:1, 6, 10, 24; 11:15
 1:34–45. Checked at bible-api.com (`translation=web`), 2026-12-10, not stored: 2 Kings 9:1–3, 6, 13; 1 Chronicles 29:22.
 2 Kings 9:10 recalled, not checked. Hebrew from the WLC (OpenScriptures morphhb), all 39 files `Gen` through `Mal`;
 occurrence claims cover those files.
+
+### 2 Kings 9:1–13 now ingested
+
+Read in place in [[Jehu Anointed King]], the table holds, and the 9:10 entry, recalled above, is confirmed: *Then he
+opened the door and fled*. Two details add to it. The private anointing is a room within a room, *ḥeḏer bəḥeḏer*
+(9:2), elsewhere in the WLC only where Ben Hadad and Zedekiah hide (1 Kings 20:30; 22:25); and the public acclamation
+that follows uses the horn and the cry of Absalom's revolt, *mālaḵ*, *is king* (9:13; 2 Samuel 15:10), not Solomon's
+*Long live king Solomon* (1 Kings 1:34, 39). The vial anoints the first king of Israel and the king who ends Ahab's
+house; and the prophet's words over both are followed by an order to strike (1 Samuel 15:1–3; 2 Kings 9:6–7); see
+[[Anointed and Sent to Strike - 1 Samuel 15.1-3 and 2 Kings 9.6-7]]. Source: stored WEB 1 Samuel 10:1; 15:1–3; 2
+Samuel 15:10; 1 Kings 1:34, 39; 20:30; 22:25; 2 Kings 9:1–13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-12.

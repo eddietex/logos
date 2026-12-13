@@ -16,7 +16,7 @@ tags: [connection]
   didn't leave him a single one who urinates on a wall among his relatives or his friends.*
 - [[Naboth's Vineyard]] — **1 Kings 21:21** — Elijah against Ahab: *I will cut off from Ahab everyone who
   urinates against a wall*.
-- **2 Kings 9:8** *(WEB checked; not yet ingested)* — Elisha's young prophet to Jehu against Ahab's house: *I will cut
+- [[Jehu Anointed King]] — **2 Kings 9:8** — Elisha's young prophet to Jehu against Ahab's house: *I will cut
   off from Ahab everyone who urinates against a wall*.
 
 ## Analysis
@@ -100,3 +100,13 @@ The next verse makes the chain explicit: *like the house of Jeroboam … and lik
 the first two, this one is partly deferred: *I will not bring the evil in his days; but … in his son's day* (21:29).
 See [[Naboth's Vineyard]] and [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB
 1 Kings 14:10; 21:21–22, 29. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### 2 Kings 9:8 now ingested
+
+In [[Jehu Anointed King]] the sentence of 1 Kings 21:21–22 is spoken a second time against Ahab's house, nearly word for
+word — *I will cut off from Ahab everyone who urinates against a wall, both him who is shut up and him who is left at
+large in Israel. I will make Ahab's house like the house of Jeroboam … and like the house of Baasha* (9:8–9) — with one
+clause added before it, *For the whole house of Ahab will perish*, *wəʾāḇaḏ kol-bêṯ ʾaḥʾāḇ*, and without Ahijah's
+*sweep away*. It is the only use of the idiom spoken to the man who will carry it out, at his anointing: *You must strike
+your master Ahab's house* (9:7). The sixth and last use in the WLC. Source: stored WEB 1 Kings 21:21–22; 2 Kings 9:7–9.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

@@ -73,6 +73,14 @@ will eat Jezebel by the rampart of Jezreel* (1 Kings 21:1, 23); the notice leave
 rides to it (9:15–17, not yet ingested). See [[Ahaziah King of Judah]]. Source: stored WEB 1 Kings 21:1, 23; 2 Kings
 8:29; 9:15–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *On the plot of ground of Jezreel* — 2 Kings 9:10
+
+The oracle over Jehu at Ramoth Gilead names the town for Jezebel's death: *The dogs will eat Jezebel on the plot of
+ground of Jezreel, and there shall be no one to bury her* (9:10). *Bəḥēleq yizrəʿeʾl*, *the portion of Jezreel*, where
+Elijah said *bəḥēl*, *by the rampart* (1 Kings 21:23); *ḥēleq* with Jezreel is in the WLC only at 9:10, 36, 37. The king
+of Israel is lying there wounded (8:29) as the oracle is spoken. See [[Jehu Anointed King]]. Source: stored WEB 1 Kings
+21:23; 2 Kings 8:29; 9:10, 36–37. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:4; *the news came about Saul and Jonathan out of Jezreel*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:9; one of the territories of Ishbosheth's kingdom.
@@ -84,6 +92,7 @@ rides to it (9:15–17, not yet ingested). See [[Ahaziah King of Judah]]. Source
 - [[Ahaziah King of Judah]] — 2 Kings 8:29; *returned to be healed in Jezreel*; *went down to see Joram … in
   Jezreel*.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
+- [[Jehu Anointed King]] — 2 Kings 9:10; *the dogs will eat Jezebel on the plot of ground of Jezreel*.
 
 ## Related places
 - [[The Jordan]] — see the same tribal register.
@@ -107,3 +116,4 @@ rides to it (9:15–17, not yet ingested). See [[Ahaziah King of Judah]]. Source
   Ahab takes possession and is met there by Elijah — 1 Kings 21:1–24, [[Naboth's Vineyard]]
 - Joram returns there wounded to be healed, and Ahaziah of Judah goes down to see him — 2 Kings 8:29,
   [[Ahaziah King of Judah]]
+- Named in the oracle over Jehu as the place where the dogs will eat Jezebel — 2 Kings 9:10, [[Jehu Anointed King]]

@@ -335,10 +335,17 @@ no oil, no command, no rebuke. See [[Hazael Kills Ben Hadad]],
 4:27; 5:16; 8:7–15. WEB Amos 7:1; Jeremiah 24:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
-### Ahead — not yet ingested
+### *Take this vial of oil in your hand* — 2 Kings 9:1–3
 
-He sends the prophet who anoints Jehu (2 Kings 9:1–3). See
-[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]].
+*Elisha the prophet* — the title the WLC gives him only here and at 6:12 — *called one of the sons of the prophets*
+and sends him to Ramoth Gilead, girded, with a vial of oil and a script of one sentence: *Yahweh says, "I have anointed
+you king over Israel"*, and then *open the door, flee, and don't wait* (9:1–3). He does not go himself, and gives no
+reason. The command at Horeb to anoint Jehu was Elijah's (1 Kings 19:16); Kings does not say it passed to Elisha, and
+records that Elisha sent the oil. Of the three Horeb commissions, this is the one done with oil and the word *anoint*.
+It is his last act on stage until his deathbed (13:14). See [[Jehu Anointed King]],
+[[The Young Prophet (at Ramoth Gilead)]], and
+[[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 1 Kings 19:16; 2
+Kings 6:12; 9:1–3; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## Timeline / key events
 
@@ -385,6 +392,8 @@ He sends the prophet who anoints Jehu (2 Kings 9:1–3). See
 - At Damascus, asked by Hazael for the sick Ben Hadad *Will I recover?*; *You will surely recover; however … he will
   surely die*; weeps; names the evil Hazael will do; *you will be king over Syria* — 2 Kings 8:7–13,
   [[Hazael Kills Ben Hadad]]
+- Sends one of the sons of the prophets with a vial of oil to anoint Jehu at Ramoth Gilead — 2 Kings 9:1–3,
+  [[Jehu Anointed King]]
 
 ## Appears in
 
@@ -491,6 +500,7 @@ He sends the prophet who anoints Jehu (2 Kings 9:1–3). See
   Syria*.
 - [[He Wept Over What Was Coming - 2 Kings 8.11-12 and Luke 19.41-44]]
 - [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]
+- [[Jehu Anointed King]] — 2 Kings 9:1–3; *Elisha the prophet*; *take this vial of oil in your hand*.
 
 ## Related people
 

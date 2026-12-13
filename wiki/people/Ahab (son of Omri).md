@@ -290,6 +290,16 @@ gone with Jehoshaphat, and the son is struck there as the father was — *wayyak
 [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 21:29; 22:29–35;
 2 Kings 8:18, 25–29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *You must strike your master Ahab's house* — 2 Kings 9:6–10
+
+The day Elijah named, *in his son's day* (1 Kings 21:29), is set in motion while that son lies wounded in Jezreel. The
+young prophet anoints Jehu and charges him: *You must strike your master Ahab's house … For the whole house of Ahab
+will perish* (9:7–8), and repeats Elijah's sentence nearly word for word — *everyone who urinates against a wall*, *like
+the house of Jeroboam … like the house of Baasha* (9:8–9; 1 Kings 21:21–22). *Your master*: Jehu had ridden behind Ahab
+(9:25). *Wəʾāḇaḏ kol-bêṯ ʾaḥʾāḇ*, *the whole house of Ahab will perish*, is new to the sentence. See
+[[Jehu Anointed King]] and [[Everyone Who Urinates on a Wall - David's Vow and the Judgments of Kings]]. Source: stored
+WEB 1 Kings 21:21–22, 29; 2 Kings 9:6–10, 25. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -319,6 +329,8 @@ gone with Jehoshaphat, and the son is struck there as the father was — *wayyak
 - His house the measure of a king of Judah; his daughter Jehoram of Judah's wife — 2 Kings 8:18, [[Jehoram King of Judah]]
 - His house the measure of his grandson, *the son-in-law of Ahab's house*; his son wounded at Ramoth Gilead — 2 Kings
   8:27–29, [[Ahaziah King of Judah]]
+- His house sentenced again in the oracle over Jehu, *the whole house of Ahab will perish* — 2 Kings 9:7–9,
+  [[Jehu Anointed King]]
 
 ## Appears in
 
@@ -390,6 +402,7 @@ gone with Jehoshaphat, and the son is struck there as the father was — *wayyak
 - [[Ahaziah King of Judah]] — 2 Kings 8:25–29; *Ahab's house*, three times; *Joram the son of Ahab*.
 - [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
+- [[Jehu Anointed King]] — 2 Kings 9:7–9; *your master Ahab's house*; *the whole house of Ahab will perish*.
 
 ## Related people
 

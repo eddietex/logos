@@ -12,6 +12,8 @@ tags: [connection]
 - [[Elijah at Horeb]] — **1 Kings 19:10, 14** — *the children of Israel have forsaken your covenant, thrown down
   your altars, and killed your prophets with the sword. I, even I only, am left; and they seek my life, to take it
   away*
+- [[Jehu Anointed King]] — **2 Kings 9:7** — *that I may avenge the blood of my servants the prophets, and the blood of
+  all the servants of Yahweh, at the hand of Jezebel* (stored WEB)
 - **2 Chronicles 24:20–21** — Zechariah son of Jehoiada: *Because you have forsaken Yahweh, he has also forsaken you*;
   *They conspired against him, and stoned him with stones at the commandment of the king in the court of Yahweh's
   house* (WEB checked; not yet ingested)
@@ -72,3 +74,13 @@ checked at bible-api.com, 2026-12-11.
   Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: *hāraḡ* + *nāḇîʾ* in a verse at 1 Kings 18:13; 19:1,
   10, 14; 2 Chronicles 28:9; Hosea 6:5; Lamentations 2:20; Nehemiah 9:26; *hiḵrîṯ* + *nāḇîʾ* only 1 Kings 18:4 and
   Zechariah 13:2.
+
+### 2 Kings 9:7 — the prophets' blood avenged
+
+The killing reported at 1 Kings 18:4, 13 and lamented at 19:10, 14 is named again as the reason for Jehu's anointing:
+*You must strike your master Ahab's house, that I may avenge the blood of my servants the prophets, and the blood of all
+the servants of Yahweh, at the hand of Jezebel* (9:7). Elijah at Horeb said *I, even I only, am left*, and was told to
+anoint Jehu (19:10, 16); the answer to the complaint is this vengeance, given at the anointing. *My servants the
+prophets* is here first in Kings. See [[Jehu Anointed King]] and
+[[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]]. Source: stored WEB 1 Kings
+18:4, 13; 19:10, 14, 16; 2 Kings 9:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.

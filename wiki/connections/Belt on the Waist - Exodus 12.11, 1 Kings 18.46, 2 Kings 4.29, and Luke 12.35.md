@@ -15,7 +15,7 @@ tags: [connection]
   waist.* … *It's Elijah the Tishbite* (stored WEB)
 - [[The Shunammite's Son]] — **2 Kings 4:29; 9:1** — Elisha to Gehazi, *Tuck your cloak into your belt, take my
   staff in your hand, and go your way*; to one of the sons of the prophets, *Put your belt on your waist, take this
-  vial of oil in your hand, and go* (4:29 stored WEB, ingested; 9:1 WEB checked, not yet ingested)
+  vial of oil in your hand, and go* (4:29 and 9:1 stored WEB, ingested; 9:1 in [[Jehu Anointed King]])
 - **Jeremiah 1:17** — *You therefore put your belt on your waist, arise, and say to them all that I command you* (WEB
   checked; not yet ingested)
 - **Luke 12:35** — *Let your waist be dressed and your lamps burning* (WEB checked; not yet ingested)
@@ -83,3 +83,10 @@ in your hand* (Exodus 12:11, *maqqel*; here *mišʿeneṯ*), and adds the charge
 [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]]. Elijah girded himself and ran before the king with *Yahweh's
 hand* on him (1 Kings 18:46); Elisha's servant is girded and sent, and the errand fails (4:31). The belt marks haste,
 not power. Source: stored WEB Exodus 12:11; 1 Kings 18:46; 2 Kings 4:29–31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 9:1 now ingested
+
+In [[Jehu Anointed King]] Elisha's second girding sends a messenger with *this vial of oil in your hand* where the first
+sent Gehazi with *my staff in your hand* (4:29), and adds the order the first lacked, *flee, and don't wait* (9:3). The
+staff failed to wake the child; the oil makes a king. As before, the belt marks haste, and the errand is done by the one
+sent, not by the prophet. Source: stored WEB 2 Kings 4:29–31; 9:1–3, 10.

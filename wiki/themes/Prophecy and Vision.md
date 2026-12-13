@@ -736,6 +736,17 @@ a double word and in the Ketiv as a single one (*You will not surely recover*). 
 [[Anoint Hazael, Jehu, and Elisha - 1 Kings 19.15-17, 2 Kings 8.13, and 9.6]]. Source: stored WEB 2 Kings 8:7–15. WEB Amos 7:1; Jeremiah 24:1
 checked at bible-api.com, 2026-12-12.
 
+### Three versions of one word — 2 Kings 9:1–12
+
+Elisha gives the young prophet one sentence to say, *Yahweh says, "I have anointed you king over Israel"* (9:3). In the
+room the prophet says five verses: the anointing *over the people of Yahweh*, a command to strike Ahab's house, the
+avenging of the prophets' blood, and Elijah's sentence on the house and on Jezebel repeated (9:6–10). Jehu, pressed by
+his fellows, reports only the first sentence (9:12). Whether the oracle was Elisha's, given and not reported, or came
+to the young man in the room, the text does not say. The officers call the prophet *this mad fellow* (9:11), the word
+later used of prophets by those who would silence them (Jeremiah 29:26; Hosea 9:7). See [[Jehu Anointed King]] and
+[[This Mad Fellow - 1 Samuel 21.14-15, 2 Kings 9.11, Jeremiah 29.26, and Hosea 9.7]]. Source: stored WEB 2 Kings
+9:1–12. WEB Jeremiah 29:26; Hosea 9:7 checked at bible-api.com, 2026-12-12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1049,6 +1060,7 @@ checked at bible-api.com, 2026-12-12.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:16–20; *according to Yahweh's word*; *as the man of God had said*; the word repeated in full.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–2; the seven-year famine foretold; *according to the man of God's word*.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10–13; *Yahweh has shown me*, twice; a death and a kingdom foretold.
+- [[Jehu Anointed King]] — 2 Kings 9:3, 6–12; the script, the oracle, and the report; *this mad fellow*.
 
 ## Related themes
 

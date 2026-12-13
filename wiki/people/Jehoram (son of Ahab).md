@@ -172,6 +172,13 @@ Chronicles 22:6. The WLC calls him *Yôrām* throughout 8:25–29. See [[Ahaziah
 2 Kings 1:2; 3:1; 8:7, 25–29; 9:15, 29. WEB 2 Chronicles 22:5–6 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### Not named — 2 Kings 9:1–13
+
+While he lies in Jezreel *to be healed* (8:29), his army's captains at Ramoth Gilead make one of their own king. The
+oracle over Jehu does not name him: it names *your master Ahab's house*, *the whole house of Ahab* (9:7–8), of which he
+is the head, and his mother Jezebel (9:7, 10). The next verse names him: *So Jehu … conspired against Joram* (9:14). See
+[[Jehu Anointed King]]. Source: stored WEB 2 Kings 8:29; 9:1–14.
+
 ## Timeline / key events
 
 - Succeeds his brother Ahaziah, *because he had no son* — 2 Kings 1:17, [[Ahaziah Inquires of Baal Zebub]]
@@ -229,6 +236,7 @@ Chronicles 22:6. The WLC calls him *Yôrām* throughout 8:25–29. See [[Ahaziah
   in Jezreel*.
 - [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]
 - [[Ahaziah's Reign - 2 Kings 8.25-29, 9.27-29, and 2 Chronicles 22.1-9]]
+- [[Jehu Anointed King]] — 2 Kings 9:1–13; not named; the head of *Ahab's house*, in Jezreel while Jehu is made king.
 
 ## Related people
 

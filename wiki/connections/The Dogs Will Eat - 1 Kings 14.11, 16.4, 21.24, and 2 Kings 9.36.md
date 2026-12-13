@@ -16,7 +16,7 @@ tags: [connection]
   descendants who die in the city; and he who dies of his in the field, the birds of the sky will eat*
 - [[Naboth's Vineyard]] — **1 Kings 21:19, 23–24** — against Jezebel and Ahab: *The dogs will eat he who dies of
   Ahab in the city; and the birds of the sky will eat he who dies in the field*
-- **2 Kings 9:10, 36** *(not yet ingested; WEB checked)* — *The dogs will eat Jezebel on the plot of ground of
+- [[Jehu Anointed King]] — **2 Kings 9:10, 36** *(9:10 ingested; 9:36 stored WEB, not yet ingested)* — *The dogs will eat Jezebel on the plot of ground of
   Jezreel,
   and there shall be no one to bury her*; and its fulfilment, *This is Yahweh's word*
 - **Jeremiah 15:3; 16:4** *(not yet ingested; WEB checked)* — *the dogs to tear, the birds of the sky*; *they will not
@@ -105,3 +105,13 @@ and 21:29 had deferred the evil to *his son's day*. The formula names no prophet
 Kings 1:17, WEB checked). See [[The Pool of Samaria]] and
 [[An Arrow in the Chariot - 1 Kings 22.34 and 2 Kings 9.23-24]]. Source: stored WEB 1 Kings 21:19, 29; 22:37–38. WEB 2
 Kings 1:17 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), 2026-12-12.
+
+### 2 Kings 9:10 now ingested
+
+In [[Jehu Anointed King]] Elijah's word on Jezebel is repeated over Jehu at his anointing: *The dogs will eat Jezebel on
+the plot of ground of Jezreel, and there shall be no one to bury her* (9:10). Two changes from 1 Kings 21:23: *bəḥēleq*,
+*on the plot*, for *bəḥēl*, *by the rampart*, the word 9:36–37 will keep; and *wəʾên qōḇēr*, *and no one burying*, which
+makes explicit what the formula implied, the denial of burial (Deuteronomy 28:26). The participle with *ʾên* is otherwise
+in the WLC only at Psalm 79:3. The city-and-field half of the formula is not repeated; the dogs are given Jezebel alone.
+Source: stored WEB Deuteronomy 28:26; 1 Kings 21:23–24; 2 Kings 9:10, 36–37. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-12.

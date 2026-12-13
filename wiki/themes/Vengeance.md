@@ -387,7 +387,20 @@ See [[Ziba and Shimei]] and [[Let Him Curse - Shimei's Stones and the Reviled Wh
 the king today of Saul* (4:8), and David had them killed for it (4:9–12). The song gives vengeance to God; the
 murderers had claimed it for themselves. See [[David's Song of Deliverance]] and [[The Murder of Ishbosheth]]. Source: stored WEB 2 Samuel 22:47–48; 4:8–12.
 
+### *That I may avenge the blood of my servants the prophets* — 2 Kings 9:7
+
+The Song of Moses ends with God as avenger, *he will avenge the blood of his servants* (Deuteronomy 32:43); in the WLC
+*avenge*, *blood*, and *servants* stand together again only in the oracle over Jehu: *wəniqqamtî dəmê ʿăḇāḏay
+hannəḇîʾîm*, *that I may avenge the blood of my servants the prophets … at the hand of Jezebel* (2 Kings 9:7). The
+vengeance is Yahweh's — *I* — and the sword is given to a man, *You must strike*. Hosea will say the blood Jehu sheds is
+itself visited on his house (Hosea 1:4), and Revelation hears *he has avenged the blood of his servants at her hand*
+(19:2). See [[Jehu Anointed King]] and
+[[Avenge the Blood of His Servants - Deuteronomy 32.43, 2 Kings 9.7, and Revelation 19.2]]. Source: stored WEB
+Deuteronomy 32:43; 2 Kings 9:7. WEB Hosea 1:4; Revelation 19:2 checked at bible-api.com, 2026-12-12. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-12.
+
 ## Key passages
+- [[Jehu Anointed King]] — 2 Kings 9:7; *that I may avenge the blood of my servants the prophets*.
 - [[David's Song of Deliverance]] — 2 Samuel 22:48; *the God who executes vengeance for me*.
 - [[Ziba and Shimei]] — 2 Samuel 16:9–11; Abishai's *take off his head*, refused.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:7, 11; the clan's demand; *the avenger of blood* stopped by the king's oath.

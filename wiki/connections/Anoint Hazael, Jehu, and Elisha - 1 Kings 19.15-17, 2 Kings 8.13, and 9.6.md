@@ -13,8 +13,8 @@ tags: [connection]
 - [[The Call of Elisha]] — **1 Kings 19:19** — *Elijah went over to him, and put his mantle on him*
 - [[Hazael Kills Ben Hadad]] — **2 Kings 8:7–15** — Elisha at Damascus: *Yahweh has shown me that you will be king over
   Syria* (8:13); a wet cloth on Ben Hadad's face, *and Hazael reigned in his place* (8:15)
-- **2 Kings 9:1–10** — Elisha sends one of the sons of the prophets to Ramoth Gilead: *pour it on his head, and say,
-  "Yahweh says, 'I have anointed you king over Israel'"* (9:3, 6) (WEB checked; *not yet ingested*)
+- [[Jehu Anointed King]] — **2 Kings 9:1–10** — Elisha sends one of the sons of the prophets to Ramoth Gilead: *pour it on his head, and say,
+  "Yahweh says, 'I have anointed you king over Israel'"* (9:3, 6) (stored WEB)
 
 ## Analysis
 
@@ -74,3 +74,14 @@ the next verse sends Elisha's messenger to Ramoth Gilead to anoint Jehu (9:1–6
 wounded and dies by Jehu's (9:24), which can be read as *he who escapes from the sword of Hazael, Jehu will kill* (1
 Kings 19:17) fulfilled in its order (reported, not adopted); Kings does not cite Horeb here. See [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB 1 Kings 19:17;
 2 Kings 8:28–29; 9:1–6, 24.
+
+### 2 Kings 9:1–13 now ingested
+
+The third commission in order of fulfilment is told in [[Jehu Anointed King]], and it is the only one of the three done
+with oil and with the verb of Horeb: *məšaḥtîḵā*, *I have anointed you* (9:3, 6, 12), *māšaḥ* as at 1 Kings 19:15–16.
+The hand is neither Elijah's nor Elisha's. *Elisha the prophet* sends *one of the sons of the prophets* with a vial and
+a script (9:1–3), and the young man anoints Jehu in an inner room at Ramoth Gilead and flees (9:6–10); see
+[[The Young Prophet (at Ramoth Gilead)]]. The anointing is followed at once by the charge Horeb implied, the sword: *You
+must strike your master Ahab's house* (9:7). The flag above stands: Kings does not say that Elijah's commission passed
+to Elisha, or that a messenger's oil counts as Elijah's anointing; it records who poured. Source: stored WEB 1 Kings
+19:15–17; 2 Kings 9:1–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
