@@ -83,6 +83,7 @@ bible-api.com (`translation=web`), 2026-12-11 and 2026-12-13. Hebrew WLC (OpenSc
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] — 14:19
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23; *in the fifteenth year of Amaziah*, the synchronism for Jeroboam's
   accession, flagged against 15:1.
+- [[Azariah King of Judah]] — 2 Kings 15:1, 3; *according to all that his father Amaziah had done*, the measure of his son.
 
 ## Related people
 - [[Joash (son of Ahaziah)]] — his father (12:21)

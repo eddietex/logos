@@ -39766,3 +39766,73 @@ Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of t
 above. WEB from the stored books; Jonah 1:1–3; Hosea 1:1; Amos 1:1; 6:13–14; 7:9–11; Psalm 72:12; Lamentations 1:7;
 Isaiah 63:5; 2 Chronicles 26:2; Matthew 12:39–41; Luke 11:29–30 checked at bible-api.com; nothing fetched into `raw/`
 this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 15.1-7 — Azariah King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 15:1–7.
+Created [[Azariah King of Judah]]. WLC checks: *wayənaggaʿ YHWH* only Genesis 12:17 and 2 Kings 15:5; lemma 2669
+(*ḥop̄šîṯ*/*ḥop̄šûṯ*) only 2 Kings 15:5 and 2 Chronicles 26:21; lemma 2670 (*ḥop̄šî*) in seventeen verses, among them
+Psalm 88:6 (WLC) with *nigzārû*; lemma 3203 (*Jecoliah*) only 2 Kings 15:2 and 2 Chronicles 26:3; lemma 6879
+(*məṣōrāʿ*) in eighteen verses, in Kings 5:1, 11, 27; 7:3, 8; 15:5; *ʿaḏ-yôm mōṯ-* only Judges 13:7; 1 Samuel 15:35;
+2 Samuel 6:23; 20:3; 2 Kings 15:5; 2 Chronicles 26:21; Jeremiah 52:11, 34; *ḥămiššîm ûšətayim* only 2 Kings 15:2, 27;
+2 Chronicles 26:3; *šp̄ṭ ʾeṯ-* with *ʿam* only Exodus 18:13; 1 Kings 3:9; 2 Chronicles 1:10; 2 Kings 15:5 and its copy;
+*wayyiqbərû ʾōṯô* with *David's city* only 1 Kings 15:8; 2 Kings 9:28; 12:22 (WLC); 15:7, and with *ʿim-ʾăḇōṯāyw*
+directly after only 12:22 and 15:7; *ʿal-habbayiṯ* in Kings at 1 Kings 4:6; 16:9; 18:3; 2 Kings 10:5; 15:5; 18:18, 37;
+19:2; lemma 5838 with *king of Judah* at 2 Kings 15:1, 6, 8, 17, 23, 27 (and 2 Chronicles 22:6), lemma 5818 with it at
+15:13, 32; Isaiah 1:1; 7:1; Hosea 1:1; Amos 1:1; Zechariah 14:5.
+
+New: passage [[Azariah King of Judah]]; people [[Jecoliah]] and [[Jotham (son of Azariah)]]; connections
+[[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]] (`parallel`) and
+[[To the Day of His Death - Judges 13.7, 1 Samuel 15.35, 2 Samuel 6.23, and 2 Kings 15.5]] (`phrase`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Kingship and Empire, Clean and Unclean,
+Judgment, Idolatry, Sacrifice and Offering, Burial and the Grave, and Suffering extended; key people Azariah, Amaziah,
+and Jeroboam son of Joash extended, Jecoliah and Jotham added; key places Jerusalem and Zion extended); people
+[[Azariah (son of Amaziah)]] ("ahead" note replaced by a section; timeline, appears-in, related people, themes),
+[[Amaziah (son of Joash)]] and [[Jeroboam (son of Joash)]] (appears-in bullets), [[Jehoaddin]] (Jecoliah linked), and
+[[Jotham (son of Gideon)]] (the "not yet ingested" pointer to 15:7 now links the new Jotham); places [[Jerusalem]] and
+[[Zion]] (a section, appears-in, and event each); themes [[Kingship and Empire]], [[Clean and Unclean]], [[Judgment]],
+[[Idolatry]], [[Sacrifice and Offering]], [[Burial and the Grave]], and [[Suffering]] (a section and key passage each);
+connections [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] (bullet linked, a section),
+[[Evil, but Not Like - 2 Kings 3.2 and 17.2]] (bullet annotated),
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Your Heart Has Lifted You Up - Deuteronomy 17.20, 2 Kings 14.10, and 2 Chronicles 26.16]],
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]], [[Outside the Camp and Back Again - Leviticus 13 and 14]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]], and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]] (a section each),
+[[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]] ("not yet ingested" note replaced), and
+[[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]] (pointer to the son's reign). Indexes: [[books/index|Books]]
+(2 Kings 33 / 58); people (Jecoliah and Jotham son of Azariah new in F–M; Azariah, Amaziah, Jeroboam son of Joash
+extended); places (Jerusalem, Zion extended); themes (the seven above); connections (Azariah's Reign new in A–C, To the
+Day of His Death new in T–Z; the ten above extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 659
+passages, 629 people, 700 places, 88 themes, 1447 connections).
+
+Judgment calls: boundary kept as planned, 15:1–7; Azariah's accession and Elath (14:21–22) stay on
+[[Amaziah King of Judah]]. Title kept from the plan, the name Kings uses in his own frame; no collision. Jotham filed as
+`Jotham (son of Azariah)`, following his father's page name, though Kings' own patronymic for him at 15:32 is *son of
+Uzziah* — both recorded on the page; qualified because [[Jotham (son of Gideon)]] exists, and no book shares the name.
+Jecoliah unqualified (one woman of the name), spelled as in Kings, with Chronicles' *Jechiliah* recorded. No page for
+Isaiah, who is outside the pericope; he will take `Isaiah (person)` at 19:2. No page for Zechariah of 2 Chronicles 26:5
+or Azariah the priest of 26:17, who belong to Chronicles' account and will get pages when Chronicles is ingested. The
+leprosy's place among Kings' lepers kept on the passage page and [[Clean and Unclean]] rather than a new connection;
+*wayənaggaʿ YHWH* (Genesis 12:17) kept on the passage page, [[Judgment]], and the parallel page rather than given its
+own. [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]] not revised, since Jecoliah is not called
+*gəḇîrâ*. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Contradictions flagged, recorded, not resolved: the synchronism of 15:1 against 14:2, 17, 23 (already flagged; repeated
+on the passage page and [[Azariah (son of Amaziah)]]); Kings' leprosy with no cause against Chronicles' pride and incense
+(2 Chronicles 26:16–20); the burial *with his fathers in David's city* against *in the field of burial which belonged to
+the kings* (26:23) — both on [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]] and the passage page.
+
+Reported, not adopted: co-regencies; the length of Jotham's regency; *a house of freedom* or *a house of the dead* for
+*bêṯ haḥop̄šîṯ*; the burial field as inside David's city; *Azariah* and *Uzziah* as personal and throne names; Isaiah's
+vision (Isaiah 6) as set against the leper king's death; *Jecoliah* as from *yāḵōl*.
+
+Versification: WEB and WLC agree in 15:1–7; no written/read variants in the pericope. Translation notes (*separate
+house* for *bêṯ haḥop̄šîṯ*; *over the household* for *ʿal-habbayiṯ*; *Jecoliah*/*Jechiliah*) on the passage page.
+
+Lexical claims checked in the WLC (all 39 morphhb files, from a cached copy of the OpenScriptures download), as listed
+above. WEB from the stored books; 2 Chronicles 26:1–23; 27:1–2; 32:32; Isaiah 1:1; 6:1, 5; Hosea 1:1; Amos 1:1; Zechariah
+14:5; Psalm 88:5; Jeremiah 52:11, 34; 2 Samuel 20:3; Leviticus 13:45–46; Numbers 12:10–15; Genesis 12:17; 2 Kings 21:1
+checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

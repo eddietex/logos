@@ -12,7 +12,7 @@ tags: [connection]
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — Jehoshaphat: *However the high places were not taken away. The
   people still sacrificed and burned incense on the high places*
 - [[Joash Repairs the Temple]] — **2 Kings 12:3** — Joash; the sentence as below
-- [[Amaziah King of Judah]] — **2 Kings 14:4**; and **15:4, 35** *(not yet ingested; WEB checked)* — Amaziah, Azariah, Jotham: *However the
+- [[Amaziah King of Judah]] — **2 Kings 14:4**; [[Azariah King of Judah]] — **15:4**; and **15:35** *(not yet ingested; WEB checked)* — Amaziah, Azariah, Jotham: *However the
   high places were not taken away. The people still sacrificed and burned incense in the high places*
 - **2 Kings 18:4, 22** *(not yet ingested; WEB checked)* — Hezekiah *removed the high places*, and the
   Assyrian taunts him for it
@@ -99,3 +99,12 @@ In [[Amaziah King of Judah]] the clause is word for word Joash's (12:3), and it 
 in the exception too. Chronicles' verdict for him has no high places, only *but not with a perfect heart* (2 Chronicles
 25:2). Source: stored WEB 2 Kings 12:3; 14:3–4. WEB 2 Chronicles 25:2 checked at bible-api.com (`translation=web`),
 2026-12-13.
+
+### 2 Kings 15:4 — Azariah
+
+In [[Azariah King of Judah]] the clause is word for word Joash's and Amaziah's (12:3; 14:4), after a verdict that
+measures Azariah only by his father, *according to all that his father Amaziah had done* (15:3). The people's *burned
+incense* (*məqaṭṭərîm*) stands two verses before *Yahweh struck the king* (15:5), and Kings draws no line between them.
+Chronicles drops the high places and gives the incense to the king, in the temple (2 Chronicles 26:16–19). See
+[[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB 2 Kings 12:3; 14:4; 15:3–5. WEB 2
+Chronicles 26:16–19 checked at bible-api.com (`translation=web`), 2026-12-13.

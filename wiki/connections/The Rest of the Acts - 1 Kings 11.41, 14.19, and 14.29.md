@@ -131,3 +131,12 @@ In [[Jeroboam the Son of Joash]] the formula carries the only account of the rei
 he did, and his might, how he fought, and how he recovered Damascus, and Hamath … for Israel* (14:28). It is the third
 northern formula in two chapters with *gəḇûrâ* and *nilḥam* (13:12; 14:15, 28), and Kings narrates none of the
 fighting it names. Source: stored WEB 1 Kings 14:19; 2 Kings 13:12; 14:15, 28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:6 — Azariah
+
+In [[Azariah King of Judah]] the formula is the plainest form, *the rest of the acts of Azariah, and all that he did*
+(15:6), for a fifty-two-year reign whose only narrated event is done to the king. Chronicles cites a prophet instead of
+the annals: *the rest of the acts of Uzziah, first and last, Isaiah the prophet, the son of Amoz, wrote* (2 Chronicles
+26:22), and it fills the reign with wars and building (26:6–15). See
+[[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB 2 Kings 15:6. WEB 2 Chronicles 26:6–15, 22
+checked at bible-api.com (`translation=web`), 2026-12-13.

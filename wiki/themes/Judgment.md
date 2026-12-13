@@ -1556,6 +1556,16 @@ The judgment is handed to a foreign king, whose own work Amos judges as a transg
 [[Jehoahaz and Jehoash of Israel]], [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]], and [[Threshed Gilead - 2 Kings 13.7 and Amos 1.3-4]]. Source: stored WEB Judges 2:14; 2 Kings 13:3. WEB Amos
 1:3–4 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Yahweh struck the king* — 2 Kings 15:5
+
+*Wayənaggaʿ YHWH ʾeṯ-hammeleḵ*: in the WLC *wayənaggaʿ YHWH* is only here and at Genesis 12:17, where Yahweh struck
+Pharaoh *with great plagues because of Sarai*. Pharaoh's striking has a cause; Azariah's, in Kings, has none, and the
+king struck is one Kings has just judged right (15:3). The narrator does not explain. Chronicles does — pride and the
+incense altar (2 Chronicles 26:16–20) — and the difference is **flagged**, recorded, not reconciled. See
+[[Azariah King of Judah]] and [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB Genesis
+12:17; 2 Kings 15:3–5. WEB 2 Chronicles 26:16–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2049,6 +2059,7 @@ The judgment is handed to a foreign king, whose own work Amos judges as a transg
   destroyed; forty-two of Judah's kin slaughtered at Beth Eked.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:25, 32–33; the worshipers of Baal struck; *Yahweh began to cut away parts of Israel*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:3; *Yahweh's anger burned against Israel, and he delivered them into the hand*.
+- [[Azariah King of Judah]] — 2 Kings 15:5; *Yahweh struck the king*, with no cause given.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

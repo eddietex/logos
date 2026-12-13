@@ -413,6 +413,16 @@ brought back on horses, and *buried at Jerusalem with his fathers in David's cit
 [[Amaziah King of Judah]], [[The Gate of Ephraim]], [[The Corner Gate]], and
 [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 2 Kings 14:1–22.
 
+### *He reigned fifty-two years in Jerusalem* — 2 Kings 15:1–7
+
+Azariah *reigned fifty-two years in Jerusalem*, and his mother was *Jecoliah of Jerusalem* (15:2) — the second queen
+mother in succession from the city (14:2). The longest reign in the city to this point is told without a single event in
+it but the king's leprosy: he *lived in a separate house*, and his son Jotham *was over the household, judging the
+people of the land* (15:5). Chronicles fills the reign with building in the city, *towers in Jerusalem at the corner
+gate, at the valley gate, and at the turning of the wall*, and engines on them (2 Chronicles 26:9, 15). See
+[[Azariah King of Judah]] and [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB 2 Kings 14:2;
+15:1–7. WEB 2 Chronicles 26:9, 15 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -501,6 +511,7 @@ brought back on horses, and *buried at Jerusalem with his fathers in David's cit
 - [[Amaziah King of Judah]] — 2 Kings 14:2, 13–14, 19–20; the wall broken from the gate of Ephraim to the corner gate; the
   treasures taken; the conspiracy.
 - [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]
+- [[Azariah King of Judah]] — 2 Kings 15:2; *he reigned fifty-two years in Jerusalem*; *Jecoliah of Jerusalem*.
 
 ## Related places
 
@@ -576,3 +587,5 @@ brought back on horses, and *buried at Jerusalem with his fathers in David's cit
   12:17–21, [[The End of Joash's Reign]]
 - Four hundred cubits of its wall broken down by Jehoash of Israel; treasures and hostages taken — 2 Kings 14:13–14,
   [[Amaziah King of Judah]]
+- Azariah reigns fifty-two years; struck with leprosy, he lives in a separate house while Jotham judges the people —
+  2 Kings 15:1–7, [[Azariah King of Judah]]

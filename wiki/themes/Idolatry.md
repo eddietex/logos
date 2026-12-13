@@ -964,6 +964,15 @@ has him bring back the gods of Edom and worship them (2 Chronicles 25:14), flagg
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 2 Kings 12:3; 14:4. WEB
 2 Chronicles 25:14 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *However the high places were not taken away* — 2 Kings 15:4
+
+The refrain for the third king of Judah in a row, word for word: *However the high places were not taken away. The
+people still sacrificed and burned incense in the high places* (15:4; 12:3; 14:4). Kings names no other cult in
+Azariah's reign. Chronicles drops the sentence and makes the incense the king's own trespass, in the temple (2
+Chronicles 26:16). See [[Azariah King of Judah]] and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 2 Kings 12:3; 14:4; 15:4.
+WEB 2 Chronicles 26:16 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1157,6 +1166,7 @@ has him bring back the gods of Edom and worship them (2 Chronicles 25:14), flagg
 - [[Joash Repairs the Temple]] — 2 Kings 12:3; *the high places were not taken away*.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
 - [[Amaziah King of Judah]] — 2 Kings 14:4; *the high places were not taken away*.
+- [[Azariah King of Judah]] — 2 Kings 15:4; *the high places were not taken away*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

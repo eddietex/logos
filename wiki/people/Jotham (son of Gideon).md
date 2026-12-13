@@ -22,7 +22,7 @@ king's son is hidden while the royal sons are killed; see
 [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]].
 
 The page is qualified because Judah later has a king named Jotham, *Jotham his son reigned in his
-place* (2 Kings 15:7, WEB checked at bible-api.com; not yet ingested).
+place* (2 Kings 15:7); see [[Jotham (son of Azariah)]] and [[Azariah King of Judah]].
 
 ### The fable from Gerizim — Judges 9:7–21
 

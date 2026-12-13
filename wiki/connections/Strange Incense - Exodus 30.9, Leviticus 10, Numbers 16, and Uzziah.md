@@ -116,5 +116,7 @@ through Sefaria.
 
 The king of 2 Chronicles 26 is [[Azariah (son of Amaziah)]], *Azariah* in Kings (14:21; 15:1–7) and *Uzziah* at 15:13,
 30, 32, 34. Kings tells his accession in [[Amaziah King of Judah]] (14:21–22) and, in his own frame, the leprosy without
-the incense: *Yahweh struck the king, so that he was a leper to the day of his death* (15:5, stored WEB; not yet
-ingested). The cause given here is Chronicles' alone. Source: stored WEB 2 Kings 14:21–22; 15:1–7, 13, 30–34.
+the incense: *Yahweh struck the king, so that he was a leper to the day of his death* (15:5), now ingested in
+[[Azariah King of Judah]]. The cause given here is Chronicles' alone; the difference is flagged on
+[[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. In Kings the incense of the reign is the people's, at the high
+places (15:4). Source: stored WEB 2 Kings 14:21–22; 15:1–7, 13, 30–34.

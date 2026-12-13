@@ -163,6 +163,15 @@ uses *slept* of him two verses later (14:22). Chronicles has *in the City of Jud
 [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]], not resolved. See [[Amaziah King of Judah]]. Source: stored
 WEB 2 Kings 14:20–22. WEB 2 Chronicles 25:28 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### Azariah buried — 2 Kings 15:7
+
+*Azariah slept with his fathers; and they buried him with his fathers in David's city* (15:7) — the full closing again,
+after two kings of Judah killed by conspiracies were buried without *slept* (12:21; 14:20). Chronicles buries him *with
+his fathers in the field of burial which belonged to the kings, for they said, "He is a leper"* (2 Chronicles 26:23).
+Flagged on [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]], not resolved. See [[Azariah King of Judah]].
+Source: stored WEB 2 Kings 12:21; 14:20; 15:7. WEB 2 Chronicles 26:23 checked at bible-api.com (`translation=web`),
+2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -187,6 +196,7 @@ WEB 2 Kings 14:20–22. WEB 2 Chronicles 25:28 checked at bible-api.com (`transl
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:28; *buried him in his tomb with his fathers in David's city*.
 - [[The End of Joash's Reign]] — 2 Kings 12:21; *buried him with his fathers in David's city*.
 - [[Amaziah King of Judah]] — 2 Kings 14:20; *buried at Jerusalem with his fathers in David's city*.
+- [[Azariah King of Judah]] — 2 Kings 15:7; *they buried him with his fathers in David's city*.
 
 ## Related places
 
@@ -217,3 +227,4 @@ WEB 2 Kings 14:20–22. WEB 2 Chronicles 25:28 checked at bible-api.com (`transl
   [[Jehu Kills Joram and Ahaziah]].
 - Joash of Judah buried *with his fathers in David's city* — 2 Kings 12:21, [[The End of Joash's Reign]].
 - Amaziah buried there — 2 Kings 14:20, [[Amaziah King of Judah]]
+- Azariah buried *with his fathers in David's city* — 2 Kings 15:7, [[Azariah King of Judah]]

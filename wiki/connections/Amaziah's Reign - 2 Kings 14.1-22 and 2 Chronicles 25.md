@@ -71,7 +71,8 @@ the kings of Judah and Israel*, *first and last*. The two citations name differe
 - **The law.** Both keep the citation of Deuteronomy 24:16, the first time in Kings a king's act is said to keep a
   quoted commandment. See [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]].
 - See [[Amaziah (son of Joash)]], [[Joash (son of Jehoahaz)]], and
-  [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]].
+  [[The End of Joash - 2 Kings 12.17-21 and 2 Chronicles 24.15-27]]; the son's reign continues on
+  [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]].
 
 Sources: stored WEB 1 Kings 15:3, 14; 2 Kings 14:1–22. WEB 2 Chronicles 21:20; 24:25; 25:1–28; 26:1–2 checked at
 bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,

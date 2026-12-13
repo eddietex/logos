@@ -51,3 +51,10 @@ Sources: stored WEB Exodus 35:21, 26; 36:2; Deuteronomy 17:14–20; 2 Kings 14:7
 26:7, 15–16; Obadiah 1–4; Jeremiah 49:16 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Lamentations
 3:41 and 2 Chronicles 32:25 from the WLC. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13; occurrence
 claims cover those files.
+
+### 2 Kings 15:1–7 — the son's reign in Kings
+
+[[Azariah King of Judah]] has no pride in it. Kings tells the leprosy, *Yahweh struck the king* (15:5), and not the
+heart that Chronicles says *was lifted up* before it (2 Chronicles 26:16); Kings' only *your heart has lifted you up* is
+Jehoash's to the father (14:10). The reigns are compared on [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]].
+Source: stored WEB 2 Kings 14:10; 15:5. WEB 2 Chronicles 26:16 checked at bible-api.com (`translation=web`), 2026-12-13.

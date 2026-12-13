@@ -12,7 +12,7 @@ tags: [connection]
 - **2 Kings 17:2** *(not yet ingested; stored WEB)* — Hoshea: *He did that which was evil in Yahweh's sight, yet not
   as the kings of Israel who were before him.*
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:43** — *However the high places were not taken away.*
-- **2 Kings 12:3; 14:4; 15:4, 35** *(not yet ingested; stored WEB)* — *However the high places were not taken away.
+- **2 Kings 12:3; 14:4; 15:4, 35** *(12:3, 14:4, and 15:4 now ingested — [[Joash Repairs the Temple]], [[Amaziah King of Judah]], [[Azariah King of Judah]]; 15:35 not yet; stored WEB)* — *However the high places were not taken away.
   The people still sacrificed and burned incense in the high places.*
 
 ## Analysis

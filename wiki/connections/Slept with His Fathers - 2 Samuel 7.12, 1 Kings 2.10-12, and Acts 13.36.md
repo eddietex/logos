@@ -157,3 +157,12 @@ Samaria*; here it goes with *slept*, and no burial is told. In the WLC it is the
 fathers* is followed directly by *with the kings of* and no *buried*. Why is not said; that the burial was simply
 omitted is the plain reading, and nothing more is claimed. Source: stored WEB 2 Kings 13:13; 14:16, 29. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:7 — Azariah, sleeping and buried
+
+[[Azariah King of Judah]] restores the full closing after Joash and Amaziah, both killed and both buried without *slept*
+(12:21; 14:20): *Azariah slept with his fathers; and they buried him with his fathers in David's city* (15:7). He died
+of his disease, not by a conspiracy. Chronicles puts the grave *in the field of burial which belonged to the kings, for
+they said, "He is a leper"* (2 Chronicles 26:23); flagged on [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]].
+Source: stored WEB 2 Kings 12:21; 14:20; 15:7. WEB 2 Chronicles 26:23 checked at bible-api.com (`translation=web`),
+2026-12-13.

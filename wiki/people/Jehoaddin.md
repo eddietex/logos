@@ -20,7 +20,7 @@ is recorded, not resolved. That the name is built on *Yahweh* and a root meaning
 reported, not adopted.
 
 Her town is [[Jerusalem]]. [[Zibiah]], the mother of her husband, was *of Beersheba* (12:1); Kings gives the next queen
-mother, Jecoliah, *of Jerusalem* too (15:2, stored WEB; not yet ingested).
+mother, [[Jecoliah]], *of Jerusalem* too (15:2; [[Azariah King of Judah]]).
 
 **What is not said.** Kings gives nothing else: not her father, not when Joash married her, and not whether she lived to
 see her husband killed by his servants (12:20–21) or her son killed at Lachish (14:19). Chronicles says that Jehoiada
@@ -42,6 +42,7 @@ Source: stored WEB 2 Kings 12:1, 20–21; 14:2, 19; 15:2. WEB 2 Chronicles 24:3;
 - [[Joash (son of Ahaziah)]] — the king's father, and so her husband (14:1)
 - [[Zibiah]] — her husband's mother (12:1)
 - [[Azariah (son of Amaziah)]] — her grandson (14:21)
+- [[Jecoliah]] — her son's wife, the next queen mother (15:2)
 
 ## Themes associated
 - [[Kingship and Empire]] — the queen mother named in the frame (14:2)

@@ -386,6 +386,15 @@ seeing. *Mōreh*, *very bitter*, is tagged in the WLC as from *mārâ*, *rebel*;
 Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *To the day of his death* — 2 Kings 15:5
+
+A king judged right is struck with a disease that does not end: *a leper to the day of his death* (15:5). Kings attaches
+no reason and no lament, and the king is not heard to speak. *ʿAḏ-yôm mōṯô* marks a condition that lasts a life in each
+of its eight uses in the WLC — a vow, a grief, a childlessness, a confinement, an imprisonment, a pension, and this. See
+[[Azariah King of Judah]] and
+[[To the Day of His Death - Judges 13.7, 1 Samuel 15.35, 2 Samuel 6.23, and 2 Kings 15.5]]. Source: stored WEB 2 Kings
+15:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -641,6 +650,7 @@ Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScri
 - [[Ahijah's Torn Garment]] — 1 Kings 11:39; *I will afflict the offspring of David for this, but not forever*.
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:24–27; struck on the cheek; *bread of affliction and … water of affliction*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:26; *the affliction of Israel, that it was very bitter … no helper for Israel*.
+- [[Azariah King of Judah]] — 2 Kings 15:5; *a leper to the day of his death*.
 
 ## Related themes
 

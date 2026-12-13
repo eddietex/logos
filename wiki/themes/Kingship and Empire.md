@@ -1804,6 +1804,16 @@ king is the hand, not the cause. His closing has *slept with his fathers, even w
 [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Jotham, the king's son was over the household* — 2 Kings 15:1–7
+
+Fifty-two years, the longest reign in Judah so far, and Kings tells one thing that happened in it, and that to the king.
+Struck with leprosy, the king *lived in a separate house*, and the heir took the steward's office, *over the household*,
+with a judge's work added, *judging the people of the land* (15:5). For the first time in Kings a king of Judah reigns
+while another man rules: Kings does not call it a co-regency, does not date it, and does not say how much of Jotham's
+sixteen years (15:33) it covers. The verdict on the king is his father's, the measure passed down a third generation
+(15:3; 14:3). See [[Azariah King of Judah]] and [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored
+WEB 2 Kings 14:3; 15:1–7, 33. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2189,6 +2199,7 @@ king is the hand, not the cause. His closing has *slept with his fathers, even w
 - [[Amaziah King of Judah]] — 2 Kings 14:1–22; two measures; a king taken alive; a second closing; *all the people of Judah* make the king.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23–29; forty-one years; the border restored; *by the hand of Jeroboam*; the fourth generation
   named.
+- [[Azariah King of Judah]] — 2 Kings 15:1–7; fifty-two years; the king a leper in a separate house; the king's son over the household and judging.
 
 ## Related themes
 

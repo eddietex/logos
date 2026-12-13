@@ -69,6 +69,7 @@ files, 2026-12-13.
 - [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]
 - [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]
 - [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]] — *he saved them* (14:27)
+- [[Azariah King of Judah]] — 2 Kings 15:1; *in the twenty-seventh year of Jeroboam*, the synchronism for Azariah, flagged against 14:2, 17, 23.
 
 ## Related people
 - [[Joash (son of Jehoahaz)]] — his father (13:13; 14:16)

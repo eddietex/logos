@@ -37,3 +37,11 @@ recorded under [[Suffering]] is real, yet the law does not make outside-camp res
 once the condition and prescribed cleansing have been addressed.
 
 Source: stored WEB Leviticus 13:1–46 and 14:1–32.
+
+### A king who stays outside — 2 Kings 15:5
+
+In [[Azariah King of Judah]] the law of 13:46 is kept by a king: *He shall dwell alone* (*bāḏāḏ yēšēḇ*) becomes *he …
+lived in a separate house* (*wayyēšeḇ bəḇêṯ haḥop̄šîṯ*), and his son governs (15:5). Chapter 14's way back is never
+taken; he is a leper *to the day of his death*. Chronicles adds *for he was cut off from Yahweh's house* (2 Chronicles
+26:21). Source: stored WEB Leviticus 13:46; 2 Kings 15:5. WEB 2 Chronicles 26:21 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

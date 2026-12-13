@@ -113,3 +113,12 @@ king of Judah of whom Kings says he did *according to all that* his father *had 
 have *walked in all the way of Asa his father*, 1 Kings 22:43), and Azariah and Jotham will be measured the same way
 (15:3, 34). Whether *all that Joash had done* includes the payment to Hazael (12:18) is not said. Source: stored WEB 1
 Kings 15:11; 22:43; 2 Kings 12:2, 18; 14:3; 15:3, 34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 15:3 — Azariah, measured by his father alone
+
+In [[Azariah King of Judah]] the verdict keeps the second of Amaziah's two measures and drops the first: *He did that
+which was right in Yahweh's eyes, according to all that his father Amaziah had done* (15:3). David is not named. Amaziah
+was measured *not like David* and *according to all that Joash his father had done* (14:3); his son is measured by him,
+and so at one remove short of David. Jotham will be measured by Azariah (15:34). Chronicles' verdict is the same
+sentence (2 Chronicles 26:4). Source: stored WEB 2 Kings 14:3; 15:3, 34. WEB 2 Chronicles 26:4 checked at bible-api.com
+(`translation=web`), 2026-12-13.

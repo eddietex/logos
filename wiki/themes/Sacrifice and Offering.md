@@ -1164,6 +1164,15 @@ with them shall have it* (Leviticus 7:7). The repair money and the priests' port
 [[Joash Repairs the Temple]] and [[Restitution to the Neighbor and for Holy Things]]. Source: stored WEB Exodus 35:5,
 21–22; Leviticus 5:15–16; 7:7; 27:2; 2 Kings 12:4, 16.
 
+### *The people still sacrificed and burned incense in the high places* — 2 Kings 15:4
+
+*Məzabbəḥîm ûməqaṭṭərîm*: the people sacrifice and burn incense at the high places through a reign Kings judges right
+(15:3–4). In Chronicles' account of the same reign the burning of incense is the king's, and the priests withstand him:
+*It isn't for you, Uzziah, to burn incense to Yahweh, but for the priests the sons of Aaron* (2 Chronicles 26:18). Kings
+does not connect the people's incense with the king's leprosy. See [[Azariah King of Judah]] and
+[[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]]. Source: stored WEB 2 Kings 15:3–4. WEB 2
+Chronicles 26:16–18 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1472,6 +1481,7 @@ with them shall have it* (Leviticus 7:7). The repair money and the priests' port
 - [[The Campaign Against Moab]] — 2 Kings 3:20, 27; *about the time of offering the sacrifice*; the firstborn offered
   on the wall.
 - [[Joash Repairs the Temple]] — 2 Kings 12:4, 16; the valuation money; the freewill gift; *the money for the trespass offerings, and the money for the sin offerings … was the priests'*.
+- [[Azariah King of Judah]] — 2 Kings 15:4; *the people still sacrificed and burned incense in the high places*.
 
 ## Related themes
 

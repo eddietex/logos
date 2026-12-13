@@ -530,6 +530,17 @@ of Judah* (2 Chronicles 25:28), flagged. See [[Amaziah King of Judah]] and
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 12:21;
 14:16–22. WEB 2 Chronicles 25:28 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *They buried him with his fathers in David's city* — 2 Kings 15:7
+
+After two kings of Judah buried *with their fathers* without *slept* (12:21; 14:20), Azariah has both: *Azariah slept
+with his fathers; and they buried him with his fathers in David's city* (15:7). With *ʿim-ʾăḇōṯāyw* directly after
+*wayyiqbərû ʾōṯô*, the clause is in the WLC only here and at Joash's burial (12:21). Chronicles keeps the leper apart
+even in the grave: *in the field of burial which belonged to the kings, for they said, "He is a leper"* (2 Chronicles
+26:23). Flagged, not reconciled. See [[Azariah King of Judah]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 12:21; 14:20;
+15:7. WEB 2 Chronicles 26:23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -692,6 +703,7 @@ of Judah* (2 Chronicles 25:28), flagged. See [[Amaziah King of Judah]] and
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:9, 13; *buried in Samaria with the kings of Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *they buried him*; *Elisha's tomb*; *touched Elisha's bones*.
 - [[Amaziah King of Judah]] — 2 Kings 14:16, 20, 22; brought back on horses; buried with his fathers, with no *slept*.
+- [[Azariah King of Judah]] — 2 Kings 15:7; *slept with his fathers; and they buried him with his fathers in David's city*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

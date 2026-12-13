@@ -628,6 +628,17 @@ them. They are the ones who find the empty camp and carry the *good news* to the
 text draws no moral from it. See [[The Lepers and the Lifting of the Siege]], [[Four Lepers (at Samaria)]], and
 [[Who Is Put Out of the Camp - Numbers 5 and the Purity Laws]]. Source: stored WEB 2 Kings 7:3–20.
 
+### *A leper to the day of his death* — 2 Kings 15:5
+
+The law's leper *shall dwell alone. Outside of the camp shall be his dwelling* (Leviticus 13:46); the king of Judah
+*lived in a separate house* (15:5) — the same verb, *yāšaḇ*, and no exception for a king. Kings' lepers are now a
+sequence: Naaman, cleansed (5:14); Gehazi, struck *as white as snow* (5:27); four men at the gate, left as they were
+(7:3); and Azariah, struck *to the day of his death*. He is the only one whose leprosy Yahweh sends with no cause given,
+and the only king. Chronicles adds the reason, and the separation's meaning: *he was cut off from Yahweh's house* (2
+Chronicles 26:21). See [[Azariah King of Judah]], [[Outside the Camp and Back Again - Leviticus 13 and 14]], and
+[[As White as Snow - Moses' Hand, Miriam, and Gehazi]]. Source: stored WEB Leviticus 13:46; 2 Kings 5:14, 27; 7:3; 15:5.
+WEB 2 Chronicles 26:21 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Key passages
 
 - [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
@@ -781,6 +792,7 @@ text draws no moral from it. See [[The Lepers and the Lifting of the Siege]], [[
 - [[Naaman Healed]] — 2 Kings 5:10–14; *Go and wash in the Jordan seven times … and you shall be clean*.
 - [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you*; *a leper, as white as snow*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–10; four lepers outside the gate bring the city its news.
+- [[Azariah King of Judah]] — 2 Kings 15:5; *a leper to the day of his death, and lived in a separate house*.
 
 ## Related themes
 

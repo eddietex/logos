@@ -10,7 +10,8 @@ tags: [connection]
 - [[The Burning Bush]] — Exodus 4:6; *his hand was leprous, as white as snow*
 - [[Miriam and Aaron Against Moses]] — Numbers 12:10; *Miriam was leprous, as white as snow*
 - [[Gehazi's Greed]] — **2 Kings 5:27** — *He went out from his presence a leper, as white as snow* (stored WEB)
-- **2 Chronicles 26:20** — Uzziah, *leprous in his forehead* (WEB) *(not yet ingested)*
+- **2 Chronicles 26:20** — Uzziah, *leprous in his forehead* (WEB) *(not yet ingested)*; Kings' account is
+  [[Azariah King of Judah]] — **2 Kings 15:5**
 
 ## Analysis
 
@@ -41,3 +42,12 @@ is otherwise only Deuteronomy's curses (28:21, 60). Like Miriam's, Gehazi's case
 hers, it has no term and no intercession. See [[Gehazi]] and
 [[It Will Cling to You - Deuteronomy 28.21, 28.60, and 2 Kings 5.27]]. Source: stored WEB Numbers 12:10–15;
 Deuteronomy 28:21, 60; 2 Kings 5:27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 15:5 — the king, in Kings
+
+[[Azariah King of Judah]] gives the king's leprosy in one clause, *Yahweh struck the king, so that he was a leper to the
+day of his death* (15:5), with no snow, no forehead, and no cause. Of the judged cases above it is the only one in which
+Kings names no offense. Like Miriam he is *shut* outside — *lived in a separate house* — but with no term and no
+intercession; like Gehazi, it lasts for life. The forehead, the altar, and the cause are Chronicles' (2 Chronicles
+26:19–20). See [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]]. Source: stored WEB Numbers 12:10–15; 2 Kings
+5:27; 15:5. WEB 2 Chronicles 26:19–20 checked at bible-api.com (`translation=web`), 2026-12-13.
