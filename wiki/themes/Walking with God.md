@@ -409,6 +409,18 @@ is given *for my own sake, and for my servant David's sake* (20:6). See [[Hezeki
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Didn't walk in the way of Yahweh* — 2 Kings 21:19–26
+
+The verdict on Amon sets two ways side by side: *He walked in all the ways that his father walked in … and didn't walk in
+the way of Yahweh* (21:21–22). *Walked in all the way* with *his father* is in Kings only of Jehoshaphat, *in all the way
+of Asa his father* (1 Kings 22:43), of Amon, and of Josiah, *in all the way of David his father* (22:2) — two verses
+apart, the son of Manasseh and the son of Amon. Between them stands the charge said of no other king in Kings, *he
+abandoned Yahweh, the God of his fathers* (21:22), Judges' words for the generation after Joshua, whom Yahweh would test
+*to see if they will keep Yahweh's way to walk therein, as their fathers kept it* (Judges 2:12, 22). See
+[[Amon King of Judah]] and
+[[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]]. Source: stored WEB
+Judges 2:12, 22; 1 Kings 22:43; 2 Kings 21:21–22; 22:2.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -491,6 +503,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam*; *He didn't depart from them*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:6–7; *he joined with Yahweh*; *Yahweh was with him*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3; *I have walked before you in truth and with a perfect heart*.
+- [[Amon King of Judah]] — 2 Kings 21:21–22; *walked in all the ways that his father walked in*; *didn't walk in the way of Yahweh*.
 
 ## Related themes
 

@@ -330,6 +330,7 @@ the usual proposal, reported, not adopted.
   2 Chronicles 25; 26:1–23; Nehemiah 1:3; 8:1, 16; 12:39; Jeremiah 31:29–30, 38; Ezekiel 18:20; Isaiah 16:1; 42:11;
   Obadiah 3 *(WEB checked)*
 - [[Menahem, Pekahiah, and Pekah]] (15:19) — *to confirm the kingdom in his hand*, the phrase of 14:5, with Assyria's hand
+- [[Amon King of Judah]] (21:23–24) — the next king of Judah killed by conspiracy; the people of the land, not the new king, kill the conspirators
 
 ## Notes
 

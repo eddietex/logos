@@ -583,6 +583,17 @@ read the place as a verdict. See [[Manasseh King of Judah]] and [[The Garden of 
 Chronicles 33:20 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-14.
 
+### *In his tomb in the garden of Uzza* — 2 Kings 21:19–26
+
+Amon is buried where his father was, *in his tomb in the garden of Uzza* (21:26), and is not said to have *slept with his
+fathers*: Kings withholds the formula at the burial of every king of Judah killed by his own people — Joash, Amaziah,
+and Amon (12:21; 14:20; 21:26), though Amaziah's is used two verses later as a date (14:22). *Qəḇûrâ*, *tomb*, is used in Kings only of three kings of Judah who died by violence: Ahaziah
+(9:28), Amon, and Josiah, *buried … in his own tomb* (23:30). Chronicles gives Amon no burial (2 Chronicles 33:25). See
+[[Amon King of Judah]], [[The Garden of Uzza]], and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 2 Kings 9:28; 12:21;
+14:20; 21:18, 26; 23:30. WEB 2 Chronicles 33:25 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -750,6 +761,7 @@ files, 2026-12-14.
 - [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last; Chronicles' *not into the tombs of the kings*, flagged.
 - [[Envoys from Babylon]] — 2 Kings 20:21; *slept with his fathers*, with no burial; Chronicles' *ascent of the tombs*.
 - [[Manasseh King of Judah]] — 2 Kings 21:18; buried in the garden of Uzza.
+- [[Amon King of Judah]] — 2 Kings 21:26; buried *in his tomb in the garden of Uzza*; no *slept with his fathers*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

@@ -344,7 +344,8 @@ left standing.
 - [[Solomon's Prayer of Dedication]] and [[Yahweh Appears to Solomon Again]] (1 Kings 8:29; 9:3–7) — the name in the house; the *if*
 - [[A Prophet Like Moses]] (Deuteronomy 18:9–12) — the abominations of the nations and the forbidden arts
 - [[Rehoboam's Reign in Judah]] (1 Kings 14:21–24) — the chosen city; Judah's evil; the abominations of the nations
-- Amon King of Judah (21:19–26), Josiah's Reform (23:4–24), and Jehoahaz and Jehoiakim (23:26–24:4) *(stored WEB; not yet ingested)* — the garden of Uzza again; the altars of the two courts broken; Topheth; the sentence *because of Manasseh*
+- [[Amon King of Judah]] (21:19–26) — *as Manasseh his father did*; the garden of Uzza again
+- Josiah's Reform (23:4–24) and Jehoahaz and Jehoiakim (23:26–24:4) *(stored WEB; not yet ingested)* — the altars of the two courts broken; Topheth; the sentence *because of Manasseh*
 - 2 Chronicles 33:1–20; Isaiah 28:16–17; 34:11; 42:22; 62:4; Psalm 36:11; 94:14; 106:37–38; Jeremiah 7:6, 31; 12:7; 15:1–4; 19:3–5; 22:17; 30:16; 32:34–35; Lamentations 2:8; Micah 7:18; Amos 7:7–9; Zephaniah 1:4–5; Zechariah 1:16; Matthew 1:10; Hebrews 11:37 *(WEB checked)*
 
 ## Notes

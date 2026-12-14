@@ -15,10 +15,11 @@ tags: [connection]
   and in the way of Jeroboam the son of Nebat … in all the ways that his father had done so.*
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — Jehoram son of Ahab: *He did that which was evil in Yahweh's sight, but
   not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
-- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 21:21; 22:2; 23:32; 24:9** *(not yet ingested; WEB
+- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 22:2; 23:32; 24:9** *(not yet ingested; WEB
   checked)* — the son measured by the father, for good and for evil
 - **2 Chronicles 22:3** *(not yet ingested; WEB checked)* — Ahaziah of Judah: *He also walked in the ways of Ahab's
   house, because his mother was his counselor in acting wickedly.*
+- [[Amon King of Judah]] — **2 Kings 21:20–21** — *He did that which was evil in Yahweh's sight, as Manasseh his father did. He walked in all the ways that his father walked in, and served the idols that his father served*
 
 ## Analysis
 
@@ -145,3 +146,18 @@ whose marriage to Ahab's daughter Kings gives as the reason (8:18); for Ahaz it 
 whose mothers Kings does not name (8:16–17; 16:1–2). See [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 8:16–18;
 14:3; 15:3, 34; 16:1–3. WEB 2 Chronicles 28:1 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 21:20–21 — Amon, measured by Manasseh
+
+In [[Amon King of Judah]] the father is the whole measure: *He did that which was evil in Yahweh's sight, as Manasseh his
+father did. He walked in all the ways that his father walked in, and served the idols that his father served, and
+worshiped them* (21:20–21). Amon is the first king of Judah whose evil is measured by his own father; the evil kings of
+Judah before him were measured by Israel or Ahab's house (8:18, 27; 16:3) and Manasseh by Ahab and the nations (21:2–3).
+After him the measure stays in the house: *his fathers* for Jehoahaz and Jehoiakim (23:32, 37), *his father* for
+Jehoiachin (24:9), *Jehoiakim* for Zedekiah (24:19). *Walked in all the way* with *his father* is in the WLC at 1 Kings
+22:43 (Jehoshaphat), 2 Kings 21:21 (Amon), and 22:2 (Josiah, *David his father*) among Kings' verdicts, so that the
+phrase marks the turn from Amon to his son. The WEB's *all the ways* renders a singular *dereḵ*. Beside it stands the
+charge *he abandoned Yahweh, the God of his fathers* (21:22): the father's way followed, the fathers' God left. See
+[[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]]. Source: stored WEB
+1 Kings 22:43; 2 Kings 8:18, 27; 16:3; 21:2–3, 20–22; 22:2; 23:32, 37; 24:9, 19. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-14.

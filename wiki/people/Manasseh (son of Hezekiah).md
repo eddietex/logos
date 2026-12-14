@@ -69,6 +69,17 @@ Source: stored WEB Deuteronomy 18:10–11; 1 Kings 14:24; 21:26; 2 Kings 16:3; 2
 Chronicles 33:1–20; Jeremiah 15:4 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### *As Manasseh his father did* — 2 Kings 21:19–26
+
+His son Amon is measured by him alone: *He did that which was evil in Yahweh's sight, as Manasseh his father did. He
+walked in all the ways that his father walked in, and served the idols that his father served* (21:20–21). He is the
+first king of Judah to be the measure of his son's evil; after him the measure stays in the house (23:32, 37; 24:9, 19).
+Father and son are buried in the same garden (21:18, 26). Chronicles, which tells Manasseh's repentance, measures Amon
+against it: *He didn't humble himself before Yahweh, as Manasseh his father had humbled himself* (2 Chronicles 33:23).
+His wife, Amon's mother, is [[Meshullemeth]] (21:19). See [[Amon King of Judah]] and
+[[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB 2 Kings 21:18–26; 23:32, 37; 24:9, 19.
+WEB 2 Chronicles 33:23 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 20:21, [[Envoys from Babylon]]
 - Reigns fifty-five years; rebuilds the high places, serves Baal and the army of the sky, passes his son through the
@@ -86,6 +97,7 @@ morphhb), all 39 files, 2026-12-14.
 - [[Hezekiah's Illness]] — 2 Kings 20:6; 21:1; not named; born within the fifteen years
 - [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] — 2 Chronicles 32:33
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]] — 2 Chronicles 33:11
+- [[Amon King of Judah]] — 2 Kings 21:20–21; *as Manasseh his father did*; *the idols that his father served*
 
 ## Related people
 - [[Hezekiah]] — his father (20:21)
@@ -94,6 +106,7 @@ morphhb), all 39 files, 2026-12-14.
 - [[Amon (son of Manasseh)]] — his son and heir (21:18)
 - [[Josiah (son of Amon)]] — his grandson (21:24)
 - [[Ahab (son of Omri)]] — *as Ahab king of Israel did*; *the plummet of Ahab's house* (21:3, 13)
+- [[Meshullemeth]] — Amon's mother (21:19)
 
 ## Themes associated
 - [[Kingship and Empire]] — *reigned in his place* (20:21)

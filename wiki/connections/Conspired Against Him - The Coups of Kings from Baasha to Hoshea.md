@@ -23,8 +23,8 @@ tags: [connection]
   Elah made a conspiracy against Pekah*
 - [[The Fall of Samaria]] — **2 Kings 17:4** — *The king of Assyria found conspiracy in Hoshea*
 - [[The End of Joash's Reign]] — **2 Kings 12:20–21** — *His servants arose, and made a conspiracy, and struck Joash*
-- [[Amaziah King of Judah]] — **2 Kings 14:19**; and **21:23** *(not yet ingested; WEB checked)* — the conspiracies that kill Amaziah and
-  Amon of Judah
+- [[Amaziah King of Judah]] — **2 Kings 14:19** — the conspiracy that kills Amaziah
+- [[Amon King of Judah]] — **2 Kings 21:23–24** — *The servants of Amon conspired against him, and put the king to death in his own house*; the people of the land kill *all those who had conspired*
 - **Amos 7:10** *(not yet ingested; WEB checked)* — *Amos has conspired against you in the middle of the house of
   Israel*
 
@@ -190,3 +190,19 @@ it, and no one reigns in his place: the kingdom ends (17:5–6). The breaches of
 called *mārad*, *rebel*, not *qešer* (24:1, 20); see [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source:
 stored WEB 2 Kings 15:30; 17:1–6; 24:1, 20. WEB Jeremiah 11:9 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 21:23–24 now ingested — Amon, and the people of the land
+
+In [[Amon King of Judah]], *The servants of Amon conspired against him, and put the king to death in his own house*
+(*wayyiqšərû ʿaḇdê-ʾāmôn ʿālāyw wayyāmîṯû ʾeṯ-hammeleḵ bəḇêṯô*, 21:23). The servants are not named, and no motive is
+given. Two of the table's lines are matched: Amon, like Nadab, Elah, and Pekahiah, is a king's son killed in his second
+year (1 Kings 15:25; 16:8; 2 Kings 15:23), and like Elah's and Joash's his killers are *his servants*. The third line is
+not: *But the people of the land killed all those who had conspired against king Amon; and the people of the land made
+Josiah his son king in his place* (21:24). *Haqqōšərîm*, *the conspirators*, is in the WLC only here, in Chronicles'
+copy (2 Chronicles 33:25), in Chronicles' account of Joash's killers (24:26), and at *Ahithophel is among the
+conspirators* (2 Samuel 15:31). For the third time running, the judgment on the table holds: in Judah conspiracy kills
+the king and leaves the house (12:21; 14:21; 21:24). Here it is the people, not the new king, who punish the conspirators,
+as Amaziah had done for himself (14:5). See [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source:
+stored WEB 2 Samuel 15:31; 1 Kings 15:25; 16:8; 2 Kings 12:21; 14:5, 21; 15:23; 21:23–24. WEB 2 Chronicles 24:26; 33:24–25
+checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

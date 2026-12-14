@@ -350,6 +350,7 @@ king's daughter, a nurse, a priest, captains, and a crowd. There is no verdict o
 - 2 Kings 12:17–21; 23:3, 30 *(stored WEB; not yet ingested)*; 2 Chronicles 22:10–23:21; 24:1–3; Matthew 2:13–18; Psalm
   132:17–18; Ezekiel 21:14–17 *(WEB checked)*
 - [[The Upper Gate]] — *the gate of the guard* (11:19), where Chronicles' account has *the upper gate* (2 Chronicles 23:20)
+- [[Amon King of Judah]] (21:24) — *the people of the land made Josiah his son king*; see [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]
 
 ## Notes
 

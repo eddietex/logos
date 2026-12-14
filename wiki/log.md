@@ -41073,3 +41073,82 @@ follows). WEB from the stored books; 2 Chronicles 33:1–23; Isaiah 28:16–18; 
 106:37–38; Jeremiah 7:6, 31; 12:7, 15; 15:1–4; 19:3–5; 22:17; 30:16; 32:34–35; Lamentations 2:8; Micah 7:18; Amos 7:7–9;
 Zephaniah 1:4–5; Zechariah 1:16; Matthew 1:10; Hebrews 11:37 checked at bible-api.com; nothing fetched into `raw/` this
 run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 21.19-26 — Amon King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 21:19–26.
+Created [[Amon King of Judah]]. WLC checks: lemmas 4922 (*Məšullemeṯ*), 2743 (*Ḥārûṣ*), and 3192 (*Yoṭbâ*) each only at
+2 Kings 21:19; 3193 (*Yoṭḇāṯâ*) only Numbers 33:33–34 and Deuteronomy 10:7; 2742 in seventeen; 525 only Proverbs 8:30;
+528 only Jeremiah 46:25 and Nahum 3:8; 526 in seventeen; 3212, 3605, 1870, 1 together in six (in Kings 1 Kings 22:43;
+2 Kings 21:21; 22:2); 1544 with 5647 only 2 Kings 17:12; 21:21; Ezekiel 20:39; 5800 with 3068 and *ʾĕlōhê ʾăḇōṯ* in
+eight (Deuteronomy 29:24; Judges 2:12; 2 Kings 21:22; 2 Chronicles 7:22; 21:10; 24:18, 24; 28:6); 7194 with 5650 in
+seven; 7194 participle only 2 Samuel 15:31; 2 Kings 21:24; 2 Chronicles 24:26; 33:25; singular *ʿam* in construct with
+*hāʾāreṣ* in forty-seven verses, twelve in 2 Kings; with the hiphil of 4427 only 2 Kings 21:24; 23:30; 2 Chronicles
+33:25; 36:1; 6900 in Kings only 2 Kings 9:28; 21:26; 23:30; 6912 with 1588 only 21:18, 26; 7901 with 1 in 2 Kings in
+fourteen verses, not 21:26; *hirbâ ʾašmâ* at 2 Chronicles 33:23.
+
+Created: passage [[Amon King of Judah]]; person [[Meshullemeth]]; place [[Jotbah]]; connections
+[[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]] (`parallel`),
+[[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]] (`verbal-parallel`),
+and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]] (`thread`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Walking with God, Sin, Kingship
+and Empire, and Burial and the Grave extended; key people Manasseh and Amon extended, Meshullemeth and Josiah added; key
+places Jerusalem and the Garden of Uzza extended, Jotbah added); persons [[Amon (son of Manasseh)]] (overview rewritten
+from the *not yet ingested* placeholder; a section; timeline, appears-in, related people, themes),
+[[Josiah (son of Amon)]] (the *not yet ingested* line moved into a new section; timeline, appears-in, related people),
+[[Manasseh (son of Hezekiah)]] (a section; appears-in; related people), [[Hephzibah]] (related people); places
+[[The Garden of Uzza]] (overview's forward reference resolved; a section; appears-in; events), [[Jerusalem]] (a
+section; appears-in), [[Jotbathah]] (related places); themes [[Idolatry]], [[Walking with God]], [[Sin]],
+[[Kingship and Empire]], and [[Burial and the Grave]] (a section and key passage each); connections
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] (the *not yet ingested* bullet split and linked; a
+section), [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]], and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]] (a passages-involved bullet
+and a section each), [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]] (a section); passages
+[[Manasseh King of Judah]] and [[The End of Joash's Reign]] (forward references linked), [[Amaziah King of Judah]],
+[[Athaliah Overthrown and Joash Crowned]], [[Why Israel Was Exiled]], [[Menahem, Pekahiah, and Pekah]],
+[[Another Generation Arose]], [[The Covenant in Moab and the Hidden Things]], and [[The Man of God from Judah]] (a
+cross-reference each). Indexes: [[books/index|Books]] (2 Kings 49 / 58); people (one new row in F–M; Amon's summary
+rewritten; Josiah's extended; Manasseh and Hephzibah extended); places (one new row; the Garden of Uzza, Jerusalem, and
+Jotbathah extended); themes (five extended); connections (two new in A–C, one in O–S; seven extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 675 passages, 671 people, 718 places, 88 themes, 1497
+connections).
+
+Judgment calls: boundary kept as planned, 21:19–26; 22:1 opens Josiah. Title kept from the plan, in the form of the
+other Judah frames; 2 Chronicles 33:21–25 may later need the *(Book)* qualifier on both. Meshullemeth paged unqualified
+(lemma 4922 only here; no book or place of the name), following the practice for queen mothers (Hephzibah, Jerusha).
+Haruz not paged, following the practice for queen mothers' fathers. Jotbah paged as a place, kept apart from Jotbathah
+(different lemma). No page for Amon's servants or for *the people of the land*; the latter given a thread connection
+instead, filed under P with the leading *The* ignored. Three connections created: the synoptic parallel with
+Chronicles; *abandoned Yahweh, the God of their fathers* (eight verses in the WLC; in Kings only of Amon); and the
+people of the land (with *made king* only at 21:24 and 23:30 and Chronicles' copies). The northern pattern Amon fits
+(a king's son killed in his second year by his own court: Nadab, Elah, Pekahiah) added to existing pages, not given its
+own. On [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]] the question the 12:21 section left
+open — whether *killed by their own servants* is the line — answered as a pattern of three (Joash, Amaziah, Amon),
+recorded as the text's pattern and not a stated rule, with Amaziah's formula used as a date at 14:22 noted. On
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] the 21:21 reference removed
+from the *not yet ingested* bullet and given its own. [[God]] not revised, following the practice of the 2 Kings
+ingests.
+
+Flagged: no new contradiction. Recorded as differences between Kings and Chronicles: the mother omitted; *sacrificed to
+all the engraved images* for *served the idols*; no *abandoned … the God of his fathers*; *He didn't humble himself …
+as Manasseh his father had humbled himself* added (2 Chronicles 33:23); no source citation and no burial — each book's
+Amon measured by its own Manasseh, following from the difference already recorded at Manasseh's reign. Left open:
+Chronicles' engraved images surviving to Amon (33:22) beside Manasseh's removal of *the idol* (33:15), a question inside
+Chronicles; why the servants conspired; who *the people of the land* were; where Jotbah was; the unnamed subject of
+*wayyiqbōr* (21:26).
+
+Reported, not adopted: Jotbah as Josephus' Jotapata or a site near Elath; the murder as the work of an Egyptian or an
+Assyrian party; *the people of the land* as a landed class or a formal assembly; Amon named for the Egyptian god; *Amos*
+for *Amon* in some manuscripts of Matthew 1:10. Marked on the pages as the wiki's readings: the pericope's weight on the
+death and the succession; Josiah's *all the way of David his father* (22:2) as an answer to Amon's *all the way his
+father walked* (21:21); the father's way against the fathers' God; the two-year sons of Israel's kings as a pattern Amon
+fits; Amon about sixteen at Josiah's birth (arithmetic from 21:19 and 22:1).
+
+Versification: WEB and WLC agree in 21:19–26. WEB from the stored books; 2 Chronicles 7:22; 21:10; 24:18, 24; 28:6;
+33:12–25; 34:1; 36:1; Zephaniah 1:1, 4–6; Jeremiah 1:2, 18; 25:3; 46:25; Nahum 3:8; Ezra 4:4; Nehemiah 7:59; Matthew
+1:10 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

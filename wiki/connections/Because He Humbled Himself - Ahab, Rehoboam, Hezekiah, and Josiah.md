@@ -23,6 +23,7 @@ tags: [connection]
   your father's sake; but I will tear it out of your son's hand* (stored WEB)
 - Compare [[The Death of Bathsheba's Child]] — **2 Samuel 12:13–14** — *You will not die. However … the child … will
   surely die*
+- Contrast [[Amon King of Judah]] — **2 Kings 21:20**; and **2 Chronicles 33:23** *(not yet ingested; WEB checked)* — *He didn't humble himself before Yahweh, as Manasseh his father had humbled himself*
 
 ## Analysis
 
@@ -99,3 +100,15 @@ himself before Yahweh, as Manasseh his father had humbled himself* (33:23). In C
 king to his kingdom (33:13); it does not, there or in Kings, revoke the sentence on Judah. Recorded as Chronicles'
 account, on [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 21:10–15;
 23:26. WEB 2 Chronicles 33:12–23 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### Amon — 2 Kings 21:19–26 and 2 Chronicles 33:23
+
+Chronicles names the one king measured by another's humbling and found without it: *He didn't humble himself before
+Yahweh, as Manasseh his father had humbled himself; but this same Amon trespassed more and more* (2 Chronicles 33:23),
+with the niphal of *kānaʿ* twice in the verse. Kings, which tells no humbling of Manasseh, measures Amon only by what
+his father did, *as Manasseh his father did* (2 Kings 21:20), and has no verse to match. The next king's humbling is
+the last in the thread: Josiah's *you humbled yourself before Yahweh* (22:19). Between the humbled grandfather of
+Chronicles and the humbled grandson of both books stands a son who did not humble himself and reigned two years. See
+[[Amon King of Judah]] and [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB 2 Kings
+21:20; 22:19. WEB 2 Chronicles 33:12, 23 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.

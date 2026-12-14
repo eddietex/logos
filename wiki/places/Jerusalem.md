@@ -526,6 +526,14 @@ Manasseh's mother (21:1). See [[Manasseh King of Judah]], [[The Line and the Plu
 and [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 21:1–16;
 23:27; 24:3–4. WEB Isaiah 62:4 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Put the king to death in his own house* — 2 Kings 21:19–26
+
+Amon *reigned two years in Jerusalem* (21:19), and his servants killed him *in his own house* (21:23). The people of the
+land killed the conspirators and made Josiah king (21:24), as they had rejoiced in the city at Joash's crowning and *the
+city was quiet* (11:20). He is buried in the garden of Uzza, in the city, with his father (21:26). See
+[[Amon King of Judah]] and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB 2 Kings
+11:20; 21:19–26.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -625,6 +633,7 @@ and [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]
 - [[Hezekiah's Illness]] — 2 Kings 20:4–6, 8, 11; *the middle part of the city*; *this city* defended; *Yahweh's house* on the third day; the steps of Ahaz.
 - [[Envoys from Babylon]] — 2 Kings 20:13, 17, 20; the palace treasures shown and doomed; *brought water into the city*.
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7, 12–13, 16; the name; the line of Samaria; wiped as a dish; filled with innocent blood.
+- [[Amon King of Judah]] — 2 Kings 21:19, 23; *he reigned two years in Jerusalem*; killed in his own house.
 
 ## Related places
 

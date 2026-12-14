@@ -316,6 +316,7 @@ says: Israel was exiled because it did not keep the covenant, and Judah is warne
 - [[Another Generation Arose]] (Judges 2:6–23) — *delivered them into the hands of raiders*
 - [[The Man of God from Judah]] (1 Kings 13:33) — *Jeroboam didn't return from his evil way*
 - [[Manasseh King of Judah]] (21:3–15) — the army of the sky, the fire, the arts; *by his servants the prophets*; Judah's sentence
+- [[Amon King of Judah]] (21:21) — *served the idols that his father served*, the charge of 17:12 laid on a king of Judah
 
 ## Notes
 

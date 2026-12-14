@@ -1092,6 +1092,16 @@ reign. The verdict's frame is the nations: *after the abominations of the nation
 [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB 1 Kings 16:32–33;
 2 Kings 16:3; 17:16; 21:2–11.
 
+### *Served the idols that his father served* — 2 Kings 21:19–26
+
+Amon adds nothing to his father's list; he keeps it. *He walked in all the ways that his father walked in, and served
+the idols that his father served, and worshiped them* (21:21). *ʿĀḇaḏ* with *gillûlîm*, *serve idols*, is in the WLC
+only here, at Israel's fall, *they served idols, of which Yahweh had said to them, "You shall not do this thing"* (17:12),
+and Ezekiel 20:39. Chronicles has *sacrificed to all the engraved images which Manasseh his father had made* (2
+Chronicles 33:22), images its own account had Manasseh remove (33:15); left open as a question inside Chronicles. See
+[[Amon King of Judah]] and [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB 2 Kings
+17:12; 21:21. WEB 2 Chronicles 33:15, 22 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1297,6 +1307,7 @@ reign. The verdict's frame is the nations: *after the abominations of the nation
 - [[Hezekiah's Prayer]] — 2 Kings 19:17–18; *they were no gods, but the work of men's hands, wood and stone*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:37; *in the house of Nisroch his god*.
 - [[Manasseh King of Judah]] — 2 Kings 21:2–11; the high places rebuilt, Baal, the Asherah, the army of the sky, the image in the house.
+- [[Amon King of Judah]] — 2 Kings 21:21; *served the idols that his father served, and worshiped them*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

@@ -144,6 +144,7 @@ WEB text, copied from the stored source; the full unit is retained for context.
 - [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:8–9) — *Why has Yahweh done this to this land, and to this house?*; see
   [[Why Has Yahweh Done This - Deuteronomy 29.24-25, 1 Kings 9.8-9, and Jeremiah 22.8-9]]
+- [[Amon King of Judah]] (2 Kings 21:22) — *abandoned Yahweh, the God of his fathers*; see [[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]]
 
 ## Notes
 

@@ -16,6 +16,7 @@ tags: [connection]
   archers shot at king Josiah; and the king said to his servants, "Take me away, because I am seriously wounded!" So his
   servants took him out of the chariot, and put him in the second chariot that he had, and brought him to Jerusalem; and
   he died, and was buried in the tombs of his fathers.*
+- Compare [[Amon King of Judah]] — **2 Kings 21:26** — *He was buried in his tomb in the garden of Uzza*
 
 ## Analysis
 
@@ -59,3 +60,12 @@ Sources: stored WEB Judges 5:19; 1 Kings 22:34; 2 Kings 8:27; 9:27–28; 22:2; 2
 35:22–25; Zechariah 12:11; Revelation 16:16 checked at bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 7392 with 3389 and 6912 only 2 Kings 9:28; 23:30; 2 Chronicles
 35:24.
+
+### 2 Kings 21:26 — the third *tomb*
+
+*Qəḇûrâ*, *tomb*, with the king's suffix, is in Kings only three times, each of a king of Judah who died by violence:
+Ahaziah, *buried … in his tomb with his fathers in David's city* (9:28); Amon, killed by his servants, *buried in his
+tomb in the garden of Uzza* (21:26); and Josiah, *buried … in his own tomb* (23:30). Amon is the only one of the three
+not killed at Megiddo, and the only one not carried there by chariot. See [[Amon King of Judah]]. Source: stored WEB
+2 Kings 9:27–28; 21:23, 26; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 6900 in Kings
+only 2 Kings 9:28; 21:26; 23:30.

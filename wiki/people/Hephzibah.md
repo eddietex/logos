@@ -39,6 +39,7 @@ Source: stored WEB 2 Kings 18:2; 21:1, 14, 19. WEB 2 Chronicles 33:1; Isaiah 62:
 - [[Manasseh (son of Hezekiah)]] — her son (21:1)
 - [[Hezekiah]] — Manasseh's father (20:21; 21:3)
 - [[Abi]] — Hezekiah's mother, the queen mother before her (18:2)
+- [[Meshullemeth]] — Amon's mother, the queen mother after her (21:19)
 
 ## Themes associated
 - [[Names and Naming]] — *my delight is in her*, the name Isaiah 62:4 gives to Zion

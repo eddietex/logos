@@ -176,8 +176,9 @@ is told without a word about Jehoiada, and whether *in which* limits the verdict
   depart from me*
 - [[Jehu Destroys the Worship of Baal]] (10:32–33) — Hazael's last campaign before this one
 - [[Abimelech Made King at Shechem]] and [[Jotham's Fable]] (Judges 9:6, 20) — the other *house of Millo*
-- 2 Kings 13:3, 22–25; 14:19–21; 21:23–24 *(stored WEB; not yet ingested)*; 2 Chronicles 24:15–27; Ezekiel 21:2; Luke
+- 2 Kings 13:3, 22–25; 14:19–21 *(stored WEB; not yet ingested)*; 2 Chronicles 24:15–27; Ezekiel 21:2; Luke
   9:51–53; Daniel 11:17; Jeremiah 21:2; 42:15–17; 44:12; Amos 1:6–8; 6:2; Micah 1:10 *(WEB checked)*
+- [[Amon King of Judah]] (21:23–24) — *The servants of Amon conspired against him*; the third king of Judah killed by his servants, and the son reigns
 
 ## Notes
 

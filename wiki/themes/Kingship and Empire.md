@@ -1940,6 +1940,18 @@ The frame closes, unusually, on *his sin that he sinned* (21:17). See [[Manasseh
 [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 15:2; 18:1; 21:1–18. WEB 2
 Chronicles 33:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *The people of the land made Josiah his son king* — 2 Kings 21:19–26
+
+Amon is a king's son killed in his second year by men of his own court, the shape of Nadab, Elah, and Pekahiah in Israel
+(1 Kings 15:25–28; 16:8–10; 2 Kings 15:23–25), and the only king of Judah to fit it. The northern ending would have been
+*and reigned in his place*. Instead *the people of the land killed all those who had conspired against king Amon; and the
+people of the land made Josiah his son king in his place* (21:24). With *made king* the people of the land are in the WLC
+only here and at Josiah's own death (23:30), with Chronicles' copies. Three kings of Judah were killed by conspiracy,
+and three times the son reigned (12:21; 14:21; 21:24). See [[Amon King of Judah]],
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]], and
+[[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 15:25–28; 16:8–10;
+2 Kings 12:21; 14:21; 15:23–25; 21:23–24; 23:30.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2338,6 +2350,7 @@ Chronicles 33:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28–37; the great king turned back and killed; *Esar Haddon his son reigned in his place*.
 - [[Envoys from Babylon]] — 2 Kings 20:20–21; *all his might*; the pool and the conduit; *Manasseh his son reigned in his place*.
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 17–18; the longest reign; no synchronism; *Amon his son reigned in his place*.
+- [[Amon King of Judah]] — 2 Kings 21:23–24; killed by his servants in his second year; the people of the land make Josiah king.
 
 ## Related themes
 

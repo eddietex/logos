@@ -16,6 +16,7 @@ tags: [connection]
   proclaimed*; *Let no one move his bones*
 -  [[Jeroboam's Golden Calves]] — **1 Kings 12:26, 32** — *the kingdom will return to David's house*; the priests of the
   high places placed at Bethel
+-  [[Amon King of Judah]] — **2 Kings 21:24, 26** — *the people of the land made Josiah his son king in his place*
 
 ## Analysis
 
@@ -59,3 +60,12 @@ sentence end in the same verse. See [[Josiah (son of Amon)]], [[Man of God (of J
 Sources: stored WEB 1 Kings 12:26, 32; 13:1–34. WEB 2 Kings 21:24; 23:15–20; 1 Chronicles 22:9; Isaiah 44:28; Luke 1:13,
 31 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11: lemma 2977
 first at 1 Kings 13:2; lemmas 6106 + 8313 + 4196 only at 1 Kings 13:2; 2 Kings 23:16, 20; 2 Chronicles 34:5.
+
+### 2 Kings 21:24 now ingested — the named son made king
+
+In [[Amon King of Judah]] the son named at Bethel takes the throne. His father, who *walked in all the ways that his
+father walked in* (21:21), is killed by his servants, and *the people of the land made Josiah his son king in his place*
+(21:24); the formula repeats it, *Josiah his son reigned in his place* (21:26). He is eight years old (22:1). The man of
+God's *a son will be born to David's house* (1 Kings 13:2) is fulfilled first in the plainest sense: the house of David,
+which conspiracy could have ended, is kept by the people of the land for a boy. Source: stored WEB 1 Kings 13:2;
+2 Kings 21:21–26; 22:1.

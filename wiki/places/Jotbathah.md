@@ -26,6 +26,7 @@ Source: stored WEB Numbers 33:1–49. No modern site is assigned.
 
 ## Related places
 - See the neighboring stages in [[The Stages of the Journey]].
+- [[Jotbah]] — a different name and place, the town of Amon's mother (2 Kings 21:19)
 
 ## Events here
 - Named in the remembered route from Egypt to the plains of Moab; no additional event is inferred.

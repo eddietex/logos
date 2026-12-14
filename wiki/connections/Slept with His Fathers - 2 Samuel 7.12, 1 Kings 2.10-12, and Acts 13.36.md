@@ -24,6 +24,7 @@ tags: [connection]
   us to this day.*
 - **Acts 13:36** *(not yet ingested; WEB checked)* — *For David, after he had in his own generation served the counsel of
   God, fell asleep, and was laid with his fathers, and saw decay.*
+- [[Amon King of Judah]] — **2 Kings 21:26** — *He was buried in his tomb in the garden of Uzza, and Josiah his son reigned in his place*; no *slept with his fathers*
 
 ## Analysis
 
@@ -205,3 +206,17 @@ reigned in his place* (21:18). He sleeps with his fathers but is not buried with
 buried outside David's city, and Amon follows him there (21:26). *Bury* with *garden* is in the WLC only in these two
 verses. Chronicles: *they buried him in his own house* (2 Chronicles 33:20). See [[Manasseh King of Judah]] and [[The Garden of Uzza]].
 Source: stored WEB 2 Kings 21:18, 26. WEB 2 Chronicles 33:20 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 21:26 — Amon, buried without the formula
+
+**Bears on the section on 2 Kings 12:21.** That section left open whether *killed by their own servants* is the line at
+which Kings withholds the formula, and named Amon as the next test. [[Amon King of Judah]] passes it: *The servants of
+Amon conspired against him, and put the king to death in his own house* (21:23), and the closing frame has no
+*wayyiškaḇ*: *He was buried in his tomb in the garden of Uzza, and Josiah his son reigned in his place* (21:26). In 2
+Kings the formula closes the reign of every king of Judah who dies in peace from Jehoram to Manasseh (8:24; 15:7, 38;
+16:20; 20:21; 21:18), and is withheld at the burial of Ahaziah, killed at Jehu's order (9:28), and of Joash, Amaziah, and
+Amon, killed by their own (12:21; 14:20; 21:26). Amaziah's is used two verses after his burial as a date (14:22), as the
+section above records; Amon's is not used at all. The pattern holds for all three, and is recorded as the text's, not a
+rule the text states. Source: stored WEB 2 Kings 8:24; 9:28; 12:21; 14:20, 22; 15:7, 38; 16:20; 20:21;
+21:18, 23, 26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 7901 with 1 in 2 Kings at 8:24;
+10:35; 13:9, 13; 14:16, 22, 29; 15:7, 22, 38; 16:20; 20:21; 21:18; 24:6.

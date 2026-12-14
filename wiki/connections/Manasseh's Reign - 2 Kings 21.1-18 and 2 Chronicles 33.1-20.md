@@ -64,3 +64,10 @@ Recorded as a difference in naming.
 
 Sources: stored WEB 2 Kings 21:1–18; 23:12, 26; 24:3–4. WEB 2 Chronicles 28:3; 33:1–20 checked at bible-api.com
 (`translation=web`), 2026-12-14; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### The son measured by each Manasseh — 2 Kings 21:19–26 and 2 Chronicles 33:21–25
+
+The difference between the two Manassehs carries into the next reign. Kings' Amon does *as Manasseh his father did*
+(2 Kings 21:20); Chronicles' Amon *didn't humble himself … as Manasseh his father had humbled himself* (2 Chronicles
+33:23). See [[Amon King of Judah]] and [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB
+2 Kings 21:20. WEB 2 Chronicles 33:23 checked at bible-api.com (`translation=web`), 2026-12-14.

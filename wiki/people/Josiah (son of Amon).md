@@ -22,8 +22,7 @@ and in the New Testament John and Jesus (Luke 1:13, 31). That the name is a late
 Josiah's reform, is widely proposed (reported, not adopted). See [[The Man of God from Judah]] and
 [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]].
 
-Ahead, not yet ingested (WEB checked): *the people of the land made Josiah his son king in his place* (2 Kings 21:24).
-At Bethel he breaks down *the altar … which Jeroboam the son of Nebat, who made Israel to sin, had made*, burns bones
+Ahead, not yet ingested (WEB checked): at Bethel he breaks down *the altar … which Jeroboam the son of Nebat, who made Israel to sin, had made*, burns bones
 from the tombs on it *according to Yahweh's word which the man of God proclaimed*, spares the man of God's tomb, and
 kills *all the priests of the high places that were there, on the altars* (2 Kings 23:15–20). Jeremiah prophesied in his
 days (Jeremiah 1:2), and says of his son Jehoiakim, *They won't lament for him, saying, "Ah my brother!"* (Jeremiah
@@ -31,10 +30,23 @@ days (Jeremiah 1:2), and says of his son Jehoiakim, *They won't lament for him, 
 22:18; Zechariah 6:10 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+### *The people of the land made Josiah his son king* — 2 Kings 21:19–26
+
+He enters the narrative as the son named at Bethel had to: *a son … born to David's house*. His father Amon, *as
+Manasseh his father did*, is killed by his servants in his own house after two years, and *the people of the land killed
+all those who had conspired against king Amon; and the people of the land made Josiah his son king in his place*
+(21:23–24); the closing formula says it again, *Josiah his son reigned in his place* (21:26). He is eight (22:1). With
+*made king* the people of the land are in the WLC only here and at his own death, when they make his son Jehoahaz king
+(23:30), with Chronicles' copies. Amaziah had killed his father's murderers himself (14:5); Josiah's are killed for him.
+Kings will say of him *walked in all the way of David his father* (22:2), in the words it has just used of Amon, *walked
+in all the ways that his father walked in* (21:21). His grandmother is [[Meshullemeth]] (21:19). See
+[[Amon King of Judah]] and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB 2 Kings
+14:5; 21:19–26; 22:1–2; 23:30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named before his birth by the man of God at Bethel — 1 Kings 13:2, [[The Man of God from Judah]]
-- Made king after Amon — 2 Kings 21:24 *(not yet ingested; WEB checked)*
+- Made king by the people of the land after Amon is killed — 2 Kings 21:24, 26, [[Amon King of Judah]]
 - Breaks down the altar at Bethel and spares the man of God's tomb — 2 Kings 23:15–20 *(not yet ingested; WEB checked)*
 
 ## Appears in
@@ -44,6 +56,8 @@ days (Jeremiah 1:2), and says of his son Jehoiakim, *They won't lament for him, 
 - [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]
 - [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
+- [[Amon King of Judah]] — 2 Kings 21:24, 26; *the people of the land made Josiah his son king in his place*
+- [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]
 
 ## Related people
 
@@ -51,6 +65,8 @@ days (Jeremiah 1:2), and says of his son Jehoiakim, *They won't lament for him, 
 - [[Jeroboam (son of Nebat)]] — whose altar he will defile (13:2; 2 Kings 23:15)
 - [[Man of God (of Jeroboam's time)]] — who names him, and whose tomb he spares
 - [[Old Prophet (of Bethel)]] — whose bones he leaves with the man of God's
+- [[Amon (son of Manasseh)]] — his father, killed by his servants (21:23–24)
+- [[Meshullemeth]] — his grandmother (21:19)
 
 ## Themes associated
 

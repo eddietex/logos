@@ -118,6 +118,7 @@ out *hastily*, and did not give them into Joshua's hand (23).
   ends.
 - [[The Nations Left to Test Israel]] — Judges 3:1–6; the test of 2:22 restated, and its answer.
 - [[Othniel the First Judge]] — Judges 3:7–11; the cycle carried out the first time, with names.
+- [[Amon King of Judah]] (2 Kings 21:22) — *he abandoned Yahweh, the God of his fathers*; see [[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]]
 
 ## Notes
 

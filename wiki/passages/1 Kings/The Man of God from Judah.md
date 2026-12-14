@@ -284,6 +284,7 @@ the priest of Bethel *flee away into the land of Judah, and there eat bread* (Am
 - 1 Kings 16:24; 20:35–36 *(not yet ingested; stored WEB)*
 -  2 Kings 17:13, 24–26; 21:24; 23:15–20; Jeremiah 22:18; Lamentations 1:18; Amos 3:14; 7:10–17; 9:1; Jonah 3:10; 2
   Chronicles 9:29; 26:16–21; Galatians 1:8 *(not yet ingested; WEB checked at bible-api.com)*
+- [[Amon King of Judah]] (2 Kings 21:24, 26) — *the people of the land made Josiah his son king in his place*
 
 ## Notes
 

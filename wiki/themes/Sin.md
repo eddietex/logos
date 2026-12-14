@@ -1032,6 +1032,16 @@ among the rest-of-the-acts formulas names *his sin that he sinned* (21:17). The 
 *since the day their fathers came out of Egypt* (21:15). See [[Manasseh King of Judah]] and
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 21:1–18.
 
+### *As Manasseh his father did* — 2 Kings 21:19–26
+
+After Manasseh *made Judah to sin*, his son is measured by him: *He did that which was evil in Yahweh's sight, as
+Manasseh his father did* (21:20). It is the first time a king of Judah's evil is measured by his own father; the measure
+stays in the house to the end (23:32, 37; 24:9, 19). The sin is named at its root as abandonment: *he abandoned Yahweh,
+the God of his fathers* (21:22). Chronicles names it as guilt multiplied, *this same Amon trespassed more and more* (2
+Chronicles 33:23), using *hirbâ*, the verb Kings used of Manasseh's *much evil* (21:6). See [[Amon King of Judah]].
+Source: stored WEB 2 Kings 21:6, 20–22; 23:32, 37; 24:9, 19. WEB 2 Chronicles 33:23 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1371,6 +1381,7 @@ among the rest-of-the-acts formulas names *his sin that he sinned* (21:17). The 
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *he didn't depart from all the sins of Jeroboam the son of Nebat*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7, 21–22; *had sinned*; *a great sin*; the people in *all the sins of Jeroboam*.
 - [[Manasseh King of Judah]] — 2 Kings 21:11, 16–17; *made Judah to sin*; *his sin that he sinned*.
+- [[Amon King of Judah]] — 2 Kings 21:20, 22; *as Manasseh his father did*; *abandoned Yahweh, the God of his fathers*.
 
 ## Related themes
 

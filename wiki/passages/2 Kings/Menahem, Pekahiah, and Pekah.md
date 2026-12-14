@@ -240,6 +240,7 @@ reported, not adopted.
 - [[The Fall of Samaria]] (17:1–6) — Hoshea's accession in Ahaz's twelfth year, flagged; his fall
 - 1 Chronicles 5:6, 26; 19:6; 2 Chronicles 28:5–6, 20; Isaiah 7:1–9; 8:6; 9:1;
   66:19; Hosea 5:13; 7:11; 8:9–10; Matthew 4:12–16 *(WEB checked)*
+- [[Amon King of Judah]] (21:23) — a king's son killed in his second year by his servants, in Judah
 
 ## Notes
 
