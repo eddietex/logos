@@ -119,7 +119,7 @@ apart**: Genesis records an adoption, Chronicles interprets it as a penalty.
 ### Why Reuben and Simeon
 
 **The comparison in 48:5 names the first and second sons of [[Leah]]**, so the rank conferred on
-[[Ephraim]] and [[Manasseh]] is first and second. **Both men named lose that rank one chapter later**:
+[[Ephraim]] and [[Manasseh (son of Joseph)]] is first and second. **Both men named lose that rank one chapter later**:
 
 - **[[Reuben]]** — *"Boiling over like water, you shall not excel; because you went up to your father's
   bed"* (49:4), **for 35:22**. See

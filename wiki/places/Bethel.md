@@ -273,7 +273,7 @@ Kings 17:28–34; 23:15–20. Hebrew WLC (OpenScriptures morphhb), all 39 files,
   theophany here, and he quotes it inexactly**: the imperative *be fruitful* becomes the promise *I will
   make you fruitful*, the kings are dropped, and *"for an everlasting possession"* is imported from
   [[Abraham]]'s covenant (17:8). **The hillside's promise is what gets handed to [[Ephraim]] and
-  [[Manasseh]]**, and it reaches them as a dying man's recollection
+  [[Manasseh (son of Joseph)]]**, and it reaches them as a dying man's recollection
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted, though no capture is narrated.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:2; *the Mount of Bethel*, Saul's station with Michmash.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:29, 32–33; a golden calf, the altar, the priests of the high places, and the

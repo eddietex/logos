@@ -79,14 +79,14 @@ See [[The Second Census]]. Source: stored WEB Numbers 26.
 > **23** Joseph saw Ephraim's children to the third generation. The children also of Machir, the son
 > of Manasseh, were born on Joseph's knees. (50:23)
 
-**[[Manasseh]]'s son and [[Joseph]]'s grandson**, named once in the book and never given a word, an
+**[[Manasseh (son of Joseph)]]'s son and [[Joseph]]'s grandson**, named once in the book and never given a word, an
 act, or a description. **What Genesis records about him is that his children were held by his
 grandfather**, and then the book ends three verses later.
 
 **The name means roughly *sold* or *bought*** — the root *mākar*, **which is the verb Genesis used
 of his grandfather at 37:28**, *"they sold Joseph to the Ishmaelites for twenty pieces of silver"*,
 and which the brothers repeat back at 45:4–5. **The wiki notes the coincidence and does not build
-on it**: Genesis supplies no etymology for this name, as it does for [[Manasseh]] and [[Ephraim]]
+on it**: Genesis supplies no etymology for this name, as it does for [[Manasseh (son of Joseph)]] and [[Ephraim]]
 one chapter earlier (41:51–52), and a name-meaning the text does not gloss is not the text's point.
 See [[Names and Naming]].
 
@@ -117,7 +117,7 @@ as anything the chapter is doing.
 
 ## Timeline / key events
 
-- Born in Egypt to [[Manasseh]], within Joseph's lifetime — Genesis 50:23,
+- Born in Egypt to [[Manasseh (son of Joseph)]], within Joseph's lifetime — Genesis 50:23,
   [[The Deaths of Jacob and Joseph]]
 - His children are *"born on Joseph's knees"* — Genesis 50:23
 - Counted in the house of [[Jacob]] that goes down to Egypt in the Septuagint's expanded list — see
@@ -141,7 +141,7 @@ as anything the chapter is doing.
 
 ## Related people
 
-- [[Manasseh]] — his father, Joseph's firstborn, named for forgetting
+- [[Manasseh (son of Joseph)]] — his father, Joseph's firstborn, named for forgetting
 - [[Joseph]] — his grandfather, on whose knees his children are born
 - [[Ephraim]] — his uncle, whose children are counted in the same verse
 - [[Jacob]] — his great-great-grandfather, who adopted Manasseh as his own son at 48:5

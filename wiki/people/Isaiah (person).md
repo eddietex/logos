@@ -72,12 +72,30 @@ and [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]].
 Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles 32:24–26 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *What did these men say?* — 2 Kings 20:12–21
+
+Isaiah comes to the king unasked, as he did in the illness, and with three questions: *What did these men say? From where
+did they come to you?* and *What have they seen in your house?* (20:14–15). His question about where they came from is
+Joshua's to the Gibeonites, *ûmēʾayin*, *from where* (Joshua 9:8). Then *Hear Yahweh's word* (20:16; Isaiah 39:5 *of
+Yahweh of Armies*): *Behold, the days come* — the formula of the word against Eli's house (1 Samuel 2:31) and later of
+Amos and Jeremiah — *that all that is in your house … will be carried to Babylon. Nothing will be left*, and some of the
+king's sons will be *eunuchs in the palace of the king of Babylon* (20:17–18). It is his last word in Kings, and the
+first there to name Babylon as Judah's exile. He calls the display no sin. Chronicles names Isaiah as the writer of
+*the rest of the acts of Hezekiah, and his good deeds … in the vision of Isaiah the prophet* (2 Chronicles 32:32). See
+[[Envoys from Babylon]], [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]], and
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
+
+Source: stored WEB 2 Kings 20:12–21. WEB Isaiah 39:1–8; 2 Chronicles 32:32 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - *(Isaiah 7, not yet ingested)* Meets Ahaz at the conduit of the upper pool: *Don't be afraid* — Isaiah 7:1–9
 - Sent to by Hezekiah in sackcloth; answers *Don't be afraid*, and the king of Assyria will return to his land and fall by the sword there — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
 - Sends the answer to Hezekiah's prayer: the poem against Sennacherib, the sign, the remnant, the city defended — 2 Kings 19:20–34, [[Isaiah's Answer and the Fall of Sennacherib]]
 - Brings the sentence of death to the sick Hezekiah; turned back with healing and fifteen years; the cake of figs; cries to Yahweh, and the shadow goes back ten steps — 2 Kings 20:1–11, [[Hezekiah's Illness]]
-- 2 Kings 20:12–19; 2 Chronicles 32:32; Isaiah 37–39 *(not yet ingested)* — the envoys from Babylon
+- Asks Hezekiah what the envoys of Babylon said, where they came from, and what they saw; brings the word that the
+  king's treasures and some of his sons will be carried to Babylon — 2 Kings 20:14–19, [[Envoys from Babylon]]
+- 2 Chronicles 32:32; Isaiah 37–39 *(not yet ingested)* — *the vision of Isaiah the prophet*; Isaiah's copy of the scenes
 
 ## Appears in
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; the oracle.
@@ -92,6 +110,9 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - [[Hezekiah's Illness]] — 2 Kings 20:1–11; the sentence and its reversal; the figs; the sign on the steps of Ahaz.
 - [[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]]
 - [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]
+- [[Envoys from Babylon]] — 2 Kings 20:14–19; the three questions; *Behold, the days come*; Babylon named.
+- [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]]
+- [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
 
 ## Related people
 - [[Hezekiah]] — the king who sends to him (19:2)
@@ -100,6 +121,7 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - [[Sennacherib]] — the *him* of his oracle (19:7)
 - [[Rabshakeh]] — whose words he says Yahweh heard (19:4–6)
 - [[Elisha]] — the prophet kings of Israel sent to and went to before him (3:11–12; 6:32; 13:14)
+- [[Berodach Baladan]] — whose men he asks about (20:14)
 
 ## Themes associated
 - [[Prophecy and Vision]] — the oracle of 19:6–7
@@ -110,3 +132,4 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - [[Healing]] — the cake of figs on the boil (20:7)
 - [[Signs and Wonders]] — *should the shadow go forward ten steps, or go back ten steps?* (20:9–11)
 - [[Divine Grief and Relenting]] — the sentence of 20:1 reversed before he leaves the court (20:4–6)
+- [[Judgment]] — *Behold, the days come … Nothing will be left* (20:17)

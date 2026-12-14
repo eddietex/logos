@@ -288,7 +288,7 @@ over the killing of the infants at Bethlehem. See
   dead since 35:19 and she is the only one of the four mothers the register calls a wife.** **[[Leah]],
   [[Zilpah]] and [[Bilhah]] get a provenance instead** — *whom Laban gave* — **so the favouritism that
   drove chapter 37 is still operating inside the sentence structure of a genealogy.** Her line is
-  fourteen: [[Joseph]] with [[Manasseh]] and [[Ephraim]], and [[Benjamin]] with ten sons
+  fourteen: [[Joseph]] with [[Manasseh (son of Joseph)]] and [[Ephraim]], and [[Benjamin]] with ten sons
 - [[Jacob Blesses Ephraim and Manasseh]] — Genesis 48:7; **one verse, thirty years dead, and the only
   time [[Jacob]] speaks of her burial in his own voice.** ***"As for me, when I came from Paddan, Rachel
   died by me in the land of Canaan on the way, when there was still some distance to come to Ephrath, and

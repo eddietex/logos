@@ -335,7 +335,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
   Genesis 42:37
 - Not named at all in the chapter where [[Judah]]'s surety succeeds; seated first at Joseph's table
   *"according to his birthright"* — Genesis 43:33, [[The Second Journey]]
-- Named, with [[Simeon]], as the measure of the rank [[Jacob]] confers on [[Ephraim]] and [[Manasseh]] —
+- Named, with [[Simeon]], as the measure of the rank [[Jacob]] confers on [[Ephraim]] and [[Manasseh (son of Joseph)]] —
   Genesis 48:5, [[Jacob Blesses Ephraim and Manasseh]]
 - Disinherited from the birthright at Jacob's deathbed; *"you shall not excel"* — Genesis 49:3–4;
   1 Chronicles 5:1–2, [[Jacob Blesses His Sons]]

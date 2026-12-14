@@ -209,7 +209,7 @@ Benjamin.
 ## People
 - [[Jephthah]] — answers Ephraim, fights it, holds the fords, judges six years, dies (1–7).
 - [[Ephraim]] — the tribe that complains, threatens, insults Gilead, and falls at the fords (1–6).
-- [[Manasseh]] — named in Ephraim's insult, *in the middle of Manasseh* (4).
+- [[Manasseh (son of Joseph)]] — named in Ephraim's insult, *in the middle of Manasseh* (4).
 - The men of Gilead, who fight and keep the fords (4–6). No separate page; see [[Gilead]].
 
 ## Places

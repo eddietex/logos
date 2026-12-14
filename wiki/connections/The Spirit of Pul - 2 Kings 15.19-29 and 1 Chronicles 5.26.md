@@ -45,7 +45,7 @@ make *Pulu* the throne name of Tiglath-pileser III; reported, not adopted. The w
 
 Kings records the coming of Assyria without a word of why; Chronicles, telling the same kings from the side of the
 eastern tribes, gives the why. See [[Menahem]], [[Pekah]], [[Assyria]], [[Gilead]], [[Reuben]],
-[[Gad (son of Jacob)]], [[Manasseh]], [[The Nations]], and [[Land and Sojourning]].
+[[Gad (son of Jacob)]], [[Manasseh (son of Joseph)]], [[The Nations]], and [[Land and Sojourning]].
 
 Sources: stored WEB 2 Kings 15:19–29. WEB 1 Chronicles 5:6, 25–26 checked at bible-api.com (`translation=web`),
 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemma 6322 as a king only 2

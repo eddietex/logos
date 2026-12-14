@@ -188,3 +188,12 @@ king of Judah of whom Kings says *buried with his fathers* and Chronicles says h
 **Flagged** on [[Ahaz King of Judah]]; both recorded. Whether *with his fathers* in burial names the family tomb or only
 the city is the question the two texts raise; it is not decided here. Source: stored WEB 2 Kings 15:38; 16:20; 20:21.
 WEB 2 Chronicles 28:27 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 20:21 — Hezekiah, sleeping without a burial
+
+*Hezekiah slept with his fathers, and Manasseh his son reigned in his place* (20:21). Kings gives him the sleep and no
+burial, after *buried with his fathers in David's city* for his father (16:20). Chronicles supplies it: *they buried
+him in the ascent of the tombs of the sons of David. All Judah and the inhabitants of Jerusalem honored him at his
+death* (2 Chronicles 32:33). Recorded as a difference; the wiki does not read the silence in Kings as a judgment. See
+[[Envoys from Babylon]]. Source: stored WEB 2 Kings 16:20; 20:21; 21:18. WEB 2 Chronicles 32:33 checked at
+bible-api.com (`translation=web`), 2026-12-14.

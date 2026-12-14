@@ -142,7 +142,7 @@ that follow confirm it:
 
 - **46:26 — *"all the souls who came with Jacob into Egypt, who were his direct offspring, besides
   Jacob's sons' wives, all the souls were sixty-six."*** Seventy minus Jacob, minus [[Joseph]],
-  [[Manasseh]] and [[Ephraim]], **who did not come with him because they were already there**.
+  [[Manasseh (son of Joseph)]] and [[Ephraim]], **who did not come with him because they were already there**.
 - **46:27 — *"the sons of Joseph, who were born to him in Egypt, were two souls. All the souls of
   the house of Jacob, who came into Egypt, were seventy."*** Sixty-six on the road, **plus the three
   waiting in Egypt, plus the old man**.
@@ -510,7 +510,7 @@ five.**
   shorter entry here**
 - [[Perez]], [[Zerah]], [[Shelah (son of Judah)]] — **the survivors of chapter 38**, carried into the
   register as a matter of course
-- [[Manasseh]] and [[Ephraim]] — **the two who were already in Egypt** (46:20, 27), **counted into
+- [[Manasseh (son of Joseph)]] and [[Ephraim]] — **the two who were already in Egypt** (46:20, 27), **counted into
   the seventy from the far side of the border**
 - [[Asenath]] and [[Potiphera]] — **the Egyptian mother and the pagan priest**, given a full pedigree
   inside Israel's founding register (46:20) **without a word of comment**

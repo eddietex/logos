@@ -50,7 +50,7 @@ conquest or a record of fields already allocated.
 | [[Shemuel]] | Ammihud | [[Simeon]] | 20 |
 | [[Elidad]] | Chislon | [[Benjamin]] | 21 |
 | [[Bukki]] | Jogli | [[Dan (person)]] | 22 |
-| [[Hanniel]] | Ephod | [[Manasseh]] | 23 |
+| [[Hanniel]] | Ephod | [[Manasseh (son of Joseph)]] | 23 |
 | [[Kemuel (son of Shiphtan)]] | Shiphtan | [[Ephraim]] | 24 |
 | [[Elizaphan (son of Parnach)]] | Parnach | [[Zebulun]] | 25 |
 | [[Paltiel]] | Azzan | [[Issachar]] | 26 |

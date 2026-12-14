@@ -1,14 +1,14 @@
 ---
 type: person
-also_known_as: [Mənaššeh]
+also_known_as: [Mənaššeh, Manasseh]
 tags: [person]
 ---
-# Manasseh
+# Manasseh (son of Joseph)
 
-*Unqualified for now. **The name will later belong to a tribe, to a territory on both sides of the
-Jordan, and to a king of Judah** (2 Kings 21), so a collision is certain once the wiki reaches those
-books. `AGENTS.md`'s rule is to qualify in the pass that creates the second page rather than in
-anticipation; **the later pass should rename this page and fix its inbound links.***
+*Qualified 2026-12-14, when [[Envoys from Babylon]] (2 Kings 20:21) named the king of Judah and gave him a page,
+[[Manasseh (son of Hezekiah)]]. This page keeps Joseph's son and the tribe and territory called by his name, as
+[[Gad (son of Jacob)]] keeps the tribe of Gad; the king is on his own page. Every inbound link
+was rewritten in the same pass.*
 
 ## Overview
 

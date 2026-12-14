@@ -89,7 +89,7 @@ land**, and Genesis reports that without comment either. See [[Priesthood]] and
 
 - [[Asenath]] — his daughter, and the only reason he is in the book
 - [[Joseph]] — his son-in-law, whose sons become two tribes of Israel
-- [[Manasseh]] and [[Ephraim]] — his grandsons
+- [[Manasseh (son of Joseph)]] and [[Ephraim]] — his grandsons
 - [[Potiphar]] — **the same Egyptian name in a shorter form**, a different office and a different city;
   **later tradition made them one man and Genesis does not**
 - [[Melchizedek]] — the other foreign priest Genesis names, and the only other *kōhēn* outside Israel in

@@ -100,3 +100,11 @@ Genesis's own counter-image to it arrives seventeen chapters later, and it is th
 term: a structure nobody built, seen by a man asleep, whose top reaches heaven and which he calls
 *the gate of heaven* — the title the city on the plain had claimed and been refused. See
 [[Babel and the Gate of Heaven]].
+
+### 2 Kings 20:12–18 — Babylon's first king in Kings
+
+Between Genesis's city and Revelation's, Kings first gives Babylon a king: *Berodach Baladan the son of Baladan, king
+of Babylon*, who sends letters and a present to Hezekiah (2 Kings 20:12). In the same scene Isaiah names it as the
+place where Judah's treasure and the king's sons will go (20:17–18). See [[Envoys from Babylon]],
+[[Berodach Baladan]], and [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings
+20:12–18.

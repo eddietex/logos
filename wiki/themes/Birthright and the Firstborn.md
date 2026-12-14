@@ -374,7 +374,7 @@ morphhb), all 39 files, 2026-12-12.
   runs through the one who came second. See
   [[Two Sets of Twins - Jacob and Esau, Perez and Zerah]]
 - [[Pharaoh's Dreams and Joseph's Rise]] — Genesis 41:51, **the position is created here so that
-  chapter 48 can take it away.** [[Manasseh]] is introduced as ***the firstborn***, *habbəkôr*, **in the
+  chapter 48 can take it away.** [[Manasseh (son of Joseph)]] is introduced as ***the firstborn***, *habbəkôr*, **in the
   verse that names him** — and at 48:13–20 the blind [[Jacob]] crosses his hands, puts his right on
   [[Ephraim]], and refuses to move it when Joseph objects *"Not so, my father, for this is the
   firstborn"*. **It is the book's fourth reversal of birth order** — after [[Isaac]] over [[Ishmael]],

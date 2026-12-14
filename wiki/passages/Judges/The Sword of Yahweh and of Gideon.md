@@ -177,7 +177,7 @@ are already here: what Ephraim is owed, and what Gideon will make of the name.
   the camp's edge (19); sends to Ephraim (24); receives the heads (25).
 - [[God]] — *Yahweh set every man's sword against his fellow* (22); named first in both shouts (18, 20).
 - [[Oreb]] and [[Zeeb]] — *the two princes of Midian*, taken and killed by Ephraim (25).
-- [[Naphtali]], [[Asher]], [[Manasseh]] — the tribes that pursue (23).
+- [[Naphtali]], [[Asher]], [[Manasseh (son of Joseph)]] — the tribes that pursue (23).
 - [[Ephraim]] — summoned late; takes the waters, and Oreb and Zeeb (24–25).
 
 ## Places

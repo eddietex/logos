@@ -52,7 +52,7 @@ clause *"for Manasseh was the firstborn"* precisely so that the reader cannot im
 explanation.** **The root is that of *discreet and wise* at 41:33, 39.**
 
 **The victim.** **[[Esau]] ends chapter 27 with a blessing that is a description of hardship and a
-plan to kill his brother.** **[[Manasseh]] ends chapter 48 as the ancestor of a tribe settled on both
+plan to kill his brother.** **[[Manasseh (son of Joseph)]] ends chapter 48 as the ancestor of a tribe settled on both
 banks of the Jordan, told in the same sentence that demotes him that he *"also will be great."*** **A
 reversal of precedence and a disinheritance are not the same act**, and Genesis 48 is the only one of
 the book's four reversals that is unmistakably the first and not the second. See

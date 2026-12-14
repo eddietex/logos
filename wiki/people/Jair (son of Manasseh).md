@@ -68,7 +68,7 @@ bars*. The towns Jair took (Numbers 32:41; Deuteronomy 3:14) are a unit of Solom
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *the towns of Jair the son of Manasseh*.
 
 ## Related people
-- [[Manasseh]] — his tribe and named ancestor
+- [[Manasseh (son of Joseph)]] — his tribe and named ancestor
 - [[Machir (son of Manasseh)]] — the Manassite clan whose conquest of Gilead precedes his (32:39–40)
 - [[Nobah (person)]] — the next Manassite conqueror (32:42)
 - [[Jair (the Gileadite)]] — the later judge whose sons held the Havvoth Jair of Judges 10:4

@@ -177,3 +177,14 @@ Judah?* (16:19). The short form again, without *wəḵol*, and here the WEB prin
 acts, and all his ways, first and last* in *the book of the kings of Judah and Israel* (2 Chronicles 28:26). See
 [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 15:36; 16:19. WEB 2 Chronicles 28:26 checked at bible-api.com
 (`translation=web`), 2026-12-13.
+
+### 2 Kings 20:20 — Hezekiah
+
+*Now the rest of the acts of Hezekiah, and all his might, and how he made the pool, and the conduit, and brought water
+into the city, aren't they written in the book of the chronicles of the kings of Judah?* (20:20). *Gəḇûrāṯô*, *his
+might*, is in the formula in ten verses of the WLC. For Judah it is given only to Asa (1 Kings 15:23), Jehoshaphat
+(22:45), and Hezekiah, and he is the last king in Kings to have it. His formula alone names a waterworks, as Asa's
+named *the cities which he built*. Chronicles cites *the vision of Isaiah the prophet the son of Amoz, in the book of
+the kings of Judah and Israel* (2 Chronicles 32:32). See [[Envoys from Babylon]]. Source: stored WEB 1 Kings 15:23;
+22:45; 2 Kings 20:20. WEB 2 Chronicles 32:32 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 1369 and 3499 together.

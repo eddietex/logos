@@ -562,6 +562,18 @@ the royal tombs; both recorded. See [[Slept with His Fathers - 2 Samuel 7.12, 1 
 stored WEB 1 Kings 2:10; 2 Kings 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicles 28:27 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hezekiah slept with his fathers* — 2 Kings 20:21
+
+Kings records no burial for Hezekiah: *Hezekiah slept with his fathers, and Manasseh his son reigned in his place*
+(20:21). His father *was buried with his fathers in David's city* (16:20), and his son and grandson are buried *in the
+garden of Uzza* (21:18, 26). Chronicles supplies the burial and more: *they buried him in the ascent of the tombs of
+the sons of David. All Judah and the inhabitants of Jerusalem honored him at his death* (2 Chronicles 32:33). Recorded
+as a difference; the wiki does not read Kings' silence as a verdict. See [[Envoys from Babylon]] and
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:33 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -727,6 +739,7 @@ stored WEB 1 Kings 2:10; 2 Kings 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicle
 - [[Azariah King of Judah]] — 2 Kings 15:7; *slept with his fathers; and they buried him with his fathers in David's city*.
 - [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
 - [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last; Chronicles' *not into the tombs of the kings*, flagged.
+- [[Envoys from Babylon]] — 2 Kings 20:21; *slept with his fathers*, with no burial; Chronicles' *ascent of the tombs*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

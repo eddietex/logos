@@ -14,7 +14,7 @@ tags: [connection]
 - [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the letter and the prayer; Chronicles' *letters insulting Yahweh* and its narrator's *the work of men's hands* (2 Chronicles 32:17–19)
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:20–37** — Isaiah's answer, the angel, and Sennacherib's death; Chronicles' *Yahweh sent an angel* (2 Chronicles 32:21–23)
 - [[Hezekiah's Illness]] — **2 Kings 20:1–11** — the illness and the sign; Chronicles' one verse, and *his heart was lifted up* (2 Chronicles 32:24–26)
-- **2 Kings 20:12–21** *(not yet ingested; stored WEB)* — the envoys from Babylon, the closing frame
+- [[Envoys from Babylon]] — **2 Kings 20:12–21** — the envoys from Babylon and the closing frame; Chronicles' treasuries, the Gihon, *God left him, to try him*, and the burial (2 Chronicles 32:27–33)
 - **2 Chronicles 29:1–31:21** *(not yet ingested; WEB checked)* — the same frame and verdict; the temple opened and cleansed; a Passover for all Israel; the reform carried into Ephraim and Manasseh; the priests' portions and the tithes
 - **2 Chronicles 32:1–33** *(not yet ingested; 32:1–23, 30 WEB checked)* — *After these things and this faithfulness, Sennacherib king of Assyria came*
 
@@ -154,6 +154,26 @@ he might know all that was in his heart* (32:31). See [[Hezekiah's Illness]] and
 
 Source: stored WEB 2 Kings 20:1–12. WEB 2 Chronicles 32:24–26, 31 checked at bible-api.com (`translation=web`),
 2026-12-13.
+
+### The envoys and the end of the reign — 2 Kings 20:12–21 and 2 Chronicles 32:27–33
+
+| | 2 Kings 20:12–21 | 2 Chronicles 32:27–33 |
+|---|---|---|
+| The wealth | shown to the envoys: silver, gold, spices, oil, armor, *all that was found in his treasures* (20:13) | listed by the narrator: *treasuries for silver, for gold, for precious stones, for spices, for shields*; storehouses, stalls, cities, flocks (32:27–29) |
+| The water | in the closing frame: *the pool, and the conduit, and brought water into the city* (20:20) | in the narrative: *stopped the upper spring of the waters of Gihon, and brought them straight down on the west side of David's city*; *Hezekiah prospered in all his works* (32:30) |
+| The envoys | named king; letters and a present; *because … Hezekiah had been sick*; everything shown; Isaiah's questions and word (20:12–18) | *the ambassadors of the princes of Babylon … to inquire of the wonder that was done in the land*; no dialogue (32:31) |
+| The verdict | none; *Yahweh's word … is good … peace and truth … in my days* (20:19) | *God left him, to try him, that he might know all that was in his heart* (32:31) |
+| The sources | *the book of the chronicles of the kings of Judah* (20:20) | *the vision of Isaiah the prophet … in the book of the kings of Judah and Israel* (32:32) |
+| The death | *slept with his fathers*; no burial told (20:21) | *buried him in the ascent of the tombs of the sons of David … honored him at his death* (32:33) |
+| The heir | *Manasseh his son reigned in his place* (20:21) | the same (32:33) |
+
+**Recorded as differences, not contradictions.** Kings tells the display and the prophecy without a verdict; Chronicles
+gives the verdict, a test of his heart, without the display. Chronicles' treasuries (32:27) make the full treasury of
+20:13 unsurprising, though Kings' own earlier payment (18:15) leaves the question open. Chronicles alone has the burial
+and the honor. See [[Envoys from Babylon]].
+
+Source: stored WEB 2 Kings 18:15; 20:12–21. WEB 2 Chronicles 32:23–33 checked at bible-api.com (`translation=web`),
+2026-12-14.
 
 ## Significance
 

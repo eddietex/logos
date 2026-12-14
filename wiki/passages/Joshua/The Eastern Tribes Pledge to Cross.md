@@ -52,7 +52,7 @@ Copied verbatim from stored WEB, raw/bible/Joshua.md.
   measure of the obedience and presence the people promise (17).
 - [[Reuben]] — *the Reubenites* (12), the tribe, not the patriarch.
 - [[Gad (son of Jacob)]] — *the Gadites* (12), the tribe, not the patriarch.
-- [[Manasseh]] — *the half-tribe of Manasseh* (12), the eastern half of the tribe.
+- [[Manasseh (son of Joseph)]] — *the half-tribe of Manasseh* (12), the eastern half of the tribe.
 
 ## Places
 - [[The Jordan]] — to be crossed *within three days* (11); the eastern land lies *beyond the

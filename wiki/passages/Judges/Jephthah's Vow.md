@@ -263,7 +263,7 @@ fords (12:6).
 - [[King of Ammon (of Jephthah's time)]] — named only as *the children of Ammon*, subdued (32–33, 36).
 
 ## Places
-- [[Gilead]] and [[Manasseh]] — the land Jephthah passes through (29).
+- [[Gilead]] and [[Manasseh (son of Joseph)]] — the land Jephthah passes through (29).
 - [[Mizpah (Gilead)]] — where he sets out from and comes home to (29, 34).
 - [[Ammon]] — the enemy subdued (29–33, 36).
 - [[Aroer]] — where the slaughter starts (33).

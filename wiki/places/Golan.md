@@ -35,5 +35,5 @@ Source: stored WEB Deuteronomy 4:41–43.
 - [[Bashan]] · [[The Jordan]]
 
 ## Events here
-- [[Moses]] designates this city for the descendants of [[Manasseh]]. No individual
+- [[Moses]] designates this city for the descendants of [[Manasseh (son of Joseph)]]. No individual
   refuge case is narrated; see [[Three Cities Beyond the Jordan]].

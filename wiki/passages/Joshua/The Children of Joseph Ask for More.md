@@ -39,7 +39,7 @@ Full pericope, copied from the stored WEB:
 - [[Joshua (son of Nun)]]
 - [[Joseph]]
 - [[Ephraim]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 - [[The Rephaim]]
 - [[The Perizzites]]
 

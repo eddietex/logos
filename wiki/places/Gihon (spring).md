@@ -48,6 +48,7 @@ wiki records it and does not rely on it.
   king Solomon!*
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:45; *have anointed him king in Gihon*; *come up from there
   rejoicing*.
+- [[Envoys from Babylon]] — 2 Kings 20:20; *the pool, and the conduit*, which Chronicles locates at the Gihon (2 Chronicles 32:30); Kings does not name the spring
 
 ## Related places
 - [[En Rogel]] — where Adonijah's feast hears the sound from Gihon (1 Kings 1:9, 41)

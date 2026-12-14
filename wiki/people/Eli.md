@@ -169,6 +169,7 @@ descendant, three generations on by the chain of 14:3 and 22:20. See [[Abiathar 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:3; at the head of Ahijah's genealogy.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:11–20; not named; his house, the priests of Nob, killed, and Abiathar left.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:27; named only; *the house of Eli in Shiloh*.
+- [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]] — *Behold, the days come* against his house (2:31), and his answer (3:18), set beside Isaiah's word to Hezekiah and *Yahweh's word … is good* (2 Kings 20:17–19)
 
 ## Related people
 

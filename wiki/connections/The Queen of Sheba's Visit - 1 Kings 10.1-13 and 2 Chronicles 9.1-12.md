@@ -74,3 +74,12 @@ Sources: stored WEB Judges 3:20; 1 Kings 5:6; 8:41–42; 9:25; 10:1–13; 17:19.
 morphhb), 1 Kings 10:1–13 and 2 Chronicles 9:1–12 compared word by word; lemmas *ʾalmuggîm* (484, only 1 Kings
 10:11–12), *ʾalgûmmîm* (418, only 2 Chronicles 2:7 WLC; 9:10–11), *mišʿāḏ* (4552, only 1 Kings 10:12), *ʿălîyâ*
 (5944), 2026-12-11.
+
+### 2 Kings 20:12–15 — the visitors from Babylon
+
+*Spices* with *gold* are in the WLC only in the Sheba narrative and its copy, Ezekiel's Sheba traders, Chronicles' list
+of Hezekiah's treasuries, and Hezekiah's display to the envoys of Babylon (2 Kings 20:13; Isaiah 39:2). Solomon hid
+nothing from the queen, and she blessed Yahweh; Hezekiah hid nothing from the envoys, and what they said is not told.
+See [[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]] and [[Envoys from Babylon]]. Source:
+stored WEB 1 Kings 10:2–10; 2 Kings 20:13–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas
+1314 and 2091 together.

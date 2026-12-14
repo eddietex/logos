@@ -31,7 +31,7 @@ had it. Twice it is a blessing and once it is a curse, and the first of the thre
 | **Jeremiah 29:22** | *Zedekiah and Ahab* | **two men burned alive by Babylon** |
 
 **All three name a pair rather than an individual**, and in all three the pair is drawn from Genesis
-or its immediate descendants: **[[Ephraim]] and [[Manasseh]]; [[Rachel]] and [[Leah]]; and, in Ruth's
+or its immediate descendants: **[[Ephraim]] and [[Manasseh (son of Joseph)]]; [[Rachel]] and [[Leah]]; and, in Ruth's
 second clause, [[Perez]] son of [[Tamar (daughter-in-law of Judah)]].**
 
 ### What the formula does in Genesis 48
@@ -87,7 +87,7 @@ others; Genesis 48:20 makes two children into the standard.** **It is the earlie
 that turns named persons into a measure**, and it does so before either of them has done anything.
 
 **And it is the mechanism by which the two most Egyptian members of the family became the words Israel
-says over its sons.** [[Ephraim]] and [[Manasseh]] were born in [[Egypt]] to the daughter of a priest of
+says over its sons.** [[Ephraim]] and [[Manasseh (son of Joseph)]] were born in [[Egypt]] to the daughter of a priest of
 [[On]] (41:45, 50); **they are the only tribes of Israel with a foreign mother and a foreign
 birthplace**; **and Genesis 48:20 puts their names in the mouth of every Israelite parent.** See
 [[Adoption]] and [[The Nations]].

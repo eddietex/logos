@@ -820,7 +820,7 @@ files, 2026-12-13.
   other chapter in Genesis.** **[[Zaphenath-Paneah - Renaming at a Foreign Court]]** — a name given by an
   employer rather than by God, **the only renaming in the Bible the text does not translate**, and
   **a name Genesis never uses again**: the narrator goes on calling him Joseph for nine more chapters.
-  **[[Manasseh]]**, from *nāšâ*, *to forget* — *"God has made me forget all my toil, and all my father's
+  **[[Manasseh (son of Joseph)]]**, from *nāšâ*, *to forget* — *"God has made me forget all my toil, and all my father's
   house"* — **a thanksgiving for an erasure, given by a man who demonstrably has not forgotten** (42:9;
   45:3). **[[Ephraim]]**, from *pārâ*, *to be fruitful* — **the creation verb of 1:22 and 1:28 and the
   covenant verb of 17:6** — spoken over two half-Egyptian sons in *"the land of my affliction"*. **Two
@@ -833,7 +833,7 @@ files, 2026-12-13.
   **[[Rachel]], eleven chapters dead, is the only mother called *wife***
 - [[Jacob Blesses Ephraim and Manasseh]] — Genesis 48:2–5, 16, 20; **four operations on names in one chapter.**
   **[[Bethel]] is called by the name it had before Jacob renamed it** (*Luz*, 48:3, as at 35:6);
-  **[[Ephraim]] and [[Manasseh]] are put in a new order and kept in it three times** (48:5, 14, 20);
+  **[[Ephraim]] and [[Manasseh (son of Joseph)]] are put in a new order and kept in it three times** (48:5, 14, 20);
   ***"let my name be named on them, and the name of my fathers Abraham and Isaac"*** (48:16) **performs the
   adoption as a naming**; **and 48:20 turns two personal names into a formula Israel says over its sons.**
   **The chapter also divides its own subject's two names by function** — *Jacob* is told and quotes,

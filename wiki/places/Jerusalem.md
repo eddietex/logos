@@ -502,6 +502,18 @@ servant David's sake* (20:6), and *On the third day, you will go up to Yahweh's 
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *All that is in your house* — 2 Kings 20:12–21
+
+The envoys of Babylon are shown the city's royal wealth, *the storehouse of his precious things … the house of his
+armor … nothing in his house, or in all his dominion* (20:13), and Isaiah's word sends it, and some of the king's sons,
+to Babylon (20:17–18). The word names the palace's goods, not the city or the temple; their fall is foretold by other
+words (21:13–14; 23:27). Hezekiah's closing frame records a work in the city: *how he made the pool, and the conduit,
+and brought water into the city* (20:20). Chronicles places it at the Gihon, brought *straight down on the west side of
+David's city* (2 Chronicles 32:30), and Isaiah 22:9–11 speaks of the lower pool and a reservoir between the two walls.
+The identification with the Siloam tunnel is reported, not adopted. See [[Envoys from Babylon]],
+[[Gihon (spring)]], and [[The Conduit of the Upper Pool]]. Source: stored WEB 2 Kings 20:12–21; 21:13–14; 23:27. WEB 2
+Chronicles 32:30; Isaiah 22:9–11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -599,6 +611,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[Hezekiah's Prayer]] — 2 Kings 19:10, 14; *Jerusalem will not be given*; the letter spread in Yahweh's house
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21, 31–35; *I will defend this city to save it*.
 - [[Hezekiah's Illness]] — 2 Kings 20:4–6, 8, 11; *the middle part of the city*; *this city* defended; *Yahweh's house* on the third day; the steps of Ahaz.
+- [[Envoys from Babylon]] — 2 Kings 20:13, 17, 20; the palace treasures shown and doomed; *brought water into the city*.
 
 ## Related places
 
@@ -685,3 +698,4 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - Not besieged: *He will not come to this city*; the Assyrian camp struck — 2 Kings 19:32–35, [[Isaiah's Answer and the Fall of Sennacherib]]
 
 - The word reversing Hezekiah's death comes to Isaiah within the city; the city promised deliverance; the shadow brought back on the steps of Ahaz — 2 Kings 20:1–11, [[Hezekiah's Illness]]
+- Babylon's envoys shown the king's treasures; Isaiah's word that they will be carried to Babylon; the pool and the conduit; Hezekiah dies and Manasseh reigns — 2 Kings 20:12–21, [[Envoys from Babylon]]

@@ -128,3 +128,16 @@ Under the same king the bronze of the court is stripped (16:17). See [[Ahaz King
 [[Sent It for a Present - 1 Kings 15.18-19 and 2 Kings 16.7-9]]. Source: stored WEB 1 Kings 15:18–19; 2 Kings 12:18;
 14:14; 16:8–9, 17. WEB 2 Chronicles 28:21 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 20:13–17 now ingested — shown, and then foretold
+
+In [[Envoys from Babylon]] the king's treasury is shown, not paid out, for the only time in Kings. Hezekiah *showed
+them all the storehouse of his precious things, the silver, the gold, the spices, and the precious oil, and the house of
+his armor, and all that was found in his treasures* (*ʾôṣərōṯāyw*, 20:13). He had given *all the silver that was found
+… in the treasures of the king's house* to Sennacherib (18:15); how they are full again Kings does not say, and the
+order of the two scenes is left open on the passage page. Isaiah's word makes the last removal a prophecy before it
+happens: *all that is in your house, and that which your fathers have laid up in store* (*ʾāṣərû*, the verb of
+*ʾôṣār*) *to this day, will be carried to Babylon. Nothing will be left* (20:17). So the *as Yahweh had said* of 24:13
+has a word to point back to. The thread's last removal is the only one foretold. See
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings 18:15; 20:13–17; 24:13. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

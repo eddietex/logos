@@ -145,7 +145,7 @@ Egyptian class his policy leaves whole** (47:22). **Genesis reports both facts a
 and the reason it gives for the exemption — a standing royal stipend — is sufficient on its own.**
 **The coincidence is recorded here and no motive is alleged.**
 
-**Note also that [[Manasseh]] and [[Ephraim]], the grandsons about to be adopted into the tribal
+**Note also that [[Manasseh (son of Joseph)]] and [[Ephraim]], the grandsons about to be adopted into the tribal
 list** (48:5), **are the sons of that marriage.** **Two of Israel's tribes descend from an Egyptian
 priestly house**, and the tribe that will hold Israel's priesthood descends from the brother Jacob
 cursed.

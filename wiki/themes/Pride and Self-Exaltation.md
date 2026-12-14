@@ -435,6 +435,18 @@ done it … Should an ax brag against him who chops with it?* See [[Isaiah's Ans
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *God left him, to try him* — 2 Kings 20:12–21
+
+Kings tells the display to Babylon's envoys without the word pride: Hezekiah *showed them* all his treasures (20:13),
+and Isaiah answers with a forecast, not a rebuke (20:17–18). Chronicles supplies the judgment: *his heart was lifted
+up* after his healing, and he *humbled himself for the pride of his heart* (2 Chronicles 32:25–26), and of the
+ambassadors, *God left him, to try him, that he might know all that was in his heart* (32:31). The wiki records both
+and reads neither book through the other. See [[Envoys from Babylon]] and
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:25–26, 31 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
@@ -546,6 +558,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Amaziah King of Judah]] — 2 Kings 14:10; *your heart has lifted you up*; *why should you meddle to your harm?*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:25, 33–35; *Have I now come up without Yahweh …?*; *out of my hand*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21–28; the boast quoted back; *your arrogance has come up into my ears*.
+- [[Envoys from Babylon]] — 2 Kings 20:13; the treasures shown; Chronicles' *the pride of his heart* (2 Chronicles 32:25–26, 31), not stated in Kings.
 
 ## Related themes
 

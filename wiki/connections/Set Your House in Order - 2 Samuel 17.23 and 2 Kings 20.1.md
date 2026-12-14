@@ -34,8 +34,8 @@ neither text refers to the other.
 
 **What the house becomes.** Ahithophel's house is not mentioned again. Hezekiah's house is the subject of the next
 scene: *all that is in your house … will be carried to Babylon*, and *some of your sons who will issue from you, whom
-you will father* will be eunuchs there (20:17–18, stored WEB; not yet ingested). The house he was told to set in order
-is the one he shows to the envoys.
+you will father* will be eunuchs there (20:17–18). The house he was told to set in order is the one he shows to the
+envoys. See [[Envoys from Babylon]].
 
 ## Significance
 

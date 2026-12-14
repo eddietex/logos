@@ -84,3 +84,14 @@ Sources: stored WEB Deuteronomy 23:1–8, 12, 20; Leviticus 21:20–23. Isaiah 5
 Lamentations 1:10, and Acts 8:27–28 checked at bible-api.com (`translation=web`), 2026-11-09. Hebrew of
 Deuteronomy 23:2, 13, 21 (WLC numbering) and Isaiah 56:3–5 from WLC (morphhb, openscriptures, GitHub),
 retrieved 2026-11-09. The Greek of Acts was not checked.
+
+### 2 Kings 20:18 — the king's sons as eunuchs
+
+Isaiah's word to Hezekiah, *They will take away some of your sons who will issue from you, whom you will father; and
+they will be eunuchs in the palace of the king of Babylon* (2 Kings 20:18; Isaiah 39:7), puts David's own line where
+Deuteronomy 23:1 excluded the man *who is emasculated* from the assembly. *Sārîs* can also mean a court officer
+(Genesis 39:1), and the WEB's *eunuchs* is one reading. Isaiah 56:3–5's promise to the eunuch who says *I am a dry tree*
+— *a memorial and a name better than of sons and of daughters* — is the prophets' nearest answer to the man made such
+in exile. Whether Isaiah 56 has these sons in view is not said; the link is the wiki's. See [[Envoys from Babylon]] and
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB Genesis 39:1; Deuteronomy 23:1; 2 Kings
+20:18. WEB Isaiah 39:7; 56:3–5 checked at bible-api.com (`translation=web`), 2026-12-14.

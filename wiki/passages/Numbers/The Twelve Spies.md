@@ -101,7 +101,7 @@ Source: stored WEB, `raw/bible/Numbers.md`.
 - [[The Nephilim]] — named by the spies (33); the word's only use after Genesis 6:4
 - [[Amalek]] — in the land of the South (29)
 - [[The Children of Heth]] — the Hittites of the hill country (29)
-- [[Ephraim]] and [[Manasseh]] — listed apart, with *the tribe of Joseph* attached only to Manasseh
+- [[Ephraim]] and [[Manasseh (son of Joseph)]] — listed apart, with *the tribe of Joseph* attached only to Manasseh
   (8, 11)
 - [[Judah]] — Caleb's tribe (6)
 

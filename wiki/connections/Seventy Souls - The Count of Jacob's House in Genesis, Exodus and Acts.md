@@ -50,7 +50,7 @@ cannot be made to work any other way:**
 
 - **46:26 — sixty-six.** *"All the souls who came with Jacob into Egypt, who were his direct
   offspring, besides Jacob's sons' wives."* **Seventy, minus Jacob himself** (who did not come *with*
-  Jacob), **minus [[Joseph]], [[Manasseh]] and [[Ephraim]]** (who did not come at all, being already
+  Jacob), **minus [[Joseph]], [[Manasseh (son of Joseph)]] and [[Ephraim]]** (who did not come at all, being already
   there). **70 − 4 = 66.**
 - **46:27 — seventy.** *"The sons of Joseph, who were born to him in Egypt, were two souls. All the
   souls of the house of Jacob, who came into Egypt, were seventy."* **66 + 2 + Joseph + Jacob = 70.**
@@ -73,7 +73,7 @@ Greek-speaking Diaspora audience, quoting the Bible they used.**
 
 **The five extra are supplied by the Septuagint's longer version of 46:20**, which gives [[Joseph]]
 grandsons and great-grandsons in Egypt — [[Machir (son of Manasseh)]], Gilead, and the sons of Ephraim — **where the
-Hebrew gives him only [[Manasseh]] and [[Ephraim]].** **The Hebrew does name Machir, but four
+Hebrew gives him only [[Manasseh (son of Joseph)]] and [[Ephraim]].** **The Hebrew does name Machir, but four
 chapters later and outside any count** — at 50:23, where his children are born on Joseph's knees
 ([[The Deaths of Jacob and Joseph]]) — **so the Septuagint is not inventing a person, it is moving
 one into the register.**

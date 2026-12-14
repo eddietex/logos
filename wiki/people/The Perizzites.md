@@ -64,7 +64,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 ## Related people
 
 - [[The Rephaim]]
-- [[Ephraim]] and [[Manasseh]] — the tribes addressed.
+- [[Ephraim]] and [[Manasseh (son of Joseph)]] — the tribes addressed.
 - [[Adoni-Bezek]] — the king at Bezek where they were defeated.
 
 ## Themes associated

@@ -6856,7 +6856,7 @@ empirical grounds. **Joseph's own line is a denial** (*"It isn't in me"*, 41:16,
 a throne room). ***Rûaḥ ʾĕlōhîm* has occurred once before in Genesis, at 1:2, over an unformed world;
 its second occurrence is a person.**
 
-**5. Two sons, and the chapter's sting.** [[Manasseh]] — *"God has made me forget all my toil, and all my
+**5. Two sons, and the chapter's sting.** [[Manasseh (son of Joseph)]] — *"God has made me forget all my toil, and all my
 father's house"* — **a thanksgiving for an erasure**, which **the man who gave it falsifies at 42:9 and
 45:3**. [[Ephraim]] — *"God has made me fruitful in ***the land of my affliction***"* — **the creation
 verb *pārâ* of 1:22 and 17:6 applied to two half-Egyptian sons**, in a sentence where the second man in
@@ -6876,9 +6876,9 @@ and **both households Joseph enters in Egypt are named for the sun god.**
   viewpoint is the boundary.** *Joseph Before Pharaoh* and *Seven Years of Plenty and Seven of Famine*
   were rejected as titles; *Zaphenath-Paneah* was rejected because **Genesis itself never uses the name
   again.** No other book has a passage page by this title, so no `(Book)` qualifier.
-- **[[Asenath]], [[Potiphera]], [[Manasseh]] and [[Ephraim]] all got pages.** All four are named, which is
+- **[[Asenath]], [[Potiphera]], [[Manasseh (son of Joseph)]] and [[Ephraim]] all got pages.** All four are named, which is
   the wiki's ordinary threshold, and three recur at 46:20 and 48:1–20.
-- **[[Manasseh]] and [[Ephraim]] are deliberately left unqualified, and this is flagged debt.** Both names
+- **[[Manasseh (son of Joseph)]] and [[Ephraim]] are deliberately left unqualified, and this is flagged debt.** Both names
   will later belong to tribes and a territory, and *Manasseh* to a king of Judah, **so a collision is
   certain once the wiki reaches Kings.** `AGENTS.md` qualifies in the pass that creates the second page
   rather than in anticipation, **so a note saying so is written at the top of each page** for whichever
@@ -7804,7 +7804,7 @@ Book: [[Genesis]] (box checked, a Genesis 46–47 paragraph added to the structu
 63 themes · 185 connections).
 People (31): [[Jacob]], [[Joseph]], [[God]], [[Pharaoh (of Joseph's time)]], [[Judah]], [[Isaac]],
 [[Leah]], [[Rachel]], [[Zilpah]], [[Bilhah]], [[Dinah]], and the twelve sons, [[Perez]], [[Zerah]],
-[[Shelah (son of Judah)]], [[Er]], [[Onan]], [[Manasseh]], [[Ephraim]], [[Asenath]], [[Potiphera]],
+[[Shelah (son of Judah)]], [[Er]], [[Onan]], [[Manasseh (son of Joseph)]], [[Ephraim]], [[Asenath]], [[Potiphera]],
 [[Job (person)]].
 Places (5): [[Beersheba]], [[Egypt]], [[Canaan]], [[Goshen]], [[On]].
 Themes (18): [[Providence]], [[Covenant]], [[Land and Sojourning]], [[Blessing]],
@@ -8133,7 +8133,7 @@ alternatives.**
 [[God Make You as Ephraim and as Manasseh - The Blessing Formula]] and
 [[Hands on the Head - The First Blessing by Touch]] — five connections, so seven new files.
 
-**Revised**: [[Genesis]] (box checked); people — [[Jacob]], [[Joseph]], [[Ephraim]], [[Manasseh]],
+**Revised**: [[Genesis]] (box checked); people — [[Jacob]], [[Joseph]], [[Ephraim]], [[Manasseh (son of Joseph)]],
 [[Rachel]], [[Reuben]], [[Simeon]], [[Abraham]], [[Isaac]], [[Asenath]], [[God]],
 [[The Angel of Yahweh]]; places — [[Bethel]], [[Canaan]], [[Egypt]], [[Bethlehem]],
 [[Aram Naharaim]], [[Shechem (city)]]; themes — [[Birthright and the Firstborn]], [[Blessing]],
@@ -8145,7 +8145,7 @@ alternatives.**
 [[index|the top-level index]].
 
 **Eight stale `*(not yet ingested)*` markers pointing at this pericope were resolved**, on
-[[Ephraim]] (two), [[Manasseh]] (two), [[Jacob]], [[Joseph]], [[Asenath]] (two, one of them for
+[[Ephraim]] (two), [[Manasseh (son of Joseph)]] (two), [[Jacob]], [[Joseph]], [[Asenath]] (two, one of them for
 46:20 rather than 48) and [[Bethlehem]], and one on
 [[Birthright and the Firstborn]] — ten in all.
 
@@ -8455,7 +8455,7 @@ People: [[Joseph]] (the `### What is still ahead` section replaced by a full
 `### In this pericope — Genesis 50:1–26`, eleven timeline entries in place of two placeholders, an
 `## Appears in` entry, [[Machir (son of Manasseh)]] added to related people, five themes added), [[Jacob]] (same
 treatment — `### What is still ahead` replaced by `### In this pericope — Genesis 50:1–14`),
-[[Manasseh]], [[Ephraim]], [[Pharaoh (of Joseph's time)]], [[Ephron the Hittite]], [[Abraham]],
+[[Manasseh (son of Joseph)]], [[Ephraim]], [[Pharaoh (of Joseph's time)]], [[Ephron the Hittite]], [[Abraham]],
 [[Isaac]].
 
 Places: [[Machpelah]] (the sixth grave, and its two stale event markers discharged), [[Egypt]],
@@ -10389,7 +10389,7 @@ and not adopted: the Septuagint's *"in their eyes"* at 32:1; the *tiqqune sopher
 - **[[Do Not Despise the Chastening - Job 5.17, Proverbs 3.11-12, and Hebrews 12]]** attributed *"opens
   their ears to instruction"* to Elihu's account of pain without a verse; it is 36:10, now cited.
 - **Stray `</content>` / `</invoke>` lines removed from twelve files** — [[Asenath]], [[Ephraim]],
-  [[Manasseh]], [[Potiphera]], [[Famine and Plenty]], [[On]], [[The Nile]],
+  [[Manasseh (son of Joseph)]], [[Potiphera]], [[Famine and Plenty]], [[On]], [[The Nile]],
   [[A Man in Whom Is the Spirit of God]],
   [[Zaphenath-Paneah - Renaming at a Foreign Court]],
   [[The Magicians of Egypt - Hartummim in Genesis, Exodus, and Daniel]],
@@ -25843,7 +25843,7 @@ hundred pages each with no page of their own; six places, [[Luz (Hittite city)]]
 [[Acco]], [[Ahlab]], [[Helbah]], [[Mount Heres]]; and two connections,
 [[The Spies at Jericho and at Bethel - Joshua 2 and Judges 1]] and
 [[Dan Pressed from the Valley - Joshua 19, Judges 1, and Judges 18]]. Revised eight people
-([[Joseph]], [[Manasseh]], [[Ephraim]], [[Zebulun]], [[Asher]], [[Naphtali]], [[Dan (person)]],
+([[Joseph]], [[Manasseh (son of Joseph)]], [[Ephraim]], [[Zebulun]], [[Asher]], [[Naphtali]], [[Dan (person)]],
 [[God]]), nineteen places ([[Bethel]], [[Beth Shean]], [[Taanach]], [[Dor]], [[Ibleam]], [[Megiddo]],
 [[Gezer]], [[Nahalal]], [[Kattath]], [[Sidon (city)]], [[Achzib (Asher)]], [[Aphek]],
 [[Rehob (Asher)]], [[Beth Shemesh (Naphtali)]], [[Beth Anath]], [[Aijalon]], [[Shaalabbin]],
@@ -26313,7 +26313,7 @@ Baal's Altar* (6:25–32) is the next box.
 Created one passage; two people ([[Gideon]], [[Joash (father of Gideon)]]); one place
 ([[Ophrah (Manasseh)]]); and one connection
 ([[An Altar Called by a Name - El Elohe Israel, Yahweh Our Banner, and Yahweh Is Peace]]). Revised
-four people ([[God]], [[The Angel of Yahweh]], [[Manasseh]], [[The Families of Manasseh]]), three
+four people ([[God]], [[The Angel of Yahweh]], [[Manasseh (son of Joseph)]], [[The Families of Manasseh]]), three
 places ([[Ophrah (Benjamin)]], [[Midian]], [[Egypt]]), twelve themes ([[Call and Election]],
 [[Signs and Wonders]], [[Sacrifice and Offering]], [[Hospitality]], [[Seeing and Being Seen]],
 [[The Fear of God]], [[Strife and Peacemaking]], [[The Names of God]], [[Names and Naming]],
@@ -26395,7 +26395,7 @@ to the second fleece (6:40), ending before *Then Jerubbaal, who is Gideon … ro
 Created one passage and one connection
 ([[Don't Let Your Anger Be Kindled - Genesis 18.30-32 and Judges 6.39]]). Revised nine people
 ([[Gideon]], [[God]], [[Amalek]], [[The Children of the East]], [[The Families of Manasseh]],
-[[Manasseh]], [[Asher]], [[Zebulun]], [[Naphtali]]), two places ([[Midian]],
+[[Manasseh (son of Joseph)]], [[Asher]], [[Zebulun]], [[Naphtali]]), two places ([[Midian]],
 [[The Valley of Jezreel]]), five themes ([[Testing]], [[Signs and Wonders]], [[The Spirit of God]],
 [[Prayer]], [[War]]), and three connections
 ([[The Spirit Came on Him - Balaam, Othniel, and Jephthah]],
@@ -26515,7 +26515,7 @@ Created one passage, two people ([[Oreb]], [[Zeeb]]), seven places ([[Beth Shitt
 [[Abel Meholah]], [[Tabbath]], [[Beth Barah]], [[The Rock of Oreb]], [[The Winepress of Zeeb]]), and two
 connections ([[Horns, a Shout, and a Fallen Enemy - Jericho and the Camp of Midian]],
 [[The Day of Midian - Oreb and Zeeb in Psalm 83 and Isaiah 9-10]]). Revised six people ([[Gideon]],
-[[God]], [[Naphtali]], [[Asher]], [[Manasseh]], [[Ephraim]]), three places ([[Midian]], [[The Jordan]],
+[[God]], [[Naphtali]], [[Asher]], [[Manasseh (son of Joseph)]], [[Ephraim]]), three places ([[Midian]], [[The Jordan]],
 [[The Hill Country of Ephraim]]), five themes ([[War]], [[Pride and Self-Exaltation]],
 [[Light and Darkness]], [[Providence]], [[Remembrance]]), four connections
 ([[The Fords of the Jordan - Joshua 2, Judges 3, 7, and 12]],
@@ -27013,7 +27013,7 @@ Created: the passage page [[Jephthah's Vow]]; one person ([[Jephthah's Daughter]
 ([[Minnith]], [[Abel Keramim]]); two connections ([[Your Only Son - Genesis 22 and Judges 11]],
 [[With Tambourines and with Dances - Miriam, Jephthah's Daughter, and the Daughters of Shiloh]]).
 
-Revised: people [[Jephthah]], [[King of Ammon (of Jephthah's time)]], [[Manasseh]], [[Isaac]],
+Revised: people [[Jephthah]], [[King of Ammon (of Jephthah's time)]], [[Manasseh (son of Joseph)]], [[Isaac]],
 [[Miriam]]; places [[Gilead]], [[Ammon]], [[Aroer]], [[Mizpah (Gilead)]]; nine themes
 ([[Oaths and Vows]], [[Sacrifice and Offering]], [[Mourning and Lament]], [[The Spirit of God]],
 [[Vengeance]], [[Remembrance]], [[Praise and Song]], [[War]], [[Language and Speech]]); seven
@@ -27039,7 +27039,7 @@ than being overwritten. (2) Whether *wə-* in 11:31 means *and* or *or*. (3) Whe
 Judgment calls: kept 11:29–40 as planned. The daughter gets a page, *Jephthah's Daughter*, after the
 pattern of *Shua's Daughter*; her companions and the daughters of Israel get none. Minnith and Abel
 Keramim get pages, the second under its usual transliteration with the WEB's *Abelcheramim* as an alias.
-*Manasseh* at 11:29 is added to the existing [[Manasseh]] page, which is still unqualified. No new theme
+*Manasseh* at 11:29 is added to the existing [[Manasseh (son of Joseph)]] page, which is still unqualified. No new theme
 for child sacrifice; the existing connection carries it.
 
 Sources: Judges quotations copied from stored WEB; comparisons from stored WEB Genesis 4:11; 22:1–17;
@@ -27071,7 +27071,7 @@ passage page.
 Created: the passage page [[Shibboleth]]; one connection
 ([[We Will Burn Your House - Judges 12.1, 14.15, and 15.6]]).
 
-Revised: people [[Jephthah]], [[Ephraim]], [[Manasseh]]; places [[Gilead]], [[The Jordan]], [[Ammon]],
+Revised: people [[Jephthah]], [[Ephraim]], [[Manasseh (son of Joseph)]]; places [[Gilead]], [[The Jordan]], [[Ammon]],
 [[Zaphon]]; six themes ([[War]], [[Strife and Peacemaking]], [[Language and Speech]], [[Brotherhood]],
 [[Burial and the Grave]], [[Retribution]]); four connections
 ([[The Fords of the Jordan - Joshua 2, Judges 3, 7, and 12]],
@@ -27091,7 +27091,7 @@ versions recalled and not verified.
 
 Judgment calls: kept 12:1–7 as planned. No page for *the men of Gilead* (covered by [[Gilead]]). The
 *šāḥaṭ* echo of Genesis 22:10 is filed on the existing [[Your Only Son - Genesis 22 and Judges 11]]
-rather than a new connection, and flagged as the wiki's observation. [[Manasseh]] remains unqualified.
+rather than a new connection, and flagged as the wiki's observation. [[Manasseh (son of Joseph)]] remains unqualified.
 
 Sources: Judges quotations copied from stored WEB; comparisons from stored WEB Genesis 14:13; 22:10;
 37:31; 41:5; 48:5, 14, 19; Exodus 12:6; Numbers 14:16; 26:29; Joshua 8:22; 13:27. Hebrew from a fresh
@@ -39148,7 +39148,7 @@ extended, House of Baal (Samaria), Bethel, Dan (city), Gilead, Aroer, The Arnon,
 [[Jehu (son of Nimshi)]] (the "ahead" paragraph replaced by a section; a new "ahead" for 15:8–12),
 [[Jehonadab (son of Rechab)]] (its "ahead" line replaced by a section), [[Hazael]] (10:32–33 moved out of "ahead" into
 a section), [[Ahab (son of Omri)]], [[Baal (deity)]] (and its *ahead* clause), [[Jeroboam (son of Nebat)]],
-[[Prophets of Baal (of Elijah's time)]] (a section each), [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]] (a
+[[Prophets of Baal (of Elijah's time)]] (a section each), [[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh (son of Joseph)]] (a
 paragraph and appears-in line each); places [[Samaria]] (its "ahead" replaced by a section),
 [[House of Baal (Samaria)]] (its "ahead" replaced by a section), [[Bethel]], [[Dan (city)]], [[The Jordan]],
 [[Gilead]], [[Aroer]], [[The Arnon]], and [[Bashan]] (a section each); themes [[Idolatry]], [[Deception]],
@@ -40868,7 +40868,7 @@ envoys, a second scene that goes with the closing frame (20:20–21). Title kept
 same title, and then both pages need the *(Book)* qualifier. No new person or place pages: *the middle part of the
 city* is kept on [[Jerusalem]], *the sundial of Ahaz* on [[Ahaz (son of Jotham)]]. *The king of Assyria* of 20:6 read
 as [[Sennacherib]] by narrative order. The king Manasseh is named on the passage page without a link, because the
-existing [[Manasseh]] is Joseph's son and is to take its qualifier when 21:1–18 creates the king's page. Two
+existing [[Manasseh (son of Joseph)]] is Joseph's son and is to take its qualifier when 21:1–18 creates the king's page. Two
 connections created: the deathbed charge, with a rare collocation (three verses); and the two altered-sun narratives,
 thematic only (no shared vocabulary; the psalms' *nāṭâ* of a shadow supplies the image). The other echoes — *nāḡîḏ*,
 *a perfect heart*, *for David's sake*, the boil, *remember now*, *out of the hand*, *ʾăḥōrannîṯ*, *a light thing*,
@@ -40892,4 +40892,90 @@ at 20:6.
 Versification: WEB and WLC agree in 20:1–11. Ketiv/qere at 20:4 (WEB follows the ketiv *city*; qere *court*). The WLC
 spells the king *Yəḥizqîyāhû* at 20:10. WEB from the stored books; Isaiah 7:11–12; 38:1–8, 21–22; 2 Chronicles
 32:24–26, 31; Psalm 6:6; 56:8; 61:6; 102:11; 109:23; Ecclesiastes 4:1 checked at bible-api.com; nothing fetched into
+`raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 20.12-21 — Envoys from Babylon
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 20:12–21.
+Created [[Envoys from Babylon]]. WLC checks: lemma 5238 (*nəḵōṯ*) only 2 Kings 20:13 and Isaiah 39:2; lemma 1255
+(*Bərōʾḏaḵ*) only 20:12, 4757 (*Mərōḏaḵ*) only Isaiah 39:1, 1081 (*Balʾăḏān*) only those two verses; 1314 with 2091
+(spices, gold) in ten verses (1 Kings 10:2, 10, 25; 2 Chronicles 9:1, 9, 24; 32:27; Ezekiel 27:22; 2 Kings 20:13; Isaiah
+39:2); 3627, 1004, 1314 only 20:13 and Isaiah 39:2; 7350, 776, 935 (far, land, come) in eleven; 2009, 3117, 935 read
+verse by verse for *hinnēh yāmîm bāʾîm* (in the Former Prophets only 1 Samuel 2:31 and 2 Kings 20:17); 5631 with 1964
+only 20:18 and Isaiah 39:7; 5631 with 4428 and 894 only 20:18; 24:12, 15; Isaiah 39:7; 5375 with 894 in Kings at 20:17;
+25:13, 27; 7965 with 571 in ten; 2896, 1697, 3068 together in twenty-nine; 1295 with 8585 only 18:17; 20:20; Isaiah 7:3;
+36:2; 1369 with 3499 in ten (for Judah only Asa, Jehoshaphat, Hezekiah); lemma 4474 in Kings only 20:13; 4503 in 2 Kings
+at 3:20; 8:8–9; 16:13, 15; 17:3–4; 20:12; 5612 with 7971 and 894 only 20:12; Isaiah 39:1; Jeremiah 29:1; 214 with 2396
+at 18:15; 20:13, 15; Isaiah 39:2, 4; 2 Chronicles 32:27; 8055 with 5921 includes Isaiah 39:2; 2 Kings 20:12–19 and
+Isaiah 39:1–8 compared word by word; the ketiv/qere at 20:18 and Isaiah 39:2 read from the WLC's variant notes.
+
+Created: passage [[Envoys from Babylon]]; persons [[Berodach Baladan]] and [[Manasseh (son of Hezekiah)]]; connections
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]] (`prophecy-fulfillment`),
+[[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]] (`verbal-parallel`), and
+[[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]] (`thematic-parallel`).
+
+Renamed: `wiki/people/Manasseh.md` → [[Manasseh (son of Joseph)]], with all 124 inbound `[[Manasseh]]` links in 76 files
+rewritten, this log's earlier entries included so that they still resolve; the page's *Unqualified for now* note
+replaced with a note on the qualification. Every existing link was to Joseph's son or the tribe (checked in the 2 Kings
+pages, where the only uses are the eastern tribes at 10:33 and the forward note on [[Hezekiah's Illness]]).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prophecy and Vision, Judgment, Kingship and
+Empire, Slavery and Servitude, Wealth and Possessions, The Nations, Seeing and Being Seen, Land and Sojourning, Burial
+and the Grave, and Pride and Self-Exaltation extended; key people Hezekiah and Isaiah extended, Berodach Baladan and
+Manasseh added; key places Babel and The Conduit of the Upper Pool extended); persons [[Hezekiah]] and
+[[Isaiah (person)]] (a section each; *not yet ingested* lines split and linked), [[Eli]] (appears-in); passage
+[[Hezekiah's Illness]] (Manasseh linked; forward references linked); places [[Babel]] and [[Jerusalem]] (a section,
+appears-in, events), [[The Conduit of the Upper Pool]] and [[Gihon (spring)]] (appears-in, events); themes
+[[Wealth and Possessions]], [[Seeing and Being Seen]], [[Prophecy and Vision]], [[Judgment]], [[The Nations]],
+[[Slavery and Servitude]], [[Land and Sojourning]], [[Pride and Self-Exaltation]], [[Kingship and Empire]], and
+[[Burial and the Grave]] (a section and key passage each); connections
+[[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]] and
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (bullets linked; a comparison table each),
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]],
+[[The Eunuch and the Foreigner - Deuteronomy 23.1-8 and Isaiah 56.3-7]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]], [[Babel and Babylon the Great]], and
+[[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]] (a section each), and
+[[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]] (*not yet ingested* removed, linked). Indexes:
+[[books/index|Books]] (2 Kings 47 / 58); people (two new rows, A–E and F–M; Hezekiah, Isaiah, and Eli extended; the
+Manasseh row now links the renamed page); places (four extended); themes (ten extended); connections (two new in A–C,
+one in D–H; thirteen extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 673 passages, 668
+people, 716 places, 88 themes, 1490 connections).
+
+Judgment calls: boundary kept as planned, 20:12–21, the envoys with the reign's closing frame, which has no other scene
+to go with; 21:1 opens Manasseh's frame. Title kept from the plan, though the WEB says only *these men*; Isaiah 39 could
+take the same title, and then both pages need the *(Book)* qualifier. Manasseh paged now because 20:21 names him, as
+Ahaziah, Jehoram, and Ahaz were paged from their fathers' closing frames — which forced the rename of Joseph's son, the
+rename the Hezekiah's Illness entry had scheduled for 21:1–18; done one pericope early. Qualifier *(son of Hezekiah)*
+following [[Josiah (son of Amon)]]; Joseph's son takes *(son of Joseph)* and keeps the tribe, as
+[[Gad (son of Jacob)]] does. Berodach Baladan under the spelling of the book being ingested, *Merodach Baladan* as an
+alias. No page for Baladan the father (patronymic only) or the unnamed sons. *Babylon* kept on [[Babel]]. No page for
+the pool or the conduit of 20:20. Three connections created: the prophecy and its fulfilment (24:13's *as Yahweh had
+said* read as pointing to 20:17, marked as the wiki's reading); the formula *Behold, the days come* shared only with
+the word against Eli's house in the Former Prophets, and the two acceptances; and the visitors from a far country
+(Gibeon, Solomon's prayer, Sheba, Babylon), thematic, with the rare *spices* and *gold* pairing. The other echoes —
+the treasury thread, *peace … in my days*, *what seems good*, the eunuchs, *all his might*, the burial, the conduit,
+Babylon, Sheba — added to existing pages instead. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Flagged, recorded, resolved: none new between wiki pages. Recorded as differences, not contradictions: Isaiah 39's
+*Merodach*, *and had recovered*, *was pleased with them*, *Yahweh of Armies*, and its statement for Kings' question in
+39:8; Chronicles' *to inquire of the wonder*, *God left him, to try him*, its treasuries, the Gihon, and the burial and
+honor Kings does not record (2 Chronicles 32:27–33). Left open: the date of the embassy relative to 18:13–16, and so
+how the treasury emptied at 18:15 is full at 20:13; what the envoys said; whether the pool and conduit of 20:20 are
+those of 18:17; the sense of 20:19b; whether any son of Hezekiah is meant by the *sārîsîm* of 24:12, 15.
+
+Reported, not adopted: the embassy as an approach for an anti-Assyrian alliance; the identification with
+Marduk-apla-iddina II; the Siloam tunnel and inscription as the conduit; Daniel and his companions as the sons of
+20:18; the three readings of 20:19b (relief, acceptance, a wish); the name Manasseh as a gesture to the north. Marked
+on the pages as the wiki's readings: *see* and *dāḇār* as the pericope's two words; Isaiah's *wayyeḥĕzāq* as wordplay
+on Hezekiah's name; the unanswered first question; Joshua's *ûmēʾayin* (Joshua 9:8) repeated by Isaiah; the far
+country without the name; *truth* in 20:19 answering *in truth* in 20:3; Manasseh among the sons *whom you will father*.
+
+Versification: WEB and WLC agree in 20:12–21. Ketiv/qere at 20:18 (ketiv *yiqqaḥ*, *he will take*; qere *yiqqāḥû*,
+which the WEB follows). WEB from the stored books; Isaiah 7:3; 22:8–11; 39:1–8; 56:3–5; 2 Chronicles 32:2–4, 23–33;
+33:11; Jeremiah 7:32; 14:13; Daniel 1:1–4; Amos 4:2; 2 Kings 22:20 checked at bible-api.com; nothing fetched into
 `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

@@ -77,3 +77,14 @@ this page, is promised *you will be gathered to your grave in peace* (2 Kings 22
 Megiddo (2 Chronicles 35:23–24, WEB checked), in the same words as Ahab, *I am seriously wounded*. Source: stored WEB 1
 Kings 21:19–29; 22:34–38. WEB 2 Kings 22:20; 2 Chronicles 35:23–24 checked at bible-api.com (`translation=web`),
 2026-12-12.
+
+### 2 Kings 20:19 now ingested — Hezekiah's own conclusion
+
+In [[Envoys from Babylon]] Isaiah's word against the house gives no time beyond *the days come* (20:17), and no
+reason. Hezekiah answers *Yahweh's word which you have spoken is good*, and adds *Isn't it so, if peace and truth will
+be in my days?* (20:19). Ahab and Josiah are *told* that the evil will not come in their days (1 Kings 21:29; 2 Kings
+22:20); Hezekiah draws the conclusion himself. Kings records no humbling here. Chronicles does: *Hezekiah humbled
+himself for the pride of his heart … so that Yahweh's wrath didn't come on them in the days of Hezekiah* (2 Chronicles
+32:26). The half-verse is read as relief, acceptance, or a wish; the wiki adopts none. Isaiah 39:8 turns the question
+into a statement, *For there will be peace and truth in my days*. Source: stored WEB 1 Kings 21:29; 2 Kings 20:16–19;
+22:20. WEB Isaiah 39:8; 2 Chronicles 32:26 checked at bible-api.com (`translation=web`), 2026-12-14.

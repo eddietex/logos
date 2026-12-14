@@ -40,7 +40,7 @@ Full pericope, copied from the stored WEB:
 > **10** They didn’t drive out the Canaanites who lived in Gezer; but the Canaanites dwell in the territory of Ephraim to this day, and have become servants to do forced labor.
 
 ## People
-- [[Joseph]], [[Ephraim]], and [[Manasseh]] — names of ancestors used for descendant tribes.
+- [[Joseph]], [[Ephraim]], and [[Manasseh (son of Joseph)]] — names of ancestors used for descendant tribes.
 - [[Archites]] and [[Japhletites]] — boundary peoples (2–3).
 - Canaanites of [[Canaan]] — Gezer’s continuing population under forced labor (10).
 

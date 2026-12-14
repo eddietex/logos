@@ -1392,6 +1392,16 @@ his own vine and fig tree, as in Solomon's days (18:31; 1 Kings 4:25). See [[Sen
 [[A Land Like Your Own Land - Deuteronomy 8.7-9 and 2 Kings 18.31-32]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Will be carried to Babylon* — 2 Kings 20:12–21
+
+Until now the exile in Kings has been Israel's, *carried … away to Assyria* (17:6, 23). Isaiah's word to Hezekiah is
+the first time Kings names where Judah will go: *all that is in your house … will be carried to Babylon*, and the
+king's sons to *the palace of the king of Babylon* (20:17–18). The word sends goods and sons, not yet the people; the
+people's exile follows in 24:14–16 and 25:11 (stored WEB; not yet ingested). See [[Envoys from Babylon]] and
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1905,6 +1915,7 @@ his own vine and fig tree, as in Solomon's days (18:31; 1 Kings 4:25). See [[Sen
 - [[Why Israel Was Exiled]] — 2 Kings 17:23; *out of their own land … to this day*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–28; *they possessed Samaria*; *the law of the god of the land*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:31–32; *a land like your own land*; Deuteronomy's good land offered as exile.
+- [[Envoys from Babylon]] — 2 Kings 20:17–18; Babylon first named as the place of Judah's exile.
 
 ## Related themes
 

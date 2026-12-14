@@ -855,6 +855,19 @@ for the sign (20:11). See [[Hezekiah's Illness]] and [[Divine Grief and Relentin
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Behold, the days come* — 2 Kings 20:12–21
+
+Isaiah's last word in Kings is the first to name Babylon as Judah's exile: *Behold, the days come that all that is in
+your house … will be carried to Babylon. Nothing will be left … They will take away some of your sons … and they will
+be eunuchs in the palace of the king of Babylon* (20:17–18). *Hinnēh yāmîm bāʾîm* is in the Former Prophets only here
+and against Eli's house (1 Samuel 2:31), and becomes the formula of Amos and Jeremiah. The word names the treasure and
+the sons and not the city, and it is fulfilled five generations later, *as Yahweh had said* (24:13). Hezekiah answers
+*Yahweh's word … is good* (20:19), as Eli had answered *Let him do what seems good to him* (1 Samuel 3:18). See
+[[Envoys from Babylon]], [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]], and
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1183,6 +1196,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; *Yahweh says, "Don't be afraid … I will cause him to fall by the sword in his own land"*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the oracle and the sign; 19:7 fulfilled in 19:36–37.
 - [[Hezekiah's Illness]] — 2 Kings 20:1, 4–6; the oracle of death and the word that reverses it.
+- [[Envoys from Babylon]] — 2 Kings 20:16–19; *Behold, the days come*; Babylon named; *Yahweh's word … is good*.
 
 ## Related themes
 

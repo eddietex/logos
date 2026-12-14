@@ -59,7 +59,7 @@ Copied verbatim from stored WEB, raw/bible/Numbers.md.
 - [[Eleazar (son of Aaron)]]
 - [[Korah (son of Izhar)]]
 - [[Machir (son of Manasseh)]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 - [[Joseph]]
 - [[The Families of the Second Census]]
 

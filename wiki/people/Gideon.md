@@ -212,7 +212,7 @@ Jephthah, and Samuel* (1 Samuel 12:11, stored WEB). See [[Samuel's Farewell Addr
 - [[Joash (father of Gideon)]] — his father, owner of the oak and of the Baal altar at Ophrah; defends
   him and names him *Jerub-Baal*.
 - [[The Families of Manasseh]] — Abiezer, his clan.
-- [[Manasseh]] — his tribe.
+- [[Manasseh (son of Joseph)]] — his tribe.
 - [[The Angel of Yahweh]] — the visitor under the oak.
 - [[Moses]] — his call follows Moses' call at the bush.
 - [[The Prophet (of Gideon's time)]] — the speaker who answered the cry first.

@@ -260,7 +260,7 @@ well* names *Ahab's house*, not the house of Baal (10:30).
   (10:29, 31)
 - [[Hazael]] — *struck them in all the borders of Israel*, from the Jordan to Bashan (10:32–33)
 - [[Jehoahaz (son of Jehu)]] — *reigned in his place* (10:35)
-- [[Gad (son of Jacob)]], [[Reuben]], [[Manasseh]] — *the Gadites, and the Reubenites, and the Manassites*, the eastern
+- [[Gad (son of Jacob)]], [[Reuben]], [[Manasseh (son of Joseph)]] — *the Gadites, and the Reubenites, and the Manassites*, the eastern
   tribes whose land Hazael takes (10:33)
 - The prophets, worshipers, and priests of Baal; the keeper of the wardrobe; the eighty men; the guard and the captains
   — unnamed, no page. The prophets of Baal are not [[Prophets of Baal (of Elijah's time)]], who died at Kishon.
@@ -329,7 +329,7 @@ other passage page has the title.
 **Names and pages.** New person page [[Jehoahaz (son of Jehu)]], qualified by his patronymic because Kings has a second
 Jehoahaz, son of Josiah, king of Judah (2 Kings 23:30–34), and Chronicles uses the name once for Ahaziah of Judah
 (2 Chronicles 21:17, WEB checked). The Gadites, Reubenites, and Manassites are filed on the tribe pages
-[[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh]], the wiki's practice for the tribes. No page for the prophets,
+[[Gad (son of Jacob)]], [[Reuben]], and [[Manasseh (son of Joseph)]], the wiki's practice for the tribes. No page for the prophets,
 worshipers, and priests of Baal as a group: they are summoned and killed in one act. They are kept apart from
 [[Prophets of Baal (of Elijah's time)]], whose page notes them. The keeper of the wardrobe, the eighty men, and the guard
 and captains get no pages.

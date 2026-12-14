@@ -1093,6 +1093,19 @@ as Solomon asked, *that all the peoples of the earth may know that Yahweh himsel
 Source: stored WEB 1 Samuel 17:46; 1 Kings 8:43, 60; 2 Kings 19:8–19. WEB Isaiah 37:16, 20; Psalm 83:18 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *From a far country, even from Babylon* — 2 Kings 20:12–21
+
+Babylon enters Kings as a sender of gifts. *Berodach Baladan the son of Baladan, king of Babylon, sent letters and a
+present to Hezekiah* (20:12), the first king of Babylon Kings names, and his men come *from a far country* (20:14).
+Earlier visitors from a far country came for Yahweh's name, truly or falsely (Joshua 9:9; 1 Kings 8:41; 10:1); these
+come because the king had been sick, and are shown the king's house. Isaiah's word makes the far nation the next
+power over Judah, while Assyria still dominates the narrative (20:17–18). Chronicles says they came *to inquire of the
+wonder that was done in the land* (2 Chronicles 32:31). See [[Envoys from Babylon]], [[Berodach Baladan]], and
+[[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:31 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1495,6 +1508,7 @@ Source: stored WEB 1 Samuel 17:46; 1 Kings 8:43, 60; 2 Kings 19:8–19. WEB Isai
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–41; five nations settled in Samaria; *these nations feared Yahweh, and also served their engraved images*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *the gods of the nations*; Judah offered a place among the conquered.
 - [[Hezekiah's Prayer]] — 2 Kings 19:15, 19; *you are the God … of all the kingdoms of the earth*; *that all the kingdoms of the earth may know*.
+- [[Envoys from Babylon]] — 2 Kings 20:12–18; a king of Babylon's envoys *from a far country*; Babylon named as Judah's exile.
 
 ## Related themes
 

@@ -110,7 +110,7 @@ will save Israel *by my hand*. God answers by making sure no one could say Israe
 - [[Amalek]] — with Midian (33).
 - [[The Children of the East]] — the third partner (33).
 - [[The Families of Manasseh]] — Abiezer, Gideon's clan, the first to follow him (34).
-- [[Manasseh]] — messengers *throughout all Manasseh* (35).
+- [[Manasseh (son of Joseph)]] — messengers *throughout all Manasseh* (35).
 - [[Asher]], [[Zebulun]], [[Naphtali]] — the three northern tribes summoned, who *came up to meet them*
   (35).
 

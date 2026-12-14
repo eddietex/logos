@@ -52,7 +52,7 @@ is not the city. Their petition follows the census in Numbers 27:1–11.
 
 ## Related people
 - [[Zelophehad]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 
 ## Themes associated
 - [[Names and Naming]]

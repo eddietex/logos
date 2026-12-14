@@ -180,7 +180,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
   [[The Brothers' First Journey to Egypt]]
 - Released in four words by [[Joseph's Steward]], with nothing said to him or about him — Genesis
   43:23, [[The Second Journey]]
-- Named, with [[Reuben]], as the measure of the rank [[Jacob]] confers on [[Ephraim]] and [[Manasseh]] —
+- Named, with [[Reuben]], as the measure of the rank [[Jacob]] confers on [[Ephraim]] and [[Manasseh (son of Joseph)]] —
   Genesis 48:5, [[Jacob Blesses Ephraim and Manasseh]]
 - Cursed with Levi at Jacob's deathbed; *"I will divide them in Jacob"* — Genesis 49:5–7,
   [[Jacob Blesses His Sons]]

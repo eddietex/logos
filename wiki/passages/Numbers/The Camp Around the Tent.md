@@ -113,7 +113,7 @@ Source: stored WEB, `raw/bible/Numbers.md`. Complete unit:
 - [[Nahshon]] — prince of Judah, on the side that sets out first (3).
 - [[Judah]], [[Issachar]], [[Zebulun]] — the east camp.
 - [[Reuben]], [[Simeon]], [[Gad (son of Jacob)]] — the south camp.
-- [[Ephraim]], [[Manasseh]], [[Benjamin]] — the west camp.
+- [[Ephraim]], [[Manasseh (son of Joseph)]], [[Benjamin]] — the west camp.
 - [[Dan (person)]], [[Asher]], [[Naphtali]] — the north camp.
 - [[Levi]] — the camp in the middle (17), not counted (33).
 

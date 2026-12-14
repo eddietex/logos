@@ -287,7 +287,7 @@ previous occurrence in the book is over the waters at 1:2.** See
 
 **And then the two naming speeches, which are the only things in the chapter he says about himself.**
 
-- **[[Manasseh]]** — *"God has made me forget all my toil, and all my father's house"* (41:51). **He
+- **[[Manasseh (son of Joseph)]]** — *"God has made me forget all my toil, and all my father's house"* (41:51). **He
   thanks God for the erasure of his family**, and puts the thirteen years and the father in one clause.
 - **[[Ephraim]]** — *"God has made me fruitful in the land of my affliction"* (41:52). ***ʿOnyî*** —
   **he calls Egypt an affliction while ruling it**, in the root the Exodus is built on (Exodus 3:7;
@@ -377,7 +377,7 @@ never records** — *"my grave which I have dug for myself"* (50:5) **against th
 ([[Our Little Ones Stayed in Goshen - Genesis 50.8 and the Bargaining of Exodus 10]]).
 
 **He gets the birthright [[Reuben]] loses** — 1 Chronicles 5:1–2 says so outright — in the form of a
-double portion: **[[Ephraim]] and [[Manasseh]] were adopted by Jacob as his own** (48:5, in
+double portion: **[[Ephraim]] and [[Manasseh (son of Joseph)]] were adopted by Jacob as his own** (48:5, in
 [[Jacob Blesses Ephraim and Manasseh]]) and counted as two tribes, which is why most later lists have
 twelve names without Joseph's own. **He sees his great-grandchildren *"born on Joseph's knees"***
 (50:23) — [[Machir (son of Manasseh)]]'s children — **the only other use in Genesis of the adoption idiom [[Rachel]]
@@ -413,7 +413,7 @@ night of 12:29–42. The earlier sentence is kept as written and this note corre
 
 ### The census — Numbers 1:1–54
 
-*The children of Joseph* appear twice, as [[Ephraim]] and [[Manasseh]] (10, 32–35), the arrangement of Genesis 48:5. He is not counted as a single tribe.
+*The children of Joseph* appear twice, as [[Ephraim]] and [[Manasseh (son of Joseph)]] (10, 32–35), the arrangement of Genesis 48:5. He is not counted as a single tribe.
 
 See [[The Census in the Wilderness of Sinai]]. Source: stored WEB Numbers 1.
 
@@ -464,7 +464,7 @@ all the house of Joseph* (2 Samuel 19:20); and here. See [[Ahijah's Torn Garment
   41:45
 - **Thirty years old**, thirteen years after the coat; stores grain *"as the sand of the sea"* — Genesis
   41:46–49
-- [[Manasseh]] and [[Ephraim]] born and named — *forgetting*, and *fruitfulness in the land of my
+- [[Manasseh (son of Joseph)]] and [[Ephraim]] born and named — *forgetting*, and *fruitfulness in the land of my
   affliction* — Genesis 41:50–52
 - The famine arrives *"just as Joseph had said"*; *"Go to Joseph"* — Genesis 41:53–57
 - Ten brothers bow to him and he does not tell them who he is; accuses them of espionage, jails them
@@ -496,7 +496,7 @@ all the house of Joseph* (2 Samuel 19:20); and here. See [[Ahijah's Torn Garment
   silver, then *"see that you don't quarrel on the way"* — Genesis 45:22, 24
 - Brings both sons to his dying father, is overruled on which head gets the right hand, and bows to the
   ground — Genesis 48:1–2, 12–18, [[Jacob Blesses Ephraim and Manasseh]]
-- [[Ephraim]] and [[Manasseh]] adopted as Jacob's own; the double portion, and *"one portion above your
+- [[Ephraim]] and [[Manasseh (son of Joseph)]] adopted as Jacob's own; the double portion, and *"one portion above your
   brothers"* at [[Shechem (city)]] — Genesis 48:5, 22,
   [[Jacob Blesses Ephraim and Manasseh]]
 - Blessed at the deathbed in the poem's longest saying; the archers, the Mighty One of Jacob, the
@@ -740,7 +740,7 @@ all the house of Joseph* (2 Samuel 19:20); and here. See [[Ahijah's Torn Garment
 - [[Asenath]] — his wife, given to him by Pharaoh, daughter of a priest of [[On]]; **Genesis records no
   negotiation, no consent and no objection**
 - [[Potiphera]] — his father-in-law, *priest of On*, **whose name is the full form of [[Potiphar]]'s**
-- [[Manasseh]] — his firstborn, named for forgetting the house Joseph then spent five chapters recovering
+- [[Manasseh (son of Joseph)]] — his firstborn, named for forgetting the house Joseph then spent five chapters recovering
 - [[Machir (son of Manasseh)]] — his grandson through Manasseh, **the last person named in Genesis**; Joseph takes his
   children onto his knees at 50:23
 - [[Ephraim]] — his second son, named with the creation verb in a country he calls an affliction

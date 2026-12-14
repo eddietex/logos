@@ -66,7 +66,7 @@ Copied verbatim from stored WEB, raw/bible/Numbers.md.
 - [[Reuben]] — the tribe, joint petitioner for the eastern land (1–5); later named second, after Gad,
   through most of the chapter (2, 6, 25, 29, 31, 33); builds and renames six towns (37–38).
 - [[Gad (son of Jacob)]] — the tribe, joint petitioner, named first from verse 2 on; builds eight towns (34–36).
-- [[Manasseh]] — *the half-tribe of Manasseh the son of Joseph*, given land without having asked (33).
+- [[Manasseh (son of Joseph)]] — *the half-tribe of Manasseh the son of Joseph*, given land without having asked (33).
 - [[Machir (son of Manasseh)]] — his children take Gilead and dispossess the Amorites; Moses gives Gilead to Machir (39–40).
 - [[Jair (son of Manasseh)]] — takes villages and calls them Havvoth Jair (41).
 - [[Nobah (person)]] — takes Kenath and its villages and calls it Nobah (42).
@@ -228,7 +228,7 @@ their own conquest. The chapter does not say whether the half-tribe was bound by
 Deuteronomy 3:18–20 and Joshua 1:12–15 address all two and a half tribes together, and Joshua 4:12 has the
 half-tribe cross armed with the others (WEB via bible-api.com, not yet ingested). This is the first time
 the expression *half-tribe of Manasseh* occurs in Genesis through Numbers (stored WEB); see
-[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]] and [[Manasseh]].
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]] and [[Manasseh (son of Joseph)]].
 
 **Who built what — and a disagreement with Joshua.** Gad builds Dibon, Ataroth, Aroer, Atrothshophan,
 Jazer, Jogbehah, Beth Nimrah, and Beth Haran; Reuben builds Heshbon, Elealeh, Kiriathaim, Nebo, Baal Meon,

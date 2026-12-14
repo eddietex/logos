@@ -907,7 +907,7 @@ descendants; the flag is on the passage page. See [[The Resettlement of Samaria]
   pieces"*, and the *Sheol* vow a third time — Genesis 44:27–29,
   [[The Silver Cup and Judah's Plea]]
 - Goes down to Egypt at a hundred thirty — Genesis 46:1–7, [[Jacob's Family Settles in Egypt]]
-- **Adopts [[Ephraim]] and [[Manasseh]] as his own sons**, *"even as Reuben and Simeon"* — Genesis 48:5,
+- **Adopts [[Ephraim]] and [[Manasseh (son of Joseph)]] as his own sons**, *"even as Reuben and Simeon"* — Genesis 48:5,
   [[Jacob Blesses Ephraim and Manasseh]]
 - Crosses his hands *"knowingly"* to put [[Ephraim]] under the right one, refuses [[Joseph]]'s
   correction, and names God three ways — Genesis 48:14–19,

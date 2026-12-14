@@ -11,8 +11,8 @@ King of Judah, son of [[Ahaz (son of Jotham)]] and [[Abi]], twenty-nine years fr
 is narrated in 2 Kings 18–20, Isaiah 36–39, and 2 Chronicles 29–32. Kings gives him its highest verdict: *He trusted in
 Yahweh, the God of Israel; so that after him was no one like him among all the kings of Judah, nor among them that were
 before him* (2 Kings 18:5). The wiki reached his reign at [[Hezekiah King of Judah]] (18:1–12), the Assyrian crisis
-through 19:37, and his illness at [[Hezekiah's Illness]] (20:1–11); the envoys, and Isaiah's and Chronicles' accounts,
-are not yet ingested. He enters the wiki by name in an ingested
+through 19:37, his illness at [[Hezekiah's Illness]] (20:1–11), and the envoys from Babylon and his death at
+[[Envoys from Babylon]] (20:12–21); Isaiah's and Chronicles' accounts are not yet ingested. He enters the wiki by name in an ingested
 passage in the heading of the second Solomonic collection of Proverbs: *"These also are proverbs of Solomon, which the
 men of Hezekiah king of Judah copied out"* (Proverbs 25:1). See [[The Glory of Kings]].
 
@@ -173,6 +173,31 @@ accounts meet. Recorded as a difference. See [[Hezekiah's Illness]],
 Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles 32:24–26 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *There is nothing among my treasures that I have not shown them* — 2 Kings 20:12–21
+
+The last scene of his reign. *Berodach Baladan … king of Babylon* sends *letters and a present*, having heard of his
+illness (20:12). The king who spread Sennacherib's letters before Yahweh (19:14) *listened to* these (Isaiah 39:2: *was
+pleased with them*) and *showed them* everything: the storehouse, *the silver, the gold, the spices, and the precious
+oil*, the house of his armor, *all that was found in his treasures … nothing in his house, or in all his dominion*
+(20:13). Isaiah asks three questions; Hezekiah answers where the men came from, *a far country, even … Babylon*, and
+what they saw, *all that is in my house*, but not what they said (20:14–15). The word comes back: *all that is in your
+house … will be carried to Babylon. Nothing will be left*; and *some of your sons … whom you will father* will be
+eunuchs in the king of Babylon's palace (20:17–18). His answer, *Yahweh's word which you have spoken is good … Isn't it
+so, if peace and truth will be in my days?* (20:19), is read as relief, as acceptance, and as a wish; the wiki adopts
+none. Eli answered the word against his house the same way (1 Samuel 3:18).
+
+Kings gives no verdict on the display. Chronicles does: *God left him, to try him, that he might know all that was in
+his heart* (2 Chronicles 32:31), after *his heart was lifted up* and he *humbled himself* (32:25–26). Recorded as a
+difference. His closing frame credits him with *all his might* — the last king in Kings so credited — and with *the
+pool, and the conduit*, and water brought *into the city* (20:20). *Hezekiah slept with his fathers*, with no burial told
+in Kings (20:21); Chronicles buries him *in the ascent of the tombs of the sons of David*, honored by all Judah (2
+Chronicles 32:33). *Manasseh his son reigned in his place*. See [[Envoys from Babylon]],
+[[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]], [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]],
+and [[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]].
+
+Source: stored WEB 2 Kings 20:12–21. WEB Isaiah 39:1–8; 2 Chronicles 32:25–33 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -182,7 +207,11 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - Receives the king of Assyria's letter, spreads it before Yahweh, and prays, *that all the kingdoms of the earth may know that you, Yahweh, are God alone* — 2 Kings 19:8–19, [[Hezekiah's Prayer]]
 - His prayer answered; the sign; the city defended; the Assyrian camp struck — 2 Kings 19:20–37, [[Isaiah's Answer and the Fall of Sennacherib]]
 - Sick and dying; told *Set your house in order*; prays to the wall and weeps; healed, given fifteen years, and the shadow brought back on the steps of Ahaz — 2 Kings 20:1–11, [[Hezekiah's Illness]]
-- 2 Kings 20:12–21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, the envoys from Babylon, the closing frame.
+- Receives letters and a present from Berodach Baladan; shows the envoys all his treasures; hears Isaiah's word that
+  all of it and some of his sons will go to Babylon; *Yahweh's word … is good*; dies, and Manasseh reigns — 2 Kings
+  20:12–21, [[Envoys from Babylon]]
+- Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles; Isaiah's copy; the burial *in the
+  ascent of the tombs of the sons of David* (2 Chronicles 32:33)
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -222,6 +251,10 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]
 - [[Prince over My People - Nagid from Saul to Hezekiah]]
 - [[The Boil of Deuteronomy 28 on a Blameless Man]]
+- [[Envoys from Babylon]] — 2 Kings 20:12–21; the treasures shown; *Behold, the days come*; *Yahweh's word … is good*; the closing frame.
+- [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]]
+- [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
+- [[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
@@ -236,6 +269,8 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - [[Eliakim (son of Hilkiah)]], [[Shebna]], and [[Joah (son of Asaph)]] — his officials (18:18, 37)
 - [[Isaiah (person)]] — the prophet he sends to (19:2)
 - [[Tirhakah]] — *king of Ethiopia*, whose coming prompts the letter (19:9)
+- [[Berodach Baladan]] — *king of Babylon*, who sends him letters and a present (20:12)
+- [[Manasseh (son of Hezekiah)]] — his son, who reigns in his place (20:21)
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah, named in a book that begins with kings (25:2–7)
@@ -255,3 +290,6 @@ Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles
 - [[Healing]] — *I will heal you*; the cake of figs (20:5, 7)
 - [[Remembrance]] — *Remember now, Yahweh* (20:3)
 - [[Signs and Wonders]] — *let the shadow return backward ten steps* (20:10–11)
+- [[Wealth and Possessions]] — *all that was found in his treasures* (20:13)
+- [[Seeing and Being Seen]] — *There is nothing among my treasures that I have not shown them* (20:15)
+- [[Burial and the Grave]] — *slept with his fathers*, with no burial told (20:21)

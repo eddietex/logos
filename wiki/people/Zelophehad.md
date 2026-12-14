@@ -45,7 +45,7 @@ The census notice prepares the inheritance question resolved in Numbers 27:1–1
 - [[The Second Census]] — Numbers 26:1–65.
 
 ## Related people
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 - [[The Daughters of Zelophehad]]
 
 ## Themes associated

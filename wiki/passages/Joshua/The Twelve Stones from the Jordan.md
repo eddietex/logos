@@ -52,7 +52,7 @@ Copied verbatim from stored WEB, raw/bible/Joshua.md.
 - [[Levi]]
 - [[Reuben]]
 - [[Gad (son of Jacob)]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 
 ## Places
 - [[Gilgal]]

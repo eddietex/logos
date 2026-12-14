@@ -45,7 +45,7 @@ Full pericope, WEB, copied from the stored source:
 - [[Moses]] — His eastern grants stand, and his transmitted commands govern the western allotment (2–3, 5). Moses is remembered authority rather than a living participant.
 - [[God]] — Yahweh’s command through Moses governs the lot and the people’s division of the land (2, 5). No new divine speech is narrated; the report presents obedience to an earlier command.
 - [[Joseph]] — His descendants constitute two tribes, Manasseh and Ephraim (4). This gives territorial expression to the sons’ standing in Genesis 48:5–6; Joseph himself is not present.
-- [[Manasseh]] — The descendants are one of Joseph’s two tribes (4). With the eastern half already allotted in Joshua 13:29–31, the western division is for nine tribes and a half (2–3). The patriarch is not the recipient in person.
+- [[Manasseh (son of Joseph)]] — The descendants are one of Joseph’s two tribes (4). With the eastern half already allotted in Joshua 13:29–31, the western division is for nine tribes and a half (2–3). The patriarch is not the recipient in person.
 - [[Ephraim]] — The descendants form a tribe distinct from Manasseh (4). The count concerns territorial shares, not a ranking of the two brothers; their individual western boundaries are not supplied in this introduction.
 - [[Levi]] — The descendants receive no tribal territorial portion, but do receive cities and surrounding land for livestock and property (3–4). This explicitly qualifies any description of Levi as having no land at all: lack of a tribal territory is compatible with housing and land use, as Numbers 35:1–8 already commands.
 

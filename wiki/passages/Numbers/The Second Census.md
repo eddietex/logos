@@ -86,7 +86,7 @@ Copied from stored WEB, raw/bible/Numbers.md.
 - [[Judah]]
 - [[Issachar]]
 - [[Zebulun]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 - [[Ephraim]]
 - [[Benjamin]]
 - [[Dan (person)]]

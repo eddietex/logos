@@ -121,7 +121,7 @@ wife**, which is a way of tying the humiliation to the reward; **the text suppor
 | **33–36** | **Unsolicited policy**: a discreet man, overseers, and a fifth part | Joseph |
 | **37–45** | Signet, linen, gold, the second chariot, a name, a wife | Pharaoh |
 | **46–49** | Thirty years old; grain *"as the sand of the sea"* | Joseph |
-| **50–52** | [[Manasseh]] and [[Ephraim]] — forgetting, and fruitfulness in affliction | Joseph |
+| **50–52** | [[Manasseh (son of Joseph)]] and [[Ephraim]] — forgetting, and fruitfulness in affliction | Joseph |
 | **53–57** | The plenty ends, the famine comes, *"all countries came into Egypt"* | the earth |
 
 **The hinge is verses 33–36**, and it is the one paragraph nobody asked for. **Everything before it is
@@ -637,7 +637,7 @@ now go to Egypt to buy from him**, and **the sheaves of 37:7 bow in 42:6.** See
 - [[Potiphera]] — **new page.** *Priest of On*, which is Heliopolis, **the centre of the worship of Ra**.
   His name means ***he whom Ra has given*** and is the full form of [[Potiphar]]'s. **Joseph's
   father-in-law is an Egyptian priest and the book does not flinch**
-- [[Manasseh]] — **new page.** The firstborn, named ***God has made me forget all my toil, and all my
+- [[Manasseh (son of Joseph)]] — **new page.** The firstborn, named ***God has made me forget all my toil, and all my
   father's house*** — **a thanksgiving for amnesia, given by a man who demonstrably has not forgotten.**
   Adopted by Jacob as his own at 48:5, and **displaced by his younger brother in the same scene**
 - [[Ephraim]] — **new page.** The second son, named ***God has made me fruitful in the land of my
@@ -693,7 +693,7 @@ now go to Egypt to buy from him**, and **the sheaves of 37:7 bow in 42:6.** See
   **And a twenty per cent levy proposed by the man who will collect it**, which 47:20–26 makes permanent
 - [[Names and Naming]] — **three namings in one chapter, which is more than any other chapter in
   Genesis**: [[Zaphenath-Paneah - Renaming at a Foreign Court]], **a name Genesis never uses again**;
-  [[Manasseh]], *forgetting*; and [[Ephraim]], *fruitfulness*. **Two of the three are etymologised in the
+  [[Manasseh (son of Joseph)]], *forgetting*; and [[Ephraim]], *fruitfulness*. **Two of the three are etymologised in the
   text and the Egyptian one is not**
 - [[Remembrance]] — **the answer to 40:23, and it is grudging.** *"I remember my faults today"* (41:9)
   puts *zākar* in the causative with the speaker's own offences as its object. **And the chapter's other
@@ -743,7 +743,7 @@ now go to Egypt to buy from him**, and **the sheaves of 37:7 bow in 42:6.** See
 - [[Land and Sojourning]] — **Egypt is *the land* forty times over in this chapter and Canaan is not
   named once.** The man who calls it *"the land of my affliction"* is its governor
 - [[Birthright and the Firstborn]] — ***the firstborn*** is named at 41:51 and **the text will spend
-  chapter 48 taking the position away from him.** [[Manasseh]] is introduced as the elder in the verse
+  chapter 48 taking the position away from him.** [[Manasseh (son of Joseph)]] is introduced as the elder in the verse
   that makes the reversal possible
 - [[Blessing]] — ***pārâ***, *made me fruitful* (41:52), **the verb of 1:22, 1:28, 17:6 and 35:11**,
   spoken over two sons of an Egyptian mother; and **grain *as the sand of the sea***, the offspring
@@ -858,10 +858,10 @@ now go to Egypt to buy from him**, and **the sheaves of 37:7 bow in 42:6.** See
   never uses again). **No other book has a passage page by this title**, so no `(Book)` qualifier is
   needed.
 - **On what was created, and the judgment calls in it.**
-  - **[[Asenath]], [[Potiphera]], [[Manasseh]] and [[Ephraim]] all got pages** — **all four are named,
+  - **[[Asenath]], [[Potiphera]], [[Manasseh (son of Joseph)]] and [[Ephraim]] all got pages** — **all four are named,
     which is the wiki's ordinary threshold**, and three of them recur (46:20; 48:1–20). Asenath is named
     twice in this chapter and again at 46:20.
-  - **[[Manasseh]] and [[Ephraim]] are unqualified.** **Both names later belong to tribes, to a
+  - **[[Manasseh (son of Joseph)]] and [[Ephraim]] are unqualified.** **Both names later belong to tribes, to a
     territory, and — for Manasseh — to a king of Judah**, so a collision is certain once the wiki reaches
     Kings. **It is not a collision yet**, and `AGENTS.md`'s rule is to qualify in the pass that creates
     the second page, not in anticipation. **Flagged here so the later pass knows to rename these two and

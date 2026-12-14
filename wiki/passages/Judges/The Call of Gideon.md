@@ -114,7 +114,7 @@ is given a further sign he did not ask for, the dream of the barley loaf.
   *Peace be to you* (23).
 - [[Joash (father of Gideon)]] — owner of the oak at Ophrah (11).
 - [[The Families of Manasseh]] — Abiezer, Joash's clan (11, 24).
-- [[Manasseh]] — Gideon's tribe, where his clan is *the poorest* (15).
+- [[Manasseh (son of Joseph)]] — Gideon's tribe, where his clan is *the poorest* (15).
 
 ## Places
 

@@ -1633,6 +1633,19 @@ only other verse where *Yahweh's angel* is the one who strikes, and there his ha
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Nothing will be left* — 2 Kings 20:12–21
+
+A judgment announced against a house and deferred past its head. Isaiah's word sends *all that is in your house* and
+some of the king's sons to Babylon (20:17–18), and Hezekiah answers *Isn't it so, if peace and truth will be in my
+days?* (20:19). Kings has the same shape for Ahab, *I will not bring the evil in his days* (1 Kings 21:29), and for
+Eli's house, *Behold, the days come* (1 Samuel 2:31). Kings names no sin of Hezekiah's here. Chronicles does: *God left
+him, to try him*, and *the pride of his heart*, for which he *humbled himself … so that Yahweh's wrath didn't come on
+them in the days of Hezekiah* (2 Chronicles 32:25–26, 31). Recorded as a difference. See [[Envoys from Babylon]] and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:25–26, 31 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2133,6 +2146,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[The Resettlement of Samaria]] — 2 Kings 17:25–26; *Yahweh sent lions among them, which killed some of them*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:11–12; the exile's reason in one verse.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28, 35; the hook and the bridle; the camp struck in one night.
+- [[Envoys from Babylon]] — 2 Kings 20:17–19; *carried to Babylon*; a judgment deferred past the king's days.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

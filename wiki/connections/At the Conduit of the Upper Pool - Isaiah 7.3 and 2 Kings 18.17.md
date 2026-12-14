@@ -49,3 +49,12 @@ Assyria. The repetition is in the texts; reading it as one thread is the wiki's.
 Sources: stored WEB 2 Kings 16:5–9; 18:7, 14, 17–19. WEB Isaiah 7:1–9; 36:2 checked at bible-api.com
 (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas 3526
 and 7704 only Isaiah 7:3; 36:2; 2 Kings 18:17; lemmas 4546 and 3526 the same three.
+
+### 2 Kings 20:20 — *the pool, and the conduit*
+
+Hezekiah's closing frame names *the pool* and *the conduit* (*habbərēḵâ*, *hattəʿālâ*) as his work, *and brought water
+into the city* (20:20). In the WLC the two nouns are together otherwise only at *the conduit of the upper pool* (2
+Kings 18:17; Isaiah 7:3; 36:2). Whether Hezekiah's conduit is this one, the text does not say; Chronicles locates his
+work at the Gihon (2 Chronicles 32:30). See [[Envoys from Babylon]] and [[The Conduit of the Upper Pool]]. Source:
+stored WEB 2 Kings 18:17; 20:20. WEB 2 Chronicles 32:30 checked at bible-api.com (`translation=web`), 2026-12-14.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 1295 and 8585 together.

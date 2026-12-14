@@ -58,7 +58,7 @@ bowing to the wrong scene.**
 | | |
 |---|---|
 | **Genesis 47:29–31** | the oath about the burial; then *"Israel bowed himself on the bed's head"* |
-| **Genesis 48:1–20** | the blessing of [[Ephraim]] and [[Manasseh]], crossed hands and all |
+| **Genesis 48:1–20** | the blessing of [[Ephraim]] and [[Manasseh (son of Joseph)]], crossed hands and all |
 | **Hebrews 11:21** | *"blessed each of the sons of Joseph, **and** worshiped, leaning on the top of his staff"* |
 
 **Hebrews combines the end of chapter 47 with the middle of chapter 48 into one sentence**, which is

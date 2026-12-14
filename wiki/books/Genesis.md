@@ -517,7 +517,7 @@ even fratricidal betrayal into rescue (Joseph).
   Genesis, **and the phrase's only previous occurrence in the book is over the waters at 1:2** — because
   **the narrator of Genesis 41 never mentions God at all**: all nine occurrences of *ʾĕlōhîm* sit inside
   quotation marks, seven Joseph's and two Pharaoh's. He is **thirty**, thirteen years after the coat.
-  And the two sentences he speaks about himself are the naming of his sons: **[[Manasseh]]**, *"God has
+  And the two sentences he speaks about himself are the naming of his sons: **[[Manasseh (son of Joseph)]]**, *"God has
   made me forget all my toil, and all my father's house"* — **a thanksgiving for an erasure, falsified by
   the same man at 45:3** — and **[[Ephraim]]**, *"God has made me fruitful in ***the land of my
   affliction***"*, **the creation verb of Genesis 1 and the root the Exodus is built on, in one breath.**
@@ -908,7 +908,7 @@ merge, or reorder them freely.
 - [[The Chief Baker]]
 - [[Asenath]]
 - [[Potiphera]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 - [[Ephraim]]
 
 ## Key places

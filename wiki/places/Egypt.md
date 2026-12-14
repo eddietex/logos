@@ -905,7 +905,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
   shall carry me out"*
 - [[Jacob Blesses Ephraim and Manasseh]] — Genesis 48:5, 21; **twice, and the first of them is the
   pericope's most consequential clause.** *"Your two sons, who were born to you **in the land of Egypt**
-  before I came to you **into Egypt**, are mine"* — **so [[Ephraim]] and [[Manasseh]] are the only tribes
+  before I came to you **into Egypt**, are mine"* — **so [[Ephraim]] and [[Manasseh (son of Joseph)]] are the only tribes
   of Israel born outside the land**, to [[Asenath]], daughter of a priest of [[On]] (41:45, 50), **and the
   verse that adopts them names their birthplace in the same breath.** **Egypt supplies two of the twelve
   tribes.** **And 48:21 is the country stated as temporary once more** — *"I am dying, but God will be

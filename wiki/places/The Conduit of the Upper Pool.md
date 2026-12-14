@@ -21,7 +21,8 @@ stored WEB 2 Kings 18:17; 20:20. WEB Isaiah 7:3–4; 36:2; 2 Chronicles 32:30 ch
 ## Appears in
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17
 - [[At the Conduit of the Upper Pool - Isaiah 7.3 and 2 Kings 18.17]]
-- Isaiah 7:3; 36:2; 2 Kings 20:20 *(not yet ingested)*
+- [[Envoys from Babylon]] — 2 Kings 20:20; *how he made the pool, and the conduit*; not said to be this one
+- Isaiah 7:3; 36:2 *(not yet ingested)*
 
 ## Related places
 - [[Jerusalem]] — outside whose wall it lies
@@ -30,3 +31,4 @@ stored WEB 2 Kings 18:17; 20:20. WEB Isaiah 7:3–4; 36:2; 2 Chronicles 32:30 ch
 ## Events here
 - Isaiah meets Ahaz with *Don't be afraid* — Isaiah 7:3 *(not yet ingested)*
 - The Rabshakeh stands and speaks to Hezekiah's officials and the wall — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]
+- Possibly the work named in Hezekiah's closing frame, *the pool, and the conduit* — 2 Kings 20:20, [[Envoys from Babylon]]; the identification is not made by the text

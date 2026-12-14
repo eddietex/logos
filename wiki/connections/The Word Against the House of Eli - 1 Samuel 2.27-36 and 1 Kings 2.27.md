@@ -108,3 +108,11 @@ priest* of 2:35 is not cited; Kings records only that *the king put Zadok the pr
 priests* from whom Jeremiah came (Jeremiah 1:1, WEB checked); that Jeremiah was of Abiathar's line is an inference neither
 book states. Source: stored WEB Genesis 3:24; 1 Samuel 2:27–36; 3:14; 1 Kings 2:26–27, 35. WEB Jeremiah 1:1 checked at
 bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### 2 Kings 20:17 — the formula used again
+
+The man of God's *Behold, the days come* (*hinnēh yāmîm bāʾîm*, 1 Samuel 2:31) is in the Former Prophets once more:
+Isaiah's word against Hezekiah's house, *Behold, the days come that all that is in your house … will be carried to
+Babylon* (2 Kings 20:17). Both words are against a house, both are fulfilled generations later, and both hearers
+accept them. See [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]] and [[Envoys from Babylon]]. Source:
+stored WEB 1 Samuel 2:31; 3:18; 2 Kings 20:17–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

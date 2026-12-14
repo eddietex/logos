@@ -53,7 +53,7 @@ and upward* (36).
 
 - [[Joseph]] — *the house of Joseph*, Ephraim and Manasseh together, takes Bethel (22–25) and later
   prevails over the Amorites (35).
-- [[Manasseh]] — does not drive out five cities and their towns (27).
+- [[Manasseh (son of Joseph)]] — does not drive out five cities and their towns (27).
 - [[Ephraim]] — does not drive out the Canaanites of Gezer (29).
 - [[Zebulun]] — does not drive out Kitron or Nahalol (30).
 - [[Asher]] — does not drive out seven cities, and lives among the Canaanites (31–32).

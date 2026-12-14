@@ -219,7 +219,7 @@ Babylon. The son born in those years, Manasseh, is twelve when he begins to reig
 - [[David]] — *the God of David your father*; *for my servant David's sake* (20:5–6)
 - [[Ahaz (son of Jotham)]] — *the sundial of Ahaz*, on whose steps the shadow goes back (20:11)
 - [[Sennacherib]] — *the king of Assyria*, from whose hand the city will be delivered (20:6)
-- Manasseh, Hezekiah's son — not named; twelve when he begins to reign (21:1), so born within the fifteen years; no page yet
+- [[Manasseh (son of Hezekiah)]] — not named; twelve when he begins to reign (21:1), so born within the fifteen years
 
 ## Places
 - [[Jerusalem]] — *the middle part of the city*; *this city*; *Yahweh's house* (20:4–6, 8)
@@ -266,7 +266,7 @@ Babylon. The son born in those years, Manasseh, is twelve when he begins to reig
 - [[David, Nabal, and Abigail]] (1 Samuel 25:18) and [[David Recovers the Captives of Ziklag]] (1 Samuel 30:12) — cakes of figs
 - [[The Sun Stands Still at Gibeon]] (Joshua 10:12–14) — *There was no day like that before it or after it*
 - [[Trust in Yahweh with All Your Heart]] (Proverbs 3:2) — *length of days, and years of life … will they add to you*
-- Envoys from Babylon (20:12–21) and Manasseh King of Judah (21:1) *(stored WEB; not yet ingested)*
+- [[Envoys from Babylon]] (20:12–21) — the envoys, the treasures, the sons; and Manasseh King of Judah (21:1) *(stored WEB; not yet ingested)*
 - Isaiah 7:11–12; 38:1–22; 2 Chronicles 32:24–26, 31; Psalm 6:6; 56:8; 102:11; 109:23; Ecclesiastes 4:1 *(WEB checked)*
 
 ## Notes
@@ -282,10 +282,10 @@ scene; if Isaiah's page takes this title, both take the *(Book)* qualifier and t
 **Names and pages.** No new person or place pages. *The middle part of the city* (or *court*) is part of
 [[Jerusalem]]; *the sundial of Ahaz* is kept on [[Ahaz (son of Jotham)]] and on this page, not given a page of its
 own. [[Sennacherib]] is not named; *the king of Assyria* of 20:6 is identified with him because, in the narrative's
-order, he is the king of Assyria of the surrounding chapters. The king Manasseh is mentioned, unlinked, as the son born
-in the added years, an inference from 20:6 and 21:1, not a statement of the text; he gets his page at 21:1–18, when
-the existing [[Manasseh]] (Joseph's son) takes its qualifier. [[God]] not revised, following
-the practice of the 2 Kings ingests.
+order, he is the king of Assyria of the surrounding chapters. The king Manasseh is mentioned as the son born in the
+added years, an inference from 20:6 and 21:1, not a statement of the text. He was left unlinked here and given his
+page, [[Manasseh (son of Hezekiah)]], in the next ingest, [[Envoys from Babylon]] (20:21), which also renamed Joseph's
+son to [[Manasseh (son of Joseph)]]. [[God]] not revised, following the practice of the 2 Kings ingests.
 
 **Text.** WEB and WLC agree in versification through 20:1–11. Ketiv/qere at 20:4: the ketiv *hāʿîr*, *the city*,
 which the WEB follows; the qere *ḥāṣēr*, *court*. In 20:10 the WLC spells the king's name *Yəḥizqîyāhû*, the longer

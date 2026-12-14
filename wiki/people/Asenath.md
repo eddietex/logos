@@ -50,7 +50,7 @@ charge to Jacob almost word for word** (28:1–2).
 
 ### What she is the mother of
 
-**Two sons, born in the seven years of plenty and before the famine** (41:50): [[Manasseh]] and
+**Two sons, born in the seven years of plenty and before the famine** (41:50): [[Manasseh (son of Joseph)]] and
 [[Ephraim]]. **Jacob adopts both as his own at 48:5** — *"Ephraim and Manasseh, even as Reuben and Simeon,
 will be mine"* — **which makes her, in the genealogies that follow, the mother of two of the twelve
 tribes of Israel.** At the census of Numbers 1, **Ephraim and Manasseh together outnumber every other
@@ -79,7 +79,7 @@ a father, a father's office, a city, and two sons.
 
 - Given to Joseph by Pharaoh on the day of his elevation — Genesis 41:45,
   [[Pharaoh's Dreams and Joseph's Rise]]
-- Bears [[Manasseh]] and [[Ephraim]] during the seven years of plenty — Genesis 41:50–52
+- Bears [[Manasseh (son of Joseph)]] and [[Ephraim]] during the seven years of plenty — Genesis 41:50–52
 - Named a third and last time in the roster of the seventy who go down to Egypt — Genesis 46:20,
   [[Jacob's Family Settles in Egypt]]
 - Her two sons adopted by [[Jacob]] as his own, and blessed with the hands crossed — Genesis 48:5, 14,
@@ -110,7 +110,7 @@ a father, a father's office, a city, and two sons.
 
 - [[Joseph]] — her husband, given to her by a king, on a day she is not recorded as having any part in
 - [[Potiphera]] — her father, *priest of On*, and the phrase the text attaches to her every time
-- [[Manasseh]] and [[Ephraim]] — her sons, and through [[Jacob]]'s adoption at 48:5, two tribes of Israel
+- [[Manasseh (son of Joseph)]] and [[Ephraim]] — her sons, and through [[Jacob]]'s adoption at 48:5, two tribes of Israel
 - [[Pharaoh (of Joseph's time)]] — who arranges the marriage as part of Joseph's investiture
 - [[Potiphar]] — no relation the text asserts, though **the two men's names are the same Egyptian name**
   and a later tradition joined the households; see [[Potiphera]]

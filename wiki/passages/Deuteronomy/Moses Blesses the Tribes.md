@@ -47,7 +47,7 @@ Copied verbatim from raw/bible/Deuteronomy.md (WEB).
 - [[Benjamin]]
 - [[Joseph]]
 - [[Ephraim]]
-- [[Manasseh]]
+- [[Manasseh (son of Joseph)]]
 - [[Zebulun]]
 - [[Issachar]]
 - [[Gad (son of Jacob)]]

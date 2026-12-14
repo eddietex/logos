@@ -180,7 +180,7 @@ See [[The Second Census]]. Source: stored WEB Numbers 26.
 
 ***ʾEprayim*** is built on ***pārâ***, *to be fruitful*, **in what looks like a dual or a locative
 form** — *double fruitfulness*, or *fruit land*. **Genesis gives the gloss in the verse, as it does for
-[[Manasseh]].** See [[Names and Naming]].
+[[Manasseh (son of Joseph)]].** See [[Names and Naming]].
 
 ### The verb in the name is the creation verb
 
@@ -322,21 +322,21 @@ Manasseh together. The man to whom Ahijah gives ten tribes is of the tribe that 
   and covenant verb *pārâ*** of two half-Egyptian children, and **calls the country that made his father
   its governor *the land of my affliction*** — a word whose root runs straight to Exodus 3:7
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:20, 27; **one of the two *"sons of Joseph, who were born to him
-  in Egypt"*** — counted into the seventy and out of the sixty-six. **Genesis names [[Manasseh]] first
+  in Egypt"*** — counted into the seventy and out of the sixty-six. **Genesis names [[Manasseh (son of Joseph)]] first
   here, as it did at 41:51–52**, and the order will be reversed by a pair of crossed hands at 48:14
 - [[Jacob Blesses Ephraim and Manasseh]] — Genesis 48:5, 13–14, 19, 20; **the chapter that turns him from
   a grandson into a tribe.** **He is adopted** (*"Ephraim and Manasseh, even as [[Reuben]] and
   [[Simeon]], will be mine"*, 48:5, **named first, seven verses before the crossed hands**), **given the
   right hand over his elder brother against his father's objection** (48:14, 17–18), **promised
   *məlōʾ haggôyim*, a multitude of nations** (48:19), **and written into a blessing formula that names
-  him before [[Manasseh]]** (48:20). **He speaks no word and performs no act in the whole chapter; it is
+  him before [[Manasseh (son of Joseph)]]** (48:20). **He speaks no word and performs no act in the whole chapter; it is
   entirely done to him**, and Genesis states the precedence three times so the reader cannot take it for
   an accident. See
   [[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]] and [[Adoption]]
 - [[The Deaths of Jacob and Joseph]] — Genesis 50:23; *"Joseph saw Ephraim's children to the third
   generation"* — **the mark of a completed life** (compare Job 42:16; Psalm 128:6), **and the last
   thing Genesis records about him.** The verse counts his descendants and then names
-  [[Manasseh]]'s grandson instead
+  [[Manasseh (son of Joseph)]]'s grandson instead
 - [[The Census in the Wilderness of Sinai]] — Numbers 1:1–54; tribe counted at 40,500, ahead of Manasseh.
 - [[The Camp Around the Tent]] — Numbers 2:1–34; heads the west camp and sets out third.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:48–53; gives seventh, through Elishama.
@@ -349,7 +349,7 @@ Manasseh together. The man to whom Ahijah gives ten tribes is of the tribe that 
 
 - [[Joseph]] — his father, who names him for fruitfulness and Egypt for affliction in one sentence
 - [[Asenath]] — his mother, the daughter of a priest of [[On]]
-- [[Manasseh]] — his elder brother, whom he displaces at 48:14 without doing anything
+- [[Manasseh (son of Joseph)]] — his elder brother, whom he displaces at 48:14 without doing anything
 - [[Jacob]] — his grandfather, who adopts him, names him first, and gives him the right hand
 - [[Potiphera]] — his maternal grandfather
 - [[Isaac]], [[Jacob]], [[Perez]] — the book's other younger sons who take precedence

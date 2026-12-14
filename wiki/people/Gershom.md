@@ -94,7 +94,7 @@ help"* (18:4). See [[Jethro's Counsel]] and [[Eliezer (son of Moses)]].
 - [[Moses]] — his father, who names him
 - [[Zipporah]] — his mother
 - [[Jethro]] — his maternal grandfather
-- [[Manasseh]] and [[Ephraim]] — Joseph's sons, also named for an exile
+- [[Manasseh (son of Joseph)]] and [[Ephraim]] — Joseph's sons, also named for an exile
 - [[Ishmael]] — the earlier son whose name records a circumstance of his parents' flight
 - [[Eliezer (son of Moses)]] — his younger brother
 

@@ -64,3 +64,12 @@ delivered me, because he delighted in me* (*kî-ḥāp̄ēṣ bî*, 22:20, store
 A day's walk after *Let him do to me as seems good to him* (15:26), David says of Shimei *Yahweh has said to him, 'Curse
 David'* and *It may be that Yahweh will look* (16:10–12). The surrender is the same and the subject is new: not the ark
 and the city, but a stranger's curse. See [[Ziba and Shimei]]. Source: stored WEB 2 Samuel 15:26; 16:10–12.
+
+### 2 Kings 20:19 — *Yahweh's word … is good*
+
+Eli's *Let him do what seems good to him* answered a word against his house (1 Samuel 3:18). Hezekiah's *Yahweh's word
+which you have spoken is good*, *ṭôḇ dəḇar-yhwh*, answers another, *Behold, the days come* (2 Kings 20:17–19). The
+same word against a house gets the same kind of answer, but Hezekiah's is about the word itself and not what Yahweh
+chooses, and he goes on to *peace and truth … in my days*. Shimei answered Solomon's terms with *What you say is
+good* (1 Kings 2:38). See [[Envoys from Babylon]] and [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]].
+Source: stored WEB 1 Samuel 3:18; 1 Kings 2:38; 2 Kings 20:17–19.

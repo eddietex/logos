@@ -379,7 +379,7 @@ and the book retracts none of them.** Filed already as
   brother, and told his offspring will be *a multitude of nations*** (48:5, 14, 19, 20). **He says
   nothing and does nothing; the whole chapter happens to him.** **The name will belong to the leading
   tribe of the north and then to the northern kingdom itself in Hosea, Isaiah and Jeremiah**
-- [[Manasseh]] — **called *the firstborn* by the narrator in the verse that demotes him** (48:14) **and
+- [[Manasseh (son of Joseph)]] — **called *the firstborn* by the narrator in the verse that demotes him** (48:14) **and
   by his father in the protest** (48:18). **He is not cursed and not disinherited**: *"He also will
   become a people, and he also will be great"* (48:19). **The only elder brother in Genesis who is
   passed over and loses nothing but precedence.** See [[Birthright and the Firstborn]]

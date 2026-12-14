@@ -50,7 +50,7 @@ Copied verbatim from stored WEB, raw/bible/Deuteronomy.md.
 - [[Isaac]]
 - [[Jacob]]
 - [[Pharaoh (of the Exodus)]] — recalled in the epitaph (11).
-- [[Naphtali]], [[Ephraim]], [[Manasseh]], [[Judah]] — named only as tribal territories (2).
+- [[Naphtali]], [[Ephraim]], [[Manasseh (son of Joseph)]], [[Judah]] — named only as tribal territories (2).
 
 ## Places
 - [[Moab (place)]]

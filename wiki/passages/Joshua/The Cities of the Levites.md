@@ -57,7 +57,7 @@ The six refuge cities belong within this network, connecting settlement with pro
 - [[Benjamin]] — The tribe descended from him contributes cities and suburbs to the Levites (21:4, 17–18). The ancestor is not an actor in this distribution.
 - [[Ephraim]] — The tribe descended from him contributes cities and suburbs to the Levites (21:5, 20–22). The ancestor is not an actor in this distribution.
 - [[Dan (person)]] — The tribe descended from him contributes cities and suburbs to the Levites (21:5, 23–24). The ancestor is not an actor in this distribution.
-- [[Manasseh]] — The tribe descended from him contributes cities and suburbs to the Levites (21:5–6, 25, 27). The ancestor is not an actor in this distribution.
+- [[Manasseh (son of Joseph)]] — The tribe descended from him contributes cities and suburbs to the Levites (21:5–6, 25, 27). The ancestor is not an actor in this distribution.
 - [[Issachar]] — The tribe descended from him contributes cities and suburbs to the Levites (21:6, 28–29). The ancestor is not an actor in this distribution.
 - [[Asher]] — The tribe descended from him contributes cities and suburbs to the Levites (21:6, 30–31). The ancestor is not an actor in this distribution.
 - [[Naphtali]] — The tribe descended from him contributes cities and suburbs to the Levites (21:6, 32). The ancestor is not an actor in this distribution.

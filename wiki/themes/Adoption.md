@@ -99,7 +99,7 @@ See [[A Holy People and Its Food]]. Source: stored WEB Deuteronomy 1:31; 8:5; 14
 **Every adoption in Scripture is accomplished by someone saying so.** There is no rite, no document,
 and no law. **Jacob's *they are mine*, Pharaoh's daughter's *he became her son*, the psalm's *you are my
 son*, and Paul's *spirit of adoption* are all speech acts**, and in each case the status conferred is
-immediately full: [[Ephraim]] and [[Manasseh]] are not junior tribes, and the adopted son in Romans 8
+immediately full: [[Ephraim]] and [[Manasseh (son of Joseph)]] are not junior tribes, and the adopted son in Romans 8
 is an heir. **The wiki notes the consistency and does not build a doctrine of adoption in the Old
 Testament out of it**, since Genesis 48 is a single case and the Torah legislates nothing.
 
@@ -183,7 +183,7 @@ Chronicles 22:11 checked at bible-api.com (`translation=web`), 2026-12-13.
 ## Related people
 
 - [[Jacob]] — the only adopter in Genesis
-- [[Ephraim]], [[Manasseh]] — the adopted; **grandsons raised to sons, and sons raised to tribes**
+- [[Ephraim]], [[Manasseh (son of Joseph)]] — the adopted; **grandsons raised to sons, and sons raised to tribes**
 - [[Joseph]] — the natural father, whose consent is not asked and whose objection on another point is
   overruled
 - [[Reuben]], [[Simeon]] — the standard of comparison, and the two men whose rank passes

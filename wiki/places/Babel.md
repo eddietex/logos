@@ -69,12 +69,24 @@ city under Assyria. From 20:12 Babylon sends envoys to Hezekiah, and from 24:1 i
 yet ingested). See [[The Resettlement of Samaria]] and [[Succoth Benoth]]. Source: stored WEB 2 Kings 17:24, 30; 20:12;
 24:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13. Lemma 894 in Kings first at 2 Kings 17:24.
 
+### *They have come from a far country, even from Babylon* — 2 Kings 20:12–21
+
+Babylon's first king in Kings, *Berodach Baladan the son of Baladan, king of Babylon*, sends letters and a present to
+Hezekiah (20:12), and Hezekiah describes his envoys as coming *from a far country, even from Babylon* (20:14). In the
+same scene Isaiah names it as the place of Judah's loss: *all that is in your house … will be carried to Babylon*, and
+the king's sons will serve *in the palace of the king of Babylon* (20:17–18). It is the first time Kings names Babylon
+as the destination of Judah's exile, while Assyria still dominates the narrative, and Kings has *nāśāʾ … bāḇelâ*,
+*carried to Babylon*, again only when the temple's bronze goes there (25:13). See [[Envoys from Babylon]],
+[[Berodach Baladan]], and [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings
+20:12–21; 25:13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
 - [[The Tower of Babel]] — Genesis 11:1–9: founded, abandoned, and named; the only narrative
   Scripture gives the city, and the source of everything the canon later does with the word
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; *the men of Babylon made Succoth Benoth*
+- [[Envoys from Babylon]] — 2 Kings 20:12, 14, 17–18; *king of Babylon*; *a far country*; *carried to Babylon*
 
 ## Related places
 
@@ -90,3 +102,4 @@ yet ingested). See [[The Resettlement of Samaria]] and [[Succoth Benoth]]. Sourc
 - Amraphel king of Shinar joins the coalition Abram defeats — Genesis 14:1, 9 *(not yet ingested)*
 - Judah deported and the temple vessels carried here — 2 Kings 25; Daniel 1:1–2
 - Men from Babylon are settled in the cities of Samaria, and make Succoth Benoth — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]
+- Berodach Baladan's envoys come from here to Hezekiah; Isaiah names it as where Judah's treasures and sons will go — 2 Kings 20:12–18, [[Envoys from Babylon]]

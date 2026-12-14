@@ -446,7 +446,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
   been fought as *ʾĕlōhîm* and as men, refuses to give his name, and is identified — by Jacob, not by
   the narrator — as God, seen face to face — Genesis 32:24–30, [[Wrestling at the Jabbok]]
 - Invoked by the dying Jacob, in apposition with *the God*, as *"the angel who has redeemed me from all
-  evil"* — **the first *gōʾēl* in Scripture** — and asked to bless [[Ephraim]] and [[Manasseh]] —
+  evil"* — **the first *gōʾēl* in Scripture** — and asked to bless [[Ephraim]] and [[Manasseh (son of Joseph)]] —
   Genesis 48:15–16, [[Jacob Blesses Ephraim and Manasseh]]
 - Appears in a flame in a bush and is then called *Yahweh* and *God* — Exodus 3:2–6, [[The Burning Bush]]
 - As *"the angel of God, who went before the camp of Israel"*, moves behind it with the pillar of cloud,
@@ -553,7 +553,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Abraham]] — whom he stops at Genesis 22:11, and to whom he swears by God's own self
 - [[Jacob]] — who calls him *the God of Bethel* in a dream (31:13), wrestles him (32:24–30), and on his
   deathbed asks him to bless two children (48:16)
-- [[Ephraim]] and [[Manasseh]] — the only people in Scripture a blessing is asked of him for
+- [[Ephraim]] and [[Manasseh (son of Joseph)]] — the only people in Scripture a blessing is asked of him for
 - [[Moses]] — to whom he appears in the bush
 - [[David]] — who sees him strike the people and asks that the hand fall on himself (2 Samuel 24:17)
 - [[Elijah the Tishbite]] — fed twice under the broom bush (1 Kings 19:5–7); sent to Ahaziah's messengers, and down to

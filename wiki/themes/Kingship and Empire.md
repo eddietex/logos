@@ -1920,6 +1920,17 @@ land*, and Hezekiah *was exalted in the sight of all nations from then on* (2 Ch
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *All his might, and how he made the pool* — 2 Kings 20:20–21
+
+Hezekiah's closing frame is the last in Kings to credit a king with *gəḇûrâ*, *might*; of Judah's kings only Asa
+(1 Kings 15:23) and Jehoshaphat (22:45) had it before him. It is also the only frame that names a waterworks: *how he
+made the pool, and the conduit, and brought water into the city* (20:20). *Manasseh his son reigned in his place*
+(20:21): the son born in the fifteen added years, by the wiki's inference from 20:6 and 21:1. The last scene of the
+reign has already named the empire that will end the line's rule in Jerusalem (20:17–18). See [[Envoys from Babylon]],
+[[Manasseh (son of Hezekiah)]], and [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2316,6 +2327,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–19; *I have offended you*; the tribute; *the great king, the king of Assyria*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the kings of Assyria, the kings that are gone, and *all the kingdoms of the earth*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28–37; the great king turned back and killed; *Esar Haddon his son reigned in his place*.
+- [[Envoys from Babylon]] — 2 Kings 20:20–21; *all his might*; the pool and the conduit; *Manasseh his son reigned in his place*.
 
 ## Related themes
 

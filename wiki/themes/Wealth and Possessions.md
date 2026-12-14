@@ -1313,6 +1313,21 @@ stripping is too. The wealth buys nothing: the army comes anyway (18:17). See [[
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 2 Kings 18:13–37. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *All that was found in his treasures* — 2 Kings 20:12–21
+
+The king who paid Sennacherib *all the silver that was found … in the treasures of the king's house* (18:15) shows the
+envoys of Babylon *the storehouse of his precious things, the silver, the gold, the spices, and the precious oil, and
+the house of his armor, and all that was found in his treasures* (20:13). *Spices* with *gold* is otherwise the
+vocabulary of the queen of Sheba's gifts to Solomon (1 Kings 10:2, 10). It is the only time in Kings that a king of
+Judah shows the treasury instead of paying it out, and Isaiah's word turns the list into a forecast: *all that is in
+your house, and that which your fathers have laid up in store* — *ʾāṣərû*, the verb of *ʾôṣār* — *will be carried to
+Babylon. Nothing will be left* (20:17), fulfilled *as Yahweh had said* (24:13). How the treasury emptied in 18:15 is
+full again, Kings does not say; Chronicles has gifts brought after the deliverance (2 Chronicles 32:23, 27). See
+[[Envoys from Babylon]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:23, 27 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1695,6 +1710,7 @@ stripping is too. The wealth buys nothing: the army comes anyway (18:17). See [[
 - [[Ahaz King of Judah]] — 2 Kings 16:8; the treasuries sent *for a present*, *šōḥaḏ*.
 - [[The Fall of Samaria]] — 2 Kings 17:3–4; tribute *year by year*, and withheld.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:14–16; the tribute; the temple doors stripped of gold.
+- [[Envoys from Babylon]] — 2 Kings 20:13–17; the treasures shown to Babylon; *will be carried to Babylon. Nothing will be left*.
 
 ## Related themes
 

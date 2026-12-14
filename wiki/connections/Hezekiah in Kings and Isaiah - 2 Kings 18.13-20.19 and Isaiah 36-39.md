@@ -12,7 +12,7 @@ tags: [connection]
 - [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the Rabshakeh's return; Tirhakah; the letter; the letter spread before Yahweh; the prayer
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:20–37** — Isaiah's answer; the sign; the angel; the death of Sennacherib
 - [[Hezekiah's Illness]] — **2 Kings 20:1–11** — the sentence, the prayer, the reversal, the figs, and the shadow on the steps of Ahaz
-- **2 Kings 20:12–19** *(not yet ingested; stored WEB)* — the envoys from Babylon
+- [[Envoys from Babylon]] — **2 Kings 20:12–19** — the envoys, the treasures shown, *Behold, the days come*, and *Yahweh's word … is good*; the closing frame (20:20–21) has no copy in Isaiah
 - **Isaiah 36:1–22** *(not yet ingested; WEB checked)* — the same scene, without the submission and tribute
 - **Isaiah 37:1–7** *(not yet ingested; WEB checked)* — the same scene
 - **Isaiah 37:8–20** *(not yet ingested; WEB checked)* — the letter and the prayer
@@ -134,6 +134,31 @@ promised; Kings' oracle supplies the promise (20:5). Recorded as differences of 
 
 Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–22 checked at bible-api.com (`translation=web`), 2026-12-13.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### The envoys from Babylon — 2 Kings 20:12–19 and Isaiah 39:1–8
+
+In the WLC the two differ in a handful of words, more of them meaningful than in 19:1–7.
+
+| | 2 Kings 20:12–19 | Isaiah 39:1–8 |
+|---|---|---|
+| The king's name | *Bərōʾḏaḵ Balʾăḏān* (20:12) | *Mərōḏaḵ Balʾăḏān* (39:1) |
+| The news | *for he had heard that Hezekiah had been sick* (20:12) | *for he heard that he had been sick, and had recovered*, *wayyeḥĕzāq* (39:1) |
+| The welcome | *Hezekiah listened to them*, *wayyišmaʿ* (20:13) | *Hezekiah was pleased with them*, *wayyiśmaḥ* (39:2) |
+| The armory | *the house of his armor* (20:13) | *all the house of his armor* (39:2) |
+| Where from | *from a far country … from Babylon* (20:14) | *from a country far from me*, adding *ʾēlay*, *to me* (39:3) |
+| The word | *Hear Yahweh's word* (20:16) | *Hear the word of Yahweh of Armies* (39:5) |
+| *To Babylon* | *bāḇelâ*, with the directional ending (20:17) | *bāḇel* (39:6) |
+| The sons | ketiv *yiqqaḥ*, qere *yiqqāḥû* (20:18) | *yiqqāḥû* (39:7) |
+| The answer | *Isn't it so, if peace and truth will be in my days?*, *hălôʾ ʾim* (20:19) | *For there will be peace and truth in my days*, *kî* (39:8) |
+| After | the closing frame (20:20–21) | none; Isaiah 40 follows |
+
+**What it means.** The largest differences are in Hezekiah's two responses: *listened* against *was pleased* (one
+consonant, *ʿ* against *ḥ*), and a question against a statement. Isaiah's text makes the welcome warmer and the answer
+plainer. Which reading is earlier is not decided here. Isaiah's *and had recovered* uses the root of Hezekiah's own
+name; recorded as the wiki's observation. Recorded as differences, not contradictions. See [[Envoys from Babylon]].
+
+Source: stored WEB 2 Kings 20:12–21. WEB Isaiah 39:1–8 checked at bible-api.com (`translation=web`), 2026-12-14.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14, compared word by word.
 
 ## Significance
 

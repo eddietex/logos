@@ -678,6 +678,19 @@ Judah Kings shows bound by a foreign king (23:33; 25:7). See [[The Fall of Samar
 [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB 2 Samuel 8:2, 6; 2 Kings 17:3–4; 23:33;
 24:1; 25:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Eunuchs in the palace of the king of Babylon* — 2 Kings 20:18
+
+Isaiah's word includes the king's own descendants: *some of your sons who will issue from you, whom you will father …
+will be eunuchs in the palace of the king of Babylon* (20:18). *Sārîs* can mean a court officer (Genesis 39:1), and the
+WEB's *eunuchs* is one reading; either way the sons of David's house will serve a foreign king. Kings' fulfilment is
+Jehoiachin's *officers*, *sārîsāyw*, carried with him to Babylon (24:12, 15). The tradition that Daniel and his
+companions were such sons (Daniel 1:3–4) is reported, not adopted. See [[Envoys from Babylon]],
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]], and
+[[The Eunuch and the Foreigner - Deuteronomy 23.1-8 and Isaiah 56.3-7]].
+
+Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB Daniel 1:3–4 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -1006,6 +1019,7 @@ Judah Kings shows bound by a foreign king (23:33; 25:7). See [[The Fall of Samar
 - [[The Kingdom Divided]] — 1 Kings 12:4, 7, 18; *the hard service of your father*; Adoram stoned.
 - [[The Widow's Oil]] — 2 Kings 4:1, 7; *my two children to be slaves*; the debt paid.
 - [[The Fall of Samaria]] — 2 Kings 17:3–4; *Hoshea became his servant*; *bound him in prison*.
+- [[Envoys from Babylon]] — 2 Kings 20:18; *eunuchs in the palace of the king of Babylon*.
 
 ## Related themes
 
