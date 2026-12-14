@@ -679,6 +679,18 @@ See [[Envoys from Babylon]] and [[From a Far Country - Joshua 9, 1 Kings 8.41 an
 
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Before his eyes* — 2 Kings 25:7
+
+*Wəʾeṯ-bənê ṣiḏqiyyāhû šāḥăṭû ləʿênāyw, wəʾeṯ-ʿênê ṣiḏqiyyāhû ʿiwwēr*: his sons are killed *before his eyes*, and then his
+eyes are put out (25:7). The order makes his sons' deaths the last thing he sees. The piel *ʿiwwēr* is in the WLC only in
+the three tellings of this and in the law of the bribe that *blinds* (Exodus 23:8; Deuteronomy 16:19). Two prophets had
+spoken of his eyes: *your eyes will see the eyes of the king of Babylon* (Jeremiah 34:3) and *he will not see it, though
+he will die there* (Ezekiel 12:13); at Riblah both are borne out, in that order. Samson is the other man blinded and
+bound in bronze (Judges 16:21). See [[Jerusalem Besieged and Zedekiah Captured]], [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]],
+and [[Bound with Fetters of Bronze - Judges 16.21, 2 Samuel 3.34, 2 Kings 25.7, and 2 Chronicles 33.11, 36.6]]. Source:
+stored WEB Exodus 23:8; Deuteronomy 16:19; Judges 16:21; 2 Kings 25:7. WEB Jeremiah 34:3; Ezekiel 12:13 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:17–19, 23; *in the sight of all Israel*; *they might not be seen*; *a boy saw
   them*; *Ahithophel saw*.
@@ -1060,6 +1072,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
   people with blindness*; *in the middle of Samaria*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:16; *Open your eyes, Yahweh, and see*; set against gods that *neither see, nor hear*.
 - [[Envoys from Babylon]] — 2 Kings 20:13–15; *he showed them*; *What have they seen in your house?*; *They have seen all*.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:7; sons killed *before his eyes*; the eyes put out; *he will not see it*.
 
 ## Related themes
 

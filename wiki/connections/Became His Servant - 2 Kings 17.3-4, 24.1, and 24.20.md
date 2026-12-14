@@ -13,7 +13,7 @@ tags: [connection]
 - [[The Fall of Samaria]] — **2 Kings 17:3–4** — *Hoshea became his servant, and brought him tribute. The king of Assyria found conspiracy in Hoshea; for he had sent messengers to So king of Egypt, and offered no tribute … Therefore the king of Assyria seized him, and bound him in prison.*
 - [[Hezekiah King of Judah]] and [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:7, 14, 20** — Hezekiah: *He rebelled against the king of Assyria, and didn't serve him*; *on whom do you trust, that you have rebelled against me?*
 - [[Jehoahaz and Jehoiakim]] — **2 Kings 24:1** — *Jehoiakim became his servant three years. Then he turned and rebelled against him.*
-- **2 Kings 24:20; 25:7** *(not yet ingested; stored WEB)* — *Then Zedekiah rebelled against the king of Babylon*; *bound him in fetters, and carried him to Babylon*
+- [[Jerusalem Besieged and Zedekiah Captured]] — **2 Kings 24:20; 25:7** — *Then Zedekiah rebelled against the king of Babylon*; *bound him in fetters, and carried him to Babylon*
 - **Ezekiel 17:15** *(not yet ingested; WEB checked)* — *But he rebelled against him in sending his ambassadors into Egypt, that they might give him horses and many people.*
 
 ## Analysis
@@ -90,3 +90,16 @@ and Jehoahaz before him had been *bound* at Riblah (23:33), the verb of this thr
 beside Kings' *slept with his fathers* as a tension, recorded on
 [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]]. Source: stored WEB 2 Kings
 23:33–24:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 24:20; 25:1–7 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the last row of the table is told. *Wayyimrōḏ ṣiḏqiyyāhû bəmeleḵ bāḇel* (24:20) has no *became his
+servant* before it: Kings never says Zedekiah served, only that the king of Babylon made him king (24:17), and Ezekiel
+supplies the vassal's terms, *made a covenant with him. He also brought him under an oath* (Ezekiel 17:13). The
+rebellion stands after the narrator's reason, *through the anger of Yahweh … until he had cast them out from his
+presence* (24:20). The empire's answer is the fullest in the thread: the king of Babylon *and all his army* (25:1), the
+siege, the capture, judgment at Riblah, the sons killed, the eyes put out, and *wayyaʾasrēhû bannəḥuštayim*, *bound him
+in fetters* (25:7) — the thread's verb with the bronze fetters of Samson (Judges 16:21). See
+[[Bound with Fetters of Bronze - Judges 16.21, 2 Samuel 3.34, 2 Kings 25.7, and 2 Chronicles 33.11, 36.6]]. Chronicles
+names the oath, *who had made him swear by God* (2 Chronicles 36:13). Source: stored WEB 2 Kings 24:17–25:7. WEB 2
+Chronicles 36:13; Ezekiel 17:13 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

@@ -442,6 +442,16 @@ The land had been occupied and not sown. *Sāp̄îaḥ* is the word of the sabba
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The famine was severe in the city* — 2 Kings 25:3
+
+*Wayyeḥĕzaq hārāʿāḇ bāʿîr, wəlōʾ-hāyâ leḥem ləʿam hāʾāreṣ* (25:3). The phrase *the famine was severe* is in the WLC only
+here, Jeremiah 52:6, and Joseph's Egypt (Genesis 41:56–57; 47:20): the famine that once filled Egypt's storehouses with
+Israel's need is inside Jerusalem's walls at the end. Kings tells it in a clause, where at Samaria it told the prices and
+the mothers (6:25–29); Lamentations tells what Kings does not (Lamentations 4:9–10), and Deuteronomy had named it (28:53).
+See [[Jerusalem Besieged and Zedekiah Captured]], [[Joseph and the Famine]], and [[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]].
+Source: stored WEB Genesis 41:56–57; 47:20; Deuteronomy 28:53; 2 Kings 6:25–29; 25:3. WEB Lamentations 4:9–10 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -557,6 +567,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4, 16; *the famine is in the city*; flour and barley for a shekel *according to Yahweh's word*.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–2, 6; *Yahweh has called for a famine … seven years*; *all the fruits of the field* restored.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:29; two years of what grows of itself, then sowing and reaping.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:3; *the famine was severe in the city … no bread for the people of the land*.
 
 ## Related themes
 

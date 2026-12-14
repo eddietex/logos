@@ -45,10 +45,16 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 ### *Hamutal the daughter of Jeremiah of Libnah* — 2 Kings 23:31
 
 The town of Jehoahaz's mother's father: *His mother's name was Hamutal the daughter of Jeremiah of Libnah* (23:31), the
-same words again for Zedekiah (24:18, stored WEB; not yet ingested). The town that revolted from Judah under Jehoram
+same words again for Zedekiah (24:18). The town that revolted from Judah under Jehoram
 (8:22) is named in the frames of two of Judah's last four kings, through the one queen mother. In the WLC *Libnah* is with Hamutal in all three of her verses
 (2 Kings 23:31; 24:18; Jeremiah 52:1). See [[Jehoahaz and Jehoiakim]] and [[Hamutal]]. Source: stored WEB 2 Kings 8:22;
 23:31; 24:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### *Hamutal the daughter of Jeremiah of Libnah* — 2 Kings 24:18
+
+The second time: Zedekiah's frame repeats Jehoahaz's words (24:18; 23:31). The town is the last place outside Jerusalem
+named in a king of Judah's opening frame; both kings whose mother came from it were taken at Riblah. See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[Hamutal]]. Source: stored WEB 2 Kings 23:31, 33; 24:18; 25:6.
 
 ## Appears in
 
@@ -59,6 +65,7 @@ same words again for Zedekiah (24:18, stored WEB; not yet ingested). The town th
 - [[Jehoram King of Judah]] — 2 Kings 8:22; *Then Libnah revolted at the same time*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:8; the king of Assyria fighting against it.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31; *Hamutal the daughter of Jeremiah of Libnah*
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18; *Hamutal the daughter of Jeremiah of Libnah*
 
 ## Related places
 - [[Makkedah]]

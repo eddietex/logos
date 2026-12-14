@@ -94,3 +94,11 @@ Jeremiah's oracle on Coniah, *I will cast you out with your mother who bore you 
 is a second word fulfilled here in its own terms; Kings does not cite it. Source: stored WEB 2 Kings 20:17–18; 24:12–16.
 WEB Jeremiah 22:26 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-14.
+
+### 2 Kings 25:7 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] a king of Judah is carried to Babylon a second time, and this time alone: *bound him in fetters, and carried
+him to Babylon* (*wayḇiʾēhû bāḇel*, 25:7). Isaiah's *They will take away some of your sons who will issue from you, whom you will
+father* (20:18) is answered in Jehoiachin's house (24:12–15); Zedekiah's sons are killed before they can be
+taken (25:7). The treasures of the house's last stripping wait for 25:13–15 (stored WEB; not yet ingested). Source:
+stored WEB 2 Kings 20:17–18; 24:12–15; 25:7, 13–15.

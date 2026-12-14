@@ -73,3 +73,9 @@ Jerusalem* (24:8); she goes out to the king of Babylon with her son (24:12) and 
 beside the king to surrender. Jeremiah's *I will cast you out with your mother who bore you* (Jeremiah 22:26) is
 fulfilled at 24:15. Source: stored WEB 1 Kings 2:19; 2 Kings 24:8–15. WEB Jeremiah 13:18; 22:26; 29:2 checked
 at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 24:18 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the last mother named in a frame of Kings is [[Hamutal]] again, *the daughter of Jeremiah of Libnah* (24:18),
+in the words of 23:31. She is the only woman Kings names as mother in two kings' frames. Nehushta was taken as *the
+king's mother* (24:15); of Hamutal at the fall Kings says nothing. Source: stored WEB 2 Kings 23:31; 24:15, 18.

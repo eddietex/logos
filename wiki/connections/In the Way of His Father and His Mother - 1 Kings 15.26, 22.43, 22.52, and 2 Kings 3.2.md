@@ -190,3 +190,11 @@ the plural *his fathers* for Josiah's two sons (23:32, 37), the singular returns
 name between, *kəḵōl ʾăšer-ʿāśâ ʾāḇîw* is otherwise in the WLC only for Ahaziah of Israel (1 Kings 22:53, WLC 22:54), who was measured by Ahab.
 Source: stored WEB 1 Kings 22:53; 2 Kings 23:32, 37; 24:9. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
+
+### 2 Kings 24:19 — Zedekiah, measured by Jehoiakim
+
+In [[Jerusalem Besieged and Zedekiah Captured]]: *He did that which was evil in Yahweh's sight, according to all that Jehoiakim had done* (24:19). The last
+verdict in Kings names its measure, and the measure is a brother, not a father: *kəḵōl ʾăšer-ʿāśâ yəhôyāqîm*, in the
+WLC only here and in Jeremiah 52:2. The sequence of Judah's last four verdicts runs *his fathers* (Jehoahaz, 23:32),
+*his fathers* (Jehoiakim, 23:37), *his father* (Jehoiachin, 24:9), and *Jehoiakim* (Zedekiah, 24:19). Source: stored WEB
+2 Kings 23:32, 37; 24:9, 19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

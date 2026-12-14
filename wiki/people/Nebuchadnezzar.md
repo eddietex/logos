@@ -22,8 +22,9 @@ Egypt* (24:7). The land promised to Abram between those two rivers (Genesis 15:1
 [[Jehoahaz and Jehoiakim]] and [[From the River of Egypt to the Euphrates]].
 
 Kings has him come up again against Jehoiachin, take the treasures and the first exiles (24:10–16), make Mattaniah king
-and rename him Zedekiah (24:17) — told in [[Jehoiachin Taken to Babylon]] — and then besiege and take Jerusalem, judge Zedekiah at Riblah, and burn the house through his
-captain Nebuzaradan (25:1–21), stored WEB and not yet ingested. *Carried to Babylon*, Isaiah's word to Hezekiah
+and rename him Zedekiah (24:17) — told in [[Jehoiachin Taken to Babylon]] — and then besiege and take Jerusalem and judge Zedekiah at Riblah (25:1–7), told
+in [[Jerusalem Besieged and Zedekiah Captured]], and burn the house through his captain Nebuzaradan (25:8–21), stored WEB
+and not yet ingested. *Carried to Babylon*, Isaiah's word to Hezekiah
 (20:17–18), is done by him; see [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
 
 **Elsewhere** *(not yet ingested; WEB checked)*. Chronicles: he *came up against him, and bound him in fetters to carry
@@ -65,10 +66,31 @@ to 16 March 597 BC; reported, not adopted. See
 Source: stored WEB 2 Kings 23:34; 24:10–17; 25:8. WEB Jeremiah 52:28 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *He and all his army* — 2 Kings 24:20–25:7
+
+*Then Zedekiah rebelled against the king of Babylon* (24:20). *In the ninth year of his reign, in the tenth month, in the
+tenth day of the month, Nebuchadnezzar king of Babylon came, he and all his army, against Jerusalem, and encamped against
+it; and they built forts against it around it* (25:1). At the first siege his servants began it and he came while they
+were besieging (24:10–11); this time he comes in person from the start. The city holds until the eleventh year (25:2).
+When it is breached and Zedekiah flees, the Chaldean army takes him in the plains of Jericho and brings him *up to the
+king of Babylon to Riblah* (25:5–6). Though 25:1 brings him to Jerusalem, by the capture he is at Riblah in the north;
+at the city it is his princes who sit *in the middle gate* (Jeremiah 39:3). *They passed judgment on him*; Jeremiah makes it his own
+act, *he pronounced judgment on him* (39:5; 52:9). The verbs of 25:7 turn singular — *he put out*, *he bound*, *he
+carried* — and Jeremiah names him as their subject, and adds that he killed *all the princes of Judah in Riblah*
+(52:10–11). See [[Jerusalem Besieged and Zedekiah Captured]], [[Riblah (Hamath)]], and
+[[The Reign of Zedekiah - 2 Kings 24.18-25.7, 2 Chronicles 36.11-17, and Jeremiah 39.1-7, 52.1-11]].
+
+Ezekiel makes his judgment at Riblah Yahweh's: *I will bring him to Babylon, and will enter into judgment with him there
+for his trespass that he has trespassed against me* (Ezekiel 17:20); and the oath Zedekiah broke is *my oath* (17:19).
+Kings states neither. See [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]. Source: stored
+WEB 2 Kings 24:10–11, 20–25:7. WEB Jeremiah 39:1–7; 52:4–11; Ezekiel 17:15–21 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
 - Takes everything of the king of Egypt's from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
 - Besieges Jerusalem; Jehoiachin surrenders; the treasures and the first exiles taken; Mattaniah made king and renamed Zedekiah — 2 Kings 24:10–17, [[Jehoiachin Taken to Babylon]]
+- Besieges Jerusalem from Zedekiah's ninth year to his eleventh; judges him at Riblah, kills his sons, blinds him, and takes him to Babylon — 2 Kings 25:1–7, [[Jerusalem Besieged and Zedekiah Captured]]
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon came up*
@@ -80,13 +102,17 @@ Source: stored WEB 2 Kings 23:34; 24:10–17; 25:8. WEB Jeremiah 52:28 checked a
 - [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]]
 - [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
 - [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–7; *he and all his army*; Zedekiah judged at Riblah
+- [[The Reign of Zedekiah - 2 Kings 24.18-25.7, 2 Chronicles 36.11-17, and Jeremiah 39.1-7, 52.1-11]]
+- [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]
+- [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]
 
 ## Related people
 - [[Jehoiakim]] — his servant three years, then rebel (24:1)
 - [[Necoh]] — the king of Egypt whose holdings he takes (24:7)
 - [[Jehoiachin]] — Jehoiakim's son and successor (24:6); surrenders to him and is carried to Babylon (24:12–15)
 - [[Nehushta]] — the king's mother, carried away (24:15)
-- [[Zedekiah (son of Josiah)]] — made king and renamed by him (24:17)
+- [[Zedekiah (son of Josiah)]] — made king and renamed by him (24:17); rebels; judged, blinded, and taken to Babylon by him (24:20–25:7)
 - [[Berodach Baladan]] — the earlier king of Babylon whose envoys came to Hezekiah (20:12)
 
 ## Themes associated
@@ -95,3 +121,5 @@ Source: stored WEB 2 Kings 23:34; 24:10–17; 25:8. WEB Jeremiah 52:28 checked a
 - [[Judgment]] — the instrument of *to remove them out of his sight* (24:2–3)
 - [[Land and Sojourning]] — *He carried away all Jerusalem* (24:14)
 - [[Names and Naming]] — *changed his name to Zedekiah* (24:17)
+- [[War]] — the siege works, *he and all his army* (25:1)
+- [[Seeing and Being Seen]] — Zedekiah's sons killed before his eyes, and his eyes put out (25:7)

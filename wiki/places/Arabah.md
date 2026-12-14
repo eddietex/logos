@@ -109,6 +109,15 @@ south end as *the brook of the Arabah* (Amos 6:14). See [[Jeroboam the Son of Jo
 3:17; 4:49; Joshua 3:16; 12:3; 2 Kings 14:25. WEB Amos 6:14 checked at bible-api.com, 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The king went by the way of the Arabah* — 2 Kings 25:4
+
+When the city is breached, the men of war go out by night through the gate between the two walls, *and the king went by
+the way of the Arabah* (25:4) — east and down toward the Jordan, where he is overtaken in the plains of Jericho (25:5).
+*Derek hāʿărāḇâ*, *the way of the Arabah*, has been a night road before: Abner's men *went all that night through the
+Arabah* (2 Samuel 2:29), and Ishbosheth's killers *went by the way of the Arabah all night* (4:7). Jeremiah's two
+tellings have the same road (Jeremiah 39:4; 52:7). See [[Jerusalem Besieged and Zedekiah Captured]]. Source: stored WEB 2 Samuel 2:29; 4:7; 2 Kings
+25:4–5. WEB Jeremiah 39:4; 52:7 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:7; Rechab and Baanah carry Ishbosheth's head *by the way of the Arabah all
   night*.
@@ -129,6 +138,7 @@ south end as *the brook of the Arabah* (Amos 6:14). See [[Jeroboam the Son of Jo
 - [[The Words of Moses Beyond the Jordan]] — Deuteronomy 1:1–5
 - [[The Kings Struck Down]] — Joshua 12:1–24; on both banks.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25; *the sea of the Arabah*, the south end of the restored border.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4; Zedekiah flees *by the way of the Arabah*.
 
 ## Related places
 - [[Moab (place)]] — setting of the address.
@@ -142,3 +152,4 @@ south end as *the brook of the Arabah* (Amos 6:14). See [[Jeroboam the Son of Jo
   [[The Battle at the Pool of Gibeon]]
 - Ishbosheth's killers walk it all night with his head — 2 Samuel 4:7, [[The Murder of Ishbosheth]]
 - Its sea the southern limit of the border Jeroboam son of Joash restores — 2 Kings 14:25, [[Jeroboam the Son of Joash]]
+- Zedekiah flees Jerusalem by night toward it, and is overtaken in the plains of Jericho — 2 Kings 25:4–5, [[Jerusalem Besieged and Zedekiah Captured]]

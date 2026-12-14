@@ -197,6 +197,7 @@ Source: stored WEB Judges 13:7, 25; 15:18; 16:23–31; Hebrew WLC (OpenScripture
 - [[Let Me Die - Balaam's Wish and Samson's]] — *tāmôt napšî*.
 - [[Remember Me - Genesis 40.14 and the Prayers of the Condemned]] — *remember me, please*.
 - Hebrews 11:32 — *Gideon, Barak, Samson, Jephthah* (WEB at bible-api.com; not stored).
+- [[Bound with Fetters of Bronze - Judges 16.21, 2 Samuel 3.34, 2 Kings 25.7, and 2 Chronicles 33.11, 36.6]] — blinded and bound *bannəḥuštayim*, as Zedekiah is (2 Kings 25:7).
 
 ## Related people
 - [[Manoah]] — his father.

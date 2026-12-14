@@ -223,3 +223,13 @@ Deuteronomy 16:19; 25:1, Leviticus 19:15, and Isaiah 5:23 checked at bible-api.c
 those books were not fetched into raw. Hebrew of Proverbs 17:8, 15, 23, 26; 18:5, 16; 21:14; Leviticus 19:15; Exodus 23:6–8;
 Deuteronomy 16:19; 25:1; Isaiah 5:23 read from Sefaria's *Miqra according to the Masorah*,
 2026-10-25.
+
+### The verb outside the law — 2 Kings 25:7
+
+*Kî haššōḥaḏ yəʿawwēr*, *for a bribe blinds* (Exodus 23:8; Deuteronomy 16:19): the piel of *ʿāwar* is in the WLC in only
+two other places, both one event — *wəʾeṯ-ʿênê ṣiḏqiyyāhû ʿiwwēr*, *he put out Zedekiah's eyes* (2 Kings 25:7), and
+Jeremiah's two tellings of it (Jeremiah 39:7; 52:11). What the law says a bribe does figuratively to the eyes of the wise,
+the king of Babylon does to the last king of Judah. Kings draws no link to the law; the observation is lexical. See
+[[Jerusalem Besieged and Zedekiah Captured]]. Source: stored WEB Exodus 23:8; Deuteronomy 16:19; 2 Kings 25:7. WEB Jeremiah 39:7; 52:11 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemma 5786 in five verses: Exodus 23:8; Deuteronomy
+16:19; 2 Kings 25:7; Jeremiah 39:7; 52:11.

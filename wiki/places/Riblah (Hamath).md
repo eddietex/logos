@@ -16,10 +16,13 @@ Jerusalem*. [[Jehoahaz (son of Josiah)]] is bound here after three months as kin
 is taken to Egypt to die (23:33–34). Kings does not say how he came to be there. Chronicles has *removed him from office
 at Jerusalem* and no Riblah (2 Chronicles 36:3). See [[Jehoahaz and Jehoiakim]].
 
-**Babylon's camp** *(stored WEB; not yet ingested)*. Zedekiah, captured in the plains of Jericho, is brought *to the king
-of Babylon to Riblah*, where *they passed judgment on him*, killed his sons before his eyes, and blinded him (25:6–7);
-the chief priest, the second priest, and others are brought to Riblah and put to death (25:18–21). Jeremiah tells the
-same twice (Jeremiah 39:5–6; 52:9–10, 26–27).
+**Babylon's camp (25:6–7).** Zedekiah, captured in the plains of Jericho, is carried up *to the king of Babylon to
+Riblah*, where *they passed judgment on him*, killed his sons before his eyes, and blinded him (25:6–7). Kings has *to
+Riblah* without *in the land of Hamath* here; Jeremiah's two tellings have it (Jeremiah 39:5; 52:9), and add that the
+king of Babylon killed *all the princes of Judah in Riblah* (52:10; 39:6). Hamutal's two sons who reigned are both taken
+here by a foreign king, Jehoahaz by Necoh and Zedekiah by Nebuchadnezzar. See [[Jerusalem Besieged and Zedekiah Captured]]. Still ahead *(stored WEB; not
+yet ingested)*: the chief priest, the second priest, and others brought to Riblah and put to death (25:18–21; Jeremiah
+52:26–27).
 
 *Riḇlâ* (lemma 7247) is in the WLC in eleven verses: Numbers 34:11, the four in Kings (23:33; 25:6, 20, 21), and six in
 Jeremiah. *In the land of Hamath* places it in the territory of [[Hamath]], to the north; the site on the Orontes that
@@ -30,13 +33,16 @@ Source: stored WEB Numbers 34:11; 2 Kings 23:33–34; 25:6–7, 18–21. WEB 2 C
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33; *Pharaoh Necoh put him in bonds at Riblah in the land of Hamath*
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:6; *carried him up to the king of Babylon to Riblah*
 
 ## Related places
 - [[Hamath]] — *in the land of Hamath* (23:33)
 - [[Egypt]] — where Jehoahaz is taken from here (23:34)
-- [[Jerusalem]] — *that he might not reign in Jerusalem* (23:33)
+- [[Jerusalem]] — *that he might not reign in Jerusalem* (23:33); Zedekiah brought here from it (25:6)
+- [[Jericho]] — where Zedekiah was overtaken before being brought here (25:5–6)
 - [[Riblah (border)]] — the boundary landmark of Numbers 34:11; no identification assumed
 
 ## Events here
 - Necoh binds Jehoahaz and fines the land — 2 Kings 23:33, [[Jehoahaz and Jehoiakim]]
-- Zedekiah judged and blinded; the priests and officers killed — 2 Kings 25:6–7, 20–21 *(stored WEB; not yet ingested)*
+- Zedekiah judged, his sons killed before his eyes, and blinded — 2 Kings 25:6–7, [[Jerusalem Besieged and Zedekiah Captured]]
+- The priests and officers killed — 2 Kings 25:20–21 *(stored WEB; not yet ingested)*

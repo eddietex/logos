@@ -586,6 +586,21 @@ and the smiths, leaving *the poorest people of the land*; the king and his house
 The city itself is not burned; that waits for 25:9. See [[Jehoiachin Taken to Babylon]]. Source: stored WEB 2 Kings 24:8–17;
 25:2, 9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The city was besieged until the eleventh year* — 2 Kings 24:18–25:7
+
+Zedekiah reigns *eleven years in Jerusalem* (24:18), and the narrator's reason for the end is said of the city by name:
+*through the anger of Yahweh, this happened in Jerusalem and Judah, until he had cast them out from his presence*
+(24:20). The siege is dated to the day — the tenth of the tenth month of the ninth year — and Nebuchadnezzar builds
+siege works *around it* (25:1); *the city came into the siege*, the formula of the first siege (24:10), *until the
+eleventh year* (25:2). By the ninth day of the fourth month *there was no bread for the people of the land* (25:3). *The
+city was broken into* (25:4); the men of war go out by night *by the way of the gate between the two walls, which was by
+the king's garden* (25:4), a gate and a garden named only in this event and in Nehemiah's *the wall of the pool of Shelah
+by the king's garden* (Nehemiah 3:15). The king's flight ends at Riblah. The burning of the house and the city waits for
+25:8–10 (stored WEB; not yet ingested). See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB 2
+Kings 24:10, 18–25:10. WEB Nehemiah 3:15 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -691,6 +706,7 @@ The city itself is not burned; that waits for 25:9. See [[Jehoiachin Taken to Ba
 - [[Josiah's Passover and Death]] — 2 Kings 23:23–24, 27, 30; the Passover *in Jerusalem*; *this city which I have chosen* cast off; the king brought home dead
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31, 33, 36; 24:4; *that he might not reign in Jerusalem*; *filled Jerusalem with innocent blood*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–15; besieged; *all Jerusalem* carried away
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:4; *eleven years in Jerusalem*; besieged; *the city was broken into*
 
 ## Related places
 
@@ -787,3 +803,4 @@ The city itself is not burned; that waits for 25:9. See [[Jehoiachin Taken to Ba
 - The Passover kept in the eighteenth year; the sentence that the chosen city and the house will be cast off; Josiah brought from Megiddo and buried — 2 Kings 23:21–30, [[Josiah's Passover and Death]]
 - Jehoahaz reigns three months and Jehoiakim eleven years; the city remembered as filled with innocent blood — 2 Kings 23:31–24:4, [[Jehoahaz and Jehoiakim]]
 - Besieged by Nebuchadnezzar's servants; Jehoiachin goes out to the king of Babylon; the treasures taken; *all Jerusalem* carried away, the poorest left; Mattaniah made king as Zedekiah — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]
+- Besieged by Nebuchadnezzar from the tenth month of Zedekiah's ninth year; famine; breached in his eleventh; the king flees by night by the gate between the two walls — 2 Kings 25:1–4, [[Jerusalem Besieged and Zedekiah Captured]]

@@ -1986,6 +1986,16 @@ three are set up or removed by an empire. See [[Jehoiachin Taken to Babylon]],
 [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]. Source: stored WEB 2 Kings 23:33–34;
 24:8–17; 25:8.
 
+### *Then Zedekiah rebelled against the king of Babylon* — 2 Kings 24:18–25:7
+
+The last reign of Judah, told as a vassal's breach and its price. The king Babylon made (24:17) rebels (24:20); the
+overlord comes *he and all his army* (25:1), takes the city, and sits in judgment on the king at his camp at Riblah
+(25:6). The sentence falls on the line itself: the king's sons killed before him, the king blinded and carried away
+(25:7). Kings gives Zedekiah no closing formula, and no one reigns after him; the regnal frame
+stops open. See [[Jerusalem Besieged and Zedekiah Captured]], [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]], and
+[[The Reign of Zedekiah - 2 Kings 24.18-25.7, 2 Chronicles 36.11-17, and Jeremiah 39.1-7, 52.1-11]]. Source: stored WEB 2
+Kings 24:17–25:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2388,6 +2398,7 @@ three are set up or removed by an empire. See [[Jehoiachin Taken to Babylon]],
 - [[Josiah's Passover and Death]] — 2 Kings 23:25, 29–30; *no king like him*; killed by Pharaoh Necoh; Jehoahaz anointed by the people of the land.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:7; a king bound and another made and renamed by Pharaoh; Babylon's servant and rebel; Egypt's reach ended.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:12, 15, 17; the king goes out; the court carried away; Zedekiah made king by Babylon.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; the vassal king rebels, is judged at Riblah, his sons killed, and blinded; no successor.
 
 ## Related themes
 

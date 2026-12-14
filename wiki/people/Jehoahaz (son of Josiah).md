@@ -54,6 +54,14 @@ stands against Kings' ages — **flagged as a tension** on
 23:31–34; 24:18. WEB 1 Chronicles 3:15; 2 Chronicles 36:2–4; Jeremiah 22:10–12 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *To the king of Babylon to Riblah* — 2 Kings 25:6
+
+Not named, but his place is: his full brother Zedekiah, Hamutal's other son (24:18), is captured and brought *to the king
+of Babylon to Riblah*, where Necoh had bound Jehoahaz (23:33), and there judged, blinded, and taken to Babylon (25:6–7).
+The two sons of Hamutal who reigned were both taken at Riblah by a foreign king and died in exile, one in Egypt, one in
+Babylon by Jeremiah 52:11. See [[Jerusalem Besieged and Zedekiah Captured]] and [[Riblah (Hamath)]]. Source: stored WEB
+2 Kings 23:31–34; 24:18; 25:6–7. WEB Jeremiah 52:11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 - Taken, anointed, and made king by the people of the land after Josiah's death — 2 Kings 23:30, [[Josiah's Passover and Death]]
 - Reigns three months; evil; bound by Necoh at Riblah; taken to Egypt, where he dies — 2 Kings 23:31–34, [[Jehoahaz and Jehoiakim]]
@@ -65,6 +73,7 @@ stands against Kings' ages — **flagged as a tension** on
 - [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]] — *bound him* (23:33)
 - [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]] — taken to Egypt (23:34)
+- [[Jerusalem Besieged and Zedekiah Captured]] — related: his full brother taken to Riblah (24:18; 25:6)
 
 ## Related people
 - [[Josiah (son of Amon)]] — his father (23:30)
@@ -73,6 +82,7 @@ stands against Kings' ages — **flagged as a tension** on
 - [[Amon (son of Manasseh)]] — his grandfather, the other king whose son the people of the land made king (21:24)
 - [[Hamutal]] — his mother (23:31)
 - [[Jehoiakim]] — his elder half-brother, made king in his place by Necoh (23:34, 36)
+- [[Zedekiah (son of Josiah)]] — his full brother, by Hamutal (24:18); judged at Riblah (25:6)
 
 ## Themes associated
 - [[Kingship and Empire]] — made king and anointed by the people of the land (23:30)

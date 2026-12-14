@@ -17,8 +17,9 @@ tags: [connection]
 - **Jeremiah 21:9; 38:17–18** *(not yet ingested; WEB checked)* — *he who goes out, and passes over to the Chaldeans
   who besiege you, he will live*; *If you will go out to the king of Babylon's princes, then your soul will live, and
   this city will not be burned with fire … But if you will not go out …*
-- **2 Kings 25:4–7, 27–30** *(stored WEB; not yet ingested)* — Zedekiah flees by night, is captured, and blinded;
-  Jehoiachin, released, *ate bread before him continually all the days of his life*
+- [[Jerusalem Besieged and Zedekiah Captured]] — **2 Kings 25:4–7** — Zedekiah flees by night, is captured, and blinded
+- **2 Kings 25:27–30** *(stored WEB; not yet ingested)* — Jehoiachin, released, *ate bread before him continually all
+  the days of his life*
 
 ## Analysis
 
@@ -50,3 +51,14 @@ Isaiah 36:16; Jeremiah 21:9; 38:17–18 checked at bible-api.com (`translation=w
 (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 3318 with 413 or 5921 and a king or his officers at 1 Samuel
 11:3, 10; 1 Kings 20:31; 2 Kings 18:31; 24:12; Isaiah 36:16; Jeremiah 38:17–18; occurrence claims cover these verses,
 not an exhaustive count of the idiom.
+
+### 2 Kings 25:4–7 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the third king does not go out to the king of Babylon's princes; he goes out *by night by the way of the gate
+between the two walls* and *by the way of the Arabah* (25:4). The verb *yāṣāʾ* is not in Kings' verse (it has no verb for
+the men of war) but is in Jeremiah's copy, *fled, and went out of the city by night* (Jeremiah 52:7), and in Jeremiah
+39:4, *they fled, and went out of the city by night*: the same verb as the surrender, in the other direction. Jeremiah's
+*if you will not go out … you won't escape out of their hand* (38:18) is done at Jericho (25:5), and *you will cause this
+city to be burned with fire* (38:23) waits for 25:9 (stored WEB; not yet ingested). Kings does not cite Jeremiah's
+counsel; the contrast between the king who went out and the king who fled remains the wiki's reading. Source: stored WEB
+2 Kings 24:12; 25:4–9. WEB Jeremiah 38:17–23; 39:4; 52:7 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

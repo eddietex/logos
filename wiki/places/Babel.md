@@ -100,6 +100,16 @@ reign*, and carries the treasures, the king, his mother and wives and officers, 
 verses of the book (25:27–30). See [[Jehoiachin Taken to Babylon]] and
 [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings 20:17; 24:10–17; 25:27–30.
 
+### *Carried him to Babylon* — 2 Kings 24:20–25:7
+
+*Zedekiah rebelled against the king of Babylon* (24:20); the king of Babylon besieges Jerusalem (25:1), judges Zedekiah
+at Riblah (25:6), and *carried him to Babylon* (25:7), *bāḇel*, the bare name as destination. The two kings of Judah who
+end in Babylon arrive differently: Jehoiachin with his mother and court after going out (24:12–15), Zedekiah blind and in
+fetters after fleeing. Ezekiel had said of him, *I will bring him to Babylon to the land of the Chaldeans; yet he will not
+see it, though he will die there* (Ezekiel 12:13). See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]. Source: stored WEB 2 Kings 24:12–15,
+20–25:7. WEB Ezekiel 12:13 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
@@ -109,6 +119,7 @@ verses of the book (25:27–30). See [[Jehoiachin Taken to Babylon]] and
 - [[Envoys from Babylon]] — 2 Kings 20:12, 14, 17–18; *king of Babylon*; *a far country*; *carried to Babylon*
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon*; *the king of Babylon had taken*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; *carried away Jehoiachin to Babylon*
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20–25:7; *rebelled against the king of Babylon*; *carried him to Babylon*
 
 ## Related places
 
@@ -128,3 +139,4 @@ verses of the book (25:27–30). See [[Jehoiachin Taken to Babylon]] and
 - Berodach Baladan's envoys come from here to Hezekiah; Isaiah names it as where Judah's treasures and sons will go — 2 Kings 20:12–18, [[Envoys from Babylon]]
 - Its king Nebuchadnezzar comes up; Jehoiakim his servant, then rebel; all from the brook of Egypt to the Euphrates taken — 2 Kings 24:1, 7, [[Jehoahaz and Jehoiakim]]
 - Jehoiachin, his mother, his house, the treasures, and ten thousand captives carried *from Jerusalem to Babylon* — 2 Kings 24:10–16, [[Jehoiachin Taken to Babylon]]
+- Zedekiah, blinded and in fetters, carried here — 2 Kings 25:7, [[Jerusalem Besieged and Zedekiah Captured]]

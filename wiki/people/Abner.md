@@ -236,6 +236,7 @@ returned *on the head of Joab, and on the head of his offspring forever* (2:33),
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Abner the son of Ner, captain of the army of
   Israel*.
 - [[Reign over All That Your Soul Desires - 2 Samuel 3.21 and 1 Kings 11.37]]
+- [[Bound with Fetters of Bronze - Judges 16.21, 2 Samuel 3.34, 2 Kings 25.7, and 2 Chronicles 33.11, 36.6]] — *your feet weren't put into fetters* (2 Samuel 3:34).
 
 ## Related people
 - [[Saul]] — his king, and his cousin by 14:51 with 9:1

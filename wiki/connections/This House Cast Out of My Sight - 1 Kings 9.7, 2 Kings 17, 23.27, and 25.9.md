@@ -20,8 +20,8 @@ tags: [connection]
 - [[Josiah's Passover and Death]] — **2 Kings 23:26–27** — *I will also remove Judah out of my sight, as I have removed
   Israel, and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said, "My name
   shall be there."*
-- **2 Kings 24:20; 25:9** *(not yet ingested; WEB checked)* — *until he had cast them out from his presence*; *He
-  burned Yahweh's house*
+- [[Jerusalem Besieged and Zedekiah Captured]] — **2 Kings 24:20** — *until he had cast them out from his presence*
+- **2 Kings 25:9** *(stored WEB; not yet ingested)* — *He burned Yahweh's house*
 - **Jeremiah 7:14–15; 15:1** *(not yet ingested; WEB checked)* — *I will do to the house which is called by my name …
   as I did to Shiloh. I will cast you out of my sight*; *Cast them out of my sight, and let them go out!*
 
@@ -118,3 +118,14 @@ in the WLC at 2 Kings 17:18; 23:27; 24:3; and Jeremiah 32:31 (17:23 has the verb
 them). *ʿAl-pî YHWH*, *at the commandment of Yahweh*, is used here for the only time after Joshua; see
 [[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]]. Source: stored WEB 2 Kings
 17:18, 23; 23:27; 24:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 24:20 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the last row of the table is said in the narrator's voice before Zedekiah's rebellion: *ʿaḏ-hišlîḵô ʾōṯām
+mēʿal pānāyw*, *until he had cast them out from his presence* (24:20). The verb is *hišlîḵ*, which 13:23 withheld from
+Israel *as yet* and 17:20 used of Israel; Judah's earlier sentences had *hēsîr* (23:27; 24:3). Kings uses *hišlîḵ*
+for Yahweh casting a people from his presence three times — 13:23 and 24:20 with *mēʿal pānāyw*, 17:20 with
+*mippānāyw* — and Jeremiah's copy of 24:20 has it (Jeremiah 52:3). Its
+subject is *Jerusalem and Judah*, and *this city which I have chosen* of 23:27 is besieged in the next verse (25:1). The
+house itself is burned at 25:9 (stored WEB; not yet ingested). Source: stored WEB 2 Kings 13:23; 17:20; 23:27; 24:3, 20;
+25:1, 9. WEB Jeremiah 52:3 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

@@ -48,6 +48,17 @@ were afraid of the Chaldeans* closes the book (25:26, stored WEB; not yet ingest
 In [[Jehoiachin Taken to Babylon]] the curse's siege begins: *wattāḇōʾ hāʿîr bammāṣôr*, *the city came into the siege* (24:10). *Māṣôr* is the
 word of *in the siege and in the distress with which your enemies will distress you* (Deuteronomy 28:53, 55, 57), and the
 curse's *They will besiege you in all your gates* (28:52) is fulfilled in Kings' terms without being cited. The famine
-of 28:53–57 is not told at this siege; it comes at the next (25:3, stored WEB; not yet ingested). Source: stored WEB
+of 28:53–57 is not told at this siege; it comes at the next (25:3; see below). Source: stored WEB
 Deuteronomy 28:52–57; 2 Kings 24:10; 25:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 4692
 in Deuteronomy at 20:19–20; 28:53, 55, 57.
+
+### 2 Kings 25:3, 7 — the famine, the sons, and the king
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the siege of 28:52 comes a second time, and the curse's other terms with it. *The famine was severe in the
+city, so that there was no bread for the people of the land* (25:3): Kings does not tell the eating of 28:53–57, which
+Lamentations does (*The hands of the pitiful women have boiled their own children*, Lamentations 4:10). The king's sons
+are killed *before his eyes* (25:7), where the curse had *Your sons and your daughters will be given to another people.
+Your eyes will look, and fail with longing for them* (28:32); and the king is carried off, where it had *Yahweh will bring
+you, and your king whom you will set over yourselves, to a nation that you have not known* (28:36). Kings cites none of
+the three; the correspondences are the wiki's. Source: stored WEB Deuteronomy 28:32, 36, 52–57; 2 Kings 25:3, 7. WEB
+Lamentations 4:10 checked at bible-api.com (`translation=web`), 2026-12-14.

@@ -71,6 +71,15 @@ renamed by Pharaoh (23:34). Chronicles lists *Zedekiah his son* among his sons (
 Source: stored WEB 2 Kings 23:34; 24:1, 8–17. WEB 1 Chronicles 3:15–16 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *According to all that Jehoiakim had done* — 2 Kings 24:19
+
+He becomes the measure a second time, now by name: Zedekiah *did that which was evil in Yahweh's sight, according to all
+that Jehoiakim had done* (24:19), a clause the WLC has only here and in Jeremiah 52:2. His son was measured by him as
+*his father* (24:9); his half-brother is measured by him as *Jehoiakim*. Both he and Zedekiah reign eleven years (23:36;
+24:18), and both rebel against Nebuchadnezzar (24:1, 20). See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 2 Kings
+23:36; 24:1, 9, 18–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Made king by Necoh in Josiah's place and renamed; Jehoahaz taken to Egypt — 2 Kings 23:34, [[Jehoahaz and Jehoiakim]]
 - Taxes the land to pay Pharaoh — 2 Kings 23:35, [[Jehoahaz and Jehoiakim]]
@@ -85,6 +94,7 @@ Source: stored WEB 2 Kings 23:34; 24:1, 8–17. WEB 1 Chronicles 3:15–16 check
 - [[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:9; *according to all that his father had done*
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:19; *according to all that Jehoiakim had done*
 
 ## Related people
 - [[Josiah (son of Amon)]] — his father (23:34)

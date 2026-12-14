@@ -1663,6 +1663,15 @@ and smiths among them (24:16), as the Philistines once kept Israel without smith
 [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored
 WEB 1 Samuel 13:19–22; 2 Kings 24:10–16; 25:2.
 
+### *They built forts against it around it* — 2 Kings 25:1–5
+
+The last siege in Kings, told in its stages: the army encamps and builds *dāyēq*, siege works, *around it* (25:1); the
+city holds a year and a half by the dates (25:2); famine (25:3); the breach (*wattibbāqaʿ hāʿîr*, 25:4); a night escape
+by a gate between two walls; pursuit and capture on the road to the Jordan, and the defenders scattered (25:4–5).
+*Dāyēq* is in the WLC only here, Jeremiah 52:4, and four verses of Ezekiel, the first his enacted siege of the city on a
+tile (Ezekiel 4:2). See [[Jerusalem Besieged and Zedekiah Captured]]. Source: stored WEB 2 Kings 25:1–5. WEB Ezekiel 4:1–3 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1972,6 +1981,7 @@ WEB 1 Samuel 13:19–22; 2 Kings 24:10–16; 25:2.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *king Josiah went against him*; no battle told.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1–2, 7; the raiding bands; Egypt's loss to Babylon told in a sentence.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the siege, the surrender, and the men *fit for war* taken.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–5; the siege works, the breach, the night flight, the pursuit.
 
 ## Related themes
 

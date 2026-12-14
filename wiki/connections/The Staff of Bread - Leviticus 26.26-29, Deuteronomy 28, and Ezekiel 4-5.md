@@ -90,3 +90,13 @@ curse, and the king does not name it; his response is to swear against the proph
 [[Two Mothers (of Elisha's time)]] and [[Curse]]. Source: stored WEB Leviticus 8:31; 26:26–29; Deuteronomy 28:53–57;
 2 Kings 4:38; 6:24–31. WEB Lamentations 2:20; 4:10 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 25:1–3 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the siege Ezekiel enacted is laid: *they built forts against it around it* (*wayyiḇnû ʿālêhā dāyēq sāḇîḇ*,
+25:1), Ezekiel's *build forts against it* (*ûḇānîṯā ʿālêhā dāyēq*, Ezekiel 4:2); *dāyēq* is in the WLC only in 2 Kings
+25:1, Jeremiah 52:4, and four verses of Ezekiel (4:2; 17:17; 21:22, WLC 21:27; 26:8). The bread fails: *there was no
+bread for the people of the land* (25:3). Kings does not tell the eating of 26:29 and Deuteronomy 28:53, which Ezekiel had
+foretold (*the fathers will eat the sons within you*, Ezekiel 5:10) and Lamentations reports (Lamentations 4:10). Source:
+stored WEB 2 Kings 25:1–3. WEB Ezekiel 4:1–3; 5:10; Lamentations 4:10 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

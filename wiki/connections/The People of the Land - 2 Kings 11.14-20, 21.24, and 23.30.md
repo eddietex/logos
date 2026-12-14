@@ -69,3 +69,11 @@ silver (23:35), is the remainder after the exile. *Dallâ*, *poor*, is in
 the WLC in six verses — here, 25:12, Jeremiah 40:7; 52:15–16, and Pharaoh's thin cattle (Genesis 41:19). Source: stored
 WEB Genesis 41:19; 2 Kings 11:14–20; 21:24; 23:30, 35; 24:14; 25:12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14: lemma 1803 b.
+
+### 2 Kings 25:3 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the people of the land are named in the famine: *there was no bread for the people of the land* (25:3), the
+same words in Jeremiah 52:6. The body that made kings (21:24; 23:30), was taxed (23:35), and was left in its poorest
+(24:14) is counted now by its hunger; at 25:19 sixty of them are taken to Riblah (stored WEB; not yet ingested). Source:
+stored WEB 2 Kings 21:24; 23:30, 35; 24:14; 25:3, 19. WEB Jeremiah 52:6 checked at bible-api.com (`translation=web`),
+2026-12-14.

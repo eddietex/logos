@@ -1128,6 +1128,13 @@ in person, the treasures carried out, ten thousand captives, *the poorest people
 Babylon's making (24:10–17). The bands of the nations sent in Jehoiakim's day (24:2) give way to the empire itself. See
 [[Jehoiachin Taken to Babylon]] and [[Nebuchadnezzar]]. Source: stored WEB 2 Kings 24:2, 10–17.
 
+### *The Chaldean army pursued the king* — 2 Kings 25:1–7
+
+The Chaldeans encamp *around* the city (25:1, 4), pursue its king, and scatter his army (25:5); the king of Babylon
+judges him in a camp in the land of Hamath (25:6) and carries him to Babylon (25:7). Kings tells it as the nations'
+doing and places the cause in Yahweh's anger (24:20). See [[Jerusalem Besieged and Zedekiah Captured]] and [[Chaldea]]. Source: stored WEB 2 Kings
+24:20–25:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1534,6 +1541,7 @@ Babylon's making (24:10–17). The bands of the nations sent in Jehoiakim's day 
 - [[Manasseh King of Judah]] — 2 Kings 21:2, 9, 11; worse than the nations cast out.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:2, 7; Egypt and Babylon over Judah; the bands of four nations sent against it.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; Babylon besieges, empties, deports, and appoints.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–7; the Chaldeans besiege, pursue, and judge Judah's king.
 
 ## Related themes
 

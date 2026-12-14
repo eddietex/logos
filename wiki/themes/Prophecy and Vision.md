@@ -935,6 +935,17 @@ live* (Jeremiah 38:17) — is the act Jehoiachin performed (24:12). See [[Jehoia
 [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored
 WEB 2 Kings 20:17–18; 24:12–15. WEB Jeremiah 22:26; 38:17 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Yet he will not see it* — 2 Kings 25:4–7
+
+Kings tells Zedekiah's end with no prophet in it and no fulfilment formula, and almost every step of it had been spoken.
+Jeremiah: *you will surely be taken … Your eyes will see the eyes of the king of Babylon … You will go to Babylon*
+(Jeremiah 34:3); *if you will not go out … you won't escape out of their hand* (38:18). Ezekiel: *he will … go out* in
+the dark; *I will scatter toward every wind all who are around him*; *he will be taken in my snare. I will bring him to
+Babylon … yet he will not see it* (Ezekiel 12:12–14). The silence is Kings' own; after *as Yahweh had said* at the first
+deportation (24:13), it cites no word at the second. See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]. Source: stored WEB 2 Kings 24:13;
+25:4–7. WEB Jeremiah 34:3; 38:18; Ezekiel 12:12–14 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1270,6 +1281,7 @@ WEB 2 Kings 20:17–18; 24:12–15. WEB Jeremiah 22:26; 38:17 checked at bible-a
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; Huldah's *in peace* and the death at Megiddo (tension).
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *by his servants the prophets*; Jeremiah's oracles on the two kings (tension at 24:6).
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *as Yahweh had said*.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–7; the capture and blinding told without citation, as Jeremiah and Ezekiel had said.
 
 ## Related themes
 

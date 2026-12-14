@@ -968,6 +968,16 @@ Jezebel's oath, *Tomorrow about this time* (7:1). See [[Famine in Besieged Samar
 [[God Do So to Me - The Self-Curse Oath in Ruth and 1 Samuel]]. Source: stored WEB 1 Kings 19:2; 20:10; 2 Kings
 6:31–7:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Who had made him swear by God* — 2 Kings 24:20
+
+Kings says only *Zedekiah rebelled against the king of Babylon* (24:20). Ezekiel and Chronicles make the rebellion an
+oath broken. Ezekiel: the king of Babylon *made a covenant with him. He also brought him under an oath*; *whose oath he
+despised, and whose covenant he broke … I will surely bring on his own head my oath that he has despised and my covenant
+that he has broken* (Ezekiel 17:13, 16, 19) — the vassal oath, sworn in Yahweh's name, called Yahweh's oath. Chronicles:
+*He also rebelled against king Nebuchadnezzar, who had made him swear by God* (2 Chronicles 36:13). Kings records the
+breach without the oath. See [[Jerusalem Besieged and Zedekiah Captured]] and [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB
+2 Kings 24:20. WEB Ezekiel 17:13–19; 2 Chronicles 36:13 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1256,6 +1266,7 @@ Jezebel's oath, *Tomorrow about this time* (7:1). See [[Famine in Besieged Samar
   Elisha's *I will receive none* (5:16).
 - [[Famine in Besieged Samaria]] — 2 Kings 6:31; *God do so to me, and more also, if the head of Elisha the son of Shaphat stays on
   him today*.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20; the rebellion Ezekiel and Chronicles call a broken oath.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

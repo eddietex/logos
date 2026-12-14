@@ -71,6 +71,17 @@ Source: stored WEB 2 Kings 18:31; 23:32, 37; 24:6–17; 25:27–30. WEB 1 Chroni
 Jeremiah 22:24–30; 24:1; 28:3–4; 29:1–2; 38:17–18; Ezekiel 1:1–3; Esther 2:5–6; Haggai 2:23; Matthew 1:11–12 checked at
 bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The king went by the way of the Arabah* — 2 Kings 25:4–7
+
+Absent from the pericope, he is its contrast. He *went out to the king of Babylon* (24:12) and was taken alive with his
+mother and his house; his uncle Zedekiah, eleven years later, *went by the way of the Arabah* by night, was overtaken,
+saw his sons killed, and was blinded (25:4–7). Jeremiah had put the choice to Zedekiah in Jehoiachin's terms — *If you
+will go out to the king of Babylon's princes, then your soul will live* (Jeremiah 38:17). Kings ends with Jehoiachin
+eating at the king of Babylon's table (25:27–30, stored WEB; not yet ingested) and says no more of Zedekiah. The
+contrast is the wiki's reading. See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored
+WEB 2 Kings 24:12, 25:4–7, 27–30. WEB Jeremiah 38:17–18 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 - Succeeds his father — 2 Kings 24:6, [[Jehoahaz and Jehoiakim]]
 - His reign, surrender, and deportation to Babylon — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]
@@ -84,6 +95,7 @@ bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphh
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
 - [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
 - [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]
+- [[Jerusalem Besieged and Zedekiah Captured]] — related: the king who went out, set beside the king who fled (24:12; 25:4–7)
 
 ## Related people
 - [[Jehoiakim]] — his father (24:6)

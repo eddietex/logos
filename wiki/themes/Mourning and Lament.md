@@ -670,6 +670,16 @@ his servants who heard all these words were not afraid, and didn't tear their ga
 Source: stored WEB 1 Kings 21:27; 2 Kings 8:11–12; 13:14; 19:1; 20:3; 22:11, 19. WEB Jeremiah 36:24 checked at
 bible-api.com (`translation=web`), 2026-12-14.
 
+### *In the tenth month, in the tenth day of the month* — 2 Kings 25:1, 3
+
+Kings dates the last siege by the day: the tenth of the tenth month (25:1), the ninth of the fourth (25:3, the month
+supplied from Jeremiah 52:6), and in the pericopes ahead the fifth month and the seventh (25:8, 25). After the return
+Zechariah answers a question about weeping *in the fifth month* with *the fasts of the fourth, fifth, seventh, and tenth
+months* (Zechariah 7:3–5; 8:19), which are usually identified with these dates (reported, not adopted). Lamentations is
+commonly placed after this siege (reported, not adopted). See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB 2
+Kings 25:1–3, 8, 25. WEB Jeremiah 52:6; Zechariah 7:3–5; 8:19 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -818,6 +828,7 @@ bible-api.com (`translation=web`), 2026-12-14.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–3; the king's torn clothes and sackcloth; the embassy in sackcloth; *a day of trouble, of rebuke, and of rejection*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3, 5; *Hezekiah wept bitterly*; *I have seen your tears*.
 - [[The Book of the Law Found]] — 2 Kings 22:11, 19; *he tore his clothes*; *have torn your clothes, and wept before me; I also have heard you*.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1, 3; the siege's dates, later kept as fasts (Zechariah 8:19).
 
 ## Related themes
 

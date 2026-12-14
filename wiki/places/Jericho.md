@@ -243,6 +243,17 @@ not say (the joined reading reported, not adopted). The healing is closed by the
 [[Bitter Water Made Sweet - Marah and Elisha's Spring]]. Source: stored WEB Joshua 2:22; 6:26; 1 Kings 16:34; 2 Kings
 2:15–22. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Overtook him in the plains of Jericho* — 2 Kings 25:5
+
+*The Chaldean army pursued the king, and overtook him in the plains of Jericho; and all his army was scattered from him*
+(25:5). *ʿArḇôṯ yərēḥô*, *the plains of Jericho*, is in the WLC only here, in Jeremiah's two tellings (39:5; 52:8), and in
+Joshua at the entry: the forty thousand *passed over before Yahweh to battle, to the plains of Jericho* (Joshua 4:13), and
+Israel *kept the Passover … in the plains of Jericho* (5:10). Where the people entered the land armed and kept its first
+Passover in it, the last king of Judah is caught leaving it. Kings draws nothing from this; the reading is the wiki's.
+See [[Jerusalem Besieged and Zedekiah Captured]], [[The Twelve Stones from the Jordan]], and [[Passover at Gilgal and the End of the Manna]]. Source: stored
+WEB Joshua 4:13; 5:10; 2 Kings 25:4–5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 6160 in the
+plural construct before 3405 only Joshua 4:13; 5:10; 2 Kings 25:5; Jeremiah 39:5; 52:8.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:5; *Wait at Jericho until your beards have grown*.
@@ -295,6 +306,7 @@ not say (the joined reading reported, not adopted). The healing is closed by the
   barren*; *I have healed these waters*.
 - [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
 - [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:5; *overtook him in the plains of Jericho*
 
 ## Related places
 
@@ -317,3 +329,5 @@ not say (the joined reading reported, not adopted). The healing is closed by the
   [[Elijah Taken Up to Heaven]]
 - The company of the sons of the prophets confesses Elijah's spirit on Elisha and searches three days for Elijah; Elisha
   heals the city's spring with salt — 2 Kings 2:15–22, [[Elisha Heals the Waters of Jericho]]
+- Zedekiah, fleeing Jerusalem by night, is overtaken by the Chaldean army in its plains, and his army scatters — 2 Kings 25:5,
+  [[Jerusalem Besieged and Zedekiah Captured]]

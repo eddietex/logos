@@ -1700,6 +1700,16 @@ bands (24:3–4) — and the first exile of Jerusalem follows without a fourth: 
 Judah only*, 17:18), is said now of Judah with the poorest as the exception (24:14). See [[Jehoiachin Taken to Babylon]] and
 [[Why Israel Was Exiled]]. Source: stored WEB 2 Kings 17:18; 21:10–15; 23:26–27; 24:3–4, 10–16.
 
+### *Until he had cast them out from his presence* — 2 Kings 24:20–25:7
+
+The narrator places the reason before the event and leaves no gap between them: *through the anger of Yahweh, this
+happened in Jerusalem and Judah, until he had cast them out from his presence. Then Zedekiah rebelled* (24:20). *Hišlîḵ
+… mēʿal pānāyw*, held back from Israel *as yet* (13:23) and done to Israel at 17:20, is done to Judah. The human
+judgment follows at Riblah — *they passed judgment on him* (25:6) — and Ezekiel names it Yahweh's: *I will … enter into
+judgment with him there for his trespass that he has trespassed against me* (Ezekiel 17:20). See [[Jerusalem Besieged and Zedekiah Captured]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 2 Kings 13:23; 17:20;
+24:20–25:7. WEB Ezekiel 17:20 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2207,6 +2217,7 @@ Judah only*, 17:18), is said now of Judah with the poorest as the exception (24:
 - [[Josiah's Passover and Death]] — 2 Kings 23:26–27; the wrath not turned; Judah, the city, and the house to be cast off.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2–4; the bands sent *to destroy it*; *at the commandment of Yahweh*; *Yahweh would not pardon*.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the first exile of Jerusalem; *No one remained, except the poorest people of the land*.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20; 25:6; *until he had cast them out from his presence*; judgment at Riblah.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

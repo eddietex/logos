@@ -20,9 +20,9 @@ bands* and took Job's camels (Job 1:17); the Job ingest gave them no page, and t
 *Yahweh sent against him bands of the Chaldeans, and bands of the Syrians, and bands of the Moabites, and bands of the
 children of Ammon, and sent them against Judah to destroy it* (24:2). Their first appearance in Kings, named first of
 the four, as raiders (*gəḏûḏîm*) sent by Yahweh against Jehoiakim after his rebellion against
-[[Nebuchadnezzar]] (24:1). In the chapter that follows they are the army itself: they pursue Zedekiah, break down the
-walls, carry off the bronze, and kill Gedaliah's guard, and the remnant flee to Egypt *for they were afraid of the
-Chaldeans* (25:4–5, 10, 13, 24–26, stored WEB; not yet ingested). *Kaśdîm* is in seven verses of 2 Kings 25. See
+[[Nebuchadnezzar]] (24:1). In the chapter that follows they are the army itself: they surround the city and pursue Zedekiah
+(25:4–5, ingested below); they break down the walls, carry off the bronze, and kill Gedaliah's guard, and the remnant
+flee to Egypt *for they were afraid of the Chaldeans* (25:10, 13, 24–26, stored WEB; not yet ingested). *Kaśdîm* is in seven verses of 2 Kings 25. See
 [[Jehoahaz and Jehoiakim]].
 
 **In the prophets** *(not yet ingested; WEB checked)*. *For, behold, I raise up the Chaldeans, that bitter and hasty
@@ -35,9 +35,20 @@ Source: stored WEB Genesis 11:28, 31; 15:7; Job 1:17; 2 Kings 24:1–2; 25:4–2
 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14: lemma 3778 in 2 Kings at 24:2; 25:4, 5, 10, 13, 24, 25, 26; in Genesis at 11:28, 31; 15:7; in Job at 1:17.
 
+### *The Chaldean army pursued the king* — 2 Kings 25:4–5
+
+*Now the Chaldeans were against the city around it* (25:4); *wayyirdəp̄û ḥêl-kaśdîm ʾaḥar hammeleḵ*, *the Chaldean army
+pursued the king, and overtook him in the plains of Jericho* (25:5). The raiding bands of 24:2 are now *ḥêl-kaśdîm*, an
+army; *ḥayil* is the word of 25:1's *he and all his army*. *Chaldean army* with *pursue* is in the WLC only here and in
+Jeremiah's two tellings (39:5; 52:8). Ezekiel names the destination by them: *to Babylon to the land of the Chaldeans*
+(Ezekiel 12:13). See [[Jerusalem Besieged and Zedekiah Captured]]. Source: stored WEB 2 Kings 24:2; 25:1, 4–5. WEB Ezekiel 12:13 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 3778 and 7291
+together only 2 Kings 25:5; Jeremiah 39:5; 52:8.
+
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Chaldeans*
 - [[The Wager in Heaven and the Four Messengers]] — Job 1:17; the raiders who take the camels
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–5; *the Chaldean army pursued the king*
 
 ## Related places
 - [[Babel]] — Babylon, their capital
@@ -47,3 +58,4 @@ checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScript
 
 ## Events here
 - Their bands sent by Yahweh against Judah — 2 Kings 24:2, [[Jehoahaz and Jehoiakim]]
+- Their army surrounds Jerusalem, pursues Zedekiah, and overtakes him in the plains of Jericho — 2 Kings 25:4–5, [[Jerusalem Besieged and Zedekiah Captured]]

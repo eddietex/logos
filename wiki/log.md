@@ -41667,3 +41667,98 @@ Chronicles 36:7, 9–10, 18; Jeremiah 1:3; 13:18–19; 21:9; 22:24–30; 23:5–
 37:1; 38:17–18; 52:28–30; Ezekiel 1:1–3; 17:11–14; 40:1; Esther 2:5–6; Daniel 1:2; 5:2–3; Ezra 1:7–11; 8:16; Haggai
 2:23; Matthew 1:11–12 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
 (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 24.18-25.7 — Jerusalem Besieged and Zedekiah Captured
+
+Unattended (`/ingest auto`). Created [[Jerusalem Besieged and Zedekiah Captured]]; connections
+[[The Reign of Zedekiah - 2 Kings 24.18-25.7, 2 Chronicles 36.11-17, and Jeremiah 39.1-7, 52.1-11]] (parallel),
+[[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]] (prophecy-fulfillment),
+[[Bound with Fetters of Bronze - Judges 16.21, 2 Samuel 3.34, 2 Kings 25.7, and 2 Chronicles 33.11, 36.6]] (thread), and
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]] (thread). Revised: [[2 Kings]]
+(box checked; overview paragraph; ten theme bullets, four people bullets, six place bullets extended and [[Jericho]]
+added); people [[Zedekiah (son of Josiah)]] (a section; forward markers resolved), [[Hamutal]] (a section; markers
+resolved), [[Nebuchadnezzar]], [[Jehoiakim]], [[Jehoahaz (son of Josiah)]], and [[Jehoiachin]] (a section each),
+[[Samson]] and [[Abner]] (the fetters connection); places [[Riblah (Hamath)]] (marker resolved), [[Chaldea]] (marker
+narrowed), [[Libnah (city)]] (marker resolved), [[Jericho]], [[Arabah]], [[Jerusalem]], and [[Babel]] (a section and an
+event each); themes [[Kingship and Empire]], [[Judgment]], [[War]], [[Famine and Plenty]], [[Seeing and Being Seen]],
+[[Prophecy and Vision]], [[Oaths and Vows]], [[The Nations]], [[Land and Sojourning]], and [[Mourning and Lament]] (a
+section and a key passage each); connections [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]],
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]], and
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]] (markers resolved; a
+*now ingested* section each), [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]] (marker resolved;
+a section), [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]],
+[[A Bribe Blinds - Proverbs 17.23, Exodus 23.8, and Deuteronomy 16.19]],
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]],
+[[The Staff of Bread - Leviticus 26.26-29, Deuteronomy 28, and Ezekiel 4-5]],
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]], and
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]] (a section each); passages [[Jehoiachin Taken to Babylon]],
+[[Jehoahaz and Jehoiakim]], [[Why Israel Was Exiled]], [[The Fall of Samaria]], [[The Death of Elisha]], and
+[[Amaziah King of Judah]] (forward references linked; the last two also had stale markers on 14:23–29 and 15–19
+corrected while there). Indexes: [[books/index|Books]] (2 Kings 55 / 58); people (eight rows extended); places (seven
+extended); themes (ten extended); connections (one new row in A–C, two in D–H, one in O–S; twelve extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 681 passages, 688 people, 724 places, 88 themes, 1520
+connections).
+
+Judgment calls: boundary kept as planned, 24:18–25:7 — the regnal frame opens Zedekiah's reign and his capture closes
+it; 25:8 opens with its own date and a new actor, Nebuzaradan. Title kept from the plan; no other book has a page by it
+(2 Chronicles and Jeremiah, which tell the same events, are not started). No new person or place pages: Zedekiah's
+sons, Jeremiah of Libnah, and the men of war unnamed or minor; *the gate between the two walls* and *the king's garden*
+named only in this event and Nehemiah 3:15, recorded on [[Jerusalem]]; Judah not paged, following practice. [[God]] not
+revised, following the practice of the 2 Kings ingests. [[Jericho]] added to the book page's key places, absent until
+now though the city has a section from 2:4–22. Four connections created rather than folded in: the three-book parallel
+(following the Chronicles parallels kept for the preceding reigns); the two prophecies of the king's eyes, which the passage
+page cannot settle alone; the bronze fetters, joining Samson and Zedekiah by a phrase in seven verses; and the four
+months, joining Kings' dates to Zechariah's fasts. Not created: a *plains of Jericho* connection (folded into the
+passage page and [[Jericho]] — five verses, all named there).
+
+Flagged: a **tension** — Jeremiah 34:4–5, *You won't die by the sword. You will die in peace; and with the burnings of
+your fathers … they will make a burning for you*, against 25:7 and Jeremiah 52:11's *in prison until the day of his
+death*; recorded on the passage page, [[Zedekiah (son of Josiah)]], and the prophecy connection. Recorded as
+differences, not flagged: the WEB supplying three readings from Jeremiah (*the fourth month*, 25:3; *fled*, 25:4; *the
+king*, 25:4); Kings' plural *they spoke judgment* against Jeremiah's singular *he … judgments*; Jeremiah's additions
+(the princes of Judah killed, the prison); Chronicles' omissions (mother, date, flight, Riblah, blinding, end) and
+additions (Jeremiah not heeded, the oath *by God*, the priests' pollution, the young men killed in the sanctuary).
+
+Reported, not adopted: the rebellion as the anger's instrument (the order of 24:20); the siege's length as about a
+year and a half; the king's garden by the pool of Siloam; Lamentations 4:19–20 as Zedekiah's capture; Ezekiel 12:12's
+covered face as foreshadowing the blinding; Josephus, *Antiquities* 10.106–107, on Zedekiah's disbelief; the three
+harmonizations of Jeremiah 34:4–5; *until I visit him* (Jeremiah 32:5) as judgment or favor; Jeremiah 52 as copied from
+Kings or a common source; Zechariah's four fasts as the four dates of 2 Kings 25; Lamentations placed after this siege.
+Marked on the pages as the wiki's readings: the plains of Jericho as the place of entry left; the famine phrase of
+Joseph's Egypt; *dibber mišpāṭîm* at Riblah beside Jeremiah 1:16; the piel *ʿiwwēr* beside the bribe that blinds; the
+king who went out and the king who fled; Deuteronomy 28:32, 36 beside 25:7; no successor, the frame left open.
+
+Corrections made while drafting, before publishing: Joshua 4:13 quoted exactly (*forty thousand men … ready and armed
+for war passed over*); *pûṣ* not claimed for Ezekiel 12:14, which has *zārâ* (12:15 has *pûṣ*); *hišlîḵ … mēʿal pānāyw*
+claimed in Kings only of Yahweh's casting out (13:23; 24:20; 17:20 with *mippānāyw*), not as a bare lemma count; the
+year-month-day dating claimed as first in Kings only after checking 1 Kings 6:1, 38; 12:32–33; the *no successor* note
+restated after noticing that Jehoahaz and Jehoiachin also lack closing formulas; Ezekiel 17:13 checked and quoted
+exactly; Isaiah's word in 2 Kings 20:18 quoted from the stored text; the Riblah sentence on Nebuchadnezzar's page
+rewritten so that 25:1 (the king at Jerusalem) and 25:6 (the king at Riblah) both stand.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas and counts: *kəḵōl ʾăšer-ʿāśâ yəhôyāqîm* (3605,
+834, 6213, 3079 with 7451) only 2 Kings 24:19; Jeremiah 52:2; 4775 with 4428 at 2 Kings 18:7; 24:1, 20; 2 Chronicles
+36:13; Nehemiah 2:19; 6:6; Jeremiah 52:3; 6218 + 2320 + 6224 only 2 Kings 25:1; Jeremiah 52:4; Ezekiel 24:1; 1785
+*dāyēq* only 2 Kings 25:1; Jeremiah 52:4; Ezekiel 4:2; 17:17; 21:27 (WEB 21:22); 26:8; 2320 with 8141 in Kings at 1
+Kings 4:7; 6:1, 38; 2 Kings 15:8; 23:31; 24:8; 25:1, 8, 27; 2388 + 7458 only Genesis 41:56–57; 47:20; 2 Kings 25:3;
+Jeremiah 52:6; 2 Kings 25:3 without *hārəḇîʿî*, Jeremiah 52:6 and 39:2 with it; 1234 + 5892 at 2 Kings 25:4; 2 Chronicles
+32:1; Jeremiah 39:2; 52:7; Ezekiel 26:10; 8179 + 996 + 2346 at 2 Kings 25:4; Jeremiah 39:4; 52:7 (2 Samuel 18:24 a
+different phrase); 996 + 2346 also Isaiah 22:11; Ezekiel 42:20; 1588 + 4428 *gan hammeleḵ* at 2 Kings 25:4; Nehemiah 3:15;
+Jeremiah 39:4; 52:7; 6160 in the plural construct before 3405 only Joshua 4:13; 5:10; 2 Kings 25:5; Jeremiah 39:5; 52:8;
+3778 + 7291 only 2 Kings 25:5; Jeremiah 39:5; 52:8; 6327 in Kings only 1 Kings 22:17; 2 Kings 25:5; 2219 at Ezekiel
+12:14–15; 17:21; 8610 at 2 Kings 25:6; Jeremiah 34:3; 38:23; 52:9; Ezekiel 12:13; 17:20 among fifteen with 4428; 7247
+in eleven verses (Numbers 34:11; 2 Kings 23:33; 25:6, 20–21; Jeremiah 39:5–6; 52:9–10, 26–27); 1696 + 4941 at 2 Kings
+25:6 (plural verb, singular noun), Jeremiah 39:5; 52:9 (singular verb, plural noun), and Jeremiah 1:16; 4:12; 12:1 among
+twenty-three; 7819 in Kings only 1 Kings 18:40; 2 Kings 10:7, 14; 25:7; 5869 + 7819 only 2 Kings 25:7; Jeremiah 39:6;
+52:10; 5786 only Exodus 23:8; Deuteronomy 16:19; 2 Kings 25:7; Jeremiah 39:7; 52:11; 631 + 5178 only Judges 16:21; 2
+Samuel 3:34; 2 Kings 25:7; 2 Chronicles 33:11; 36:6; Jeremiah 39:7; 52:11; Judges 16:21 with 5365 *nāqar*. No
+Kethiv/Qere in 24:18–25:7.
+
+Versification: WEB and WLC agree in 24:18–25:7 (Ezekiel 21:22 is WLC 21:27). WEB from the stored books (Genesis 41:56–57;
+47:20; Exodus 23:8; Deuteronomy 16:19; 28:32, 36, 52–53; Joshua 4:13; 5:10; Judges 16:21; 2 Samuel 2:29; 3:34; 4:7; 1
+Kings 12:32–33; 22:17; 2 Kings 20:18); 2 Chronicles 33:11; 36:6, 11–17; Jeremiah 1:16; 4:12; 21:4–7; 32:3–5; 34:2–5;
+37:5–11; 38:17–23, 28; 39:1–7, 11–14; 41:1–2; 52:1–11; Ezekiel 4:1–3; 5:10; 12:6, 10–15; 17:13, 15–21; 24:1–2;
+Lamentations 4:9–10, 19–20; Isaiah 22:11; Nehemiah 3:15; Zechariah 7:3–5; 8:19 checked at bible-api.com; nothing fetched
+into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

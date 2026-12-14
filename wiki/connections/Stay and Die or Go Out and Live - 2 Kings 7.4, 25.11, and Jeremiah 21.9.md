@@ -40,3 +40,11 @@ bring the city its food; in Jerusalem the city falls, and *those who fell away* 
 
 Source: stored WEB 2 Kings 6:25; 7:3–4; 25:3, 11. WEB Jeremiah 21:8–9; 37:13; 38:2 at bible-api.com (`translation=web`),
 2026-12-12 (21:9 and 38:2 quoted); Jeremiah 37:14 and 52:15 cited from the WLC, WEB not checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12; occurrence claims cover those files.
+
+### 2 Kings 25:3 now ingested
+
+In [[Jerusalem Besieged and Zedekiah Captured]] the famine inside the city is given one clause: *On the ninth day of the fourth month, the famine was severe in
+the city, so that there was no bread for the people of the land* (25:3). The city is breached the same day by Jeremiah's
+dating (Jeremiah 39:2), and its men of war go out by night not to the Chaldeans but away from them (25:4). The deserters
+*who fell to the king of Babylon* are counted at 25:11 (stored WEB; not yet ingested). Source: stored WEB 2 Kings 25:3–4,
+11. WEB Jeremiah 39:2 checked at bible-api.com (`translation=web`), 2026-12-14.

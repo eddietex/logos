@@ -49,3 +49,14 @@ Sources: stored WEB Deuteronomy 31:29; 1 Kings 16:7; 2 Kings 21:12; 22:15–20. 
 (7451) and *māqôm* (4725) in eight verses; *ʿāzaḇ* (5800) with *qāṭar* (6999) and *ʾĕlōhîm* (430) in five, of which 2 Chronicles 13:11 is another sense; *kāʿas*
 (3707) with *maʿăśeh* (4639) and *yāḏ* (3027) in eight; *kāḇâ* (3518) with *ḥēmâ* (2534) in five; *šammâ* (8047) with
 *qəlālâ* (7045) in six.
+
+### 2 Kings 25:6 — *they spoke judgment with him*
+
+At Riblah *wayədabbərû ʾittô mišpāṭ*, *they passed judgment on him* (2 Kings 25:6), and in Jeremiah's tellings the king of
+Babylon *spoke judgments with him* (*wayəḏabbēr ʾittô mišpāṭîm*, Jeremiah 39:5; 52:9). The phrase is the one Yahweh uses
+at Jeremiah's call, *I will utter my judgments against them* (*wədibbartî mišpāṭay ʾôṯām*, Jeremiah 1:16; again at
+4:12), where the cause is Huldah's, *they have forsaken me, and have burned incense to other gods*. The judgment Yahweh
+says he will speak is spoken, at the end, by the king of Babylon. Kings draws no line between them; the reading is the
+wiki's. See [[Jerusalem Besieged and Zedekiah Captured]]. Source: stored WEB 2 Kings 25:6. WEB Jeremiah 1:16; 4:12; 39:5; 52:9 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas 1696 and 4941 together at 2 Kings 25:6; Jeremiah 1:16; 4:12;
+12:1; 39:5; 52:9 among others.

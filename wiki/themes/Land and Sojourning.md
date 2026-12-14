@@ -1421,6 +1421,16 @@ Jehoiachin* (25:27). See [[Jehoiachin Taken to Babylon]]. Source: stored WEB 2 K
 1:1–3 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14: lemma 1473 first at 2 Kings 24:14 in canonical order.
 
+### *In the plains of Jericho* — 2 Kings 25:4–7
+
+The last king of Judah leaves the land by the road Israel came in. He goes *by the way of the Arabah* and is overtaken
+*in the plains of Jericho* (25:4–5), *ʿarḇôṯ yərēḥô*, which the WLC has otherwise only of the forty thousand who *passed
+over … to the plains of Jericho* and the first Passover kept there (Joshua 4:13; 5:10), and in Jeremiah's tellings of
+this. Then Riblah, and Babylon (25:6–7). Deuteronomy had said *Yahweh will bring you, and your king whom you will set
+over yourselves, to a nation that you have not known* (Deuteronomy 28:36). The reading of Jericho is the wiki's. See
+[[Jerusalem Besieged and Zedekiah Captured]] and [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]]. Source: stored WEB Deuteronomy
+28:36; Joshua 4:13; 5:10; 2 Kings 25:4–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1937,6 +1947,7 @@ Jehoiachin* (25:27). See [[Jehoiachin Taken to Babylon]]. Source: stored WEB 2 K
 - [[Envoys from Babylon]] — 2 Kings 20:17–18; Babylon first named as the place of Judah's exile.
 - [[Manasseh King of Judah]] — 2 Kings 21:8, 14; the feet that will not wander, *if only*; the remnant given to enemies.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14–16; *all Jerusalem* carried away; *gôlâ* enters Scripture.
+- [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–7; the king overtaken in the plains of Jericho and carried to Babylon.
 
 ## Related themes
 
