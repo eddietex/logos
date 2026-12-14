@@ -648,6 +648,16 @@ it is addressed: it goes to the temple and to the prophet. See [[Hezekiah Sends 
 [[The Children Have Come to the Birth - 2 Kings 19.3, Hosea 13.13, and Isaiah 66.9]]. Source: stored WEB 2 Kings
 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hezekiah wept bitterly* — 2 Kings 20:3, 5
+
+*Wayyēḇk ḥizqîyāhû bəḵî ḡāḏôl*, *a great weeping* (20:3): elsewhere in the WLC that phrase is a company's — the people
+at Bethel (Judges 21:2), David's sons and servants (2 Samuel 13:36), the old men at the second temple (Ezra 3:13), the
+Jews at Haman's decree (Esther 4:3). Here it is one man, his face to the wall. Yahweh's answer names it: *I have seen
+your tears* (20:5), *dimʿâ* with *rāʾâ*, in the WLC only here, Isaiah 38:5, and Ecclesiastes 4:1, where the oppressed
+weep *and they had no comforter*. See [[Hezekiah's Illness]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -794,6 +804,7 @@ it is addressed: it goes to the temple and to the prophet. See [[Hezekiah Sends 
 - [[The Death of Elisha]] — 2 Kings 13:14; *wept over him*; *My father, my father*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:37; the officials report *with their clothes torn*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–3; the king's torn clothes and sackcloth; the embassy in sackcloth; *a day of trouble, of rebuke, and of rejection*.
+- [[Hezekiah's Illness]] — 2 Kings 20:3, 5; *Hezekiah wept bitterly*; *I have seen your tears*.
 
 ## Related themes
 

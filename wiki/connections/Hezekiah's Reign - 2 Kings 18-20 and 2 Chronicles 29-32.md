@@ -13,7 +13,8 @@ tags: [connection]
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — the embassy to Isaiah; Chronicles' *Hezekiah the king and Isaiah the prophet … prayed* (2 Chronicles 32:20)
 - [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the letter and the prayer; Chronicles' *letters insulting Yahweh* and its narrator's *the work of men's hands* (2 Chronicles 32:17–19)
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:20–37** — Isaiah's answer, the angel, and Sennacherib's death; Chronicles' *Yahweh sent an angel* (2 Chronicles 32:21–23)
-- **2 Kings 20:1–21** *(not yet ingested; stored WEB)* — the illness, the envoys from Babylon, the closing frame
+- [[Hezekiah's Illness]] — **2 Kings 20:1–11** — the illness and the sign; Chronicles' one verse, and *his heart was lifted up* (2 Chronicles 32:24–26)
+- **2 Kings 20:12–21** *(not yet ingested; stored WEB)* — the envoys from Babylon, the closing frame
 - **2 Chronicles 29:1–31:21** *(not yet ingested; WEB checked)* — the same frame and verdict; the temple opened and cleansed; a Passover for all Israel; the reform carried into Ephraim and Manasseh; the priests' portions and the tithes
 - **2 Chronicles 32:1–33** *(not yet ingested; 32:1–23, 30 WEB checked)* — *After these things and this faithfulness, Sennacherib king of Assyria came*
 
@@ -131,6 +132,28 @@ siege with works. See [[Isaiah's Answer and the Fall of Sennacherib]].
 
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### The illness — 2 Kings 20:1–11 and 2 Chronicles 32:24–26
+
+| | 2 Kings 20:1–11 | 2 Chronicles 32:24–26, 31 |
+|---|---|---|
+| The illness | *Hezekiah was sick and dying* (20:1) | *Hezekiah was terminally ill* (32:24) |
+| The prophet | Isaiah's sentence, and its reversal (20:1, 4–6) | none named |
+| The prayer | quoted: *Remember now, Yahweh* (20:3) | *he prayed to Yahweh* (32:24) |
+| The answer | healing, fifteen years, the city defended (20:5–6) | *he spoke to him* (32:24) |
+| The sign | the shadow back ten steps (20:8–11) | *gave him a sign* (32:24); *the wonder that was done in the land* (32:31) |
+| Afterward | the envoys from Babylon (20:12) | *his heart was lifted up … Hezekiah humbled himself* (32:25–26) |
+
+**Recorded as differences, not contradictions.** Chronicles compresses the scene to one verse and adds a verdict Kings
+does not state: *Hezekiah didn't reciprocate appropriate to the benefit done for him, because his heart was lifted up.
+Therefore there was wrath on him, and on Judah and Jerusalem*, averted when he *humbled himself* (32:25–26). Kings
+narrates the healing without comment, and the next scene, the treasures shown to Babylon's envoys, is where
+Chronicles' judgment and Kings' story meet; Chronicles' own account of the envoys says *God left him, to try him, that
+he might know all that was in his heart* (32:31). See [[Hezekiah's Illness]] and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]].
+
+Source: stored WEB 2 Kings 20:1–12. WEB 2 Chronicles 32:24–26, 31 checked at bible-api.com (`translation=web`),
+2026-12-13.
 
 ## Significance
 

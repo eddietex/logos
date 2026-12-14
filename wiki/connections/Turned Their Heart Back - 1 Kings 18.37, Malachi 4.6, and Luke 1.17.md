@@ -38,6 +38,14 @@ Elijah, 'to turn the hearts of the fathers to the children'* (Luke 1:17), and ad
 of Israel to the Lord, their God* (1:16) — a phrase nearer Carmel's than Malachi's, since what is turned is Israel
 toward its God. The Greek is not checked here.
 
+### *Backward* on the steps of Ahaz — 2 Kings 20:10–11
+
+*ʾĂḥōrannîṯ*, the adverb of Elijah's *you turned their heart back again* (1 Kings 18:37), is used twice more in Kings,
+of the shadow: *let the shadow return backward ten steps*, and *he brought the shadow ten steps backward* (2 Kings
+20:10–11; Isaiah 38:8). Elijah's prayer asked for a turning shown by fire; Hezekiah's sign is a turning of the shadow.
+The shared adverb is recorded; the resemblance of the two turnings is the wiki's. See [[Hezekiah's Illness]]. Source:
+stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Significance
 
 - The one time Kings shows Elijah praying about the people's heart, the turning belongs to God. Malachi gives it to

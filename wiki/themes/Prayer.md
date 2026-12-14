@@ -774,6 +774,17 @@ and the oracle ends *I will defend this city to save it* (19:34). See [[Isaiah's
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I have heard your prayer. I have seen your tears* — 2 Kings 20:2–5
+
+Hezekiah's second prayer in Kings is for himself, not the city, and it asks for nothing: *he turned his face to the
+wall, and prayed … Remember now, Yahweh, I beg you, how I have walked before you in truth and with a perfect heart*
+(20:2–3). It recalls, and weeps. The answer overtakes the prophet before he leaves the court, and it names both what
+was said and what was not: *I have heard your prayer. I have seen your tears* (20:5) — the first words Yahweh spoke to
+Solomon at the dedication (1 Kings 9:3), with the tears added. Then the prophet prays: *Isaiah the prophet cried to
+Yahweh*, and the shadow went back (20:11). See [[Hezekiah's Illness]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1038,6 +1049,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *It may be Yahweh your God will hear*; *lift up your prayer for the remnant that is left*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:14–19; the letter spread before Yahweh; *Incline your ear … Open your eyes*; *save us … that all the kingdoms of the earth may know*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20, 34; *You have prayed to me … and I have heard you*; *I will defend this city to save it*.
+- [[Hezekiah's Illness]] — 2 Kings 20:2–5, 11; *he turned his face to the wall, and prayed*; *I have heard your prayer. I have seen your tears*; *Isaiah the prophet cried to Yahweh*.
 
 ## Related themes
 

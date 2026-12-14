@@ -101,6 +101,7 @@ Uriah in the same roll. The wiki records this and does not decide it; see [[Elia
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:34; not present; *Eliam the son of Ahithophel the Gilonite*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:15–17:23; *Go in to your father's concubines*; *as if a man inquired at the
+- [[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]] — 2 Samuel 17:23; the same charge told to Hezekiah by a prophet (2 Kings 20:1).
   inner sanctuary of God*; *I will strike the king only*; *the good counsel of Ahithophel* defeated; *hanged himself*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:31, 34; *Ahithophel is among the conspirators*; *turn the counsel of
   Ahithophel into foolishness*.

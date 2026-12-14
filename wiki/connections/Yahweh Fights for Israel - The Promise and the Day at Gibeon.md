@@ -46,6 +46,14 @@ the attack; 10:14 interprets the extraordinary day as Yahweh fighting for Israel
 and armed pursuit remain real human actions, while the hail and delayed sunset make divine help
 decisive.
 
+### *No day like that* — and the shadow on the steps of Ahaz
+
+Joshua 10:14 says of the long day, *There was no day like that before it or after it, that Yahweh listened to the
+voice of a man; for Yahweh fought for Israel.* The only other narrative in which the sun's course is altered at a
+man's word is Hezekiah's sign, when *Isaiah the prophet cried to Yahweh; and he brought the shadow ten steps backward*
+(2 Kings 20:11). That one is a sign for a sick king, not a battle; Joshua 10:14's claim is not repeated or answered.
+See [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]. Source: stored WEB Joshua 10:12–14; 2 Kings 20:11.
+
 ## Significance
 
 The battle gives narrative form to the earlier assurances. These texts address Israel’s narrated

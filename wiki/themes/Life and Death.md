@@ -1350,6 +1350,19 @@ and stood up on his feet* (13:21). See [[The Death of Elisha]],
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. WEB Ezekiel 37:3–10 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *You will die, and not live* — 2 Kings 20:1–11
+
+A sentence of death announced by a prophet and withdrawn. *Mēṯ ʾattâ wəlōʾ ṯiḥyeh*, *you will die, and not live*
+(20:1), is answered by the same verb: *wayyeḥî*, *and he recovered*, literally *and he lived* (20:7). Between them, *I
+will add to your days fifteen years* (20:6): no other king in Kings is told the length of the life left to him. *Set
+your house in order* is the charge Ahithophel gave his own house before his death (2 Samuel 17:23); Hezekiah's is
+overtaken. The shadow brought back ten steps is the sign (20:11), and the psalms' lengthening shadow is the image of a
+life going down (Psalm 102:11; 109:23). See [[Hezekiah's Illness]],
+[[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]], and
+[[Life Like a Shadow - Job 14.1-2 and Ecclesiastes 6.12]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1892,6 +1905,7 @@ files, 2026-12-13.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:5; *how he had restored to life him who was dead*; the son present before the king.
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 15; *You will surely recover … he will surely die*; *so that he died*.
 - [[The Death of Elisha]] — 2 Kings 13:14, 20–21; *the illness of which he died*; *he revived, and stood up on his feet*.
+- [[Hezekiah's Illness]] — 2 Kings 20:1, 6–7; *you will die, and not live*; *I will add to your days fifteen years*; *and he recovered*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

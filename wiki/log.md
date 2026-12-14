@@ -40815,3 +40815,81 @@ Isaiah 37:21–38; 7:10–14; 9:7; 10:5–19, 33–34; 22:11; 29:17; 31:4–9; 3
 121:8; 129:6; 139:1–3; Lamentations 2:10–15; Ezekiel 29:4; 38:4; Jeremiah 51:27; Ezra 4:2; Zechariah 7:2; Matthew 27:39,
 46; Mark 15:29, 34; 2 Chronicles 3:1; 32:21–23; 33:11 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 20.1-11 — Hezekiah's Illness
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 20:1–11.
+Created [[Hezekiah's Illness]]. WLC checks: lemmas 6680 and 1004 together in thirty-two verses, of a deathbed charge
+to a household only 2 Samuel 17:23; 2 Kings 20:1; Isaiah 38:1; 4191, 2421 with the negative in twenty-one (with 18:32);
+5437, 6440, 7023 in three (with 1 Samuel 18:11); 2142 with 4994 in eleven (Genesis 40:14; Judges 16:28; Nehemiah 1:8
+among them); *before … in truth* (6440 then 571) in four (1 Kings 2:4; 3:6; 2 Kings 20:3; Isaiah 38:3); 3824 with
+8003 in Kings at 1 Kings 8:61; 11:4; 15:3, 14; 2 Kings 20:3; 1065 with 1419 in four other verses; 5057 with 5971 in
+thirteen; *God of David your father* only here, Isaiah 38:5, and 2 Chronicles 21:12 (*his father* at 2 Kings 16:2; 2
+Chronicles 34:3); 8085 with 8605 at 1 Kings 9:3 among thirty-three; 1832 with 7200 in three (with Ecclesiastes 4:1);
+7495 participle with 3068 at Exodus 15:26; 7495 with 7992 only 20:5, 8; 3254, 3117, 8141 in eight (Proverbs 3:2; 9:11;
+10:27; Psalm 61:7 WLC); lemma 1598 in seven; 3709 with 5337 in 2 Kings only 20:6; lemma 1690 in five; lemma 7822 in
+twelve; lemma 8384 in 2 Kings only 18:31; 20:7; lemma 226 in 2 Kings only 19:29; 20:8, 9; 226 with 1696 in six; lemma
+7043 in 2 Kings at 2:24; 3:18; 20:10; 5186 with 6738 in three (Psalm 102:12 WLC; 109:23); lemma 322 in six; lemma 6738
+in Kings only 20:9–11; lemma 4609 in 2 Kings only 9:13 and 20:9–11; 2470 with 4191 in 2 Kings only 13:14; 20:1; 8121
+with 1826 only Joshua 10:12–13; 2691 with 8484 only 2 Kings 20:4 (qere) and Ezekiel 42:6; the ketiv/qere at 20:4 read
+from the WLC's variant notes; 2 Kings 20:1–11 compared with Isaiah 38:1–8, 21–22 and 2 Chronicles 32:24–26, 31.
+
+Created: passage [[Hezekiah's Illness]]; connections
+[[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]] (`verbal-parallel`) and
+[[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]] (`thematic-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Healing, Signs and Wonders, Life and Death,
+Prayer, Mourning and Lament, Remembrance, Walking with God, Prophecy and Vision, and Light and Darkness extended,
+Divine Grief and Relenting added; key people Hezekiah, Isaiah, Ahaz, and David extended; key places Jerusalem and
+Assyria extended); persons [[Hezekiah]], [[Isaiah (person)]], [[Ahaz (son of Jotham)]], and [[David]] (a section
+each; *not yet ingested* lines split and linked), [[Sennacherib]] and [[Ahithophel]] (appears-in); places
+[[Jerusalem]] (a section, appears-in, events) and [[Assyria]] (appears-in, events); themes [[Healing]], [[Prayer]],
+[[Signs and Wonders]], [[Life and Death]], [[Remembrance]], [[Walking with God]], [[Mourning and Lament]],
+[[Divine Grief and Relenting]], [[Prophecy and Vision]], and [[Light and Darkness]] (a section and key passage each);
+connections [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]] and
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (bullets split and linked; a comparison table each),
+[[Prince over My People - Nagid from Saul to Hezekiah]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[The Boil of Deuteronomy 28 on a Blameless Man]] (*not yet ingested* bullets linked; a section each),
+[[Remember Me - Genesis 40.14 and the Prayers of the Condemned]],
+[[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]],
+[[Will the Child Recover - Inquiring of a Prophet for the Sick - 1 Kings 14, 2 Kings 1, and 2 Kings 8]],
+[[Turned Their Heart Back - 1 Kings 18.37, Malachi 4.6, and Luke 1.17]],
+[[Life Like a Shadow - Job 14.1-2 and Ecclesiastes 6.12]], and
+[[Yahweh Fights for Israel - The Promise and the Day at Gibeon]] (a section or passage line each), and
+[[A Light Thing - 1 Samuel 18.23, 1 Kings 16.31, and Ezekiel 8.17]] (*not yet ingested* removed, linked). Indexes:
+[[books/index|Books]] (2 Kings 46 / 58); people (six rows extended); places (two extended); themes (ten extended);
+connections (two new in O–S; thirteen extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 672
+passages, 666 people, 716 places, 88 themes, 1487 connections).
+
+Judgment calls: boundary kept as planned, 20:1–11, the illness and the sign; 20:12 opens *At that time* with the
+envoys, a second scene that goes with the closing frame (20:20–21). Title kept from the plan; Isaiah 38 could take the
+same title, and then both pages need the *(Book)* qualifier. No new person or place pages: *the middle part of the
+city* is kept on [[Jerusalem]], *the sundial of Ahaz* on [[Ahaz (son of Jotham)]]. *The king of Assyria* of 20:6 read
+as [[Sennacherib]] by narrative order. The king Manasseh is named on the passage page without a link, because the
+existing [[Manasseh]] is Joseph's son and is to take its qualifier when 21:1–18 creates the king's page. Two
+connections created: the deathbed charge, with a rare collocation (three verses); and the two altered-sun narratives,
+thematic only (no shared vocabulary; the psalms' *nāṭâ* of a shadow supplies the image). The other echoes — *nāḡîḏ*,
+*a perfect heart*, *for David's sake*, the boil, *remember now*, *out of the hand*, *ʾăḥōrannîṯ*, *a light thing*,
+the sick kings — added to existing pages instead. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Flagged, recorded, resolved: none new between wiki pages. Recorded as differences, not contradictions: Isaiah 38's
+order and omissions (no *middle part of the city*, *prince of my people*, *I will heal you … the third day*, or *for
+my servant David's sake*; the sign unasked; the figs after the psalm); Chronicles' *his heart was lifted up* and *the
+wonder that was done in the land* (2 Chronicles 32:25, 31). Recorded as a resemblance, not a contradiction: Joshua
+10:14's *no day like that before it or after it*. Left open: the date of the illness relative to 18:13–19:37 (the
+fifteen years against twenty-nine put it in the fourteenth year, 18:13); what the steps of Ahaz were; whether the figs
+healed or signified; how the first oracle was true.
+
+Reported, not adopted: facing the wall for privacy, grief, or toward the temple; the figs as a known poultice; the
+steps as a stair or a purpose-built dial; astronomical, optical, or eclipse explanations; the readings of the
+withdrawn oracle on [[Divine Grief and Relenting]]. Marked on the pages as the wiki's readings: *die … not live*
+answered by *wayyeḥî*; *šûḇ* as the pericope's turning word; the backward shadow as the image of added years, with
+Psalm 102:11 and 109:23; Ahaz's refused sign (Isaiah 7:11–12) against the sign on his steps; *mikkap̄* of 16:7 echoed
+at 20:6.
+
+Versification: WEB and WLC agree in 20:1–11. Ketiv/qere at 20:4 (WEB follows the ketiv *city*; qere *court*). The WLC
+spells the king *Yəḥizqîyāhû* at 20:10. WEB from the stored books; Isaiah 7:11–12; 38:1–8, 21–22; 2 Chronicles
+32:24–26, 31; Psalm 6:6; 56:8; 61:6; 102:11; 109:23; Ecclesiastes 4:1 checked at bible-api.com; nothing fetched into
+`raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

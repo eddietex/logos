@@ -430,6 +430,15 @@ The last *lamp* for David in Kings: *as he promised him to give to him a lamp fo
 time it keeps Judah. See [[Jehoram King of Judah]] and
 [[Quench the Lamp - 1 Samuel 3.3, 2 Samuel 14.7, and 21.17]]. Source: stored WEB 1 Kings 11:36; 15:4; 2 Kings 8:19.
 
+### The shadow on the steps of Ahaz — 2 Kings 20:9–11
+
+*Ṣēl*, *shadow*, is in Kings only in these three verses: the shadow cast by the sun on *the steps of Ahaz* is brought
+back ten steps (20:11). In Isaiah's telling, *the sun returned ten steps* (Isaiah 38:8). The psalms' *My days are like
+a long shadow* (Psalm 102:11) gives the image its weight for a dying man. See [[Hezekiah's Illness]] and
+[[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:4; *as the light of the morning, when the sun rises, a morning without clouds*.
@@ -601,6 +610,7 @@ time it keeps Judah. See [[Jehoram King of Judah]] and
 - [[The Ark Brought into the Temple]] — 1 Kings 8:12; *Yahweh has said that he would dwell in the thick darkness*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:36; *that David my servant may have a lamp always before me in Jerusalem*.
 - [[Jehoram King of Judah]] — 2 Kings 8:19; *a lamp for his children always*.
+- [[Hezekiah's Illness]] — 2 Kings 20:9–11; *he brought the shadow ten steps backward*.
 
 ## Related themes
 

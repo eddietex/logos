@@ -93,6 +93,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the letter; *Hear the words of Sennacherib*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the poem; the angel; Nineveh; his death
 - [[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]]
+- [[Hezekiah's Illness]] — 2 Kings 20:6; not named; *I will deliver you and this city out of the hand of the king of Assyria*
 
 ## Related people
 - [[Hezekiah]] — the king of Judah who submits and pays (18:14–16)

@@ -18,7 +18,8 @@ tags: [connection]
 - Nehemiah 5:19; 13:14, 22, 31 — *"Remember me, my God, for good"*, four times, closing a book
 - Job 14:13 — *"that you would appoint me a set time and remember me"* — asked from inside Sheol,
   imagined as a hiding place — [[Though He Slay Me]]
-- Isaiah 38:3 — Hezekiah: *"Remember now, Yahweh, I beg you, how I have walked before you"*
+- Isaiah 38:3 — Hezekiah: *"Remember now, Yahweh, I beg you, how I have walked before you"*; the same prayer in
+  [[Hezekiah's Illness]] (2 Kings 20:3)
 - Psalm 25:6–7; 106:4 — *"remember your tender mercies"*; *"remember me, Yahweh, with the favor that you
   show to your people"*
 - Ecclesiastes 9:15 — *"yet no man remembered that same poor man"* — [[The Forgotten Wise Man]]
@@ -108,3 +109,12 @@ See [[The Cupbearer and the Baker]], where both readings are set out and neither
 **The second thing the thread shows is how small the vocabulary is.** From a slave in an Egyptian jail
 to a man on a Roman cross, **the Bible's request of last resort never changes its words.** What changes
 is who can answer it.
+
+### Hezekiah's prayer, now ingested — 2 Kings 20:3
+
+*ʾĀnnâ yhwh zəḵār-nāʾ*: *zāḵar* with the particle *nāʾ* is in the WLC in eleven verses, among them Joseph's *remember
+me* (Genesis 40:14), Samson's *remember me, please* (Judges 16:28), Nehemiah's *Remember, I beg you* (Nehemiah 1:8),
+and Hezekiah's (2 Kings 20:3; Isaiah 38:3). Hezekiah's is the condemned man's prayer in its plainest form: a sentence
+has been pronounced, *you will die, and not live* (20:1), and he asks to be remembered for his walk. Unlike Joseph's,
+it is answered at once: *I have heard your prayer. I have seen your tears* (20:5). See [[Hezekiah's Illness]]. Source:
+stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

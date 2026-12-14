@@ -11,7 +11,8 @@ tags: [connection]
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — sackcloth and the temple; the embassy to Isaiah; *Don't be afraid*; the spirit, the news, and the sword
 - [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the Rabshakeh's return; Tirhakah; the letter; the letter spread before Yahweh; the prayer
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:20–37** — Isaiah's answer; the sign; the angel; the death of Sennacherib
-- **2 Kings 20:1–19** *(not yet ingested; stored WEB)* — the illness and the sign; the envoys from Babylon
+- [[Hezekiah's Illness]] — **2 Kings 20:1–11** — the sentence, the prayer, the reversal, the figs, and the shadow on the steps of Ahaz
+- **2 Kings 20:12–19** *(not yet ingested; stored WEB)* — the envoys from Babylon
 - **Isaiah 36:1–22** *(not yet ingested; WEB checked)* — the same scene, without the submission and tribute
 - **Isaiah 37:1–7** *(not yet ingested; WEB checked)* — the same scene
 - **Isaiah 37:8–20** *(not yet ingested; WEB checked)* — the letter and the prayer
@@ -106,6 +107,33 @@ joins the oracle to the deliverance. Neither changes the sense. See [[Isaiah's A
 
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### The illness — 2 Kings 20:1–11 and Isaiah 38:1–8, 21–22
+
+The two accounts share the sentence, the prayer to the wall, *I have heard your prayer. I have seen your tears*, the
+fifteen years, the deliverance from Assyria, the figs, and the shadow on the steps of Ahaz. Unlike the chapters
+before, they are not one text with small variants: Isaiah's is shorter in the oracle and arranged differently.
+
+| | 2 Kings 20:1–11 | Isaiah 38:1–8, 21–22 |
+|---|---|---|
+| The return | *Before Isaiah had gone out into the middle part of the city* (20:4) | *Then Yahweh's word came to Isaiah* (38:4) |
+| The king's title | *Hezekiah the prince of my people* (20:5) | *Hezekiah* (38:5) |
+| The healing | *I will heal you. On the third day, you will go up to Yahweh's house* (20:5) | not in the oracle; *What is the sign that I will go up to Yahweh's house?* (38:22) |
+| The reason | *for my own sake, and for my servant David's sake* (20:6) | *I will defend this city* (38:6), no reason given |
+| The figs | in the narrative, before the sign (20:7) | after the psalm, as what Isaiah *had said* (38:21) |
+| The sign | asked by the king; offered as a choice, forward or back (20:8–10) | offered unasked; no choice (38:7–8) |
+| What moves | *the shadow*, brought back by Yahweh after Isaiah *cried* (20:11) | *the shadow … with the sun*; *So the sun returned ten steps* (38:8) |
+| The psalm | none | *The writing of Hezekiah king of Judah, when he had been sick* (38:9–20) |
+
+**What it means.** Kings has the material that ties the healing to the temple and to David — *the third day*,
+*Yahweh's house*, *the prince of my people*, *for my servant David's sake* — and Isaiah has the king's own psalm,
+after which it places the figs and the question about the sign as things already said, *Now Isaiah had said … Hezekiah
+also had said* (38:21–22). Isaiah's question about the sign (38:22) asks about the temple, which its oracle never
+promised; Kings' oracle supplies the promise (20:5). Recorded as differences of arrangement, not contradictions. See
+[[Hezekiah's Illness]].
+
+Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–22 checked at bible-api.com (`translation=web`), 2026-12-13.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

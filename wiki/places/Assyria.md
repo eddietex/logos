@@ -158,6 +158,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *his own land*
 - [[Hezekiah's Prayer]] — 2 Kings 19:11–17; *what the kings of Assyria have done*; *Truly, Yahweh*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the poem against its king; the camp struck; the king killed.
+- [[Hezekiah's Illness]] — 2 Kings 20:6; *I will deliver you and this city out of the hand of the king of Assyria*.
 
 ## Related places
 
@@ -183,3 +184,5 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - Its king brings men from five places into the cities of Samaria — 2 Kings 17:24, [[The Resettlement of Samaria]]
 - Hezekiah rebels against its king — 2 Kings 18:7, [[Hezekiah King of Judah]]
 - One hundred eighty-five thousand struck in its camp; its king returns and is killed; Esar Haddon reigns — 2 Kings 19:35–37, [[Isaiah's Answer and the Fall of Sennacherib]]
+
+- Its king named as the hand from which Hezekiah and Jerusalem will be delivered — 2 Kings 20:6, [[Hezekiah's Illness]]

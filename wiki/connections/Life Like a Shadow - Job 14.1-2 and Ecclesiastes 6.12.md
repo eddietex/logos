@@ -40,3 +40,13 @@ dependence; no Hebrew wording or unverified external quotation is asserted.
 [[Life and Death]] gives the image its force; [[Wisdom]] and [[Vanity]] name the limits
 it exposes in Ecclesiastes. Neither text allows the reader to turn the image alone
 into a complete account of what a person experiences after death.
+
+### The shadow turned back — 2 Kings 20:9–11
+
+The psalms use the lengthening shadow for a life going down: *My days are like a long shadow* (Psalm 102:11) and *I
+fade away like an evening shadow* (109:23), both with *nāṭâ*, the verb Hezekiah uses, *It is a light thing for the
+shadow to go forward*, *linṭôṯ* (2 Kings 20:10). The dying king's sign is a shadow made to go back ten steps, with
+fifteen years added to his life (20:6, 11). That the sign answers the image is the wiki's reading. See
+[[Hezekiah's Illness]] and [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]. Source: stored WEB 2 Kings
+20:6–11. WEB Psalm 102:11; 109:23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.

@@ -57,11 +57,27 @@ Chronicles 32:20–21). See [[Isaiah's Answer and the Fall of Sennacherib]],
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Turn back, and tell Hezekiah* — 2 Kings 20:1–11
+
+Isaiah comes to the sick king unasked, with a sentence: *Set your house in order; for you will die, and not live*
+(20:1). He is not out of *the middle part of the city* (qere *court*) before the word comes back to him, *Turn back,
+and tell Hezekiah* (20:4–5), and the prophet who announced the death carries its reversal: healing, the temple on the
+third day, fifteen years, the city defended *for my servant David's sake* (20:5–6). He orders the cake of figs (20:7),
+offers the king a choice of sign, and *cried to Yahweh* for the shadow to go back on the steps of Ahaz (20:9–11). He
+had offered Ahaz a sign *in the height above*, and been refused (Isaiah 7:11–12). The withdrawn oracle stands as the
+narrative's example that a prophet's announced sentence can be turned by prayer; Kings does not comment on it. Isaiah
+38 tells the same scene with the sign offered unasked and the figs at the end (38:7–8, 21). See [[Hezekiah's Illness]]
+and [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]].
+
+Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles 32:24–26 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - *(Isaiah 7, not yet ingested)* Meets Ahaz at the conduit of the upper pool: *Don't be afraid* — Isaiah 7:1–9
 - Sent to by Hezekiah in sackcloth; answers *Don't be afraid*, and the king of Assyria will return to his land and fall by the sword there — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
 - Sends the answer to Hezekiah's prayer: the poem against Sennacherib, the sign, the remnant, the city defended — 2 Kings 19:20–34, [[Isaiah's Answer and the Fall of Sennacherib]]
-- 2 Kings 20:1–19; 2 Chronicles 32:32; Isaiah 37–39 *(not yet ingested)* — the illness and the sign; the envoys from Babylon
+- Brings the sentence of death to the sick Hezekiah; turned back with healing and fifteen years; the cake of figs; cries to Yahweh, and the shadow goes back ten steps — 2 Kings 20:1–11, [[Hezekiah's Illness]]
+- 2 Kings 20:12–19; 2 Chronicles 32:32; Isaiah 37–39 *(not yet ingested)* — the envoys from Babylon
 
 ## Appears in
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; the oracle.
@@ -73,6 +89,9 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]] — 2 Chronicles 26:22
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–34; the answer, the poem, the sign, and the oracle on the city.
 - [[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]]
+- [[Hezekiah's Illness]] — 2 Kings 20:1–11; the sentence and its reversal; the figs; the sign on the steps of Ahaz.
+- [[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]]
+- [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]
 
 ## Related people
 - [[Hezekiah]] — the king who sends to him (19:2)
@@ -87,3 +106,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Prayer]] — *lift up your prayer for the remnant* (19:4); praying with the king (2 Chronicles 32:20)
 - [[Mediation and Advocacy]] — the prophet asked to pray for the people (19:4)
 - [[Faith]] — *Don't be afraid* (19:6; Isaiah 7:4)
+
+- [[Healing]] — the cake of figs on the boil (20:7)
+- [[Signs and Wonders]] — *should the shadow go forward ten steps, or go back ten steps?* (20:9–11)
+- [[Divine Grief and Relenting]] — the sentence of 20:1 reversed before he leaves the court (20:4–6)

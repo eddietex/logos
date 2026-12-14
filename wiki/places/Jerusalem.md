@@ -492,6 +492,16 @@ Ezekiel 4:2. See [[Isaiah's Answer and the Fall of Sennacherib]] and
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I will deliver you and this city* — 2 Kings 20:4–6
+
+*Before Isaiah had gone out into the middle part of the city* — ketiv *hāʿîr*, *the city*; qere *ḥāṣēr*, *court*, of
+the palace — the word that reverses Hezekiah's death comes to him (20:4). It joins the king and the city: *I will
+deliver you and this city out of the hand of the king of Assyria. I will defend this city for my own sake, and for my
+servant David's sake* (20:6), and *On the third day, you will go up to Yahweh's house* (20:5). The sign is given on
+*the steps of Ahaz*, a structure in the city, presumably at the palace (20:11). See [[Hezekiah's Illness]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -588,6 +598,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–4; *went into Yahweh's house*; *the remnant that is left*
 - [[Hezekiah's Prayer]] — 2 Kings 19:10, 14; *Jerusalem will not be given*; the letter spread in Yahweh's house
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21, 31–35; *I will defend this city to save it*.
+- [[Hezekiah's Illness]] — 2 Kings 20:4–6, 8, 11; *the middle part of the city*; *this city* defended; *Yahweh's house* on the third day; the steps of Ahaz.
 
 ## Related places
 
@@ -672,3 +683,5 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - Hezekiah in sackcloth goes into Yahweh's house and sends to Isaiah — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
 - Hezekiah spreads Sennacherib's letter before Yahweh in the temple and prays — 2 Kings 19:14–19, [[Hezekiah's Prayer]]
 - Not besieged: *He will not come to this city*; the Assyrian camp struck — 2 Kings 19:32–35, [[Isaiah's Answer and the Fall of Sennacherib]]
+
+- The word reversing Hezekiah's death comes to Isaiah within the city; the city promised deliverance; the shadow brought back on the steps of Ahaz — 2 Kings 20:1–11, [[Hezekiah's Illness]]

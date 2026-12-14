@@ -1610,6 +1610,17 @@ Samuel 24:16–17). See [[Isaiah's Answer and the Fall of Sennacherib]],
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The God of David your father* — 2 Kings 20:5–6
+
+The answer to Hezekiah's prayer comes from *Yahweh, the God of David your father* — the phrase in the WLC only here,
+Isaiah 38:5, and Elijah's letter to Jehoram (2 Chronicles 21:12) — and the city is again defended *for my own sake,
+and for my servant David's sake* (20:6), the clause of 19:34. Hezekiah had pleaded that he *walked before you in truth
+and with a perfect heart* (20:3), the condition laid on David's sons (1 Kings 2:4) and the words Solomon used of David
+(3:6). The plea is in David's terms, and the answer is given for David's sake. See [[Hezekiah's Illness]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 2 Kings 20:1–11. WEB Isaiah
+38:1–8, 21–22; 2 Chronicles 32:24–26 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -2014,6 +2025,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Why Israel Was Exiled]] — 2 Kings 17:21; *he tore Israel from David's house*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:3, 7; *according to all that David his father had done*; *Yahweh was with him*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my servant David's sake*.
+- [[Hezekiah's Illness]] — 2 Kings 20:3, 5–6; *walked before you in truth*; *the God of David your father*; *for my servant David's sake*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

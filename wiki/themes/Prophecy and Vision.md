@@ -846,6 +846,15 @@ not say. The sign of 19:29 is of another kind: it can be checked only after the 
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### The sentence and its reversal — 2 Kings 20:1–11
+
+Isaiah brings an unconditional word, *Yahweh says, 'Set your house in order; for you will die, and not live'* (20:1),
+and is sent back with its opposite, *Turn back, and tell Hezekiah … I will add to your days fifteen years* (20:5–6).
+The same prophet carries both; the narrator records no explanation. The prophet also orders the figs (20:7) and prays
+for the sign (20:11). See [[Hezekiah's Illness]] and [[Divine Grief and Relenting]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1173,6 +1182,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Why Israel Was Exiled]] — 2 Kings 17:13, 23; the prophets' warning to both kingdoms, and its fulfilment.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; *Yahweh says, "Don't be afraid … I will cause him to fall by the sword in his own land"*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the oracle and the sign; 19:7 fulfilled in 19:36–37.
+- [[Hezekiah's Illness]] — 2 Kings 20:1, 4–6; the oracle of death and the word that reverses it.
 
 ## Related themes
 

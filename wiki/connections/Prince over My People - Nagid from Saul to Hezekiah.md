@@ -24,7 +24,7 @@ tags: [connection]
 - [[Solomon Anointed at Gihon]] — **1 Kings 1:35** — Solomon *prince over Israel and over Judah* (stored WEB)
 - [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:7** — *I exalted you from among the people* (stored WEB)
 - [[Nadab and Baasha of Israel]] — **1 Kings 16:2** — *I exalted you out of the dust* (stored WEB)
-- **2 Kings 20:5** *(not yet ingested; WEB checked)* — Hezekiah, *the prince of my people*
+- [[Hezekiah's Illness]] — **2 Kings 20:5** — *Turn back, and tell Hezekiah the prince of my people* (stored WEB)
 
 ## Analysis
 
@@ -104,3 +104,13 @@ made you prince over my people Israel* (14:7; 16:2, WLC); Jeroboam was raised *f
 the dust*. The title is again spoken only in the sentence that ends the house. See
 [[From the Dust and the Ash Heap - 1 Samuel 2.8 and Psalm 113.7-9]]. Source: stored WEB 1 Kings 14:7; 16:2. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 20:5 ingested
+
+*Šûḇ wəʾāmartā ʾel-ḥizqîyāhû nəḡîḏ-ʿammî*, *Turn back, and tell Hezekiah the prince of my people* (20:5). The thread's
+last instance, and the only one spoken to a king in mid-reign rather than at his raising (Saul, David) or over his
+fall (Jeroboam, Baasha). It comes in the message that reverses a sentence of death, from *Yahweh, the God of David
+your father*, and with the city defended *for my servant David's sake* (20:6). The first *prince over my people* was
+anointed to *save my people out of the hand of the Philistines* (1 Samuel 9:16); the last is told *I will deliver you
+and this city out of the hand of the king of Assyria* (20:6). Isaiah 38:5 lacks the title. See [[Hezekiah's Illness]].
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

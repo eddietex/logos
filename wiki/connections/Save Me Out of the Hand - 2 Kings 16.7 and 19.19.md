@@ -9,6 +9,7 @@ tags: [connection]
 
 - [[Ahaz King of Judah]] — **2 Kings 16:7** — *So Ahaz sent messengers to Tiglath Pileser king of Assyria, saying, "I am your servant and your son. Come up and save me out of the hand of the king of Syria, and out of the hand of the king of Israel, who rise up against me."* (stored WEB)
 - [[Hezekiah's Prayer]] — **2 Kings 19:19** — *Now therefore, Yahweh our God, save us, I beg you, out of his hand, that all the kingdoms of the earth may know that you, Yahweh, are God alone* (stored WEB; Isaiah 37:20 without *I beg you*)
+- [[Hezekiah's Illness]] — **2 Kings 20:6** — *I will deliver you and this city out of the hand of the king of Assyria* (stored WEB)
 
 ## Analysis
 
@@ -32,6 +33,12 @@ the requests three chapters apart and does not compare them; the comparison is t
 
 **Hearing.** Both requests are heard, in the same verb: *The king of Assyria listened to him*, *wayyišmaʿ* (16:9), and
 *I have heard you*, *šāmaʿtî* (19:20; see [[Isaiah's Answer and the Fall of Sennacherib]]).
+
+**The answer in the same noun (20:6).** Ahaz asked to be saved *mikkap̄*, *out of the hand*, of two kings, and Hezekiah
+asked *out of his hand*. The promise to the sick Hezekiah uses Ahaz's noun: *I will deliver you and this city out of
+the hand of the king of Assyria*, *ûmikkap̄ meleḵ-ʾaššûr ʾaṣṣîləḵā* (20:6), the only verse in 2 Kings with *kap̄* and
+*nāṣal* together. What Ahaz asked of the king of Assyria is promised to his son against the king of Assyria; and the
+sign of it is given on *the steps of Ahaz* (20:11). See [[Hezekiah's Illness]].
 
 ## Significance
 

@@ -398,6 +398,17 @@ Wherever he went, he prospered* (18:7), the presence said of David at 1 Samuel 1
 [[Held Fast and Did Not Depart - 2 Kings 3.3 and 18.6]]. Source: stored WEB Deuteronomy 10:20; 11:22; 30:20; 1 Samuel
 18:14; 2 Kings 3:3; 18:6–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *How I have walked before you in truth* — 2 Kings 20:3
+
+Hezekiah's plea, *hiṯhallaḵtî ləp̄āneyḵā beʾĕmeṯ ûḇəlēḇāḇ šālēm*, *I have walked before you in truth and with a
+perfect heart* (20:3), is built from the promise to David's house: *If your children … walk before me in truth with
+all their heart* (1 Kings 2:4), and Solomon's *he walked before you in truth* of David (3:6). *Before … in truth* is
+in the WLC only in those two verses, here, and Isaiah 38:3. A king pleads the walk as his claim on Yahweh; the answer
+is given *for my own sake, and for my servant David's sake* (20:6). See [[Hezekiah's Illness]] and
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -479,6 +490,7 @@ Wherever he went, he prospered* (18:7), the presence said of David at 1 Samuel 1
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:11; *as they continued on and talked*, and Elijah taken from the road.
 - [[Jehoram King of Israel]] — 2 Kings 3:3; *he held to the sins of Jeroboam*; *He didn't depart from them*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:6–7; *he joined with Yahweh*; *Yahweh was with him*.
+- [[Hezekiah's Illness]] — 2 Kings 20:3; *I have walked before you in truth and with a perfect heart*.
 
 ## Related themes
 

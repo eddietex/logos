@@ -10,8 +10,9 @@ tags: [person]
 King of Judah, son of [[Ahaz (son of Jotham)]] and [[Abi]], twenty-nine years from the third year of Hoshea, whose reign
 is narrated in 2 Kings 18–20, Isaiah 36–39, and 2 Chronicles 29–32. Kings gives him its highest verdict: *He trusted in
 Yahweh, the God of Israel; so that after him was no one like him among all the kings of Judah, nor among them that were
-before him* (2 Kings 18:5). The wiki reached his reign at [[Hezekiah King of Judah]] (18:1–12); the siege, the illness,
-and the envoys, and Isaiah's and Chronicles' accounts, are not yet ingested. He enters the wiki by name in an ingested
+before him* (2 Kings 18:5). The wiki reached his reign at [[Hezekiah King of Judah]] (18:1–12), the Assyrian crisis
+through 19:37, and his illness at [[Hezekiah's Illness]] (20:1–11); the envoys, and Isaiah's and Chronicles' accounts,
+are not yet ingested. He enters the wiki by name in an ingested
 passage in the heading of the second Solomonic collection of Proverbs: *"These also are proverbs of Solomon, which the
 men of Hezekiah king of Judah copied out"* (Proverbs 25:1). See [[The Glory of Kings]].
 
@@ -148,6 +149,30 @@ exalted in the sight of all nations from then on* (2 Chronicles 32:22–23). See
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I have heard your prayer. I have seen your tears* — 2 Kings 20:1–11
+
+*In those days Hezekiah was sick and dying*, and Isaiah brings him a sentence, *Set your house in order; for you will
+die, and not live* (20:1). He *turned his face to the wall*, and his prayer is the first time Kings lets him speak of
+himself before Yahweh: *Remember now, Yahweh, I beg you, how I have walked before you in truth and with a perfect
+heart, and have done that which is good in your sight* (20:3) — the words of the promise to David's sons (1 Kings
+2:4), and the narrator's verdict on him (18:3) in his own mouth. He *wept bitterly*. The answer calls him *the prince
+of my people*, the last king in Kings to be given the title, and grants him healing, the temple *on the third day*,
+fifteen more years, and the city's deliverance — *for my own sake, and for my servant David's sake* (20:5–6), not for
+the walk he pleaded. A cake of figs is laid on the boil, *and he recovered*, literally *lived* (20:7). Then he asks
+for a sign, and when offered the shadow forward or back, chooses the harder, *let the shadow return backward ten
+steps* (20:10). His father had refused a sign offered (Isaiah 7:11–12); the son's is given on *the sundial of Ahaz*
+(20:11).
+
+Chronicles tells it in one verse and adds the sequel Kings does not narrate: *Hezekiah didn't reciprocate appropriate
+to the benefit done for him, because his heart was lifted up*, and then *humbled himself for the pride of his heart*
+(2 Chronicles 32:25–26). Kings records no pride here; the display to the envoys in the next scene is where the two
+accounts meet. Recorded as a difference. See [[Hezekiah's Illness]],
+[[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]], and
+[[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]].
+
+Source: stored WEB 2 Kings 20:1–11. WEB Isaiah 38:1–8, 21–22; 2 Chronicles 32:24–26 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -156,7 +181,8 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - Tears his clothes and puts on sackcloth; goes into Yahweh's house; sends to Isaiah, *lift up your prayer for the remnant that is left* — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
 - Receives the king of Assyria's letter, spreads it before Yahweh, and prays, *that all the kingdoms of the earth may know that you, Yahweh, are God alone* — 2 Kings 19:8–19, [[Hezekiah's Prayer]]
 - His prayer answered; the sign; the city defended; the Assyrian camp struck — 2 Kings 19:20–37, [[Isaiah's Answer and the Fall of Sennacherib]]
-- 2 Kings 20:1–21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, his illness and recovery, the envoys from Babylon.
+- Sick and dying; told *Set your house in order*; prays to the wall and weeps; healed, given fifteen years, and the shadow brought back on the steps of Ahaz — 2 Kings 20:1–11, [[Hezekiah's Illness]]
+- 2 Kings 20:12–21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, the envoys from Babylon, the closing frame.
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -189,6 +215,13 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]
 - [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]]
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20, 29, 34; the prayer heard; the sign; the city defended.
+- [[Hezekiah's Illness]] — 2 Kings 20:1–11; *Set your house in order*; the prayer to the wall; fifteen years; the shadow on the steps of Ahaz.
+- [[Set Your House in Order - 2 Samuel 17.23 and 2 Kings 20.1]]
+- [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]
+- [[Remember Me - Genesis 40.14 and the Prayers of the Condemned]]
+- [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]
+- [[Prince over My People - Nagid from Saul to Hezekiah]]
+- [[The Boil of Deuteronomy 28 on a Blameless Man]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
@@ -217,3 +250,8 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Idolatry]] — *they were no gods, but the work of men's hands, wood and stone* (19:18)
 - [[The Names of God]] — *who sit above the cherubim*; *Yahweh our God* (19:15, 19)
 - [[The Nations]] — *that all the kingdoms of the earth may know* (19:19)
+
+- [[Life and Death]] — *you will die, and not live*; *and he recovered*; fifteen years added (20:1, 6–7)
+- [[Healing]] — *I will heal you*; the cake of figs (20:5, 7)
+- [[Remembrance]] — *Remember now, Yahweh* (20:3)
+- [[Signs and Wonders]] — *let the shadow return backward ten steps* (20:10–11)

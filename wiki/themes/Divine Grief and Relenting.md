@@ -218,6 +218,18 @@ the same deferral Solomon was given *for David your father's sake* (11:12), now 
 [[Naboth's Vineyard]] and [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1
 Kings 11:12; 21:27–29.
 
+### *Turn back, and tell Hezekiah* — 2 Kings 20:1–6
+
+An oracle of death, *Yahweh says, 'Set your house in order; for you will die, and not live'* (20:1), is reversed
+before the prophet has left the palace court, after a prayer and tears (20:4–6). Neither *niḥam* nor any word of
+relenting is used; the reversal is told only by the second message. The pattern is Ahab's, whose announced disaster
+was deferred *because he humbles himself before me* (1 Kings 21:29), but Hezekiah's prayer contains no confession: he
+pleads his walk, and is answered *for my own sake, and for my servant David's sake* (20:6). How the first oracle was
+true, Kings does not say; the wiki reports the common readings — that it stated what would happen apart from prayer,
+or that it was meant to provoke it — and adopts neither. See [[Hezekiah's Illness]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; relenting asked for in Joel's and Nineveh's words, and not granted.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 29, 35; *it grieves me*, *will not … repent*, and *Yahweh grieved*, in one chapter.
@@ -260,6 +272,7 @@ Kings 11:12; 21:27–29.
 - [[The People Refuse the Land]] — Numbers 14:11–20; a stated purpose changed, without *nāḥam*
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16; *Yahweh relented of the disaster*, before David's plea.
 - [[Naboth's Vineyard]] — 1 Kings 21:27–29; *Because he humbles himself before me, I will not bring the evil in his days*.
+- [[Hezekiah's Illness]] — 2 Kings 20:1–6; *you will die, and not live*, reversed: *I will add to your days fifteen years*.
 
 ## Related themes
 

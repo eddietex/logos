@@ -244,6 +244,18 @@ see him *because he was sick* (8:29). *Ləhiṯrappēʾ*, the hithpael, *to get 
 [[Ahaziah King of Judah]] and [[Struck at Ramoth Gilead - 1 Kings 22.34-35 and 2 Kings 8.28-29]]. Source: stored WEB
 1 Kings 22:34–35; 2 Kings 1:2; 8:7, 29; 9:15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *I will heal you* — 2 Kings 20:1–11
+
+The fourth sick king of 2 Kings, and the first whose healing is narrated. Ahaziah (1:2) and Ben Hadad (8:7) sent to ask whether
+they would recover and did not; Joram went *to be healed in Jezreel* and was killed there (8:29; 9:24). Hezekiah, told
+*you will die, and not live* (20:1), prays, and is told *Behold, I will heal you* (20:5), *hinənî rōp̄ēʾ lāḵ* — the
+participle of Marah's *I am Yahweh who heals you* (Exodus 15:26). The means is a cake of figs laid *on the boil*,
+*šəḥîn*, the word of the plague of Egypt and of Job's sores, *and he recovered*, literally *lived* (20:7). The healing
+is followed by a sign to confirm it (20:8–11), not preceded by one. Whether the figs were remedy or token the text
+does not say. See [[Hezekiah's Illness]] and [[The Boil of Deuteronomy 28 on a Blameless Man]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:16, 23; *you will be well*; *Saul was refreshed, and was well*.
 - [[The Second Circumcision at Gilgal]] — Joshua 5:1–9.
@@ -294,6 +306,7 @@ see him *because he was sick* (8:29). *Ləhiṯrappēʾ*, the hithpael, *to get 
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:7–10; *Will I recover from this sickness?*; *You will surely recover; however … he will surely
   die*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:29; *returned to be healed in Jezreel*; *because he was sick*.
+- [[Hezekiah's Illness]] — 2 Kings 20:5–8; *I will heal you*; the cake of figs on the boil; *and he recovered*.
 
 ## Related themes
 

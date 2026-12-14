@@ -906,6 +906,15 @@ as a warning here, after Kings has already told it. See [[The Resettlement of Sa
 [[No Form Seen and No Image Made]]. Source: stored WEB Deuteronomy 4:23, 31; Judges 8:34; 2 Kings 17:38–39. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Remember now, Yahweh* — 2 Kings 20:3
+
+*ʾĀnnâ yhwh zəḵār-nāʾ*: the condemned man's prayer, with the particle of entreaty, as Joseph's to the cupbearer and
+Samson's at Gaza (Genesis 40:14; Judges 16:28). What Hezekiah asks Yahweh to remember is his own walk, *in truth and
+with a perfect heart* (20:3). The answer does not use the verb: *I have heard your prayer. I have seen your tears*
+(20:5). See [[Hezekiah's Illness]] and [[Remember Me - Genesis 40.14 and the Prayers of the Condemned]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1230,6 +1239,7 @@ as a warning here, after Kings has already told it. See [[The Resettlement of Sa
 - [[The Death of Solomon]] — 1 Kings 11:41; *aren't they written in the book of the acts of Solomon?* — the first of
   Kings' citations of a written record of a reign; see [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]].
 - [[The Resettlement of Samaria]] — 2 Kings 17:38; *You shall not forget the covenant that I have made with you*.
+- [[Hezekiah's Illness]] — 2 Kings 20:3; *Remember now, Yahweh, I beg you, how I have walked before you*.
 
 ## Related themes
 

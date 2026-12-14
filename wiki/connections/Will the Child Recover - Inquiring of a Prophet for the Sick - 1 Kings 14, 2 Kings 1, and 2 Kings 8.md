@@ -108,3 +108,15 @@ Elisha. The prophet to whom kings sent to ask *Will I recover?* (8:8) is himself
 king who comes weeps and calls him *My father* (13:14). See [[The Death of Elisha]]. Source: stored WEB 1 Kings 17:17;
 2 Kings 1:2; 8:8; 13:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas 2470 and 2483 together at
 1 Kings 17:17; 2 Kings 1:2; 13:14; Isaiah 38:9; Jeremiah 10:19.
+
+### A sick king to whom the prophet comes — 2 Kings 20:1–11
+
+*In those days Hezekiah was sick and dying* (20:1): *ḥālâ* with *lāmûṯ*, as Elisha's *illness of which he died*
+(13:14). The pattern of the set is reversed. No one is sent, no present is brought, no question is asked: *Isaiah the
+prophet the son of Amoz came to him*, and gave the answer first, *you will die, and not live* (20:1). The king takes
+the question to Yahweh instead, and the prophet is sent back with *I will heal you* (20:5). The verb of *Will I
+recover?*, *ḥāyâ* (1:2; 8:8–10), closes the scene: *and he recovered*, *wayyeḥî* (20:7). Of the sick kings in the set,
+Hezekiah is the only one who prays, and the only one the oracle of death does not reach. See [[Hezekiah's Illness]].
+Source: stored WEB 1 Kings 14:1–3; 2 Kings 1:2; 8:8–10; 13:14; 20:1–7. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13: lemmas 2470 and 4191 together in 2 Kings only 13:14; 20:1; lemma 2421 in 2 Kings in seventeen
+verses, among them 1:2; 8:8–10, 14; 20:1, 7.

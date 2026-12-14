@@ -82,6 +82,17 @@ against the king of Assyria, and didn't serve him* (18:7) where the father had w
 against Ahaz's sixteen years is flagged on [[Hezekiah King of Judah]]. See
 [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB 2 Kings 16:2–7; 18:1–7.
 
+### *The sundial of Ahaz* — 2 Kings 20:11
+
+Ahaz appears once more after his death, in a name for a place: the shadow goes back ten steps *by which it had gone
+down on the sundial of Ahaz*, *bəmaʿălôṯ ʾāḥāz*, *on the steps of Ahaz* (20:11; Isaiah 38:8). What the steps were — a
+stairway on which the sun's shadow fell, or an instrument built to mark it — the text does not say; the WEB's
+*sundial* is an interpretation, and the work is not among those 16:10–18 lists. Isaiah had offered Ahaz a sign *either
+in the depth, or in the height above*, and Ahaz answered *I will not ask, neither will I tempt Yahweh* (Isaiah
+7:11–12). His son asks for a sign, and it is given from the height, on his father's steps. The pairing is the wiki's
+reading. See [[Hezekiah's Illness]] and [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]. Source: stored
+WEB 2 Kings 16:10–18; 20:11. WEB Isaiah 7:11–12; 38:8 checked at bible-api.com (`translation=web`), 2026-12-13.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 15:38, [[Jotham King of Judah]]
 - Begins in Pekah's seventeenth year, at twenty; sixteen years; not right like David — 2 Kings 16:1–2, [[Ahaz King of Judah]]
@@ -91,6 +102,7 @@ against Ahaz's sixteen years is flagged on [[Hezekiah King of Judah]]. See
 - The altar from Damascus built by Urijah; the king offers on it; the bronze altar moved — 2 Kings 16:10–16
 - The bases and the sea taken down; the Sabbath way and the king's entry changed — 2 Kings 16:17–18
 - Sleeps with his fathers; buried in David's city; Hezekiah reigns — 2 Kings 16:20
+- Named after his death in *the sundial of Ahaz*, on which the shadow goes back ten steps — 2 Kings 20:11, [[Hezekiah's Illness]]
 
 ## Appears in
 - [[Jotham King of Judah]] — 2 Kings 15:38; *Ahaz his son reigned in his place*.
@@ -102,6 +114,9 @@ against Ahaz's sixteen years is flagged on [[Hezekiah King of Judah]]. See
 - [[After Their Pattern - Exodus 25.9, 40, 2 Kings 16.10, and 1 Chronicles 28.11-19]]
 - [[The Fall of Samaria]] — 2 Kings 17:1; *In the twelfth year of Ahaz*, Hoshea's accession, flagged against 15:27, 16:1–2, and 18:1
 - [[Hezekiah King of Judah]] — 2 Kings 18:1; *Hezekiah the son of Ahaz*; the son measured by David where the father was not
+- [[Hezekiah's Illness]] — 2 Kings 20:11; *the sundial of Ahaz*
+- [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]
+- [[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]] — 16:7 and its echo at 20:6
 
 ## Related people
 - [[Jotham (son of Azariah)]] — his father (15:38)
@@ -122,3 +137,5 @@ against Ahaz's sixteen years is flagged on [[Hezekiah King of Judah]]. See
 - [[The Dwelling of God]] — the bronze altar moved; the bases and the sea; *because of the king of Assyria* (16:14–18)
 - [[The Nations]] — the abominations of the nations; Assyria hired (16:3, 7–9)
 - [[War]] — besieged and not overcome (16:5)
+
+- [[Signs and Wonders]] — the sign he refused (Isaiah 7:11–12); the sign given on his steps (20:11)

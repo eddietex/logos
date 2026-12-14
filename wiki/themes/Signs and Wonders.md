@@ -447,6 +447,18 @@ wiki's. See [[Isaiah's Answer and the Fall of Sennacherib]] and
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Should the shadow go forward ten steps, or go back?* — 2 Kings 20:8–11
+
+The second sign given to Hezekiah, and the only sign in Kings the recipient asks for and chooses: *What will be the
+sign that Yahweh will heal me?* (20:8). Offered the shadow forward or back ten steps, he answers *It is a light thing
+for the shadow to go forward … let the shadow return backward* (20:10), and *Isaiah the prophet cried to Yahweh; and
+he brought the shadow ten steps backward, by which it had gone down on the sundial of Ahaz* (20:11). *ʾÔṯ* is in 2
+Kings only at 19:29 and 20:8–9. Isaiah had offered Ahaz a sign *in the height above*, and Ahaz refused (Isaiah
+7:11–12); his son's comes from there, on Ahaz's own steps. Chronicles calls it *the wonder that was done in the land*
+(2 Chronicles 32:31). See [[Hezekiah's Illness]] and [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]].
+
+Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -581,6 +593,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[The Shunammite's Land Restored]] — 2 Kings 8:4; *all the great things that Elisha has done*.
 - [[The Death of Elisha]] — 2 Kings 13:15–21; the arrow and the three strikes; *he revived, and stood up on his feet*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:29; the sign of three years, *that which grows of itself*.
+- [[Hezekiah's Illness]] — 2 Kings 20:8–11; *What will be the sign?*; *let the shadow return backward ten steps*; the sundial of Ahaz.
 
 ## Related themes
 

@@ -23,7 +23,7 @@ tags: [connection]
   same curse list — [[The Diseases of Egypt - The Plagues in Deuteronomy 28]]
 - **Leviticus 13:18–23** — the priest's examination of a *šəḥîn* that has healed and broken out
   again, and the verdict *clean* or *unclean*
-- **2 Kings 20:7 · Isaiah 38:21** — Hezekiah's *šəḥîn*, and the cake of figs
+- **2 Kings 20:7 · Isaiah 38:21** — Hezekiah's *šəḥîn*, and the cake of figs — [[Hezekiah's Illness]]
 - **Job 7:5 · 30:30** — the disease described from inside it, both times by Job; 7:5 is in
   [[The Arrows of the Almighty]], and 30:30, *"My skin grows black and peels from me. My bones are
   burned with heat"*, in [[Now They Mock Me]]
@@ -108,6 +108,16 @@ the crown of the head* (*mikkap̄ reḡel … wəʿaḏ qoḏqōḏ*) occurs thr
 the man so described is the next to rebel against his father. See [[Absalom Returns to the King]].
 Source: stored WEB Deuteronomy 28:35; Job 2:7; 2 Samuel 14:25. Hebrew WLC (OpenScriptures morphhb),
 2026-12-09.
+
+### Hezekiah's boil — 2 Kings 20:7, now ingested
+
+The other man in the WLC who has a *šəḥîn* and claims to have walked blameless is Hezekiah: *I have walked before you
+in truth and with a perfect heart* (20:3); *They took and laid it on the boil, and he recovered* (20:7). As with Job,
+the text does not call the disease a judgment, and no sin is named. Unlike Job, the sufferer is answered within three
+verses, and healed by Yahweh's word and a cake of figs, not restored after argument. Chronicles' pride (2 Chronicles
+32:25) comes after the healing, not before it. See [[Hezekiah's Illness]]. Source: stored WEB 2 Kings 20:3–7. WEB 2
+Chronicles 32:25 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-13: lemma 7822 in twelve verses.
 
 ## Significance
 

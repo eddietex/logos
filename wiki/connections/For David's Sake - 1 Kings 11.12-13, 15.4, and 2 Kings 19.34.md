@@ -19,7 +19,8 @@ tags: [connection]
   servant's sake, as he promised him to give to him a lamp for his children always*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:34** — *For I will defend this city to save it, for my own sake, and for my servant David's
   sake*
-- **2 Kings 20:6; Isaiah 37:35** *(not yet ingested; WEB checked)* — the same words
+- [[Hezekiah's Illness]] — **2 Kings 20:6** — *I will defend this city for my own sake, and for my servant David's sake* (stored WEB)
+- **Isaiah 37:35** *(not yet ingested; WEB checked)* — the same words as 2 Kings 19:34; Isaiah 38:6 omits the clause
 - **Psalm 132:10** *(not yet ingested; WEB checked)* — *For your servant David's sake, don't turn away the face of
   your anointed one*
 
@@ -113,3 +114,11 @@ fall of the city (2 Kings 25).
 
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 20:6 now ingested — the king's own plea answered for David
+
+The last *for David's sake* in Kings repeats 19:34 to the king himself: *I will defend this city for my own sake, and
+for my servant David's sake* (20:6), with *ləmaʿanî* and *ləmaʿan dāwiḏ ʿaḇdî*. It answers a prayer in which Hezekiah
+pleaded his own walk, *in truth and with a perfect heart* (20:3). The answer neither rejects the plea nor gives it as
+the reason. Isaiah's parallel lacks the clause (Isaiah 38:6). See [[Hezekiah's Illness]]. Source: stored WEB 2 Kings
+20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

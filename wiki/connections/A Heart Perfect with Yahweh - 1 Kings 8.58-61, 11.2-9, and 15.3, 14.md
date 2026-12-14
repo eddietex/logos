@@ -18,8 +18,8 @@ tags: [connection]
   was turned away from Yahweh*
 - [[Abijam and Asa of Judah]] — **1 Kings 15:3, 14** — Abijam's heart *not perfect*; *the heart of Asa was perfect
   with Yahweh all his days*
-- **2 Kings 20:3** *(not yet ingested; WEB checked)* — Hezekiah: *I have walked before you in truth and with a perfect
-  heart*
+- [[Hezekiah's Illness]] — **2 Kings 20:3** — Hezekiah: *I have walked before you in truth and with a perfect
+  heart* (stored WEB)
 - **1 Chronicles 28:9; 29:19** *(not yet ingested; WEB checked)* — David to Solomon: *serve him with a perfect heart*;
   *give to Solomon my son a perfect heart*
 - **Psalm 119:36** *(not yet ingested; WEB checked)* — *Turn my heart toward your statutes, not toward selfish gain*
@@ -111,3 +111,13 @@ bribe to Damascus (15:18–19) without comment. Chronicles repeats it (2 Chronic
 is perfect toward him. You have done foolishly in this* (16:9, WEB checked). See
 [[Abijam and Asa - 1 Kings 15.1-24 and 2 Chronicles 13.1-16.14]] and
 [[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]]. Source: stored WEB 1 Kings 15:3, 14–19.
+
+### 2 Kings 20:3 now ingested
+
+The last instance in Kings, and the only one in a king's own mouth about himself. The narrator said of Asa *the heart
+of Asa was perfect with Yahweh all his days* (1 Kings 15:14); Hezekiah, sick and under sentence, says *Remember now,
+Yahweh, I beg you, how I have walked before you in truth and with a perfect heart* (20:3). The prayer is heard (20:5),
+but the city is defended *for my own sake, and for my servant David's sake* (20:6). Kings does not say whether the
+plea is accurate; its own verdict on him, *right in Yahweh's eyes, according to all that David his father had done*
+(18:3), agrees with it. See [[Hezekiah's Illness]]. Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-13.
