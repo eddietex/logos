@@ -45,8 +45,8 @@ sight, for the sins of Manasseh … and also for the innocent blood that he shed
 blood, and Yahweh would not pardon* (24:3–4). Jehoiakim's closing frame has a source and a successor,
 [[Jehoiachin]], and no burial (24:5–6). A last note settles the map: *the king of Egypt didn't come out of his land any
 more*, because *the king of Babylon had taken, from the brook of Egypt to the river Euphrates, all that belonged to the
-king of Egypt* (24:7). Jehoiachin's three months and the first deportation are the next pericope (24:8–17, stored WEB;
-not yet ingested).
+king of Egypt* (24:7). Jehoiachin's three months and the first deportation are the next pericope,
+[[Jehoiachin Taken to Babylon]] (24:8–17).
 
 **Three months (23:31–32).** Jehoahaz is twenty-three and reigns *three months*, the length Kings gives again only for
 Jehoiachin (24:8); Zechariah of Israel had six months and Shallum one (15:8, 13). His mother Hamutal will be named again
@@ -312,7 +312,8 @@ adopted. See [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 C
 - [[Joseph Reveals Himself]] — Genesis 45:21; *according to the commandment of Pharaoh*
 - 2 Chronicles 36:1–10; 1 Chronicles 3:15–16; Jeremiah 1:1; 22:10–30; 25:1; 26:20–23; 35:11; 36:29–32; 46:2; 52:1; Daniel 1:1–2, 7; 11:20; Isaiah 3:12; 14:4; Habakkuk 1:6 *(not yet ingested; WEB checked)*
 - [[Better Is the Poor Who Walks in Integrity]] — Proverbs 19:19; *ʿōneš*, *the penalty*
-- 2 Kings 24:8–25:30 *(stored WEB; not yet ingested)* — Jehoiachin, Zedekiah, Riblah, and the Chaldeans
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–17; Jehoiachin's three months; the first deportation; Zedekiah renamed
+- 2 Kings 24:18–25:30 *(stored WEB; not yet ingested)* — Zedekiah, Riblah, and the Chaldeans
 
 ## Notes
 

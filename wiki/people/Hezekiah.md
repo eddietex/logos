@@ -208,6 +208,18 @@ The remnant Hezekiah asked Isaiah to pray for (19:4) is the remnant the word und
 [[Manasseh King of Judah]] and [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB Deuteronomy 12:2; 2 Kings
 18:4; 19:4; 21:3, 14. WEB 2 Chronicles 33:3 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *As Yahweh had said* — 2 Kings 24:13
+
+The word Isaiah gave him after the envoys — *all that is in your house … will be carried to Babylon. Nothing will be
+left*, and sons who *will be eunuchs in the palace of the king of Babylon* (20:17–18) — is done in his great-great-grandson's
+reign: Nebuchadnezzar empties *all the treasures of Yahweh's house, and the treasures of the king's house … as Yahweh had
+said*, and Jehoiachin's *officers* (*sārîsîm*) go with him to Babylon (24:12–15). The surrender Hezekiah refused to the
+Rabshakeh, *come out to me* (18:31), Jehoiachin makes (24:12). His successor's mother is [[Nehushta]], whose name sounds
+like the *Nehushtan* he broke (18:4); the echo is the wiki's. See [[Jehoiachin Taken to Babylon]],
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]], and
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored WEB
+2 Kings 18:4, 31; 20:17–18; 24:8–15.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -266,6 +278,8 @@ The remnant Hezekiah asked Isaiah to pray for (19:4) is the remnant the word und
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
 - [[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]]
 - [[Manasseh King of Judah]] — 2 Kings 21:3; *the high places which Hezekiah his father had destroyed*
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *as Yahweh had said*, the word to Hezekiah fulfilled
+- [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed

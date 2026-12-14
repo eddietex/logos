@@ -805,6 +805,17 @@ king who built Yahweh's house is named last as the builder of what Josiah remove
 and [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:5–8; 2 Kings
 23:13–14.
 
+### *The vessels of gold, which Solomon king of Israel had made* — 2 Kings 24:13
+
+Nebuchadnezzar *cut in pieces all the vessels of gold, which Solomon king of Israel had made in Yahweh's temple, as
+Yahweh had said* (24:13) — the golden altar, table, lampstands, and vessels of 1 Kings 7:48–50. The first removal from
+the treasuries named *the gold shields which Solomon had made* (1 Kings 14:26), the last his vessels; *Solomon king of
+Israel* is the title Kings gave him at Josiah's defiling of his high places (23:13). Whether the vessels were destroyed
+or carried away and later returned (Ezra 1:7–11) is flagged as a tension on
+[[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. See [[Jehoiachin Taken to Babylon]].
+Source: stored WEB 1 Kings 7:48–51; 14:26; 2 Kings 23:13; 24:13. WEB Ezra 1:7–11 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -1056,6 +1067,8 @@ and [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Sou
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26; *the gold shields which Solomon had made*.
 - [[Manasseh King of Judah]] — 2 Kings 21:7; *to David and to Solomon his son, "In this house … will I put my name forever"*
 - [[Josiah's Reform]] — 2 Kings 23:13; *which Solomon the king of Israel had built for Ashtoreth*
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *the vessels of gold, which Solomon king of Israel had made*
+- [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
 
 ## Related people
 

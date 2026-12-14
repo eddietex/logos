@@ -20,7 +20,8 @@ son of Imlah; nothing connects the two. See [[The Book of the Law Found]].
 Ahead, not yet ingested (WEB checked): his son *Elnathan the son of Achbor* is Jehoiakim's man, sent *into Egypt* to
 bring back the prophet Uriah, whom the king kills (Jeremiah 26:22–23), and later one of the princes who *had made
 intercession to the king that he would not burn the scroll* (36:12, 25). The proposal that this Elnathan is the
-father of Nehushta, Jehoiachin's mother (2 Kings 24:8), is reported, not adopted.
+father of [[Nehushta]], Jehoiachin's mother (2 Kings 24:8, in [[Jehoiachin Taken to Babylon]]), is reported, not
+adopted.
 
 Source: stored WEB Genesis 36:38–39; 2 Kings 22:12–14; 24:8. WEB 2 Chronicles 34:20; Jeremiah 26:22–23; 36:12, 25
 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,

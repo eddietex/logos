@@ -195,6 +195,7 @@ it was well with him* (Jeremiah 22:15, not yet ingested). See [[Jehoahaz and Jeh
 - [[Hamutal]] — his wife, mother of Jehoahaz and Zedekiah (23:31; 24:18)
 - [[Zebidah]] — his wife, mother of Jehoiakim (23:36)
 - [[Jehoiakim]] — his son Eliakim, made king by Necoh (23:34)
+- [[Zedekiah (son of Josiah)]] — his son Mattaniah, made king by the king of Babylon and renamed (24:17; Jeremiah 1:3)
 
 ## Themes associated
 

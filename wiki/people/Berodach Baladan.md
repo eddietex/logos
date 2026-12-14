@@ -28,7 +28,7 @@ dominion (20:13). What the envoys said, Hezekiah does not tell Isaiah (20:14–1
 for the first time in Kings as the place where Judah's treasures and sons will go: *all that is in your house … will
 be carried to Babylon*, and some of the king's sons will be *eunuchs in the palace of the king of Babylon* (20:17–18).
 The first king of Babylon in Kings sends a present to Judah's king; a later one, Nebuchadnezzar, carries
-the treasure away (24:13, stored WEB; not yet ingested). See [[Envoys from Babylon]] and
+the treasure away (24:13, in [[Jehoiachin Taken to Babylon]]). See [[Envoys from Babylon]] and
 [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
 
 Source: stored WEB 2 Kings 20:12–19; 24:13. WEB Isaiah 39:1–8; 2 Chronicles 32:31 checked at bible-api.com

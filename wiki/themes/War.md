@@ -1653,6 +1653,16 @@ belonged to the king of Egypt* (24:7). Jeremiah names the battle at Carchemish (
 [[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings 24:1–7. WEB Jeremiah 46:2 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *The city was besieged* — 2 Kings 24:10–16
+
+A siege with no battle and no length: *the city came into the siege* (*wattāḇōʾ hāʿîr bammāṣôr*, in the WLC only here,
+at 25:2, and in Jeremiah 52:5), the king of Babylon arrives, and the king of Judah goes out (24:10–12). The men taken are
+counted as soldiers — *the men of might, even seven thousand … all of them strong and fit for war* — with the craftsmen
+and smiths among them (24:16), as the Philistines once kept Israel without smiths (1 Samuel 13:19). See [[Jehoiachin Taken to Babylon]],
+[[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]], and
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored
+WEB 1 Samuel 13:19–22; 2 Kings 24:10–16; 25:2.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1961,6 +1971,7 @@ belonged to the king of Egypt* (24:7). Jeremiah names the battle at Carchemish (
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:32–35; no arrow, shield, or mound; the camp struck in one night.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *king Josiah went against him*; no battle told.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1–2, 7; the raiding bands; Egypt's loss to Babylon told in a sentence.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the siege, the surrender, and the men *fit for war* taken.
 
 ## Related themes
 

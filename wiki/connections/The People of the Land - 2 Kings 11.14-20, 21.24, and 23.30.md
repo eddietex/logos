@@ -15,7 +15,9 @@ tags: [connection]
 - [[Ahaz King of Judah]] — **2 Kings 16:15** — *the burnt offering of all the people of the land*
 - [[Amon King of Judah]] — **2 Kings 21:24** — *the people of the land killed all those who had conspired against king Amon; and the people of the land made Josiah his son king in his place*
 - [[Josiah's Passover and Death]] — **2 Kings 23:30** — *The people of the land took Jehoahaz the son of Josiah, and anointed him, and made him king in his father's place*
-- [[Jehoahaz and Jehoiakim]] — **2 Kings 23:35** — Necoh's tax; and **24:14; 25:3, 19** *(stored WEB; not yet ingested)* — *the poorest people of the land* left; the famine; the muster and the sixty men
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 23:35** — Necoh's tax
+- [[Jehoiachin Taken to Babylon]] — **2 Kings 24:14** — *No one remained, except the poorest people of the land*
+- **2 Kings 25:3, 12, 19** *(stored WEB; not yet ingested)* — the famine; *the poorest of the land* left; the muster and the sixty men
 - **2 Chronicles 23:13, 20–21; 26:21; 33:25; 36:1; Jeremiah 1:18; 34:19; 37:2; 44:21; 52:6, 25; Ezekiel 7:27; 22:29; 45:22; 46:3, 9; Ezra 4:4; Haggai 2:4; Zechariah 7:5** *(not yet ingested)* — the phrase in the later books
 
 ## Analysis
@@ -57,3 +59,13 @@ treasuries of the temple and palace (1 Kings 15:18; 2 Kings 12:18; 16:8; 18:15);
 wealth* (15:20). See [[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]. Source: stored WEB
 Exodus 3:7; 5:6; 1 Kings 15:18; 2 Kings 12:18; 15:20; 16:8; 18:15; 23:30–35. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-14.
+
+### 2 Kings 24:14 now ingested
+
+In [[Jehoiachin Taken to Babylon]] the people of the land are named by their poorest: *No one remained, except the poorest people of the
+land* (*dallaṯ ʿam-hāʾāreṣ*, 24:14). The body that rejoiced at Joash's crowning and broke down Baal's house (11:14–20),
+killed Amon's conspirators and made Josiah king (21:24), and anointed Jehoahaz (23:30), then was assessed for Pharaoh's
+silver (23:35), is the remainder after the exile. *Dallâ*, *poor*, is in
+the WLC in six verses — here, 25:12, Jeremiah 40:7; 52:15–16, and Pharaoh's thin cattle (Genesis 41:19). Source: stored
+WEB Genesis 41:19; 2 Kings 11:14–20; 21:24; 23:30, 35; 24:14; 25:12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14: lemma 1803 b.

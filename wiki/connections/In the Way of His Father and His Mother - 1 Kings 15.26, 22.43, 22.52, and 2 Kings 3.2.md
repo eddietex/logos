@@ -182,3 +182,11 @@ only in these two verses. The father who was measured by David's way (22:2) is n
 the verdict reaches past him to *his fathers*. Recorded as the wiki's reading of the plural; Kings does not comment.
 Source: stored WEB 1 Kings 22:53; 2 Kings 22:2; 23:32, 37; 24:9. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14: *kəḵōl ʾăšer-ʿāśâ/ʿāśû* with *ʾāḇ* only 1 Kings 22:54 (WEB 22:53); 2 Kings 23:32, 37; 24:9.
+
+### 2 Kings 24:9 — Jehoiachin, measured by Jehoiakim
+
+In [[Jehoiachin Taken to Babylon]]: *He did that which was evil in Yahweh's sight, according to all that his father had done* (24:9). After
+the plural *his fathers* for Josiah's two sons (23:32, 37), the singular returns, and the father is Jehoiakim. Without the father's
+name between, *kəḵōl ʾăšer-ʿāśâ ʾāḇîw* is otherwise in the WLC only for Ahaziah of Israel (1 Kings 22:53, WLC 22:54), who was measured by Ahab.
+Source: stored WEB 1 Kings 22:53; 2 Kings 23:32, 37; 24:9. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

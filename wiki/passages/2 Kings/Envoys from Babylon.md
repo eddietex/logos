@@ -84,7 +84,7 @@ dominion*, is the noun's only use in Kings.
 who gave *all the silver that was found … in the treasures of the king's house* to Sennacherib (18:15). This is the
 only time a king of Judah in Kings shows the treasury instead of paying it out, and the next removal is the last:
 Nebuchadnezzar *carried out from there all the treasures of Yahweh's house, and the treasures of the king's house …
-as Yahweh had said* (24:13, stored WEB; not yet ingested). How the treasury emptied in 18:15 is full again is not
+as Yahweh had said* (24:13, in [[Jehoiachin Taken to Babylon]]). How the treasury emptied in 18:15 is full again is not
 said. Chronicles has *many brought gifts to Yahweh to Jerusalem, and precious things to Hezekiah* after the deliverance
 (2 Chronicles 32:23), and *Hezekiah had exceedingly much riches and honor* (32:27). If the scene comes before 18:15, the
 treasury was not yet emptied. Kings arranges these chapters by subject, as [[Hezekiah's Illness]] recorded; the order

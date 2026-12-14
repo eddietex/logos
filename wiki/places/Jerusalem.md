@@ -577,6 +577,15 @@ might not reign in Jerusalem* (23:33). The reason for the bands sent against Jud
 the city's filling of 21:16 remembered at the end. See [[Jehoahaz and Jehoiakim]] and
 [[From One End to Another - 2 Kings 10.21 and 21.16]]. Source: stored WEB 2 Kings 21:16; 23:31–24:4.
 
+### *He carried away all Jerusalem* — 2 Kings 24:8–17
+
+Jehoiachin reigns three months *in Jerusalem*; his mother is *of Jerusalem* (24:8). *The city was besieged* — *the city
+came into the siege*, the formula that will open the last siege too (24:10; 25:2) — and the king goes out to the king of
+Babylon (24:12). Then *He carried away all Jerusalem* (24:14): the princes, the mighty men, ten thousand, the craftsmen
+and the smiths, leaving *the poorest people of the land*; the king and his house go *from Jerusalem to Babylon* (24:15).
+The city itself is not burned; that waits for 25:9. See [[Jehoiachin Taken to Babylon]]. Source: stored WEB 2 Kings 24:8–17;
+25:2, 9. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -681,6 +690,7 @@ the city's filling of 21:16 remembered at the end. See [[Jehoahaz and Jehoiakim]
 - [[Josiah's Reform]] — 2 Kings 23:1–20; the covenant at the house; the vessels burned *outside of Jerusalem*; *he returned to Jerusalem*
 - [[Josiah's Passover and Death]] — 2 Kings 23:23–24, 27, 30; the Passover *in Jerusalem*; *this city which I have chosen* cast off; the king brought home dead
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31, 33, 36; 24:4; *that he might not reign in Jerusalem*; *filled Jerusalem with innocent blood*
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–15; besieged; *all Jerusalem* carried away
 
 ## Related places
 
@@ -776,3 +786,4 @@ the city's filling of 21:16 remembered at the end. See [[Jehoahaz and Jehoiakim]
 - Josiah reads the book of the covenant in Yahweh's house and makes the covenant by the pillar; the temple and city cleared of Baal, the Asherah, the army of the sky, the horses of the sun, and the altars — 2 Kings 23:1–14, [[Josiah's Reform]]
 - The Passover kept in the eighteenth year; the sentence that the chosen city and the house will be cast off; Josiah brought from Megiddo and buried — 2 Kings 23:21–30, [[Josiah's Passover and Death]]
 - Jehoahaz reigns three months and Jehoiakim eleven years; the city remembered as filled with innocent blood — 2 Kings 23:31–24:4, [[Jehoahaz and Jehoiakim]]
+- Besieged by Nebuchadnezzar's servants; Jehoiachin goes out to the king of Babylon; the treasures taken; *all Jerusalem* carried away, the poorest left; Mattaniah made king as Zedekiah — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]

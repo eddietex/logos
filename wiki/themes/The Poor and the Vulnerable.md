@@ -702,6 +702,17 @@ on to the accession formula. See [[Zechariah and Shallum]] and
 [[Dash Their Little Ones - 2 Kings 8.12, 15.16, Hosea 13.16, and Amos 1.13]]. Source: stored WEB Deuteronomy 20:14; 2
 Kings 15:16. WEB Amos 1:13 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *The poorest people of the land* — 2 Kings 24:14
+
+*No one remained, except the poorest people of the land* (*dallaṯ ʿam-hāʾāreṣ*, 24:14). The poor are who the exile
+leaves: here, and again at the end, *the captain of the guard left some of the poorest of the land to work the vineyards
+and fields* (25:12, stored WEB; not yet ingested). *Dallâ* is in the WLC only in these verses, in Jeremiah's (40:7;
+52:15–16), and once of the thin cattle of Pharaoh's dream (Genesis 41:19). The body that made and anointed kings, *the
+people of the land* (21:24; 23:30), is counted now by its poorest. See [[Jehoiachin Taken to Babylon]] and
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB Genesis 41:19; 2 Kings 21:24;
+23:30; 24:14; 25:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 1803 b (*dallâ*, *poor*) in six verses, those named; 1803 a, a homonym, at Isaiah 38:12 and Song of
+Solomon 7:5 (WLC 7:6).
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -832,6 +843,7 @@ Kings 15:16. WEB Amos 1:13 checked at bible-api.com (`translation=web`), 2026-12
 - [[The Widow's Oil]] — 2 Kings 4:1–7; a prophet's widow, her two sons, and the creditor; the debt paid in oil.
 - [[The Floating Axe Head]] — 2 Kings 6:5; *Alas, my master! For it was borrowed*.
 - [[Zechariah and Shallum]] — 2 Kings 15:16; *he ripped up all their women who were with child*.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14; *No one remained, except the poorest people of the land*.
 
 ## Related themes
 

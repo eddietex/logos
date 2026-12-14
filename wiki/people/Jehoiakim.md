@@ -60,6 +60,17 @@ Source: stored WEB 2 Kings 23:30–24:8, 17–19. WEB 2 Chronicles 36:4–8; 1 C
 (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 3079 in 2 Kings at 23:34–36; 24:1, 5–6, 19; lemma 471 at 23:34
 for this man.
 
+### *According to all that his father had done* — 2 Kings 24:8–17
+
+His son's verdict measures Jehoiachin by him: *He did that which was evil in Yahweh's sight, according to all that his
+father had done* (24:9). Kings gives the siege that follows no cause of its own; the cause stands at 24:1, *he turned and
+rebelled*. His wife [[Nehushta]], *the daughter of Elnathan of Jerusalem*, is named in the son's frame (24:8); his
+half-brother Mattaniah is made king after his son and renamed [[Zedekiah (son of Josiah)]] (24:17), as he had been
+renamed by Pharaoh (23:34). Chronicles lists *Zedekiah his son* among his sons (1 Chronicles 3:16), flagged on
+[[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]]. See [[Jehoiachin Taken to Babylon]].
+Source: stored WEB 2 Kings 23:34; 24:1, 8–17. WEB 1 Chronicles 3:15–16 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Timeline / key events
 - Made king by Necoh in Josiah's place and renamed; Jehoahaz taken to Egypt — 2 Kings 23:34, [[Jehoahaz and Jehoiakim]]
 - Taxes the land to pay Pharaoh — 2 Kings 23:35, [[Jehoahaz and Jehoiakim]]
@@ -73,6 +84,7 @@ for this man.
 - [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]]
 - [[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:9; *according to all that his father had done*
 
 ## Related people
 - [[Josiah (son of Amon)]] — his father (23:34)
@@ -84,6 +96,8 @@ for this man.
 - [[Jehoiachin]] — his son and successor (24:6)
 - [[Manasseh (son of Hezekiah)]] — named as the cause of the bands sent in his reign (24:3)
 - [[Eliakim (son of Hilkiah)]] — Hezekiah's officer, who bore his birth name (18:18)
+- [[Nehushta]] — his wife, Jehoiachin's mother (24:8)
+- [[Zedekiah (son of Josiah)]] — his half-brother, made king after his son (24:17)
 
 ## Themes associated
 - [[Names and Naming]] — *changed his name to Jehoiakim* (23:34)

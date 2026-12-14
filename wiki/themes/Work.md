@@ -897,6 +897,15 @@ Josiah's repair repeats (22:7). See [[Joash Repairs the Temple]] and
 [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]. Source: stored WEB 2 Samuel 5:11; 2 Kings
 12:11–15; 22:7. WEB 1 Chronicles 22:2 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *All the craftsmen and the smiths* — 2 Kings 24:14–16
+
+Trades are carried into exile: *all the craftsmen and the smiths* (*heḥārāš wəhammasgēr*, 24:14), *one thousand, all of
+them strong and fit for war* (24:16). *Masgēr* as a trade is in the WLC only in these two verses and in Jeremiah's two
+notices of the same deportation (Jeremiah 24:1; 29:2). The workers who built and repaired the house (2 Samuel 5:11; 2
+Kings 12:11; 22:6) are counted among the soldiers. See [[Jehoiachin Taken to Babylon]] and
+[[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]. Source: stored WEB 2 Samuel
+5:11; 2 Kings 12:11; 22:6; 24:14–16. WEB Jeremiah 24:1; 29:2 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1192,6 +1201,7 @@ Josiah's repair repeats (22:7). See [[Joash Repairs the Temple]] and
 - [[The Call of Elisha]] — 1 Kings 19:19–21; plowing with twelve yoke of oxen; the gear burned to cook the team.
 - [[The Floating Axe Head]] — 2 Kings 6:2–5; each man a beam; timber felled at the Jordan with a borrowed iron.
 - [[Joash Repairs the Temple]] — 2 Kings 12:11–15; carpenters, builders, masons, stone cutters; *for they dealt faithfully*.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14, 16; the craftsmen and the smiths carried away.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

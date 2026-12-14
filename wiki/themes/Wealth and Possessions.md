@@ -1338,6 +1338,16 @@ palace treasuries, or from the wealthy (15:20); this one from everyone. See [[Je
 [[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]. Source: stored WEB Exodus 3:7; 5:6;
 Leviticus 27:8; 2 Kings 15:20; 23:33–35.
 
+### *All the treasures of Yahweh's house, and the treasures of the king's house* — 2 Kings 24:13
+
+The last emptying of the two treasuries that Kings has followed since Shishak (1 Kings 14:26): Nebuchadnezzar carries
+them out and *cut in pieces all the vessels of gold, which Solomon king of Israel had made in Yahweh's temple, as Yahweh
+had said* (24:13). *Qiṣṣēṣ*, *cut in pieces*, is the verb of Ahaz's and Hezekiah's stripping of the house to pay Assyria
+(16:17; 18:16). Whether the gold was destroyed or carried away and returned (2 Chronicles 36:10; Ezra 1:7–11) is flagged
+on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. See [[Jehoiachin Taken to Babylon]] and
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 14:26; 2 Kings 16:17;
+18:16; 24:13.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1722,6 +1732,7 @@ Leviticus 27:8; 2 Kings 15:20; 23:33–35.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:14–16; the tribute; the temple doors stripped of gold.
 - [[Envoys from Babylon]] — 2 Kings 20:13–17; the treasures shown to Babylon; *will be carried to Babylon. Nothing will be left*.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33, 35; the fine; the land assessed and the silver and gold exacted for Pharaoh.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; the treasuries emptied the last time; Solomon's gold cut in pieces.
 
 ## Related themes
 

@@ -42,3 +42,12 @@ king of David's line to die in exile, and in Egypt. Kings does not cite Deuteron
 Egypt again*; the wiki records the resonance, not a fulfilment the text claims. The remnant's flight to Egypt *for they
 were afraid of the Chaldeans* closes the book (25:26, stored WEB; not yet ingested). Source: stored WEB Deuteronomy
 28:68; 2 Kings 23:34; 25:26.
+
+### 2 Kings 24:10 — *the city was besieged*
+
+In [[Jehoiachin Taken to Babylon]] the curse's siege begins: *wattāḇōʾ hāʿîr bammāṣôr*, *the city came into the siege* (24:10). *Māṣôr* is the
+word of *in the siege and in the distress with which your enemies will distress you* (Deuteronomy 28:53, 55, 57), and the
+curse's *They will besiege you in all your gates* (28:52) is fulfilled in Kings' terms without being cited. The famine
+of 28:53–57 is not told at this siege; it comes at the next (25:3, stored WEB; not yet ingested). Source: stored WEB
+Deuteronomy 28:52–57; 2 Kings 24:10; 25:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 4692
+in Deuteronomy at 20:19–20; 28:53, 55, 57.

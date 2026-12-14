@@ -1974,6 +1974,18 @@ Egypt to the river Euphrates, all that belonged to the king of Egypt* (24:7). Se
 [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]], and
 [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB 2 Kings 23:31–24:7.
 
+### *Jehoiachin the king of Judah went out to the king of Babylon* — 2 Kings 24:8–17
+
+A king of Judah surrenders in person: *he, and his mother, and his servants, and his princes, and his officers* (24:12).
+The king of Babylon dates the capture by his own reign, *in the eighth year of his reign* — the first event in Kings
+counted in a foreign king's years — and takes the king, the queen mother, the king's wives, his officers, and *the chief
+men of the land* to Babylon (24:12, 15). Then he makes the next king himself, *Mattaniah, Jehoiachin's father's brother*,
+and renames him Zedekiah (24:17), as Pharaoh had made and renamed Jehoiakim (23:34). Of the last four kings of Judah,
+three are set up or removed by an empire. See [[Jehoiachin Taken to Babylon]],
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]], and
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]. Source: stored WEB 2 Kings 23:33–34;
+24:8–17; 25:8.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2375,6 +2387,7 @@ Egypt to the river Euphrates, all that belonged to the king of Egypt* (24:7). Se
 - [[Amon King of Judah]] — 2 Kings 21:23–24; killed by his servants in his second year; the people of the land make Josiah king.
 - [[Josiah's Passover and Death]] — 2 Kings 23:25, 29–30; *no king like him*; killed by Pharaoh Necoh; Jehoahaz anointed by the people of the land.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:7; a king bound and another made and renamed by Pharaoh; Babylon's servant and rebel; Egypt's reach ended.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:12, 15, 17; the king goes out; the court carried away; Zedekiah made king by Babylon.
 
 ## Related themes
 

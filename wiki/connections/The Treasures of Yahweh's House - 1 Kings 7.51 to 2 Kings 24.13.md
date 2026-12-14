@@ -24,7 +24,7 @@ tags: [connection]
   and in the treasures of the king's house* to the king of Assyria.
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:15–16** — Hezekiah gave *all the silver that was found in Yahweh's
   house, and in the treasures of the king's house*, and *cut off the gold from the doors of Yahweh's temple*.
-- **2 Kings 24:13** *(not yet ingested; WEB checked)* — Nebuchadnezzar *carried out from there all the treasures of
+- [[Jehoiachin Taken to Babylon]] — **2 Kings 24:13** — Nebuchadnezzar *carried out from there all the treasures of
   Yahweh's house, and the treasures of the king's house, and cut in pieces all the vessels of gold, which Solomon king
   of Israel had made in Yahweh's temple, as Yahweh had said.*
 
@@ -141,3 +141,16 @@ happens: *all that is in your house, and that which your fathers have laid up in
 has a word to point back to. The thread's last removal is the only one foretold. See
 [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings 18:15; 20:13–17; 24:13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 24:13 now ingested — the last removal
+
+In [[Jehoiachin Taken to Babylon]] the thread ends where its first entry began, with both treasuries and a king's gold named: *all the
+treasures of Yahweh's house, and the treasures of the king's house*, and *all the vessels of gold, which Solomon king of
+Israel had made* (24:13), as Shishak took *all the gold shields which Solomon had made* (1 Kings 14:26). *Wayqaṣṣēṣ*,
+*cut in pieces*, is in Kings only here and in Ahaz's and Hezekiah's stripping of the house for the king of Assyria (16:17;
+18:16): what Judah's kings cut to pay an empire, the empire now cuts for itself. It is the only removal called a
+fulfilment, *as Yahweh had said*, and the only one followed by the people: *He carried away all Jerusalem* (24:14). The
+bronze follows at the burning (25:13–17, stored WEB; not yet ingested). Whether the gold was destroyed or kept is flagged
+on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. Source: stored WEB 1 Kings 14:26; 2
+Kings 16:17; 18:16; 24:13–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 7112 in Kings only at
+2 Kings 16:17; 18:16; 24:13.

@@ -923,6 +923,18 @@ there*, 23:34) and one in tension with it (*slept with his fathers*, 24:6, again
 22:19; flagged on the passage page). Source: stored WEB 2 Kings 9:7; 17:13, 23; 21:10; 23:34; 24:2, 6. WEB Jeremiah
 22:10–19 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *As Yahweh had said* — 2 Kings 24:13
+
+*He carried out from there all the treasures of Yahweh's house … as Yahweh had said* (24:13): the fulfilment formula
+points back to Isaiah's word to Hezekiah, *will be carried to Babylon. Nothing will be left* (20:17), and Jehoiachin's
+officers carried with him answer its second half (20:18; 24:12, 15). Jeremiah's oracle on Coniah, *I will cast you out
+with your mother who bore you into another country* (Jeremiah 22:26), is fulfilled in Kings' terms without being cited.
+And the prophet's counsel to the next king — *If you will go out to the king of Babylon's princes, then your soul will
+live* (Jeremiah 38:17) — is the act Jehoiachin performed (24:12). See [[Jehoiachin Taken to Babylon]],
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]], and
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored
+WEB 2 Kings 20:17–18; 24:12–15. WEB Jeremiah 22:26; 38:17 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1257,6 +1269,7 @@ there*, 23:34) and one in tension with it (*slept with his fathers*, 24:6, again
 - [[Josiah's Reform]] — 2 Kings 23:16–18; *according to Yahweh's word which the man of God proclaimed*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; Huldah's *in peace* and the death at Megiddo (tension).
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *by his servants the prophets*; Jeremiah's oracles on the two kings (tension at 24:6).
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *as Yahweh had said*.
 
 ## Related themes
 

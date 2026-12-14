@@ -22,8 +22,8 @@ Egypt* (24:7). The land promised to Abram between those two rivers (Genesis 15:1
 [[Jehoahaz and Jehoiakim]] and [[From the River of Egypt to the Euphrates]].
 
 Kings has him come up again against Jehoiachin, take the treasures and the first exiles (24:10–16), make Mattaniah king
-and rename him Zedekiah (24:17), besiege and take Jerusalem, judge Zedekiah at Riblah, and burn the house through his
-captain Nebuzaradan (25:1–21), all stored WEB and not yet ingested. *Carried to Babylon*, Isaiah's word to Hezekiah
+and rename him Zedekiah (24:17) — told in [[Jehoiachin Taken to Babylon]] — and then besiege and take Jerusalem, judge Zedekiah at Riblah, and burn the house through his
+captain Nebuzaradan (25:1–21), stored WEB and not yet ingested. *Carried to Babylon*, Isaiah's word to Hezekiah
 (20:17–18), is done by him; see [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
 
 **Elsewhere** *(not yet ingested; WEB checked)*. Chronicles: he *came up against him, and bound him in fetters to carry
@@ -44,9 +44,31 @@ Source: stored WEB Genesis 11:2; 15:18; 2 Kings 20:17–18; 23:29; 24:1–25:22.
 files, 2026-12-14: lemma 5019 in fifty-eight verses, in 2 Kings at 24:1, 10–11; 25:1, 8, 22, and in no book before
 Kings in canonical order.
 
+### *Nebuchadnezzar king of Babylon came to the city* — 2 Kings 24:10–17
+
+His servants come up and *the city was besieged*; *Nebuchadnezzar king of Babylon came to the city while his servants
+were besieging it* (24:10–11). Jehoiachin goes out to him, and he takes him *in the eighth year of his reign* — the first
+event in Kings dated by a foreign king's year (24:12; next, *the nineteenth year of king Nebuchadnezzar*, 25:8). He
+empties both treasuries and cuts in pieces Solomon's vessels of gold, *as Yahweh had said* (24:13); carries away *all
+Jerusalem*, ten thousand captives, the craftsmen and the smiths, leaving *the poorest people of the land* (24:14); takes
+the king, his mother, his wives, his officers, and *the chief men of the land* to Babylon (24:15–16); and makes
+Mattaniah king and renames him Zedekiah, as Necoh had renamed Eliakim (24:17). See [[Jehoiachin Taken to Babylon]].
+
+Jeremiah's tally puts this deportation *in the seventh year*, *three thousand twenty-three Jews* (Jeremiah 52:28);
+recorded as a **difference of dating** and a **tension of numbers** against Kings' eighth year and ten thousand, not
+resolved. **Outside the text**: the Babylonian Chronicle's entry for his seventh year — the city of Judah besieged,
+taken on the second of Adar, its king seized, a king of his choice appointed, heavy tribute taken — dated by historians
+to 16 March 597 BC; reported, not adopted. See
+[[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]] and
+[[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]].
+
+Source: stored WEB 2 Kings 23:34; 24:10–17; 25:8. WEB Jeremiah 52:28 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Timeline / key events
 - Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
 - Takes everything of the king of Egypt's from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
+- Besieges Jerusalem; Jehoiachin surrenders; the treasures and the first exiles taken; Mattaniah made king and renamed Zedekiah — 2 Kings 24:10–17, [[Jehoiachin Taken to Babylon]]
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon came up*
@@ -54,14 +76,22 @@ Kings in canonical order.
 - [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]]
 - [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]]
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; *came to the city*; *carried away all Jerusalem*
+- [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]]
+- [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
+- [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]
 
 ## Related people
 - [[Jehoiakim]] — his servant three years, then rebel (24:1)
 - [[Necoh]] — the king of Egypt whose holdings he takes (24:7)
-- [[Jehoiachin]] — Jehoiakim's son and successor (24:6)
+- [[Jehoiachin]] — Jehoiakim's son and successor (24:6); surrenders to him and is carried to Babylon (24:12–15)
+- [[Nehushta]] — the king's mother, carried away (24:15)
+- [[Zedekiah (son of Josiah)]] — made king and renamed by him (24:17)
 - [[Berodach Baladan]] — the earlier king of Babylon whose envoys came to Hezekiah (20:12)
 
 ## Themes associated
 - [[Kingship and Empire]] — Babylon replaces Egypt as Judah's overlord (24:1, 7)
 - [[The Nations]] — *bands of the Chaldeans* sent by Yahweh (24:2)
 - [[Judgment]] — the instrument of *to remove them out of his sight* (24:2–3)
+- [[Land and Sojourning]] — *He carried away all Jerusalem* (24:14)
+- [[Names and Naming]] — *changed his name to Zedekiah* (24:17)

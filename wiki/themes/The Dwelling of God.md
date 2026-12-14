@@ -1015,6 +1015,15 @@ I have built for your name* (8:48). Kings' verdict on Josiah is that he *turned 
 See [[Josiah's Passover and Death]] and [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB
 1 Kings 8:29, 48; 2 Kings 23:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The vessels of gold, which Solomon … had made in Yahweh's temple* — 2 Kings 24:13
+
+The house is stripped, not yet burned: the treasures of *Yahweh's house* carried out and the gold vessels *in Yahweh's
+temple* (*bəhêḵal YHWH*) cut in pieces (24:13). The bronze and the house itself follow eleven years later (25:9, 13–17).
+Jeremiah's prophets promise the vessels' return within two years and Jeremiah answers that the rest will follow them
+(Jeremiah 27:16–22; 28:3); Ezra records vessels returned (Ezra 1:7–11). See [[Jehoiachin Taken to Babylon]] and
+[[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. Source: stored WEB 2 Kings 24:13; 25:9,
+13–17. WEB Jeremiah 27:16–22; 28:3; Ezra 1:7–11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1205,6 +1214,7 @@ See [[Josiah's Passover and Death]] and [[This House Cast Out of My Sight - 1 Ki
 - [[The Book of the Law Found]] — 2 Kings 22:3–8; the house repaired; the book found in it.
 - [[Josiah's Reform]] — 2 Kings 23:2–12; the covenant made in the house; the house cleared of Baal, the Asherah, the sodomites, the horses of the sun, and Manasseh's altars.
 - [[Josiah's Passover and Death]] — 2 Kings 23:27; *the house of which I said, "My name shall be there"*, to be cast off.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; the treasures and Solomon's vessels of gold taken from the temple.
 
 ## Related themes
 

@@ -88,3 +88,12 @@ reported, not adopted. The bases and the sea survive to be broken by the Chaldea
 [[Ahaz King of Judah]]. Source: stored WEB 1 Kings 7:23–39; 2 Kings 16:17–18; 24:13; 25:13, 16. WEB 2 Chronicles 28:24
 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13:
 *marṣep̄eṯ* only 2 Kings 16:17; *wayqaṣṣēṣ* only 2 Kings 16:17; 24:13; 2 Chronicles 28:24.
+
+### 2 Kings 24:13 now ingested — what the first deportation took
+
+Jeremiah's oracle concerns *the rest of the vessels that are left in this city, which Nebuchadnezzar king of Babylon
+didn't take when he carried away captive Jeconiah* (Jeremiah 27:19–20). That deportation is now ingested in
+[[Jehoiachin Taken to Babylon]]: the treasures of both houses and *all the vessels of gold, which Solomon … had made*, cut in pieces (24:13).
+The gold went then; the bronze — the pillars, the sea, the bases — stayed, as Jeremiah says, until the burning (25:13).
+See [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. Source: stored WEB 2 Kings 24:13;
+25:13. WEB Jeremiah 27:19–20 checked at bible-api.com (`translation=web`), 2026-12-14.

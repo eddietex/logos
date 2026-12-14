@@ -30,7 +30,7 @@ Bathsheba enters Solomon's presence, *the king rose up to meet her, and bowed hi
 set for the king's mother; and she sat on his right hand* (2:19). From 14:21 the mother is named in every regnal
 formula of Judah, and no king of Israel's.
 
-**The last one.** Jeremiah's two uses are of Nehushta, Jehoiachin's mother (*His mother's name was Nehushta the
+**The last one.** Jeremiah's two uses are of [[Nehushta]], Jehoiachin's mother (*His mother's name was Nehushta the
 daughter of Elnathan of Jerusalem*; carried away *with the king's mother*, 2 Kings 24:8, 12, 15, WEB checked; not yet
 ingested):
 *Say to the king and to the queen mother, "Humble yourselves. Sit down, for your crowns have come down"* (Jeremiah
@@ -63,3 +63,13 @@ Jeremiah of Libnah* (23:31), mother of Jehoahaz and later of Zedekiah (24:18), a
 of Rumah* (23:36), mother of Jehoiakim. The people of the land chose Hamutal's younger son (23:30–31, 36); Pharaoh set
 Zebidah's elder son in his place (23:34). Whether the mothers' houses had any part in either choice, Kings does not say
 (proposals reported, not adopted). Source: stored WEB 2 Kings 23:30–36; 24:18.
+
+### 2 Kings 24:8, 12, 15 now ingested
+
+In [[Jehoiachin Taken to Babylon]] the last queen mother is named and taken: *His mother's name was Nehushta the daughter of Elnathan of
+Jerusalem* (24:8); she goes out to the king of Babylon with her son (24:12) and is carried away as *the king's mother*,
+*ʾēm hammeleḵ* (24:15) — the phrase of Bathsheba's throne (1 Kings 2:19), not *gəḇîrâ*, which is Jeremiah's for her
+(13:18; 29:2). The office that began with a throne at the king's right hand ends with the queen mother going out
+beside the king to surrender. Jeremiah's *I will cast you out with your mother who bore you* (Jeremiah 22:26) is
+fulfilled at 24:15. Source: stored WEB 1 Kings 2:19; 2 Kings 24:8–15. WEB Jeremiah 13:18; 22:26; 29:2 checked
+at bible-api.com (`translation=web`), 2026-12-14.

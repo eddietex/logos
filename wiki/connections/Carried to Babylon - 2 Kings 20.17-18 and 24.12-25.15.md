@@ -11,7 +11,7 @@ tags: [connection]
   which your fathers have laid up in store to this day, will be carried to Babylon. Nothing will be left … They will
   take away some of your sons who will issue from you, whom you will father; and they will be eunuchs in the palace of
   the king of Babylon.* (stored WEB)
-- **2 Kings 24:12–16** *(not yet ingested; stored WEB)* — *Jehoiachin the king of Judah went out to the king of
+- [[Jehoiachin Taken to Babylon]] — **2 Kings 24:12–16** — *Jehoiachin the king of Judah went out to the king of
   Babylon, he, and his mother, and his servants, and his princes, and his officers … He carried out from there all the
   treasures of Yahweh's house, and the treasures of the king's house … as Yahweh had said … He carried away Jehoiachin
   to Babylon, with the king's mother, the king's wives, his officers.*
@@ -81,3 +81,16 @@ enemies* (21:13–14). Isaiah's word to Hezekiah took the treasures and some son
 Manasseh himself *carried … to Babylon* (2 Chronicles 33:11); Kings does not. See
 [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 20:17–18;
 21:13–14. WEB 2 Chronicles 33:11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 24:12–16 now ingested
+
+In [[Jehoiachin Taken to Babylon]] the word is done as the table above sets it out, and the passage adds two things. The fulfilment formula,
+*kaʾăšer dibber YHWH*, names no prophet and no verse; Kings has given three later words against Judah (21:10–15; 23:27;
+24:2–3), and the treasures and the *sārîsîm* point to 20:17–18 alone. And *Nothing will be left* (*lōʾ-yiwwāṯēr*, 20:17)
+is answered with a different verb, *lōʾ nišʾar zûlaṯ dallaṯ ʿam-hāʾāreṣ*, *No one remained, except the poorest people of
+the land* (24:14): the word spoke of goods, the event of people. The gold is *cut in pieces* in Kings and carried whole
+in Chronicles and Ezra; flagged on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]].
+Jeremiah's oracle on Coniah, *I will cast you out with your mother who bore you into another country* (Jeremiah 22:26),
+is a second word fulfilled here in its own terms; Kings does not cite it. Source: stored WEB 2 Kings 20:17–18; 24:12–16.
+WEB Jeremiah 22:26 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14.

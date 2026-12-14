@@ -91,6 +91,15 @@ land of Shinar to the house of his god* in Jehoiakim's reign (2 Chronicles 36:7;
 [[Nebuchadnezzar]], [[Chaldea]], and [[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings 20:17; 24:1–7. WEB 2
 Chronicles 36:7; Daniel 1:2 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *From Jerusalem to Babylon* — 2 Kings 24:10–17
+
+*King of Babylon* six times in eight verses. Babylon's king besieges Jerusalem, takes its king *in the eighth year of his
+reign*, and carries the treasures, the king, his mother and wives and officers, the chief men, and ten thousand captives
+*from Jerusalem to Babylon* (24:10–16). Isaiah's *will be carried to Babylon* (20:17) is now done, *as Yahweh had said*
+(24:13). *Bāḇelâ*, *to Babylon*, three times in 24:15–16. From here Babylon is where Judah's king lives, until the last
+verses of the book (25:27–30). See [[Jehoiachin Taken to Babylon]] and
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings 20:17; 24:10–17; 25:27–30.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
@@ -99,6 +108,7 @@ Chronicles 36:7; Daniel 1:2 checked at bible-api.com (`translation=web`), 2026-1
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; *the men of Babylon made Succoth Benoth*
 - [[Envoys from Babylon]] — 2 Kings 20:12, 14, 17–18; *king of Babylon*; *a far country*; *carried to Babylon*
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon*; *the king of Babylon had taken*
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; *carried away Jehoiachin to Babylon*
 
 ## Related places
 
@@ -117,3 +127,4 @@ Chronicles 36:7; Daniel 1:2 checked at bible-api.com (`translation=web`), 2026-1
 - Men from Babylon are settled in the cities of Samaria, and make Succoth Benoth — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]
 - Berodach Baladan's envoys come from here to Hezekiah; Isaiah names it as where Judah's treasures and sons will go — 2 Kings 20:12–18, [[Envoys from Babylon]]
 - Its king Nebuchadnezzar comes up; Jehoiakim his servant, then rebel; all from the brook of Egypt to the Euphrates taken — 2 Kings 24:1, 7, [[Jehoahaz and Jehoiakim]]
+- Jehoiachin, his mother, his house, the treasures, and ten thousand captives carried *from Jerusalem to Babylon* — 2 Kings 24:10–16, [[Jehoiachin Taken to Babylon]]

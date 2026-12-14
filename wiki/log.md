@@ -41576,3 +41576,94 @@ the stored books; 1 Chronicles 3:15–16; 2 Chronicles 33:12–13; 36:1–10, 13
 26:20–23; 35:11; 36:29–32; 46:2; 52:1; Daniel 1:1–2, 7; 2:26; 4:8; 11:20; Isaiah 3:12; 14:4; 53:7; 60:17; Zechariah 9:8;
 Habakkuk 1:6 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 24.8-17 — Jehoiachin Taken to Babylon
+
+Unattended (`/ingest auto`). Created [[Jehoiachin Taken to Babylon]]; people [[Nehushta]] and
+[[Zedekiah (son of Josiah)]]; connections [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]]
+(parallel), [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]
+(idiom), [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]] (thread), and
+[[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]] (tension). Revised: [[2 Kings]] (box
+checked; overview paragraph; eleven theme bullets, five people bullets and two new, two place bullets); people
+[[Jehoiachin]] (a section; forward markers resolved), [[Nebuchadnezzar]], [[Solomon]], [[Jehoiakim]], [[Hamutal]], and
+[[Hezekiah]] (a section each), [[Josiah (son of Amon)]] (related person), [[Achbor (son of Micaiah)]],
+[[Zedekiah (son of Chenaanah)]], and [[Berodach Baladan]] (links to the new pages); places [[Jerusalem]] and [[Babel]]
+(a section and an event each); themes [[Kingship and Empire]], [[The Nations]], [[Names and Naming]],
+[[Wealth and Possessions]], [[Prophecy and Vision]], [[Judgment]], [[War]], [[The Poor and the Vulnerable]],
+[[Land and Sojourning]], [[The Dwelling of God]], and [[Work]] (a section and a key passage each; Land and Sojourning's
+forward marker resolved); connections [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+[[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]],
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]] (markers resolved; a *now ingested* section each),
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]], and
+[[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]] (a section each); passages
+[[Jehoahaz and Jehoiakim]] and [[Envoys from Babylon]] (forward references linked), [[No Smith in Israel]]
+(cross-reference). Indexes: [[books/index|Books]] (2 Kings 54 / 58); people (two new rows in N–Z; six extended);
+places (two extended); themes (eleven extended); connections (one new row each in A–C, D–H, O–S, and T–Z; eight
+extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 680 passages, 688 people, 724 places, 88
+themes, 1516 connections).
+
+Judgment calls: boundary kept as planned, 24:8–17 — Jehoiachin's frame, the siege, the surrender, the treasures, the
+deportation, and Zedekiah's installation; 24:18 opens Zedekiah's own frame. Title kept from the plan; 2 Chronicles
+36:9–10 may need the *(Book)* qualifier on both if the same title is used there. Zedekiah paged now at his naming
+(24:17), as Jehoiachin was at 24:6, and qualified [[Zedekiah (son of Josiah)]] by Jeremiah 1:3 and 37:1 against the
+existing [[Zedekiah (son of Chenaanah)]] and three unpaged men of the name; *Mattaniah* kept as an alias. [[Nehushta]]
+paged, following the other queen mothers; her father Elnathan not paged, following Pedaiah and Jeremiah of Libnah.
+Not paged: the king's wives, officers, princes, mighty men, and *chief men of the land*; Ezekiel, Mordecai,
+Shealtiel, and Zerubbabel (later books); Judah and the temple as places. [[God]] not revised, following the practice of
+the 2 Kings ingests. The surrender idiom, the craftsmen and smiths, and the vessels given connection pages rather than
+folded into the passage page because each joins this pericope to other books by a phrase or a claim the passage page
+cannot settle alone.
+
+Flagged: a **tension** — Jehoiachin's age, eighteen (24:8) against eight (2 Chronicles 36:9); recorded on the passage
+page, Jehoiachin, and the parallel. A **tension** — Zedekiah's kinship, *father's brother* (24:17; Jeremiah 37:1)
+against *his brother* (2 Chronicles 36:10) and *Zedekiah his son* (1 Chronicles 3:16); recorded on the passage page,
+Jehoiachin, Jehoiakim, Zedekiah (son of Josiah), and the parallel. A **tension** of numbers — ten thousand (24:14),
+seven thousand and one thousand (24:16), and Jeremiah 52:28's 3,023; recorded on the passage page and Nebuchadnezzar.
+A **tension** — the vessels of gold *cut in pieces* (24:13) against gold still taken at 25:15, *the valuable vessels*
+brought to Babylon (2 Chronicles 36:10), Belshazzar's golden vessels (Daniel 5:2–3), and Cyrus's 5,400 returned (Ezra
+1:7–11); recorded on the passage page, Solomon, and The Vessels of Gold. A **tension** — *Record this man as childless*
+(Jeremiah 22:30) against Shealtiel (1 Chronicles 3:17; Matthew 1:12); recorded on the passage page and Jehoiachin. A
+**difference of dating**, not resolved — Nebuchadnezzar's eighth year (24:12) against Jeremiah 52:28's seventh.
+Recorded as differences, not flagged: *three months* and *three months and ten days*; Chronicles' *At the return of the
+year*; Matthew 1:11's *Josiah became the father of Jechoniah*; Chronicles' omissions (the mother, the siege, the
+surrender, the exiles, the craftsmen, the poorest, the fulfilment formula, the renaming).
+
+Reported, not adopted: the Babylonian Chronicle's seventh-year entry and the date 16 March 597 BC; accession-year
+reckoning for the seventh and eighth years; Elnathan as Elnathan son of Achbor; the meaning of *Nehushta*; *masgēr* as
+*smith*, *locksmith*, or *builder of fortifications*; the exiles' skills put to use in Babylon; Jeremiah 13:18 as
+Jehoiachin and Nehushta; *Yahweh our righteousness* (Jeremiah 23:6) as a play on Zedekiah's name; Haggai 2:23 as
+reversing Jeremiah 22:24; harmonizations of each tension above. Marked on the pages as the wiki's readings: *Nehushta*
+beside *Nehushtan*; the surrender refused by Hezekiah, made by Jehoiachin, refused by Zedekiah, with the king who went
+out alive at the end; *qiṣṣēṣ* as the empire doing for itself what Judah's kings did to pay it; *none was left* with
+Judah's exception excepted (17:18; 24:14); the craftsmen taken as the Philistines' disarming repeated.
+
+Corrections made while drafting, before publishing: *lōʾ nišʾar* narrowed to the niphal (2 Kings 10:21; 17:18; 24:14),
+the hiphil *he didn't leave* (1 Kings 15:29; 16:11; 2 Kings 10:14; 13:7) being a different form; *dallâ* restricted to
+lemma 1803 b, six verses, the homonym 1803 a (Isaiah 38:12; Song of Solomon 7:5) excluded; Ahaziah of Israel's verdict
+cited as 1 Kings 22:53 (WLC 22:54); a claim that Jerusalem is the first city made the object of *higlâ* in Kings
+removed (Damascus, 16:9); a claim that Nehushta is the only queen mother Kings shows acting after her son's accession
+removed (Bathsheba, 1 Kings 2:19); *the people of the land* at 11:14–20 described as rejoicing and breaking down Baal's
+house, not avenging Joash; the singular *kəḵōl ʾăšer-ʿāśâ ʾāḇîw* claimed only without a father's name between.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas and counts: 5179 *Nəḥuštāʾ* only 2 Kings 24:8;
+5180 *Nəḥuštān* only 18:4; 494 *ʾElnāṯān* at 2 Kings 24:8; Ezra 8:16; Jeremiah 26:22; 36:12, 25; 935 + *hāʿîr* + *bammāṣôr*
+only 2 Kings 24:10; 25:2; Jeremiah 52:5; 4692 in Deuteronomy at 20:19–20; 28:53, 55, 57; 7112 in Kings only 2 Kings
+16:17; 18:16; 24:13 (also 2 Chronicles 28:24); 1540 in 2 Kings at 15:29; 16:9; 17:6, 11, 23, 26–28, 33; 18:11; 24:14–15;
+25:11, 21; 1473 *gôlâ* first in canonical order at 2 Kings 24:14–16; 4525 *masgēr* at 2 Kings 24:14, 16; Isaiah 24:22;
+42:7; Jeremiah 24:1; 29:2; Psalm 142:8, with 2796 only in the four 24:14–16 / Jeremiah verses; 3808 + niphal 7604 in
+Kings at 2 Kings 10:21; 17:18; 24:14; 1803 b at Genesis 41:19; 2 Kings 24:14; 25:12; Jeremiah 40:7; 52:15–16; *ʾêlê
+hāʾāreṣ* only 2 Kings 24:15 (Qere); Ezekiel 17:13; 1730 *dôḏ* at 2 Kings 24:17 and in sixteen other verses in the sense
+of *uncle* (Leviticus 10:4; 20:20; 25:49; Numbers 36:11; 1 Samuel 10:14–16; 14:50; Esther 2:7, 15; Jeremiah 32:7–12; 1
+Chronicles 27:32; Amos 6:10); 6667 *Ṣiḏqiyyāhû* in sixty-two verses; 4983 *Mattanyâ* for the king only 24:17; 3318 with
+413/5921 and a king at 1 Samuel 11:3, 10; 1 Kings 20:31; 2 Kings 18:31; 24:12; Isaiah 36:16; Jeremiah 38:17–18.
+Kethiv/Qere: 24:10 *ʿlh* / *ʿālû*; 24:14 *ʿśrh* / *ʿăśereṯ*; 24:15 *ʾwly* / *ʾêlê*; the WEB follows the Qere each time.
+
+Versification: WEB and WLC agree in 24:8–17 (1 Kings 22:53 is WLC 22:54; 2 Kings 12:11 is WLC 12:12; Psalm 142:7 is WLC
+142:8; Song of Solomon 7:5 is WLC 7:6; Nehemiah 10:1 is WLC 10:2). WEB from the stored books; 1 Chronicles 3:15–17; 2
+Chronicles 36:7, 9–10, 18; Jeremiah 1:3; 13:18–19; 21:9; 22:24–30; 23:5–6; 24:1; 26:22; 27:16–22; 28:3–4; 29:1–2; 36:12;
+37:1; 38:17–18; 52:28–30; Ezekiel 1:1–3; 17:11–14; 40:1; Esther 2:5–6; Daniel 1:2; 5:2–3; Ezra 1:7–11; 8:16; Haggai
+2:23; Matthew 1:11–12 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean
+(baseline 50 not-yet-started book pages).

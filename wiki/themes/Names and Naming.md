@@ -691,6 +691,17 @@ renaming is in the WLC only here, at Zedekiah's renaming by Babylon (24:17), and
 [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]] and
 [[Jehoahaz and Jehoiakim]]. Source: stored WEB Genesis 41:45; 2 Kings 23:34; 24:17.
 
+### *Changed his name to Zedekiah* — 2 Kings 24:17
+
+*The king of Babylon made Mattaniah … king in his place, and changed his name to Zedekiah* (24:17). *Mattanyâ*, *gift of
+Yahweh*, becomes *Ṣiḏqiyyāhû*, *Yahweh is righteousness* — the second overlord's renaming in eight verses of Kings'
+narrative, with the same verb, *sāḇaḇ* with *šēm* (23:34). Jeremiah's *Yahweh our righteousness* (Jeremiah 23:6) is
+commonly read as a play on the king's name (reported, not adopted). The same pericope names the queen mother *Nəḥuštāʾ*
+(24:8), in the WLC only here, beside *Nəḥuštān* (18:4), also only once; the echo is the wiki's. See
+[[Jehoiachin Taken to Babylon]], [[Zedekiah (son of Josiah)]], [[Nehushta]], and
+[[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]]. Source: stored WEB 2 Kings
+18:4; 23:34; 24:8, 17. WEB Jeremiah 23:5–6 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -927,6 +938,7 @@ renaming is in the WLC only here, at Zedekiah's renaming by Babylon (24:17), and
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; *he called it Nehushtan*.
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7; *I will put my name*; *Hephzibah*.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:34; Eliakim renamed Jehoiakim by Pharaoh Necoh; the queen mothers' names (23:31, 36).
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8, 17; Mattaniah renamed Zedekiah; *Nehushta*.
 
 ## Related themes
 

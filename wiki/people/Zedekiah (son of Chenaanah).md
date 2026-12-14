@@ -5,8 +5,8 @@ tags: [person]
 ---
 # Zedekiah (son of Chenaanah)
 
-One of the prophets at Ahab's court, *Zedekiah the son of Chenaanah* (1 Kings 22:11, 24). Qualified against Zedekiah,
-the last king of Judah (2 Kings 24:17), and the other men of the name, none of whom has a page yet.
+One of the prophets at Ahab's court, *Zedekiah the son of Chenaanah* (1 Kings 22:11, 24). Qualified against
+[[Zedekiah (son of Josiah)]], the last king of Judah (2 Kings 24:17), and the other men of the name, who have no pages.
 
 ## Overview
 

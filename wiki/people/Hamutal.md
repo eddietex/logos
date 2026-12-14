@@ -31,17 +31,25 @@ Source: stored WEB 2 Kings 8:22; 23:30–36; 24:18. WEB Jeremiah 1:1; 22:26; 52:
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 2537 only at 2
 Kings 23:31; 24:18; Jeremiah 52:1; lemma 3841 (*Libnah*) with Hamutal in the same three verses.
 
+### *Mattaniah … changed his name to Zedekiah* — 2 Kings 24:17
+
+Her second son is made king by the king of Babylon, *Mattaniah, Jehoiachin's father's brother*, and renamed Zedekiah
+(24:17); his frame, which names her again, follows (24:18, stored WEB; not yet ingested). Both her sons were set aside
+or set up by a foreign king — Jehoahaz bound by Pharaoh, Zedekiah made king by Babylon. See [[Jehoiachin Taken to Babylon]]
+and [[Zedekiah (son of Josiah)]]. Source: stored WEB 2 Kings 23:33; 24:17–18.
+
 ## Timeline / key events
 - Named as Jehoahaz's mother at his accession — 2 Kings 23:31, [[Jehoahaz and Jehoiakim]]
 - Named as Zedekiah's mother — 2 Kings 24:18 *(stored WEB; not yet ingested)*
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31; *Hamutal the daughter of Jeremiah of Libnah*
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:17; her son Mattaniah made king and renamed
 
 ## Related people
 - [[Josiah (son of Amon)]] — her husband
 - [[Jehoahaz (son of Josiah)]] — her son (23:31)
-- Zedekiah — her son (24:18); no page yet
+- [[Zedekiah (son of Josiah)]] — her son (24:17–18)
 - [[Jehoiakim]] — Josiah's son by [[Zebidah]] (23:36)
 - [[Jedidah]] — Josiah's mother, the queen mother before her (22:1)
 - Jeremiah of Libnah — her father (23:31); no page

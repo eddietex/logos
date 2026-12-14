@@ -192,6 +192,8 @@ fought with exactly the weapons this one counts.
 - 1 Samuel 18:4; 21:8–9 — Jonathan's sword given to David; Goliath's sword at Nob — [[Jonathan Loves David]], [[David at Nob]]
 - Joshua 4:3, 9 — *maṣṣāḇ*, where the priests' feet stood
 - Genesis 32:22 — *maʿăḇar*, the ford of the Jabbok
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14, 16; *all the craftsmen and the smiths* carried to Babylon
+- [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]
 
 ## Notes
 

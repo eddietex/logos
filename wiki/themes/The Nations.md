@@ -1121,6 +1121,13 @@ Moabites, and Ammonites (24:2). The nations whose abominations Manasseh exceeded
 sentence pronounced on him. See [[Jehoahaz and Jehoiakim]], [[Chaldea]], and [[Nebuchadnezzar]]. Source: stored WEB 2
 Kings 21:9; 23:33–24:7.
 
+### *The servants of Nebuchadnezzar king of Babylon came up* — 2 Kings 24:10–17
+
+Babylon decides Judah's king, its treasury, and its people: the siege by *the servants of Nebuchadnezzar*, the king come
+in person, the treasures carried out, ten thousand captives, *the poorest people of the land* left, and a king of
+Babylon's making (24:10–17). The bands of the nations sent in Jehoiakim's day (24:2) give way to the empire itself. See
+[[Jehoiachin Taken to Babylon]] and [[Nebuchadnezzar]]. Source: stored WEB 2 Kings 24:2, 10–17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1526,6 +1533,7 @@ Kings 21:9; 23:33–24:7.
 - [[Envoys from Babylon]] — 2 Kings 20:12–18; a king of Babylon's envoys *from a far country*; Babylon named as Judah's exile.
 - [[Manasseh King of Judah]] — 2 Kings 21:2, 9, 11; worse than the nations cast out.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:2, 7; Egypt and Babylon over Judah; the bands of four nations sent against it.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; Babylon besieges, empties, deports, and appoints.
 
 ## Related themes
 

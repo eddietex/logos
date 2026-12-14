@@ -14,9 +14,9 @@ King of Judah, son of Jehoiakim. Unqualified: no other person bears the name. *J
 
 Named first in his father's closing frame: *So Jehoiakim slept with his fathers, and Jehoiachin his son reigned in his
 place* (24:6). Paged at this first naming, as [[Jehoahaz (son of Josiah)]] was at 23:30. His own reign — eighteen years
-old, three months, his mother *Nehushta the daughter of Elnathan of Jerusalem*, the surrender to Nebuchadnezzar, and the
-first deportation (24:8–16) — is the next pericope (stored WEB; not yet ingested), and his release from prison in the
-thirty-seventh year of his captivity closes the book (25:27–30).
+old, three months, his mother [[Nehushta]], the surrender to Nebuchadnezzar, and the first deportation (24:8–16) — is
+told in [[Jehoiachin Taken to Babylon]], and his release from prison in the thirty-seventh year of his captivity closes
+the book (25:27–30, stored WEB; not yet ingested).
 
 **A tension recorded at his accession**, both claims: Jeremiah says of Jehoiakim *He will have no one to sit on David's
 throne* (Jeremiah 36:30), and Kings says *Jehoiachin his son reigned in his place* (24:6). The proposal that *sit* means
@@ -26,25 +26,73 @@ an enduring reign — Jehoiachin's lasted three months (24:8) — is reported, n
 right hand, yet would I pluck you from there … Record this man as childless, a man who will not prosper in his days; for
 no more will a man of his offspring prosper, sitting on David's throne* (Jeremiah 22:24, 30) *(not yet ingested; WEB
 checked)*. Chronicles makes him *eight years old when he began to reign* and gives *three months and ten days* (2
-Chronicles 36:9) against Kings' eighteen and three months (24:8); recorded for the next pericope.
+Chronicles 36:9) against Kings' eighteen and three months (24:8); flagged below.
 
 Source: stored WEB 2 Kings 24:6–16; 25:27–30. WEB 1 Chronicles 3:16; 2 Chronicles 36:8–10; Jeremiah 22:24–30; 36:30
 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14: lemma 3078 at 2 Kings 24:6, 8, 12, 15; 25:27; 2 Chronicles 36:8–9; Jeremiah 52:31; lemma 3204 (*Yəḵonyâ*) at
 1 Chronicles 3:16–17; Esther 2:6; Jeremiah 24:1; 27:20; 28:4; 29:2.
 
+### *He went out to the king of Babylon* — 2 Kings 24:8–17
+
+Eighteen, three months *in Jerusalem*, his mother [[Nehushta]] *the daughter of Elnathan of Jerusalem*; evil *according
+to all that his father had done* — *his father*, singular, after the plural *his fathers* of Josiah's two sons (24:8–9;
+23:32, 37). *At that time* Nebuchadnezzar's servants besiege the city and the king of Babylon comes in person; Jehoiachin
+*went out to the king of Babylon, he, and his mother, and his servants, and his princes, and his officers*, and is taken
+*in the eighth year of his reign*, Nebuchadnezzar's (24:10–12). The treasuries are emptied and Solomon's gold cut in
+pieces, *as Yahweh had said* (24:13); *all Jerusalem* goes into exile, ten thousand, the craftsmen and the smiths, *No one
+remained, except the poorest people of the land* (24:14); the king goes with *the king's mother, the king's wives, his
+officers, and the chief men of the land* (24:15). His uncle Mattaniah is made king in his place and renamed
+[[Zedekiah (son of Josiah)]] (24:17).
+
+He is the one king of Judah in Kings who *goes out* to a besieging king, the act the Rabshakeh demanded of Hezekiah
+(18:31) and Jeremiah urged on Zedekiah (Jeremiah 38:17–18); and he is the king alive at the end of the book (25:27–30).
+The contrast is the wiki's reading; see
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]].
+
+**Flagged as tensions**, both claims recorded each time: his age, eighteen (24:8) against eight (2 Chronicles 36:9);
+Zedekiah his *father's brother* (24:17) against *his brother* (2 Chronicles 36:10) and *Zedekiah his son* (1 Chronicles
+3:16); and the line — Jeremiah's *Record this man as childless … no more will a man of his offspring prosper, sitting on
+David's throne* (Jeremiah 22:30) against *The sons of Jeconiah, the captive: Shealtiel his son* (1 Chronicles 3:17) and
+*Jechoniah became the father of Shealtiel* (Matthew 1:12). That *childless* is defined by the next line, *no … offspring …
+sitting on David's throne*, is proposed (reported, not adopted). Matthew also makes him Josiah's son (Matthew 1:11)
+against Kings' *Jehoiachin his son* of Jehoiakim (24:6); recorded as a difference, a telescoped genealogy proposed
+(reported, not adopted). See [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]].
+
+**The exile's calendar.** Kings dates his release *in the thirty-seventh year of the captivity of Jehoiachin* (25:27),
+and Ezekiel dates his first vision *the fifth year of king Jehoiachin's captivity* (Ezekiel 1:2). Jeremiah's figs and his
+letter are dated *after* Jeconiah's departure with *the craftsmen and smiths* (Jeremiah 24:1; 29:2); Hananiah promises his
+return within two years (28:4); Mordecai's ancestor went *with the captives who had been carried away with Jeconiah*
+(Esther 2:6). Jeremiah's signet — *though Coniah … were the signet on my right hand, yet would I pluck you from there*
+(Jeremiah 22:24) — is commonly read as reversed in Haggai's word to his grandson Zerubbabel, *I … will make you as a
+signet* (Haggai 2:23) (reported, not adopted). All not yet ingested; WEB checked.
+
+Source: stored WEB 2 Kings 18:31; 23:32, 37; 24:6–17; 25:27–30. WEB 1 Chronicles 3:15–17; 2 Chronicles 36:9–10;
+Jeremiah 22:24–30; 24:1; 28:3–4; 29:1–2; 38:17–18; Ezekiel 1:1–3; Esther 2:5–6; Haggai 2:23; Matthew 1:11–12 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Succeeds his father — 2 Kings 24:6, [[Jehoahaz and Jehoiakim]]
-- His reign and surrender — 2 Kings 24:8–16 *(stored WEB; not yet ingested)*
+- His reign, surrender, and deportation to Babylon — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]
 - Released from prison in Babylon — 2 Kings 25:27–30 *(stored WEB; not yet ingested)*
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:6; *Jehoiachin his son reigned in his place*
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–17; *went out to the king of Babylon*; *carried away Jehoiachin to Babylon*
+- [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]]
+- [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]
+- [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
+- [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]]
+- [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]
 
 ## Related people
 - [[Jehoiakim]] — his father (24:6)
 - [[Josiah (son of Amon)]] — his grandfather
-- [[Nebuchadnezzar]] — king of Babylon in his father's reign (24:1)
+- [[Nebuchadnezzar]] — king of Babylon in his father's reign (24:1); besieges Jerusalem and carries him away (24:10–15)
+- [[Nehushta]] — his mother (24:8, 12, 15)
+- [[Zedekiah (son of Josiah)]] — his father's brother, made king in his place (24:17)
 
 ## Themes associated
 - [[Kingship and Empire]] — the succession in the house of David (24:6)
+- [[Land and Sojourning]] — the first exile of Jerusalem, *from Jerusalem to Babylon* (24:15)
+- [[Names and Naming]] — *Jeconiah* and *Coniah*; the uncle renamed in his place (24:17)

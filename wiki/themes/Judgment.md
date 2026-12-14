@@ -1692,6 +1692,14 @@ Exodus to Joshua, of the march and the entry. See [[Jehoahaz and Jehoiakim]],
 [[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]], and
 [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 23:27; 24:2–4.
 
+### *He carried away all Jerusalem* — 2 Kings 24:10–16
+
+The reason was given three times before the event — after Manasseh (21:10–15), after Josiah (23:26–27), and with the
+bands (24:3–4) — and the first exile of Jerusalem follows without a fourth: *At that time … the city was besieged*
+(24:10). *Lōʾ nišʾar*, *none was left*, said of Israel's fall with Judah as the exception (*none left but the tribe of
+Judah only*, 17:18), is said now of Judah with the poorest as the exception (24:14). See [[Jehoiachin Taken to Babylon]] and
+[[Why Israel Was Exiled]]. Source: stored WEB 2 Kings 17:18; 21:10–15; 23:26–27; 24:3–4, 10–16.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2198,6 +2206,7 @@ Exodus to Joshua, of the march and the entry. See [[Jehoahaz and Jehoiakim]],
 - [[Josiah's Reform]] — 2 Kings 23:15–20; the word against Bethel's altar carried out by the king it named.
 - [[Josiah's Passover and Death]] — 2 Kings 23:26–27; the wrath not turned; Judah, the city, and the house to be cast off.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2–4; the bands sent *to destroy it*; *at the commandment of Yahweh*; *Yahweh would not pardon*.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the first exile of Jerusalem; *No one remained, except the poorest people of the land*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

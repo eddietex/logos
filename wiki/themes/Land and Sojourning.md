@@ -1397,7 +1397,7 @@ his own vine and fig tree, as in Solomon's days (18:31; 1 Kings 4:25). See [[Sen
 Until now the exile in Kings has been Israel's, *carried … away to Assyria* (17:6, 23). Isaiah's word to Hezekiah is
 the first time Kings names where Judah will go: *all that is in your house … will be carried to Babylon*, and the
 king's sons to *the palace of the king of Babylon* (20:17–18). The word sends goods and sons, not yet the people; the
-people's exile follows in 24:14–16 and 25:11 (stored WEB; not yet ingested). See [[Envoys from Babylon]] and
+people's exile follows in 24:14–16 (in [[Jehoiachin Taken to Babylon]]) and 25:11 (stored WEB; not yet ingested). See [[Envoys from Babylon]] and
 [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
 
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
@@ -1408,6 +1408,18 @@ The promise Manasseh's image violates included the land: *I will not cause the f
 of the land which I gave their fathers, if only they will observe to do* (21:8). Nathan's *be moved no more* (2 Samuel
 7:10) had no *if*; this one does, and the next sentence is *But they didn't listen* (21:9). The oracle then gives the
 remnant *into the hands of their enemies* (21:14). See [[Manasseh King of Judah]]. Source: stored WEB 2 Samuel 7:10; 2 Kings 21:8–14.
+
+### *He carried them into captivity from Jerusalem to Babylon* — 2 Kings 24:14–16
+
+The people's exile Isaiah's word did not yet name (20:17–18) begins: *He carried away all Jerusalem* (24:14), the king
+and his house *from Jerusalem to Babylon* (24:15), ten thousand in all. *Gôlâ*, *the captivity*, *the body of exiles*,
+enters Scripture in canonical order in these three verses (24:14–16); Ezekiel and Ezra will name the community in Babylon
+by it (Ezekiel 1:1; 3:11, 15; Ezra 1:11; 2:1). Jeremiah's word to Coniah — *into another country, where you were not
+born; and there you will die* (Jeremiah 22:26) — is the sojourn without return. The exile also receives its calendar
+here: *the fifth year of king Jehoiachin's captivity* (Ezekiel 1:2), *the thirty-seventh year of the captivity of
+Jehoiachin* (25:27). See [[Jehoiachin Taken to Babylon]]. Source: stored WEB 2 Kings 20:17–18; 24:14–16; 25:27. WEB Jeremiah 22:26; Ezekiel
+1:1–3 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14: lemma 1473 first at 2 Kings 24:14 in canonical order.
 
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
@@ -1924,6 +1936,7 @@ remnant *into the hands of their enemies* (21:14). See [[Manasseh King of Judah]
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:31–32; *a land like your own land*; Deuteronomy's good land offered as exile.
 - [[Envoys from Babylon]] — 2 Kings 20:17–18; Babylon first named as the place of Judah's exile.
 - [[Manasseh King of Judah]] — 2 Kings 21:8, 14; the feet that will not wander, *if only*; the remnant given to enemies.
+- [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14–16; *all Jerusalem* carried away; *gôlâ* enters Scripture.
 
 ## Related themes
 
