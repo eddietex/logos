@@ -14,7 +14,7 @@ tags: [connection]
   — [[Solomon's Prayer of Dedication]]
 - **2 Kings 5:18** — *In this thing may Yahweh pardon your servant … may Yahweh pardon your servant in this thing.* —
   [[Naaman Healed]]
-- **2 Kings 24:4** *(not yet ingested; stored WEB)* — *for he filled Jerusalem with innocent blood, and Yahweh would not
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 24:4** — *for he filled Jerusalem with innocent blood, and Yahweh would not
   pardon.*
 
 ## Analysis
@@ -44,3 +44,13 @@ refusal. See [[Forgiveness]], [[Idolatry]], [[The Nations]], [[Naaman the Syrian
 
 Source: stored WEB 1 Kings 8:30–50; 2 Kings 5:15–19; 24:3–4. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: 5545 in Kings only 1 Kings 8:30, 34, 36, 39, 50; 2 Kings 5:18; 24:4.
+
+### 2 Kings 24:4 now ingested
+
+In [[Jehoahaz and Jehoiakim]] *Yahweh would not pardon* follows *at the commandment of Yahweh … to remove them out of his
+sight* (24:3), the phrase of the sentence after Josiah (23:27). Solomon had asked that when the people *sin against
+you … and you are angry with them … if they return to you with all their heart … then hear … and forgive your people*
+(1 Kings 8:46–50). Josiah returned *with all his heart* (23:25), and the refusal is recorded after him. The verb's other
+negated use in the Torah with *ʾāḇâ*, *Yahweh will not pardon him* (Deuteronomy 29:20), is recorded on
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source: stored WEB Deuteronomy 29:20; 1 Kings
+8:46–50; 2 Kings 23:25–27; 24:3–4.

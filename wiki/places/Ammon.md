@@ -255,6 +255,12 @@ The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother 
 [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:1, 5, 7, 33;
 14:21, 31. WEB 2 Kings 23:13 checked at bible-api.com, 2026-12-11.
 
+### *Bands of the children of Ammon* — 2 Kings 24:2
+
+Named last of the four raiding peoples Yahweh sends *against Judah to destroy it* in Jehoiakim's reign (24:2), ten verses
+after Josiah defiled the high place Solomon built for *Milcom the abomination of the children of Ammon* (23:13). See
+[[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings 23:13; 24:2.
+
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 5, 7; Ammonite wives; Milcom and Molech, *the abomination of the
   Ammonites*.
@@ -293,6 +299,7 @@ The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother 
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Milcom the god of the children of Ammon*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 31; *His mother's name was Naamah the Ammonitess*.
 - [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*, his high place before Jerusalem defiled
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the children of Ammon*
 
 ## Related places
 
@@ -317,3 +324,4 @@ The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother 
 - Solomon's high place for Milcom (11:7 has *Molech*) on the hill east of Jerusalem, torn down by Josiah —
   1 Kings 11:7; 2 Kings 23:13, [[Solomon's Wives Turn His Heart]]
 - Sentenced to the fate of Gomorrah — Zephaniah 2:9
+- Its bands sent by Yahweh against Judah — 2 Kings 24:2, [[Jehoahaz and Jehoiakim]]

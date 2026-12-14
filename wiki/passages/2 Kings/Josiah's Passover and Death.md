@@ -42,8 +42,8 @@ The closing frame comes before the death (23:28), and the death is told in one v
 Egypt*, goes up toward the king of Assyria *to the river Euphrates*; Josiah goes to meet him; *Pharaoh Necoh killed him
 at Megiddo, when he had seen him* (23:29). His servants bring him home *in a chariot dead from Megiddo* and bury him *in
 his own tomb*, and *the people of the land* take [[Jehoahaz (son of Josiah)]], *anointed him, and made him king in his
-father's place* (23:30). Jehoahaz's reign, Necoh's return, and Jehoiakim are the next pericope (23:31–24:7, stored WEB;
-not yet ingested).
+father's place* (23:30). Jehoahaz's reign, Necoh's return, and Jehoiakim are the next pericope,
+[[Jehoahaz and Jehoiakim]] (23:31–24:7).
 
 **The Passover by the book (23:21).** *Kakkāṯûḇ ʿal sēp̄er habbərîṯ hazzeh*, *as it is written in this book of the
 covenant*: the command cites the book read at the covenant two verses earlier (23:2), and in the WLC *sēp̄er habbərîṯ*
@@ -161,7 +161,7 @@ not against him, is the usual historical reading, from the Babylonian chronicles
 neither the king of Assyria nor Necoh's purpose, and Chronicles has *to fight against Carchemish by the Euphrates* (2
 Chronicles 35:20). *Nəhar-pərāṯ*, *the river Euphrates*, is in the WLC in twelve verses: the bounds of the promised
 land (Genesis 15:18; Deuteronomy 1:7; 11:24; Joshua 1:4), David's campaign (2 Samuel 8:3), here, the note of Egypt's
-loss of everything *from the brook of Egypt to the river Euphrates* (24:7, stored WEB; not yet ingested), and
+loss of everything *from the brook of Egypt to the river Euphrates* (24:7, [[Jehoahaz and Jehoiakim]]), and
 Jeremiah's oracle on Necoh's army *by the river Euphrates in Carchemish* (Jeremiah 46:2). The border promised to Abram
 is where Egypt and Assyria meet.
 
@@ -200,7 +200,7 @@ The people who made Josiah king at eight after Amon was killed (21:24) make his 
 *made king* the phrase is in the WLC only at these two verses and Chronicles' copies (2 Chronicles 33:25; 36:1). They
 also *anointed him*, which Chronicles omits (36:1): the last anointing of a king in Kings, after Solomon (1 Kings
 1:39), Jehu (2 Kings 9:6), and Joash (11:12). Jehoahaz is not the eldest; Kings will give his age as twenty-three
-(23:31) and Jehoiakim's as twenty-five (23:36, both stored WEB; not yet ingested). Why the people passed over the elder
+(23:31) and Jehoiakim's as twenty-five (23:36, both in [[Jehoahaz and Jehoiakim]]). Why the people passed over the elder
 son Kings does not say; that they chose the son opposed to Egypt is proposed (reported, not adopted). Jeremiah calls
 him *Shallum the son of Josiah … who reigned instead of Josiah his father, and who went out of this place* (Jeremiah
 22:11), and says *Don't weep for the dead … but weep bitterly for him who goes away* (22:10). See
@@ -294,7 +294,7 @@ him *Shallum the son of Josiah … who reigned instead of Josiah his father, and
 - [[The Golden Calf]] — Exodus 32:12; *Turn from your fierce wrath*
 - [[The Sin of Achan]] — Joshua 7:26; *Yahweh turned from the fierceness of his anger*
 - 2 Chronicles 30:1–27; 34:3, 30; 35:1–27; 36:1; Jeremiah 4:8; 22:10–12, 15–16; 46:2; Zechariah 12:11; Jonah 3:9; Isaiah 33:8 *(not yet ingested; WEB checked)*
-- 2 Kings 23:31–24:7 *(stored WEB; not yet ingested)* — Jehoahaz's reign, Necoh's return, and Jehoiakim
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31–24:7; Jehoahaz's reign, Necoh's return, and Jehoiakim
 
 ## Notes
 
@@ -307,4 +307,4 @@ Jeremiah's word on Josiah, *Didn't your father eat and drink, and do justice and
 him. He judged the cause of the poor and needy … Wasn't this to know me?* (Jeremiah 22:15–16), is said to Jehoiakim and
 is the only description of Josiah outside Kings and Chronicles; recorded here, not yet ingested.
 
-Not yet ingested and referred to above: 2 Kings 23:31–24:7 (stored WEB).
+2 Kings 23:31–24:7, referred to above, is now ingested as [[Jehoahaz and Jehoiakim]].

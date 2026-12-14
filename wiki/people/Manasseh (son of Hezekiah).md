@@ -103,6 +103,20 @@ city and the house cast off (23:27). See [[Josiah's Passover and Death]] and
 familiar spirits, the wizards* (23:24), the pair Manasseh *dealt with* (21:6). Source: stored WEB 1 Kings 15:30; 21:22; 2
 Kings 21:6, 10–15; 23:24–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *For the sins of Manasseh … and also for the innocent blood that he shed* — 2 Kings 24:3–4
+
+In Jehoiakim's reign, after the bands of Chaldeans, Syrians, Moabites, and Ammonites are sent *according to Yahweh's
+word, which he spoke by his servants the prophets* (24:2): *Surely at the commandment of Yahweh this came on Judah, to
+remove them out of his sight, for the sins of Manasseh, according to all that he did, and also for the innocent blood
+that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon* (24:3–4). The last time Kings
+names him, and the only verse after his reign that takes up the innocent blood of 21:16. *Yahweh would not pardon* —
+*ʾāḇâ* with *sālaḥ* — is in the WLC only here and at Deuteronomy 29:20. Chronicles, which tells his repentance (2
+Chronicles 33:12–13), has no such recall (36:5–8). See [[Jehoahaz and Jehoiakim]],
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]], and
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]. Source: stored WEB Deuteronomy 29:20; 2 Kings
+21:16; 24:2–4. WEB 2 Chronicles 33:12–13; 36:5–8 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 20:21, [[Envoys from Babylon]]
 - Reigns fifty-five years; rebuilds the high places, serves Baal and the army of the sky, passes his son through the
@@ -112,7 +126,7 @@ Kings 21:6, 10–15; 23:24–27. Hebrew WLC (OpenScriptures morphhb), all 39 fil
   repentance, and his reform
 - His altars, his Asherah, and Topheth removed by Josiah — 2 Kings 23:4–12, [[Josiah's Reform]]
 - Named as the cause of the wrath not turned — 2 Kings 23:26, [[Josiah's Passover and Death]]
-- Named as the cause of the fall — 2 Kings 24:3–4; Jeremiah 15:4 *(not yet ingested)*
+- Named as the cause of the fall — 2 Kings 24:3–4, [[Jehoahaz and Jehoiakim]]; Jeremiah 15:4 *(not yet ingested)*
 
 ## Appears in
 - [[Envoys from Babylon]] — 2 Kings 20:21; *Manasseh his son reigned in his place*
@@ -127,6 +141,7 @@ Kings 21:6, 10–15; 23:24–27. Hebrew WLC (OpenScriptures morphhb), all 39 fil
 - [[Josiah's Passover and Death]] — 2 Kings 23:24, 26; the familiar spirits and wizards removed; *all the provocation with which Manasseh had provoked him*
 - [[The Provocation with Which He Provoked - 1 Kings 15.30, 21.22, and 2 Kings 23.26]]
 - [[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:3–4; *for the sins of Manasseh*; the innocent blood; *Yahweh would not pardon*
 
 ## Related people
 - [[Hezekiah]] — his father (20:21)

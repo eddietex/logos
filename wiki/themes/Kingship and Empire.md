@@ -1959,9 +1959,20 @@ him* (23:25), is followed by the frame (23:28) and a death decided between empir
 against the king of Assyria to the river Euphrates; and king Josiah went against him; and Pharaoh Necoh killed him at
 Megiddo* (23:29). The people of the land, who made him king (21:24), *took Jehoahaz the son of Josiah, and anointed him,
 and made him king in his father's place* (23:30) — the last anointing of a king in Kings. From here the kings of Judah
-are made and unmade by Egypt and Babylon (23:33–24:17, stored WEB; not yet ingested). See [[Josiah's Passover and Death]], [[Necoh]],
+are made and unmade by Egypt and Babylon (23:33–24:17; the first part in [[Jehoahaz and Jehoiakim]]). See [[Josiah's Passover and Death]], [[Necoh]],
 [[Jehoahaz (son of Josiah)]], and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB
 2 Kings 21:24; 23:25–30.
+
+### *Pharaoh Necoh made Eliakim … king*; *Nebuchadnezzar king of Babylon came up* — 2 Kings 23:31–24:7
+
+The people's king lasts three months. Pharaoh Necoh binds Jehoahaz *at Riblah in the land of Hamath, that he might not
+reign in Jerusalem*, fines the land, makes Eliakim king *in the place of Josiah his father*, and *changed his name to
+Jehoiakim* (23:33–34); Judah's king raises Pharaoh's silver from the people (23:35). Then Babylon: *Nebuchadnezzar king of
+Babylon came up, and Jehoiakim became his servant three years. Then he turned and rebelled against him* (24:1). The
+closing note hands the whole span of Abram's promise to the new empire: *the king of Babylon had taken, from the brook of
+Egypt to the river Euphrates, all that belonged to the king of Egypt* (24:7). See [[Jehoahaz and Jehoiakim]],
+[[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]], and
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB 2 Kings 23:31–24:7.
 
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
@@ -2363,6 +2374,7 @@ are made and unmade by Egypt and Babylon (23:33–24:17, stored WEB; not yet ing
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 17–18; the longest reign; no synchronism; *Amon his son reigned in his place*.
 - [[Amon King of Judah]] — 2 Kings 21:23–24; killed by his servants in his second year; the people of the land make Josiah king.
 - [[Josiah's Passover and Death]] — 2 Kings 23:25, 29–30; *no king like him*; killed by Pharaoh Necoh; Jehoahaz anointed by the people of the land.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:7; a king bound and another made and renamed by Pharaoh; Babylon's servant and rebel; Egypt's reach ended.
 
 ## Related themes
 

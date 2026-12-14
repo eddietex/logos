@@ -569,6 +569,14 @@ to it dead from Megiddo and buried *in his own tomb* (23:30). See [[Josiah's Pas
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Deuteronomy 16:5–6;
 1 Kings 11:32, 36; 14:21; 2 Kings 23:21–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *He filled Jerusalem with innocent blood* — 2 Kings 23:31–24:7
+
+Two kings reign *in Jerusalem*, three months and eleven years (23:31, 36), and Necoh binds the first at Riblah *that he
+might not reign in Jerusalem* (23:33). The reason for the bands sent against Judah is given as Manasseh's sins *and also
+… the innocent blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon* (24:4) —
+the city's filling of 21:16 remembered at the end. See [[Jehoahaz and Jehoiakim]] and
+[[From One End to Another - 2 Kings 10.21 and 21.16]]. Source: stored WEB 2 Kings 21:16; 23:31–24:4.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -672,6 +680,7 @@ to it dead from Megiddo and buried *in his own tomb* (23:30). See [[Josiah's Pas
 - [[The Book of the Law Found]] — 2 Kings 22:1, 14, 16–20; *he reigned thirty-one years in Jerusalem*; Huldah *in the second quarter*; *evil on this place*.
 - [[Josiah's Reform]] — 2 Kings 23:1–20; the covenant at the house; the vessels burned *outside of Jerusalem*; *he returned to Jerusalem*
 - [[Josiah's Passover and Death]] — 2 Kings 23:23–24, 27, 30; the Passover *in Jerusalem*; *this city which I have chosen* cast off; the king brought home dead
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31, 33, 36; 24:4; *that he might not reign in Jerusalem*; *filled Jerusalem with innocent blood*
 
 ## Related places
 
@@ -766,3 +775,4 @@ to it dead from Megiddo and buried *in his own tomb* (23:30). See [[Josiah's Pas
 - Manasseh reigns fifty-five years; altars in the temple and its courts; the image of Asherah; the prophets' word that the city will be wiped as a dish; innocent blood; Manasseh buried in the garden of his house (2 Kings 21:1–18)
 - Josiah reads the book of the covenant in Yahweh's house and makes the covenant by the pillar; the temple and city cleared of Baal, the Asherah, the army of the sky, the horses of the sun, and the altars — 2 Kings 23:1–14, [[Josiah's Reform]]
 - The Passover kept in the eighteenth year; the sentence that the chosen city and the house will be cast off; Josiah brought from Megiddo and buried — 2 Kings 23:21–30, [[Josiah's Passover and Death]]
+- Jehoahaz reigns three months and Jehoiakim eleven years; the city remembered as filled with innocent blood — 2 Kings 23:31–24:4, [[Jehoahaz and Jehoiakim]]

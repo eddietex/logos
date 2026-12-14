@@ -102,6 +102,13 @@ In the Hebrew *ʾayyê ʾĕlōhê* becomes *ʾayyô meleḵ*. Hamath stands firs
 Source: stored WEB 2 Kings 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Riblah in the land of Hamath* — 2 Kings 23:33
+
+*Pharaoh Necoh put him in bonds at Riblah in the land of Hamath, that he might not reign in Jerusalem* (23:33). The land
+whose entrance marked Israel's northern border (14:25) holds the camp where Egypt, and after it Babylon (25:6, 20–21,
+stored WEB; not yet ingested), settles the fate of Judah's kings. See [[Riblah (Hamath)]] and [[Jehoahaz and Jehoiakim]].
+Source: stored WEB 2 Kings 14:25; 23:33; 25:6, 20–21.
+
 ## Appears in
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
   Judah*, recovered.
@@ -116,6 +123,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; settlers from Hamath; *the men of Hamath made Ashima*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Where are the gods of Hamath, and of Arpad?*
 - [[Hezekiah's Prayer]] — 2 Kings 19:13; *Where is the king of Hamath?*
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33; *Riblah in the land of Hamath*
 
 ## Related places
 
@@ -124,6 +132,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Wilderness of Zin]] — the south end of the same verse
 - [[Zobah]] — whose king *had wars with Toi* (2 Samuel 8:10)
 - [[Damascus]] — recovered with it (2 Kings 14:28)
+- [[Riblah (Hamath)]] — *in the land of Hamath* (2 Kings 23:33)
 
 ## Events here
 
@@ -134,3 +143,4 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - Its men are settled in the cities of Samaria, and make Ashima — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]
 - Its gods named first among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
 - Its king named among those that are gone — 2 Kings 19:13, [[Hezekiah's Prayer]]
+- Jehoahaz bound at Riblah in its land — 2 Kings 23:33, [[Jehoahaz and Jehoiakim]]

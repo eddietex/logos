@@ -17,7 +17,7 @@ Source: stored WEB Numbers 34:10–11. No precise modern site is assigned here.
 
 ## Related places
 
-- [[Riblah]]
+- [[Riblah (border)]]
 
 ## Events here
 

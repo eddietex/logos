@@ -15,7 +15,7 @@ tags: [connection]
   (*wəlōʾ-ʾāḇâ YHWH ləhašḥîṯ ʾeṯ-yəhûḏâ*). Stored WEB.
 - [[The Death of Elisha]] — **2 Kings 13:23** — Israel under Jehoahaz: *because of his covenant with Abraham,
   Isaac, and Jacob, and would not destroy them, and he didn't cast them from his presence as yet*
-- **2 Kings 24:4** *(not yet ingested; stored WEB)* — Judah under Jehoiakim: *for he filled Jerusalem with innocent
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 24:4** — Judah under Jehoiakim: *for he filled Jerusalem with innocent
   blood, and Yahweh would not pardon* (*wəlōʾ-ʾāḇâ YHWH lislōaḥ*)
 - **2 Chronicles 21:7** *(not yet ingested; WEB checked)* — *would not destroy David's house, because of the covenant*
 
@@ -65,3 +65,14 @@ Sources: stored WEB Deuteronomy 10:10; 23:5; 2 Kings 8:19; 13:23; 19:34; 20:6; 2
 bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: *lʾ ʾbh
 yhwh* at Deuteronomy 10:10; 23:6; 2 Kings 8:19; 24:4; 2 Chronicles 21:7; lemmas 14 and 7843 in one verse at Deuteronomy
 10:10; 2 Kings 8:19; 13:23; 2 Chronicles 21:7.
+
+### 2 Kings 24:4 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the refusal closes the third statement of the reason for Judah's fall (24:2–4). *ʾĀḇâ*
+joined to *sālaḥ* is in the WLC only here and in Deuteronomy 29:20 (WLC 29:19), of the man who *hears the words of this curse*
+and *blesses himself in his heart* (29:19): *Yahweh will not pardon him, but then Yahweh's anger and his jealousy will smoke
+against that man, and all the curse that is written in this book will fall on him* (*lōʾ-yōʾḇeh YHWH səlōaḥ lô*). The
+book Josiah heard read (22:11–13) named the refusal before Kings records it. See [[Forgiveness]] and
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB Deuteronomy 29:19–20; 2
+Kings 22:11–13; 24:2–4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 14 and 5545 in one verse
+only Deuteronomy 29:19; 2 Kings 24:4.

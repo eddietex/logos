@@ -82,7 +82,7 @@ establish that Shemuel and Pedahel share a father.
 - [[Ziphron]] — Numbers 34:9. The northern boundary runs here before ending at Hazar Enan.
 - [[Hazar Enan]] — Numbers 34:9–10. The endpoint of the northern border and the starting point of the eastern border toward Shepham.
 - [[Shepham]] — Numbers 34:10–11. The eastern border runs from Hazar Enan here, then down to Riblah.
-- [[Riblah]] — Numbers 34:11. An eastern boundary landmark located on the east side of Ain. No identification with another Riblah is assumed.
+- [[Riblah (border)]] — Numbers 34:11. An eastern boundary landmark located on the east side of Ain. No identification with another Riblah is assumed.
 - [[Ain]] — Numbers 34:11. A landmark used to locate Riblah on its east side in the eastern boundary description.
 - [[The Sea of Chinnereth]] — Numbers 34:11–12. The eastern border reaches the east side of this sea and then goes down to the Jordan and the Salt Sea.
 

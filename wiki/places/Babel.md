@@ -80,6 +80,17 @@ as the destination of Judah's exile, while Assyria still dominates the narrative
 [[Berodach Baladan]], and [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings
 20:12–21; 25:13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Nebuchadnezzar king of Babylon came up* — 2 Kings 24:1–7
+
+Babylon's king arrives in Kings without introduction: *In his days Nebuchadnezzar king of Babylon came up, and Jehoiakim
+became his servant three years. Then he turned and rebelled against him* (24:1). Yahweh sends *bands of the Chaldeans*
+first among the raiders (24:2), and the closing note records what Babylon now holds: *the king of Babylon had taken, from
+the brook of Egypt to the river Euphrates, all that belonged to the king of Egypt* (24:7). Isaiah's *carried to Babylon*
+(20:17) has a king to carry it out. Chronicles and Daniel add the first temple vessels taken *to Babylon* and *into the
+land of Shinar to the house of his god* in Jehoiakim's reign (2 Chronicles 36:7; Daniel 1:2; not yet ingested). See
+[[Nebuchadnezzar]], [[Chaldea]], and [[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings 20:17; 24:1–7. WEB 2
+Chronicles 36:7; Daniel 1:2 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
@@ -87,12 +98,14 @@ as the destination of Judah's exile, while Assyria still dominates the narrative
   Scripture gives the city, and the source of everything the canon later does with the word
 - [[The Resettlement of Samaria]] — 2 Kings 17:24, 30; *the men of Babylon made Succoth Benoth*
 - [[Envoys from Babylon]] — 2 Kings 20:12, 14, 17–18; *king of Babylon*; *a far country*; *carried to Babylon*
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon*; *the king of Babylon had taken*
 
 ## Related places
 
 - [[Shinar]] — the land it stands in
 - [[Nineveh]] — the other capital of the other empire, in the same two verses
 - [[Assyria]] — where 10:11 goes next
+- [[Chaldea]] — the Chaldeans, whose bands are sent first (2 Kings 24:2)
 
 ## Events here
 
@@ -103,3 +116,4 @@ as the destination of Judah's exile, while Assyria still dominates the narrative
 - Judah deported and the temple vessels carried here — 2 Kings 25; Daniel 1:1–2
 - Men from Babylon are settled in the cities of Samaria, and make Succoth Benoth — 2 Kings 17:24, 30, [[The Resettlement of Samaria]]
 - Berodach Baladan's envoys come from here to Hezekiah; Isaiah names it as where Judah's treasures and sons will go — 2 Kings 20:12–18, [[Envoys from Babylon]]
+- Its king Nebuchadnezzar comes up; Jehoiakim his servant, then rebel; all from the brook of Egypt to the Euphrates taken — 2 Kings 24:1, 7, [[Jehoahaz and Jehoiakim]]

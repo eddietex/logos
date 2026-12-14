@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Manasseh King of Judah]] — **2 Kings 21:10–15** — *Because Manasseh king of Judah has done these abominations … therefore Yahweh the God of Israel says, "Behold, I bring such evil on Jerusalem and Judah …"*; and **21:16**, the innocent blood
 - [[Josiah's Passover and Death]] — **2 Kings 23:26–27** — after Josiah's reform: *Notwithstanding, Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him … I will also remove Judah out of my sight, as I have removed Israel*
-- **2 Kings 24:2–4** *(stored WEB; not yet ingested)* — the bands sent against Judah *according to Yahweh's word, which he spoke by his servants the prophets. Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did, and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon*
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 24:2–4** — the bands sent against Judah *according to Yahweh's word, which he spoke by his servants the prophets. Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did, and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon*
 - **Jeremiah 15:4** *(not yet ingested; WEB checked)* — *I will cause them to be tossed back and forth among all the kingdoms of the earth, because of Manasseh, the son of Hezekiah, king of Judah, for that which he did in Jerusalem*
 
 ## Analysis
@@ -82,3 +82,16 @@ the narratives before this, the turning that did happen — after Moses' interce
 see [[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]. The sentence
 (23:27) is spoken by Yahweh, not by a prophet, and Josiah's death follows four verses later. Source: stored WEB 1 Kings
 15:30; 21:22; 2 Kings 21:10–15; 23:25–29.
+
+### 2 Kings 24:2–4 now ingested — the second recall
+
+In [[Jehoahaz and Jehoiakim]] the recall comes after Jehoiakim's rebellion against Babylon, and it names three
+authorities for what happens: *according to Yahweh's word, which he spoke by his servants the prophets* (24:2) — the
+oracle of 21:10–15; *at the commandment of Yahweh* (24:3), *ʿal-pî YHWH*, a phrase otherwise used only from Exodus to
+Joshua (see [[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]]); and *Yahweh would
+not pardon* (24:4), in the WLC with *ʾāḇâ* and *sālaḥ* together only here and at Deuteronomy 29:20 (see
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]]). The innocent blood of 21:16 is taken up here
+and nowhere else in Kings. Jehoiakim's own sins are not named as the reason; Jeremiah names his shedding of innocent
+blood (Jeremiah 22:17) — recorded as a difference of emphasis between the books, not a contradiction. This is the last
+time Kings names Manasseh. Source: stored WEB Deuteronomy 29:20; 2 Kings 21:10–16; 24:1–4. WEB Jeremiah 22:17 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

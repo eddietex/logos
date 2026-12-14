@@ -55,3 +55,11 @@ woman who can be meant is Jezebel, Joram's mother, thrown down the day before (9
 Israel's court, and it is said of a dead woman by men who do not know she is dead. Of Judah the office is named for a
 deposition (Asa's Maacah) and an exile (Nehushta); of Israel, for a greeting that will not be given. Source: stored WEB
 2 Kings 9:33; 10:13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 23:31, 36 — the mothers of Josiah's sons
+
+In [[Jehoahaz and Jehoiakim]] two of Josiah's wives are named in their sons' frames: [[Hamutal]] *the daughter of
+Jeremiah of Libnah* (23:31), mother of Jehoahaz and later of Zedekiah (24:18), and [[Zebidah]] *the daughter of Pedaiah
+of Rumah* (23:36), mother of Jehoiakim. The people of the land chose Hamutal's younger son (23:30–31, 36); Pharaoh set
+Zebidah's elder son in his place (23:34). Whether the mothers' houses had any part in either choice, Kings does not say
+(proposals reported, not adopted). Source: stored WEB 2 Kings 23:30–36; 24:18.

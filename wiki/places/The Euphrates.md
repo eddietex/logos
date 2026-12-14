@@ -125,6 +125,15 @@ WLC in twelve verses. See [[Josiah's Passover and Death]] and [[From the River o
 15:18; 2 Kings 23:29. WEB 2 Chronicles 35:20; Jeremiah 46:2 checked at bible-api.com (`translation=web`), 2026-12-14.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *From the brook of Egypt to the river Euphrates* — 2 Kings 24:7
+
+Six verses after Necoh went up to it (23:29), the river is named as the northern end of what he has lost: *The king of
+Egypt didn't come out of his land any more; for the king of Babylon had taken, from the brook of Egypt to the river
+Euphrates, all that belonged to the king of Egypt* (24:7). The promise's bound (Genesis 15:18) is named for the last
+time in Kings, as Babylon's. Jeremiah 46:2 names the battle, *by the river Euphrates in Carchemish*, that Kings
+presupposes. See [[Jehoahaz and Jehoiakim]]. Source: stored WEB Genesis 15:18; 2 Kings 23:29; 24:7. WEB Jeremiah 46:2
+checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:16; *the Syrians who were beyond the River*.
@@ -150,6 +159,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15; *scatter them beyond the River*.
 - [[The Fall of Samaria]] — 2 Kings 17:6; Israel settled in Halah, on the Habor, and in the cities of the Medes.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *Pharaoh Necoh … went up … to the river Euphrates*.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:7; *from the brook of Egypt to the river Euphrates*
 
 ## Related places
 
@@ -163,6 +173,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[Damascus]] — the great city between it and Canaan, and Abram's furthest point of pursuit
 - [[Tiphsah]] — *from Tiphsah even to Gaza* (1 Kings 4:24)
 - [[Megiddo]] — where Josiah met Necoh on the way to it (2 Kings 23:29)
+- [[The Brook of Egypt]] — the other end of the span in 2 Kings 24:7
 
 ## Events here
 
@@ -182,3 +193,4 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - The limit of Solomon's dominion and tribute — 1 Kings 4:21, 24
 - Named as the far side to which Israel will be scattered — 1 Kings 14:15, [[Ahijah's Word Against Jeroboam]]
 - Pharaoh Necoh goes up to it toward the king of Assyria; Josiah killed on the way — 2 Kings 23:29, [[Josiah's Passover and Death]]
+- Named as the northern edge of what Babylon took from Egypt — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]

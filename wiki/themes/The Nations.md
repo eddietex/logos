@@ -1113,6 +1113,14 @@ whom Yahweh cast out* (21:2), *more than the nations did whom Yahweh destroyed* 
 did, who were before him* (21:11). The nations were driven out *because of these abominations* (Deuteronomy 18:12);
 Judah has done more. See [[Manasseh King of Judah]] and [[The Amorites]]. Source: stored WEB Deuteronomy 18:9–12; 2 Kings 21:2, 9, 11.
 
+### *Bands of the Chaldeans … Syrians … Moabites … the children of Ammon* — 2 Kings 23:33–24:7
+
+Two empires settle Judah's throne in turn — Egypt binding one king and naming another (23:33–34), Babylon taking the
+next as its servant (24:1) — and four peoples are *sent* by Yahweh *against Judah to destroy it*: Chaldeans, Syrians,
+Moabites, and Ammonites (24:2). The nations whose abominations Manasseh exceeded (21:9) become the agents of the
+sentence pronounced on him. See [[Jehoahaz and Jehoiakim]], [[Chaldea]], and [[Nebuchadnezzar]]. Source: stored WEB 2
+Kings 21:9; 23:33–24:7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1517,6 +1525,7 @@ Judah has done more. See [[Manasseh King of Judah]] and [[The Amorites]]. Source
 - [[Hezekiah's Prayer]] — 2 Kings 19:15, 19; *you are the God … of all the kingdoms of the earth*; *that all the kingdoms of the earth may know*.
 - [[Envoys from Babylon]] — 2 Kings 20:12–18; a king of Babylon's envoys *from a far country*; Babylon named as Judah's exile.
 - [[Manasseh King of Judah]] — 2 Kings 21:2, 9, 11; worse than the nations cast out.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:2, 7; Egypt and Babylon over Judah; the bands of four nations sent against it.
 
 ## Related themes
 

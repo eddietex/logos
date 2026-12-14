@@ -219,7 +219,7 @@ who sit in Samaria* (Amos 3:12). Kings' fulfilment formula for them is *as he sa
 - [[Ahijah's Word Against Jeroboam]] (1 Kings 14:15) — *scatter them beyond the River*
 - [[Why Israel Was Exiled]] (2 Kings 17:7–23) — the reasons for the fall
 - [[Hezekiah King of Judah]] (18:1, 9–12) — the second telling, dated by Hezekiah's years
-- 2 Kings 19:12; 23:33; 24:1, 20; 25:7, 27–29 *(stored WEB; not yet ingested)*; 1 Chronicles 5:26; 2 Chronicles 33:11; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12; Jeremiah 11:9; 52:11; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel 8:20 *(WEB checked)*
+- 2 Kings 19:12; 24:20; 25:7, 27–29 *(stored WEB; not yet ingested)*; 23:33; 24:1 in [[Jehoahaz and Jehoiakim]]; 1 Chronicles 5:26; 2 Chronicles 33:11; 36:6; Psalm 72:10; Isaiah 8:4; 20:1; 37:12; Jeremiah 11:9; 52:11; Hosea 7:11; 9:3; 10:5–7, 14; 12:1; 13:16; Amos 3:12; Micah 1:6; Daniel 8:20 *(WEB checked)*
 
 ## Notes
 

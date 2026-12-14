@@ -12,7 +12,7 @@ tags: [connection]
 - [[Ahaz King of Judah]] — **2 Kings 16:7** — *I am your servant and your son. Come up and save me*
 - [[The Fall of Samaria]] — **2 Kings 17:3–4** — *Hoshea became his servant, and brought him tribute. The king of Assyria found conspiracy in Hoshea; for he had sent messengers to So king of Egypt, and offered no tribute … Therefore the king of Assyria seized him, and bound him in prison.*
 - [[Hezekiah King of Judah]] and [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:7, 14, 20** — Hezekiah: *He rebelled against the king of Assyria, and didn't serve him*; *on whom do you trust, that you have rebelled against me?*
-- **2 Kings 24:1** *(not yet ingested; stored WEB)* — *Jehoiakim became his servant three years. Then he turned and rebelled against him.*
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 24:1** — *Jehoiakim became his servant three years. Then he turned and rebelled against him.*
 - **2 Kings 24:20; 25:7** *(not yet ingested; stored WEB)* — *Then Zedekiah rebelled against the king of Babylon*; *bound him in fetters, and carried him to Babylon*
 - **Ezekiel 17:15** *(not yet ingested; WEB checked)* — *But he rebelled against him in sending his ambassadors into Egypt, that they might give him horses and many people.*
 
@@ -78,3 +78,15 @@ went, he prospered*, and the narrator adds no verdict on it. Seven verses later 
 have offended you … That which you put on me, I will bear* (18:14), recorded without comment. See
 [[Hezekiah King of Judah]] and [[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]. Source: stored WEB Genesis
 14:4; 2 Kings 18:7, 14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 24:1 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the sentence comes with no date and no reason: *Nebuchadnezzar king of Babylon came up, and
+Jehoiakim became his servant three years. Then he turned and rebelled against him*. *Wayyāšāḇ wayyimrāḏ*, *he turned and
+rebelled*, is in this sequence in the WLC only here. Kings follows the rebellion not with the overlord's army but with
+raiding bands *sent* by Yahweh, and gives Manasseh's sins as the reason (24:2–4); the king himself *slept with his
+fathers* (24:6). Jehoiakim was a vassal twice: Pharaoh Necoh had made him king and laid the tribute he raised (23:34–35),
+and Jehoahaz before him had been *bound* at Riblah (23:33), the verb of this thread. Chronicles' fetters (36:6) stand
+beside Kings' *slept with his fathers* as a tension, recorded on
+[[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]]. Source: stored WEB 2 Kings
+23:33–24:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

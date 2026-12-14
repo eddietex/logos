@@ -241,7 +241,7 @@ completing the number, is reported, not adopted: Kings counts nothing.
 - [[Naaman Healed]] (5:11) — *Naaman was angry*
 - [[The Blinded Arameans]] (6:23) — *the bands of Syria stopped raiding*
 - [[Why Israel Was Exiled]] (2 Kings 17:20) — *until he had cast them out of his sight*, the end of *as yet*
-- 2 Kings 14:25–27; 24:2, 20 *(stored WEB; not yet ingested)*; Ezekiel 37:3–10; Exodus 33:19 *(WEB checked)*
+- 2 Kings 14:25–27; 24:20 *(stored WEB; not yet ingested)*; 24:2 in [[Jehoahaz and Jehoiakim]]; Ezekiel 37:3–10; Exodus 33:19 *(WEB checked)*
 
 ## Notes
 

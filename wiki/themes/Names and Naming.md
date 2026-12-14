@@ -682,6 +682,15 @@ which in the WLC is otherwise only Zion's new name in Isaiah 62:4, *for Yahweh d
 from it; the echo is the wiki's. See [[Manasseh King of Judah]] and [[Hephzibah]]. Source: stored WEB 2 Kings 21:1, 4, 7. WEB Isaiah 62:4
 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Changed his name to Jehoiakim* — 2 Kings 23:34
+
+*Pharaoh Necoh made Eliakim the son of Josiah king … and changed his name to Jehoiakim* (23:34). *God raises up* becomes
+*Yahweh raises up*: the overlord keeps the verb and gives the vassal the name of Judah's God. *Sāḇaḇ* with *šēm* for a
+renaming is in the WLC only here, at Zedekiah's renaming by Babylon (24:17), and in Chronicles' copy (2 Chronicles
+36:4). Joseph's renaming by Pharaoh (Genesis 41:45) and Daniel's by Babylon (Daniel 1:7) frame it. See
+[[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]] and
+[[Jehoahaz and Jehoiakim]]. Source: stored WEB Genesis 41:45; 2 Kings 23:34; 24:17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -917,6 +926,7 @@ checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *Yahweh didn't say that he would blot out the name of Israel from under the sky*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; *he called it Nehushtan*.
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7; *I will put my name*; *Hephzibah*.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:34; Eliakim renamed Jehoiakim by Pharaoh Necoh; the queen mothers' names (23:31, 36).
 
 ## Related themes
 

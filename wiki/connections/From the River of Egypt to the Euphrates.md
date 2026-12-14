@@ -148,7 +148,18 @@ In [[Josiah's Passover and Death]] *the river Euphrates* (*nəhar-pərāṯ*) is
 Necoh king of Egypt went up against the king of Assyria to the river Euphrates* (23:29). The border of Genesis 15:18, the
 river where David struck Hadadezer *as he went to recover his dominion* (2 Samuel 8:3), and the reach of Solomon's dominion (1 Kings 4:21, 24) is now the meeting place of two
 empires, and Judah's king dies on the road between. Kings closes the theme at 24:7 — *from the brook of Egypt to the
-river Euphrates* lost to Egypt and held by Babylon (stored WEB; not yet ingested) — the bounds of the promise named for
+river Euphrates* lost to Egypt and held by Babylon ([[Jehoahaz and Jehoiakim]]) — the bounds of the promise named for
 the last time in Kings as another king's. Source: stored WEB Genesis 15:18; 2 Samuel 8:3; 1 Kings 4:21, 24; 2 Kings
 23:29; 24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: *nəhar-pərāṯ* (5104 + 6578) in twelve
 verses.
+
+### 2 Kings 24:7 now ingested — the bounds held by Babylon
+
+In [[Jehoahaz and Jehoiakim]]: *The king of Egypt didn't come out of his land any more; for the king of Babylon had
+taken, from the brook of Egypt to the river Euphrates, all that belonged to the king of Egypt*. The southern limit is
+*naḥal miṣrayim*, the brook, not Genesis 15:18's *nəhar miṣrayim*, the river; the northern is *nəhar-pərāṯ*, the
+promise's own phrase. The span promised to Abram's offspring, ruled by Solomon (1 Kings 4:21, 24), and crossed by Necoh
+going up to meet Assyria (23:29) is named once more in Kings, as Nebuchadnezzar's. See
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]] and
+[[Nebuchadnezzar]]. Source: stored WEB Genesis 15:18; 1 Kings 4:21, 24; 2 Kings 23:29; 24:7. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.

@@ -1644,6 +1644,15 @@ Chronicles 35:21–23) — and the reason. The war was not Judah's: Egypt was ma
 [[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 2 Kings 23:29. WEB 2 Chronicles
 35:20–23 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Bands of the Chaldeans* — 2 Kings 24:1–2, 7
+
+Kings tells no battle in these reigns. Nebuchadnezzar *came up* (24:1); after Jehoiakim's rebellion Yahweh sends raiding
+*bands* (*gəḏûḏîm*) of four nations *against Judah to destroy it* (24:2); and the outcome of a war between Egypt and
+Babylon is given in a sentence, *the king of Babylon had taken, from the brook of Egypt to the river Euphrates, all that
+belonged to the king of Egypt* (24:7). Jeremiah names the battle at Carchemish (Jeremiah 46:2). See
+[[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings 24:1–7. WEB Jeremiah 46:2 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1951,6 +1960,7 @@ Chronicles 35:21–23) — and the reason. The war was not Judah's: Egypt was ma
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–24; the fortified cities taken; *counsel and strength for war*; two thousand horses.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:32–35; no arrow, shield, or mound; the camp struck in one night.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *king Josiah went against him*; no battle told.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1–2, 7; the raiding bands; Egypt's loss to Babylon told in a sentence.
 
 ## Related themes
 

@@ -24,8 +24,7 @@ king of Israel did* (21:3, stored WEB). The first filling ends Baal's worship in
 who brings it back into Judah in Ahab's own terms.
 
 **The bloodshed.** Both fillings end in killing. Jehu's killing is of the guilty, by the narrator's frame, and
-commended in part (10:30); Manasseh's is of the *innocent*, and counted against Judah to the exile (24:3–4, stored WEB,
-not yet ingested).
+commended in part (10:30); Manasseh's is of the *innocent*, and counted against Judah to the exile (24:3–4, [[Jehoahaz and Jehoiakim]]).
 
 ## Significance
 
@@ -41,6 +40,15 @@ Sources: stored WEB 2 Kings 10:21–25; 21:3, 16; 24:3–4. Hebrew WLC (OpenScri
 
 In [[Manasseh King of Judah]] the verse stands outside the oracle of 21:10–15, after it, as a further charge, *wəḡam*, *and also*. Only the
 fall's account picks it up: *and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood,
-and Yahweh would not pardon* (24:4, stored WEB; not yet ingested), *millēʾ* again. Jehu filled the house of Baal to
+and Yahweh would not pardon* (24:4, [[Jehoahaz and Jehoiakim]]), *millēʾ* again. Jehu filled the house of Baal to
 empty it; Manasseh filled the city, and it is the filling that is remembered at the end. See
 [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 21:16; 24:4.
+
+### 2 Kings 24:4 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the filling is recalled in the reign of Jehoiakim, two kings after Manasseh's: *and also for
+the innocent blood that he shed; for he filled Jerusalem with innocent blood* (*wayəmallēʾ ʾeṯ-yərûšālaim dām nāqî*).
+*Dām nāqî* with *šāp̄aḵ* is in Kings only at 21:16 and here. Jeremiah lays the same charge on Jehoiakim himself, *your
+eyes and your heart are only … for shedding innocent blood* (Jeremiah 22:17, not yet ingested; WEB checked); Kings
+names Manasseh. Source: stored WEB 2 Kings 21:16; 24:3–4. WEB Jeremiah 22:17 checked at bible-api.com
+(`translation=web`), 2026-12-14.

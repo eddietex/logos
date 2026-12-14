@@ -912,6 +912,17 @@ by Pharaoh Necoh at Megiddo and buried in his own tomb (23:29–30). **Flagged a
 violent death, and no resolution is adopted. Kings marks no fulfilment formula here. Source: stored WEB 2 Kings 22:20;
 23:26–30.
 
+### *According to Yahweh's word, which he spoke by his servants the prophets* — 2 Kings 24:2
+
+The raiding bands are sent *according to Yahweh's word, which he spoke by his servants the prophets* (24:2) — the last
+of the five verses in Kings with *his* (or *my*) *servants the prophets* (9:7; 17:13, 23; 21:10; 24:2), and the one that
+names the oracle against Manasseh (21:10–15) as now being done. See [[Jehoahaz and Jehoiakim]] and
+[[Turn from Your Evil Ways - 2 Kings 17.13, Jeremiah 25.4-5, and Zechariah 1.4-6]]. Jeremiah's oracles on Jehoahaz and
+Jehoiakim (Jeremiah 22:10–19) stand beside Kings' account, one fulfilled in Kings' own words (*he came to Egypt and died
+there*, 23:34) and one in tension with it (*slept with his fathers*, 24:6, against *the burial of a donkey*, Jeremiah
+22:19; flagged on the passage page). Source: stored WEB 2 Kings 9:7; 17:13, 23; 21:10; 23:34; 24:2, 6. WEB Jeremiah
+22:10–19 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1245,6 +1256,7 @@ violent death, and no resolution is adopted. Kings marks no fulfilment formula h
 - [[The Book of the Law Found]] — 2 Kings 22:13–20; *Go inquire of Yahweh*; Huldah the prophetess; the word against the place and the word to the king.
 - [[Josiah's Reform]] — 2 Kings 23:16–18; *according to Yahweh's word which the man of God proclaimed*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; Huldah's *in peace* and the death at Megiddo (tension).
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *by his servants the prophets*; Jeremiah's oracles on the two kings (tension at 24:6).
 
 ## Related themes
 

@@ -18,7 +18,7 @@ tags: [connection]
   Egypt*
 - [[Jeroboam the Son of Joash]] — **2 Kings 14:25** — Jeroboam son of Joash *restored the border of Israel from the
   entrance of Hamath to the sea of the Arabah* (stored WEB)
-- **2 Kings 24:7** *(not yet ingested; WEB checked)* — *the king of Babylon had taken, from the brook of Egypt to the
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 24:7** — *the king of Babylon had taken, from the brook of Egypt to the
   river Euphrates, all that belonged to the king of Egypt*
 - **1 Chronicles 13:5; 2 Chronicles 7:8** *(not yet ingested; WEB checked)* — David's and Solomon's assemblies
 - **Amos 6:14** *(not yet ingested; WEB checked)* — *they will afflict you from the entrance of Hamath to the brook of
@@ -80,3 +80,14 @@ Deuteronomy 3:17; 4:49; Joshua 3:16; 12:3, Moses' and Joshua's name for the Salt
 north and east of the land down the Jordan rift, not Numbers' south-west to the brook of Egypt. The source formula adds
 the recovery of Hamath itself, with Damascus (14:28). Source: stored WEB Deuteronomy 3:17; 4:49; Joshua 3:16; 12:3;
 2 Kings 14:25–28. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 24:7 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the brook of Egypt is named for the last time in Kings, as the southern end of what Egypt
+has lost: *the king of Egypt didn't come out of his land any more; for the king of Babylon had taken, from the brook of
+Egypt to the river Euphrates, all that belonged to the king of Egypt*. The limit at which Solomon's assembly began
+(1 Kings 8:65) and Judah's allotment ended (Joshua 15:4, 47) now marks the frontier of Babylon's holdings. *Naḥal
+miṣrayim* is in the WLC at Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings 24:7; 2 Chronicles 7:8; and Isaiah 27:12.
+[[Hamath]] is in the same pericope as the land of Riblah, where Pharaoh bound Jehoahaz (23:33). See
+[[From the River of Egypt to the Euphrates]]. Source: stored WEB Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings
+23:33; 24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

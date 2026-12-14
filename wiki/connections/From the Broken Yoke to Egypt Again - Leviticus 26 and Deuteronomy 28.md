@@ -34,3 +34,11 @@ English text, without an assertion of exact source-language identity or a named 
 The loss is measured against liberation already received: land, family, freedom, and secure
 life are undone. The reversal sharpens covenant responsibility without canceling the separate
 witness to covenant preservation. See [[Covenant]], [[Curse]], and [[Slavery and Servitude]].
+
+### 2 Kings 23:34 — a king of Judah taken to Egypt
+
+In [[Jehoahaz and Jehoiakim]] Pharaoh Necoh takes Jehoahaz away, *and he came to Egypt and died there* (23:34): the first
+king of David's line to die in exile, and in Egypt. Kings does not cite Deuteronomy 28:68, *Yahweh will bring you into
+Egypt again*; the wiki records the resonance, not a fulfilment the text claims. The remnant's flight to Egypt *for they
+were afraid of the Chaldeans* closes the book (25:26, stored WEB; not yet ingested). Source: stored WEB Deuteronomy
+28:68; 2 Kings 23:34; 25:26.

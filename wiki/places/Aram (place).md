@@ -212,6 +212,15 @@ Aram sent, by Amos's account, back to where Yahweh had brought them from (Amos 1
 2 Chronicles 28:23; Amos 1:5; 9:7 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
+### *Bands of the Syrians* — 2 Kings 24:2
+
+*Yahweh sent against him bands of the Chaldeans, and bands of the Syrians, and bands of the Moabites, and bands of the
+children of Ammon* (24:2). The *bands* (*gəḏûḏîm*) of Syria that took the Israelite girl in Naaman's day (5:2) and that
+*came no more into the land of Israel* after the blinded army was fed (6:23) come again, now sent by Yahweh against
+Judah. Jeremiah's Rechabites flee to Jerusalem *for fear of the army of the Chaldeans, and for fear of the army of the
+Syrians* (Jeremiah 35:11, not yet ingested). See [[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings 5:2; 6:23; 24:2.
+WEB Jeremiah 35:11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 - [[Absalom's Conspiracy]] — 2 Samuel 15:8; *Geshur in Syria*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6–19; *the Syrians*, hired by Ammon, beaten before Joab and at Helam; *made peace
@@ -242,12 +251,14 @@ morphhb), all 39 files, 2026-12-13.
   the cities of Israel*.
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Rezin the king of Syria*.
 - [[Ahaz King of Judah]] — 2 Kings 16:5–9; Rezin's siege; Elath; Damascus taken.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Syrians*
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·
   [[Helam]]
 - [[House of Rimmon]] — where its king worships (2 Kings 5:18)
 - [[Kir]] — where its people were carried, and where Amos says they came from (16:9; Amos 9:7)
+- [[Chaldea]] — named with it among the bands of 2 Kings 24:2
 
 ## Events here
 - Recalled origin of Balaam — [[Balaam's First Two Oracles]].
@@ -283,3 +294,4 @@ morphhb), all 39 files, 2026-12-13.
   cities of Israel recovered — 2 Kings 13:17–25, [[The Death of Elisha]]
 - Its king Rezin sent by Yahweh, with Pekah, against Judah — 2 Kings 15:37, [[Jotham King of Judah]]
 - Rezin besieges Jerusalem and takes Elath; Damascus falls to Assyria and its people go to Kir — 2 Kings 16:5–9, [[Ahaz King of Judah]]
+- Its bands sent by Yahweh against Judah — 2 Kings 24:2, [[Jehoahaz and Jehoiakim]]

@@ -1328,6 +1328,16 @@ full again, Kings does not say; Chronicles has gifts brought after the deliveran
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:23, 27 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *He exacted the silver and the gold of the people of the land* — 2 Kings 23:33–35
+
+Pharaoh fines the land *one hundred talents of silver, and a talent of gold* (23:33), and the king raises it from the
+people: *he taxed the land to give the money according to the commandment of Pharaoh. He exacted the silver and the
+gold of the people of the land, from everyone according to his assessment* (23:35). *Taxed* is the priest's valuation
+verb of Leviticus 27; *exacted* is the taskmasters' verb of Exodus 3 and 5. Earlier tributes came from the temple and
+palace treasuries, or from the wealthy (15:20); this one from everyone. See [[Jehoahaz and Jehoiakim]] and
+[[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]. Source: stored WEB Exodus 3:7; 5:6;
+Leviticus 27:8; 2 Kings 15:20; 23:33–35.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1711,6 +1721,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[The Fall of Samaria]] — 2 Kings 17:3–4; tribute *year by year*, and withheld.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:14–16; the tribute; the temple doors stripped of gold.
 - [[Envoys from Babylon]] — 2 Kings 20:13–17; the treasures shown to Babylon; *will be carried to Babylon. Nothing will be left*.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33, 35; the fine; the land assessed and the silver and gold exacted for Pharaoh.
 
 ## Related themes
 

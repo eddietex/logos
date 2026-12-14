@@ -42,6 +42,14 @@ The Rabshakeh *found the king of Assyria warring against Libnah; for he had hear
 Assyrian attack. Kings does not say whether it fell. See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 8:22; 19:8. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Hamutal the daughter of Jeremiah of Libnah* — 2 Kings 23:31
+
+The town of Jehoahaz's mother's father: *His mother's name was Hamutal the daughter of Jeremiah of Libnah* (23:31), the
+same words again for Zedekiah (24:18, stored WEB; not yet ingested). The town that revolted from Judah under Jehoram
+(8:22) is named in the frames of two of Judah's last four kings, through the one queen mother. In the WLC *Libnah* is with Hamutal in all three of her verses
+(2 Kings 23:31; 24:18; Jeremiah 52:1). See [[Jehoahaz and Jehoiakim]] and [[Hamutal]]. Source: stored WEB 2 Kings 8:22;
+23:31; 24:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
@@ -50,14 +58,17 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[Jehoram King of Judah]] — 2 Kings 8:22; *Then Libnah revolted at the same time*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:8; the king of Assyria fighting against it.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31; *Hamutal the daughter of Jeremiah of Libnah*
 
 ## Related places
 - [[Makkedah]]
 - [[Edom]] — revolts in the same season (2 Kings 8:20–22)
 - [[Lachish]] — which the king of Assyria left for it (2 Kings 19:8)
+- [[Rumah]], [[Bozkath]], [[Jotbah]] — the other queen mothers' towns in the frames of the last kings
 
 ## Events here
 - [[The Southern Cities Taken]] — The city attacked after Makkedah and before Lachish (29–31). Yahweh delivers it and its unnamed king; Israel kills its inhabitants. It is kept distinct from [[Libnah (wilderness camp)]] in Numbers 33, since this passage does not identify the two.
 - Its king counted (12:15).
 - Revolts from Judah in Jehoram's reign — 2 Kings 8:22, [[Jehoram King of Judah]].
 - The king of Assyria fights against it — 2 Kings 19:8, [[Hezekiah's Prayer]].
+- Named as the home of Hamutal's father — 2 Kings 23:31; 24:18

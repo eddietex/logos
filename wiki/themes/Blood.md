@@ -591,6 +591,14 @@ sacrificed, and Jeremiah 19:4–5 beside the burning of sons. See [[Manasseh Kin
 Psalm 106:38; Jeremiah 19:4–5 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### *He filled Jerusalem with innocent blood* — 2 Kings 24:4
+
+The innocent blood of Manasseh's reign (21:16) is named once more, as a cause of the fall: *and also for the innocent
+blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon* (24:4). *Dām nāqî* with
+*šāp̄aḵ* is in Kings only in these two verses. Jeremiah charges Jehoiakim himself with *shedding innocent blood*
+(Jeremiah 22:17). See [[Jehoahaz and Jehoiakim]] and [[From One End to Another - 2 Kings 10.21 and 21.16]]. Source:
+stored WEB 2 Kings 21:16; 24:4. WEB Jeremiah 22:17 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -719,6 +727,7 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
   licked up his blood*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:26; *the blood of Naboth, and the blood of his sons*.
 - [[Manasseh King of Judah]] — 2 Kings 21:16; innocent blood filling Jerusalem.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:4; *he filled Jerusalem with innocent blood*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

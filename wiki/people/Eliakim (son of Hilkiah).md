@@ -50,6 +50,7 @@ all 39 files, 2026-12-13.
 - [[Rabshakeh]] — to whom he speaks (18:26)
 - [[Ahishar]] — the first *over the household* (1 Kings 4:6)
 - [[Isaiah (person)]] — to whom he is sent (19:2)
+- [[Jehoiakim]] — born *Eliakim the son of Josiah*, renamed by Pharaoh Necoh (2 Kings 23:34); a different man
 
 ## Themes associated
 - [[Language and Speech]] — *speak to your servants in the Syrian language* (18:26)

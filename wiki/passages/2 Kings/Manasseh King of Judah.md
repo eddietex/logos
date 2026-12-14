@@ -203,7 +203,7 @@ and does not choose between them: Manasseh is the occasion, and the people the s
 verses: the law's *so that innocent blood will not be shed in the middle of your land* (Deuteronomy 19:10), the
 prophets' warnings (Jeremiah 7:6; 22:3, 17; Isaiah 59:7; Joel 3:19, WLC 4:19), Proverbs 6:17, the psalm that sets it
 beside the children *sacrificed … to the idols of Canaan* (Psalm 106:38), and, in Kings, only here and at the fall:
-*for he filled Jerusalem with innocent blood, and Yahweh would not pardon* (24:4, stored WEB; not yet ingested). Whose
+*for he filled Jerusalem with innocent blood, and Yahweh would not pardon* (24:4, [[Jehoahaz and Jehoiakim]]). Whose
 blood it was, Kings does not say. Jeremiah's *have filled this place with the blood of innocents, and have built the
 high places of Baal, to burn their sons in the fire* (Jeremiah 19:4–5) links it to the children; the later tradition
 of prophets killed, Isaiah among them, is reported, not adopted. *Peh lāpeh*, *from one end to another*: in the WLC
@@ -347,7 +347,7 @@ left standing.
 - [[Amon King of Judah]] (21:19–26) — *as Manasseh his father did*; the garden of Uzza again
 - [[Josiah's Reform]] (23:4–20) — the Asherah brought out of the house; the altars of the two courts broken; Topheth defiled
 - [[Josiah's Passover and Death]] (23:24–26) — the mediums removed; the sentence *because of Manasseh*
-- Jehoahaz and Jehoiakim (23:31–24:4) *(stored WEB; not yet ingested)* — the sentence *for the sins of Manasseh*
+- [[Jehoahaz and Jehoiakim]] (23:31–24:4) — the sentence *for the sins of Manasseh*
 - 2 Chronicles 33:1–20; Isaiah 28:16–17; 34:11; 42:22; 62:4; Psalm 36:11; 94:14; 106:37–38; Jeremiah 7:6, 31; 12:7; 15:1–4; 19:3–5; 22:17; 30:16; 32:34–35; Lamentations 2:8; Micah 7:18; Amos 7:7–9; Zephaniah 1:4–5; Zechariah 1:16; Matthew 1:10; Hebrews 11:37 *(WEB checked)*
 
 ## Notes

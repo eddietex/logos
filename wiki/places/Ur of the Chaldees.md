@@ -100,6 +100,7 @@ early, in the chapter that predicts the Egypt version. See [[The Covenant Betwee
 - [[Babel]] — the city humanity abandoned nineteen verses earlier, in the same country
 - [[The Euphrates]] — the river Ur sits near and the family crossed; *beyond the River* is the Bible's
   own name for where they came from
+- [[Chaldea]] — the people and land of the qualifier *Kasdim*
 
 ## Events here
 

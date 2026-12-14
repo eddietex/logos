@@ -41469,3 +41469,110 @@ Versification: WEB and WLC agree in 23:21–30 (Deuteronomy 13:17 is WLC 13:18; 
 stored books; 2 Chronicles 29:10; 30:2, 8, 17–20, 23–26; 34:33; 35:1–27; 36:1; Ezra 10:14; Isaiah 33:8; Jeremiah 1:2;
 4:8; 22:10–12, 15–16; 46:2; Jonah 3:9–10; Zechariah 12:11 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 23.31-24.7 — Jehoahaz and Jehoiakim
+
+Unattended (`/ingest auto`). Created [[Jehoahaz and Jehoiakim]]; people [[Jehoiakim]], [[Hamutal]], [[Zebidah]],
+[[Nebuchadnezzar]], and [[Jehoiachin]]; places [[Riblah (Hamath)]], [[Rumah]], and [[Chaldea]]; connections
+[[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]] (parallel),
+[[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]],
+[[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]], and
+[[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]] (threads). Renamed
+`places/Riblah.md` to [[Riblah (border)]] and fixed its four inbound links (Ain, Shepham, the places index, and
+[[The Borders of the Land]]). Revised: [[2 Kings]] (box checked; overview paragraph; ten theme bullets, four people
+bullets and five new; nine place bullets and four new); people [[Jehoahaz (son of Josiah)]], [[Necoh]] (a section each;
+forward markers resolved), [[Manasseh (son of Hezekiah)]], [[Josiah (son of Amon)]] (a section each), and
+[[Eliakim (son of Hilkiah)]] (related person); places [[Libnah (city)]], [[Hamath]], [[Egypt]], [[Babel]],
+[[Aram (place)]], [[Moab (place)]], [[Ammon]], [[The Brook of Egypt]], [[The Euphrates]], and [[Jerusalem]] (a section
+each), [[Arumah]] and [[Ur of the Chaldees]] (related place); themes [[Kingship and Empire]], [[The Nations]],
+[[Names and Naming]], [[Wealth and Possessions]], [[Slavery and Servitude]], [[Judgment]], [[Prophecy and Vision]],
+[[Blood]], [[Forgiveness]], and [[War]] (a section and a key passage each); connections
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]],
+[[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]],
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]],
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]],
+[[From One End to Another - 2 Kings 10.21 and 21.16]],
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]],
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]],
+[[Turn from Your Evil Ways - 2 Kings 17.13, Jeremiah 25.4-5, and Zechariah 1.4-6]],
+[[From the River of Egypt to the Euphrates]],
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]],
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]],
+[[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]], and
+[[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]] (markers resolved; a *now ingested* section
+each); passages [[Josiah's Passover and Death]], [[Manasseh King of Judah]], [[The Fall of Samaria]],
+[[Why Israel Was Exiled]], and [[The Death of Elisha]] (forward references linked). Indexes: [[books/index|Books]]
+(2 Kings 53 / 58); people (three new rows in F–M, two in N–Z; five extended); places (three new rows; the Riblah row
+renamed; twelve extended); themes (ten extended); connections (one new row each in A–C, I–N, O–S, and T–Z; thirteen
+extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 679 passages, 686 people, 724 places, 88
+themes, 1512 connections).
+
+Judgment calls: boundary kept as planned, 23:31–24:7 — the two frames of Josiah's sons and Egypt's acts, Babylon's
+arrival, the reason, Jehoiakim's close, and the note on Egypt; 24:8 opens Jehoiachin's frame. Title kept from the plan;
+2 Chronicles 36 may need the *(Book)* qualifier on both if the same title is used there. *Riblah in the land of Hamath*
+given its own page, [[Riblah (Hamath)]], and the existing Numbers 34:11 page, which had said *no identification with
+another Riblah is assumed*, renamed [[Riblah (border)]] in the same pass, so neither keeps the bare name; kept as two
+pages because the identity of the two is disputed. [[Jehoiakim]] unqualified (lemma 3079 names one man; *Eliakim* kept as
+an alias so as not to collide with [[Eliakim (son of Hilkiah)]]); [[Nebuchadnezzar]], [[Jehoiachin]], [[Hamutal]], and
+[[Zebidah]] unqualified, no collisions. Jehoiachin paged at his first naming (24:6), following Jehoahaz at 23:30. The
+queen mothers paged, following [[Jedidah]] and [[Meshullemeth]]; their fathers (Jeremiah of Libnah, Pedaiah) not paged,
+following Adaiah and Haruz; Rumah paged, following [[Bozkath]] and [[Jotbah]], separate from [[Arumah]]. The Chaldeans
+paged as the land [[Chaldea]], following the [[Moab (place)]] / [[Aram (place)]] convention, because they are the army of
+2 Kings 25 (seven verses) and recur through the prophets; the Job ingest had declined a page for them as raiders. Not
+paged: Zedekiah (until 24:17–18), Uriah the prophet, Johanan son of Josiah, *his servants the prophets*, Judah, and
+Carchemish (Jeremiah only). [[God]] not revised, following the practice of the 2 Kings ingests. Connections for the
+renaming, the taskmaster's verb, and *ʿal-pî YHWH* created as threads rather than folded into the passage page because
+each joins the pericope to the Torah by a phrase found nowhere else in Kings.
+
+Flagged: a **tension** — Jehoiakim's end: Kings *slept with his fathers*, no burial (24:6); Chronicles *bound him in
+fetters to carry him to Babylon* (2 Chronicles 36:6); Jeremiah *the burial of a donkey* and the body cast out (Jeremiah
+22:19; 36:30); recorded on the passage page, Jehoiakim, and The Reigns of Jehoahaz and Jehoiakim. A **tension** —
+Jeremiah's *He will have no one to sit on David's throne* (36:30) against *Jehoiachin his son reigned in his place*
+(24:6); recorded on the passage page, Jehoiakim, Jehoiachin, and the parallel. A **tension** — 1 Chronicles 3:15 lists
+*the fourth Shallum* after Zedekiah, while Kings' ages make Jehoahaz (Shallum, Jeremiah 22:11) the elder (23:31; 24:18);
+recorded on the passage page, Jehoahaz, and the parallel. A **difference of dating**, not resolved: Daniel 1:1's *third
+year* of Jehoiakim against Jeremiah 25:1 and 46:2's *fourth year*; recorded on the passage page, Jehoiakim, and
+Nebuchadnezzar. Recorded as differences, not flagged: Kings names Manasseh's innocent blood, Jeremiah Jehoiakim's
+(Jeremiah 22:17); Chronicles omits the mothers, the verdict on Jehoahaz, the tax, the vassalage, the bands, the reason,
+and 24:7, and adds the vessels (36:7); *Joahaz*.
+
+Reported, not adopted: Necho II and Nebuchadnezzar II; Carchemish in 605 BC, submission about 604, rebellion about 601;
+the regnal dates 609–598 BC; Necoh treating Jehoahaz's three months as void (*in the place of Josiah his father*); the
+renaming as an assertion of authority with a Yahwistic name chosen for home; Rumah as Arumah or a Galilean Rumah, and so a
+northern queen mother; the mothers' houses behind the people's and Pharaoh's choices; Habakkuk 1:6 dated to Jehoiakim;
+the Orontes site of Riblah; *Nebuchadrezzar* as closer to the Akkadian. Harmonizations of the four tensions above,
+each reported, none adopted. Marked on the pages as the wiki's readings: the plural *his fathers* (23:32, 37) as
+stepping past Josiah; *ʿal-pî p̄arʿōh* (23:35) and *ʿal-pî YHWH* (24:3) as set against each other; the taskmaster's
+verb as Exodus reversed; *at the commandment of Yahweh* as the march run backwards; the renamings as bookends of
+Israel's time under foreign kings; Deuteronomy 17:16 and 28:68 as resonances of Jehoahaz's death in Egypt, not
+fulfilments the text claims.
+
+Corrections made while drafting, before publishing: *ʿēreḵ* in Leviticus 27 is in seventeen verses, not twenty;
+*Kaśdîm* in 2 Kings 25 is in seven verses, not eight; Numbers 9:18–23 has *ʿal-pî YHWH* seven times in three verses,
+not six; Hezekiah's closing frame also lacks a burial, so the note on Jehoiakim's names him as the one earlier king of
+Judah without one; a claim that Hamutal is the only queen mother named twice removed (Maacah, 1 Kings 15:2, 10); a count
+of *Pharaoh Necoh* in 23:29–35 removed; Berodach Baladan spelled as the WEB has it; Proverbs 19:19, Isaiah 60:17,
+Exodus 17:1, Joshua 22:9, and Deuteronomy 29:19 quoted as the WEB has them; Job 1:17 noted as later in canonical order
+than Kings; a claim about the Greek of Numbers 34:11 removed from the Riblah page as unchecked.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas and counts: 7247 *Riḇlâ* in eleven verses (Numbers
+34:11; 2 Kings 23:33; 25:6, 20, 21; Jeremiah 39:5, 6; 52:9, 10, 26, 27); 2537 *Ḥămûṭal* only 2 Kings 23:31; 24:18;
+Jeremiah 52:1; 2080 *Zəḇîḏâ* and 7316 *Rûmâ* only 2 Kings 23:36; 6066 *ʿōneš* only 2 Kings 23:33; Proverbs 19:19; 5437
+with 8034 for a renaming only 2 Kings 23:34; 24:17; 2 Chronicles 36:4; hiphil of 6186 only Leviticus 27:8, 12, 14; 2
+Kings 23:35; 6187 in seventeen verses of Leviticus 27; 5065 in twenty-three verses, in Kings only 23:35; *ʿal-pî p̄arʿōh*
+only Genesis 45:21; 2 Kings 23:35; *ʿal-pî YHWH* in twenty-one verses, all in Exodus–Joshua except 2 Kings 24:3;
+*kəḵōl ʾăšer-ʿāśâ/ʿāśû* with *ʾāḇ* only 1 Kings 22:54; 2 Kings 23:32, 37; 24:9, the plural only 23:32, 37; 5019 in
+fifty-eight verses, none before 2 Kings 24:1 in canonical order; 3079 *Yəhôyāqîm*; 3078 *Yəhôyāḵîn* at 2 Kings 24:6, 8,
+12, 15; 25:27; 2 Chronicles 36:8–9; Jeremiah 52:31; 3204 *Yəḵonyâ* in seven verses; 4775 with 7725 in sequence only 2
+Kings 24:1; 1416 *gəḏûḏ* in 2 Kings at 5:2; 6:23; 13:20–21; 24:2; 3778 *Kaśdîm* in 2 Kings at 24:2; 25:4, 5, 10, 13, 24,
+25, 26; *wayšallaḥ YHWH* with *bə-* and an agent of harm at Numbers 21:6; 2 Kings 17:25; 24:2; *his/my servants the
+prophets* in Kings at 9:7; 17:13, 23; 21:10; 24:2; 5493 with *mēʿal pānāy(w)* in sequence at 2 Kings 17:18; 23:27; 24:3;
+Jeremiah 32:31; 1818 with 5355 in Kings only 21:16; 24:4; 14 with 5545 only Deuteronomy 29:19; 2 Kings 24:4; 5158 with
+4714 (*naḥal miṣrayim*) at Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings 24:7; 2 Chronicles 7:8; Isaiah 27:12.
+Kethiv/Qere: 23:33 *bimlōḵ* / *mimmᵊlōḵ* (WEB follows the Qere); 23:36 *Zəḇîḏâ* / *Zəḇûḏâ* (WEB follows the Kethiv).
+
+Versification: WEB and WLC agree in 23:31–24:7 (Deuteronomy 29:20 is WLC 29:19; 1 Kings 22:53 is WLC 22:54). WEB from
+the stored books; 1 Chronicles 3:15–16; 2 Chronicles 33:12–13; 36:1–10, 13, 18; Jeremiah 1:1; 15:4; 22:3, 10–30; 25:1;
+26:20–23; 35:11; 36:29–32; 46:2; 52:1; Daniel 1:1–2, 7; 2:26; 4:8; 11:20; Isaiah 3:12; 14:4; 53:7; 60:17; Zechariah 9:8;
+Habakkuk 1:6 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

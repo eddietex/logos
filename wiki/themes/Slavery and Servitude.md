@@ -691,6 +691,17 @@ companions were such sons (Daniel 1:3–4) is reported, not adopted. See [[Envoy
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB Daniel 1:3–4 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *Put him in bonds*; *became his servant three years* — 2 Kings 23:33–24:1
+
+A king of Judah is put *in bonds at Riblah* and taken to die in Egypt (23:33–34); his brother, Pharaoh's appointee,
+presses Pharaoh's tribute from the people with the verb of Egypt's taskmasters (*nāḡaś*, 23:35); and then *Jehoiakim
+became his servant three years* to the king of Babylon (24:1), the vassal's sentence used before only of Hoshea (17:3).
+Israel's history began with a people under taskmasters in Egypt; the kingdom's last chapters put its king under Egypt
+and then under Babylon. See [[Jehoahaz and Jehoiakim]],
+[[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]], and
+[[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB Exodus 3:7; 5:6; 2 Kings 17:3;
+23:33–24:1.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -1020,6 +1031,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[The Widow's Oil]] — 2 Kings 4:1, 7; *my two children to be slaves*; the debt paid.
 - [[The Fall of Samaria]] — 2 Kings 17:3–4; *Hoshea became his servant*; *bound him in prison*.
 - [[Envoys from Babylon]] — 2 Kings 20:18; *eunuchs in the palace of the king of Babylon*.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–35; 24:1; bound at Riblah; the taskmaster's verb; *became his servant three years*.
 
 ## Related themes
 

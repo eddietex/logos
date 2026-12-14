@@ -406,6 +406,13 @@ and Ammonite bands against Judah. The Moab Israel ruined but did not take (3:25�
 Jehoash's reign. *At the coming in of the year* (*bāʾ šānâ*) is in the WLC only here. See [[The Death of Elisha]].
 Source: stored WEB 2 Kings 3:25–27; 13:20–21; 24:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Bands of the Moabites* — 2 Kings 24:2
+
+The second and last time Kings has *bands of Moab*: Yahweh sends them with Chaldean, Syrian, and Ammonite bands *against
+Judah to destroy it, according to Yahweh's word, which he spoke by his servants the prophets* (24:2). The raiders of
+Elisha's burial year (13:20) are now an instrument of the sentence. See [[Jehoahaz and Jehoiakim]]. Source: stored WEB
+2 Kings 13:20; 24:2.
+
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
 - [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
@@ -487,6 +494,7 @@ Source: stored WEB 2 Kings 3:25–27; 13:20–21; 24:2. Hebrew WLC (OpenScriptur
 - [[The Campaign Against Moab]] — 2 Kings 3:4–27; the tribute and rebellion; the rout; the land ruined; Kir Hareseth.
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *the bands of the Moabites invaded the land at the coming in of the year*.
 - [[Josiah's Reform]] — 2 Kings 23:13; *Chemosh the abomination of Moab*, his high place before Jerusalem defiled
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Moabites*
 
 ## Related places
 
@@ -524,3 +532,4 @@ Source: stored WEB 2 Kings 3:25–27; 13:20–21; 24:2. Hebrew WLC (OpenScriptur
   offered on the wall; the armies withdraw (2 Kings 3:4–27).
 - Its raiding bands invade Israel the year Elisha dies; one interrupts a burial at his tomb — 2 Kings 13:20–21,
   [[The Death of Elisha]]
+- Its bands sent by Yahweh against Judah — 2 Kings 24:2, [[Jehoahaz and Jehoiakim]]

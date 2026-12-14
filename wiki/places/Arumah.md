@@ -24,6 +24,7 @@ See [[The Fall of Abimelech]]. Source: stored WEB Judges 9:31, 41; Hebrew WLC (O
 
 ## Related places
 - [[Shechem (city)]] — the city he rules from a distance.
+- [[Rumah]] — Jehoiakim's mother's town (2 Kings 23:36), proposed by some as the same place; not adopted
 
 ## Events here
 - Abimelech lives here during Gaal's revolt — Judges 9:41

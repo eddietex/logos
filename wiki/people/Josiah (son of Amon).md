@@ -122,6 +122,17 @@ Then it was well with him* (Jeremiah 22:15). See [[Josiah's Passover and Death]]
 Deuteronomy 6:5; 27:26; 2 Kings 9:28; 22:20; 23:21–30. WEB 2 Chronicles 30:26; 35:1–27; Jeremiah 22:15 checked at
 bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Eliakim the son of Josiah … in the place of Josiah his father* — 2 Kings 23:31–37
+
+After his death his sons are judged by another measure: Jehoahaz and Jehoiakim each *did that which was evil in Yahweh's
+sight, according to all that his fathers had done* (23:32, 37) — the plural in the WLC only for these two, where the
+singular would have named Josiah. Two of his wives are named in their sons' frames, [[Hamutal]] *the daughter of
+Jeremiah of Libnah*, mother of Jehoahaz and Zedekiah (23:31; 24:18), and [[Zebidah]] *the daughter of Pedaiah of Rumah*,
+mother of Jehoiakim (23:36). Pharaoh Necoh, who killed him, makes Eliakim king *in the place of Josiah his father*
+(23:34). Jeremiah sets him against his son: *Didn't your father eat and drink, and do justice and righteousness? Then
+it was well with him* (Jeremiah 22:15, not yet ingested). See [[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings
+23:31–37; 24:18. WEB Jeremiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 
 - Named before his birth by the man of God at Bethel — 1 Kings 13:2, [[The Man of God from Judah]]
@@ -160,6 +171,7 @@ bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphh
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 - [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]]
 - [[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]]
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31–37; his sons' frames; *in the place of Josiah his father*
 
 ## Related people
 
@@ -180,6 +192,9 @@ bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphh
 - [[Necoh]] — Pharaoh Necoh, who kills him at Megiddo (23:29)
 - [[Jehoahaz (son of Josiah)]] — his son, anointed and made king by the people of the land (23:30)
 - [[Hezekiah]] — the other king of whom Kings says *no one like him* (18:5)
+- [[Hamutal]] — his wife, mother of Jehoahaz and Zedekiah (23:31; 24:18)
+- [[Zebidah]] — his wife, mother of Jehoiakim (23:36)
+- [[Jehoiakim]] — his son Eliakim, made king by Necoh (23:34)
 
 ## Themes associated
 

@@ -15,7 +15,7 @@ tags: [connection]
 - [[Ahaz King of Judah]] — **2 Kings 16:15** — *the burnt offering of all the people of the land*
 - [[Amon King of Judah]] — **2 Kings 21:24** — *the people of the land killed all those who had conspired against king Amon; and the people of the land made Josiah his son king in his place*
 - [[Josiah's Passover and Death]] — **2 Kings 23:30** — *The people of the land took Jehoahaz the son of Josiah, and anointed him, and made him king in his father's place*
-- **2 Kings 23:35; 24:14; 25:3, 19** *(stored WEB; not yet ingested)* — Necho's tax; *the poorest people of the land* left; the famine; the muster and the sixty men
+- [[Jehoahaz and Jehoiakim]] — **2 Kings 23:35** — Necoh's tax; and **24:14; 25:3, 19** *(stored WEB; not yet ingested)* — *the poorest people of the land* left; the famine; the muster and the sixty men
 - **2 Chronicles 23:13, 20–21; 26:21; 33:25; 36:1; Jeremiah 1:18; 34:19; 37:2; 44:21; 52:6, 25; Ezekiel 7:27; 22:29; 45:22; 46:3, 9; Ezra 4:4; Haggai 2:4; Zechariah 7:5** *(not yet ingested)* — the phrase in the later books
 
 ## Analysis
@@ -42,7 +42,18 @@ In [[Josiah's Passover and Death]] the people of the land make the second of the
 Josiah: they *anointed him* (*wayyimšəḥû ʾōṯô*). It is the last anointing of a king in Kings, after Solomon (1 Kings
 1:39), Jehu (2 Kings 9:6), and Joash (11:12) — each at a break in the succession — and Chronicles' copy omits it (2
 Chronicles 36:1, WEB checked). They take [[Jehoahaz (son of Josiah)]], twenty-three, over his brother of twenty-five
-(23:31, 36, stored WEB; not yet ingested); why, Kings does not say. Within three months the king of Egypt will undo
+(23:31, 36, [[Jehoahaz and Jehoiakim]]); why, Kings does not say. Within three months the king of Egypt will undo
 their choice (23:33–34). Source: stored WEB 1 Kings 1:39; 2 Kings 9:6; 11:12; 21:24; 23:30–36. WEB 2 Chronicles 36:1
 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
+
+### 2 Kings 23:35 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the people of the land appear for the third time in a decade, and for the first time as
+payers: *He exacted the silver and the gold of the people of the land, from everyone according to his assessment, to
+give it to Pharaoh Necoh*. The king Pharaoh set over them in place of the one they had anointed raises Pharaoh's tribute
+from them, with the verb of Egypt's taskmasters (*nāḡaś*, Exodus 3:7; 5:6). Earlier kings of Judah had paid from the
+treasuries of the temple and palace (1 Kings 15:18; 2 Kings 12:18; 16:8; 18:15); Menahem from *all the mighty men of
+wealth* (15:20). See [[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]. Source: stored WEB
+Exodus 3:7; 5:6; 1 Kings 15:18; 2 Kings 12:18; 15:20; 16:8; 18:15; 23:30–35. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-14.

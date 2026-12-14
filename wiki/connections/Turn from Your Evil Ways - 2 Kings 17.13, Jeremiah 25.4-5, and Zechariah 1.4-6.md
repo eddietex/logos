@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Man of God from Judah]] — **1 Kings 13:33** — *After this thing Jeroboam didn't return from his evil way*
 - [[Why Israel Was Exiled]] — **2 Kings 17:13, 23** — *Yahweh testified to Israel, and to Judah, by every prophet, and every seer, saying, "Turn from your evil ways …" … which I sent to you by my servants the prophets*; *as he said by all his servants the prophets*
-- **2 Kings 9:7; 21:10; 24:2** *(9:7 in [[Jehu Anointed King]]; the rest not yet ingested; stored WEB)* — *my servants the prophets* in Kings
+- **2 Kings 9:7; 21:10; 24:2** *(9:7 in [[Jehu Anointed King]]; 21:10 in [[Manasseh King of Judah]]; 24:2 in [[Jehoahaz and Jehoiakim]])* — *my servants the prophets* in Kings
 - **Jeremiah 7:25; 18:11; 25:4–5; 35:15; 44:4** *(not yet ingested; WEB checked)* — *I have sent to you all my servants the prophets, rising up early and sending them, saying, "Return now everyone from his evil way"*
 - **Ezekiel 33:11** *(not yet ingested; WEB checked)* — *Turn, turn from your evil ways! For why will you die, house of Israel?*
 - **Jonah 3:8–10** *(not yet ingested; WEB checked)* — *God saw their works, that they turned from their evil way*
@@ -57,3 +57,12 @@ Sources: stored WEB 1 Kings 13:33; 2 Kings 9:7; 17:13, 22–23; 21:10; 24:2. WEB
 18:11; 25:4–5; 35:15; 44:4; Ezekiel 33:11; Amos 3:7; Jonah 3:8–10; Zechariah 1:4–6 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas 7725, 1870, and
 7451 in fifteen verses; *ʿăḇāḏay/ʿăḇāḏāyw hannəḇîʾîm* in Kings only 2 Kings 9:7; 17:13, 23; 21:10; 24:2.
+
+### 2 Kings 24:2 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the phrase is used for the last time in Kings, of the word now being carried out: Yahweh
+sent the bands *against Judah to destroy it, according to Yahweh's word, which he spoke by his servants the prophets*
+(*bəyaḏ ʿăḇāḏāyw hannəḇîʾîm*). Its five uses in Kings — Jezebel's sentence (9:7), the warning to Israel and its fall
+(17:13, 23), Manasseh's oracle (21:10), and here — end on fulfilment, as Zechariah's *didn't they overtake your
+fathers?* (Zechariah 1:6) looks back on it. Source: stored WEB 2 Kings 9:7; 17:13, 23; 21:10; 24:2. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.

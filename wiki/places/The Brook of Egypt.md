@@ -34,18 +34,30 @@ The southern border reaches this brook from Azmon and ends at the sea. This page
 
 Source: stored WEB Numbers 34:5. No precise modern site is assigned here.
 
+### *From the brook of Egypt to the river Euphrates* — 2 Kings 24:7
+
+The last time the brook is named in Kings: *the king of Babylon had taken, from the brook of Egypt to the river
+Euphrates, all that belonged to the king of Egypt* (24:7). The southern limit of Judah's allotment and of Solomon's
+assembly marks the edge of Babylon's holdings. *Naḥal miṣrayim* is in the WLC at Numbers 34:5; Joshua 15:4, 47; 1 Kings
+8:65; 2 Kings 24:7; 2 Chronicles 7:8; Isaiah 27:12. See [[Jehoahaz and Jehoiakim]] and
+[[From the River of Egypt to the Euphrates]]. Source: stored WEB Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings
+24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:65; the south end of the assembly at the feast.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 
 - [[The Borders of the Land]] — Numbers 34:5.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:7; *from the brook of Egypt to the river Euphrates*
 
 ## Related places
 
 - [[Azmon]]
+- [[The Euphrates]] — the other end of the span in 2 Kings 24:7
 
 ## Events here
 
 - All Israel gathered *to the brook of Egypt* for Solomon's feast — 1 Kings 8:65
 - Named in the commanded boundary; no journey or conquest here is narrated in this unit.
+- Named as the southern edge of what Babylon took from Egypt — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]

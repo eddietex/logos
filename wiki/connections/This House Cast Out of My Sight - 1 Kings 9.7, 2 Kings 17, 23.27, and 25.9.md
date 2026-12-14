@@ -109,3 +109,12 @@ which you have chosen, and the house which I have built for your name* (8:48); t
 house is narrated at 25:9 (stored WEB; not yet ingested). Source: stored WEB 1 Kings 8:29, 48; 11:32, 36; 14:21; 2 Kings
 17:18–23; 23:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 977, 5892, and 3389 together in
 six verses (1 Kings 11:32, 36; 14:21; 2 Kings 23:27; 2 Chronicles 12:13; Zechariah 1:17).
+
+### 2 Kings 24:3 now ingested
+
+In [[Jehoahaz and Jehoiakim]] the sentence of 23:27 begins to be carried out: *Surely at the commandment of Yahweh this
+came on Judah, to remove them out of his sight* (*ləhāsîr mēʿal pānāyw*). *Hēsîr* with *mēʿal pānāy(w)* in sequence is
+in the WLC at 2 Kings 17:18; 23:27; 24:3; and Jeremiah 32:31 (17:23 has the verb and phrase with the object between
+them). *ʿAl-pî YHWH*, *at the commandment of Yahweh*, is used here for the only time after Joshua; see
+[[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]]. Source: stored WEB 2 Kings
+17:18, 23; 23:27; 24:3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

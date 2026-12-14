@@ -308,6 +308,16 @@ would not pardon* Manasseh's innocent blood (24:4). See [[Naaman Healed]] and
 [[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB 1 Kings 8:30–50;
 2 Kings 5:18–19; 24:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Yahweh would not pardon* — 2 Kings 24:4
+
+The last *sālaḥ* in Kings is the refusal: *for he filled Jerusalem with innocent blood, and Yahweh would not pardon*
+(24:4). *ʾĀḇâ* with *sālaḥ* is in the WLC only here and at Deuteronomy 29:20, *Yahweh will not pardon him*, the curse
+on the man who hears the covenant's curses and blesses himself in his heart. Solomon's five petitions, *hear in heaven
+… and forgive* (1 Kings 8:30–50), and Naaman's *may Yahweh pardon your servant* (2 Kings 5:18) come before it. See
+[[Jehoahaz and Jehoiakim]], [[Yahweh Would Not - Deuteronomy 10.10, 2 Kings 8.19, 13.23, and 24.4]], and
+[[Yahweh Pardon Your Servant - 1 Kings 8.30-50, 2 Kings 5.18, and 24.4]]. Source: stored WEB Deuteronomy 29:19–20;
+1 Kings 8:30–50; 2 Kings 5:18; 24:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–23; *Don't let my lord impute iniquity to me*; *You will not die*.
 - [[Absalom Returns to the King]] — 2 Samuel 14:33; *the king kissed Absalom*, without a word.
@@ -391,6 +401,7 @@ would not pardon* Manasseh's innocent blood (24:4). See [[Naaman Healed]] and
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *put away, I beg you, the iniquity of your servant*.
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:30, 34, 36, 39, 50; *when you hear, forgive*.
 - [[Naaman Healed]] — 2 Kings 5:18; *In this thing may Yahweh pardon your servant*, twice.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:4; *Yahweh would not pardon*.
 
 ## Related themes
 

@@ -1682,6 +1682,16 @@ and the measure. See [[Josiah's Passover and Death]], [[Because of Manasseh - 2 
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 15:30; 21:22;
 2 Kings 17:18, 23; 23:26–27.
 
+### *At the commandment of Yahweh … to remove them out of his sight* — 2 Kings 24:2–4
+
+The sentence of 23:27 begins to be carried out. Yahweh *sent* raiding bands *against Judah to destroy it, according to
+Yahweh's word, which he spoke by his servants the prophets* (24:2); *Surely at the commandment of Yahweh this came on
+Judah, to remove them out of his sight, for the sins of Manasseh … and also for the innocent blood that he shed … and
+Yahweh would not pardon* (24:3–4). *At the commandment of Yahweh* (*ʿal-pî YHWH*) is otherwise in the WLC only from
+Exodus to Joshua, of the march and the entry. See [[Jehoahaz and Jehoiakim]],
+[[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]], and
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 23:27; 24:2–4.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2187,6 +2197,7 @@ and the measure. See [[Josiah's Passover and Death]], [[Because of Manasseh - 2 
 - [[The Book of the Law Found]] — 2 Kings 22:16–20; *I will bring evil on this place … it will not be quenched*; deferred past the king's life.
 - [[Josiah's Reform]] — 2 Kings 23:15–20; the word against Bethel's altar carried out by the king it named.
 - [[Josiah's Passover and Death]] — 2 Kings 23:26–27; the wrath not turned; Judah, the city, and the house to be cast off.
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2–4; the bands sent *to destroy it*; *at the commandment of Yahweh*; *Yahweh would not pardon*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

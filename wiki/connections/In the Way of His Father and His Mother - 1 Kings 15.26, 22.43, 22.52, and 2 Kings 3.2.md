@@ -15,8 +15,9 @@ tags: [connection]
   and in the way of Jeroboam the son of Nebat … in all the ways that his father had done so.*
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — Jehoram son of Ahab: *He did that which was evil in Yahweh's sight, but
   not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
-- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 23:32; 24:9** *(not yet ingested; WEB
-  checked)* — the son measured by the father, for good and for evil
+- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 23:32** (the last in
+  [[Jehoahaz and Jehoiakim]]); **24:9** *(not yet ingested; WEB checked)* — the son measured by the father, for good and
+  for evil
 - [[The Book of the Law Found]] — **2 Kings 22:2** — *walked in all the way of David his father*
 - **2 Chronicles 22:3** *(not yet ingested; WEB checked)* — Ahaziah of Judah: *He also walked in the ways of Ahab's
   house, because his mother was his counselor in acting wickedly.*
@@ -171,3 +172,13 @@ Hezekiah was measured *according to all that David his father had done* (18:3); 
 the verdict closes with the law's *didn't turn away to the right hand or to the left*. The father as measure of evil
 (Amon) and the father as measure of good (Josiah) stand in consecutive frames. Source: stored WEB 2 Kings 18:3; 21:21;
 22:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 23:32, 37 — Jehoahaz and Jehoiakim, measured by *his fathers*
+
+In [[Jehoahaz and Jehoiakim]] both sons of Josiah receive the same verdict, *He did that which was evil in Yahweh's
+sight, according to all that his fathers had done* (*kəḵōl ʾăšer-ʿāśû ʾăḇōṯāyw*, 23:32, 37). With the singular, *his
+father*, the formula measures Ahaziah of Israel (1 Kings 22:53) and Jehoiachin (24:9); with the plural it is in the WLC
+only in these two verses. The father who was measured by David's way (22:2) is not made the measure of his sons' evil;
+the verdict reaches past him to *his fathers*. Recorded as the wiki's reading of the plural; Kings does not comment.
+Source: stored WEB 1 Kings 22:53; 2 Kings 22:2; 23:32, 37; 24:9. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14: *kəḵōl ʾăšer-ʿāśâ/ʿāśû* with *ʾāḇ* only 1 Kings 22:54 (WEB 22:53); 2 Kings 23:32, 37; 24:9.

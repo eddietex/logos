@@ -1,0 +1,67 @@
+---
+type: person
+also_known_as: [Nebuchadrezzar, Nəḇuḵaḏneʾṣṣar, Nebuchadnezzar king of Babylon, the king of Babylon]
+tags: [person]
+---
+# Nebuchadnezzar
+
+King of Babylon, who ends the kingdom of Judah. Unqualified: Scripture names one king of this name, and Kings names him
+without a title-only form to collide with (*the king of Babylon* is used of him and of others).
+
+## Overview
+
+### *In his days Nebuchadnezzar king of Babylon came up* — 2 Kings 24:1–7
+
+*In his days Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant three years. Then he turned and
+rebelled against him* (24:1). This is his first appearance in Scripture in canonical order, and Kings gives him no
+introduction, no date, and no battle: *came up* (*ʿālâ*) is the verb used of [[Necoh]] going up to the Euphrates six
+verses earlier (23:29). The bands that follow are *bands of the Chaldeans* sent by Yahweh (24:2), and the chapter's
+closing note gives the result of a war it does not narrate: *the king of Egypt didn't come out of his land any more;
+for the king of Babylon had taken, from the brook of Egypt to the river Euphrates, all that belonged to the king of
+Egypt* (24:7). The land promised to Abram between those two rivers (Genesis 15:18) is his. See
+[[Jehoahaz and Jehoiakim]] and [[From the River of Egypt to the Euphrates]].
+
+Kings has him come up again against Jehoiachin, take the treasures and the first exiles (24:10–16), make Mattaniah king
+and rename him Zedekiah (24:17), besiege and take Jerusalem, judge Zedekiah at Riblah, and burn the house through his
+captain Nebuzaradan (25:1–21), all stored WEB and not yet ingested. *Carried to Babylon*, Isaiah's word to Hezekiah
+(20:17–18), is done by him; see [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
+
+**Elsewhere** *(not yet ingested; WEB checked)*. Chronicles: he *came up against him, and bound him in fetters to carry
+him to Babylon*, and took *some of the vessels of Yahweh's house* (2 Chronicles 36:6–7). Jeremiah: his victory over
+*the army of Pharaoh Necoh … by the river Euphrates in Carchemish … in the fourth year of Jehoiakim* (Jeremiah 46:2),
+*the first year of Nebuchadnezzar king of Babylon* (25:1). Daniel: *In the third year of the reign of Jehoiakim king of
+Judah Nebuchadnezzar king of Babylon came to Jerusalem and besieged it* (Daniel 1:1), carrying the vessels *into the land
+of Shinar to the house of his god* (1:2) — the land of [[Babel]]'s founding (Genesis 11:2). The third year (Daniel) and
+the fourth (Jeremiah) are recorded as a **difference of dating**, not resolved; the proposals (accession-year
+reckoning; Babylonian and Judean calendars) are reported, not adopted.
+
+**Outside the text.** Identified with Nebuchadnezzar II of the Neo-Babylonian dynasty, who reigned 605–562 BC; the
+battle of Carchemish dated 605 BC; reported, not adopted. The Hebrew also spells the name *Nebuchadrezzar* in parts of
+Jeremiah and Ezekiel, closer to the Akkadian *Nabû-kudurri-uṣur* (reported).
+
+Source: stored WEB Genesis 11:2; 15:18; 2 Kings 20:17–18; 23:29; 24:1–25:22. WEB 2 Chronicles 36:6–7; Jeremiah 25:1;
+46:2; Daniel 1:1–2 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14: lemma 5019 in fifty-eight verses, in 2 Kings at 24:1, 10–11; 25:1, 8, 22, and in no book before
+Kings in canonical order.
+
+## Timeline / key events
+- Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
+- Takes everything of the king of Egypt's from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
+
+## Appears in
+- [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon came up*
+- [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
+- [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]]
+- [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]]
+- [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
+
+## Related people
+- [[Jehoiakim]] — his servant three years, then rebel (24:1)
+- [[Necoh]] — the king of Egypt whose holdings he takes (24:7)
+- [[Jehoiachin]] — Jehoiakim's son and successor (24:6)
+- [[Berodach Baladan]] — the earlier king of Babylon whose envoys came to Hezekiah (20:12)
+
+## Themes associated
+- [[Kingship and Empire]] — Babylon replaces Egypt as Judah's overlord (24:1, 7)
+- [[The Nations]] — *bands of the Chaldeans* sent by Yahweh (24:2)
+- [[Judgment]] — the instrument of *to remove them out of his sight* (24:2–3)
