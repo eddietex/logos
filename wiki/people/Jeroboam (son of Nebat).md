@@ -258,6 +258,18 @@ good land … because of the sins of Jeroboam* (1 Kings 14:15–16), is fulfille
 [[Why Israel Was Exiled]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Exodus
 32:21; 1 Kings 14:15–16; 2 Kings 17:16, 21–23.
 
+### *The high place which Jeroboam the son of Nebat, who made Israel to sin, had made* — 2 Kings 23:15–20
+
+Kings names him for the last time at the end of his altar. *Moreover the altar that was at Bethel, and the high place
+which Jeroboam the son of Nebat, who made Israel to sin, had made, even that altar and the high place he broke down; and
+he burned the high place and beat it to dust, and burned the Asherah* (23:15). He built it so the kingdom would not
+*return to David's house* (1 Kings 12:26); a son of David's house breaks it, burns bones on it as the man of God said
+(23:16), and *sacrificed* on it *the priests of the high places* (23:20) — the priests Jeroboam *placed in Bethel*,
+named in the same words when he *sacrificed* there (1 Kings 12:32). The verse closes the twenty-one that call him *who
+made Israel to sin*. See [[Josiah's Reform]], [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB 1 Kings 12:26–33; 13:2; 2 Kings 23:15–20.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-14: lemmas 2076 + 1116 + 3548 only 1 Kings 12:32; 13:2; 2 Kings 23:20.
+
 ## Timeline / key events
 
 - Introduced: *an Ephraimite of Zeredah, a servant of Solomon*, son of Nebat and of Zeruah, a widow; *lifted up his hand
@@ -282,6 +294,7 @@ good land … because of the sins of Jeroboam* (1 Kings 14:15–16), is fulfille
 - His sins the measure of Jehoahaz and Jehoash; *the sins of the house of Jeroboam* — 2 Kings 13:2, 6, 11,
   [[Jehoahaz and Jehoash of Israel]]
 - His sins the people's, to the exile; *drove Israel from following Yahweh* — 2 Kings 17:21–22, [[Why Israel Was Exiled]]
+- His altar and high place at Bethel broken down, burned, and defiled by Josiah — 2 Kings 23:15–20, [[Josiah's Reform]]
 
 ## Appears in
 
@@ -335,6 +348,7 @@ good land … because of the sins of Jeroboam* (1 Kings 14:15–16), is fulfille
 - [[Zechariah and Shallum]] — 2 Kings 15:9; *the sins of Jeroboam the son of Nebat*, in Zechariah's verdict.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:18, 24, 28; the refrain for Menahem, Pekahiah, and Pekah
 - [[Why Israel Was Exiled]] — 2 Kings 17:21–22; made king when Israel was torn from David's house; *made them sin a great sin*; the people in *all the sins of Jeroboam* to the exile.
+- [[Josiah's Reform]] — 2 Kings 23:15; *the high place which Jeroboam the son of Nebat, who made Israel to sin, had made*
 
 ## Related people
 

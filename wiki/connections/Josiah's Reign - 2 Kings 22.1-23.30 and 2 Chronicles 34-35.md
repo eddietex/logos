@@ -8,7 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[The Book of the Law Found]] — **2 Kings 22:1–20** — the frame with the queen mother; *all the way of David his father*; the repair in the eighteenth year; the book found, read, and heard; the inquiry; Huldah's two words
-- **2 Kings 23:1–30** *(stored WEB; not yet ingested)* — the covenant, the purge of Judah and Bethel, the Passover *in the eighteenth year*, *no king like him*, Manasseh's provocation not turned away, the death at Megiddo
+- [[Josiah's Reform]] — **2 Kings 23:1–20** — the covenant, the purge of Jerusalem, Judah, Bethel, and the cities of Samaria
+- **2 Kings 23:21–30** *(stored WEB; not yet ingested)* — the Passover *in the eighteenth year*, *no king like him*, Manasseh's provocation not turned away, the death at Megiddo
 - **2 Chronicles 34:1–28** *(not yet ingested; WEB checked)* — the frame without the mother; the seeking in the eighth year and the purge from the twelfth; the repair and the find in the eighteenth; the inquiry and Huldah's word
 - **2 Chronicles 34:29–35:27** *(not yet ingested)* — the covenant, the Passover at length, and the death at Megiddo with Jeremiah's lament
 
@@ -60,3 +61,19 @@ the law of Moses*. Chronicles' *all the curses* for Kings' *all the words* makes
 
 Sources: stored WEB 2 Kings 22:1–20; 23:1–30. WEB 2 Chronicles 34:1–28 checked at bible-api.com (`translation=web`),
 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 23:1–20 now ingested — the covenant and the purge
+
+[[Josiah's Reform]] gives Kings' covenant and purge; 2 Chronicles 34:29–33 (WEB checked) copies the covenant almost word
+for word, with three differences: *the Levites* for *the prophets* (34:30), *the king stood in his place* for *by the
+pillar* (34:31), and *He caused all who were found in Jerusalem and Benjamin to stand* (34:32). The purge Chronicles has
+already told in the twelfth year (34:3–7), and after the covenant it gives one sentence (34:33). The **contradiction of
+sequence** flagged above stands: Kings, the book, the covenant, then the purge (22:8–23:20); Chronicles, the purge, then
+the book and the covenant (34:3–32). What Kings has and Chronicles does not: the vessels of Baal and the ashes carried to
+Bethel (23:4), the idolatrous priests (23:5), the sodomites' houses (23:7), the priests of Judah's high places kept from
+the altar (23:8–9), Topheth (23:10), the horses of the sun (23:11), the altars of Ahaz's roof and Manasseh's courts
+(23:12), Solomon's high places (23:13), and the man of God's tomb (23:16–18). What both have: the burning of the bones of
+the priests on their altars (23:20; 34:5) and the dust on the graves (23:6; 34:4). A second **tension**, between 23:12
+and 2 Chronicles 33:15 over who removed Manasseh's altars, is recorded at
+[[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 22:8–23:20. WEB 2 Chronicles
+33:15; 34:3–7, 29–33 checked at bible-api.com (`translation=web`), 2026-12-14.

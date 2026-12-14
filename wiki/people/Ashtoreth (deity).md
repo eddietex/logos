@@ -68,12 +68,21 @@ See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:5, 33. Hebrew WLC (
 - Named first in Ahijah's charge, *they have worshiped Ashtoreth the goddess of the Sidonians* — 1 Kings 11:33,
   [[Ahijah's Torn Garment]]
 
+### *Ashtoreth the abomination of the Sidonians* — 2 Kings 23:13
+
+Her high place before Jerusalem, which 1 Kings 11:7 did not list, is defiled by Josiah: *which Solomon the king of Israel
+had built for Ashtoreth the abomination of the Sidonians* (23:13). *The goddess* (*ʾĕlōhê*) of 11:5 and 11:33 becomes
+*the abomination* (*šiqquṣ*). It is the last verse of the WLC with the singular *ʿaštōreṯ*. See [[Josiah's Reform]] and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:5, 7, 33; 2 Kings
+23:13. Hebrew WLC (OpenScriptures morphhb), 2026-12-14: lemma 6253 only 1 Kings 11:5, 33; 2 Kings 23:13.
+
 ## Timeline / key events
 
 - **Judges 2:13** — Israel serves *Baal and the Ashtaroth*.
 - **1 Samuel 7:3–4** — put away at Samuel's word, with the Baals.
 - **1 Samuel 31:10** — Saul's armor put *in the house of the Ashtaroth* by the Philistines.
 - **1 Kings 11:5** — Solomon *went after Ashtoreth the goddess of the Sidonians*.
+- 2 Kings 23:13 — her high place before Jerusalem defiled by Josiah. [[Josiah's Reform]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -83,6 +92,7 @@ See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:5, 33. Hebrew WLC (
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10; Saul's armor put in her house.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:5; *Ashtoreth the goddess of the Sidonians*, the first singular.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *they have … worshiped Ashtoreth the goddess of the Sidonians*.
+- [[Josiah's Reform]] — 2 Kings 23:13; *Ashtoreth the abomination of the Sidonians*, her high place defiled.
 
 ## Related people
 - [[Baal (deity)]] — named with her.

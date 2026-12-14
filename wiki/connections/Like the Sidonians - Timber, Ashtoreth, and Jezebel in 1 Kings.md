@@ -12,7 +12,7 @@ tags: [connection]
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:1, 5** — *Solomon loved many foreign women … Sidonians*; *Solomon went after Ashtoreth the goddess of the Sidonians*; and **11:33** *(not yet ingested; stored WEB)* — *they have … worshiped Ashtoreth the goddess of the Sidonians*.
 - [[Ahab King over Israel]] — **1 Kings 16:31** — Ahab *took as wife Jezebel the daughter of Ethbaal king of the
   Sidonians, and went and served Baal*.
-- **2 Kings 23:13** *(not yet ingested; Hebrew only)* — the high places Solomon built *for Ashtoreth the abomination of
+- [[Josiah's Reform]] — **2 Kings 23:13** — the high places Solomon built *for Ashtoreth the abomination of
   the Sidonians*, defiled by Josiah.
 - [[Israel's Repentance Under Ammon]] — **Judges 10:6, 12** — *the gods of Sidon*; *The Sidonians also … oppressed you*.
 
@@ -66,3 +66,10 @@ The next Sidonian in 1 Kings after Jezebel is a widow. Yahweh sends Elijah to *Z
 truth* (17:24). Solomon's Sidonian wives turned his heart to Ashtoreth (11:1, 5); Ahab's Sidonian wife brought Baal
 (16:31–32); a Sidonian widow confesses Yahweh's word. See [[The Widow of Zarephath]], [[Zarephath]], and
 [[Widow of Zarephath (of Elijah's time)]]. Source: stored WEB 1 Kings 11:1, 5; 16:31–32; 17:9–24.
+
+### 2 Kings 23:13 now ingested — the Sidonians' goddess as an abomination
+
+In [[Josiah's Reform]] the last Sidonian thing in Kings is removed: *the high places … which Solomon the king of Israel
+had built for Ashtoreth the abomination of the Sidonians* (23:13). *The goddess of the Sidonians* (1 Kings 11:5, 33)
+becomes *the abomination* (*šiqquṣ*); the alliance that began with timber for the temple ends with the defilement of a
+high place beside the city. Source: stored WEB 1 Kings 11:5, 33; 2 Kings 23:13.

@@ -795,6 +795,16 @@ foreign women, *Naamah the Ammonitess* (14:21; 11:1). See [[Rehoboam's Reign in 
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 7:51; 10:16–17; 11:1;
 14:21–27.
 
+### *Which Solomon the king of Israel had built* — 2 Kings 23:13
+
+The last of his works Kings names is the high places he built *before Jerusalem … for Ashtoreth the abomination of the
+Sidonians, and for Chemosh the abomination of Moab, and for Milcom the abomination of the children of Ammon* (23:13),
+defiled by Josiah, their pillars broken and their places filled with men's bones (23:14). Kings records their building
+(1 Kings 11:7) and their end, and names the builder both times; it never says they were used or repaired between. The
+king who built Yahweh's house is named last as the builder of what Josiah removed from beside it. See [[Josiah's Reform]]
+and [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:5–8; 2 Kings
+23:13–14.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -879,6 +889,7 @@ foreign women, *Naamah the Ammonitess* (14:21; 11:1). See [[Rehoboam's Reign in 
   Rehoboam his son reigns in his place — 1 Kings 11:41–43, [[The Death of Solomon]].
 - His gold shields and the treasuries he filled are taken by Shishak in his son's fifth year — 1 Kings 14:25–27,
   [[Rehoboam's Reign in Judah]]
+- His high places before Jerusalem defiled by Josiah — 2 Kings 23:13, [[Josiah's Reform]]
 
 ## Appears in
 
@@ -1044,6 +1055,7 @@ foreign women, *Naamah the Ammonitess* (14:21; 11:1). See [[Rehoboam's Reign in 
 - [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26; *the gold shields which Solomon had made*.
 - [[Manasseh King of Judah]] — 2 Kings 21:7; *to David and to Solomon his son, "In this house … will I put my name forever"*
+- [[Josiah's Reform]] — 2 Kings 23:13; *which Solomon the king of Israel had built for Ashtoreth*
 
 ## Related people
 

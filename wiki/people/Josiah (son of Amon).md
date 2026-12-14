@@ -22,7 +22,7 @@ and in the New Testament John and Jesus (Luke 1:13, 31). That the name is a late
 Josiah's reform, is widely proposed (reported, not adopted). See [[The Man of God from Judah]] and
 [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]].
 
-Ahead, not yet ingested (WEB checked): at Bethel he breaks down *the altar … which Jeroboam the son of Nebat, who made Israel to sin, had made*, burns bones
+Fulfilled in [[Josiah's Reform]] (see below): at Bethel he breaks down *the altar … which Jeroboam the son of Nebat, who made Israel to sin, had made*, burns bones
 from the tombs on it *according to Yahweh's word which the man of God proclaimed*, spares the man of God's tomb, and
 kills *all the priests of the high places that were there, on the altars* (2 Kings 23:15–20). Jeremiah prophesied in his
 days (Jeremiah 1:2), and says of his son Jehoiakim, *They won't lament for him, saying, "Ah my brother!"* (Jeremiah
@@ -70,12 +70,37 @@ places his seeking of God in his eighth year and his purge from his twelfth, bef
 17:18–20; 1 Kings 21:29; 2 Kings 22:1–20; 23:29. WEB 2 Chronicles 34:1–28 checked at bible-api.com (`translation=web`),
 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The king stood by the pillar, and made a covenant before Yahweh* — 2 Kings 23:1–20
+
+The king answers Huldah by gathering the elders and going up to the house with *all the people, both small and great*,
+where he reads *in their hearing all the words of the book of the covenant* (23:1–2) — the book-name and the form of
+Moses' reading at Sinai (Exodus 24:7), and the only public reading of the law in Kings. He stands *by the pillar*,
+where Joash was crowned (11:14), and makes the covenant himself, *to walk after Yahweh … with all his heart, and all his
+soul*, in the words of Deuteronomy 6:5; *all the people agreed to the covenant* (23:3). Then he takes back, item by
+item, what earlier kings had put in place: the vessels of Baal, the Asherah, and the army of the sky, burned at the
+Kidron and their ashes carried to Bethel (23:4); the idolatrous priests the kings of Judah had appointed (23:5); the
+Asherah Manasseh set in the house, burned and beaten to dust as Moses did the calf (23:6; Deuteronomy 9:21); the houses
+of the male shrine prostitutes (23:7); the high places *from Geba to Beersheba*, their priests brought to Jerusalem but
+kept from the altar (23:8–9); Topheth (23:10); the horses of the sun (23:11); the rooftop altars of Ahaz and Manasseh's
+altars in the two courts (23:12); the high places Solomon built for Ashtoreth, Chemosh, and Milcom (23:13–14). At Bethel
+he breaks down Jeroboam's altar, burns bones from the tombs on it *according to Yahweh's word which the man of God
+proclaimed*, spares the man of God's tomb and the old prophet's bones with it, and *sacrificed* the priests of the high
+places of Samaria on their altars — the verb of the oracle that named him (23:15–20; 1 Kings 13:2). Chronicles puts the
+purge in his twelfth year, before the book (2 Chronicles 34:3–7); the **contradiction of sequence** is recorded again on
+[[Josiah's Reform]]. See [[The Book of the Covenant Read - Exodus 24.7, Deuteronomy 31.11, 2 Kings 23.2, and Nehemiah 8.3]],
+[[The King by the Pillar - 2 Kings 11.14 and 23.3]], [[Beaten to Dust - Exodus 32.20, Deuteronomy 9.21, and 2 Kings 23.6, 15]],
+and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB Exodus 24:7; Deuteronomy 6:5; 9:21; 1
+Kings 13:2; 2 Kings 11:14; 23:1–20. WEB 2 Chronicles 34:3–7, 29–33 checked at bible-api.com (`translation=web`),
+2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named before his birth by the man of God at Bethel — 1 Kings 13:2, [[The Man of God from Judah]]
 - Made king by the people of the land after Amon is killed — 2 Kings 21:24, 26, [[Amon King of Judah]]
 - Hears the book of the law found in the temple, tears his clothes, sends to inquire of Yahweh; Huldah's answer — 2 Kings 22:1–20, [[The Book of the Law Found]]
-- Breaks down the altar at Bethel and spares the man of God's tomb — 2 Kings 23:15–20 *(not yet ingested; WEB checked)*
+- Reads the book of the covenant to the people and makes the covenant by the pillar — 2 Kings 23:1–3, [[Josiah's Reform]]
+- Purges the temple, Jerusalem, and the high places of Judah; defiles Topheth and Solomon's high places — 2 Kings 23:4–14
+- Breaks down the altar at Bethel and spares the man of God's tomb; kills the priests of the high places of Samaria — 2 Kings 23:15–20
 
 ## Appears in
 
@@ -90,6 +115,12 @@ places his seeking of God in his eighth year and his purge from his twelfth, bef
 - [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
 - [[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]]
 - [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]
+- [[Josiah's Reform]] — 2 Kings 23:1–20; *The king stood by the pillar, and made a covenant before Yahweh*
+- [[The Book of the Covenant Read - Exodus 24.7, Deuteronomy 31.11, 2 Kings 23.2, and Nehemiah 8.3]]
+- [[The King by the Pillar - 2 Kings 11.14 and 23.3]]
+- [[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]]
+- [[Beaten to Dust - Exodus 32.20, Deuteronomy 9.21, and 2 Kings 23.6, 15]]
+- [[Topheth - 2 Kings 23.10 and Jeremiah 7.31-32, 19.6-14]]
 
 ## Related people
 
@@ -105,7 +136,8 @@ places his seeking of God in his eighth year and his purge from his twelfth, bef
 - [[Ahikam]], [[Achbor (son of Micaiah)]], [[Asaiah (servant of Josiah)]] — sent with Hilkiah and Shaphan to inquire (22:12)
 - [[Huldah]] — the prophetess who answers (22:14–20)
 - [[Ahab (son of Omri)]] — the other king in Kings who humbles himself and is told the evil will wait (1 Kings 21:29)
+- [[Solomon]], [[Ahaz (son of Jotham)]], [[Manasseh (son of Hezekiah)]] — kings whose high places and altars he removes (23:12–13)
 
 ## Themes associated
 
-- [[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]], [[Judgment]], [[Law and Obedience]], [[Mourning and Lament]], [[Walking with God]]
+- [[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]], [[Judgment]], [[Law and Obedience]], [[Mourning and Lament]], [[Walking with God]], [[Covenant]], [[Clean and Unclean]], [[Priesthood]]

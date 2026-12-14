@@ -136,3 +136,13 @@ father had done* (18:3), where every king of the refrain was right with a reserv
 in sixteen verses; in Kings the causative, a king removing them, is only Hezekiah's (18:4, 22) and Josiah's (23:19). See
 [[Hezekiah King of Judah]]. Source: stored WEB 2 Kings 18:3–4, 22; 23:19. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
+
+### 2 Kings 23:5–20 — taken away, and defiled
+
+The refrain ended with Hezekiah, who *removed the high places* (18:4), and Manasseh, who *built again the high places which
+Hezekiah his father had destroyed* (21:3). [[Josiah's Reform]] answers both. The priests appointed *to burn incense in
+the high places in the cities of Judah* are put down (23:5); the high places *from Geba to Beersheba* are defiled and
+their priests brought to Jerusalem (23:8–9); the high places of the gates are broken down (23:8); Solomon's high places
+before Jerusalem are defiled (23:13); and the high place at Bethel and *all the houses also of the high places that were
+in the cities of Samaria* are taken away (23:15, 19). The verb *taken away* (*hēsîr*) of the refrain is used of Samaria's
+high places (23:19); Judah's are *defiled*. Source: stored WEB 2 Kings 18:4; 21:3; 23:5–19.

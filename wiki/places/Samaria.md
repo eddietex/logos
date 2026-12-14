@@ -18,7 +18,7 @@ Samaria, will surely happen* (13:32). In the WLC *Šōmərôn* stands first here
 Omri *bought the hill Samaria of Shemer for two talents of silver … and called the name of the city which he built
 Samaria, after the name of Shemer, the owner of the hill*. In the old prophet's mouth the name is ahead of its time; the
 narrator writes from a day when *the cities of Samaria* meant the northern kingdom, as in 2 Kings 17:24–26 and 23:19,
-where Josiah removes *all the houses also of the high places that were in the cities of Samaria* (WEB checked; 23:19 not yet ingested). Flagged, not harmonized. See [[The Man of God from Judah]] and [[The Resettlement of Samaria]]. Source: stored WEB 1 Kings 13:32; 16:24. WEB 2
+where Josiah removes *all the houses also of the high places that were in the cities of Samaria* (23:19, [[Josiah's Reform]]). Flagged, not harmonized. See [[The Man of God from Judah]] and [[The Resettlement of Samaria]]. Source: stored WEB 1 Kings 13:32; 16:24. WEB 2
 Kings 17:24–26; 23:18–19 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
@@ -292,6 +292,16 @@ Jerusalem will be judged. *Qāw*, the measuring line, and *mišqeleṯ*, the plu
 and at Isaiah 28:17. See [[Manasseh King of Judah]] and [[The Line and the Plummet - 2 Kings 21.13, Isaiah 28.17, and Lamentations 2.8]].
 Source: stored WEB 2 Kings 17:5–23; 21:13. WEB Isaiah 28:17 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *The prophet who came out of Samaria*; *the cities of Samaria* — 2 Kings 23:18–20
+
+The old prophet's prophecy about *the cities of Samaria* (1 Kings 13:32) is kept in his words: *All the houses also of
+the high places that were in the cities of Samaria, which the kings of Israel had made to provoke Yahweh to anger,
+Josiah took away* (23:19), and their priests are killed on the altars (23:20). The old prophet himself, who lived at
+Bethel (1 Kings 13:11), is *the prophet who came out of Samaria* (23:18). The name stands for the northern kingdom, now
+an Assyrian province (17:24); the tension with 1 Kings 13 is the one flagged above, not harmonized. Kings does not say
+how a king of Judah came to act in the cities of Samaria. See [[Josiah's Reform]]. Source: stored WEB 1 Kings 13:11, 32;
+2 Kings 17:24; 23:18–20.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -337,6 +347,7 @@ Source: stored WEB 2 Kings 17:5–23; 21:13. WEB Isaiah 28:17 checked at bible-a
 - [[Hezekiah King of Judah]] — 2 Kings 18:9–12; the fall told a second time
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Have they delivered Samaria out of my hand?*
 - [[Manasseh King of Judah]] — 2 Kings 21:13; *the line of Samaria*.
+- [[Josiah's Reform]] — 2 Kings 23:18–20; *the prophet who came out of Samaria*; *the cities of Samaria*
 
 ## Related places
 
@@ -397,3 +408,4 @@ Source: stored WEB 2 Kings 17:5–23; 21:13. WEB Isaiah 28:17 checked at bible-a
 - Resettled by the king of Assyria with men from five nations, who fear Yahweh and serve their own gods — 2 Kings 17:24–41, [[The Resettlement of Samaria]]
 - Besieged and taken, told again by Hezekiah's years — 2 Kings 18:9–10, [[Hezekiah King of Judah]]
 - Named in the Rabshakeh's list: *Have they delivered Samaria out of my hand?* — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
+- The high places of its cities taken away by Josiah and their priests killed — 2 Kings 23:19–20, [[Josiah's Reform]]

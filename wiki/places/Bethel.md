@@ -147,7 +147,7 @@ David's house, will sacrifice its priests on it and burn men's bones on it (13:1
 ashes poured out* as the sign (13:5). Bethel also had *an old prophet* (13:11), who brought the man of God back to eat
 in his house with a lie and then buried him *in his own grave*, asking to be laid beside him (13:18–31). So Bethel holds
 both the altar condemned and the tomb of the man who condemned it; Josiah will break the one and spare the other (2
-Kings 23:15–18, WEB checked; not yet ingested). A second southerner sent to prophesy against Bethel's altar is Amos
+Kings 23:15–18, [[Josiah's Reform]]). A second southerner sent to prophesy against Bethel's altar is Amos
 (Amos 3:14; 7:10–17). See [[The Man of God from Judah]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
 [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]]. Source: stored WEB 1 Kings 13:1–32. WEB 2 Kings 23:15–18;
 Amos 3:14; 7:10–17 checked at bible-api.com, 2026-12-11.
@@ -224,9 +224,24 @@ Bethel, and taught them how they should fear Yahweh* (17:28). The text does not 
 shrine of Jeroboam's calf (1 Kings 12:29–33) and the place where Jacob was named Israel (Genesis 35:10), and the same
 chapter speaks of *the children of Jacob, whom he named Israel* (17:34). What the priest taught at Bethel produced a
 people who *feared Yahweh, and also served their own gods* (17:33). Josiah will come to Bethel's altar and to *all the
-houses also of the high places that were in the cities of Samaria* (23:15–20; not yet ingested). See
+houses also of the high places that were in the cities of Samaria* (23:15–20; [[Josiah's Reform]]). See
 [[The Resettlement of Samaria]] and [[Exiled Priest (at Bethel)]]. Source: stored WEB Genesis 35:10; 1 Kings 12:29–33; 2
 Kings 17:28–34; 23:15–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *The altar that was at Bethel* — 2 Kings 23:4, 15–20
+
+Bethel is where Josiah's reform goes after Jerusalem and Judah, and it is anticipated: the ashes of the vessels burned at
+the Kidron are *carried … to Bethel* (23:4), eleven verses before the king goes there himself. Kings does not say why.
+*The altar that was at Bethel, and the high place which Jeroboam the son of Nebat … had made* are broken down, the high
+place burned and beaten to dust, and *the Asherah* burned — the first Asherah Kings places at Bethel (23:15). Josiah sees
+the tombs on the hill, burns their bones on the altar, *and defiled it, according to Yahweh's word which the man of God
+proclaimed* (23:16). The men of the city identify one monument, the man of God's, and it is spared with the old
+prophet's bones beside it (23:17–18). The priests of the high places are killed on the altars (23:20). The altar split as a
+sign in Jeroboam's day (1 Kings 13:5) is ended by the king the sign named; the only thing left standing at Bethel is a
+grave. Hosea's priests (*kəmārîm*) of *the calves of Beth Aven* (Hosea 10:5), usually read as Bethel, are the word of
+23:5. See [[Josiah's Reform]], [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
+[[Bethel from Jacob's Pillar to Jeroboam's Calf]]. Source: stored WEB 1 Kings 13:1–32; 2 Kings 23:4–20. WEB Hosea 10:5
+checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
@@ -286,6 +301,7 @@ Kings 17:28–34; 23:15–20. Hebrew WLC (OpenScriptures morphhb), all 39 files,
   woods.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29; *the golden calves that were in Bethel and that were in Dan*, kept by Jehu.
 - [[The Resettlement of Samaria]] — 2 Kings 17:28; the deported priest lives there and teaches the settlers
+- [[Josiah's Reform]] — 2 Kings 23:4, 15–20; the ashes carried there; *the altar that was at Bethel* broken down and defiled; the man of God's tomb spared
 
 ## Related places
 
@@ -336,3 +352,4 @@ Kings 17:28–34; 23:15–20. Hebrew WLC (OpenScriptures morphhb), all 39 files,
   2 Kings 2:23–24, [[Elisha Mocked at Bethel]]
 - Its calf kept by Jehu after Baal is destroyed — 2 Kings 10:29, [[Jehu Destroys the Worship of Baal]]
 - A priest sent back from Assyria lives there and teaches the settlers how to fear Yahweh — 2 Kings 17:28, [[The Resettlement of Samaria]]
+- Its altar and high place broken down, burned, and defiled with bones by Josiah; the man of God's tomb spared; the priests of the high places killed — 2 Kings 23:15–20, [[Josiah's Reform]]

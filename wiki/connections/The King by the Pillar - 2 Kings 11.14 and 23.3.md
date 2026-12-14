@@ -10,7 +10,7 @@ tags: [connection]
 - [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:14** — *behold, the king stood by the pillar, as the
   tradition was, with the captains and the trumpets by the king* (parallel 2 Chronicles 23:13, *by his pillar at the
   entrance*)
-- **2 Kings 23:3** *(not yet ingested; stored WEB)* — *The king stood by the pillar, and made a covenant before Yahweh,
+- [[Josiah's Reform]] — **2 Kings 23:3** — *The king stood by the pillar, and made a covenant before Yahweh,
   to walk after Yahweh, and to keep his commandments, his testimonies, and his statutes*
 - [[Hiram's Bronze Work]] — **1 Kings 7:15–22** — the two bronze pillars, Jachin and Boaz, set at the porch
 
@@ -41,3 +41,13 @@ fall. See [[Jachin and Boaz]], [[Covenant]], [[Kingship and Empire]], [[Joash (s
 Sources: stored WEB Exodus 14:19; 33:9–10; Numbers 12:5; 14:14; Deuteronomy 31:15; Judges 16:25; 1 Kings 7:15–22;
 2 Kings 11:12–18; 22:3; 23:3–15. WEB 2 Chronicles 23:13 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 23:3 now ingested — the second king by the pillar
+
+In [[Josiah's Reform]] the king, *stood*, and *the pillar* share a verse for the second time (in the WLC only 11:14,
+23:3, and 2 Chronicles 23:13). Joash stood there as a boy, *as the tradition was*, while Jehoiada made the covenant
+(11:14, 17); Josiah stands there and makes it himself, and *all the people agreed to the covenant* — *wayyaʿămōḏ*, the
+same verb: the king stood by the pillar and the people stood in the covenant. Both kings were made by the people of
+the land (11:14–20; 21:24). Chronicles' copy of 23:3 has *the king stood in his place* (2 Chronicles 34:31, WEB
+checked). Source: stored WEB 2 Kings 11:14–20; 21:24; 23:3. Hebrew WLC (OpenScriptures morphhb), 2026-12-14: lemmas 5982
++ 5975 + 4428 only 2 Kings 11:14; 23:3; 2 Chronicles 23:13.

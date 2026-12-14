@@ -445,6 +445,15 @@ Yahweh's house* (2 Kings 23:7, WEB checked). See [[Jehoshaphat King of Judah]] a
 [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]. Source: stored WEB
 Deuteronomy 13:5; 23:17; 1 Kings 14:24; 15:12; 22:46.
 
+### *The houses of the male shrine prostitutes* — 2 Kings 23:7
+
+The last mention of the *qəḏēšîm* in Kings is the worst placed: *He broke down the houses of the male shrine prostitutes
+that were in Yahweh's house, where the women wove hangings for the Asherah* (23:7). Rehoboam's Judah had them *in the
+land* (1 Kings 14:24); Asa put them away (15:12); Jehoshaphat removed *the remnant* (22:46); under Josiah they are in the
+temple. What the women's *hangings* (*bāttîm*, *houses*) were is not said. See [[Josiah's Reform]] and
+[[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]. Source: stored WEB 1 Kings
+14:24; 15:12; 22:46; 2 Kings 23:7.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; Absalom and his father's concubines, *in the sight of all Israel*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *Come, lie with me, my sister*; *he forced her, and lay with her*; a
@@ -531,6 +540,7 @@ Deuteronomy 13:5; 23:17; 1 Kings 14:24; 15:12; 22:46.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:24; *There were also sodomites* (*qāḏēš*) *in the land*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:12; *He put away the sodomites out of the land*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:46; *The remnant of the sodomites … he put away out of the land*.
+- [[Josiah's Reform]] — 2 Kings 23:7; *the houses of the male shrine prostitutes that were in Yahweh's house*.
 
 ## Related themes
 

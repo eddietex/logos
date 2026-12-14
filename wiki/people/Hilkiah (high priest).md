@@ -34,16 +34,27 @@ Jeremiah 1:1 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WL
 files, 2026-12-14: lemma 2518 (*Ḥilqiyyāhû*) in thirty-one verses; *hakkōhēn haggāḏôl* in 2 Kings at 12:10 (WLC 12:11);
 22:4, 8; 23:4.
 
+### *Hilkiah the high priest, and the priests of the second order* — 2 Kings 23:4
+
+At the covenant he is one of *the priests* who stand with the people (23:2); the first order of the purge is his. *The
+king commanded Hilkiah the high priest, and the priests of the second order, and the keepers of the threshold, to bring
+out of Yahweh's temple all the vessels that were made for Baal, for the Asherah, and for all the army of the sky* (23:4).
+The high priest who found the book carries out what it condemns, from the house where he found it. *The priests of the
+second order* (*kōhănê hammišneh*) are named only here; the word is the one that named Huldah's district (22:14). He is
+not named again in Kings except as the finder of the book (23:24). See [[Josiah's Reform]]. Source: stored WEB 2 Kings
+22:14; 23:2, 4, 24. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Timeline / key events
 - Counts the money for the temple repair — 2 Kings 22:4, [[The Book of the Law Found]]
 - Finds the book of the law and gives it to Shaphan — 2 Kings 22:8
 - Leads the delegation to Huldah — 2 Kings 22:12–14
-- Brings out the vessels of Baal at the king's command — 2 Kings 23:4 *(not yet ingested; stored WEB)*
+- Brings out the vessels of Baal, the Asherah, and the army of the sky at the king's command — 2 Kings 23:4, [[Josiah's Reform]]
 
 ## Appears in
 - [[The Book of the Law Found]] — 2 Kings 22:4–14; *I have found the book of the law in Yahweh's house*
 - [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]
 - [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
+- [[Josiah's Reform]] — 2 Kings 23:4; *Hilkiah the high priest*, commanded to bring out the vessels
 
 ## Related people
 - [[Josiah (son of Amon)]] — the king (22:3)

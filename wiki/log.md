@@ -41257,3 +41257,111 @@ Versification: WEB and WLC agree in 22:1–20. WEB from the stored books; 1 Chro
 26:22–24; 29:3; 32:7, 30; 36:8–12, 21, 23–25, 30; 37:7; 39:14; 40:5; 42:18; 44:8, 12, 22; 49:13; 51:46; Ezekiel 8:11;
 Zephaniah 1:1, 10; 2 Chronicles 35:21–22 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 23.1-20 — Josiah's Reform
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 23:1–20.
+Created [[Josiah's Reform]]. WLC checks: 5612 + 1285 consecutive only Exodus 24:7; 2 Kings 23:2, 21; 2 Chronicles 34:30;
+7121 with 241 in twenty-eight; 5982 + 5975 + 4428 only 2 Kings 11:14; 23:3; 2 Chronicles 23:13; 4687 + 5715 + 2708 only
+1 Kings 2:3; 2 Kings 23:3; 1 Chronicles 29:19; 3605 + 3824 + 5315 in twenty (2 Kings 23:3 has 3820); 3649 only 2 Kings
+23:5; Hosea 10:5; Zephaniah 1:4; 4208 only 2 Kings 23:5; 7709 in six, with 6939 only 2 Kings 23:4 and Jeremiah 31:40;
+6939 in ten; 6913 + 1121 + 5971 consecutive only 2 Kings 23:6 and Jeremiah 26:23; 1854 in twelve, with 6083 only
+Deuteronomy 9:21; 2 Samuel 22:43; 2 Kings 23:6, 15; 6945 in six; 2930 with 1116 only 2 Kings 23:8, 13; Ezekiel 43:7;
+1387 + 5704 + 884 consecutive only 2 Kings 23:8; 8269 + 5892 consecutive in seven (Jeremiah 44:17 another sense); 4682
+with 251 only 2 Kings 23:9; 8612 in eight; 5674 with 4432 only Leviticus 18:21; 2 Kings 23:10; Jeremiah 32:35; 8121 with
+5483 only 2 Kings 23:11; 5419 only 2 Kings 23:11; 6503 only 2 Kings 23:11 and 1 Chronicles 26:18; 5944 + 271 only 2 Kings
+23:12; 2022 + 4889 consecutive only 2 Kings 23:13 and Jeremiah 51:25; 6253 only 1 Kings 11:5, 33; 2 Kings 23:13; 6106 +
+120 consecutive in five (Numbers 19:16; 1 Kings 13:2; 2 Kings 23:14, 20; Ezekiel 39:15); 6725 only 2 Kings 23:17;
+Jeremiah 31:21; Ezekiel 39:15; 3707 with 1116 in four; 2076 + 1116 + 3548 only 1 Kings 12:32; 13:2; 2 Kings 23:20.
+
+Created: passage [[Josiah's Reform]]; places [[Topheth]] and [[The Gate of Joshua]]; connections
+[[The Book of the Covenant Read - Exodus 24.7, Deuteronomy 31.11, 2 Kings 23.2, and Nehemiah 8.3]] (`verbal-parallel`),
+[[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]] (`thread`),
+[[Beaten to Dust - Exodus 32.20, Deuteronomy 9.21, and 2 Kings 23.6, 15]] (`verbal-parallel`), and
+[[Topheth - 2 Kings 23.10 and Jeremiah 7.31-32, 19.6-14]] (`thread`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Prophecy and Vision, Judgment,
+Sacrifice and Offering, Clean and Unclean, Covenant, Burial and the Grave, Law and Obedience, Priesthood, The Dwelling of
+God, and Walking with God extended, Sexual Sin added; key people Baal, Jeroboam, Asherah, Ahaz, Molech, Manasseh,
+Solomon, Josiah, and Hilkiah extended, Ashtoreth, Chemosh, Milcom, the man of God, and the old prophet added; key places
+Samaria, Jerusalem, Bethel, Jachin and Boaz, Beersheba, and Moab extended, the Kidron, Geba, the Gate of Joshua, Topheth,
+the Valley of Hinnom, the Mount of Olives, and Ammon added); persons [[Josiah (son of Amon)]], [[Hilkiah (high priest)]],
+[[Man of God (of Jeroboam's time)]], [[Old Prophet (of Bethel)]], [[Molech]], [[Milcom]], [[Chemosh]],
+[[Ashtoreth (deity)]], [[Asherah]], [[Baal (deity)]], [[Solomon]], [[Jeroboam (son of Nebat)]], [[Ahaz (son of Jotham)]],
+and [[Manasseh (son of Hezekiah)]] (a section each; timeline and appears-in; the *not yet ingested* markers resolved);
+places [[Bethel]], [[The Valley of Hinnom]], [[The Mount of Olives]] (*the mountain of corruption* added to its names),
+[[Geba]], [[Beersheba]], [[The Brook Kidron]], [[Jachin and Boaz]], [[Samaria]], and [[Jerusalem]] (a section each;
+appears-in; events), [[Moab (place)]] and [[Ammon]] (appears-in); themes [[Covenant]], [[Idolatry]], [[Priesthood]],
+[[Burial and the Grave]], [[Prophecy and Vision]], [[Law and Obedience]], [[Clean and Unclean]], [[Sexual Sin]],
+[[Sacrifice and Offering]], [[Walking with God]], and [[The Dwelling of God]] (a section and key passage each),
+[[Judgment]] (marker resolved; key passage); connections
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]],
+[[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]] (the 23:1–30 bullet split at 23:20),
+[[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]],
+[[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]],
+[[The King by the Pillar - 2 Kings 11.14 and 23.3]], [[The Priests of the High Places - Deuteronomy 18.6-8 and 2 Kings 23.9]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]],
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]],
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]],
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]], and
+[[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]] (bullet linked; a *now ingested* section each),
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]] (marker resolved),
+[[Bethel from Jacob's Pillar to Jeroboam's Calf]],
+[[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]], and
+[[The High Places Were Not Taken Away - 1 Kings 15.14 to 2 Kings 15.35]] (a section each); passages
+[[The Book of the Law Found]], [[The Man of God from Judah]], [[Manasseh King of Judah]], [[The Capture of Rabbah]],
+[[The Portion of the Priests and Levites]], [[The Resettlement of Samaria]], [[Why Israel Was Exiled]],
+[[Hezekiah King of Judah]], and [[Athaliah Overthrown and Joash Crowned]] (forward references linked). Indexes:
+[[books/index|Books]] (2 Kings 51 / 58); people (fourteen rows extended across A–E, F–M, and N–Z); places (two new rows;
+eleven extended); themes (twelve extended); connections (three new rows in A–C, one in T–Z; fifteen extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 677 passages, 678 people, 721 places, 88 themes, 1504
+connections).
+
+Judgment calls: boundary kept as planned, 23:1–20 — the covenant and the purge, closing on *and he returned to
+Jerusalem*; 23:21 opens the Passover. Title kept from the plan; 2 Chronicles 34 may need the *(Book)* qualifier on both
+if the same title is used there. Paged [[Topheth]] as a named site distinct from the valley, and [[The Gate of Joshua]] as
+a named gate, following the Upper Gate and the Corner Gate; filed under T and G with the leading *The* ignored. *The
+mountain of corruption* not paged: added to [[The Mount of Olives]] as a name by the usual identification, reported, not
+adopted. Not paged: Joshua the governor of the city (named only for his gate, and a page would need a qualifier against
+[[Joshua (son of Nun)]]); Nathan Melech the officer (named only for his room); the upper room of Ahaz; the idolatrous
+priests, the priests of the second order, the weaving women, and the men of the city; the army of the sky, the sun, the
+moon, and the planets (covered under [[Idolatry]], as in the Manasseh ingest). Four connections created — the book of
+the covenant read aloud, the Kidron as the reforms' burning place, the calf's dust and the Asherah's, and Topheth into
+Jeremiah; the bones that defile (Numbers 19:16) were written into the passage page, [[Clean and Unclean]], and
+[[Burial and the Grave]] rather than given their own thread. [[Exiled Priest (at Bethel)]] not revised: 23:20 does not
+name him. [[God]] not revised, following the practice of the 2 Kings ingests. Yahweh's house left without a page.
+
+Flagged: a **tension** — Kings has Josiah break down *the altars which Manasseh had made in the two courts* and bring the
+Asherah out of the house (23:6, 12); Chronicles has Manasseh himself take *the idol* and *all the altars* out (2
+Chronicles 33:15). Recorded on the passage page, on Manasseh, and on Manasseh's Reign (where the altars were already
+flagged), both accounts stated. The **contradiction of sequence** with 2 Chronicles 34:3–8 restated on the passage page
+and on Josiah's Reign. Recorded, not flagged: *the prophet who came out of Samaria* (23:18) for the old prophet of Bethel,
+under the tension already flagged at [[Samaria]]; the list of 23:13 (Ashtoreth, Chemosh, Milcom) against 1 Kings 11:7
+(Chemosh, Molech), already recorded at the High Places connection, now with the change of titles (*goddess* to
+*abomination*; *šiqquṣ* to *tôʿēḇâ*); Chronicles' *the Levites* for *the prophets* and *in his place* for *by the pillar*
+(34:30–31). Noted and left open: why the ashes were taken to Bethel; whether Hezekiah's removal reached Solomon's high
+places; whether the priests of 23:9 refused or were refused; why the northern priests were killed and Judah's spared;
+how Josiah acted in the Assyrian province.
+
+Reported, not adopted: the ashes carried to Bethel to defile it; *bāttîm* as garments, tents, or coverings; Joshua's gate
+as a gate of Jerusalem; the high places of the gates as shrines for travellers or threshold gods; Ezekiel 44:10–13 read
+with 23:9; the horses of the sun as animals, images, or statues; *the mountain of corruption* as a play on *the mount of
+anointing*, and *the right hand* as *south*; the reasons offered for killing the northern priests; Assyria's weakness as
+the setting; the longer Greek text of 23:16 (not checked); *tōp̄eṯ* as *hearth* with *bōšeṯ*'s vowels, or as *drum*;
+Isaiah's *topteh* as the same name; the practice at Topheth renewed under Jehoiakim; Jeremiah's *valley of the dead
+bodies and of the ashes* as the place of Josiah's burnings. Marked on the pages as the wiki's readings: the people's
+*stood in the covenant* as an answer to the king's standing; Josiah's reform as modelled on Moses' destruction of the
+calf.
+
+Corrections made while drafting, before publishing: 1 Kings 11:7 names Chemosh and Molech, not Ashtoreth and Milcom, so
+the passage page does not call 23:13's list 11:7's; Leviticus 18:21 has *to pass through* with *Molech* but not *fire*,
+so the count is of the verb with the name; Exodus 32:20 uses *dāqaq* as well, so the dust connection counts the verb
+apart from its pairing with *ʿāp̄ār*; Chronicles' Asa *ground it into dust* (2 Chronicles 15:16), added; *ʿaštōreṯ* is
+last in the singular at 23:13, not last as a name; 2 Kings 21:4 reads *I will put my name in Jerusalem*, not *My name
+shall be there*.
+
+Versification: WEB and WLC agree in 23:1–20. WEB from the stored books; 1 Chronicles 26:18; 2 Chronicles 15:16; 18:25;
+28:3; 29:16, 20; 30:14; 31:1; 33:15; 34:3–7, 29–33; Nehemiah 8:2–3, 9, 14; 13:1; Isaiah 30:33; Jeremiah 7:31–32; 8:1–2;
+11:13; 19:5–6, 11–14; 26:23; 31:40; 32:35; 36:6, 10, 21, 24; 51:25; Ezekiel 8:16; 39:15; 43:7; 44:10–13; Hosea 10:5; Amos
+7:13; Zephaniah 1:4–5; Zechariah 14:10 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

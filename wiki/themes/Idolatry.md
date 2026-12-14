@@ -1102,6 +1102,20 @@ Chronicles 33:22), images its own account had Manasseh remove (33:15); left open
 [[Amon King of Judah]] and [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB 2 Kings
 17:12; 21:21. WEB 2 Chronicles 33:15, 22 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *All the vessels that were made for Baal* — 2 Kings 23:4–20
+
+Kings' account of idolatry ends as an inventory of removals, each naming who put the thing there: the vessels for Baal,
+the Asherah, and the army of the sky (23:4); the idolatrous priests *whom the kings of Judah had ordained*, and those who
+burned incense *to Baal, to the sun, and to the moon, and to the planets* (23:5; Deuteronomy 4:19; 17:3); the Asherah of
+the house (23:6); the houses of the male shrine prostitutes (23:7); the high places *from Geba to Beersheba* (23:8);
+Topheth and Molech (23:10); *the horses that the kings of Judah had given to the sun* (23:11); the altars of Ahaz's roof
+and of Manasseh's courts (23:12); Solomon's high places for Ashtoreth, Chemosh, and Milcom (23:13); and at Bethel the
+altar of Jeroboam *who made Israel to sin*, and the high places of *the cities of Samaria* (23:15–19). Nothing is only
+removed: things are burned, ground to dust as Moses ground the calf (Deuteronomy 9:21), and defiled with bones so that
+they cannot be used again. See [[Josiah's Reform]], [[Beaten to Dust - Exodus 32.20, Deuteronomy 9.21, and 2 Kings 23.6, 15]],
+and [[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]]. Source: stored WEB
+Deuteronomy 4:19; 9:21; 17:3; 2 Kings 23:4–20.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1308,6 +1322,7 @@ Chronicles 33:22), images its own account had Manasseh remove (33:15); left open
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:37; *in the house of Nisroch his god*.
 - [[Manasseh King of Judah]] — 2 Kings 21:2–11; the high places rebuilt, Baal, the Asherah, the army of the sky, the image in the house.
 - [[Amon King of Judah]] — 2 Kings 21:21; *served the idols that his father served, and worshiped them*.
+- [[Josiah's Reform]] — 2 Kings 23:4–20; Baal, the Asherah, the army of the sky, Molech, the sun, Ashtoreth, Chemosh, Milcom, and Jeroboam's altar removed.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

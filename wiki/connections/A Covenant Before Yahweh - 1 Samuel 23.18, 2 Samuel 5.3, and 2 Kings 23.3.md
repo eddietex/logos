@@ -15,8 +15,8 @@ tags: [connection]
   they anointed David king over Israel.* (stored WEB)
 - [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:17** — *Jehoiada made a covenant between Yahweh and the king and the people, that they
   should be Yahweh's people; also between the king and the people.* (WEB checked)
-- **2 Kings 23:3** *(not yet ingested)* — *The king stood by the pillar, and made a covenant before Yahweh, to walk after
-  Yahweh, and to keep his commandments … and all the people agreed to the covenant.* (WEB checked)
+- [[Josiah's Reform]] — **2 Kings 23:3** — *The king stood by the pillar, and made a covenant before Yahweh, to walk after
+  Yahweh, and to keep his commandments … and all the people agreed to the covenant.*
 
 ## Analysis
 
@@ -73,3 +73,12 @@ and the people*, has no content stated, as at Hebron. A third covenant opens the
 them* — the captains — and *made them swear in Yahweh's house* (11:4). And the king, as at Josiah's covenant, stands *by
 the pillar* (11:14; 23:3). See [[The King by the Pillar - 2 Kings 11.14 and 23.3]]. Source: stored WEB 2 Samuel 5:3;
 2 Kings 11:4, 14, 17; 23:3. WEB 2 Chronicles 23:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 23:3 now ingested — the king's covenant before the people
+
+In [[Josiah's Reform]] the phrase is the king's own act in the temple: *made a covenant before Yahweh* (*wayyiḵrōṯ
+ʾeṯ-habbərîṯ lip̄nê YHWH*), after the book of the covenant is read to *all the people, both small and great* (23:2–3).
+Jonathan and David made theirs in the wilderness of Ziph, and David the elders' at Hebron; Josiah's binds the king and
+the people together to Yahweh's commandments, *with all his heart, and all his soul*, and *all the people agreed to the
+covenant*. The phrase that began as a pact between two men ends as the last covenant Kings records. Source: stored WEB
+1 Samuel 23:18; 2 Samuel 5:3; 2 Kings 23:2–3.

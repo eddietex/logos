@@ -1111,6 +1111,18 @@ priests* to the potsherd gate. The priests go to the prophet, in sackcloth, with
 [[Hezekiah Sends to Isaiah]]. Source: stored WEB 2 Kings 19:1–7. WEB Jeremiah 19:1 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The priests of the high places* — 2 Kings 23:4–9, 20
+
+The reform sorts priests. *Hilkiah the high priest, and the priests of the second order* carry the idols out of the
+temple (23:4). *The idolatrous priests* (*kəmārîm*), appointed by the kings of Judah, are put down (23:5). *All the
+priests out of the cities of Judah* are brought to Jerusalem, and *didn't come up to Yahweh's altar in Jerusalem, but
+they ate unleavened bread among their brothers* (23:8–9): fed as Deuteronomy feeds the Levite who comes to the chosen
+place, *like portions to eat*, but kept from the altar where Deuteronomy lets him *minister … as all his brothers the
+Levites do* (Deuteronomy 18:6–8). The priests of the high places of Samaria are killed on their altars (23:20), the
+priests Jeroboam *placed in Bethel* (1 Kings 12:32). See [[Josiah's Reform]] and
+[[The Priests of the High Places - Deuteronomy 18.6-8 and 2 Kings 23.9]]. Source: stored WEB Deuteronomy 18:6–8; 1
+Kings 12:31–32; 2 Kings 23:4–9, 20.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1374,6 +1386,7 @@ priests* to the potsherd gate. The priests go to the prophet, in sackcloth, with
 - [[Ahaz King of Judah]] — 2 Kings 16:10–16; Urijah builds the altar from Damascus and does *according to all that king Ahaz commanded*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:27–32; a deported priest sent back to teach at Bethel; *priests of the high places* made *from among themselves*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2; *the elders of the priests, covered with sackcloth*, sent to Isaiah.
+- [[Josiah's Reform]] — 2 Kings 23:4–9, 20; the high priest and the priests of the second order; the idolatrous priests; the priests of the high places kept from the altar, and in Samaria killed.
 
 ## Related themes
 

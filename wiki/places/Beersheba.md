@@ -142,6 +142,15 @@ is the only queen mother Kings places at Beersheba, and the town's only appearan
 high places *from Geba to Beersheba* (23:8). See [[Zibiah]] and [[Joash Repairs the Temple]]. Source: stored WEB 2 Kings
 12:1; 23:8. WEB 2 Chronicles 24:1 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *From Geba to Beersheba* — 2 Kings 23:8
+
+Its last appearance in Kings is as the southern limit of Josiah's purge: he *defiled the high places where the priests
+had burned incense, from Geba to Beersheba* (23:8). The old measure of the land, *from Dan even to Beersheba* (1 Kings
+4:25), is now *from Geba*: with the north gone, Judah's span is the length of the reform. Amos had named Beersheba with
+Bethel and Gilgal as a shrine not to be sought (Amos 5:5); Kings does not name a high place at Beersheba. See
+[[Josiah's Reform]] and [[Geba]]. Source: stored WEB 1 Kings 4:25; 2 Kings 23:8; Amos 5:5 as cited above on this
+page.
+
 ## Appears in
 - [[Elijah at Horeb]] — 1 Kings 19:3–4; *Beersheba, which belongs to Judah*; Elijah leaves his servant and goes on into the wilderness.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
@@ -186,6 +195,7 @@ high places *from Geba to Beersheba* (23:8). See [[Zibiah]] and [[Joash Repairs 
   does not name the town again
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
 - [[Joash Repairs the Temple]] — 2 Kings 12:1; *Zibiah of Beersheba*, the king's mother.
+- [[Josiah's Reform]] — 2 Kings 23:8; *from Geba to Beersheba*
 
 ## Related places
 
@@ -228,3 +238,4 @@ high places *from Geba to Beersheba* (23:8). See [[Zibiah]] and [[Joash Repairs 
 - Condemned as a pilgrimage shrine — Amos 5:5; 8:14
 - The length of the land at peace under Solomon — 1 Kings 4:25
 - Home of Zibiah, mother of Jehoash of Judah — 2 Kings 12:1
+- The southern limit of the high places Josiah defiles — 2 Kings 23:8

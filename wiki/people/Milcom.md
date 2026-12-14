@@ -35,13 +35,22 @@ See [[Solomon's Wives Turn His Heart]]. Source: stored WEB 1 Kings 11:5, 7, 33; 
 2026-12-09 and 2026-12-11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11: lemma 4445 at 1 Chronicles
 8:9 (a Benjamite, *Malcam*), 1 Kings 11:5, 33; 2 Kings 23:13; Zephaniah 1:5.
 
+### *Milcom the abomination of the children of Ammon* — 2 Kings 23:13
+
+The high place Solomon built for him stands until Josiah: *the high places that were before Jerusalem … which Solomon
+the king of Israel had built … for Milcom the abomination of the children of Ammon, the king defiled* (23:13). His title
+changes from *šiqquṣ* (11:5) to *tôʿēḇâ*. It is his last appearance by this pointing in the WLC; Zephaniah's *Malcam*
+(Zephaniah 1:5), dated to Josiah's days, is the same consonants. See [[Josiah's Reform]] and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1 Kings 11:5, 7; 2 Kings
+23:13. WEB Zephaniah 1:5 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Timeline / key events
 
 - 2 Samuel 12:30 — possibly the god whose crown David took at Rabbah, if *malkām* is read *Milcom* (the WEB has *their
   king*). [[The Capture of Rabbah]]
 - 1 Kings 11:5 — Solomon *went after* him. [[Solomon's Wives Turn His Heart]]
 - 1 Kings 11:33 — named in Ahijah's charge, *Milcom the god of the children of Ammon*. [[Ahijah's Torn Garment]]
-- 2 Kings 23:13 *(not yet ingested)* — his high place before Jerusalem defiled by Josiah.
+- 2 Kings 23:13 — his high place before Jerusalem defiled by Josiah. [[Josiah's Reform]]
 
 ## Appears in
 
@@ -49,6 +58,7 @@ See [[Solomon's Wives Turn His Heart]]. Source: stored WEB 1 Kings 11:5, 7, 33; 
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; *the crown of their king*, or of Milcom (undecided).
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Milcom the god of the children of Ammon*, the name of 11:5 and not
   11:7's *Molech*.
+- [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*, his high place defiled.
 
 ## Related people
 

@@ -267,7 +267,8 @@ the Samaritans of the writer's own day into the settlers. Both are reported, not
 - [[Naaman Healed]] (5:17) — earth from the land of Israel, to worship its God elsewhere
 - [[The Widow's Oil]] (4:1) — *your servant feared Yahweh*
 - [[Sennacherib Threatens Jerusalem]] (18:34) — *Where are the gods of Hamath … of Sepharvaim, of Hena, and Ivvah?*
-- 2 Kings 19:13, 37; 23:15–20 *(stored WEB; not yet ingested)*; Ezra 4:1–3, 9–10; Isaiah 36:19; 37:13; Jeremiah 7:31; 19:5; 27:5; 32:17; Zephaniah 1:5; 2:11; Amos 8:14; Ezekiel 47:16; John 4:9, 12, 20–22; Luke 10:33; 17:16–18 *(WEB checked)*
+- [[Josiah's Reform]] — 2 Kings 23:15–20; Bethel's altar and *all the houses also of the high places that were in the cities of Samaria*
+- 2 Kings 19:13, 37 *(stored WEB)*; Ezra 4:1–3, 9–10; Isaiah 36:19; 37:13; Jeremiah 7:31; 19:5; 27:5; 32:17; Zephaniah 1:5; 2:11; Amos 8:14; Ezekiel 47:16; John 4:9, 12, 20–22; Luke 10:33; 17:16–18 *(WEB checked)*
 
 ## Notes
 

@@ -131,6 +131,18 @@ stored WEB; not yet ingested). See [[Manasseh King of Judah]] and
 2 Chronicles 33:3, 7 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-14.
 
+### *He brought out the Asherah from Yahweh's house* — 2 Kings 23:4–15
+
+Josiah's reform names her five times. The vessels *made for … the Asherah* are burned at the Kidron (23:4); *the
+Asherah* is brought out of Yahweh's house, burned at the brook Kidron, beaten to dust, and its dust cast on the common
+graves (23:6) — Manasseh's *engraved image of Asherah* (21:7), still in the house after Amon; the women *wove hangings
+for the Asherah* in the house of the male shrine prostitutes (23:7); the Asherah poles at Solomon's high places are cut
+down (23:14); and at Bethel he *burned the Asherah*, the first Asherah Kings places there (23:15). The burning and
+grinding are the treatment of the golden calf (Deuteronomy 9:21), and the Kidron the place where Asa burned Maacah's
+image (1 Kings 15:13). See [[Josiah's Reform]], [[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]],
+and [[Beaten to Dust - Exodus 32.20, Deuteronomy 9.21, and 2 Kings 23.6, 15]]. Source: stored WEB Deuteronomy 9:21; 1
+Kings 15:13; 2 Kings 21:7; 23:4–15.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -144,6 +156,7 @@ stored WEB; not yet ingested). See [[Manasseh King of Judah]] and
 - **1 Kings 18:19** — *four hundred of the prophets of the Asherah, who eat at Jezebel's table*.
 - **1 Kings 18:20–40** — the prophets of the Asherah not named at the contest.
 - **2 Kings 13:6** — *the Asherah also remained in Samaria*, after Jehu.
+- **2 Kings 23:4–15** — the vessels burned; the Asherah brought out of the house, burned, and beaten to dust; the weaving; the poles cut down; the Asherah at Bethel burned. [[Josiah's Reform]]
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7
@@ -163,6 +176,7 @@ stored WEB; not yet ingested). See [[Manasseh King of Judah]] and
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:10, 16; *pillars and Asherah poles*; *made an Asherah*.
 - [[Manasseh King of Judah]] — 2 Kings 21:3, 7; *made an Asherah*; *the engraved image of Asherah* in the house
+- [[Josiah's Reform]] — 2 Kings 23:4–15; *He brought out the Asherah from Yahweh's house … and burned it at the brook Kidron*
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.

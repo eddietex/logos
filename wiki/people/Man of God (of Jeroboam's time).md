@@ -46,6 +46,17 @@ whose *visions … concerning Jeroboam the son of Nebat* Chronicles cites (2 Chr
 not supported by Kings. Source: stored WEB 1 Kings 13:1–34. WEB 2 Kings 23:15–18; 2 Chronicles 9:29 checked at
 bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *It is the tomb of the man of God* — 2 Kings 23:15–18
+
+His word is kept in every detail it named. Josiah breaks down Bethel's altar, takes bones from the tombs on the hill,
+and burns them on it, *according to Yahweh's word which the man of God proclaimed, who proclaimed these things* (23:16);
+he *sacrificed* (*wayyizbaḥ*) the priests of the high places on the altars, the verb of the oracle (23:20; 1 Kings 13:2).
+The men of Bethel still know his grave: *It is the tomb of the man of God, who came from Judah, and proclaimed these things
+that you have done against the altar of Bethel*. *Let no one move his bones* (23:17–18). He disobeyed the word about
+eating, and died for it; the word he carried was not affected. His *ṣiyyûn*, *monument*, is the one thing at Bethel left
+standing. See [[Josiah's Reform]] and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB 1 Kings
+13:1–32; 2 Kings 23:15–20. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Timeline / key events
 
 -  Comes out of Judah to Bethel; cries against the altar; names Josiah; gives the sign — 1 Kings 13:1–3,
@@ -53,7 +64,7 @@ bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphh
 - Jeroboam's hand withers; he intercedes and it is restored; he refuses the king's table — 1 Kings 13:4–10
 - Deceived by the old prophet, eats and drinks at Bethel; sentenced at the table — 1 Kings 13:11–22
 - Killed by a lion on the road; buried in the old prophet's grave — 1 Kings 13:23–32
-- His tomb spared by Josiah — 2 Kings 23:17–18 *(not yet ingested; WEB checked)*
+- His word fulfilled at Bethel, and his tomb spared by Josiah — 2 Kings 23:15–18, [[Josiah's Reform]]
 
 ## Appears in
 
@@ -63,6 +74,7 @@ bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphh
 - [[Rebelled Against Yahweh's Mouth - Numbers 20.24, 1 Kings 13.21, and Lamentations 1.18]]
 - [[A Lion by the Way - 1 Kings 13.24, 20.36, and 2 Kings 17.25-26]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
+- [[Josiah's Reform]] — 2 Kings 23:16–18; *according to Yahweh's word which the man of God proclaimed*; *Let no one move his bones*
 
 ## Related people
 

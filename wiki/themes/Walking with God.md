@@ -433,6 +433,12 @@ and [[Neither to the Right Hand nor to the Left - Deuteronomy 5.32, 17.11, 17.20
 Deuteronomy 5:32; 17:20; 1 Kings 3:14; 22:43; 2 Kings 21:21; 22:2. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
 
+### *To walk after Yahweh … with all his heart, and all his soul* — 2 Kings 23:3
+
+The king who *walked in all the way of David his father* (22:2) binds the people to the same walk: *to walk after
+Yahweh* (*lāleḵeṯ ʾaḥar YHWH*), *with all his heart, and all his soul* (23:3). *All the people agreed to the
+covenant*. See [[Josiah's Reform]]. Source: stored WEB 2 Kings 22:2; 23:3.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -517,6 +523,7 @@ Deuteronomy 5:32; 17:20; 1 Kings 3:14; 22:43; 2 Kings 21:21; 22:2. Hebrew WLC (O
 - [[Hezekiah's Illness]] — 2 Kings 20:3; *I have walked before you in truth and with a perfect heart*.
 - [[Amon King of Judah]] — 2 Kings 21:21–22; *walked in all the ways that his father walked in*; *didn't walk in the way of Yahweh*.
 - [[The Book of the Law Found]] — 2 Kings 22:2; *walked in all the way of David his father, and didn't turn away to the right hand or to the left*.
+- [[Josiah's Reform]] — 2 Kings 23:3; *to walk after Yahweh … with all his heart, and all his soul*.
 
 ## Related themes
 

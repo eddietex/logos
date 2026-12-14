@@ -997,6 +997,15 @@ house is where the king's covenant will be read from it (23:2). See [[The Book o
 [[Inside and Beside the Ark - Tablets and Book in Deuteronomy]]. Source: stored WEB Deuteronomy 31:26; 2 Kings 12:9–15;
 21:4–7; 22:3–8; 23:2.
 
+### *Out of Yahweh's temple* — 2 Kings 23:2–12
+
+The house where the book was found becomes the place of the covenant (23:2) and then the first place purged. Out of
+*Yahweh's temple* come the vessels made for Baal, the Asherah, and the army of the sky (23:4); out of *Yahweh's house*
+the Asherah (23:6); in it the houses of the male shrine prostitutes are broken down (23:7); at its entrance the horses of
+the sun are removed (23:11); in its two courts Manasseh's altars are broken (23:12). The house of which Yahweh said *I will
+put my name in Jerusalem* (21:4, 7) had held, by the end of Manasseh's reign, nearly every cult Kings condemns. See
+[[Josiah's Reform]]. Source: stored WEB 2 Kings 21:4, 7; 23:2–12.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1185,6 +1194,7 @@ house is where the king's covenant will be read from it (23:2). See [[The Book o
 - [[Hezekiah's Prayer]] — 2 Kings 19:14–15; the letter spread in Yahweh's house; *who sit above the cherubim*.
 - [[Manasseh King of Judah]] — 2 Kings 21:4–8; altars in the house and its two courts; the image set where the name was set.
 - [[The Book of the Law Found]] — 2 Kings 22:3–8; the house repaired; the book found in it.
+- [[Josiah's Reform]] — 2 Kings 23:2–12; the covenant made in the house; the house cleared of Baal, the Asherah, the sodomites, the horses of the sun, and Manasseh's altars.
 
 ## Related themes
 

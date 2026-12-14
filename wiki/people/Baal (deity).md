@@ -173,6 +173,16 @@ high places of Baal, to burn their sons in the fire for burnt offerings to Baal*
 children, which Kings does not. See [[Manasseh King of Judah]]. Source: stored WEB 2 Kings 10:28; 11:18; 21:3. WEB 2 Chronicles 33:3; Jeremiah
 19:5 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *All the vessels that were made for Baal* — 2 Kings 23:4–5
+
+Kings' last mention of Baal is his removal from Yahweh's house. *All the vessels that were made for Baal, for the
+Asherah, and for all the army of the sky* are brought out and burned in the fields of the Kidron (23:4), and *those also
+who burned incense to Baal, to the sun, and to the moon, and to the planets* are put down with the idolatrous priests
+(23:5). Jehu destroyed Baal *out of Israel* (10:28) and the people of the land broke down his house in Jerusalem (11:18);
+Manasseh *raised up altars for Baal* (21:3), and Josiah removes their vessels from the temple. Zephaniah, in Josiah's
+days, speaks of cutting off *the remnant of Baal from this place* (Zephaniah 1:4). See [[Josiah's Reform]]. Source:
+stored WEB 2 Kings 10:28; 11:18; 21:3; 23:4–5. WEB Zephaniah 1:4 checked at bible-api.com, 2026-12-14.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -194,6 +204,8 @@ children, which Kings does not. See [[Manasseh King of Judah]]. Source: stored W
   down and made a latrine; *destroyed … out of Israel* — 2 Kings 10:18–28, [[Jehu Destroys the Worship of Baal]]
 - His house in Jerusalem broken down by the people of the land; Mattan his priest killed — 2 Kings 11:18,
   [[Athaliah Overthrown and Joash Crowned]]
+- His vessels brought out of Yahweh's house and burned; those who burned incense to him put down — 2 Kings 23:4–5,
+  [[Josiah's Reform]]
 
 ## Appears in
 - [[Another Generation Arose]] — Judges 2:6–23
@@ -225,6 +237,7 @@ children, which Kings does not. See [[Manasseh King of Judah]]. Source: stored W
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *the house of Baal*; *Mattan the priest of Baal*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:16; *served Baal*, among the reasons for the fall.
 - [[Manasseh King of Judah]] — 2 Kings 21:3; *altars for Baal … as Ahab king of Israel did*
+- [[Josiah's Reform]] — 2 Kings 23:4–5; *all the vessels that were made for Baal*
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).

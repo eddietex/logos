@@ -65,6 +65,14 @@ readings set out on
 nowhere else grants another god's anger force against Israel. See [[The Campaign Against Moab]] and
 [[Mesha (king of Moab)]]. Source: stored WEB Numbers 21:29; 1 Kings 11:7, 33; 2 Kings 3:26–27.
 
+### *Chemosh the abomination of Moab* — 2 Kings 23:13
+
+The last time Kings names him is the end of his high place before Jerusalem: Solomon *had built* it *for Chemosh the
+abomination of Moab*, and *the king defiled* it, broke its pillars, cut down its Asherah poles, and filled the place with
+men's bones (23:13–14). Of the three gods named, Chemosh alone keeps both his title and his place from 1 Kings 11:7. See
+[[Josiah's Reform]] and [[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 1
+Kings 11:7; 2 Kings 23:13–14.
+
 ## Timeline / key events
 
 - Judges 11:24 — named by Jephthah to the king of Ammon as *your god*.
@@ -74,6 +82,7 @@ giving sons into flight and daughters into captivity to Sihon. This is speech wi
 not an independent assertion that Chemosh acts alongside Yahweh.
 - 1 Kings 11:7 — *the abomination of Moab*; a high place built for him by Solomon *on the mountain that is before
   Jerusalem*.
+- 2 Kings 23:13 — his high place before Jerusalem defiled by Josiah. [[Josiah's Reform]]
 
 ## Appears in
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:24; *Chemosh your god*, said to Ammon's king.
@@ -83,6 +92,7 @@ not an independent assertion that Chemosh acts alongside Yahweh.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Chemosh the god of Moab*.
 - [[The Campaign Against Moab]] — 2 Kings 3:27; not named; the god to whom the son on the wall is usually taken to be
   offered.
+- [[Josiah's Reform]] — 2 Kings 23:13; *Chemosh the abomination of Moab*, his high place defiled.
 
 ## Related people
 - [[Jephthah]] and [[King of Ammon (of Jephthah's time)]] — *Chemosh your god* (Judges 11:24).

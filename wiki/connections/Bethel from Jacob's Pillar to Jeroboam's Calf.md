@@ -165,3 +165,11 @@ his calf is where foreigners are taught Israel's God. The result is fear of Yahw
 chapter recalls *the children of Jacob, whom he named Israel* (17:34). See [[The Resettlement of Samaria]] and
 [[Exiled Priest (at Bethel)]]. Source: stored WEB Genesis 35:10; 1 Kings 12:29; 2 Kings 17:28–34. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 23:4, 15–20 — the end of the altar
+
+In [[Josiah's Reform]] Bethel's history in Kings ends where Jeroboam's began, at the altar. The ashes of Jerusalem's idols
+are carried there (23:4); Josiah breaks down *the altar that was at Bethel, and the high place which Jeroboam the son of
+Nebat … had made*, burns the high place to dust and the Asherah, burns bones from the tombs on the altar, and kills the
+priests of the high places on it (23:15–16, 20). The house of God where Jacob set up a pillar (Genesis 28:18–22) ends in
+Kings as a defiled altar and a spared tomb. Source: stored WEB Genesis 28:18–22; 2 Kings 23:4, 15–20.

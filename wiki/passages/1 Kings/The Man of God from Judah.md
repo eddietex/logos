@@ -75,7 +75,7 @@ sacrifice the priests of the high places who burn incense on you* — *kōhănê
 Bethel* (12:32) — *and they will burn men's bones on you*. To sacrifice priests on an altar and burn human bones on it
 is to defile it past use. The name is the striking thing. In the WLC *Yōʾšiyyāhû* stands first here; the king himself
 enters the narrative only when *the people of the land made Josiah his son king* in Amon's place (2 Kings 21:24). The
-fulfilment is told in 2 Kings 23:15–18 (WEB checked; not yet ingested): Josiah breaks down *the altar that was at
+fulfilment is told in 2 Kings 23:15–18, now ingested in [[Josiah's Reform]]: Josiah breaks down *the altar that was at
 Bethel*, takes bones from the tombs on the mountain and burns them on it, *according to Yahweh's word which the man of
 God proclaimed*. The Genesis precedent for a child named by God before birth is Isaac (Genesis 17:19); the later ones
 are Solomon (1 Chronicles 22:9) and Cyrus (Isaiah 44:28; 45:1), and the New Testament's John and Jesus (Luke 1:13, 31)
@@ -165,7 +165,7 @@ the tomb in which the man of God is buried. Lay my bones beside his bones. For t
 word against the altar in Bethel … will surely happen* (13:31–32). The old prophet stakes his bones on the man of God's
 word. It is borne out: when Josiah burns the bones from the tombs on the altar, he asks *What monument is that?*, is
 told *It is the tomb of the man of God, who came from Judah*, and says *Let no one move his bones. So they let his bones
-alone, with the bones of the prophet who came out of Samaria* (2 Kings 23:17–18, WEB checked; not yet ingested). The
+alone, with the bones of the prophet who came out of Samaria* (2 Kings 23:17–18; [[Josiah's Reform]]). The
 liar's bones are spared because they lie beside the true prophet's. On the burial of bones elsewhere, see
 [[Carry Up My Bones - Joseph's Oath and Its Keeping]].
 

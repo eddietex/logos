@@ -132,7 +132,8 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 - [[The Priests Who Kept Their Land and the Levites Who Got None]] — what *"no portion nor
   inheritance"* does and does not exclude.
 - [[A Prophet Like Moses]] — Deuteronomy 18:9–22; the next pericope, the prophet, the last office in the list.
-- 1 Samuel 2:12–17 and 2 Kings 23:8–9 *(not yet ingested)* — WEB checked; quoted on the connection
+- 1 Samuel 2:12–17 *(not yet ingested)* — WEB checked; quoted on the connection
+- [[Josiah's Reform]] — 2 Kings 23:8–9; the priests of the high places *didn't come up to Yahweh's altar in Jerusalem, but they ate unleavened bread among their brothers*
   pages.
 
 ## Notes

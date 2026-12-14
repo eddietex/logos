@@ -9,9 +9,10 @@ tags: [connection]
 
 - [[The Capture of Rabbah]] — **2 Samuel 12:30** — *He took the crown of their king from off his head* (*ʿăṭereṯ
   malkām*, WLC); parallel 1 Chronicles 20:2, the same words
-- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:5**; and **11:33; 2 Kings 23:13** *(not yet ingested; WEB checked)* — *Milcom the abomination of the Ammonites*;
+- [[Solomon's Wives Turn His Heart]] — **1 Kings 11:5**; and **11:33** — *Milcom the abomination of the Ammonites*;
   *Milcom the god of the children of Ammon* (*milkōm*, WLC)
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:7** — *Molech the abomination of the children of Ammon* (*mōleḵ*, WLC)
+- [[Josiah's Reform]] — **2 Kings 23:13** — *Milcom the abomination of the children of Ammon* (*milkōm*, WLC; *tôʿăḇaṯ*)
 - **Jeremiah 49:1, 3** *(not yet ingested; WEB checked)* — *Why then does Malcam possess Gad … Cry, you daughters of
   Rabbah! … for Malcam will go into captivity, his priests and his princes together* (*malkām*, WLC)
 - **Amos 1:13–15** *(not yet ingested; WEB checked)* — *I will kindle a fire in the wall of Rabbah … and their king will
@@ -65,3 +66,11 @@ In [[Solomon's Wives Turn His Heart]] Kings names Ammon's god twice in three ver
 a page, [[Milcom]], and so does the other name, [[Molech]], each carrying the question. Neither changes the reading of
 2 Samuel 12:30, which the wiki still leaves open. Source: stored WEB 1 Kings 11:5, 7, 33. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-11.
+
+### 2 Kings 23:13 now ingested — Milcom's high place
+
+In [[Josiah's Reform]] the third and last *milkōm* of the WLC is the high place Solomon built *for Milcom the
+abomination of the children of Ammon*, defiled by Josiah (23:13). It lists the high places of 1 Kings 11:7 with Milcom
+where 11:7 has Molech, and calls him *tôʿēḇâ* where 11:5 had *šiqquṣ*. Zephaniah's *those who … swear by Malcam*
+(Zephaniah 1:5), dated to the same king, is the same consonants. Source: stored WEB 1 Kings 11:5, 7; 2 Kings 23:13. WEB
+Zephaniah 1:5 checked at bible-api.com, 2026-12-14.

@@ -57,7 +57,7 @@ be gathered to your grave in peace. Your eyes will not see all the evil which I 
 
 Twenty verses, and the reform has not begun. The pericope is an errand that turns into a discovery, a reading, a grief,
 and an inquiry, and it ends on an answer that settles the city's fate and defers it past the king's life. What Josiah
-does with the answer is the next chapter (23:1–20, stored WEB; not yet ingested).
+does with the answer is the next chapter, [[Josiah's Reform]] (23:1–20).
 
 **The frame (22:1).** There is no synchronism, as there has been none since Samaria fell. *Yədîḏâ* is in the WLC only
 here; it is the feminine of *yāḏîḏ*, *beloved*, the word of Benjamin's blessing, *The beloved of Yahweh will dwell in
@@ -340,4 +340,5 @@ Verified against the WLC (OpenScriptures morphhb), 2026-12-14; lemma numbers and
 WEB and the WLC agree in 22:1–20. Quotations from Jeremiah, Zephaniah, Isaiah 8:3, Nehemiah 6:14, and 2 Chronicles 34
 are WEB, checked at bible-api.com (`translation=web`), 2026-12-14, and not stored.
 
-Not yet ingested and referred to above: 2 Kings 23:1–30 (stored WEB); 2 Kings 25:18, 22 (stored WEB).
+Not yet ingested and referred to above: 2 Kings 23:21–30 (stored WEB); 2 Kings 25:18, 22 (stored WEB). 2 Kings 23:1–20 is
+now [[Josiah's Reform]].

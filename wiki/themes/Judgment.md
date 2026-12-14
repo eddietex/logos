@@ -1407,7 +1407,7 @@ forever* (11:39). See [[Ahijah's Torn Garment]]. Source: stored WEB 1 Kings 11:1
 ### Three sentences at Bethel — 1 Kings 13:2, 22, 34
 
 The chapter passes three sentences. On the altar: Josiah will sacrifice its priests on it and burn men's bones on it
-(13:2), fulfilled in 2 Kings 23:15–20 (WEB checked; not yet ingested). On the man of God: *your body will not come to
+(13:2), fulfilled in 2 Kings 23:15–20 ([[Josiah's Reform]]). On the man of God: *your body will not come to
 the tomb of your fathers* (13:22), carried out by a lion and kept to the letter by burial in a stranger's grave (13:24,
 30). And on the king's house: *This thing became sin to the house of Jeroboam, even to cut it off, and to destroy it
 from off the surface of the earth* (13:34). The faithful messenger's one disobedience is punished first and fastest. See
@@ -2175,6 +2175,7 @@ stored WEB 2 Kings 21:12; 22:15–20. WEB Jeremiah 4:4; 21:12 checked at bible-a
 - [[Envoys from Babylon]] — 2 Kings 20:17–19; *carried to Babylon*; a judgment deferred past the king's days.
 - [[Manasseh King of Judah]] — 2 Kings 21:10–15; the line, the plummet, the dish, the remnant cast off.
 - [[The Book of the Law Found]] — 2 Kings 22:16–20; *I will bring evil on this place … it will not be quenched*; deferred past the king's life.
+- [[Josiah's Reform]] — 2 Kings 23:15–20; the word against Bethel's altar carried out by the king it named.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

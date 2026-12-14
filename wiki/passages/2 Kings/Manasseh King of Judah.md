@@ -95,7 +95,7 @@ tribes of Israel, will I put my name forever* (21:7). *Śîm*, *šēm*, and *Jer
 has given separately: the house made holy *to put my name there forever* (1 Kings 9:3), and the city *which Yahweh had
 chosen out of all the tribes of Israel, to put his name there* (1 Kings 14:21). *In the two courts of Yahweh's house*
 (*bištê ḥaṣrôṯ*): Kings names the two courts only here and where Josiah breaks *the altars which Manasseh had made in
-the two courts of Yahweh's house* and casts their dust into the Kidron (23:12, stored WEB; not yet ingested). The
+the two courts of Yahweh's house* and casts their dust into the Kidron (23:12, [[Josiah's Reform]]). The
 temple Hezekiah prayed in, *spread … before Yahweh* (19:14), is the one his son fills with altars to the sky.
 
 **Through the fire, and the forbidden arts (21:6).** *Wəheʿĕḇîr ʾeṯ-bənô bāʾēš wəʿônēn wəniḥēš wəʿāśâ ʾôḇ
@@ -105,7 +105,7 @@ charmer, or a consulter with a familiar spirit* (*ʾôḇ*)*, or a wizard* (*yid
 18:10–11). Manasseh does five of its arts, in the law's order. *ʿÔnēn* with *niḥēš* is in the WLC only at Leviticus
 19:26, Deuteronomy 18:10, here, and 2 Chronicles 33:6. *Passing through the fire* in Kings is Ahaz (16:3), Israel
 (17:17), Manasseh, and Topheth, defiled by Josiah *that no man might make his son or his daughter to pass through the
-fire to Molech* (23:10, stored WEB; not yet ingested). Kings does not say here to whom, or where; Chronicles says *his
+fire to Molech* (23:10, [[Josiah's Reform]]). Kings does not say here to whom, or where; Chronicles says *his
 children*, *in the valley of the son of Hinnom* (2 Chronicles 33:6). *ʾÔḇ wəyiddəʿōnîm*: Saul had sent them *out of
 the land* (1 Samuel 28:3, 9), and Josiah removes them again (23:24). See
 [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]] and
@@ -345,7 +345,8 @@ left standing.
 - [[A Prophet Like Moses]] (Deuteronomy 18:9–12) — the abominations of the nations and the forbidden arts
 - [[Rehoboam's Reign in Judah]] (1 Kings 14:21–24) — the chosen city; Judah's evil; the abominations of the nations
 - [[Amon King of Judah]] (21:19–26) — *as Manasseh his father did*; the garden of Uzza again
-- Josiah's Reform (23:4–24) and Jehoahaz and Jehoiakim (23:26–24:4) *(stored WEB; not yet ingested)* — the altars of the two courts broken; Topheth; the sentence *because of Manasseh*
+- [[Josiah's Reform]] (23:4–20) — the Asherah brought out of the house; the altars of the two courts broken; Topheth defiled
+- Josiah's Passover and Death (23:24–26) and Jehoahaz and Jehoiakim (23:31–24:4) *(stored WEB; not yet ingested)* — the mediums removed; the sentence *because of Manasseh*
 - 2 Chronicles 33:1–20; Isaiah 28:16–17; 34:11; 42:22; 62:4; Psalm 36:11; 94:14; 106:37–38; Jeremiah 7:6, 31; 12:7; 15:1–4; 19:3–5; 22:17; 30:16; 32:34–35; Lamentations 2:8; Micah 7:18; Amos 7:7–9; Zephaniah 1:4–5; Zechariah 1:16; Matthew 1:10; Hebrews 11:37 *(WEB checked)*
 
 ## Notes

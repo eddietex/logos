@@ -48,10 +48,23 @@ wadi Shimei was forbidden to cross (2:37) becomes the place where Judah's reform
 *qiḏrôn* stands at 2 Samuel 15:23; 1 Kings 2:37; 15:13; 2 Kings 23:4, 6, 12; 2 Chronicles 15:16; 29:16; 30:14; and
 Jeremiah 31:40. See [[Abijam and Asa of Judah]] and [[Asherah]]. Source: stored WEB 1 Kings 2:37; 15:13. Hebrew WLC, 2026-12-11.
 
+### *Burned it at the brook Kidron, and beat it to dust* — 2 Kings 23:4, 6, 12
+
+Josiah uses the Kidron three times. The vessels made for Baal, the Asherah, and the army of the sky are burned *outside of
+Jerusalem in the fields of the Kidron* (*bəšaḏmôṯ qiḏrôn*), and their ashes carried to Bethel (23:4); the Asherah from
+Yahweh's house is burned *at the brook Kidron*, beaten to dust, and its dust cast on the graves of the common people
+(23:6); the dust of the rooftop altars and of Manasseh's altars in the two courts is cast *into the brook Kidron* (23:12).
+The fields of the Kidron are named in the WLC only here and in Jeremiah's promise that *all the fields to the brook
+Kidron … will be holy to Yahweh* (Jeremiah 31:40). See [[Josiah's Reform]] and
+[[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]]. Source: stored WEB 2
+Kings 23:4, 6, 12. WEB Jeremiah 31:40 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb),
+2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:37; *on the day you go out and pass over the brook Kidron … you will surely die*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:23; *the king also himself passed over the brook Kidron*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:13; *Asa cut down her image and burned it at the brook Kidron*.
+- [[Josiah's Reform]] — 2 Kings 23:4, 6, 12; the vessels burned in its fields; the Asherah burned at it; the altars' dust cast into it.
 
 ## Related places
 - [[Jerusalem]] — the city on its west
@@ -62,3 +75,4 @@ Jeremiah 31:40. See [[Abijam and Asa of Judah]] and [[Asherah]]. Source: stored 
 - David and the people cross it, weeping, toward the wilderness (15:23).
 - Set by Solomon as the line Shimei may not cross on pain of death (1 Kings 2:37).
 - Asa burns the queen mother's Asherah image — 1 Kings 15:13
+- Josiah burns the vessels of Baal and the Asherah there and casts the altars' dust into it — 2 Kings 23:4, 6, 12

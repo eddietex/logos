@@ -1,6 +1,6 @@
 ---
 type: place
-also_known_as: [the ascent of the olives, Maʿălēh hazzêṯîm, Olivet]
+also_known_as: [the mountain of corruption, the ascent of the olives, Maʿălēh hazzêṯîm, Olivet]
 tags: [place]
 ---
 # The Mount of Olives
@@ -42,12 +42,25 @@ became, under David's son, the site of high places for the gods of Moab and Ammo
 Source: stored WEB 2 Samuel 15:32; 1 Kings 11:7. WEB 2 Kings 23:13; Zechariah 14:4 checked at bible-api.com,
 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *The mountain of corruption* — 2 Kings 23:13
+
+The high places Solomon built are now located *before Jerusalem, which were on the right hand of the mountain of
+corruption* (*lîmîn ləhar-hammašḥîṯ*, 23:13). *Har hammašḥîṯ* is in the WLC only here and at Jeremiah 51:25, where it is
+Babylon, *destroying mountain*. The reading of the name as a deformation of *the mount of anointing* (*mišḥâ*), and the
+identification with the Mount of Olives or its southern end, are the usual ones and are reported, not adopted; *on the
+right hand* is read as *south* (reported, not adopted). Josiah defiles the high places, breaks their pillars, cuts down
+their Asherah poles, and fills their places with men's bones (23:13–14). See [[Josiah's Reform]] and
+[[The High Places Before Jerusalem - 1 Kings 11.7-8 and 2 Kings 23.13]]. Source: stored WEB 2 Kings 23:13–14. WEB
+Jeremiah 51:25 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14: lemmas 2022 + 4889
+consecutive only 2 Kings 23:13 and Jeremiah 51:25.
+
 ## Appears in
 - [[Ziba and Shimei]] — 2 Samuel 16:1; *a little past the top*, where Ziba meets David.
 - [[David Flees Jerusalem]] — 2 Samuel 15:30–32; *the ascent of the Mount of Olives*; *the top, where God was
   worshiped*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *the mountain that is before Jerusalem*, by the usual
   identification.
+- [[Josiah's Reform]] — 2 Kings 23:13; *the mountain of corruption*, by the usual identification.
 
 ## Related places
 - [[The Brook Kidron]] — crossed before the ascent (15:23)
@@ -59,3 +72,5 @@ Source: stored WEB 2 Samuel 15:32; 1 Kings 11:7. WEB 2 Kings 23:13; Zechariah 14
 - At the top, Hushai meets him and is sent back to the city (15:32–37).
 - Solomon builds high places for Chemosh and Molech on *the mountain that is before Jerusalem*, if this is that
   mountain (1 Kings 11:7).
+- Solomon's high places on *the right hand of the mountain of corruption* defiled by Josiah and filled with bones, if
+  this is that mountain (2 Kings 23:13–14).

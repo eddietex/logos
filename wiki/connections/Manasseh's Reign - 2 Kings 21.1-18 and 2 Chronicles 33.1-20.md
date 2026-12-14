@@ -44,7 +44,7 @@ Judah's sentence. Recorded as Chronicles' account, not a contradiction: Kings ne
 it, and its *would not pardon* is said of the land, not the king.
 
 **The altars.** **Flagged as a tension.** In Kings, Josiah breaks down *the altars which Manasseh had made in the two
-courts of Yahweh's house* (2 Kings 23:12, stored WEB; not yet ingested). In Chronicles, Manasseh himself removes *all
+courts of Yahweh's house* (2 Kings 23:12, [[Josiah's Reform]]). In Chronicles, Manasseh himself removes *all
 the altars that he had built in the mountain of Yahweh's house* (33:15). Both recorded, not harmonized.
 
 **Through the fire.** Kings has *his son*, with no place; Chronicles *his children*, in the valley of the son of
@@ -71,3 +71,12 @@ The difference between the two Manassehs carries into the next reign. Kings' Amo
 (2 Kings 21:20); Chronicles' Amon *didn't humble himself … as Manasseh his father had humbled himself* (2 Chronicles
 33:23). See [[Amon King of Judah]] and [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB
 2 Kings 21:20. WEB 2 Chronicles 33:23 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 23:4–12 now ingested — the altars and the Asherah
+
+[[Josiah's Reform]] removes from the house, by name, *the altars which Manasseh had made in the two courts of Yahweh's
+house* (23:12), and *the Asherah from Yahweh's house* (23:6), which is Manasseh's *engraved image of Asherah* (21:7) if it
+is the same object; Kings does not say. Chronicles has Manasseh take *the foreign gods, and the idol out of Yahweh's
+house, and all the altars that he had built in the mountain of Yahweh's house* (2 Chronicles 33:15). The **tension**
+flagged above now covers both the altars and the image; both accounts are recorded, not harmonized. Source: stored WEB 2
+Kings 21:5, 7; 23:6, 12. WEB 2 Chronicles 33:15 checked at bible-api.com, 2026-12-14.

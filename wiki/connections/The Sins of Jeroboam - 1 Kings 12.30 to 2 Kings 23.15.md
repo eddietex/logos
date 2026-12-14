@@ -28,7 +28,7 @@ tags: [connection]
   [[Jeroboam the Son of Joash]]; the rest not yet ingested; WEB checked for all but 15:24, 28)* — *He didn't depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin*
 - [[Why Israel Was Exiled]] — **2 Kings 17:21–22** — *Jeroboam drove Israel from following Yahweh, and made them
   sin a great sin*
-- **2 Kings 23:15** *(not yet ingested; WEB checked)* — *the altar that was at Bethel … which Jeroboam the son of
+- [[Josiah's Reform]] — **2 Kings 23:15** — *the altar that was at Bethel … which Jeroboam the son of
   Nebat, who made Israel to sin, had made*
 
 ## Analysis
@@ -215,3 +215,12 @@ Judah for Judah, twice: *has also made Judah to sin with his idols* (21:11), and
 (21:16), in [[Manasseh King of Judah]]. Jeremiah uses the phrase once, of the high places of Baal in the valley of Hinnom, *to cause Judah to
 sin* (Jeremiah 32:35). Judah had sinned before (1 Kings 14:22); here a king makes it sin, as Jeroboam made Israel. Source:
 stored WEB 1 Kings 14:22; 2 Kings 21:11, 16. WEB Jeremiah 32:35 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 23:15 now ingested — the last verse
+
+The twenty-first verse is in [[Josiah's Reform]], and it names Jeroboam for the last time in Kings at the destruction of
+what he made: *the altar that was at Bethel, and the high place which Jeroboam the son of Nebat, who made Israel to sin,
+had made, even that altar and the high place he broke down; and he burned the high place and beat it to dust* (23:15).
+The phrase that measured every king of Israel ends as the identification of an altar being broken. The altar outlived
+the kingdom it was built to secure by nearly a century, counting the reigns Kings gives (18:10; 21:1, 19; 22:3), and the sin the refrain names was carried into
+exile (17:21–23) while its altar stood. Source: stored WEB 2 Kings 17:21–23; 23:15.

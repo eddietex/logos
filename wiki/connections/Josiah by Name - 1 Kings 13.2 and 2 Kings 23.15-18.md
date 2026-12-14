@@ -12,7 +12,7 @@ tags: [connection]
 -  [[The Man of God from Judah]] — **1 Kings 13:31–32** — *Lay my bones beside his bones. For the saying which he cried
   by Yahweh's word against the altar in Bethel, and against all the houses of the high places which are in the cities of
   Samaria, will surely happen*
--  **2 Kings 23:15–20** *(not yet ingested; WEB checked)* — *according to Yahweh's word which the man of God
+-  [[Josiah's Reform]] — **2 Kings 23:15–20** — *according to Yahweh's word which the man of God
   proclaimed*; *Let no one move his bones*
 -  [[Jeroboam's Golden Calves]] — **1 Kings 12:26, 32** — *the kingdom will return to David's house*; the priests of the
   high places placed at Bethel
@@ -69,3 +69,17 @@ father walked in* (21:21), is killed by his servants, and *the people of the lan
 God's *a son will be born to David's house* (1 Kings 13:2) is fulfilled first in the plainest sense: the house of David,
 which conspiracy could have ended, is kept by the people of the land for a boy. Source: stored WEB 1 Kings 13:2;
 2 Kings 21:21–26; 22:1.
+
+### 2 Kings 23:15–20 now ingested — the word kept, and the verb
+
+[[Josiah's Reform]] tells the fulfilment as the table above sets it out, and the Hebrew adds one more point of contact.
+Where the WEB has *He killed all the priests of the high places that were there, on the altars* (23:20), the verb is
+*wayyizbaḥ*, *he sacrificed* — the oracle's *On you he will sacrifice the priests of the high places* (*wəzāḇaḥ*, 1
+Kings 13:2). *Zāḇaḥ*, *high places*, and *priests* share a verse in the WLC only three times: Jeroboam *sacrificing* at
+Bethel and placing there *the priests of the high places that he had made* (1 Kings 12:32), the oracle (13:2), and the
+execution (23:20). The bones come first by chance — *As Josiah turned himself, he spied the tombs* (23:16) — and the one
+monument he asks about (*ṣiyyûn*, in the WLC only here, Jeremiah 31:21, and Ezekiel 39:15) is the speaker's. The text
+does not say Josiah knew the oracle before he saw the tomb. The Greek text of 23:16 is longer, naming the feast at which
+the word was spoken (reported, not checked). Source: stored WEB 1 Kings 12:32; 13:2; 2 Kings 23:15–20. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-14: lemmas 2076 + 1116 + 3548 only 1 Kings 12:32; 13:2; 2 Kings 23:20; lemma 6725 only
+2 Kings 23:17; Jeremiah 31:21; Ezekiel 39:15.

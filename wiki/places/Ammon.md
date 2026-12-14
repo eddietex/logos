@@ -292,6 +292,7 @@ The one Ammonite wife Kings names is *Naamah the Ammonitess*, Rehoboam's mother 
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12; Nahash named as the occasion of the request for a king.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Milcom the god of the children of Ammon*.
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 31; *His mother's name was Naamah the Ammonitess*.
+- [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*, his high place before Jerusalem defiled
 
 ## Related places
 

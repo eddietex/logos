@@ -30,7 +30,7 @@ tags: [connection]
 ## Significance
 
 - In the north, a conspiracy ends with the conspirator on the throne; in Judah, twice the people of the land act to put the dead king's son there instead (21:24; 23:30). See [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]] and [[Kingship and Empire]].
-- The covenant Jehoiada made *between Yahweh and the king and the people* (11:17) is made again by Josiah with *all the people, both small and great* (23:2–3, stored WEB; not yet ingested), the king the people of the land had made.
+- The covenant Jehoiada made *between Yahweh and the king and the people* (11:17) is made again by Josiah with *all the people, both small and great* (23:2–3, [[Josiah's Reform]]), the king the people of the land had made.
 - See [[Amon (son of Manasseh)]], [[Josiah (son of Amon)]], [[Joash (son of Ahaziah)]], and [[Jotham (son of Azariah)]].
 
 Sources: stored WEB Genesis 23:7, 12; 42:6; Leviticus 4:27; 20:2, 4; Numbers 14:9; 2 Kings 11:14–20; 14:21; 15:5; 16:15; 21:23–24; 23:2–3, 30, 35; 24:14; 25:3, 19–21. WEB 2 Chronicles 33:25; 36:1; Jeremiah 1:18; Ezra 4:4 checked at bible-api.com (`translation=web`), 2026-12-14; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: singular *ʿam* (5971) in construct with *hāʾāreṣ* (776) in forty-seven verses, twelve of them in 2 Kings; with the hiphil of 4427 only 2 Kings 21:24; 23:30; 2 Chronicles 33:25; 36:1.

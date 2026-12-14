@@ -486,6 +486,7 @@ Source: stored WEB 2 Kings 3:25–27; 13:20–21; 24:2. Hebrew WLC (OpenScriptur
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:1; *Moab rebelled against Israel after the death of Ahab*.
 - [[The Campaign Against Moab]] — 2 Kings 3:4–27; the tribute and rebellion; the rout; the land ruined; Kir Hareseth.
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *the bands of the Moabites invaded the land at the coming in of the year*.
+- [[Josiah's Reform]] — 2 Kings 23:13; *Chemosh the abomination of Moab*, his high place before Jerusalem defiled
 
 ## Related places
 

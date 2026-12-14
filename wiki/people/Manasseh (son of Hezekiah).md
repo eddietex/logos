@@ -80,6 +80,17 @@ His wife, Amon's mother, is [[Meshullemeth]] (21:19). See [[Amon King of Judah]]
 [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB 2 Kings 21:18–26; 23:32, 37; 24:9, 19.
 WEB 2 Chronicles 33:23 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *The altars which Manasseh had made in the two courts* — 2 Kings 23:4–12
+
+His grandson removes his works one by one: the vessels of Baal, the Asherah, and the army of the sky (23:4; 21:3, 5);
+*the Asherah from Yahweh's house* (23:6), the *engraved image of Asherah* he set there (21:7); Topheth, where sons and
+daughters passed through the fire (23:10; 21:6); and by name, *the altars which Manasseh had made in the two courts of
+Yahweh's house*, broken and their dust thrown into the Kidron (23:12; 21:5). **Flagged as a tension**, already recorded
+at [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]: in Chronicles Manasseh himself takes the idol and
+the altars out of the house and casts them out of the city (2 Chronicles 33:15). Both recorded, not harmonized. See
+[[Josiah's Reform]]. Source: stored WEB 2 Kings 21:3–7; 23:4–12. WEB 2 Chronicles 33:15 checked at bible-api.com,
+2026-12-14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 20:21, [[Envoys from Babylon]]
 - Reigns fifty-five years; rebuilds the high places, serves Baal and the army of the sky, passes his son through the
@@ -87,6 +98,7 @@ WEB 2 Chronicles 33:23 checked at bible-api.com (`translation=web`), 2026-12-14.
   [[Manasseh King of Judah]]
 - 2 Chronicles 33:1–20 *(not yet ingested; WEB checked)* — the same reign, with his captivity in Babylon, his
   repentance, and his reform
+- His altars, his Asherah, and Topheth removed by Josiah — 2 Kings 23:4–12, [[Josiah's Reform]]
 - Named as the cause of the fall — 2 Kings 23:26; 24:3–4; Jeremiah 15:4 *(not yet ingested)*
 
 ## Appears in
@@ -98,6 +110,7 @@ WEB 2 Chronicles 33:23 checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] — 2 Chronicles 32:33
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]] — 2 Chronicles 33:11
 - [[Amon King of Judah]] — 2 Kings 21:20–21; *as Manasseh his father did*; *the idols that his father served*
+- [[Josiah's Reform]] — 2 Kings 23:12; *the altars which Manasseh had made in the two courts of Yahweh's house*
 
 ## Related people
 - [[Hezekiah]] — his father (20:21)

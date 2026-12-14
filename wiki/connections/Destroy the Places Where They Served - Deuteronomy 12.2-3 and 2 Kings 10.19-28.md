@@ -63,3 +63,12 @@ In [[Manasseh King of Judah]] the verse that reverses Hezekiah's reform uses the
 places (*hēsîr*); 21:3 says he *destroyed* them (*ʾibbaḏ*), the *ʾabbēḏ təʾabbəḏûn* of Deuteronomy 12:2, and Manasseh
 *built again* (*wayyāšāḇ wayyiḇen*) what was destroyed. *ʾĀḇaḏ* and *ʿāḇaḏ*, *destroy* and *serve*, stand in the same
 verse, as at Deuteronomy 12:2 and 2 Kings 10:19: Manasseh *served them* (21:3). Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 23:4–20 — the command carried out in Judah
+
+[[Josiah's Reform]] does in Judah and Bethel what Jehu did to Baal's house in Samaria, and it uses every verb of the
+command: altars broken down (*nāṯaṣ*, 23:7, 8, 12, 15), pillars broken in pieces (*šibbar*, 23:14), Asherah poles cut
+down (*kāraṯ*, 23:14) and burned (*śārap̄*, 23:4, 6, 15). Deuteronomy's *you shall destroy their name out of that place*
+(12:3) is done by defilement: the places are filled with men's bones (23:14) and the altars burned with them (23:16, 20).
+Jehu made Baal's house a latrine (10:27); Josiah makes the high places unclean. Source: stored WEB Deuteronomy 12:2–3; 2
+Kings 10:26–27; 23:4–20.

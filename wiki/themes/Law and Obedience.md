@@ -1874,6 +1874,18 @@ book was, Kings does not say; its identification with Deuteronomy is reported, n
 [[The Book of the Law Found]] and [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]].
 Source: stored WEB Deuteronomy 17:18–20; 1 Kings 2:3; 2 Kings 14:6; 22:1–20.
 
+### *To confirm the words of this covenant that were written in this book* — 2 Kings 23:1–3
+
+The book found in the house is read to everyone, and the king binds himself and the people to it: *to walk after
+Yahweh, and to keep his commandments, his testimonies, and his statutes, with all his heart, and all his soul, to
+confirm the words of this covenant that were written in this book* (23:3). The trio *commandments … testimonies …
+statutes* is in the WLC only here, in David's charge to Solomon (1 Kings 2:3), and in David's prayer for him (1
+Chronicles 29:19); *with all his heart, and all his soul* is the Shema's measure (Deuteronomy 6:5). The reform that
+follows does what Deuteronomy commands of the nations' places — *break down their altars, dash their pillars in pieces,
+cut down their Asherah poles* (Deuteronomy 7:5; compare 12:3) — and is done, as 23:24 will say, *that he might confirm the words
+of the law*. See [[Josiah's Reform]] and [[Hear Israel and Love Yahweh]]. Source: stored WEB Deuteronomy 6:5; 7:5; 12:3;
+1 Kings 2:3; 2 Kings 23:1–3, 24. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2281,6 +2293,7 @@ Source: stored WEB Deuteronomy 17:18–20; 1 Kings 2:3; 2 Kings 14:6; 22:1–20.
 - [[Hezekiah King of Judah]] — 2 Kings 18:6, 12; *kept his commandments, which Yahweh commanded Moses*; *would not hear it or do it*.
 - [[Manasseh King of Judah]] — 2 Kings 21:8–9; *if only they will observe … But they didn't listen*.
 - [[The Book of the Law Found]] — 2 Kings 22:8–13; *I have found the book of the law in Yahweh's house*; *our fathers have not listened to the words of this book*.
+- [[Josiah's Reform]] — 2 Kings 23:3; *to keep his commandments, his testimonies, and his statutes, with all his heart, and all his soul*.
 
 ## Related themes
 

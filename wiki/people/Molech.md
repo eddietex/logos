@@ -60,6 +60,18 @@ of the names and the rite, and it is not adopted. See [[The Resettlement of Sama
 [[Anammelech]]. Source: stored WEB Leviticus 18:21; 20:2–5; 2 Kings 17:31. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *To pass through the fire to Molech* — 2 Kings 23:10
+
+Kings names Molech twice: as Ammon's god at Solomon's high place (1 Kings 11:7), and here, where the rite Ahaz, Israel,
+and Manasseh practised (16:3; 17:17; 21:6) is finally given its god and its place. *He defiled Topheth, which is in the
+valley of the children of Hinnom, that no man might make his son or his daughter to pass through the fire to Molech*
+(23:10). *To pass through* with *Molech* is in the WLC only here, in the law (Leviticus 18:21), and at Jeremiah 32:35.
+Three verses later the same high places of 1 Kings 11:7 are defiled, with *Milcom* where 11:7 had *Molech* (23:13); the
+difference is recorded at [[Milcom]] and not harmonized. See [[Josiah's Reform]], [[Topheth]], and
+[[Topheth - 2 Kings 23.10 and Jeremiah 7.31-32, 19.6-14]]. Source: stored WEB Leviticus 18:21; 1 Kings 11:7; 2 Kings
+16:3; 17:17; 21:6; 23:10, 13. WEB Jeremiah 32:35 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-14.
+
 ## Timeline / key events
 
 - Leviticus 18:21 — giving children to Molech forbidden, joined to profaning Yahweh's name.
@@ -68,8 +80,8 @@ files, 2026-12-13.
   [[Penalties and a People Set Apart]]
 - 1 Kings 11:7 — *the abomination of the children of Ammon*; a high place built for him by Solomon.
   [[Solomon's Wives Turn His Heart]]
-- 2 Kings 23:10 *(not yet ingested)* — Topheth defiled by Josiah, *that no man might make his son or his daughter to
-  pass through the fire to Molech*.
+- 2 Kings 23:10 — Topheth defiled by Josiah, *that no man might make his son or his daughter to pass through the fire
+  to Molech*. [[Josiah's Reform]]
 
 ## Appears in
 
@@ -78,6 +90,8 @@ files, 2026-12-13.
 - [[Penalties and a People Set Apart]] — Leviticus 20:2–5; the penalty for giving offspring to Molech.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:7; *Molech the abomination of the children of Ammon*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; Ammon's god named *Milcom*, not Molech.
+- [[Josiah's Reform]] — 2 Kings 23:10; *that no man might make his son or his daughter to pass through the fire to
+  Molech*.
 
 ## Related people
 

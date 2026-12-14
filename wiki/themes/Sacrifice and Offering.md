@@ -1227,6 +1227,16 @@ and no place; Chronicles has *his children … in the valley of the son of Hinno
 [[Child Sacrifice and the Redemption of the Firstborn]]. Source: stored WEB Leviticus 18:21; Deuteronomy 18:10; 2 Kings
 16:3; 17:17; 21:6. WEB 2 Chronicles 33:6; Jeremiah 7:31 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *That no man might make his son or his daughter to pass through the fire to Molech* — 2 Kings 23:10, 20
+
+The rite told of Ahaz, Israel, and Manasseh (16:3; 17:17; 21:6) is ended at its place: Josiah *defiled Topheth, which
+is in the valley of the children of Hinnom, that no man might make his son or his daughter to pass through the fire to
+Molech* (23:10). The same chapter turns the language of sacrifice back on the altars of the north: Josiah *sacrificed*
+(*wayyizbaḥ*; WEB *killed*) *all the priests of the high places that were there, on the altars* (23:20), as the man of
+God said (1 Kings 13:2) at the altar where Jeroboam *sacrificed* (12:32). See [[Josiah's Reform]], [[Topheth]], and
+[[Topheth - 2 Kings 23.10 and Jeremiah 7.31-32, 19.6-14]]. Source: stored WEB 1 Kings 12:32; 13:2; 2 Kings 16:3; 17:17;
+21:6; 23:10, 20.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1542,6 +1552,7 @@ and no place; Chronicles has *his children … in the valley of the son of Hinno
 - [[The Resettlement of Samaria]] — 2 Kings 17:31–36; children burned to the gods of Sepharvaim; *you shall sacrifice to him*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; incense burned to the bronze serpent.
 - [[Manasseh King of Judah]] — 2 Kings 21:6; *made his son to pass through the fire*.
+- [[Josiah's Reform]] — 2 Kings 23:10, 20; Topheth defiled; the priests of the high places *sacrificed* on their altars.
 
 ## Related themes
 

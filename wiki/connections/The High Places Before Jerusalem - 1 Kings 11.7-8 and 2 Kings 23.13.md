@@ -16,7 +16,7 @@ tags: [connection]
   goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the children of Ammon*
 - [[Jeroboam's Golden Calves]] — **1 Kings 12:31** — *He made houses of high places* (*bêṯ bāmôṯ*), in the north,
   the next generation
-- **2 Kings 23:13–14** *(not yet ingested; WEB checked)* — *The king defiled the high places that were before
+- [[Josiah's Reform]] — **2 Kings 23:13–14** — *The king defiled the high places that were before
   Jerusalem, which were on the right hand of the mountain of corruption, which Solomon the king of Israel had built
   for Ashtoreth the abomination of the Sidonians, and for Chemosh the abomination of Moab, and for Milcom the
   abomination of the children of Ammon. He broke in pieces the pillars, cut down the Asherah poles, and filled their
@@ -75,3 +75,13 @@ In [[Ahijah's Torn Garment]] the three gods are named in the order of 2 Kings 23
 each is *ʾĕlōhê*, *god of*, where 11:5, 7 and 2 Kings 23:13 call them *abomination*. The verbs are plural, *they have
 forsaken me, and have worshiped*, which the passage page flags. The high places themselves are not mentioned in the
 oracle. Source: stored WEB 1 Kings 11:5–7, 33. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 2 Kings 23:13–14 now ingested — defiled, broken, and filled with bones
+
+In [[Josiah's Reform]] the high places are not removed but *defiled* (*ṭimmēʾ*), their pillars broken, their Asherah
+poles cut down, *and filled their places with men's bones* (23:13–14) — the bones that make a place unclean (Numbers
+19:16). *The mountain of corruption* (*har-hammašḥîṯ*) is in the WLC only here and at Jeremiah 51:25, of Babylon. The
+difference of lists noted above stands as recorded: 23:13 names Ashtoreth, Chemosh, and Milcom; 11:7 names Chemosh and
+Molech. The difference of titles is added: Ashtoreth is *the goddess* in 11:5 and 11:33 and *the abomination* here;
+Milcom is *šiqquṣ* in 11:5 and *tôʿēḇâ* here. Source: stored WEB Numbers 19:16; 1 Kings 11:5, 7, 33; 2 Kings 23:13–14.
+WEB Jeremiah 51:25 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.

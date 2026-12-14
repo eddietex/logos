@@ -545,6 +545,18 @@ which I will bring on this place*. See [[The Book of the Law Found]], [[The Seco
 [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
 stored WEB 2 Kings 21:12; 22:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Outside of Jerusalem* — 2 Kings 23:1–20
+
+The covenant is made in the city — the elders of Judah *and of Jerusalem*, *all the inhabitants of Jerusalem*, gathered
+at the house (23:1–2) — and the purge is a movement out of it. What is taken from the temple is burned *outside of
+Jerusalem* (23:4, 6); the high places *in the places around Jerusalem* lose their priests (23:5); the priests of Judah
+are brought in but do not come up *to Yahweh's altar in Jerusalem* (23:9); Topheth below it and the high places *before
+Jerusalem* are defiled (23:10, 13); and from Bethel *he returned to Jerusalem* (23:20). The city is cleared of Baal, the
+Asherah, the army of the sky, the horses of the sun, the rooftop altars, the altars of the courts, and Solomon's high
+places in a single chapter, and Huldah has already said it will not be spared (22:16–17). Jeremiah later makes
+Jerusalem itself *as Topheth* (Jeremiah 19:12). See [[Josiah's Reform]], [[Topheth]], and [[The Gate of Joshua]].
+Source: stored WEB 2 Kings 22:16–17; 23:1–20. WEB Jeremiah 19:12 checked at bible-api.com, 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -646,6 +658,7 @@ stored WEB 2 Kings 21:12; 22:1–20. Hebrew WLC (OpenScriptures morphhb), all 39
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7, 12–13, 16; the name; the line of Samaria; wiped as a dish; filled with innocent blood.
 - [[Amon King of Judah]] — 2 Kings 21:19, 23; *he reigned two years in Jerusalem*; killed in his own house.
 - [[The Book of the Law Found]] — 2 Kings 22:1, 14, 16–20; *he reigned thirty-one years in Jerusalem*; Huldah *in the second quarter*; *evil on this place*.
+- [[Josiah's Reform]] — 2 Kings 23:1–20; the covenant at the house; the vessels burned *outside of Jerusalem*; *he returned to Jerusalem*
 
 ## Related places
 
@@ -660,6 +673,8 @@ stored WEB 2 Kings 21:12; 22:1–20. Hebrew WLC (OpenScriptures morphhb), all 39
 - [[The Upper Gate]] — a gate of Yahweh's house, built by Jotham (2 Kings 15:35)
 - [[The Garden of Uzza]] — the royal burial garden *of his own house* (2 Kings 21:18, 26)
 - [[The Second Quarter]] — the district where Huldah lived (2 Kings 22:14)
+- [[Topheth]] — in the valley below the city, defiled by Josiah (2 Kings 23:10)
+- [[The Gate of Joshua]] — a city gate, by the usual reading of Jerusalem (2 Kings 23:8)
 
 ## Events here
 
@@ -736,3 +751,4 @@ stored WEB 2 Kings 21:12; 22:1–20. Hebrew WLC (OpenScriptures morphhb), all 39
 - The word reversing Hezekiah's death comes to Isaiah within the city; the city promised deliverance; the shadow brought back on the steps of Ahaz — 2 Kings 20:1–11, [[Hezekiah's Illness]]
 - Babylon's envoys shown the king's treasures; Isaiah's word that they will be carried to Babylon; the pool and the conduit; Hezekiah dies and Manasseh reigns — 2 Kings 20:12–21, [[Envoys from Babylon]]
 - Manasseh reigns fifty-five years; altars in the temple and its courts; the image of Asherah; the prophets' word that the city will be wiped as a dish; innocent blood; Manasseh buried in the garden of his house (2 Kings 21:1–18)
+- Josiah reads the book of the covenant in Yahweh's house and makes the covenant by the pillar; the temple and city cleared of Baal, the Asherah, the army of the sky, the horses of the sun, and the altars — 2 Kings 23:1–14, [[Josiah's Reform]]

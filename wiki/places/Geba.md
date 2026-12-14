@@ -76,6 +76,15 @@ here and in the parallel (2 Chronicles 16:6, WEB checked). Josiah's reform will 
 23:8, WEB checked), Judah's northern edge to its southern. See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:22. Hebrew WLC,
 2026-12-11.
 
+### *From Geba to Beersheba* — 2 Kings 23:8
+
+Josiah *defiled the high places where the priests had burned incense, from Geba to Beersheba* (23:8). The phrase is in
+the WLC only here. Asa's fortress of Benjamin (1 Kings 15:22) is now the northern edge of Judah, as *Dan* was of all
+Israel in *from Dan even to Beersheba* (1 Kings 4:25). Zechariah uses Geba the same way, *from Geba to Rimmon south of
+Jerusalem* (Zechariah 14:10). See [[Josiah's Reform]] and [[Beersheba]]. Source: stored WEB 1 Kings 4:25; 15:22; 2
+Kings 23:8. WEB Zechariah 14:10 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14:
+lemmas 1387 + 5704 + 884 consecutive only 2 Kings 23:8.
+
 ## Appears in
 
 - [[The War Against Benjamin]] — Judges 20:10 (Hebrew), 33; *Maareh Geba*.
@@ -86,6 +95,7 @@ here and in the parallel (2 Chronicles 16:6, WEB checked). Josiah's reform will 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:5; the crag on the south faces it.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; *from Geba to Gezer*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:22; built by Asa from Ramah's stones.
+- [[Josiah's Reform]] — 2 Kings 23:8; *from Geba to Beersheba*
 
 ## Related places
 - [[Seneh]] — the crag *in front of Geba* (1 Samuel 14:5)
@@ -98,3 +108,4 @@ here and in the parallel (2 Chronicles 16:6, WEB checked). Josiah's reform will 
 - Named in Benjamin’s allotment; no separate conquest is narrated.
 - One end of David's pursuit of the Philistines — 2 Samuel 5:25
 - Built by Asa with the stones and timber of Ramah — 1 Kings 15:22
+- The northern limit of the high places Josiah defiles — 2 Kings 23:8

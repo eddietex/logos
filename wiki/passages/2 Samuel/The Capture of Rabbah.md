@@ -234,7 +234,7 @@ it; the narrator lets the kingdom go on gaining while the house is under judgmen
 - 1 Chronicles 20:1–3 *(not yet ingested; WEB checked)* — the parallel
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:5, 7) — *Milcom the abomination of the Ammonites*, and *Molech* two verses later; see [[Milcom]]
 - [[Ahijah's Torn Garment]] (1 Kings 11:33) — *Milcom the god of the children of Ammon*
-- 2 Kings 23:13 *(not yet ingested; WEB checked)*
+- [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*
 - Amos 1:13–15 *(not yet ingested; WEB checked)* — *I will kindle a fire in the wall of Rabbah … and their king will go
   into captivity*
 - Jeremiah 49:1–3 *(not yet ingested; WEB checked)* — *Cry, you daughters of Rabbah … for Malcam will go into captivity*

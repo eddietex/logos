@@ -639,6 +639,17 @@ Chronicles 26:21). See [[Azariah King of Judah]], [[Outside the Camp and Back Ag
 [[As White as Snow - Moses' Hand, Miriam, and Gehazi]]. Source: stored WEB Leviticus 13:46; 2 Kings 5:14, 27; 7:3; 15:5.
 WEB 2 Chronicles 26:21 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *He defiled the high places* — 2 Kings 23:8–20
+
+Josiah's reform uses uncleanness as a weapon. The verb is *ṭimmēʾ*, *defiled*: the high places of Judah (23:8), Topheth
+(23:10), Solomon's high places (23:13), and Bethel's altar (23:16). In the WLC *ṭimmēʾ* in the piel with *high places*
+is in three verses — 23:8, 23:13, and Ezekiel 43:7. The means is the dead: *men's bones* fill the places of the pillars
+and poles (23:14) and are burned on the altars (23:16, 20), and the Asherah's dust is cast on graves (23:6). The law
+makes a grave and *a bone of a man* a source of uncleanness for seven days (Numbers 19:16); the reform turns that law on
+the places of worship, so that they cannot be used. See [[Josiah's Reform]] and [[The Red Heifer]]. Source: stored WEB
+Numbers 19:16; 2 Kings 23:6–20. WEB Ezekiel 43:7 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-14.
+
 ## Key passages
 
 - [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
@@ -793,6 +804,7 @@ WEB 2 Chronicles 26:21 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Gehazi's Greed]] — 2 Kings 5:27; *the leprosy of Naaman will cling to you*; *a leper, as white as snow*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–10; four lepers outside the gate bring the city its news.
 - [[Azariah King of Judah]] — 2 Kings 15:5; *a leper to the day of his death, and lived in a separate house*.
+- [[Josiah's Reform]] — 2 Kings 23:8–20; the high places, Topheth, and Bethel's altar *defiled*; men's bones in their places.
 
 ## Related themes
 

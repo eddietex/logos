@@ -407,7 +407,7 @@ fathers* (13:22). The old prophet who deceived him brings the body back, lays it
 *When I am dead, bury me in the tomb in which the man of God is buried. Lay my bones beside his bones*, because the word
 against Bethel's altar *will surely happen* (13:30–32). When Josiah burns the bones from Bethel's tombs on the altar,
 this tomb is spared: *Let no one move his bones. So they let his bones alone, with the bones of the prophet who came out
-of Samaria* (2 Kings 23:18, WEB checked; not yet ingested). See [[The Man of God from Judah]],
+of Samaria* (2 Kings 23:18, [[Josiah's Reform]]). See [[The Man of God from Judah]],
 [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and [[Carry Up My Bones - Joseph's Oath and Its Keeping]].
 Source: stored WEB 1 Kings 13:1–34.
 
@@ -605,6 +605,17 @@ flagged on the passage page. See [[The Book of the Law Found]], [[Gathered to Hi
 [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB Genesis
 15:15; Judges 2:10; 2 Kings 22:20; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Let no one move his bones* — 2 Kings 23:6, 14–20
+
+The reform uses the dead as its instrument. The Asherah's dust is cast *on the graves of the common people* (23:6), the
+phrase of Uriah's unmarked burial (Jeremiah 26:23); the places of the high places are filled *with men's bones* (23:14);
+at Bethel Josiah *took the bones out of the tombs, and burned them on the altar, and defiled it* (23:16), and burns men's
+bones on the altars of Samaria (23:20). A grave and *a bone of a man* make a person unclean seven days (Numbers 19:16).
+One grave is protected: *What monument is that which I see?* … *Let him be! Let no one move his bones* (23:17–18), and
+the old prophet who asked to be laid beside the man of God (1 Kings 13:31) is spared with him. See [[Josiah's Reform]]
+and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB Numbers 19:16; 1 Kings 13:31; 2 Kings
+23:6, 14–20. WEB Jeremiah 26:23 checked at bible-api.com, 2026-12-14.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -774,6 +785,7 @@ flagged on the passage page. See [[The Book of the Law Found]], [[Gathered to Hi
 - [[Manasseh King of Judah]] — 2 Kings 21:18; buried in the garden of Uzza.
 - [[Amon King of Judah]] — 2 Kings 21:26; buried *in his tomb in the garden of Uzza*; no *slept with his fathers*.
 - [[The Book of the Law Found]] — 2 Kings 22:20; *gathered to your grave in peace*; the tension with Megiddo flagged.
+- [[Josiah's Reform]] — 2 Kings 23:6, 14–20; the dust on the graves of the common people; bones burned on the altars; *Let no one move his bones*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

@@ -992,6 +992,20 @@ and his promise to David. See [[Isaiah's Answer and the Fall of Sennacherib]] an
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The book of the covenant*; *all the people agreed to the covenant* — 2 Kings 23:1–3
+
+The last covenant made in Kings is made by the king. Josiah reads *all the words of the book of the covenant* in the
+people's hearing — *sēp̄er habbərîṯ*, a phrase found otherwise in the WLC only at Sinai (Exodus 24:7), at Josiah's
+Passover (23:21), and in Chronicles' copy — and stands by the pillar to make *a covenant before Yahweh, to walk after
+Yahweh, and to keep his commandments, his testimonies, and his statutes, with all his heart, and all his soul, to confirm
+the words of this covenant that were written in this book; and all the people agreed to the covenant* (23:2–3). At Sinai
+the people answered *All that Yahweh has spoken will we do*; here *all the people stood in the covenant*
+(*wayyaʿămōḏ … babbərîṯ*). Jehoiada had made the covenant at Joash's crowning *between Yahweh and the king and the
+people* (11:17); Josiah makes it with no priest between. The covenant renews the bond that Israel broke (17:15) and that
+Huldah has already said will be enforced on Jerusalem (22:16–17). See [[Josiah's Reform]] and
+[[The Book of the Covenant Read - Exodus 24.7, Deuteronomy 31.11, 2 Kings 23.2, and Nehemiah 8.3]]. Source: stored WEB
+Exodus 24:7; 2 Kings 11:17; 17:15; 22:16–17; 23:1–3, 21.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1335,6 +1349,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[The Resettlement of Samaria]] — 2 Kings 17:35–39; *with whom Yahweh had made a covenant*; *You shall not forget the covenant*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:12; *transgressed his covenant*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my own sake, and for my servant David's sake*.
+- [[Josiah's Reform]] — 2 Kings 23:2–3; *the book of the covenant*; *made a covenant before Yahweh*; *all the people agreed to the covenant*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

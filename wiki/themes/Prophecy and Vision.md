@@ -892,6 +892,17 @@ opens as hers does (Jeremiah 37:7). Why the king's men went to her, Kings does n
 [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
 stored WEB 2 Kings 1:2–3; 22:12–20. WEB Jeremiah 37:7 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *According to Yahweh's word which the man of God proclaimed* — 2 Kings 23:15–20
+
+The longest-range word in Kings is fulfilled. At Bethel in Jeroboam's day the man of God named *Josiah* and said *On you
+he will sacrifice the priests of the high places … and they will burn men's bones on you* (1 Kings 13:2); Josiah burns
+the bones from the tombs on the altar *according to Yahweh's word which the man of God proclaimed, who proclaimed these
+things* (23:16), and *sacrificed* (*wayyizbaḥ*) the priests on it (23:20). The old prophet's *will surely happen* (1
+Kings 13:32) is kept down to *all the houses of the high places … in the cities of Samaria* (23:19). The fulfilment is
+discovered rather than planned — *As Josiah turned himself, he spied the tombs* — and the tomb of the prophet whose word
+it was is the one thing spared. See [[Josiah's Reform]] and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]].
+Source: stored WEB 1 Kings 13:2, 32; 2 Kings 23:15–20.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1223,6 +1234,7 @@ stored WEB 2 Kings 1:2–3; 22:12–20. WEB Jeremiah 37:7 checked at bible-api.c
 - [[Envoys from Babylon]] — 2 Kings 20:16–19; *Behold, the days come*; Babylon named; *Yahweh's word … is good*.
 - [[Manasseh King of Judah]] — 2 Kings 21:6, 10–15; the forbidden arts; the oracle *by his servants the prophets*.
 - [[The Book of the Law Found]] — 2 Kings 22:13–20; *Go inquire of Yahweh*; Huldah the prophetess; the word against the place and the word to the king.
+- [[Josiah's Reform]] — 2 Kings 23:16–18; *according to Yahweh's word which the man of God proclaimed*.
 
 ## Related themes
 

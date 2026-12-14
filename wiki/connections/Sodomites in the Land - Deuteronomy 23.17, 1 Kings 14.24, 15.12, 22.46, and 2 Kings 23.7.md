@@ -14,7 +14,7 @@ tags: [connection]
 - [[Abijam and Asa of Judah]] — **1 Kings 15:12** — Asa *put away the sodomites out of the land*
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:46** — *The remnant of the sodomites, that remained in the days of his
   father Asa, he put away out of the land*
-- **2 Kings 23:7** *(not yet ingested; WEB checked)* — Josiah *broke down the houses of the male shrine prostitutes that
+- [[Josiah's Reform]] — **2 Kings 23:7** — Josiah *broke down the houses of the male shrine prostitutes that
   were in Yahweh's house, where the women wove hangings for the Asherah*
 
 ## Analysis
@@ -53,3 +53,11 @@ WEB translates the one Hebrew word two ways in Kings.
 Sources: stored WEB Genesis 38:21–22; Deuteronomy 13:5; 23:17; 1 Kings 14:24; 15:12, 14; 22:43, 46. WEB 2 Kings 23:7
 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: 6945 in the six verses listed; 1197 piel at 1 Kings 22:47 (WEB 22:46).
+
+### 2 Kings 23:7 now ingested — in Yahweh's house
+
+[[Josiah's Reform]] closes the thread where it is worst: the *qəḏēšîm* are not *in the land* but *in Yahweh's house*,
+and the women there *wove hangings* (*bāttîm*, *houses*) *for the Asherah* (23:7). Asa put them away (1 Kings 15:12),
+and Jehoshaphat removed *the remnant … that remained in the days of his father Asa* (22:46); Kings does not say when they
+returned. Josiah breaks down their houses. It is the last mention of them in the WLC outside Job 36:14. Source: stored
+WEB 1 Kings 15:12; 22:46; 2 Kings 23:7. Hebrew WLC (OpenScriptures morphhb), 2026-12-14: lemma 6945 in six verses.

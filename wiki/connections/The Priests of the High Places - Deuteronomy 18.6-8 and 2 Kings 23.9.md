@@ -13,7 +13,8 @@ tags: [connection]
 - [[The Place Yahweh Will Choose]] — Deuteronomy 12, worship at one place and not on every high hill.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:31–32; *priests from among all the people, who were not of the sons of
   Levi*; *the priests of the high places that he had made*, placed in Bethel.
-- **2 Kings 23:8–9** *(not yet ingested)* — Josiah and the priests of the cities of Judah.
+- [[Josiah's Reform]] — **2 Kings 23:8–9** — *He brought all the priests out of the cities of Judah*; *the priests of the high
+  places didn't come up to Yahweh's altar in Jerusalem, but they ate unleavened bread among their brothers*
 
 ## Analysis
 
@@ -83,3 +84,15 @@ He and his sons serve the image at Dan *until the day of the captivity of the la
 house was in Shiloh* (31). Deuteronomy 18:6–7 gave a sojourning Levite a place at the chosen sanctuary;
 this one founds a rival one. See [[The Danite Migration]] and [[Jonathan (son of Gershom)]]. Source:
 stored WEB Deuteronomy 18:6–7; Judges 18:19–31.
+
+### 2 Kings 23:8–9 now ingested — fed, but not at the altar
+
+[[Josiah's Reform]] gives the scene. The priests of the cities of Judah are brought to Jerusalem, their high places
+defiled *from Geba to Beersheba*; they *didn't come up to Yahweh's altar in Jerusalem, but they ate unleavened bread
+among their brothers* (23:8–9). Of Deuteronomy's two provisions for the Levite who comes to the chosen place — *he shall
+minister in the name of Yahweh his God, as all his brothers the Levites do*, and *They shall have like portions to eat*
+(Deuteronomy 18:7–8) — they receive the second and not the first. *Maṣṣôṯ* with *brothers* is only here in the WLC.
+Kings does not say whether they were refused or refused; *lōʾ yaʿălû* is told of them. The priests of the high places in
+Samaria are killed on their altars (23:20), not brought. Ezekiel 44:10–13 (WEB checked), *they shall not come near to me,
+to execute the office of priest*, is often read with this verse (reported, not adopted). Source: stored WEB Deuteronomy
+18:6–8; 2 Kings 23:8–9, 20. WEB Ezekiel 44:10–13 checked at bible-api.com, 2026-12-14.

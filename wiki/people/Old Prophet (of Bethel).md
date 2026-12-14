@@ -37,12 +37,21 @@ of God's tomb, *So they let his bones alone, with the bones of the prophet who c
 [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB 1 Kings 13:11–32. WEB 2 Kings 23:15–18
 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *The bones of the prophet who came out of Samaria* — 2 Kings 23:18
+
+His last request is what saves him. *Lay my bones beside his bones* (1 Kings 13:31): when Josiah burns the bones of
+Bethel's tombs on the altar, the man of God's are left, *So they let his bones alone, with the bones of the prophet who
+came out of Samaria* (23:18). *Wayəmalləṭû*, *they let escape*. He lived at Bethel (1 Kings 13:11); here he is the
+prophet *who came out of Samaria*, the narrator's name for the northern kingdom, already flagged at [[Samaria]]. The
+liar who confirmed the true word is kept beside it. See [[Josiah's Reform]]. Source: stored WEB 1 Kings 13:11, 31–32;
+2 Kings 23:16–18. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Timeline / key events
 
 - Hears of the man of God; rides after him; brings him back with a lie — 1 Kings 13:11–19, [[The Man of God from Judah]]
 - Yahweh's word comes to him at the table; he sentences his guest — 1 Kings 13:20–22
 - Buries the man of God in his own grave and asks to be buried beside him — 1 Kings 13:26–32
-- His bones spared with the man of God's — 2 Kings 23:18 *(not yet ingested; WEB checked)*
+- His bones spared with the man of God's — 2 Kings 23:18, [[Josiah's Reform]]
 
 ## Appears in
 
@@ -50,6 +59,7 @@ checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScript
 - [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]
 - [[Two Tests of a Prophet - Deuteronomy 13.1-5 and 18.20-22]]
 - [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]]
+- [[Josiah's Reform]] — 2 Kings 23:18; *with the bones of the prophet who came out of Samaria*
 
 ## Related people
 

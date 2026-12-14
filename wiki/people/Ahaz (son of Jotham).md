@@ -93,6 +93,16 @@ in the depth, or in the height above*, and Ahaz answered *I will not ask, neithe
 reading. See [[Hezekiah's Illness]] and [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]. Source: stored
 WEB 2 Kings 16:10–18; 20:11. WEB Isaiah 7:11–12; 38:8 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *The roof of the upper room of Ahaz* — 2 Kings 23:12
+
+Josiah breaks down *the altars that were on the roof of the upper room of Ahaz, which the kings of Judah had made*
+(23:12). *ʿĂlîyaṯ ʾāḥāz* is named only here, and Kings did not say in his own reign that he built on a roof; it says
+*the kings of Judah* made the altars there. Rooftop altars are the worship of *the army of the sky* in Jeremiah 19:13 and
+Zephaniah 1:5. Two verses earlier Topheth is defiled, *that no man might make his son or his daughter to pass through the
+fire* (23:10), the act Kings first told of Ahaz (16:3). See [[Josiah's Reform]]. Source: stored WEB 2 Kings 16:3;
+23:10–12. WEB Jeremiah 19:13; Zephaniah 1:5 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb),
+2026-12-14: lemmas 5944 + 271 only 2 Kings 23:12.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 15:38, [[Jotham King of Judah]]
 - Begins in Pekah's seventeenth year, at twenty; sixteen years; not right like David — 2 Kings 16:1–2, [[Ahaz King of Judah]]
@@ -103,6 +113,7 @@ WEB 2 Kings 16:10–18; 20:11. WEB Isaiah 7:11–12; 38:8 checked at bible-api.c
 - The bases and the sea taken down; the Sabbath way and the king's entry changed — 2 Kings 16:17–18
 - Sleeps with his fathers; buried in David's city; Hezekiah reigns — 2 Kings 16:20
 - Named after his death in *the sundial of Ahaz*, on which the shadow goes back ten steps — 2 Kings 20:11, [[Hezekiah's Illness]]
+- The altars on the roof of his upper room broken down by Josiah — 2 Kings 23:12, [[Josiah's Reform]]
 
 ## Appears in
 - [[Jotham King of Judah]] — 2 Kings 15:38; *Ahaz his son reigned in his place*.
@@ -117,6 +128,7 @@ WEB 2 Kings 16:10–18; 20:11. WEB Isaiah 7:11–12; 38:8 checked at bible-api.c
 - [[Hezekiah's Illness]] — 2 Kings 20:11; *the sundial of Ahaz*
 - [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]
 - [[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]] — 16:7 and its echo at 20:6
+- [[Josiah's Reform]] — 2 Kings 23:12; *the altars that were on the roof of the upper room of Ahaz*
 
 ## Related people
 - [[Jotham (son of Azariah)]] — his father (15:38)
