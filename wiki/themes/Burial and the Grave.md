@@ -594,6 +594,17 @@ and Amon (12:21; 14:20; 21:26), though Amaziah's is used two verses later as a d
 14:20; 21:18, 26; 23:30. WEB 2 Chronicles 33:25 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Gathered to your grave in peace* — 2 Kings 22:20
+
+*I will gather you to your fathers, and you will be gathered to your grave in peace* (22:20). *Gathered to their
+fathers* is Judges' phrase for the generation after Joshua (Judges 2:10); *gathered to your grave* is in the WLC only
+here and in Chronicles' copy; *to your fathers in peace* is Abram's promise (Genesis 15:15). The burial is promised as
+the boundary of the judgment — *Your eyes will not see all the evil*. Josiah is killed at Megiddo and *buried … in his
+own tomb* (23:29–30, stored WEB; not yet ingested); whether that fulfils *in peace* is left open, and the tension is
+flagged on the passage page. See [[The Book of the Law Found]], [[Gathered to His People]], and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB Genesis
+15:15; Judges 2:10; 2 Kings 22:20; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -762,6 +773,7 @@ and Amon (12:21; 14:20; 21:26), though Amaziah's is used two verses later as a d
 - [[Envoys from Babylon]] — 2 Kings 20:21; *slept with his fathers*, with no burial; Chronicles' *ascent of the tombs*.
 - [[Manasseh King of Judah]] — 2 Kings 21:18; buried in the garden of Uzza.
 - [[Amon King of Judah]] — 2 Kings 21:26; buried *in his tomb in the garden of Uzza*; no *slept with his fathers*.
+- [[The Book of the Law Found]] — 2 Kings 22:20; *gathered to your grave in peace*; the tension with Megiddo flagged.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

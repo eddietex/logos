@@ -32,6 +32,7 @@ tags: [connection]
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:19, 21: *"Asahel pursued Abner; and in going he
   didn't turn to the right hand or to the left from following Abner"* and Abner's plea *"Turn away
   to your right hand or to your left"* (stored WEB).
+- [[The Book of the Law Found]] — 2 Kings 22:2: *"He did that which was right in Yahweh's eyes, and walked in all the way of David his father, and didn't turn away to the right hand or to the left"* (stored WEB); with 2 Chronicles 34:2.
 
 ## Analysis
 
@@ -98,3 +99,14 @@ Sources: stored WEB Numbers 20:17; 22:26; Deuteronomy 2:27; 5:32; 17:11, 20; 28:
 Joshua 1:7 checked at bible-api.com (`translation=web`), 2026-11-07; Joshua is not stored. Hebrew of
 Deuteronomy 5:32; 17:11, 20; 28:14 from WLC (morphhb), 2026-11-07. No Hebrew claim is made for
 Numbers, Proverbs, or Joshua.
+
+### 2 Kings 22:2 — the one king
+
+In [[The Book of the Law Found]] the phrase becomes a king's verdict: Josiah *didn't turn away to the right hand or to
+the left* (22:2). *Sûr* with *yāmîn* and *śəmōʾl* is in the WLC in twelve verses, and this is the only one in Kings and
+the only one said of a king. It is the wording of the law for the king, who is to read his copy of the law *all the days
+of his life … that he not turn away from the commandment, to the right hand, or to the left* (Deuteronomy 17:19–20), and
+of Joshua's charge about *the book of the law* (Joshua 1:7–8; 23:6). Two verses later in Kings the book of the law is
+found and read before him. The sequence is the text's; reading the verdict as chosen to match the book is the wiki's.
+Source: stored WEB Deuteronomy 17:19–20; Joshua 1:7–8; 23:6; 2 Kings 22:2–11. WEB 2 Chronicles 34:2 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *Sûr* (5493) with *yāmîn* (3225) and *śəmōʾl* (8040) in twelve verses.

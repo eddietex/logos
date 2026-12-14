@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Joash Repairs the Temple]] — **2 Kings 12:4–16** — the priests fail to repair; the chest; the king's scribe and the
   high priest count; the workmen paid; *they dealt faithfully*
-- **2 Kings 22:3–7** *(not yet ingested; stored WEB)* — Josiah sends Shaphan the scribe to Hilkiah the high priest to
+- [[The Book of the Law Found]] — **2 Kings 22:3–7** — Josiah sends Shaphan the scribe to Hilkiah the high priest to
   count the money the keepers of the threshold gathered, and give it to the workmen; *they dealt faithfully*
 - **2 Chronicles 34:8–13** *(not yet ingested; WEB checked)* — Chronicles' copy of Josiah's order, with Levites as
   overseers
@@ -56,3 +56,14 @@ is given after it has been taken from the priests; under Josiah it is simply giv
 Sources: stored WEB 2 Kings 12:4–16; 22:2–8. WEB 2 Chronicles 34:8–13 checked at bible-api.com (`translation=web`),
 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: *bedeq* (919), *ʾeḇen* (68) with
 *maḥṣēḇ* (4274), *kōhēn* (3548) followed by *gāḏôl* (1419), and *ʾĕmûnâ* (530) with *ʿāśâ* (6213), as listed.
+
+### 2 Kings 22:3–7 now ingested — the repair that finds the book
+
+In [[The Book of the Law Found]] the table above holds verse for verse. What the second account adds is its sequel:
+the high priest who counts the money is the one who says *I have found the book of the law in Yahweh's house* (22:8),
+and the scribe reports the money first and the book second (22:9–10). Joash's repair ended with the house mended;
+Josiah's ends with a book read before the king. *The keepers of the threshold* who gather the money (22:4) are in Kings
+again at the purge (23:4) and among the men taken to Riblah (25:18). Chronicles' copy adds Levite overseers and sets the
+repair after a purge already done (2 Chronicles 34:8–13); see
+[[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]. Source: stored WEB 2 Kings 12:9–15; 22:3–10; 23:4;
+25:18. WEB 2 Chronicles 34:8–13 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

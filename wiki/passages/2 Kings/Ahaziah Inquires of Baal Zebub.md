@@ -249,6 +249,7 @@ checked).
 - Job 1:16; Ecclesiastes 10:1; Isaiah 7:18; 43:4; Psalm 72:14; Zechariah 13:4; 1 Chronicles 10:13–14; 2 Chronicles 7:1;
   16:12; Matthew 3:4; 10:25; 11:14; 12:24; Mark 1:6; 3:22; Luke 9:54–55; 11:15 *(not yet ingested; WEB checked at
   bible-api.com)*
+- [[The Book of the Law Found]] — 2 Kings 22:13, 18; *Go inquire of Yahweh*, the inquiry of 1:2–3 made of the right God, by the only king of Judah in Kings who sends to inquire
 
 ## Notes
 

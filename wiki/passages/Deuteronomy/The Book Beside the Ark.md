@@ -63,6 +63,7 @@ prepares the public delivery of the song; its words begin in the next planned un
 - [[Inside and Beside the Ark - Tablets and Book in Deuteronomy]]
 - [[Heaven and Earth as Witnesses - Deuteronomy 4, 30, and 31]]
 - [[The Song That Will Not Be Forgotten - Deuteronomy 8 and 31]]
+- [[The Book of the Law Found]] — 2 Kings 22:8; *I have found the book of the law in Yahweh's house*; its identification with this book reported, not adopted
 
 ## Notes
 

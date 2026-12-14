@@ -69,3 +69,14 @@ tomb in the garden of Uzza* (21:26); and Josiah, *buried … in his own tomb* (2
 not killed at Megiddo, and the only one not carried there by chariot. See [[Amon King of Judah]]. Source: stored WEB
 2 Kings 9:27–28; 21:23, 26; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 6900 in Kings
 only 2 Kings 9:28; 21:26; 23:30.
+
+### 2 Kings 22:20 — *in peace*
+
+In [[The Book of the Law Found]] Huldah promises Josiah *you will be gathered to your grave in peace. Your eyes will not
+see all the evil which I will bring on this place* (22:20). The death at Megiddo and the chariot home (23:29–30) are
+the other half of a tension now flagged on the passage page, both claims recorded: *in peace*, and killed by Pharaoh
+Necoh. The readings proposed — *in peace* as before the disaster and in his own tomb, as the verse's last clause
+glosses it; as said of the burial rather than the death; or as a promise forfeited at Megiddo, which Chronicles' *didn't
+listen to the words of Neco from the mouth of God* (2 Chronicles 35:22) may imply — are reported, none adopted. Ahaziah,
+on the other side of this page's table, was promised nothing. Source: stored WEB 2 Kings 22:20; 23:29–30. WEB 2
+Chronicles 35:22 checked at bible-api.com (`translation=web`), 2026-12-12.

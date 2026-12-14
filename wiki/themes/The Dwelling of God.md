@@ -988,6 +988,15 @@ promise's condition follows: *if only they will observe to do* (21:8), the *if* 
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 9:3–7;
 11:36; 14:21; 2 Kings 21:4–8.
 
+### *I have found the book of the law in Yahweh's house* — 2 Kings 22:3–8
+
+The house Manasseh filled with altars and *the engraved image of Asherah* (21:4–7) is repaired by his grandson in the
+words of Joash's repair (12:9–15; 22:4–7), and gives up a book. Kings does not say where in the house it lay or how
+long. Deuteronomy had placed *this book of the law … by the side of the ark* as a witness (Deuteronomy 31:26), and the
+house is where the king's covenant will be read from it (23:2). See [[The Book of the Law Found]] and
+[[Inside and Beside the Ark - Tablets and Book in Deuteronomy]]. Source: stored WEB Deuteronomy 31:26; 2 Kings 12:9–15;
+21:4–7; 22:3–8; 23:2.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1175,6 +1184,7 @@ promise's condition follows: *if only they will observe to do* (21:8), the *if* 
 - [[Ahaz King of Judah]] — 2 Kings 16:8, 10–18; the treasuries; the altar from Damascus; the bronze altar moved; the bases and the sea.
 - [[Hezekiah's Prayer]] — 2 Kings 19:14–15; the letter spread in Yahweh's house; *who sit above the cherubim*.
 - [[Manasseh King of Judah]] — 2 Kings 21:4–8; altars in the house and its two courts; the image set where the name was set.
+- [[The Book of the Law Found]] — 2 Kings 22:3–8; the house repaired; the book found in it.
 
 ## Related themes
 

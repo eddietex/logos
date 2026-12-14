@@ -1660,6 +1660,18 @@ their fathers came out of Egypt* (21:15). See [[Manasseh King of Judah]], [[Beca
 3:11; 1 Kings 14:10; 21:21; 2 Kings 14:27; 21:10–15. WEB Psalm 94:14 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *It will not be quenched* — 2 Kings 22:15–20
+
+The sentence first given in Manasseh's reign, *I bring such evil on Jerusalem and Judah* (21:12), is repeated by Huldah
+to the best king of Judah: *Behold, I will bring evil on this place, and on its inhabitants, even all the words of the
+book … my wrath shall be kindled against this place, and it will not be quenched* (22:16–17). The reasons are the
+city's — *they have forsaken me, and have burned incense to other gods* — and the measure is the book. The king's
+response defers it, *Your eyes will not see all the evil* (22:20), but does not lift it; Jeremiah's parallel phrases
+mostly carry a *lest*, and hers does not. See [[The Book of the Law Found]],
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]], and
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
+stored WEB 2 Kings 21:12; 22:15–20. WEB Jeremiah 4:4; 21:12 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2162,6 +2174,7 @@ their fathers came out of Egypt* (21:15). See [[Manasseh King of Judah]], [[Beca
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28, 35; the hook and the bridle; the camp struck in one night.
 - [[Envoys from Babylon]] — 2 Kings 20:17–19; *carried to Babylon*; a judgment deferred past the king's days.
 - [[Manasseh King of Judah]] — 2 Kings 21:10–15; the line, the plummet, the dish, the remnant cast off.
+- [[The Book of the Law Found]] — 2 Kings 22:16–20; *I will bring evil on this place … it will not be quenched*; deferred past the king's life.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

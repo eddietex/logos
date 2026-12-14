@@ -42,6 +42,7 @@ checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScript
 - [[Hephzibah]] — Manasseh's mother, the queen mother before her (21:1)
 - [[Josiah (son of Amon)]] — her grandson (21:24)
 - Haruz — her father (21:19); no page
+- [[Jedidah]] — Josiah's mother, the next queen mother (22:1)
 
 ## Themes associated
 - [[Names and Naming]] — the queen mother named with father and town (21:19)

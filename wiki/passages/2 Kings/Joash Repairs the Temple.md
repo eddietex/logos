@@ -279,6 +279,7 @@ is trusted with it, and what it is not spent on.
   priest
 - 2 Kings 12:17–21; 14:3–4; 17:27–28; 22:3–7; 25:14, 18 *(stored WEB; not yet ingested)*; 2 Chronicles 24:1–16; 34:8–13;
   Mark 12:41–44; Luke 21:1–4 *(WEB checked)*
+- [[The Book of the Law Found]] — 2 Kings 22:3–7; the repair ordered again in the same words, *for they dealt faithfully*, and the book found in it
 
 ## Notes
 

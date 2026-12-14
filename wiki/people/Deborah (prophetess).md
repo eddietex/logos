@@ -82,6 +82,7 @@ Source: stored WEB Judges 4:1–16; Hebrew WLC (OpenScriptures morphhb), 2026-11
 - [[Samuel]] — the other prophet who *judged Israel*, at Ramah and Bethel; see [[Between Ramah and Bethel - Deborah and Samuel as Judges]]
 - [[The Wise Woman of Abel]] — who calls her city *a mother in Israel* (2 Samuel 20:19); see
   [[A Mother in Israel - Judges 5.7 and 2 Samuel 20.19]]
+- [[Huldah]] — *the prophetess, the wife of Shallum*, sought out by the king's men as Israel came up to Deborah (2 Kings 22:14)
 
 ## Themes associated
 - [[Prophecy and Vision]]

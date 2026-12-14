@@ -16,7 +16,7 @@ tags: [connection]
   people"*, and then *"was gathered to his people"*
 - Numbers 20:24, 26; 27:13; Deuteronomy 32:50 — Aaron and Moses, the only two outside Genesis
 - Genesis 15:15 — *"you will go to your fathers in peace"*, the promise the formula answers
-- Judges 2:10; 2 Kings 22:20 — *"gathered to their fathers"*, the later variant
+- [[Another Generation Arose]], Judges 2:10; [[The Book of the Law Found]], 2 Kings 22:20 — *"gathered to their fathers"*, the later variant
 - **Genesis 47:30** — ***"when I sleep with my fathers"***, ***wəšākabtî ʿim-ʾăbōtay*** — **a
   different idiom, used here for the first time in the Bible**, and the one Kings and Chronicles
   adopt for a royal death. **[[Jacob]] uses it two chapters before Genesis reverts to *gathered to
@@ -115,3 +115,10 @@ formula standing unexplained**, exactly as it leaves *lāśûaḥ*, *məṣaḥ�
 **Genesis 49:29 and 49:33 are now ingested**, in [[Jacob Blesses His Sons]] — **the only place in
 Scripture where the formula is used twice of the same man in four verses, once by him and once about
 him**, and where the *gather* of 49:1–2's summons turns out to be the same root.
+
+**2 Kings 22:20 is now ingested**, in [[The Book of the Law Found]]: *I will gather you to your fathers, and you will be
+gathered to your grave in peace* (*ʾōsip̄ḵā ʿal-ʾăḇōṯeḵā wəneʾĕsap̄tā ʾel-qiḇrōṯeḵā bəšālôm*). It joins the two forms this
+page traces — *gathered to … fathers* (Judges 2:10) and *in peace* from Abram's promise, *you will go to your fathers in
+peace* (Genesis 15:15) — and adds a third object, *your grave*, in the WLC only here and in Chronicles' copy (2
+Chronicles 34:28). Said to a king who will die in battle (23:29); the tension is flagged on the passage page. Source:
+stored WEB Genesis 15:15; Judges 2:10; 2 Kings 22:20; 23:29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *ʾāsap̄* (622) with *qeḇer* (6913) only 2 Kings 22:20 and 2 Chronicles 34:28.

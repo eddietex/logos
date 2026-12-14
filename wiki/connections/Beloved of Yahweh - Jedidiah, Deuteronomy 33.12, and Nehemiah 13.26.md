@@ -19,6 +19,7 @@ tags: [connection]
   it … for he gives sleep to his loved ones* (*lîḏîḏô*, recalled, not checked in Hebrew)
 - [[Solomon Asks for Wisdom]] — **1 Kings 3:3** — *Solomon loved Yahweh* (*wayyeʾĕhaḇ šəlōmōh ʾeṯ-YHWH*)
 - [[A Royal Wedding Song - Psalm 45 and Song of Solomon 3.6-11]] — Psalm 45's heading, *yəḏîḏōṯ*, from the same root
+- [[The Book of the Law Found]] — **2 Kings 22:1** — *His mother's name was Jedidah* (*Yədîḏâ*, WLC)
 
 ## Analysis
 
@@ -74,3 +75,12 @@ and not checked, is now checked: *wəʾāhûḇ lēʾlōhāyw hāyâ*, *and he w
 [[Foreign Women Caused Even Him to Sin - 1 Kings 11.1-8, Ezra 10, and Nehemiah 13.23-27]]. Source: stored WEB 1 Kings
 3:3; 11:1–2. Nehemiah 13:26 WEB checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), file `Neh`,
 2026-12-11.
+
+### 2 Kings 22:1 — Jedidah
+
+The queen mother of Josiah bears the feminine of *yāḏîḏ*: *His mother's name was Jedidah the daughter of Adaiah of
+Bozkath* (22:1). *Yədîḏâ* is in the WLC only in this verse. Kings does not comment on the name, and nothing in the text
+connects it to Solomon's *Jedidiah* beyond the root; the two names stand at either end of the house of David in Kings,
+the first son born to David and Bathsheba after the death of their child, and the mother of the last king Kings
+praises without reserve. The bracket is the wiki's observation. See [[Jedidah]]. Source: stored WEB 2 Samuel 12:24–25;
+2 Kings 22:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemma 3040 only at 2 Kings 22:1.

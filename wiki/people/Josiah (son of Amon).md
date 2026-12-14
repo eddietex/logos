@@ -43,10 +43,38 @@ in all the ways that his father walked in* (21:21). His grandmother is [[Meshull
 [[Amon King of Judah]] and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB 2 Kings
 14:5; 21:19–26; 22:1–2; 23:30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *He walked in all the way of David his father* — 2 Kings 22:1–20
+
+*Josiah was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem. His mother's name was
+Jedidah the daughter of Adaiah of Bozkath* (22:1). The verdict is the fullest in Kings: *He did that which was right in
+Yahweh's eyes, and walked in all the way of David his father, and didn't turn away to the right hand or to the left*
+(22:2) — David's *way*, given to no other king, and the phrase of the law for the king (Deuteronomy 17:20), in Kings
+only here. Nothing is told of his first seventeen years. In the eighteenth, at twenty-six, he sends Shaphan the scribe to
+Hilkiah the high priest about the money for the repair of the house (22:3–7), and Hilkiah finds *the book of the law*
+(22:8). Shaphan reads it before him: *When the king had heard the words of the book of the law, he tore his clothes*
+(22:11). He reads it as a sentence in force — *great is Yahweh's wrath that is kindled against us, because our fathers
+have not listened to the words of this book* — and sends five men to *inquire of Yahweh for me, and for the people, and
+for all Judah* (22:13), the only king of Judah in Kings who sends to inquire of Yahweh.
+
+Huldah's answer comes in two parts. To *the man who sent you*, the evil on *this place* is fixed (22:15–17). To *the
+king of Judah*: *because your heart was tender, and you humbled yourself before Yahweh … and have torn your clothes, and
+wept before me; I also have heard you … you will be gathered to your grave in peace. Your eyes will not see all the
+evil* (22:18–20). With Ahab he is one of two kings in Kings said to humble himself (1 Kings 21:29), and both are told
+the evil will wait for their deaths. **Flagged as a tension**: *gathered to your grave in peace* (22:20) against his
+death at Megiddo, killed by Pharaoh Necoh (23:29, stored WEB; not yet ingested); no resolution adopted. Chronicles
+places his seeking of God in his eighth year and his purge from his twelfth, before the book is found (2 Chronicles
+34:3–8); **flagged as a contradiction of sequence** with Kings. See [[The Book of the Law Found]],
+[[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]],
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]], and
+[[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]]. Source: stored WEB Deuteronomy
+17:18–20; 1 Kings 21:29; 2 Kings 22:1–20; 23:29. WEB 2 Chronicles 34:1–28 checked at bible-api.com (`translation=web`),
+2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named before his birth by the man of God at Bethel — 1 Kings 13:2, [[The Man of God from Judah]]
 - Made king by the people of the land after Amon is killed — 2 Kings 21:24, 26, [[Amon King of Judah]]
+- Hears the book of the law found in the temple, tears his clothes, sends to inquire of Yahweh; Huldah's answer — 2 Kings 22:1–20, [[The Book of the Law Found]]
 - Breaks down the altar at Bethel and spares the man of God's tomb — 2 Kings 23:15–20 *(not yet ingested; WEB checked)*
 
 ## Appears in
@@ -58,16 +86,26 @@ in all the ways that his father walked in* (21:21). His grandmother is [[Meshull
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 - [[Amon King of Judah]] — 2 Kings 21:24, 26; *the people of the land made Josiah his son king in his place*
 - [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]
+- [[The Book of the Law Found]] — 2 Kings 22:1–20; *When the king had heard the words of the book of the law, he tore his clothes*
+- [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
+- [[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]]
+- [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]
 
 ## Related people
 
-- [[David]] — *a son … born to David's house* (13:2)
+- [[David]] — *a son … born to David's house* (13:2); *walked in all the way of David his father* (22:2)
 - [[Jeroboam (son of Nebat)]] — whose altar he will defile (13:2; 2 Kings 23:15)
 - [[Man of God (of Jeroboam's time)]] — who names him, and whose tomb he spares
 - [[Old Prophet (of Bethel)]] — whose bones he leaves with the man of God's
 - [[Amon (son of Manasseh)]] — his father, killed by his servants (21:23–24)
 - [[Meshullemeth]] — his grandmother (21:19)
+- [[Jedidah]] — his mother (22:1)
+- [[Hilkiah (high priest)]] — finds the book of the law (22:8)
+- [[Shaphan (son of Azaliah)]] — his scribe; reads the book before him (22:3, 10)
+- [[Ahikam]], [[Achbor (son of Micaiah)]], [[Asaiah (servant of Josiah)]] — sent with Hilkiah and Shaphan to inquire (22:12)
+- [[Huldah]] — the prophetess who answers (22:14–20)
+- [[Ahab (son of Omri)]] — the other king in Kings who humbles himself and is told the evil will wait (1 Kings 21:29)
 
 ## Themes associated
 
-- [[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]], [[Judgment]]
+- [[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]], [[Judgment]], [[Law and Obedience]], [[Mourning and Lament]], [[Walking with God]]

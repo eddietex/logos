@@ -11,6 +11,7 @@ tags: [connection]
 - [[The Book Beside the Ark]] — Deuteronomy 31:24–29.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:9, *nothing in the ark except the two stone tablets* (stored WEB)
 - Hebrews 9:4 — the pot of manna, Aaron's rod, and the tablets *in* the ark *(not yet ingested; WEB checked)*
+- [[The Book of the Law Found]] — 2 Kings 22:8, *I have found the book of the law in Yahweh's house* (stored WEB)
 
 ## Analysis
 
@@ -37,3 +38,11 @@ rod that budded, and the tablets of the covenant* (WEB checked). Exodus 16:34 an
 [[Covenant]], [[Priesthood]], and [[Law and Obedience]] meet in the preservation of testimony.
 The difference between divine tablet-writing and Moses’ book-writing is explicit here; it
 does not settle every compositional question about the final form of Deuteronomy.
+
+### 2 Kings 22:8 — the book found in the house
+
+Deuteronomy sets *this book of the law … by the side of the ark* as a witness (31:26); 1 Kings 8:9 says the ark held
+only the two tablets. In [[The Book of the Law Found]] the high priest finds *the book of the law in Yahweh's house*
+(2 Kings 22:8), and Kings does not say where in the house, whether near the ark, or how it came to be lost. That the
+book Hilkiah found was the book Deuteronomy describes as placed beside the ark is proposed and reported, not adopted;
+the shared name *sēp̄er hattôrâ* is the text's. Source: stored WEB Deuteronomy 31:24–26; 1 Kings 8:9; 2 Kings 22:8.

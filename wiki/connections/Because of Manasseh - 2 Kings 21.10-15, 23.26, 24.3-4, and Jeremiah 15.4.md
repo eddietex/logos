@@ -41,7 +41,7 @@ against the other.
 
 **Josiah between.** The sentence is given before Josiah's reform and repeated after it (23:25–26): the best king of
 Judah does not reverse it. That Huldah's word to Josiah repeats *I will bring evil on this place* (22:16) is recorded
-here as the next link; 22:20 is not yet ingested.
+here as the next link; 22:20 is now ingested (see the section below).
 
 **Chronicles.** Chronicles has none of these recalls: no oracle of 21:10–15, no *because of Manasseh* at Josiah's
 death or at the fall, and Manasseh's repentance (2 Chronicles 33:12–13). Recorded as a difference, on
@@ -59,3 +59,14 @@ files,
 2026-12-14: lemma 4519 in 2 Kings at 20:21; 21:1, 9, 11, 16–18, 20; 23:12, 26; 24:3; lemmas 1818, 5355, 8210 in one
 verse
 in Kings only 21:16; 24:4.
+
+### 2 Kings 22:15–20 now ingested — Huldah's word
+
+In [[The Book of the Law Found]] the sentence of 21:10–15 comes back through a prophetess, without Manasseh's name:
+*Behold, I will bring evil on this place, and on its inhabitants, even all the words of the book … because they have
+forsaken me, and have burned incense to other gods … my wrath shall be kindled against this place, and it will not be
+quenched* (22:16–17). Where Manasseh's oracle gave Manasseh's abominations as the reason (21:11), Huldah gives the
+people's (*they*), and the book's words as the measure. The king's humbling moves the date past his death and moves
+nothing else (22:20). The recalls at 23:26 and 24:3 name Manasseh again. See
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
+stored WEB 2 Kings 21:10–15; 22:15–20; 23:26; 24:3.

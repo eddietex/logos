@@ -225,7 +225,7 @@ reformer — and it takes two years.
 - [[Why Israel Was Exiled]] (17:12) — *they served idols*
 - [[Jehoshaphat King of Judah]] (1 Kings 22:43) — *in all the way of Asa his father*
 - [[Another Generation Arose]] (Judges 2:10–22) — *They abandoned Yahweh, the God of their fathers*; *Yahweh's way to walk therein*
-- The Book of the Law Found (22:1–2) and Josiah's Passover and Death (23:25, 30) *(stored WEB; not yet ingested)* — Josiah eight years old; *all the way of David his father*; *no king like him*; *buried him in his own tomb*; the people of the land make Jehoahaz king
+- [[The Book of the Law Found]] (22:1–2) and Josiah's Passover and Death (23:25, 30) *(the latter stored WEB; not yet ingested)* — Josiah eight years old; *all the way of David his father*; *no king like him*; *buried him in his own tomb*; the people of the land make Jehoahaz king
 - 2 Chronicles 33:20–25; 34:1; 36:1; Deuteronomy 29:24–26 (stored); Zephaniah 1:1, 4–6; Jeremiah 1:2; 25:3; 46:25; Nahum 3:8; Proverbs 8:30 (stored); Matthew 1:10 *(WEB checked)*
 
 ## Notes

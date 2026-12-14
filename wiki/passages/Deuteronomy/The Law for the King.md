@@ -145,6 +145,7 @@ WEB, copied from `raw/bible/Deuteronomy.md`.
 - [[A Prophet Like Moses]] — Deuteronomy 18:9–22; the prophet, the last office in the list, also raised *"of your brothers"*.
 - [[David's Victories and Officials]] (2 Samuel 8:4, 11) — David keeps horses for a hundred chariots and dedicates the
   silver and gold to Yahweh; see [[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]]
+- [[The Book of the Law Found]] — 2 Kings 22:2, 8; Josiah *didn't turn away to the right hand or to the left*, the only king of whom Kings says it, and the book of the law found and read before him
 
 ## Notes
 

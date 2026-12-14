@@ -1859,6 +1859,21 @@ law's list of forbidden arts item by item (21:6; Deuteronomy 18:10–11). The ne
 law* found in the house (22:8, stored WEB; not yet ingested). See [[Manasseh King of Judah]]. Source: stored WEB Deuteronomy 18:10–11; 2 Kings
 21:6–9; 22:8.
 
+### *I have found the book of the law* — 2 Kings 22:1–20
+
+Kings has measured its kings by the law since David's charge (1 Kings 2:3), and quoted *the book of the law of Moses*
+once (2 Kings 14:6). Here the book itself comes out of Yahweh's house, found by the high priest in a repair (22:8), and
+for the first time in Kings the law is heard rather than cited: *When the king had heard the words of the book of the
+law, he tore his clothes* (22:11). The king reads it as a verdict already passed — *great is Yahweh's wrath that is
+kindled against us, because our fathers have not listened to the words of this book, to do according to all that which
+is written concerning us* (22:13) — and the prophetess confirms it: *all the words of the book which the king of Judah
+has read* (22:16). Obedience is not what the book asks of him first; grief is, and that is what is answered (22:19). His
+verdict, *didn't turn away to the right hand or to the left* (22:2), uses the law for the king, who is to read his copy
+*all the days of his life … that he not turn away … to the right hand, or to the left* (Deuteronomy 17:18–20). What the
+book was, Kings does not say; its identification with Deuteronomy is reported, not adopted. See
+[[The Book of the Law Found]] and [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]].
+Source: stored WEB Deuteronomy 17:18–20; 1 Kings 2:3; 2 Kings 14:6; 22:1–20.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2265,6 +2280,7 @@ law* found in the house (22:8, stored WEB; not yet ingested). See [[Manasseh Kin
 - [[The Resettlement of Samaria]] — 2 Kings 17:26–40; *the law of the god of the land*; *the statutes, or the ordinances, or the law, or the commandment*; *they did not listen*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:6, 12; *kept his commandments, which Yahweh commanded Moses*; *would not hear it or do it*.
 - [[Manasseh King of Judah]] — 2 Kings 21:8–9; *if only they will observe … But they didn't listen*.
+- [[The Book of the Law Found]] — 2 Kings 22:8–13; *I have found the book of the law in Yahweh's house*; *our fathers have not listened to the words of this book*.
 
 ## Related themes
 

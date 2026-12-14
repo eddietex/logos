@@ -41152,3 +41152,108 @@ Versification: WEB and WLC agree in 21:19–26. WEB from the stored books; 2 Chr
 33:12–25; 34:1; 36:1; Zephaniah 1:1, 4–6; Jeremiah 1:2, 18; 25:3; 46:25; Nahum 3:8; Ezra 4:4; Nehemiah 7:59; Matthew
 1:10 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 22.1-20 — The Book of the Law Found
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 22:1–20.
+Created [[The Book of the Law Found]]. WLC checks: lemma 3040 (*Yədîḏâ*) only 2 Kings 22:1; 3039 in eight; 3041 only
+2 Samuel 12:25; 5718 in nine; 1218 only Joshua 15:39 and 2 Kings 22:1; 683 only 2 Kings 22:3 and 2 Chronicles 34:8;
+8227 in twenty-eight (four the animal); 2518 in thirty-one; 296 in twenty; 5907 in seven; 6222 in eight; 2468 only
+2 Kings 22:14 and 2 Chronicles 34:22; 2467 only Leviticus 11:29; 8616 only 2 Kings 22:14 and Ezra 10:15; 2745 only
+2 Kings 22:14; 4932 with *Jerusalem* in four (2 Kings 22:14; 23:4; 2 Chronicles 34:22; 35:24); 5031 in six; 8104 with
+899 in four; 8104 with 5592 in ten; 5493 with 3225 and 8040 in twelve, in Kings only 22:2; 5612 with 8451 in
+twenty-five; 4672 with 5612 and 1004 in seven; 7121 with 5612 in twenty-nine; 7167 with 899 in twenty-nine; 1875 with
+3068 in 2 Kings at 1:3, 6, 16; 3:11; 8:8; 22:13, 18; 935 with 7451 and 4725 in eight; 5800 with 6999 and 430 in five
+(2 Chronicles 13:11 another sense); 3707 with 4639 and 3027 in eight; 3518 with 2534 in five; 7401 with 3824 in five;
+3665 in Kings only 1 Kings 21:29 and 2 Kings 22:19; 8047 with 7045 in six; 1058 in 2 Kings at 8:11–12; 13:14; 20:3;
+22:19; 622 with 6913 only 2 Kings 22:20 and 2 Chronicles 34:28; 622 with 1 in nine; 935 with 1 and 7965 in five
+(Genesis 15:15); 8083 with 6240 and 4428 in 2 Kings only 3:1; 22:3; 23:23.
+
+Created: passage [[The Book of the Law Found]]; persons [[Jedidah]], [[Shaphan (son of Azaliah)]],
+[[Hilkiah (high priest)]], [[Ahikam]], [[Achbor (son of Micaiah)]], [[Asaiah (servant of Josiah)]], and [[Huldah]];
+place [[The Second Quarter]]; connections [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]] (`parallel`),
+[[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]] (`verbal-parallel`), and
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]
+(`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Law and Obedience, Prophecy and Vision,
+Mourning and Lament, Judgment, Walking with God, Divine Grief and Relenting, Integrity, The Dwelling of God, and Burial
+and the Grave extended; key people Josiah and David extended, seven added; key places Jerusalem extended, Bozkath and
+the Second Quarter added); persons [[Josiah (son of Amon)]] (a section; timeline, appears-in, related people, themes),
+[[Eliakim (son of Hilkiah)]] (the *no page; would need a qualifier* note now links Hilkiah the high priest),
+[[Amon (son of Manasseh)]], [[Meshullemeth]], [[Miriam]], and [[Deborah (prophetess)]] (related people), [[David]]
+(appears-in); places [[Bozkath]] (a section; appears-in; related places; events) and [[Jerusalem]] (a section;
+appears-in; related places); themes [[Law and Obedience]], [[Prophecy and Vision]], [[Mourning and Lament]],
+[[Judgment]], [[Walking with God]], [[Divine Grief and Relenting]], [[Integrity]], [[The Dwelling of God]], and
+[[Burial and the Grave]] (a section and key passage each); connections
+[[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]] and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]] (the *not yet ingested* bullet linked; a section
+each), [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]] (the *22:20 is not yet ingested*
+note resolved; a section), [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]],
+[[Neither to the Right Hand nor to the Left - Deuteronomy 5.32, 17.11, 17.20, and 28.14]],
+[[The Prophetess - Miriam and Deborah]] (its lemma count, earlier limited to seven books, now from all 39),
+[[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] (22:2 moved out of the *not
+yet ingested* bullet), [[Gathered to His People]], [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]],
+[[Inside and Beside the Ark - Tablets and Book in Deuteronomy]] (a passages-involved bullet and a section each),
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]] and
+[[Both His Ears Will Tingle - 1 Samuel 3.11, 2 Kings 21.12, and Jeremiah 19.3]] (a section each); passages
+[[Amon King of Judah]] (forward reference linked), [[Joash Repairs the Temple]], [[Naboth's Vineyard]],
+[[Hezekiah's Illness]], [[Ahaziah Inquires of Baal Zebub]], [[The Law for the King]], [[The Book Beside the Ark]], and
+[[Curses for Disobedience]] (a cross-reference each). Indexes: [[books/index|Books]] (2 Kings 50 / 58); people (three
+new rows in A–E, three in F–M, one in N–Z; Josiah, Amon, and Meshullemeth extended); places (one new row; Bozkath and
+Jerusalem extended); themes (nine extended); connections (one new each in D–H, I–N, and T–Z; twelve extended); and
+[[index|Wiki Index]] counts (16 / 66 started, 15 complete; 676 passages, 678 people, 719 places, 88 themes, 1500
+connections).
+
+Judgment calls: boundary kept as planned, 22:1–20 — the find and the oracle, closing on *So they brought this message
+back to the king*; 23:1 opens the covenant. Title kept from the plan; 2 Chronicles 34 may later need the *(Book)*
+qualifier on both if the same title is used there. Qualifiers: *Hilkiah (high priest)* by office, against Eliakim's
+father (2 Kings 18:18) and Jeremiah's (Jeremiah 1:1), neither paged; *Shaphan (son of Azaliah)* by father, against the
+Shaphan of Ezekiel 8:11 and the common noun; *Achbor (son of Micaiah)* by father, against Baal Hanan's father (Genesis
+36:38), not paged; *Asaiah (servant of Josiah)* by master, since Kings gives no father and Chronicles has four other
+Asaiahs. Jedidah, Ahikam, and Huldah unqualified (each name borne by one person in the WLC). Paged all five messengers,
+since each is named with his role and three of their houses recur in Jeremiah. Not paged: Adaiah, Azaliah, Meshullam,
+and Micaiah (fathers named only to identify a son or daughter, following the practice for Haruz); Shallum son of Tikvah
+(named only to identify Huldah, and his page would need a qualifier against [[Shallum (son of Jabesh)]]); the keepers
+of the threshold and the workmen. The Second Quarter paged as a named district of Jerusalem, following Millo and the
+Garden of Uzza, and filed under S with the leading *The* ignored. Yahweh's house left without a page, as in earlier 2
+Kings ingests. Three connections created: the synoptic parallel with Chronicles, opened as one page for Josiah's whole
+reign on the model of Hezekiah's; Jehoiakim's burned scroll against Josiah's torn clothes (Jeremiah 36:24, with the sons
+of Shaphan and Achbor at both scenes); and Huldah's phrases in Jeremiah. The house of Shaphan in Jeremiah written into
+Shaphan's and Ahikam's pages rather than given its own thread. [[God]] not revised, following the practice of the 2
+Kings ingests.
+
+Flagged: a **tension** — Huldah's *you will be gathered to your grave in peace* (22:20) against Josiah's death at
+Megiddo (23:29, stored WEB; not yet ingested), recorded on the passage page, on Josiah, Huldah, and Carried in a
+Chariot, with no resolution adopted. A **contradiction of sequence** — Kings, the book found in the eighteenth year and
+the purge after it (22:3–23:20); Chronicles, the seeking in the eighth year, the purge from the twelfth, and the book
+found *when he had purged the land and the house* (2 Chronicles 34:3–8) — recorded on the passage page, on Josiah, and
+on the parallel page, both accounts stated. Recorded as variants, not contradictions: *Abdon the son of Micah* for
+*Achbor the son of Micaiah* (34:20); *Tokhath … Hasrah* for *Tikvah … Harhas* (34:22). Recorded as differences:
+Chronicles names Moses at the find (34:14); *all the curses* for *all the words* (34:24); *poured out* for *kindled*
+(34:21, 25); the humbling doubled (34:27); Shaphan's companions and the Levite overseers (34:8, 12–13). Noted and not
+resolved: Huldah's *the king of Judah has read* (22:16) where Shaphan read it before him (22:10). Left open: what the
+book contained, where it lay, and how it was lost; why the king's men went to Huldah; whose wardrobe Shallum kept.
+
+Reported, not adopted: the book as Deuteronomy or an early form of it, as the whole Torah, or as composed for the
+occasion; the book as the one Deuteronomy 31:26 places beside the ark; Jedidah as regent in Josiah's minority;
+Hilkiah as Jeremiah's father; Shallum as Jeremiah's uncle (Jeremiah 32:7); Elnathan son of Achbor as Nehushta's
+father (2 Kings 24:8); *the king's servant* as a court title; the reasons offered for consulting Huldah; the Second
+Quarter as the western-hill expansion within Hezekiah's outer wall (2 Chronicles 32:5); Huldah's phrasing as common
+idiom, as Jeremiah's language written back, or as Jeremiah taking up hers; Jeremiah 36 as written to answer 2 Kings 22;
+the harmonies of Kings' and Chronicles' order; the readings of *in peace*. Marked on the pages as the wiki's readings:
+22:2 as the answer to 21:21; the verdict's *right hand or … left* as chosen to anticipate the book; the oracle's *the man
+who sent you* setting the king's office aside; the house of Shaphan as the family at both readings; the bracket of
+*Jedidiah* and *Jedidah*.
+
+Corrections made while drafting, before publishing: Asa, Amaziah, Ahaz, and Hezekiah are each measured by David, and
+Hezekiah without qualification (18:3), so the passage page claims only that Josiah alone is given David's *way*;
+Jehoshaphat inquired of Yahweh in person (1 Kings 22:5–8; 2 Kings 3:11), so the claim is that Josiah is the only king of
+Judah in Kings who *sends* to inquire; Zibiah of Beersheba (12:1) is an earlier queen mother from a named town, so no
+claim of that kind is made for Bozkath.
+
+Versification: WEB and WLC agree in 22:1–20. WEB from the stored books; 1 Chronicles 6:13; 2 Chronicles 13:11; 32:5;
+34:1–28; Ezra 7:1; Isaiah 7:4; 8:3; Nehemiah 6:14; Jeremiah 1:1–2, 16; 4:4; 7:20; 19:3–4; 21:2, 12; 25:6–7, 18;
+26:22–24; 29:3; 32:7, 30; 36:8–12, 21, 23–25, 30; 37:7; 39:14; 40:5; 42:18; 44:8, 12, 22; 49:13; 51:46; Ezekiel 8:11;
+Zephaniah 1:1, 10; 2 Chronicles 35:21–22 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

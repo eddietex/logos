@@ -880,6 +880,18 @@ history of Hozai* (2 Chronicles 33:18–19). See [[Manasseh King of Judah]] and
 Deuteronomy 18:10–15; 2 Kings 17:13, 23; 21:6, 10; 24:2. WEB 2 Chronicles 33:18–19 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *Huldah the prophetess* — 2 Kings 22:12–20
+
+The king sends to *inquire of Yahweh*, the act 2 Kings opened with in its false form, Ahaziah's messengers to Baal Zebub
+(1:2–3), and the messengers go to a prophetess, the only one in Kings and the last prophet it names (22:14). *Nəḇîʾâ* is
+in the WLC in six verses: Miriam, Deborah, Isaiah's wife, Huldah (with Chronicles' copy), and Noadiah. Her oracle has
+two addressees — *the man who sent you* and *the king of Judah* — and two outcomes: the evil fixed on *this place*, and
+the king's death before it (22:15–20). Its phrases are otherwise mostly Jeremiah's, and Jeremiah's answer to Zedekiah
+opens as hers does (Jeremiah 37:7). Why the king's men went to her, Kings does not say. See [[The Book of the Law Found]],
+[[Huldah]], [[The Prophetess - Miriam and Deborah]], and
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
+stored WEB 2 Kings 1:2–3; 22:12–20. WEB Jeremiah 37:7 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1210,6 +1222,7 @@ Deuteronomy 18:10–15; 2 Kings 17:13, 23; 21:6, 10; 24:2. WEB 2 Chronicles 33:1
 - [[Hezekiah's Illness]] — 2 Kings 20:1, 4–6; the oracle of death and the word that reverses it.
 - [[Envoys from Babylon]] — 2 Kings 20:16–19; *Behold, the days come*; Babylon named; *Yahweh's word … is good*.
 - [[Manasseh King of Judah]] — 2 Kings 21:6, 10–15; the forbidden arts; the oracle *by his servants the prophets*.
+- [[The Book of the Law Found]] — 2 Kings 22:13–20; *Go inquire of Yahweh*; Huldah the prophetess; the word against the place and the word to the king.
 
 ## Related themes
 

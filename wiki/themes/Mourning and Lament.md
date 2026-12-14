@@ -658,6 +658,18 @@ weep *and they had no comforter*. See [[Hezekiah's Illness]].
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He tore his clothes* — 2 Kings 22:11, 19
+
+Josiah tears his clothes at words read from a book, before any prophet has spoken (22:11), the third king in Kings to do
+so at a word of judgment after Ahab (1 Kings 21:27) and Hezekiah (2 Kings 19:1). Huldah's answer names it with his
+weeping as the reason he is heard: *and have torn your clothes, and wept before me; I also have heard you* (22:19).
+*Bāḵâ* in 2 Kings is used of Elisha before Hazael (8:11–12), Joash over Elisha (13:14), Hezekiah on his bed (20:3), and
+Josiah. The torn garment as the right response to the word is set against its refusal a generation later: *The king and
+his servants who heard all these words were not afraid, and didn't tear their garments* (Jeremiah 36:24). See
+[[The Book of the Law Found]] and [[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]].
+Source: stored WEB 1 Kings 21:27; 2 Kings 8:11–12; 13:14; 19:1; 20:3; 22:11, 19. WEB Jeremiah 36:24 checked at
+bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -805,6 +817,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:37; the officials report *with their clothes torn*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–3; the king's torn clothes and sackcloth; the embassy in sackcloth; *a day of trouble, of rebuke, and of rejection*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3, 5; *Hezekiah wept bitterly*; *I have seen your tears*.
+- [[The Book of the Law Found]] — 2 Kings 22:11, 19; *he tore his clothes*; *have torn your clothes, and wept before me; I also have heard you*.
 
 ## Related themes
 

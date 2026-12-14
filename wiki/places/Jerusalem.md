@@ -534,6 +534,17 @@ city was quiet* (11:20). He is buried in the garden of Uzza, in the city, with h
 [[Amon King of Judah]] and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB 2 Kings
 11:20; 21:19–26.
 
+### *Evil on this place* — 2 Kings 22:1–20
+
+Josiah *reigned thirty-one years in Jerusalem* (22:1). The book of the law is found in Yahweh's house there in his
+eighteenth year, and the king's men go to Huldah, who *lived in Jerusalem in the second quarter* (22:14) — the first
+district of the city Kings names by that word. Her oracle never names the city: it is *this place, and … its
+inhabitants*, four times (22:16, 17, 19, 20), the *evil* first announced against *Jerusalem and Judah* in Manasseh's
+reign (21:12) and now fixed for after the king's death: *it will not be quenched*; *Your eyes will not see all the evil
+which I will bring on this place*. See [[The Book of the Law Found]], [[The Second Quarter]], and
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
+stored WEB 2 Kings 21:12; 22:1–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -634,6 +645,7 @@ city was quiet* (11:20). He is buried in the garden of Uzza, in the city, with h
 - [[Envoys from Babylon]] — 2 Kings 20:13, 17, 20; the palace treasures shown and doomed; *brought water into the city*.
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7, 12–13, 16; the name; the line of Samaria; wiped as a dish; filled with innocent blood.
 - [[Amon King of Judah]] — 2 Kings 21:19, 23; *he reigned two years in Jerusalem*; killed in his own house.
+- [[The Book of the Law Found]] — 2 Kings 22:1, 14, 16–20; *he reigned thirty-one years in Jerusalem*; Huldah *in the second quarter*; *evil on this place*.
 
 ## Related places
 
@@ -647,6 +659,7 @@ city was quiet* (11:20). He is buried in the garden of Uzza, in the city, with h
 - [[The Gate of Ephraim]] and [[The Corner Gate]] — gates in its wall (2 Kings 14:13)
 - [[The Upper Gate]] — a gate of Yahweh's house, built by Jotham (2 Kings 15:35)
 - [[The Garden of Uzza]] — the royal burial garden *of his own house* (2 Kings 21:18, 26)
+- [[The Second Quarter]] — the district where Huldah lived (2 Kings 22:14)
 
 ## Events here
 

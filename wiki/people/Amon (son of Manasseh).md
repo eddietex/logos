@@ -81,6 +81,7 @@ morphhb), all 39 files, 2026-12-14: lemma 526 in 1 Kings 22:26; 2 Kings 21:18–
 - [[Josiah (son of Amon)]] — his son (21:24, 26)
 - [[Joash (son of Ahaziah)]] and [[Amaziah (son of Joash)]] — the other kings of Judah killed by conspiracy (12:20; 14:19)
 - [[Pekahiah]] — a king's son of Israel killed in his second year by his captain (15:23–25)
+- [[Jedidah]] — Josiah's mother, *the daughter of Adaiah of Bozkath* (22:1)
 
 ## Themes associated
 - [[Kingship and Empire]] — *reigned in his place* (21:18); killed by his servants; the people of the land make his son

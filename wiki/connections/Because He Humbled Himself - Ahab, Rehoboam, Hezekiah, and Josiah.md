@@ -10,7 +10,7 @@ tags: [connection]
 - [[Naboth's Vineyard]] — **1 Kings 21:27–29** — Ahab tears his clothes, puts on sackcloth, fasts: *See how Ahab humbles
   himself before me? Because he humbles himself before me, I will not bring the evil in his days; but I will bring the
   evil on his house in his son's day* (stored WEB)
-- **2 Kings 22:19–20** *(not yet ingested; WEB checked)* — to Josiah: *because your heart was tender, and you humbled
+- [[The Book of the Law Found]] — **2 Kings 22:19–20** — to Josiah: *because your heart was tender, and you humbled
   yourself before Yahweh … and have torn your clothes, and wept before me; I also have heard you … Your eyes will not
   see all the evil which I will bring on this place*; with **2 Chronicles 34:27–28**
 - **2 Chronicles 12:6–7, 12** *(not yet ingested; WEB checked)* — Rehoboam and the princes before Shishak: *They have
@@ -112,3 +112,18 @@ Chronicles and the humbled grandson of both books stands a son who did not humbl
 [[Amon King of Judah]] and [[Amon's Reign - 2 Kings 21.19-26 and 2 Chronicles 33.21-25]]. Source: stored WEB 2 Kings
 21:20; 22:19. WEB 2 Chronicles 33:12, 23 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 22:11–20 now ingested — Josiah
+
+In [[The Book of the Law Found]] the parallel with Ahab is closer than the opening clause. Both kings hear words of
+judgment and tear their clothes (1 Kings 21:27; 2 Kings 22:11); both are said to humble themselves, with *kānaʿ* in the
+niphal used in Kings of no one else (1 Kings 21:29; 2 Kings 22:19); both are told the evil will wait (*not … in his
+days*; *Your eyes will not see all the evil*). Josiah's answer adds what Ahab's lacks: *your heart was tender* (*rak
+ləḇāḇ*, elsewhere in the WLC the heart that fails from fear: Deuteronomy 20:3; Isaiah 7:4; Jeremiah 51:46), *wept before
+me*, and *I also have heard you* — the words to Hezekiah, *I have heard your prayer. I have seen your tears* (20:5).
+Ahab heard a prophet; Josiah heard a book, before any prophet spoke. Chronicles doubles the humbling, *you humbled
+yourself before God … and have humbled yourself before me* (2 Chronicles 34:27). And the tension this page records for
+Ahab returns: Josiah is promised *you will be gathered to your grave in peace* (22:20) and is killed at Megiddo (23:29);
+flagged on the passage page, both claims recorded, no resolution adopted. Source: stored WEB Deuteronomy 20:3; 1 Kings
+21:27–29; 2 Kings 20:5; 22:11–20; 23:29. WEB Isaiah 7:4; Jeremiah 51:46; 2 Chronicles 34:27 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *Rak* (7401) with *lēḇāḇ* (3824) in five verses.

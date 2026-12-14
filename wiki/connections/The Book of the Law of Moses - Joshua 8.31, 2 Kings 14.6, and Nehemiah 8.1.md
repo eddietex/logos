@@ -14,6 +14,7 @@ tags: [connection]
 - [[David's Charge to Solomon]] — **1 Kings 2:3** — *according to that which is written in the law of Moses* (stored WEB)
 - [[Amaziah King of Judah]] — **2 Kings 14:6** — *according to that which is written in the book of the law of Moses, as
   Yahweh commanded, saying, "The fathers shall not be put to death for the children …"* (stored WEB)
+- [[The Book of the Law Found]] — **2 Kings 22:8, 11** — *I have found the book of the law in Yahweh's house*; *When the king had heard the words of the book of the law, he tore his clothes*
 - **2 Kings 23:25** *(not yet ingested; stored WEB)* — Josiah turned to Yahweh *according to all the law of Moses*
 - **Nehemiah 8:1** *(not yet ingested; WEB checked)* — *they spoke to Ezra the scribe to bring the book of the law of
   Moses, which Yahweh had commanded to Israel*
@@ -59,3 +60,15 @@ Sources: stored WEB Exodus 20:25; Deuteronomy 24:16; 27:5–6; Joshua 8:30–35;
 14:6; 22:8; 23:21, 25. WEB Nehemiah 8:1–3; 2 Chronicles 23:18; 25:4; 30:16; 35:12; Ezra 3:2; 7:6; Daniel 9:11, 13; Malachi 4:4
 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13; occurrence claims cover those files.
+
+### 2 Kings 22:8–13 now ingested — the book found
+
+In [[The Book of the Law Found]] the book is not cited but found: *Sēp̄er hattôrâ māṣāʾṯî bəḇêṯ YHWH* (22:8). Kings names
+it *the book of the law* (22:8, 11), then *the book of the covenant* (23:2, 21), and connects it to Moses only after
+the reform, *according to all the law of Moses* (23:25); Chronicles names Moses at the find, *the book of Yahweh's law
+given by Moses* (2 Chronicles 34:14). *Sēp̄er hattôrâ* is Deuteronomy's own name for what Moses wrote and gave the
+Levites to set beside the ark (Deuteronomy 28:61; 29:21; 30:10; 31:26), and Joshua's (Joshua 1:8; 8:34). Its
+identification with Deuteronomy or a form of it is reported, not adopted; Kings says only what the book did. See
+[[Inside and Beside the Ark - Tablets and Book in Deuteronomy]]. Source: stored WEB Deuteronomy 28:61; 29:21; 30:10;
+31:26; Joshua 1:8; 8:34; 2 Kings 22:8–13; 23:2, 21, 25. WEB 2 Chronicles 34:14 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *Sēp̄er* (5612) with *tôrâ* (8451) in twenty-five verses.

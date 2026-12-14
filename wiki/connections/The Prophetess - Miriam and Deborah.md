@@ -11,6 +11,7 @@ tags: [connection]
 - [[Miriam and Aaron Against Moses]] — Numbers 12:1–8; Miriam claims Yahweh has spoken through her.
 - [[Deborah and Barak]] — Judges 4:4; *Deborah, a prophetess, the wife of Lappidoth*.
 - [[The Song of Deborah]] — Judges 5:1–31.
+- [[The Book of the Law Found]] — 2 Kings 22:14–20; *Huldah the prophetess, the wife of Shallum*.
 
 ## Analysis
 
@@ -50,3 +51,16 @@ armies are followed by a prophetess's song. See [[Prophecy and Vision]], [[Prais
 Sources: stored WEB Exodus 15:19–21; Numbers 12:1–8; Judges 4:4–14; 5:1, 12. Lemma search from the
 Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-13, limited to Genesis, Exodus, Numbers,
 Deuteronomy, Joshua, Judges, and 1 Samuel.
+
+### 2 Kings 22:14–20 — Huldah
+
+The full count, now from all 39 files of the WLC: *nəḇîʾâ* is in six verses — Miriam (Exodus 15:20), Deborah (Judges
+4:4), Isaiah's wife (Isaiah 8:3), [[Huldah]] in Kings and in Chronicles' copy (2 Kings 22:14; 2 Chronicles 34:22), and
+Noadiah, *the prophetess Noadiah, and the rest of the prophets, that would have put me in fear* (Nehemiah 6:14). Like
+Deborah, Huldah is named with her husband, and like Deborah she is sought out: Israel *came up to her for judgment*
+(Judges 4:5); the king's men *went to Huldah the prophetess … and they talked with her* (2 Kings 22:14). The pattern
+this page found — a prophetess's song after a victory over chariots — does not continue: Huldah sings nothing, and her
+word is judgment on the city with a deferral for the king. She is the only prophetess in Kings and the last prophet it
+names. Kings does not remark on a woman being consulted, as Judges did not. See [[The Book of the Law Found]]. Source:
+stored WEB Exodus 15:20; Judges 4:4–5; 2 Kings 22:14–20. WEB Isaiah 8:3; Nehemiah 6:14; 2 Chronicles 34:22 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

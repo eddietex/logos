@@ -121,6 +121,7 @@ checked in the WLC). The list names three wives and no daughters. See [[The Head
 - [[Cushite Woman (of Moses' time)]] — the wife named as the reason for the complaint
 - [[Hagar]] — the other woman who watches a child from far off
 - [[Aaron]] — *"the sister of Aaron"* (15:20), the only brother named with her at the sea
+- [[Huldah]] — *the prophetess* of Josiah's day, the next woman so called in the narrative books (2 Kings 22:14)
 
 ## Themes associated
 

@@ -15,8 +15,9 @@ tags: [connection]
   and in the way of Jeroboam the son of Nebat … in all the ways that his father had done so.*
 - [[Jehoram King of Israel]] — **2 Kings 3:2** — Jehoram son of Ahab: *He did that which was evil in Yahweh's sight, but
   not like his father, and like his mother, for he put away the pillar of Baal that his father had made.*
-- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 22:2; 23:32; 24:9** *(not yet ingested; WEB
+- [[Amaziah King of Judah]] — **2 Kings 14:3**; and **15:3, 34; 23:32; 24:9** *(not yet ingested; WEB
   checked)* — the son measured by the father, for good and for evil
+- [[The Book of the Law Found]] — **2 Kings 22:2** — *walked in all the way of David his father*
 - **2 Chronicles 22:3** *(not yet ingested; WEB checked)* — Ahaziah of Judah: *He also walked in the ways of Ahab's
   house, because his mother was his counselor in acting wickedly.*
 - [[Amon King of Judah]] — **2 Kings 21:20–21** — *He did that which was evil in Yahweh's sight, as Manasseh his father did. He walked in all the ways that his father walked in, and served the idols that his father served*
@@ -161,3 +162,12 @@ charge *he abandoned Yahweh, the God of his fathers* (21:22): the father's way f
 [[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]]. Source: stored WEB
 1 Kings 22:43; 2 Kings 8:18, 27; 16:3; 21:2–3, 20–22; 22:2; 23:32, 37; 24:9, 19. Hebrew WLC (OpenScriptures morphhb), all
 39 files, 2026-12-14.
+
+### 2 Kings 22:2 — Josiah, measured by David
+
+In [[The Book of the Law Found]] the phrase that measured Amon by Manasseh, *walked in all the way(s) … his father*
+(21:21), is used two verses later of his son with another father: *walked in all the way of David his father* (22:2).
+Hezekiah was measured *according to all that David his father had done* (18:3); Josiah alone is given David's *way*, and
+the verdict closes with the law's *didn't turn away to the right hand or to the left*. The father as measure of evil
+(Amon) and the father as measure of good (Josiah) stand in consecutive frames. Source: stored WEB 2 Kings 18:3; 21:21;
+22:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

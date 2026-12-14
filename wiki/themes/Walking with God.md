@@ -421,6 +421,18 @@ abandoned Yahweh, the God of his fathers* (21:22), Judges' words for the generat
 [[Abandoned Yahweh the God of Their Fathers - Deuteronomy 29.25, Judges 2.12, and 2 Kings 21.22]]. Source: stored WEB
 Judges 2:12, 22; 1 Kings 22:43; 2 Kings 21:21–22; 22:2.
 
+### *All the way of David his father* — 2 Kings 22:2
+
+Two verses after Amon *walked in all the ways that his father walked in* (21:21), Josiah *walked in all the way of
+David his father, and didn't turn away to the right hand or to the left* (22:2). *Walked in all the way* with *his
+father* is in Kings otherwise only of Jehoshaphat, in the way of Asa (1 Kings 22:43). The son walks his father's way;
+the grandson walks the way of a father three centuries back, the measure set for Solomon, *if you will walk in my ways …
+as your father David walked* (1 Kings 3:14). *Not turn … to the right hand or to the left* is Deuteronomy's and Joshua's
+phrase for keeping the law (Deuteronomy 5:32; 17:20; Joshua 1:7), in Kings only here. See [[The Book of the Law Found]]
+and [[Neither to the Right Hand nor to the Left - Deuteronomy 5.32, 17.11, 17.20, and 28.14]]. Source: stored WEB
+Deuteronomy 5:32; 17:20; 1 Kings 3:14; 22:43; 2 Kings 21:21; 22:2. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ## Key passages
 
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6–7; Yahweh *walking about in a tent and in a tabernacle* with all Israel.
@@ -504,6 +516,7 @@ Judges 2:12, 22; 1 Kings 22:43; 2 Kings 21:21–22; 22:2.
 - [[Hezekiah King of Judah]] — 2 Kings 18:6–7; *he joined with Yahweh*; *Yahweh was with him*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3; *I have walked before you in truth and with a perfect heart*.
 - [[Amon King of Judah]] — 2 Kings 21:21–22; *walked in all the ways that his father walked in*; *didn't walk in the way of Yahweh*.
+- [[The Book of the Law Found]] — 2 Kings 22:2; *walked in all the way of David his father, and didn't turn away to the right hand or to the left*.
 
 ## Related themes
 

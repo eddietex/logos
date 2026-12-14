@@ -21,8 +21,8 @@ says *I will call my servant Eliakim the son of Hilkiah, and I will clothe him w
 government into his hand*, in place of *Shebna, who is over the house* (Isaiah 22:15–21), and gives him *the key of
 David's house* (22:22). In Kings he already holds the office and [[Shebna]] is scribe; whether Isaiah's oracle stands
 behind that change, the text does not say. Reported, not adopted. Qualified by his father against *Eliakim the son of
-Josiah*, whom Pharaoh Necoh renames Jehoiakim (23:34). His father Hilkiah has no page; a page would need a qualifier
-against Hilkiah the high priest (22:4). Source: stored WEB 2 Kings 18:13–37; 19:1–37. WEB Isaiah 36:1–22; 2 Chronicles
+Josiah*, whom Pharaoh Necoh renames Jehoiakim (23:34). His father Hilkiah has no page; he is distinct from
+[[Hilkiah (high priest)]] (22:4), and nothing identifies the two. Source: stored WEB 2 Kings 18:13–37; 19:1–37. WEB Isaiah 36:1–22; 2 Chronicles
 32:1–23 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 

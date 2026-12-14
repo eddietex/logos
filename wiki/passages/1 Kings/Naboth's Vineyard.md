@@ -324,6 +324,7 @@ are covered by [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]].
 - 2 Kings 6:30, 32; 9:10, 21–26, 36–37; 10:10–11, 17; 17:17; 18:5; 20:2; 21:11; 22:19–20; 23:25; 2 Chronicles 12:6–7,
   12; 32:26; 34:27–28; Esther 3:12 *(not yet ingested; WEB checked at bible-api.com)*
 - [[Manasseh King of Judah]] (2 Kings 21:11–12) — *above all that the Amorites did*; *Behold, I bring such evil*
+- [[The Book of the Law Found]] — 2 Kings 22:11, 19–20; Josiah tears his clothes and humbles himself, and is told *Your eyes will not see all the evil*; *kānaʿ* in Kings only of Ahab and Josiah
 
 ## Notes
 

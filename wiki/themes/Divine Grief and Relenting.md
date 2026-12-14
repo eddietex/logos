@@ -230,6 +230,18 @@ or that it was meant to provoke it — and adopts neither. See [[Hezekiah's Illn
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I also have heard you* — 2 Kings 22:18–20
+
+Josiah's answer repeats the shape of Ahab's: a king who heard words of judgment, tore his clothes, and humbled himself
+is told the evil will not come in his days (1 Kings 21:27–29; 2 Kings 22:19–20). *Kānaʿ* in the niphal is used in Kings
+only of these two. To *humbled yourself* Huldah adds *your heart was tender* and *wept before me*, and the answer is
+*I also have heard you* — as Hezekiah was told *I have heard your prayer. I have seen your tears* (20:5). What relents
+is the timing, not the sentence: *Your eyes will not see all the evil which I will bring on this place* (22:20). The
+promise *gathered to your grave in peace* stands against his death at Megiddo (23:29), flagged as a tension on the
+passage page. See [[The Book of the Law Found]] and
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1 Kings 21:27–29; 2 Kings
+20:5; 22:18–20; 23:29.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; relenting asked for in Joel's and Nineveh's words, and not granted.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 29, 35; *it grieves me*, *will not … repent*, and *Yahweh grieved*, in one chapter.
@@ -273,6 +285,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16; *Yahweh relented of the disaster*, before David's plea.
 - [[Naboth's Vineyard]] — 1 Kings 21:27–29; *Because he humbles himself before me, I will not bring the evil in his days*.
 - [[Hezekiah's Illness]] — 2 Kings 20:1–6; *you will die, and not live*, reversed: *I will add to your days fifteen years*.
+- [[The Book of the Law Found]] — 2 Kings 22:19–20; *because your heart was tender, and you humbled yourself*; *I also have heard you*; the evil deferred.
 
 ## Related themes
 

@@ -66,3 +66,13 @@ Jerusalem again through Huldah (22:16). Two readings in the Hebrew of 21:12: the
 The Shiloh pattern holds: the house that fell in 1 Samuel 4 was a sanctuary and a priestly house; this word is against
 the city of the house of the name (21:4, 7). The 2 Kings bullet above read *after Manasseh's reign*; the oracle is given
 during it (21:10), and the bullet is corrected. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 22:16 now ingested — *evil on this place*
+
+In [[The Book of the Law Found]] Huldah repeats the sentence without the tingling ears: *Behold, I will bring evil on
+this place, and on its inhabitants* (22:16). *Bring evil* with *this place* is in the WLC only at 2 Kings 22:16, 20,
+Chronicles' copies, and Jeremiah 19:3 — the verse that joins the two halves of this page's formula, *I will bring evil
+on this place, which whoever hears, his ears will tingle*. Manasseh's oracle has the ears (21:12); Huldah's has *this
+place*; Jeremiah has both. See
+[[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
+stored WEB 2 Kings 21:12; 22:16, 20. WEB Jeremiah 19:3 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

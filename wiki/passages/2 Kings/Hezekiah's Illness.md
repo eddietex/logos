@@ -268,6 +268,7 @@ Babylon. The son born in those years, Manasseh, is twelve when he begins to reig
 - [[Trust in Yahweh with All Your Heart]] (Proverbs 3:2) — *length of days, and years of life … will they add to you*
 - [[Envoys from Babylon]] (20:12–21) — the envoys, the treasures, the sons; and [[Manasseh King of Judah]] (21:1)
 - Isaiah 7:11–12; 38:1–22; 2 Chronicles 32:24–26, 31; Psalm 6:6; 56:8; 102:11; 109:23; Ecclesiastes 4:1 *(WEB checked)*
+- [[The Book of the Law Found]] — 2 Kings 22:19; *wept before me; I also have heard you*, after *I have heard your prayer. I have seen your tears* (20:5)
 
 ## Notes
 
