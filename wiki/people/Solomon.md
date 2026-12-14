@@ -1043,6 +1043,7 @@ foreign women, *Naamah the Ammonitess* (14:21; 11:1). See [[Rehoboam's Reign in 
   had stood before Solomon his father*.
 - [[Hard Service - Exodus 1.14, Deuteronomy 26.6, and 1 Kings 12.4]]
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 26; *the gold shields which Solomon had made*.
+- [[Manasseh King of Judah]] — 2 Kings 21:7; *to David and to Solomon his son, "In this house … will I put my name forever"*
 
 ## Related people
 

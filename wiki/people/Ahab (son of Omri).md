@@ -336,6 +336,18 @@ to Ahab's house according to all that was in my heart* (10:30). See [[Jehu Destr
 [[The House of Baal - 1 Kings 16.32, 2 Kings 10.18-28, and 11.18]]. Source: stored WEB 1 Kings 16:31–32; 2 Kings
 10:18–30.
 
+### *As Ahab king of Israel did* — 2 Kings 21:1–18
+
+Ahab becomes the measure of a king of Judah twice in one chapter. Manasseh *raised up altars for Baal, and made an
+Asherah, as Ahab king of Israel did* (21:3), and the word against Jerusalem says *I will stretch over Jerusalem the line
+of Samaria, and the plummet of Ahab's house* (21:13): the standard by which Ahab's house was destroyed (10:11, 17)
+applied to the house of David. Manasseh also did *above all that the Amorites did* (21:11), past the verdict on Ahab,
+*according to all that the Amorites did* (1 Kings 21:26). And the oracle's opening, *Behold, I bring such evil* (21:12),
+is the word Elijah gave Ahab (1 Kings 21:21). See [[Manasseh King of Judah]],
+[[The Line and the Plummet - 2 Kings 21.13, Isaiah 28.17, and Lamentations 2.8]], and
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB 1 Kings
+21:21, 26; 2 Kings 10:11, 17; 21:3, 11–13.
+
 ## Timeline / key events
 
 - Succeeds his father Omri — 1 Kings 16:28, [[Elah, Zimri, and Omri]]
@@ -451,6 +463,7 @@ to Ahab's house according to all that was in my heart* (10:30). See [[Jehu Destr
   Ahab*.
 - [[Seventy Sons and One Hidden - Judges 9 and 2 Kings 10-11]]
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:18, 30; *Ahab served Baal a little*; *Ahab's house*.
+- [[Manasseh King of Judah]] — 2 Kings 21:3, 13; *as Ahab king of Israel did*; *the plummet of Ahab's house*
 
 ## Related people
 

@@ -9,7 +9,7 @@ tags: [connection]
 
 - **1 Samuel 3:11** — [[Yahweh Calls Samuel]]. *Behold, I will do a thing in Israel, at which both the
   ears of everyone who hears it will tingle.* *(stored WEB)*
-- **2 Kings 21:12** — Yahweh's word against Jerusalem after Manasseh's reign: *Behold, I bring such evil on
+- **2 Kings 21:12** — [[Manasseh King of Judah]]. Yahweh's word against Jerusalem in Manasseh's reign: *Behold, I bring such evil on
   Jerusalem and Judah that whoever hears of it, both his ears will tingle.* *(WEB checked at bible-api.com,
   2026-11-17; not yet ingested)*
 - **Jeremiah 19:3** — Jeremiah at the potsherd gate: *Behold, I will bring evil on this place, which
@@ -56,3 +56,13 @@ the old priest whose house it condemns (3:18).
 **Sources.** 1 Samuel 3:7, 11, 18; 4:11 from stored WEB. 2 Kings 21:10, 12 and Jeremiah 19:3 checked against
 the WEB at bible-api.com (`translation=web`), 2026-11-17. Jeremiah 7:12 cited by reference only.
 Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb) XML, downloaded 2026-11-17: `Gen` through `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `Jer`.
+
+### 2 Kings 21:12 now ingested
+
+In [[Manasseh King of Judah]] the word comes *by his servants the prophets* (21:10), none named, and opens with *Behold, I bring such evil*,
+*hinnî mēḇîʾ rāʿâ* — the words said to Jeroboam's house (1 Kings 14:10) and to Ahab's (21:21), and to be said to
+Jerusalem again through Huldah (22:16). Two readings in the Hebrew of 21:12: the written text (*ketiv*) *šōmʿāyw*,
+*those who hear it*, and the read text (*qere*) *šōmʿāh*, *whoever hears it*, which the WEB and the table above follow.
+The Shiloh pattern holds: the house that fell in 1 Samuel 4 was a sanctuary and a priestly house; this word is against
+the city of the house of the name (21:4, 7). The 2 Kings bullet above read *after Manasseh's reign*; the oracle is given
+during it (21:10), and the bullet is corrected. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

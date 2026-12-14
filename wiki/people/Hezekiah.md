@@ -198,6 +198,16 @@ and [[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]].
 Source: stored WEB 2 Kings 20:12–21. WEB Isaiah 39:1–8; 2 Chronicles 32:25–33 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The high places which Hezekiah his father had destroyed* — 2 Kings 21:1–18
+
+His son's reign is measured first against him: *he built again the high places which Hezekiah his father had destroyed*
+(21:3). The reform of 18:4, *He removed the high places*, is the one Hezekiah's son reverses first, and the verdict on
+the son calls the father's act *ʾibbaḏ*, *destroyed*, the law's verb for the places of the nations (Deuteronomy 12:2).
+The remnant Hezekiah asked Isaiah to pray for (19:4) is the remnant the word under his son says will be cast off
+(21:14). Chronicles has the same sentence, *which Hezekiah his father had broken down* (2 Chronicles 33:3). See
+[[Manasseh King of Judah]] and [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]]. Source: stored WEB Deuteronomy 12:2; 2 Kings
+18:4; 19:4; 21:3, 14. WEB 2 Chronicles 33:3 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -255,6 +265,7 @@ Source: stored WEB 2 Kings 20:12–21. WEB Isaiah 39:1–8; 2 Chronicles 32:25�
 - [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]]
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]
 - [[From a Far Country - Joshua 9, 1 Kings 8.41 and 10, and 2 Kings 20.14]]
+- [[Manasseh King of Judah]] — 2 Kings 21:3; *the high places which Hezekiah his father had destroyed*
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
@@ -271,6 +282,7 @@ Source: stored WEB 2 Kings 20:12–21. WEB Isaiah 39:1–8; 2 Chronicles 32:25�
 - [[Tirhakah]] — *king of Ethiopia*, whose coming prompts the letter (19:9)
 - [[Berodach Baladan]] — *king of Babylon*, who sends him letters and a present (20:12)
 - [[Manasseh (son of Hezekiah)]] — his son, who reigns in his place (20:21)
+- [[Hephzibah]] — Manasseh's mother (21:1)
 
 ## Themes associated
 - [[Kingship and Empire]] — a king of Judah, named in a book that begins with kings (25:2–7)

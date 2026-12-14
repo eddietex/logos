@@ -266,7 +266,7 @@ Babylon. The son born in those years, Manasseh, is twelve when he begins to reig
 - [[David, Nabal, and Abigail]] (1 Samuel 25:18) and [[David Recovers the Captives of Ziklag]] (1 Samuel 30:12) — cakes of figs
 - [[The Sun Stands Still at Gibeon]] (Joshua 10:12–14) — *There was no day like that before it or after it*
 - [[Trust in Yahweh with All Your Heart]] (Proverbs 3:2) — *length of days, and years of life … will they add to you*
-- [[Envoys from Babylon]] (20:12–21) — the envoys, the treasures, the sons; and Manasseh King of Judah (21:1) *(stored WEB; not yet ingested)*
+- [[Envoys from Babylon]] (20:12–21) — the envoys, the treasures, the sons; and [[Manasseh King of Judah]] (21:1)
 - Isaiah 7:11–12; 38:1–22; 2 Chronicles 32:24–26, 31; Psalm 6:6; 56:8; 102:11; 109:23; Ecclesiastes 4:1 *(WEB checked)*
 
 ## Notes

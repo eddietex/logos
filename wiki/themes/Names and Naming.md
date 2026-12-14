@@ -674,6 +674,14 @@ thing *a bronze thing*, or the people's name for what they burned incense to. Bo
 adopted. See [[Hezekiah King of Judah]]. Source: stored WEB 2 Kings 18:1–12. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *I will put my name* and *Hephzibah* — 2 Kings 21:1–7
+
+Two names stand in the pericope. Yahweh's: *I will put my name in Jerusalem*; *will I put my name forever* (21:4, 7),
+quoted over the image Manasseh set in the house. And the queen mother's, *Ḥep̄ṣî-ḇāh*, *my delight is in her* (21:1),
+which in the WLC is otherwise only Zion's new name in Isaiah 62:4, *for Yahweh delights in you*. Kings draws nothing
+from it; the echo is the wiki's. See [[Manasseh King of Judah]] and [[Hephzibah]]. Source: stored WEB 2 Kings 21:1, 4, 7. WEB Isaiah 62:4
+checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -908,6 +916,7 @@ files, 2026-12-13.
 - [[Elijah on Mount Carmel]] — 1 Kings 18:31; *Israel shall be your name*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:27; *Yahweh didn't say that he would blot out the name of Israel from under the sky*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; *he called it Nehushtan*.
+- [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7; *I will put my name*; *Hephzibah*.
 
 ## Related themes
 

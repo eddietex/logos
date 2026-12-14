@@ -2026,6 +2026,7 @@ and with a perfect heart* (20:3), the condition laid on David's sons (1 Kings 2:
 - [[Hezekiah King of Judah]] — 2 Kings 18:3, 7; *according to all that David his father had done*; *Yahweh was with him*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my servant David's sake*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3, 5–6; *walked before you in truth*; *the God of David your father*; *for my servant David's sake*.
+- [[Manasseh King of Judah]] — 2 Kings 21:7; *the house of which Yahweh said to David and to Solomon his son* — the promise of the name, quoted over Manasseh's image
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

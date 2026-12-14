@@ -89,3 +89,10 @@ army of the sky, and served Baal* (17:16). *Worshiped all the army of the sky* i
 (Deuteronomy 4:19; 17:3; 2 Kings 17:16; 21:3; 2 Chronicles 33:3; Jeremiah 8:2; Zephaniah 1:5; Nehemiah 9:6); this is its
 first charge in Kings, and Manasseh's the second. Source: stored WEB Deuteronomy 4:19; 17:3; 2 Kings 17:16; 21:3. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 21:3 now ingested
+
+In [[Manasseh King of Judah]] the two verbs return with *all the army of the sky* as their object, *worshiped all the army of the sky, and
+served them* (*wayyištaḥû … wayyaʿăḇōḏ ʾōṯām*), as Deuteronomy 17:3 had *the sun, or the moon, or any of the army of
+the sky*, and as at Israel's fall (17:16). Manasseh then builds altars for the army of the sky *in the two courts of
+Yahweh's house* (21:5), which Josiah breaks down (23:12). Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

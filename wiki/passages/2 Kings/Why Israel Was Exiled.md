@@ -315,6 +315,7 @@ says: Israel was exiled because it did not keep the covenant, and Judah is warne
 - [[A Prophet Like Moses]] (Deuteronomy 18:9–22) — the fire, divination, and enchantment forbidden
 - [[Another Generation Arose]] (Judges 2:6–23) — *delivered them into the hands of raiders*
 - [[The Man of God from Judah]] (1 Kings 13:33) — *Jeroboam didn't return from his evil way*
+- [[Manasseh King of Judah]] (21:3–15) — the army of the sky, the fire, the arts; *by his servants the prophets*; Judah's sentence
 
 ## Notes
 

@@ -188,3 +188,12 @@ named *the cities which he built*. Chronicles cites *the vision of Isaiah the pr
 the kings of Judah and Israel* (2 Chronicles 32:32). See [[Envoys from Babylon]]. Source: stored WEB 1 Kings 15:23;
 22:45; 2 Kings 20:20. WEB 2 Chronicles 32:32 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 1369 and 3499 together.
+
+### 2 Kings 21:17 — Manasseh, *and his sin that he sinned*
+
+*Now the rest of the acts of Manasseh, and all that he did, and his sin that he sinned, aren't they written in the book
+of the chronicles of the kings of Judah?* (21:17). *Wəḥaṭṭāʾṯô ʾăšer ḥāṭāʾ*: the only formula that names a sin; the
+WLC has *the rest of the acts* and *sin* in one verse only here. Chronicles' formula for him names instead *his prayer
+to his God, and the words of the seers*, and cites *the history of Hozai* (2 Chronicles 33:18–19). See [[Manasseh King of Judah]]. Source:
+stored WEB 2 Kings 21:17. WEB 2 Chronicles 33:18–19 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 3499, 1697, 2403 together only 2 Kings 21:17.

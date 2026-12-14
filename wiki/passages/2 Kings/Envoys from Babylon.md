@@ -251,8 +251,9 @@ comfort in his own days. The fifteen years end with the frame, and the son born 
 - [[Abijam and Asa of Judah]] (1 Kings 15:23) — *all his might … and the cities which he built*
 - [[Ahaz King of Judah]] (16:20) — *was buried with his fathers in David's city*
 - [[The Resettlement of Samaria]] (17:24, 30) — Babylon's first mention in Kings
-- Manasseh King of Judah (21:1–18), Jehoiachin Taken to Babylon (24:8–17), and The Temple Burned (25:8–21) *(stored
-  WEB; not yet ingested)* — the son born in the fifteen years; the treasures and the officers carried to Babylon
+- [[Manasseh King of Judah]] (21:1–18) — the son born in the fifteen years; the next word against Jerusalem
+- Jehoiachin Taken to Babylon (24:8–17) and The Temple Burned (25:8–21) *(stored
+  WEB; not yet ingested)* — the treasures and the officers carried to Babylon
 - Isaiah 7:3; 22:8–11; 39:1–8; 56:3–5; 2 Chronicles 32:3–4, 23, 25–33; 33:11; Jeremiah 14:13; 29:1; Daniel 1:1–4;
   Amos 4:2 *(WEB checked)*
 

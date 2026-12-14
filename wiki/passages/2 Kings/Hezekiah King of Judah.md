@@ -235,6 +235,7 @@ Chronicles 29–31); Kings gives it one verse, and the verdict seven.
 - [[Abijam and Asa of Judah]] (1 Kings 15:11, 14) — *as David his father did*; the high places not taken away
 - [[Sennacherib Threatens Jerusalem]] (18:13–37) — *What confidence is this in which you trust?*; *whose high places and whose altars Hezekiah has taken away*; *I have offended you*
 - 2 Kings 19:10; 20:20–21; 21:1; 22:2; 23:13, 25 *(stored WEB; not yet ingested)*; 2 Chronicles 28:18; 29:1–3; 30:1–27; 31:1, 20–21; 32:1; Isaiah 36:7 *(WEB checked)*
+- [[Manasseh King of Judah]] (21:3) — *he built again the high places which Hezekiah his father had destroyed*
 
 ## Notes
 

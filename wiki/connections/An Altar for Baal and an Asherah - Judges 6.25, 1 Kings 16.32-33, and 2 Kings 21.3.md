@@ -14,7 +14,7 @@ tags: [connection]
 - [[Ahab King over Israel]] — **1 Kings 16:32–33** — *He raised up an altar for Baal … Ahab made the Asherah* (stored
   WEB)
 - **2 Kings 13:6** *(not yet ingested; WEB checked)* — *and the Asherah also remained in Samaria*
-- **2 Kings 21:3** *(not yet ingested; WEB checked)* — Manasseh *raised up altars for Baal, and made an Asherah, as
+- [[Manasseh King of Judah]] — **2 Kings 21:3** — Manasseh *raised up altars for Baal, and made an Asherah, as
   Ahab king of Israel did*
 - [[Why Israel Was Exiled]] — **2 Kings 17:10, 16** — *pillars and Asherah poles*; *made an Asherah … and served Baal*
 
@@ -64,3 +64,13 @@ In [[Why Israel Was Exiled]] the pair returns in one verse as the people's sin: 
 army of the sky, and served Baal* (17:16). It is said of Israel after Baal's half was destroyed by Jehu (10:27–28) and
 the Asherah left in Samaria (13:6), so the list is a history of the kingdom, not a picture of its last day. Manasseh's
 verse (21:3) repeats it of Judah, *as Ahab king of Israel did*. Source: stored WEB 2 Kings 10:27–28; 13:6; 17:16; 21:3.
+
+### 2 Kings 21:3 now ingested
+
+In [[Manasseh King of Judah]] the comparison stands in the first item of Manasseh's list, after the high places *which Hezekiah his father
+had destroyed*. It is made once more in the oracle: *the plummet of Ahab's house* will be stretched over Jerusalem
+(21:13). Ahab *made the Asherah* (1 Kings 16:33); Manasseh made one and then *set the engraved image of Asherah* in
+Yahweh's house (21:7), which Ahab never did. Chronicles' copy drops the comparison with Ahab and pluralizes, *altars
+for the Baals, made Asheroth* (2 Chronicles 33:3). See [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]].
+Source: stored WEB 1 Kings 16:33; 2 Kings 21:3, 7, 13. WEB 2 Chronicles 33:3 checked at bible-api.com
+(`translation=web`), 2026-12-14.

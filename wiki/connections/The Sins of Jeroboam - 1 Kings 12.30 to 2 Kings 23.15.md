@@ -207,3 +207,11 @@ of the high places* *from among themselves*, *miqqəṣôṯām* (17:32). Jerobo
 Bethel, where Jeroboam set the calf, is where the deported priest teaches (17:28). See [[The Resettlement of Samaria]].
 Source: stored WEB 1 Kings 12:29–31; 13:33; 2 Kings 17:28–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### 2 Kings 21:11, 16 — *made Judah to sin*
+
+The charge reserved for Jeroboam and the kings who walked in his sins, *who made Israel to sin*, is laid on a king of
+Judah for Judah, twice: *has also made Judah to sin with his idols* (21:11), and *his sin with which he made Judah to sin*
+(21:16), in [[Manasseh King of Judah]]. Jeremiah uses the phrase once, of the high places of Baal in the valley of Hinnom, *to cause Judah to
+sin* (Jeremiah 32:35). Judah had sinned before (1 Kings 14:22); here a king makes it sin, as Jeroboam made Israel. Source:
+stored WEB 1 Kings 14:22; 2 Kings 21:11, 16. WEB Jeremiah 32:35 checked at bible-api.com (`translation=web`), 2026-12-14.

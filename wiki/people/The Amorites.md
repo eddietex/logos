@@ -118,6 +118,16 @@ the measure of a king of Israel. See [[Naboth's Vineyard]] and
 [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings 21:26. WEB
 2 Kings 21:11 checked at bible-api.com, 2026-12-12.
 
+### *Above all that the Amorites did* — 2 Kings 21:1–18
+
+The comparison made of Ahab, *according to all that the Amorites did* (1 Kings 21:26), is made of Manasseh in the
+comparative: he *has done wickedly above all that the Amorites did, who were before him* (21:11). *Who were before him*
+is the phrase used against earlier kings (1 Kings 16:25, 30); here the predecessors are the nations. The verdict
+begins with *the abominations of the nations whom Yahweh cast out* (21:2) and goes on *more than the nations did whom
+Yahweh destroyed* (21:9). In Kings the Amorites are named only at 1 Kings 4:19; 9:20; 21:26; and here (WLC). See
+[[Manasseh King of Judah]] and [[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]]. Source: stored WEB 1 Kings
+16:25, 30; 21:26; 2 Kings 21:2, 9, 11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Descended from Canaan in the Table of Nations — [[The Table of Nations]]
@@ -150,6 +160,7 @@ the measure of a king of Israel. See [[Naboth's Vineyard]] and
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:19; *the country of Sihon king of the Amorites*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 - [[Naboth's Vineyard]] — 1 Kings 21:26; *according to all that the Amorites did*.
+- [[Manasseh King of Judah]] — 2 Kings 21:11; *above all that the Amorites did*
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.

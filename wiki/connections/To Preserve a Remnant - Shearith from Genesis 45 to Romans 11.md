@@ -24,6 +24,7 @@ tags: [connection]
 - **Romans 9:27; 11:5** — *"even so then at this present time also there is a remnant according to
   the election of grace"*
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:4** — *Therefore lift up your prayer for the remnant that is left* — ***haššəʾērîṯ hannimṣāʾâ***
+- [[Manasseh King of Judah]] — **2 Kings 21:14** — *I will cast off the remnant of my inheritance* — *šəʾērîṯ naḥălāṯî* (stored WEB; WLC)
 
 ## Analysis
 
@@ -127,3 +128,13 @@ Related: [[Joseph Reveals Himself]] · [[Providence]] · [[Call and Election]] �
 [[Famine and Plenty]] · [[Life and Death]] ·
 [[God Sent Me Before You - The Verb That Replaces the Sale]] ·
 [[The Rescue of Lot and Melchizedek]] · [[Joseph]] · [[Goshen]]
+
+### 2 Kings 21:14 — the remnant cast off
+
+*Šəʾērîṯ* is in 2 Kings three times. Hezekiah asks Isaiah to *lift up your prayer for the remnant that is left* (19:4);
+Isaiah answers *out of Jerusalem a remnant will go out* (19:31); and under Hezekiah's son the word is *I will cast off
+the remnant of my inheritance, and deliver them into the hands of their enemies* (21:14), in [[Manasseh King of Judah]]. The phrase *the
+remnant of the inheritance* is otherwise only Micah 7:18, *who … passes over the disobedience of the remnant of his
+heritage*. See [[Cast Off My Inheritance - Psalm 94.14, Jeremiah 12.7, and 2 Kings 21.14]]. Source: stored WEB 2 Kings
+19:4, 31; 21:14. WEB Micah 7:18 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.

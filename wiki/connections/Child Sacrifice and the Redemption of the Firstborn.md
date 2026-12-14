@@ -30,6 +30,7 @@ tags: [connection]
 - **Ezekiel 20:25–26** — *"I gave them statutes that were not good"*
 - **Micah 6:6–8** — *"Shall I give my firstborn for my disobedience?"*
 - [[Why Israel Was Exiled]] — **2 Kings 17:17** — *They caused their sons and their daughters to pass through the fire*
+- [[Manasseh King of Judah]] — **2 Kings 21:6** — *He made his son to pass through the fire*; Chronicles' copy has *his children … in the valley of the son of Hinnom* (2 Chronicles 33:6)
 
 ## Analysis
 
@@ -258,3 +259,14 @@ the foreign settlers. Jeremiah uses *burn* of Judah (7:31; 19:5). Both god names
 not link them to Molech. See [[The Resettlement of Samaria]], [[Adrammelech (deity)]], and [[Anammelech]]. Source:
 stored WEB Deuteronomy 12:31; 2 Kings 16:3; 17:17, 31; 21:6. WEB Jeremiah 7:31; 19:5 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 21:6 now ingested
+
+In [[Manasseh King of Judah]] Manasseh *made his son to pass through the fire* (21:6), in the words used of Ahaz (16:3) and of Israel (17:17),
+and at the head of the law's list (Deuteronomy 18:10). Kings names no god, no place, and no son; Chronicles has *his
+children* and *the valley of the son of Hinnom* (2 Chronicles 33:6); Jeremiah *to burn their sons and their daughters
+in the fire* at Topheth (Jeremiah 7:31). Whether *pass through the fire* means burning to death or a rite of
+dedication is not settled by Kings, and the wiki does not settle it; Jeremiah's and Deuteronomy 12:31's *burn* are the
+texts that say more. The innocent blood of 21:16 is not said to be the children's; Psalm 106:38 puts the two phrases
+together. Source: stored WEB Deuteronomy 12:31; 18:10; 2 Kings 16:3; 17:17; 21:6, 16. WEB 2 Chronicles 33:6; Jeremiah
+7:31; Psalm 106:38 checked at bible-api.com (`translation=web`), 2026-12-14.

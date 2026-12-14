@@ -514,6 +514,18 @@ The identification with the Siloam tunnel is reported, not adopted. See [[Envoys
 [[Gihon (spring)]], and [[The Conduit of the Upper Pool]]. Source: stored WEB 2 Kings 20:12–21; 21:13–14; 23:27. WEB 2
 Chronicles 32:30; Isaiah 22:9–11 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *I will wipe Jerusalem as a man wipes a dish* — 2 Kings 21:1–18
+
+The city is named six times in the pericope, and each time differently: where Manasseh reigns (21:1); the city of the
+promise, *I will put my name in Jerusalem* and *Jerusalem, which I have chosen out of all the tribes of Israel* (21:4,
+7); the object of the sentence, *such evil on Jerusalem and Judah*, *the line of Samaria* stretched over it, *I will wipe
+Jerusalem as a man wipes a dish, wiping it and turning it upside down* (21:12–13); and the city Manasseh *filled …
+from one end to another* with innocent blood (21:16). It is the first word in Kings that the city itself, and not only
+the king's house, will fall; the next are 23:27 and 24:3–4. Zion's new name in Isaiah 62:4, *Hephzibah*, is the name of
+Manasseh's mother (21:1). See [[Manasseh King of Judah]], [[The Line and the Plummet - 2 Kings 21.13, Isaiah 28.17, and Lamentations 2.8]],
+and [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 21:1–16;
+23:27; 24:3–4. WEB Isaiah 62:4 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -612,6 +624,7 @@ Chronicles 32:30; Isaiah 22:9–11 checked at bible-api.com (`translation=web`),
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21, 31–35; *I will defend this city to save it*.
 - [[Hezekiah's Illness]] — 2 Kings 20:4–6, 8, 11; *the middle part of the city*; *this city* defended; *Yahweh's house* on the third day; the steps of Ahaz.
 - [[Envoys from Babylon]] — 2 Kings 20:13, 17, 20; the palace treasures shown and doomed; *brought water into the city*.
+- [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7, 12–13, 16; the name; the line of Samaria; wiped as a dish; filled with innocent blood.
 
 ## Related places
 
@@ -624,6 +637,7 @@ Chronicles 32:30; Isaiah 22:9–11 checked at bible-api.com (`translation=web`),
 - [[House of Baal (Jerusalem)]] — the temple of Baal in the city (2 Kings 11:18)
 - [[The Gate of Ephraim]] and [[The Corner Gate]] — gates in its wall (2 Kings 14:13)
 - [[The Upper Gate]] — a gate of Yahweh's house, built by Jotham (2 Kings 15:35)
+- [[The Garden of Uzza]] — the royal burial garden *of his own house* (2 Kings 21:18, 26)
 
 ## Events here
 
@@ -699,3 +713,4 @@ Chronicles 32:30; Isaiah 22:9–11 checked at bible-api.com (`translation=web`),
 
 - The word reversing Hezekiah's death comes to Isaiah within the city; the city promised deliverance; the shadow brought back on the steps of Ahaz — 2 Kings 20:1–11, [[Hezekiah's Illness]]
 - Babylon's envoys shown the king's treasures; Isaiah's word that they will be carried to Babylon; the pool and the conduit; Hezekiah dies and Manasseh reigns — 2 Kings 20:12–21, [[Envoys from Babylon]]
+- Manasseh reigns fifty-five years; altars in the temple and its courts; the image of Asherah; the prophets' word that the city will be wiped as a dish; innocent blood; Manasseh buried in the garden of his house (2 Kings 21:1–18)

@@ -237,6 +237,7 @@ my word* (17:1, stored WEB).
 - 1 Kings 21:25; 22:39–41, 53 *(not yet ingested; stored WEB)*
 - 2 Kings 8:18; 10:18–28; 11:18; 13:6; 17:2, 16; 21:3; Ezekiel 8:17; 1 Chronicles 2:21–22; Revelation 2:20 *(not yet
   ingested; WEB checked at bible-api.com)*
+- [[Manasseh King of Judah]] (2 Kings 21:3, 13) — *as Ahab king of Israel did*; *the plummet of Ahab's house*
 
 ## Notes
 

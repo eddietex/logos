@@ -53,3 +53,11 @@ records the Matthew allusion as possible, not established.
 Sources: Deuteronomy 19:10, 13; 21:6–8 copied from stored WEB. Psalm 26:6; 73:13; Matthew 27:24–25
 checked at bible-api.com (`translation=web`), 2026-11-08. Hebrew of Deuteronomy 21:6–8 from WLC
 (morphhb), retrieved 2026-11-08; Hebrew of the Psalms and Greek of Matthew not checked.
+
+### 2 Kings 21:16 — innocent blood filling a city
+
+Deuteronomy 21's rite is for one unsolved death in the open field; in [[Manasseh King of Judah]] the blood is *very much*, and it fills
+*Jerusalem from one end to another* (21:16), with no rite and no one to wash. *Yahweh would not pardon* (24:4) is the
+answer Kings gives at the end, where Deuteronomy 21:8's prayer was *Forgive, Yahweh, your people Israel … and don't
+allow innocent blood among your people Israel*. The contrast is the wiki's. Source: stored WEB Deuteronomy 21:8; 2 Kings 21:16;
+24:4.

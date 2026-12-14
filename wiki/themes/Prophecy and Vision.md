@@ -868,6 +868,18 @@ the sons and not the city, and it is fulfilled five generations later, *as Yahwe
 
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *By his servants the prophets* — 2 Kings 21:10–15
+
+The longest oracle of judgment in Kings after Samaria's is given by no named prophet: *Yahweh spoke by his servants the
+prophets* (21:10). The phrase is the one used for the warnings to Israel (17:13, 23), and the fall of Judah is said to
+come *according to Yahweh's word, which he spoke by his servants the prophets* (24:2). Isaiah is not named in Kings
+after 20:19. The same reign practices the arts the law set against prophecy — *sorcery*, *enchantments*, *familiar
+spirits*, *wizards* (21:6; Deuteronomy 18:10–15). Chronicles cites *the words of the seers who spoke to him* and *the
+history of Hozai* (2 Chronicles 33:18–19). See [[Manasseh King of Judah]] and
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]]. Source: stored WEB
+Deuteronomy 18:10–15; 2 Kings 17:13, 23; 21:6, 10; 24:2. WEB 2 Chronicles 33:18–19 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1197,6 +1209,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the oracle and the sign; 19:7 fulfilled in 19:36–37.
 - [[Hezekiah's Illness]] — 2 Kings 20:1, 4–6; the oracle of death and the word that reverses it.
 - [[Envoys from Babylon]] — 2 Kings 20:16–19; *Behold, the days come*; Babylon named; *Yahweh's word … is good*.
+- [[Manasseh King of Judah]] — 2 Kings 21:6, 10–15; the forbidden arts; the oracle *by his servants the prophets*.
 
 ## Related themes
 

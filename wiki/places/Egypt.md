@@ -1053,6 +1053,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[The Resettlement of Samaria]] — 2 Kings 17:36; *who brought you up out of the land of Egypt with great power and with an outstretched arm*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:21, 24; *the staff of this bruised reed*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:24; *all the rivers of Egypt*, *yəʾōrê māṣôr*.
+- [[Manasseh King of Judah]] — 2 Kings 21:15; *since the day their fathers came out of Egypt, even to this day* — the people's provocation dated from the exodus
 
 ## Related places
 

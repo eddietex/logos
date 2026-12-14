@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:21** — *They came into the house of Baal; and the house of Baal
   was filled from one end to another.* — *wayyimmālēʾ ḇêṯ-habbaʿal peh lāpeh* (stored WEB; WLC)
-- **2 Kings 21:16** *(not yet ingested; stored WEB)* — *Moreover Manasseh shed innocent blood very much, until he had
+- [[Manasseh King of Judah]] — **2 Kings 21:16** — *Moreover Manasseh shed innocent blood very much, until he had
   filled Jerusalem from one end to another* — *ʿaḏ ʾăšer-millēʾ ʾeṯ-yərûšālaim peh lāpeh* (WLC)
 
 ## Analysis
@@ -36,3 +36,11 @@ and the city of Yahweh's temple filled with innocent blood by a king who served 
 
 Sources: stored WEB 2 Kings 10:21–25; 21:3, 16; 24:3–4. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13: *peh* followed by *lāpeh* only at 2 Kings 10:21; 21:16.
+
+### 2 Kings 21:16 now ingested
+
+In [[Manasseh King of Judah]] the verse stands outside the oracle of 21:10–15, after it, as a further charge, *wəḡam*, *and also*. Only the
+fall's account picks it up: *and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood,
+and Yahweh would not pardon* (24:4, stored WEB; not yet ingested), *millēʾ* again. Jehu filled the house of Baal to
+empty it; Manasseh filled the city, and it is the filling that is remembered at the end. See
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 21:16; 24:4.

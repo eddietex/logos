@@ -574,6 +574,15 @@ as a difference; the wiki does not read Kings' silence as a verdict. See [[Envoy
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:33 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *In the garden of his own house* — 2 Kings 21:18
+
+Manasseh is the first king of Judah in Kings buried outside *David's city*: *in the garden of his own house, in the
+garden of Uzza* (21:18), where Amon will be buried too (21:26). *Bury* with *garden* is in the WLC only in these two
+verses. Chronicles: *they buried him in his own house* (2 Chronicles 33:20). Kings gives no reason, and the wiki does not
+read the place as a verdict. See [[Manasseh King of Judah]] and [[The Garden of Uzza]]. Source: stored WEB 2 Kings 21:18, 26. WEB 2
+Chronicles 33:20 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -740,6 +749,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
 - [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last; Chronicles' *not into the tombs of the kings*, flagged.
 - [[Envoys from Babylon]] — 2 Kings 20:21; *slept with his fathers*, with no burial; Chronicles' *ascent of the tombs*.
+- [[Manasseh King of Judah]] — 2 Kings 21:18; buried in the garden of Uzza.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

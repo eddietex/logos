@@ -40979,3 +40979,97 @@ Versification: WEB and WLC agree in 20:12–21. Ketiv/qere at 20:18 (ketiv *yiqq
 which the WEB follows). WEB from the stored books; Isaiah 7:3; 22:8–11; 39:1–8; 56:3–5; 2 Chronicles 32:2–4, 23–33;
 33:11; Jeremiah 7:32; 14:13; Daniel 1:1–4; Amos 4:2; 2 Kings 22:20 checked at bible-api.com; nothing fetched into
 `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 21.1-18 — Manasseh King of Judah
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 21:1–18.
+Created [[Manasseh King of Judah]]. WLC checks: lemma 2657 (*Ḥep̄ṣî-ḇāh*) only 2 Kings 21:1 and Isaiah 62:4; 3423, 8441,
+1471 together only 1 Kings 14:24; 2 Kings 16:3; 21:2; 2 Chronicles 28:3; 33:2; 7760, 8034, 3389 only 1 Kings 11:36; 14:21;
+2 Kings 21:4, 7; 2 Chronicles 12:13; 33:7; *two courts* (8147, 2691, 1004) in Kings only 21:5; 23:12; 5674, 1121, 784 in
+eight (Kings 16:3; 17:17; 21:6; 23:10); 6049 with 5172 only Leviticus 19:26; Deuteronomy 18:10; 2 Kings 21:6; 2
+Chronicles 33:6; 178 with 3049 in eleven; 6459 with 842 only 21:7; 5110 with 7272 only 21:8 and Psalm 36:12; 8582 in
+Kings only 21:9; 567 in Kings only 1 Kings 4:19; 9:20; 21:26; 2 Kings 21:11; 1544 in Kings at 1 Kings 15:12; 21:26; 2
+Kings 17:12; 21:11, 21; 23:24; 2005, 935, 7451 in fifteen; 4949 only 21:13 and Isaiah 28:17; 6957 with 5186 in six; 4229
+in Kings only 14:27; 21:13; 6747 only 21:13 and Proverbs 19:24; 26:15; 5203 with 5159 only 21:14; Jeremiah 12:7; Psalm
+94:14; 7611 with 5159 only 21:14 and Micah 7:18; 7611 in 2 Kings only 19:4, 31; 21:14; 957 with 4933 only 21:14; Isaiah
+42:22; Jeremiah 30:16; 1818, 5355, 8210 in ten, in Kings only 21:16; 24:4; 3499, 1697, 2403 only 21:17; 6912 with 1588
+only 21:18, 26; 5798 in fourteen; 526 in seventeen; 4519 in 2 Kings at 20:21; 21:1–20 (seven verses); 23:12, 26; 24:3;
+*ʿāśâ* thirteen times in 21:2–17.
+
+Created: passage [[Manasseh King of Judah]]; persons [[Hephzibah]] and [[Amon (son of Manasseh)]]; place
+[[The Garden of Uzza]]; connections [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]] (`parallel`),
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]] (`prophecy-fulfillment`),
+[[The Line and the Plummet - 2 Kings 21.13, Isaiah 28.17, and Lamentations 2.8]] (`verbal-parallel`), and
+[[Cast Off My Inheritance - Psalm 94.14, Jeremiah 12.7, and 2 Kings 21.14]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Idolatry, Judgment, Prophecy and Vision,
+Kingship and Empire, Burial and the Grave, The Nations, Blood, Sin, The Dwelling of God, Names and Naming, Sacrifice and
+Offering, Land and Sojourning, and Law and Obedience extended; key people Manasseh, Hezekiah, Ahab, Baal, Asherah, David,
+and Moses extended, Hephzibah, Solomon, the Amorites, and Amon added; key places Jerusalem, Samaria, and Egypt extended,
+the Garden of Uzza added); persons [[Manasseh (son of Hezekiah)]] (overview rewritten from the *not yet ingested*
+placeholder; a section; timeline, appears-in, related people, themes), [[Hezekiah]], [[Ahab (son of Omri)]],
+[[Asherah]], [[Baal (deity)]], and [[The Amorites]] (a section and appears-in each), [[David]], [[Solomon]], and
+[[Moses]] (appears-in); places [[Jerusalem]], [[Samaria]], and [[The Valley of Hinnom]] (a section, appears-in;
+Jerusalem events and related places), [[Egypt]] (appears-in); themes [[Idolatry]], [[Judgment]],
+[[The Dwelling of God]], [[Names and Naming]], [[Prophecy and Vision]], [[Sacrifice and Offering]], [[Blood]], [[Sin]],
+[[The Nations]], [[Land and Sojourning]], [[Law and Obedience]], [[Kingship and Empire]], and
+[[Burial and the Grave]] (a section and key passage each); connections
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]],
+[[Both His Ears Will Tingle - 1 Samuel 3.11, 2 Kings 21.12, and Jeremiah 19.3]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]],
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]],
+[[Destroy the Places Where They Served - Deuteronomy 12.2-3 and 2 Kings 10.19-28]],
+[[Evil Above All Before Him - 1 Kings 14.9, 16.25, 16.30, and 2 Kings 21.11]], and
+[[From One End to Another - 2 Kings 10.21 and 21.16]] (*not yet ingested* bullets linked; a section each);
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]],
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]],
+[[Child Sacrifice and the Redemption of the Firstborn]], [[Blot Out - The Flood, Amalek, and God's Book]],
+[[To Preserve a Remnant - Shearith from Genesis 45 to Romans 11]],
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]],
+[[Begged Yahweh - Exodus 32.11, 1 Kings 13.6, 2 Kings 13.4, and 2 Chronicles 33.12]],
+[[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]],
+[[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]],
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]], and
+[[Washing the Hands of Innocent Blood - Deuteronomy 21, Psalms 26 and 73, and Matthew 27]] (a section each; three
+passages-involved bullets added); passages [[Envoys from Babylon]] and [[Hezekiah's Illness]] (forward references
+linked), [[Hezekiah King of Judah]], [[Ahaz King of Judah]], [[Why Israel Was Exiled]], [[Jeroboam the Son of Joash]],
+[[Hezekiah Sends to Isaiah]], [[Jehu Destroys the Worship of Baal]], [[Ahab King over Israel]], and
+[[Naboth's Vineyard]] (a cross-reference each). Indexes: [[books/index|Books]] (2 Kings 48 / 58); people (two new rows,
+A–E and F–M; Manasseh's summary rewritten; eight rows extended); places (one new row; four extended); themes (thirteen
+extended); connections (two new in A–C, two in I–N; nineteen extended); and [[index|Wiki Index]] counts (16 / 66
+started, 15 complete; 674 passages, 670 people, 717 places, 88 themes, 1494 connections).
+
+Judgment calls: boundary kept as planned, 21:1–18, with the oracle inside the reign. Title kept from the plan, in the
+form of the other Judah frames; 2 Chronicles 33 may later need the *(Book)* qualifier on both. Hephzibah paged under the
+bare name (no other person bears it; Isaiah 62:4's use for Zion has no page). Amon paged from the closing frame, as
+Manasseh was, qualified *(son of Manasseh)* against Amon the governor (1 Kings 22:26) and Nehemiah 7:59, matching
+[[Josiah (son of Amon)]]. The garden of Uzza paged as the burial place of two kings; no person page for Uzza. No page
+for Manasseh's son, the unnamed prophets, the two courts, or Yahweh's house (filed under [[The Dwelling of God]]). Four
+connections created: the synoptic parallel with Chronicles; the prophecy and its three recalls (24:2's *by his servants
+the prophets* read as pointing back, as the text itself says); the line and plummet (*mišqeleṯ* only here and Isaiah
+28:17; Lamentations 2:8 read as the measuring done, marked as the wiki's reading; Amos 7:7–9 compared, not counted); and
+*cast off my inheritance* against Psalm 94:14 and 1 Samuel 12:22. The other echoes — the flood verb, the remnant of 19:4
+and 19:31, *made Judah to sin*, innocent blood, the burial — added to existing pages. On
+[[Both His Ears Will Tingle - 1 Samuel 3.11, 2 Kings 21.12, and Jeremiah 19.3]] the bullet *after Manasseh's reign* was
+corrected to *in*. [[God]] not revised, following the practice of the 2 Kings ingests.
+
+Flagged: Josiah breaks down Manasseh's altars in the two courts (2 Kings 23:12) where Chronicles has Manasseh remove the
+altars from the mountain of the house himself (2 Chronicles 33:15) — recorded on the passage page, the parallel, and the
+Manasseh page, not harmonized. Recorded as differences, not contradictions: Chronicles' captivity, prayer, return,
+wall, and reform (33:11–17); *his children* and *the valley of the son of Hinnom* (33:6); *the idol* for *Asherah*
+(33:7); *remove the foot* (33:8); the seers and Hozai for the prophets' oracle (33:10, 18–19); no Ahab, no oracle of
+21:11–15, no innocent blood; *in his own house* for the garden. Kings' *Yahweh would not pardon* (24:4) read as said of
+Judah's sentence, not of the king. Left open: whose innocent blood; to whom the son was passed through the fire; who
+Uzza was; why the queen mother has no patronymic.
+
+Reported, not adopted: Isaiah sawn in two under Manasseh, and its link to Hebrews 11:37; the garden as Uzziah's; the
+Assyrian records naming Manasseh as a vassal; the Prayer of Manasseh. Marked on the pages as the wiki's readings: the
+pericope as a list without a story; *Hephzibah* answering Isaiah 62:4; the image *set* where the name was *set*; the
+people made to *stray* against the feet that will not *wander*; the remnant of 19:4, 31 as the remnant cast off.
+
+Versification: WEB and WLC agree in 21:1–18. Ketiv/qere at 21:12 (ketiv *šōmʿāyw*; qere *šōmʿāh*, which the WEB
+follows). WEB from the stored books; 2 Chronicles 33:1–23; Isaiah 28:16–18; 34:11; 42:22; 62:4; Psalm 36:11; 94:14;
+106:37–38; Jeremiah 7:6, 31; 12:7, 15; 15:1–4; 19:3–5; 22:17; 30:16; 32:34–35; Lamentations 2:8; Micah 7:18; Amos 7:7–9;
+Zephaniah 1:4–5; Zechariah 1:16; Matthew 1:10; Hebrews 11:37 checked at bible-api.com; nothing fetched into `raw/` this
+run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

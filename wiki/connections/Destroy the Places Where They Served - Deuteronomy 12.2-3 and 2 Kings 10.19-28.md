@@ -15,7 +15,7 @@ tags: [connection]
 - [[Jehu Destroys the Worship of Baal]] — **2 Kings 10:19, 26–28** — *intending to destroy the worshipers of Baal*;
   *They brought out the pillars that were in the house of Baal, and burned them. They broke down the pillar of Baal,
   and broke down the house of Baal … Thus Jehu destroyed Baal out of Israel.* (stored WEB)
-- **2 Kings 21:3** *(not yet ingested; stored WEB)* — Manasseh *built again the high places which Hezekiah his father
+- [[Manasseh King of Judah]] — **2 Kings 21:3** — Manasseh *built again the high places which Hezekiah his father
   had destroyed; and he raised up altars for Baal … and served them.*
 
 ## Analysis
@@ -56,3 +56,10 @@ Sources: stored WEB Exodus 10:7; 34:13; Deuteronomy 7:5; 8:19; 12:2–5; Joshua 
 Isaiah 60:12; Jeremiah 43:13; 2 Chronicles 31:1 from the WLC only. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13: lemmas 6 and 5647 in one verse at Exodus 10:7; Deuteronomy 8:19; 12:2; Joshua 23:16; 2 Kings 10:19; 21:3;
 Isaiah 60:12; 4676 with 8313 and with 5422 as listed.
+
+### 2 Kings 21:3 now ingested
+
+In [[Manasseh King of Judah]] the verse that reverses Hezekiah's reform uses the law's verb for it. 18:4 said Hezekiah *removed* the high
+places (*hēsîr*); 21:3 says he *destroyed* them (*ʾibbaḏ*), the *ʾabbēḏ təʾabbəḏûn* of Deuteronomy 12:2, and Manasseh
+*built again* (*wayyāšāḇ wayyiḇen*) what was destroyed. *ʾĀḇaḏ* and *ʿāḇaḏ*, *destroy* and *serve*, stand in the same
+verse, as at Deuteronomy 12:2 and 2 Kings 10:19: Manasseh *served them* (21:3). Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

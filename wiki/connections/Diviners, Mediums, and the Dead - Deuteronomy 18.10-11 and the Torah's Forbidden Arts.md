@@ -23,9 +23,8 @@ tags: [connection]
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:3, 7–9 — Saul had sent away *"those who had familiar spirits and the
   wizards out of the land"*, then seeks *a woman who has a familiar spirit* (*ʾēšeṯ baʿălaṯ-ʾôḇ*) to *inquire*
   (*dāraš*) and *divine* (*qāsam*) for him (stored WEB).
-- 2 Kings 21:6 — Manasseh *"made his son to pass through the fire, practiced sorcery, used enchantments,
-  and dealt with those who had familiar spirits, and with wizards"* (WEB, checked at bible-api.com; not
-  yet ingested).
+- [[Manasseh King of Judah]] — 2 Kings 21:6 — Manasseh *"made his son to pass through the fire, practiced sorcery, used
+  enchantments, and dealt with those who had familiar spirits, and with wizards"* (stored WEB).
 - [[Why Israel Was Exiled]] — **2 Kings 17:17** — *used divination and enchantments*
 
 ## Analysis
@@ -105,3 +104,12 @@ divination and enchantments* (17:17), beside the passing of sons and daughters t
 verse of Deuteronomy. *Qesem* (7081) and *nāḥaš* (5172) stand together in the WLC only at Deuteronomy 18:10 and 2 Kings
 17:17. Source: stored WEB Deuteronomy 18:10; 2 Kings 17:17. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### 2 Kings 21:6 now ingested
+
+In [[Manasseh King of Judah]] Manasseh does five of the arts of Deuteronomy 18:10–11, in the law's order: *wəheʿĕḇîr ʾeṯ-bənô bāʾēš
+wəʿônēn wəniḥēš wəʿāśâ ʾôḇ wəyiddəʿōnîm*. *ʿÔnēn* with *niḥēš* is in the WLC only at Leviticus 19:26; Deuteronomy
+18:10; 2 Kings 21:6; and 2 Chronicles 33:6, which adds *wəḵiššēp̄*, *witchcraft*. *ʾÔḇ* with *yiddəʿōnî* is in eleven
+verses: the law (Leviticus 19:31; 20:6, 27; Deuteronomy 18:11), Saul's expulsion and his visit (1 Samuel 28:3, 9),
+Manasseh and Chronicles' copy, Josiah's removal (2 Kings 23:24), and Isaiah 8:19; 19:3. Saul sent them away and went
+to one; Manasseh *made* them (*ʿāśâ*); Josiah removed them. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

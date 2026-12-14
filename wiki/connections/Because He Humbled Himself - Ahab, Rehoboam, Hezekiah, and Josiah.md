@@ -88,3 +88,14 @@ himself for the pride of his heart … so that Yahweh's wrath didn't come on the
 32:26). The half-verse is read as relief, acceptance, or a wish; the wiki adopts none. Isaiah 39:8 turns the question
 into a statement, *For there will be peace and truth in my days*. Source: stored WEB 1 Kings 21:29; 2 Kings 20:16–19;
 22:20. WEB Isaiah 39:8; 2 Chronicles 32:26 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### Manasseh — 2 Kings 21:1–18 and 2 Chronicles 33:12–19
+
+Kings tells no humbling of Manasseh, and no deferral: the word in [[Manasseh King of Judah]] sets no time and makes no exception (21:10–15),
+and the fall is later said to come *because of all the provocation with which Manasseh had provoked him* (23:26).
+Chronicles tells the humbling twice: *he begged Yahweh his God, and humbled himself greatly before the God of his
+fathers* (2 Chronicles 33:12), and *before he humbled himself* (33:19); and it sets Amon against it, *he didn't humble
+himself before Yahweh, as Manasseh his father had humbled himself* (33:23). In Chronicles the humbling restores the
+king to his kingdom (33:13); it does not, there or in Kings, revoke the sentence on Judah. Recorded as Chronicles'
+account, on [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 21:10–15;
+23:26. WEB 2 Chronicles 33:12–23 checked at bible-api.com (`translation=web`), 2026-12-14.

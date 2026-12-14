@@ -323,6 +323,7 @@ are covered by [[Sons of Belial - Worthless Men from Deuteronomy to Samuel]].
 - [[The Death of Ahab]] (1 Kings 22:38) — the dogs lick Ahab's blood at the pool of Samaria
 - 2 Kings 6:30, 32; 9:10, 21–26, 36–37; 10:10–11, 17; 17:17; 18:5; 20:2; 21:11; 22:19–20; 23:25; 2 Chronicles 12:6–7,
   12; 32:26; 34:27–28; Esther 3:12 *(not yet ingested; WEB checked at bible-api.com)*
+- [[Manasseh King of Judah]] (2 Kings 21:11–12) — *above all that the Amorites did*; *Behold, I bring such evil*
 
 ## Notes
 

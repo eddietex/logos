@@ -14,7 +14,7 @@ tags: [connection]
 - [[Ahab King over Israel]] — **1 Kings 16:30, 33** — *Ahab the son of Omri did that which was evil in Yahweh's
   sight above all that were before him*; *Ahab did more yet to provoke Yahweh, the God of Israel, to anger than all
   the kings of Israel who were before him* (stored WEB)
-- **2 Kings 21:11** *(not yet ingested; WEB checked)* — *Because Manasseh king of Judah has done these abominations,
+- [[Manasseh King of Judah]] — **2 Kings 21:11** — *Because Manasseh king of Judah has done these abominations,
   and has done wickedly above all that the Amorites did, who were before him*
 - [[Naboth's Vineyard]] — **1 Kings 21:25–26** — *there was no one like Ahab, who sold himself to do that which was evil in
   Yahweh's sight … He did very abominably in following idols, according to all that the Amorites did*
@@ -80,3 +80,10 @@ among the Kings texts. The verdict then names Jezebel as the one who *stirred hi
 [[Sold Himself to Do Evil - Deuteronomy 28.68, 1 Kings 21.20-25, and 2 Kings 17.17]]. Source: stored WEB 1 Kings
 3:12–13; 21:25–26. WEB 2 Kings 18:5; 21:11; 23:25 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-12.
+
+### 2 Kings 21:11 now ingested
+
+In [[Manasseh King of Judah]] the climbing verdict reaches its end, spoken by the prophets and not by the narrator. The predecessors Manasseh
+outdoes are the nations: *the Amorites … who were before him* (21:11), framed by *the abominations of the nations whom
+Yahweh cast out* (21:2) and *more than the nations did whom Yahweh destroyed* (21:9). The same verse lays on him
+Jeroboam's charge, *made Judah to sin with his idols*. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

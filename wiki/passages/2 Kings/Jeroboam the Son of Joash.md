@@ -227,6 +227,7 @@ saved, are of judgment. The texts are set side by side on
 - 2 Kings 15:1, 8–12; 21:13 *(stored WEB; not yet ingested)*; Jonah 1:1–3; Hosea 1:1; Amos 1:1; 6:13–14;
   7:9–11; Psalm 72:12; Lamentations 1:7; Isaiah 63:5; Matthew 12:39–41; Luke 11:29–30 *(WEB checked)*
 - [[Zechariah and Shallum]] (15:8–16) — the son's six months; the house ends; *So it came to pass*
+- [[Manasseh King of Judah]] (21:13) — *I will wipe Jerusalem*, the verb of 14:27; see [[Blot Out - The Flood, Amalek, and God's Book]]
 
 ## Notes
 

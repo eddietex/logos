@@ -184,3 +184,9 @@ Source: stored WEB 2 Kings 18:15; 20:12–21. WEB 2 Chronicles 32:23–33 checke
 Sources: stored WEB 2 Kings 16:20; 17:18; 18:1–13; 23:22. WEB 2 Chronicles 28:16–27; 29:1–36; 30:1–27; 31:1–21; 32:1
 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13: lemma 7919 in Kings only 1 Kings 2:3; 2 Kings 18:7.
+
+### The next reign
+
+Manasseh's reign is set side by side on [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Both books open
+it by undoing the father: *he built again the high places which Hezekiah his father had destroyed* (2 Kings 21:3; *had
+broken down*, 2 Chronicles 33:3). See [[Manasseh King of Judah]].

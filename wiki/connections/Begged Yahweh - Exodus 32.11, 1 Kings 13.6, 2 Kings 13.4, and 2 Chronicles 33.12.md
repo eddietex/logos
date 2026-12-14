@@ -47,3 +47,9 @@ Sources: stored WEB Exodus 32:4, 11–14, 20, 28; 1 Kings 12:28–33; 13:1–6, 
 Chronicles 33:12–13 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13: lemma 2470 with 6440 in eighteen verses, three of them not the idiom but *ḥālâ*, *be sick*, beside *face* (2 Kings 13:14;
 Nehemiah 2:2; Malachi 1:8).
+
+### Kings' Manasseh — 2 Kings 21:1–18
+
+The Kings account of the reign, [[Manasseh King of Judah]], has no prayer: no *begged*, no distress, no hearing. The only words in the
+pericope are Yahweh's, by the prophets (21:10–15). The *ḥillâ* of 2 Chronicles 33:12 belongs to Chronicles' account
+alone; see [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

@@ -72,3 +72,12 @@ Source: stored WEB 2 Kings 20:16–19; 21:10–15; 23:27; 24:2–3, 10–16; 25:
 33:11; Daniel 1:1–4 checked at bible-api.com (`translation=web`), 2026-12-14; not stored. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14: lemma 5631 with 4428 and 894, and with 1964; lemma 5375 with 894; occurrence claims
 cover those files.
+
+### 2 Kings 21:10–15 now ingested
+
+The next word against Judah, in [[Manasseh King of Judah]], does not name Babylon. It names the city and the remnant: *I will wipe Jerusalem
+as a man wipes a dish*, and *I will cast off the remnant of my inheritance, and deliver them into the hands of their
+enemies* (21:13–14). Isaiah's word to Hezekiah took the treasures and some sons; this one takes the city. Chronicles has
+Manasseh himself *carried … to Babylon* (2 Chronicles 33:11); Kings does not. See
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]]. Source: stored WEB 2 Kings 20:17–18;
+21:13–14. WEB 2 Chronicles 33:11 checked at bible-api.com (`translation=web`), 2026-12-14.

@@ -1646,6 +1646,20 @@ them in the days of Hezekiah* (2 Chronicles 32:25–26, 31). Recorded as a diffe
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:25–26, 31 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *I will wipe Jerusalem as a man wipes a dish* — 2 Kings 21:10–15
+
+The sentence on Judah is given here, a reign before Josiah and four chapters before the fall. It is built of earlier
+words: *Behold, I bring such evil*, said to Jeroboam's and Ahab's houses (1 Kings 14:10; 21:21); *both his ears will
+tingle*, said against Eli's house (1 Samuel 3:11); *the line of Samaria, and the plummet of Ahab's house*, the measures
+of two judgments already done; *I will wipe*, *māḥâ*, the verb of the flood (Genesis 6:7), used in Kings otherwise only
+for the word Yahweh *didn't say* of Israel (14:27); and *I will cast off the remnant of my inheritance* (21:14), against
+*Yahweh won't … forsake his inheritance* (Psalm 94:14). Its cause is Manasseh (21:11), and the people *since the day
+their fathers came out of Egypt* (21:15). See [[Manasseh King of Judah]], [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]],
+[[The Line and the Plummet - 2 Kings 21.13, Isaiah 28.17, and Lamentations 2.8]], and
+[[Cast Off My Inheritance - Psalm 94.14, Jeremiah 12.7, and 2 Kings 21.14]]. Source: stored WEB Genesis 6:7; 1 Samuel
+3:11; 1 Kings 14:10; 21:21; 2 Kings 14:27; 21:10–15. WEB Psalm 94:14 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2147,6 +2161,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[Hezekiah King of Judah]] — 2 Kings 18:11–12; the exile's reason in one verse.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28, 35; the hook and the bridle; the camp struck in one night.
 - [[Envoys from Babylon]] — 2 Kings 20:17–19; *carried to Babylon*; a judgment deferred past the king's days.
+- [[Manasseh King of Judah]] — 2 Kings 21:10–15; the line, the plummet, the dish, the remnant cast off.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

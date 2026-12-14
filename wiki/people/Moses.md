@@ -2466,6 +2466,7 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
   24:16 quoted.
 - [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]]
 - [[Hezekiah King of Judah]] — 2 Kings 18:4, 6, 12; *the bronze serpent that Moses had made*; *Moses the servant of Yahweh*
+- [[Manasseh King of Judah]] — 2 Kings 21:8; *all the law that my servant Moses commanded them*
 
 ## Related people
 

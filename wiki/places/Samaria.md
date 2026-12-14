@@ -284,6 +284,14 @@ makes the same comparison, *shall I not, as I have done to Samaria and her idols
 Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *The line of Samaria* — 2 Kings 21:13
+
+Samaria is named in the pericope only as a measure: *I will stretch over Jerusalem the line of Samaria, and the plummet
+of Ahab's house* (21:13). The city whose fall Kings explained at length (17:5–23) becomes the standard by which
+Jerusalem will be judged. *Qāw*, the measuring line, and *mišqeleṯ*, the plummet, stand together in the WLC only here
+and at Isaiah 28:17. See [[Manasseh King of Judah]] and [[The Line and the Plummet - 2 Kings 21.13, Isaiah 28.17, and Lamentations 2.8]].
+Source: stored WEB 2 Kings 17:5–23; 21:13. WEB Isaiah 28:17 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 
 - [[The Man of God from Judah]] — 1 Kings 13:32; *all the houses of the high places which are in the cities of Samaria*
@@ -328,6 +336,7 @@ files, 2026-12-13.
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–41; *the cities of Samaria instead of the children of Israel*; *the Samaritans*
 - [[Hezekiah King of Judah]] — 2 Kings 18:9–12; the fall told a second time
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Have they delivered Samaria out of my hand?*
+- [[Manasseh King of Judah]] — 2 Kings 21:13; *the line of Samaria*.
 
 ## Related places
 

@@ -977,6 +977,17 @@ toward which, and in which, a king in danger prays (1 Kings 8:29–30, 44–45).
 Source: stored WEB 1 Kings 6:23–28; 8:6–7, 29–30, 44–45; 2 Kings 19:1, 14–15. WEB Isaiah 37:14–16 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *In the house of which Yahweh said* — 2 Kings 21:4–7
+
+The house is quoted to twice in four verses: *of which Yahweh said, "I will put my name in Jerusalem"* (21:4), and
+*In this house, and in Jerusalem, which I have chosen out of all the tribes of Israel, will I put my name forever*
+(21:7), a quotation that joins the promise of 1 Kings 9:3 to the chosen city of 1 Kings 11:36 and 14:21. Into that
+house Manasseh puts altars, altars *for all the army of the sky in the two courts*, and *the engraved image of
+Asherah*. He *set* the image (*wayyāśem*) where Yahweh *set* (*ʾāśîm*) his name — one verb, *śîm*, in one verse. The
+promise's condition follows: *if only they will observe to do* (21:8), the *if* of 1 Kings 9:4–7. See [[Manasseh King of Judah]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 9:3–7;
+11:36; 14:21; 2 Kings 21:4–8.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1163,6 +1174,7 @@ Source: stored WEB 1 Kings 6:23–28; 8:6–7, 29–30, 44–45; 2 Kings 19:1, 1
 - [[Jotham King of Judah]] — 2 Kings 15:35; *He built the upper gate of Yahweh's house*.
 - [[Ahaz King of Judah]] — 2 Kings 16:8, 10–18; the treasuries; the altar from Damascus; the bronze altar moved; the bases and the sea.
 - [[Hezekiah's Prayer]] — 2 Kings 19:14–15; the letter spread in Yahweh's house; *who sit above the cherubim*.
+- [[Manasseh King of Judah]] — 2 Kings 21:4–8; altars in the house and its two courts; the image set where the name was set.
 
 ## Related themes
 

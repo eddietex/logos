@@ -164,6 +164,15 @@ all the army of the sky, and served Baal* (17:16). Jehu had *destroyed Baal out 
 kingdom's whole history, not its last reign. See [[Why Israel Was Exiled]] and
 [[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB 2 Kings 10:28; 17:16.
 
+### *He raised up altars for Baal* — 2 Kings 21:1–18
+
+Baal's altars return to Judah under Manasseh, *as Ahab king of Israel did* (21:3), a generation after Jehu *destroyed
+Baal out of Israel* (10:28) and the house of Baal in Jerusalem fell with Athaliah (11:18). Kings says *altars* in the
+plural and names no house of Baal for him; Chronicles has *altars for the Baals* (2 Chronicles 33:3). Jeremiah's *the
+high places of Baal, to burn their sons in the fire for burnt offerings to Baal* (Jeremiah 19:5) joins Baal to the
+children, which Kings does not. See [[Manasseh King of Judah]]. Source: stored WEB 2 Kings 10:28; 11:18; 21:3. WEB 2 Chronicles 33:3; Jeremiah
+19:5 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 
 - **Judges 2:11–13** — the new generation serves *the Baals*; they abandon Yahweh and serve *Baal and
@@ -215,6 +224,7 @@ kingdom's whole history, not its last reign. See [[Why Israel Was Exiled]] and
 - [[From One End to Another - 2 Kings 10.21 and 21.16]]
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:18; *the house of Baal*; *Mattan the priest of Baal*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:16; *served Baal*, among the reasons for the fall.
+- [[Manasseh King of Judah]] — 2 Kings 21:3; *altars for Baal … as Ahab king of Israel did*
 
 ## Related people
 - [[Ashtoreth (deity)]] — the goddess named beside him (2:13).

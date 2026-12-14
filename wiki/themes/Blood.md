@@ -580,6 +580,17 @@ and the blood of his sons* (9:26). 1 Kings 21 mentions no sons. The blood of the
 his body is thrown on the plot. See [[Jehu Kills Joram and Ahaziah]] and [[Naboth the Jezreelite]]. Source: stored WEB 1
 Kings 21:1–19; 2 Kings 9:7, 24–26.
 
+### *Innocent blood … from one end to another* — 2 Kings 21:16
+
+*Moreover Manasseh shed innocent blood very much, until he had filled Jerusalem from one end to another* (21:16). The
+law's cities of refuge existed *so that innocent blood will not be shed in the middle of your land* (Deuteronomy
+19:10). *Shed innocent blood* is in Kings only here and at the fall, *for he filled Jerusalem with innocent blood, and
+Yahweh would not pardon* (24:4). Whose blood it was is not said; Psalm 106:38 sets the phrase beside children
+sacrificed, and Jeremiah 19:4–5 beside the burning of sons. See [[Manasseh King of Judah]] and
+[[From One End to Another - 2 Kings 10.21 and 21.16]]. Source: stored WEB Deuteronomy 19:10; 2 Kings 21:16; 24:4. WEB
+Psalm 106:38; Jeremiah 19:4–5 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -707,6 +718,7 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[The Death of Ahab]] — 1 Kings 22:35–38; *the blood ran out of the wound into the bottom of the chariot*; *the dogs
   licked up his blood*.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:26; *the blood of Naboth, and the blood of his sons*.
+- [[Manasseh King of Judah]] — 2 Kings 21:16; innocent blood filling Jerusalem.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

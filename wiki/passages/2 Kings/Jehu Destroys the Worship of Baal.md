@@ -315,6 +315,7 @@ well* names *Ahab's house*, not the house of Baal (10:30).
   23:17 *(WEB checked)*
 - [[Zechariah and Shallum]] (15:8–12) — the fourth generation, and the promise quoted at its end
 - [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]] — *Yahweh began to cut away parts of Israel* (10:32), and its pair in Jotham's reign
+- [[Manasseh King of Judah]] (21:3, 16) — altars for Baal again; Jerusalem filled *from one end to another*
 
 ## Notes
 

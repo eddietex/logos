@@ -1218,6 +1218,15 @@ Source: stored WEB Deuteronomy 12:31; 2 Kings 17:17, 31–36. Hebrew WLC (OpenSc
 See [[Hezekiah King of Judah]]. Source: stored WEB 1 Kings 3:3; 2 Kings 15:4, 35; 16:4; 17:11; 18:4. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *He made his son to pass through the fire* — 2 Kings 21:6
+
+Manasseh does what Ahaz did (16:3) and what Israel was exiled for (17:17); the law forbade it first in its list of
+the nations' abominations (Deuteronomy 18:10) and as giving a child *to Molech* (Leviticus 18:21). Kings names no god
+and no place; Chronicles has *his children … in the valley of the son of Hinnom* (2 Chronicles 33:6), and Jeremiah
+*to burn their sons and their daughters in the fire* (Jeremiah 7:31). See [[Manasseh King of Judah]] and
+[[Child Sacrifice and the Redemption of the Firstborn]]. Source: stored WEB Leviticus 18:21; Deuteronomy 18:10; 2 Kings
+16:3; 17:17; 21:6. WEB 2 Chronicles 33:6; Jeremiah 7:31 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1532,6 +1541,7 @@ See [[Hezekiah King of Judah]]. Source: stored WEB 1 Kings 3:3; 2 Kings 15:4, 35
 - [[Why Israel Was Exiled]] — 2 Kings 17:11, 17; children through the fire; incense in the high places.
 - [[The Resettlement of Samaria]] — 2 Kings 17:31–36; children burned to the gods of Sepharvaim; *you shall sacrifice to him*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; incense burned to the bronze serpent.
+- [[Manasseh King of Judah]] — 2 Kings 21:6; *made his son to pass through the fire*.
 
 ## Related themes
 

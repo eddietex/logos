@@ -17,9 +17,20 @@ Called the valley of the son of Hinnom and the valley of Hinnom in verse 8. The 
 
 Source: stored WEB Joshua 15:1–12. No precise modern location or unstated biography is asserted.
 
+### *In the valley of the son of Hinnom* — 2 Chronicles 33:6
+
+Kings says only that Manasseh *made his son to pass through the fire* (2 Kings 21:6), with no place. Chronicles names
+it: *He also made his children to pass through the fire in the valley of the son of Hinnom* (2 Chronicles 33:6), as it
+did for Ahaz (28:3). Jeremiah puts *the high places of Topheth* in the same valley, *to burn their sons and their
+daughters in the fire* (Jeremiah 7:31; 32:35), and Josiah will defile Topheth *that no man might make his son or his
+daughter to pass through the fire to Molech* (2 Kings 23:10, stored WEB; not yet ingested). See [[Manasseh King of Judah]] and
+[[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 21:6; 23:10. WEB 2
+Chronicles 28:3; 33:6; Jeremiah 7:31; 32:35 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Borders of Judah]] — Joshua 15:1–12.
+- [[Manasseh King of Judah]] — not named; Chronicles places Manasseh's children passed through the fire here (2 Chronicles 33:6)
 
 ## Related places
 - [[The Salt Sea]] and [[The Great Sea]] — eastern and western limits of the allotment.

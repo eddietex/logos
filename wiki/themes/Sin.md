@@ -1024,6 +1024,14 @@ verdict's refrain, said of king after king, is now said of the people. Between t
 [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB Genesis 20:9; Exodus 32:21, 30–31; 2 Kings
 17:7, 19–22.
 
+### *He made Judah to sin* — 2 Kings 21:11–17
+
+The formula Kings attached to Jeroboam, *who made Israel to sin*, is laid on a king of Judah for Judah: *has also made
+Judah to sin with his idols* (21:11), and *his sin with which he made Judah to sin* (21:16). The closing frame alone
+among the rest-of-the-acts formulas names *his sin that he sinned* (21:17). The charge then widens to the people,
+*since the day their fathers came out of Egypt* (21:15). See [[Manasseh King of Judah]] and
+[[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB 2 Kings 21:1–18.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1362,6 +1370,7 @@ verdict's refrain, said of king after king, is now said of the people. Between t
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:2, 6, 11; *the sins of the house of Jeroboam*; *Nevertheless they didn't depart*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:24; *he didn't depart from all the sins of Jeroboam the son of Nebat*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7, 21–22; *had sinned*; *a great sin*; the people in *all the sins of Jeroboam*.
+- [[Manasseh King of Judah]] — 2 Kings 21:11, 16–17; *made Judah to sin*; *his sin that he sinned*.
 
 ## Related themes
 

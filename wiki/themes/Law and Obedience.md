@@ -1851,6 +1851,14 @@ commanded, and would not hear it or do it* (18:12). *Wəlōʾ šāmʿû wəlōʾ
 will hear it, and do it* (Deuteronomy 5:27), with both verbs denied. See [[Hezekiah King of Judah]]. Source: stored WEB
 Deuteronomy 5:27; 2 Kings 18:6, 12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *If only they will observe* — 2 Kings 21:8–9
+
+*If only they will observe to do according to all that I have commanded them, and according to all the law that my
+servant Moses commanded them. But they didn't listen* (21:8–9). The verses set the law against a reign that breaks the
+law's list of forbidden arts item by item (21:6; Deuteronomy 18:10–11). The next reign but one turns on *the book of the
+law* found in the house (22:8, stored WEB; not yet ingested). See [[Manasseh King of Judah]]. Source: stored WEB Deuteronomy 18:10–11; 2 Kings
+21:6–9; 22:8.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2256,6 +2264,7 @@ Deuteronomy 5:27; 2 Kings 18:6, 12. Hebrew WLC (OpenScriptures morphhb), all 39 
 - [[Why Israel Was Exiled]] — 2 Kings 17:13–19; *according to all the law*; the statutes of the nations against Yahweh's.
 - [[The Resettlement of Samaria]] — 2 Kings 17:26–40; *the law of the god of the land*; *the statutes, or the ordinances, or the law, or the commandment*; *they did not listen*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:6, 12; *kept his commandments, which Yahweh commanded Moses*; *would not hear it or do it*.
+- [[Manasseh King of Judah]] — 2 Kings 21:8–9; *if only they will observe … But they didn't listen*.
 
 ## Related themes
 

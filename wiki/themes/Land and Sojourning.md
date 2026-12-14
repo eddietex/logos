@@ -1402,6 +1402,13 @@ people's exile follows in 24:14–16 and 25:11 (stored WEB; not yet ingested). S
 
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *I will not cause the feet of Israel to wander any more* — 2 Kings 21:8
+
+The promise Manasseh's image violates included the land: *I will not cause the feet of Israel to wander any more out
+of the land which I gave their fathers, if only they will observe to do* (21:8). Nathan's *be moved no more* (2 Samuel
+7:10) had no *if*; this one does, and the next sentence is *But they didn't listen* (21:9). The oracle then gives the
+remnant *into the hands of their enemies* (21:14). See [[Manasseh King of Judah]]. Source: stored WEB 2 Samuel 7:10; 2 Kings 21:8–14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1916,6 +1923,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[The Resettlement of Samaria]] — 2 Kings 17:24–28; *they possessed Samaria*; *the law of the god of the land*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:31–32; *a land like your own land*; Deuteronomy's good land offered as exile.
 - [[Envoys from Babylon]] — 2 Kings 20:17–18; Babylon first named as the place of Judah's exile.
+- [[Manasseh King of Judah]] — 2 Kings 21:8, 14; the feet that will not wander, *if only*; the remnant given to enemies.
 
 ## Related themes
 

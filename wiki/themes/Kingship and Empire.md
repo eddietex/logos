@@ -1931,6 +1931,15 @@ reign has already named the empire that will end the line's rule in Jerusalem (2
 
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Fifty-five years without a story — 2 Kings 21:1–18
+
+The longest reign in Kings, fifty-five years (21:1), longer than Azariah's fifty-two (15:2), is given only a frame, a
+list, and an oracle. It is the first reign of Judah since Rehoboam's with no synchronism, Israel's kings being gone, and no foreign
+power is named in it; Chronicles alone tells of *the king of Assyria* taking Manasseh to Babylon (2 Chronicles 33:11).
+The frame closes, unusually, on *his sin that he sinned* (21:17). See [[Manasseh King of Judah]] and
+[[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 15:2; 18:1; 21:1–18. WEB 2
+Chronicles 33:11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2328,6 +2337,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the kings of Assyria, the kings that are gone, and *all the kingdoms of the earth*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28–37; the great king turned back and killed; *Esar Haddon his son reigned in his place*.
 - [[Envoys from Babylon]] — 2 Kings 20:20–21; *all his might*; the pool and the conduit; *Manasseh his son reigned in his place*.
+- [[Manasseh King of Judah]] — 2 Kings 21:1, 17–18; the longest reign; no synchronism; *Amon his son reigned in his place*.
 
 ## Related themes
 

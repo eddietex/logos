@@ -1106,6 +1106,13 @@ wonder that was done in the land* (2 Chronicles 32:31). See [[Envoys from Babylo
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. WEB 2 Chronicles 32:31 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *More than the nations did* — 2 Kings 21:2–11
+
+The verdict on Manasseh measures Judah by the nations the land was taken from: *after the abominations of the nations
+whom Yahweh cast out* (21:2), *more than the nations did whom Yahweh destroyed* (21:9), *above all that the Amorites
+did, who were before him* (21:11). The nations were driven out *because of these abominations* (Deuteronomy 18:12);
+Judah has done more. See [[Manasseh King of Judah]] and [[The Amorites]]. Source: stored WEB Deuteronomy 18:9–12; 2 Kings 21:2, 9, 11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1509,6 +1516,7 @@ Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *the gods of the nations*; Judah offered a place among the conquered.
 - [[Hezekiah's Prayer]] — 2 Kings 19:15, 19; *you are the God … of all the kingdoms of the earth*; *that all the kingdoms of the earth may know*.
 - [[Envoys from Babylon]] — 2 Kings 20:12–18; a king of Babylon's envoys *from a far country*; Babylon named as Judah's exile.
+- [[Manasseh King of Judah]] — 2 Kings 21:2, 9, 11; worse than the nations cast out.
 
 ## Related themes
 

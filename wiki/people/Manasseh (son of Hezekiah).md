@@ -11,9 +11,20 @@ bare title until this page was created and was renamed in the same pass.*
 ## Overview
 
 King of Judah after his father [[Hezekiah]]: *Hezekiah slept with his fathers, and Manasseh his son reigned in his
-place* (2 Kings 20:21). He enters the wiki by that closing formula; his own reign, *twelve years old when he began to
-reign, and he reigned fifty-five years in Jerusalem*, is 2 Kings 21:1–18 (stored WEB; not yet ingested). His mother is
-*Hephzibah* (21:1).
+place* (2 Kings 20:21). He enters the wiki by that closing formula. His own reign, *twelve years old when he began to
+reign, and he reigned fifty-five years in Jerusalem*, the longest in Kings, is [[Manasseh King of Judah]] (21:1–18). His
+mother is [[Hephzibah]] (21:1), his son and heir [[Amon (son of Manasseh)]] (21:18).
+
+Kings tells no event of his reign. It lists what he did — the high places his father destroyed built again, altars for
+Baal and an Asherah *as Ahab king of Israel did*, the army of the sky worshiped, altars in Yahweh's house and its two
+courts, his son passed through the fire, the forbidden arts, the image of Asherah set in the house of the name — and
+says he *seduced* the people *to do that which is evil more than the nations did* (21:2–9). The unnamed prophets'
+word makes him the cause of Jerusalem's fall (21:10–15), and Kings repeats the cause at each stage of the end (23:26;
+24:3–4), as Jeremiah does (15:4). He *shed innocent blood very much* (21:16), and is buried *in the garden of his own
+house, in the garden of Uzza* (21:18). Chronicles adds a captivity in Babylon, a prayer, a return, and a reform
+(2 Chronicles 33:11–17), which Kings does not tell; the two portraits are set side by side on
+[[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]], with one point flagged as a tension: who removed his
+altars from the temple courts (2 Kings 23:12; 2 Chronicles 33:15).
 
 His name, *Mənaššeh*, is the name of Joseph's firstborn, given because *God has made me forget all my toil* (Genesis
 41:51), and of the northern tribe. No other king of Judah bears the name of a northern tribe. Kings does not say why he
@@ -32,13 +43,46 @@ and not as the fulfilment of 20:18. See [[Envoys from Babylon]].
 Source: stored WEB Genesis 41:51; 2 Kings 20:6, 18, 21; 21:1. WEB 2 Chronicles 32:33; 33:11 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *He did that which was evil in Yahweh's sight* — 2 Kings 21:1–18
+
+The verdict is the worst in Kings. It begins with *the abominations of the nations whom Yahweh cast out* (21:2), the
+phrase used of Rehoboam's Judah and Ahaz (1 Kings 14:24; 2 Kings 16:3), and ends *above all that the Amorites did*
+(21:11), past Ahab's *according to all that the Amorites did* (1 Kings 21:26). Every item of the list has been charged
+before, to Ahab, to Israel, or to Ahaz; Manasseh gathers them, and undoes his father: *he built again the high places
+which Hezekiah his father had destroyed* (21:3). He is the first king of Judah charged with having *made Judah to sin*
+(21:11, 16), the formula of Jeroboam. Of the arts the law forbids, he practices five, in the law's order (21:6;
+Deuteronomy 18:10–11). He sets *the engraved image of Asherah* in the house of which Yahweh said *will I put my name
+forever* (21:7). Kings names no prophet in his reign, no foreign power, and no word of his own. The innocent blood is
+charged outside the oracle (21:16), and only the fall's account picks it up: *for he filled Jerusalem with innocent
+blood, and Yahweh would not pardon* (24:4). Whose blood it was is not said; the tradition that Isaiah was among those
+killed is reported, not adopted. His burial *in the garden of his own house* (21:18) is the first of a king of Judah
+outside David's city. See [[Manasseh King of Judah]],
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]], and [[The Garden of Uzza]].
+
+Kings and Chronicles part after the list. Chronicles: *the captains of the army of the king of Assyria … carried him to
+Babylon. When he was in distress, he begged Yahweh his God, and humbled himself greatly … Then Manasseh knew that Yahweh
+was God* (2 Chronicles 33:11–13). Kings has none of it. Recorded as Chronicles' account; flagged as a tension only where
+the accounts touch the same act, the altars in the courts (2 Kings 23:12; 2 Chronicles 33:15). The Prayer of Manasseh
+is outside the stored texts and not used.
+
+Source: stored WEB Deuteronomy 18:10–11; 1 Kings 14:24; 21:26; 2 Kings 16:3; 21:1–26; 23:12, 26; 24:3–4. WEB 2
+Chronicles 33:1–20; Jeremiah 15:4 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 20:21, [[Envoys from Babylon]]
-- 2 Kings 21:1–18; 2 Chronicles 33:1–20 *(not yet ingested)* — his reign, his sins, the prophets' word against
-  Jerusalem; in Chronicles his captivity in Babylon and his repentance
+- Reigns fifty-five years; rebuilds the high places, serves Baal and the army of the sky, passes his son through the
+  fire; the prophets' word against Jerusalem; innocent blood; buried in the garden of Uzza — 2 Kings 21:1–18,
+  [[Manasseh King of Judah]]
+- 2 Chronicles 33:1–20 *(not yet ingested; WEB checked)* — the same reign, with his captivity in Babylon, his
+  repentance, and his reform
+- Named as the cause of the fall — 2 Kings 23:26; 24:3–4; Jeremiah 15:4 *(not yet ingested)*
 
 ## Appears in
 - [[Envoys from Babylon]] — 2 Kings 20:21; *Manasseh his son reigned in his place*
+- [[Manasseh King of Judah]] — 2 Kings 21:1–18; his reign
+- [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]] — the reign in Kings and Chronicles
+- [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]] — the cause of the fall
 - [[Hezekiah's Illness]] — 2 Kings 20:6; 21:1; not named; born within the fifteen years
 - [[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] — 2 Chronicles 32:33
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]] — 2 Chronicles 33:11
@@ -46,8 +90,16 @@ Source: stored WEB Genesis 41:51; 2 Kings 20:6, 18, 21; 21:1. WEB 2 Chronicles 3
 ## Related people
 - [[Hezekiah]] — his father (20:21)
 - [[Manasseh (son of Joseph)]] — whose name he bears
+- [[Hephzibah]] — his mother (21:1)
+- [[Amon (son of Manasseh)]] — his son and heir (21:18)
 - [[Josiah (son of Amon)]] — his grandson (21:24)
+- [[Ahab (son of Omri)]] — *as Ahab king of Israel did*; *the plummet of Ahab's house* (21:3, 13)
 
 ## Themes associated
 - [[Kingship and Empire]] — *reigned in his place* (20:21)
 - [[Names and Naming]] — a king of Judah with the name of a northern tribe
+- [[Idolatry]] — the high places, Baal, the Asherah, the army of the sky, the image in the house (21:3–7)
+- [[Judgment]] — the sentence on Jerusalem *because Manasseh … has done these abominations* (21:11–15)
+- [[Blood]] — *shed innocent blood very much* (21:16)
+- [[Sacrifice and Offering]] — *made his son to pass through the fire* (21:6)
+- [[Burial and the Grave]] — buried in the garden of his own house (21:18)

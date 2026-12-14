@@ -120,6 +120,17 @@ poles as the reason Israel would be scattered *beyond the River* (1 Kings 14:15)
 [[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]]. Source: stored WEB 1 Kings
 14:15; 2 Kings 13:6; 17:10, 16.
 
+### *The engraved image of Asherah* — 2 Kings 21:1–18
+
+Manasseh *made an Asherah, as Ahab king of Israel did* (21:3), and then *set the engraved image of Asherah that he had
+made in the house* of the name (21:7). *Pesel hāʾăšērâ* is in the WLC only at 21:7; Chronicles' copy has *the engraved
+image of the idol* (2 Chronicles 33:7) and the plural *Asheroth* at 33:3. The Asherah Hezekiah *cut down* (18:4) is the
+first thing his son replaces; Josiah *brought out the Asherah from Yahweh's house* and burned it at the Kidron (23:6,
+stored WEB; not yet ingested). See [[Manasseh King of Judah]] and
+[[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 18:4; 21:3, 7; 23:6. WEB
+2 Chronicles 33:3, 7 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - **Exodus 34:13; Deuteronomy 7:5; 12:3** — the nations' Asherah poles to be cut down or burned.
@@ -151,6 +162,7 @@ poles as the reason Israel would be scattered *beyond the River* (1 Kings 14:15)
 - [[Elijah on Mount Carmel]] — 1 Kings 18:20–40; her prophets, summoned in 18:19, not named at the contest.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:6; *the Asherah also remained in Samaria*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:10, 16; *pillars and Asherah poles*; *made an Asherah*.
+- [[Manasseh King of Judah]] — 2 Kings 21:3, 7; *made an Asherah*; *the engraved image of Asherah* in the house
 
 ## Related people
 - [[Baal (deity)]] — named with her in Judges 3:7.

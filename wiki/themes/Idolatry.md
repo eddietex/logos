@@ -1079,6 +1079,19 @@ and in Isaiah 37:38 and is not said to do anything. One of the killers bears the
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *As Ahab king of Israel did* — 2 Kings 21:1–18
+
+Manasseh's reign is Kings' fullest list of idolatry for one king: the high places *which Hezekiah his father had
+destroyed* built again; *altars for Baal*; *an Asherah, as Ahab king of Israel did*; *all the army of the sky*
+worshiped and served; altars *in Yahweh's house* and *in the two courts*; and *the engraved image of Asherah* set in the
+house of the name (21:3–7). The charge ends *made Judah to sin with his idols* (*gillûlîm*, 21:11). Each item has been
+charged before — to Ahab (1 Kings 16:32–33), to Israel (17:16), to Ahaz (16:3) — and here they are gathered in one
+reign. The verdict's frame is the nations: *after the abominations of the nations whom Yahweh cast out* (21:2), and
+*more than the nations did whom Yahweh destroyed* (21:9). See [[Manasseh King of Judah]],
+[[An Altar for Baal and an Asherah - Judges 6.25, 1 Kings 16.32-33, and 2 Kings 21.3]], and
+[[Served Baal and Worshiped Him - Deuteronomy 17.3, 1 Kings 16.31, and 22.53]]. Source: stored WEB 1 Kings 16:32–33;
+2 Kings 16:3; 17:16; 21:2–11.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1283,6 +1296,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *Where are the gods of Hamath …?*; Yahweh counted among the gods of the lands.
 - [[Hezekiah's Prayer]] — 2 Kings 19:17–18; *they were no gods, but the work of men's hands, wood and stone*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:37; *in the house of Nisroch his god*.
+- [[Manasseh King of Judah]] — 2 Kings 21:2–11; the high places rebuilt, Baal, the Asherah, the army of the sky, the image in the house.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

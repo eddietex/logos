@@ -197,3 +197,11 @@ him in the ascent of the tombs of the sons of David. All Judah and the inhabitan
 death* (2 Chronicles 32:33). Recorded as a difference; the wiki does not read the silence in Kings as a judgment. See
 [[Envoys from Babylon]]. Source: stored WEB 2 Kings 16:20; 20:21; 21:18. WEB 2 Chronicles 32:33 checked at
 bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 21:18 — Manasseh, in the garden of his own house
+
+*Manasseh slept with his fathers, and was buried in the garden of his own house, in the garden of Uzza; and Amon his son
+reigned in his place* (21:18). He sleeps with his fathers but is not buried with them: the first king of Judah in Kings
+buried outside David's city, and Amon follows him there (21:26). *Bury* with *garden* is in the WLC only in these two
+verses. Chronicles: *they buried him in his own house* (2 Chronicles 33:20). See [[Manasseh King of Judah]] and [[The Garden of Uzza]].
+Source: stored WEB 2 Kings 21:18, 26. WEB 2 Chronicles 33:20 checked at bible-api.com (`translation=web`), 2026-12-14.

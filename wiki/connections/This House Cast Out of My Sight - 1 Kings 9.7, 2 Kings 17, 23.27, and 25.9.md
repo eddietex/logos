@@ -15,7 +15,7 @@ tags: [connection]
 - [[Why Israel Was Exiled]] — **2 Kings 17:18–23** — *Yahweh … removed them out of his sight. There was none left
   but the tribe of Judah only … until Yahweh removed Israel out of his sight, as he said by all his servants the
   prophets*
-- **2 Kings 21:7–8** *(not yet ingested; WEB checked)* — Manasseh's image *in the house of which Yahweh said … "In this
+- [[Manasseh King of Judah]] — **2 Kings 21:7–8** — Manasseh's image *in the house of which Yahweh said … "In this
   house, and in Jerusalem … will I put my name forever"*
 - **2 Kings 23:26–27** *(not yet ingested; WEB checked)* — *I will also remove Judah out of my sight, as I have removed
   Israel, and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said, "My name
@@ -88,3 +88,12 @@ table's later rows, Judah's (23:27; 24:3, 20), are already in view. *Hēsîr …
 23; 23:27; 24:3; Jeremiah 32:31 has it of Jerusalem. Source: stored WEB 2 Kings 13:23; 17:18–23; 23:27; 24:3, 20. WEB
 Jeremiah 32:31 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
+
+### 2 Kings 21:7–8 now ingested
+
+In [[Manasseh King of Judah]] the promise is quoted at its fullest — *In this house, and in Jerusalem, which I have chosen out of all the
+tribes of Israel, will I put my name forever* — with the land added, *I will not cause the feet of Israel to wander any
+more out of the land which I gave their fathers*, and the condition, *if only they will observe* (21:7–8). The verse
+joins 1 Kings 9:3's *to put my name there forever* to 1 Kings 14:21's city *chosen out of all the tribes*. Its *if* is
+9:4–7's, and the next verse is *But they didn't listen* (21:9). The casting off that 9:7 threatened is spoken in the same
+chapter, not of the house but of *the remnant of my inheritance* (21:14), and of the house itself at 23:27. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

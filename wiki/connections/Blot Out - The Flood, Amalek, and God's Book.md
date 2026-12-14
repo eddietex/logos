@@ -25,6 +25,7 @@ tags: [connection]
   will blot out his name from under the sky"* — [[The Covenant in Moab and the Hidden Things]]
 - **Psalm 69:28** (69:29 Hebrew) — *"Let them be blotted out of the book of life, and not be written with the
   righteous"* *(not yet ingested)*
+- [[Manasseh King of Judah]] — **2 Kings 21:13** — *I will wipe Jerusalem as a man wipes a dish, wiping it and turning it upside down* — *ûmāḥîṯî … kaʾăšer yimḥeh … māḥâ* (stored WEB; WLC)
 
 ## Analysis
 
@@ -154,3 +155,13 @@ under Jeroboam son of Joash. In Kings the verb is otherwise only Jerusalem's sen
 wipes a dish* (21:13, stored WEB; not yet ingested), and Israel's end is told with another verb, *removed them out of
 his sight* (17:18, 23). Source: stored WEB Deuteronomy 9:14; 29:20; 2 Kings 14:27; 17:18, 23; 21:13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 21:13 — Jerusalem wiped as a dish
+
+*Māḥâ* is in Kings twice. *Yahweh didn't say that he would blot out the name of Israel from under the sky; but he saved
+them by the hand of Jeroboam the son of Joash* (14:27); and, in [[Manasseh King of Judah]], *I will wipe Jerusalem as a man wipes a dish,
+wiping it and turning it upside down* (21:13), the verb three times in one clause. What Yahweh did not say of Israel he
+says of Jerusalem. The image is not a book or a name but a dish, wiped and turned on its face; *ṣallaḥaṯ*, *dish*, is
+otherwise only the sluggard's (Proverbs 19:24; 26:15). Source: stored WEB 2 Kings 14:27; 21:13; Proverbs 19:24; 26:15.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 4229 in Kings only 2 Kings 14:27; 21:13; lemma 6747
+only 2 Kings 21:13; Proverbs 19:24; 26:15.
