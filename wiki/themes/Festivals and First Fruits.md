@@ -295,6 +295,19 @@ brought first fruits to the prophets for want of a lawful priest is a common rea
 Leviticus 2:14; 23:10–20; Numbers 18:13; Deuteronomy 18:4; 1 Kings 12:31; 2 Kings 4:42. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
+### *Keep the Passover … as it is written in this book of the covenant* — 2 Kings 23:21–23
+
+The only Passover in Kings, and the first narrated since Joshua's at Gilgal (Joshua 5:10). The king commands it from
+the book, *as it is written in this book of the covenant* (23:21), and the narrator ranks it: *Surely there was not
+kept such a Passover from the days of the judges who judged Israel, nor in all the days of the kings of Israel, nor of
+the kings of Judah; but in the eighteenth year of king Josiah, this Passover was kept to Yahweh in Jerusalem* (23:22–23).
+Deuteronomy alone requires the Passover *at the place which Yahweh your God shall choose* and not *within any of your
+gates* (16:5–6); Kings says *in Jerusalem*. Chronicles tells it at length (2 Chronicles 35:1–19) and has already told a
+Passover of Hezekiah, *since the time of Solomon … nothing like this* (30:26). **Flagged as a tension**, both claims
+recorded, on [[Josiah's Passover and Death]] and [[No Passover Like It - 2 Kings 23.22, 2 Chronicles 30.26, and 35.18]]. Source:
+stored WEB Deuteronomy 16:5–6; Joshua 5:10; 2 Kings 23:21–23. WEB 2 Chronicles 30:26; 35:1–19 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -348,6 +361,7 @@ morphhb), all 39 files, 2026-12-12.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:25; *three times per year*.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:32–33; a feast *in the eighth month … like the feast that is in Judah*.
 - [[A Hundred Men Fed]] — 2 Kings 4:42; *bread of the first fruits* brought to the man of God and given to the people.
+- [[Josiah's Passover and Death]] — 2 Kings 23:21–23; *Keep the Passover … as it is written in this book of the covenant*; *not … such a Passover from the days of the judges*.
 
 ## Related themes
 

@@ -14,7 +14,8 @@ tags: [connection]
 - [[Azariah King of Judah]] — **2 Kings 15:5** — *Jotham, the king's son was over the household, judging the people of the land*
 - [[Ahaz King of Judah]] — **2 Kings 16:15** — *the burnt offering of all the people of the land*
 - [[Amon King of Judah]] — **2 Kings 21:24** — *the people of the land killed all those who had conspired against king Amon; and the people of the land made Josiah his son king in his place*
-- **2 Kings 23:30, 35; 24:14; 25:3, 19** *(stored WEB; not yet ingested)* — Jehoahaz anointed and made king; Necho's tax; *the poorest people of the land* left; the famine; the muster and the sixty men
+- [[Josiah's Passover and Death]] — **2 Kings 23:30** — *The people of the land took Jehoahaz the son of Josiah, and anointed him, and made him king in his father's place*
+- **2 Kings 23:35; 24:14; 25:3, 19** *(stored WEB; not yet ingested)* — Necho's tax; *the poorest people of the land* left; the famine; the muster and the sixty men
 - **2 Chronicles 23:13, 20–21; 26:21; 33:25; 36:1; Jeremiah 1:18; 34:19; 37:2; 44:21; 52:6, 25; Ezekiel 7:27; 22:29; 45:22; 46:3, 9; Ezra 4:4; Haggai 2:4; Zechariah 7:5** *(not yet ingested)* — the phrase in the later books
 
 ## Analysis
@@ -34,3 +35,14 @@ tags: [connection]
 - See [[Amon (son of Manasseh)]], [[Josiah (son of Amon)]], [[Joash (son of Ahaziah)]], and [[Jotham (son of Azariah)]].
 
 Sources: stored WEB Genesis 23:7, 12; 42:6; Leviticus 4:27; 20:2, 4; Numbers 14:9; 2 Kings 11:14–20; 14:21; 15:5; 16:15; 21:23–24; 23:2–3, 30, 35; 24:14; 25:3, 19–21. WEB 2 Chronicles 33:25; 36:1; Jeremiah 1:18; Ezra 4:4 checked at bible-api.com (`translation=web`), 2026-12-14; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: singular *ʿam* (5971) in construct with *hāʾāreṣ* (776) in forty-seven verses, twelve of them in 2 Kings; with the hiphil of 4427 only 2 Kings 21:24; 23:30; 2 Chronicles 33:25; 36:1.
+
+### 2 Kings 23:30 now ingested
+
+In [[Josiah's Passover and Death]] the people of the land make the second of their two kings, and add what they did not do for
+Josiah: they *anointed him* (*wayyimšəḥû ʾōṯô*). It is the last anointing of a king in Kings, after Solomon (1 Kings
+1:39), Jehu (2 Kings 9:6), and Joash (11:12) — each at a break in the succession — and Chronicles' copy omits it (2
+Chronicles 36:1, WEB checked). They take [[Jehoahaz (son of Josiah)]], twenty-three, over his brother of twenty-five
+(23:31, 36, stored WEB; not yet ingested); why, Kings does not say. Within three months the king of Egypt will undo
+their choice (23:33–34). Source: stored WEB 1 Kings 1:39; 2 Kings 9:6; 11:12; 21:24; 23:30–36. WEB 2 Chronicles 36:1
+checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

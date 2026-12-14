@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[Jehu Kills Joram and Ahaziah]] — **2 Kings 9:27–28** — *He fled to Megiddo, and died there. His servants carried him
   in a chariot to Jerusalem, and buried him in his tomb with his fathers in David's city.* (stored WEB)
-- **2 Kings 23:29–30** *(stored WEB; not yet ingested)* — *Pharaoh Necoh killed him at Megiddo, when he had seen him.
+- [[Josiah's Passover and Death]] — **2 Kings 23:29–30** — *Pharaoh Necoh killed him at Megiddo, when he had seen him.
   His servants carried him in a chariot dead from Megiddo, and brought him to Jerusalem, and buried him in his own
   tomb.*
 - **2 Chronicles 35:22–24** *(not yet ingested; WEB checked)* — Josiah *came to fight in the valley of Megiddo. The
@@ -80,3 +80,15 @@ glosses it; as said of the burial rather than the death; or as a promise forfeit
 listen to the words of Neco from the mouth of God* (2 Chronicles 35:22) may imply — are reported, none adopted. Ahaziah,
 on the other side of this page's table, was promised nothing. Source: stored WEB 2 Kings 22:20; 23:29–30. WEB 2
 Chronicles 35:22 checked at bible-api.com (`translation=web`), 2026-12-12.
+
+### 2 Kings 23:29–30 now ingested — *dead from Megiddo*
+
+In [[Josiah's Passover and Death]] the second row of the table above is now ingested. Kings' *mēṯ mimməḡiddô*, *dead from Megiddo*, is
+the one word the Ahaziah verse lacks: Ahaziah *died there* before the chariot (9:27), and Josiah's death is told by the
+word for the body. **Flagged as a tension**, both claims recorded: Kings has him carried *dead from Megiddo* (23:30);
+Chronicles has him moved to *the second chariot*, *brought … to Jerusalem; and he died* (2 Chronicles 35:24). The
+proposals — *mēṯ* as *a dying man*, or Chronicles' clauses not in sequence — are reported, none adopted. Kings gives
+Josiah no wound and no archers, so in Kings the parallel with Ahab's *I am severely wounded* (1 Kings 22:34) belongs to
+Chronicles only. The *in peace* of 22:20 is restated on the passage page; the tension there stands. Source: stored WEB 1
+Kings 22:34; 2 Kings 9:27–28; 22:20; 23:29–30. WEB 2 Chronicles 35:23–24 checked at bible-api.com (`translation=web`),
+2026-12-14.

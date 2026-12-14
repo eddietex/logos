@@ -190,3 +190,12 @@ kept my covenant and my statutes … I will surely tear the kingdom from you* (1
 from Saul*: not in Solomon's days, and not the whole kingdom, *for David my servant's sake* (11:12–13). See
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 2 Samuel 7:14–15; 1 Kings
 11:11–13.
+
+### 2 Kings 23:27 now ingested
+
+In [[Josiah's Passover and Death]] Judah's removal is spoken: *I will also remove Judah out of my sight, as I have removed Israel, and
+I will cast off this city which I have chosen* (23:27). *The city which I have chosen* is the phrase of 1 Kings 11:32,
+36, the city kept *for David my servant's sake*; it is now cast off, and the house with it. Kings does not say the
+promise to David's line is ended: the people of the land make Josiah's son king in the same pericope (23:30), and the
+book will end with Jehoiachin, David's heir, alive in Babylon (25:27–30, stored WEB; not yet ingested). The flag above
+stands. Source: stored WEB 1 Kings 11:32, 36; 2 Kings 23:27, 30; 25:27–30.

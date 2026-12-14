@@ -224,7 +224,7 @@ same, *I will not bring the evil in his days* (1 Kings 21:29), and Hezekiah drew
 [[Gathered to His People]] and [[The Covenant Between the Pieces]].
 
 Josiah will die at thirty-nine, killed by Pharaoh Necoh at Megiddo, and be *carried … in a chariot dead from Megiddo*
-to Jerusalem and buried *in his own tomb* (23:29–30, stored WEB; not yet ingested). Whether that is a death *in peace*
+to Jerusalem and buried *in his own tomb* (23:29–30, [[Josiah's Passover and Death]]). Whether that is a death *in peace*
 the text does not say. **Flagged as a tension**, both claims recorded: Huldah's *you will be gathered to your grave in
 peace* (22:20), and the violent death at Megiddo (23:29). The readings proposed — that *in peace* means before the
 disaster and in his own tomb in Jerusalem rather than in exile, as the last clause of 22:20 glosses it; that it is said
@@ -340,5 +340,5 @@ Verified against the WLC (OpenScriptures morphhb), 2026-12-14; lemma numbers and
 WEB and the WLC agree in 22:1–20. Quotations from Jeremiah, Zephaniah, Isaiah 8:3, Nehemiah 6:14, and 2 Chronicles 34
 are WEB, checked at bible-api.com (`translation=web`), 2026-12-14, and not stored.
 
-Not yet ingested and referred to above: 2 Kings 23:21–30 (stored WEB); 2 Kings 25:18, 22 (stored WEB). 2 Kings 23:1–20 is
-now [[Josiah's Reform]].
+Not yet ingested and referred to above: 2 Kings 25:18, 22 (stored WEB). 2 Kings 23:1–20 is now [[Josiah's Reform]], and
+2 Kings 23:21–30 is now [[Josiah's Passover and Death]], where the tension over *in peace* is restated.

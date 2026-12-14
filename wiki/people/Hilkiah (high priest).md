@@ -41,20 +41,31 @@ king commanded Hilkiah the high priest, and the priests of the second order, and
 out of Yahweh's temple all the vessels that were made for Baal, for the Asherah, and for all the army of the sky* (23:4).
 The high priest who found the book carries out what it condemns, from the house where he found it. *The priests of the
 second order* (*kōhănê hammišneh*) are named only here; the word is the one that named Huldah's district (22:14). He is
-not named again in Kings except as the finder of the book (23:24). See [[Josiah's Reform]]. Source: stored WEB 2 Kings
+not named again in Kings except as the finder of the book (23:24, [[Josiah's Passover and Death]]). See [[Josiah's Reform]]. Source: stored WEB 2 Kings
 22:14; 23:2, 4, 24. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
+### *The book that Hilkiah the priest found* — 2 Kings 23:24
+
+His last mention in Kings is as the finder: the mediums, wizards, teraphim, and idols are removed *that he might confirm
+the words of the law which were written in the book that Hilkiah the priest found in Yahweh's house* (23:24). The title
+is *hakkōhēn*, *the priest*, as Shaphan named him to the king (22:10), not *the high priest* as at 22:4, 8 and 23:4. Chronicles names him among *the rulers of
+God's house* who give two thousand six hundred small livestock for the Passover (2 Chronicles 35:8). See
+[[Josiah's Passover and Death]]. Source: stored WEB 2 Kings 22:4, 8; 23:4, 24. WEB 2 Chronicles 35:8 checked at bible-api.com
+(`translation=web`), 2026-12-14.
 
 ## Timeline / key events
 - Counts the money for the temple repair — 2 Kings 22:4, [[The Book of the Law Found]]
 - Finds the book of the law and gives it to Shaphan — 2 Kings 22:8
 - Leads the delegation to Huldah — 2 Kings 22:12–14
 - Brings out the vessels of Baal, the Asherah, and the army of the sky at the king's command — 2 Kings 23:4, [[Josiah's Reform]]
+- Named as the finder of the book whose words the king confirms — 2 Kings 23:24, [[Josiah's Passover and Death]]
 
 ## Appears in
 - [[The Book of the Law Found]] — 2 Kings 22:4–14; *I have found the book of the law in Yahweh's house*
 - [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]
 - [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
 - [[Josiah's Reform]] — 2 Kings 23:4; *Hilkiah the high priest*, commanded to bring out the vessels
+- [[Josiah's Passover and Death]] — 2 Kings 23:24; *the book that Hilkiah the priest found in Yahweh's house*
 
 ## Related people
 - [[Josiah (son of Amon)]] — the king (22:3)

@@ -680,6 +680,16 @@ echo is the wiki's reading. See [[Isaiah's Answer and the Fall of Sennacherib]].
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Pharaoh Necoh king of Egypt went up* — 2 Kings 23:29
+
+A king of Egypt kills a king of Judah. *In his days Pharaoh Necoh king of Egypt went up against the king of Assyria to
+the river Euphrates; and king Josiah went against him; and Pharaoh Necoh killed him at Megiddo* (23:29). Shishak had
+taken Jerusalem's treasures (1 Kings 14:25–26) and Hoshea's appeal to So had brought Samaria's end (2 Kings 17:4); here
+Egypt marches through the land to the Euphrates, the bound of Abram's promise (Genesis 15:18), and the king who keeps
+the Passover of the exodus from it (23:21–23) is killed by its king. Necoh will choose Judah's next king (23:33–34,
+stored WEB; not yet ingested). See [[Necoh]] and [[Josiah's Passover and Death]]. Source: stored WEB Genesis 15:18; 1 Kings 14:25–26;
+2 Kings 17:4; 23:21–34.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -1054,6 +1064,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:21, 24; *the staff of this bruised reed*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:24; *all the rivers of Egypt*, *yəʾōrê māṣôr*.
 - [[Manasseh King of Judah]] — 2 Kings 21:15; *since the day their fathers came out of Egypt, even to this day* — the people's provocation dated from the exodus
+- Pharaoh Necoh goes up to the Euphrates and kills Josiah at Megiddo — 2 Kings 23:29, [[Josiah's Passover and Death]]
 
 ## Related places
 

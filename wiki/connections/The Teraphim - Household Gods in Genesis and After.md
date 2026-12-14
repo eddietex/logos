@@ -19,7 +19,7 @@ tags: [connection]
 - **1 Samuel 15:23** — *"stubbornness is as idolatry and teraphim"* — [[Saul Rejected over Amalek]]
 - **1 Samuel 19:11–17** — Michal puts *teraphim* in David's bed and tells her father's men he is sick —
   [[Michal Helps David Escape]]
-- **2 Kings 23:24** — Josiah purges *teraphim* along with mediums and household idols
+- [[Josiah's Passover and Death]] — **2 Kings 23:24** — Josiah purges *teraphim* along with mediums and household idols
 - **Ezekiel 21:21** — the king of Babylon at the crossroads, shaking arrows and consulting *teraphim*
 - **Hosea 3:4; Zechariah 10:2** — Israel left *"without ephod or teraphim"*, and *teraphim* that
   *"have spoken vanity"*
@@ -125,3 +125,12 @@ And Michal's teraphim are in the household of the king who was told *stubbornnes
 1 Samuel 19 says only *the teraphim*, in David's house (19:11, 13), so that part of the comparison is the wiki's
 inference, not the text's, and is recorded here rather than silently changed. See [[Michal Helps David Escape]]. Source: stored WEB Genesis 31:19–35;
 1 Samuel 15:23; 19:2, 11–17. Hebrew WLC (OpenScriptures morphhb), 2026-11-28.
+
+### 2 Kings 23:24 now ingested
+
+In [[Josiah's Passover and Death]] the *teraphim* are removed with *those who had familiar spirits, the wizards … and the idols, and all
+the abominations that were seen in the land of Judah and in Jerusalem*, *that he might confirm the words of the law*
+(23:24). It is their only appearance in Kings, and the list is of what was in houses rather than at the temple or the
+high places; Kings does not say whose they were. In the WLC *tərāp̄îm* is in fifteen verses. Source: stored WEB 2 Kings
+23:24. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 8655 in fifteen verses, in Kings only 2
+Kings 23:24.

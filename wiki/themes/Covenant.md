@@ -1006,6 +1006,14 @@ Huldah has already said will be enforced on Jerusalem (22:16–17). See [[Josiah
 [[The Book of the Covenant Read - Exodus 24.7, Deuteronomy 31.11, 2 Kings 23.2, and Nehemiah 8.3]]. Source: stored WEB
 Exodus 24:7; 2 Kings 11:17; 17:15; 22:16–17; 23:1–3, 21.
 
+### *As it is written in this book of the covenant* — 2 Kings 23:21
+
+The covenant made at the pillar (23:3) is kept first as a feast: *Keep the Passover to Yahweh your God, as it is written
+in this book of the covenant* (23:21). *Sēp̄er habbərîṯ* is in the WLC only at Exodus 24:7, 2 Kings 23:2, 21, and
+Chronicles' copy; the book Moses read at Sinai before the blood of the covenant is the book by which Josiah's Passover is
+kept. Four verses later the covenant's keeping does not avert the sentence (23:26–27). See [[Josiah's Passover and Death]]. Source:
+stored WEB Exodus 24:7; 2 Kings 23:2–3, 21–27.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1350,6 +1358,7 @@ Exodus 24:7; 2 Kings 11:17; 17:15; 22:16–17; 23:1–3, 21.
 - [[Hezekiah King of Judah]] — 2 Kings 18:12; *transgressed his covenant*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my own sake, and for my servant David's sake*.
 - [[Josiah's Reform]] — 2 Kings 23:2–3; *the book of the covenant*; *made a covenant before Yahweh*; *all the people agreed to the covenant*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:21; *as it is written in this book of the covenant*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

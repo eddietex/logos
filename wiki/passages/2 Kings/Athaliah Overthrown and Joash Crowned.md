@@ -348,7 +348,8 @@ king's daughter, a nurse, a priest, captains, and a crowd. There is no verdict o
 - [[Solomon Anointed at Gihon]] (1 Kings 1:32–40) — anointing and acclamation
 - [[Joash Repairs the Temple]] (12:1–16) — *in the seventh year of Jehu*; Jehoiada's instruction; the trumpets not made
 - [[Josiah's Reform]] — 2 Kings 23:3; *The king stood by the pillar, and made a covenant before Yahweh*
-- 2 Kings 12:17–21; 23:30 *(stored WEB; 23:30 not yet ingested)*; 2 Chronicles 22:10–23:21; 24:1–3; Matthew 2:13–18; Psalm
+- [[Josiah's Passover and Death]] (2 Kings 23:30) — the people of the land anoint Jehoahaz
+- 2 Kings 12:17–21 *(stored WEB)*; 2 Chronicles 22:10–23:21; 24:1–3; Matthew 2:13–18; Psalm
   132:17–18; Ezekiel 21:14–17 *(WEB checked)*
 - [[The Upper Gate]] — *the gate of the guard* (11:19), where Chronicles' account has *the upper gate* (2 Chronicles 23:20)
 - [[Amon King of Judah]] (21:24) — *the people of the land made Josiah his son king*; see [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]

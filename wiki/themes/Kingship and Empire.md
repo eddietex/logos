@@ -1952,6 +1952,17 @@ and three times the son reigned (12:21; 14:21; 21:24). See [[Amon King of Judah]
 [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]. Source: stored WEB 1 Kings 15:25–28; 16:8–10;
 2 Kings 12:21; 14:21; 15:23–25; 21:23–24; 23:30.
 
+### *No king like him*; *Pharaoh Necoh killed him* — 2 Kings 23:25–30
+
+Kings' highest verdict on a king, *There was no king like him before him … and there was none like him who arose after
+him* (23:25), is followed by the frame (23:28) and a death decided between empires: *Pharaoh Necoh king of Egypt went up
+against the king of Assyria to the river Euphrates; and king Josiah went against him; and Pharaoh Necoh killed him at
+Megiddo* (23:29). The people of the land, who made him king (21:24), *took Jehoahaz the son of Josiah, and anointed him,
+and made him king in his father's place* (23:30) — the last anointing of a king in Kings. From here the kings of Judah
+are made and unmade by Egypt and Babylon (23:33–24:17, stored WEB; not yet ingested). See [[Josiah's Passover and Death]], [[Necoh]],
+[[Jehoahaz (son of Josiah)]], and [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB
+2 Kings 21:24; 23:25–30.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2351,6 +2362,7 @@ and three times the son reigned (12:21; 14:21; 21:24). See [[Amon King of Judah]
 - [[Envoys from Babylon]] — 2 Kings 20:20–21; *all his might*; the pool and the conduit; *Manasseh his son reigned in his place*.
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 17–18; the longest reign; no synchronism; *Amon his son reigned in his place*.
 - [[Amon King of Judah]] — 2 Kings 21:23–24; killed by his servants in his second year; the people of the land make Josiah king.
+- [[Josiah's Passover and Death]] — 2 Kings 23:25, 29–30; *no king like him*; killed by Pharaoh Necoh; Jehoahaz anointed by the people of the land.
 
 ## Related themes
 

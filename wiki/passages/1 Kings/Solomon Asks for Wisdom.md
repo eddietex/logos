@@ -300,7 +300,8 @@ him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 - [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:15, 24) — the wall; Pharaoh's daughter's house
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:1, 8–9) — the foreign wives, Pharaoh's daughter first; the two verbs of 3:3; *who had appeared to him twice*
 - [[The Death of Solomon]] (1 Kings 11:42) — *forty years*
-- 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; 23:25; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
+- [[Josiah's Passover and Death]] (2 Kings 23:25) — *There was no king like him before him … and there was none like him who arose after him*
+- 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
 - [[Solomon's Adversaries]] (1 Kings 11:17, 19) — Hadad *still a little child*; another marriage into Pharaoh's house
 
 ## Notes

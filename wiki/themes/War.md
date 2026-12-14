@@ -1635,6 +1635,15 @@ Yahweh's angel went out, and struck … the camp of the Assyrians* (19:35). See
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *King Josiah went against him* — 2 Kings 23:29
+
+Kings gives Josiah's last campaign one clause and no battle: *king Josiah went against him* (*liqrāʾṯô*, *to meet him*);
+*and Pharaoh Necoh killed him at Megiddo, when he had seen him* (23:29). No muster, no word from a prophet, no reason,
+and no wound. Chronicles supplies the battle — the disguise, Necoh's warning *from the mouth of God*, the archers (2
+Chronicles 35:21–23) — and the reason. The war was not Judah's: Egypt was marching to the Euphrates. See [[Josiah's Passover and Death]] and
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]]. Source: stored WEB 2 Kings 23:29. WEB 2 Chronicles
+35:20–23 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1941,6 +1950,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah King of Judah]] — 2 Kings 18:8–10; the Philistines struck; Samaria besieged and taken.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–24; the fortified cities taken; *counsel and strength for war*; two thousand horses.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:32–35; no arrow, shield, or mound; the camp struck in one night.
+- [[Josiah's Passover and Death]] — 2 Kings 23:29; *king Josiah went against him*; no battle told.
 
 ## Related themes
 

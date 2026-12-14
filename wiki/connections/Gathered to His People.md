@@ -122,3 +122,9 @@ page traces — *gathered to … fathers* (Judges 2:10) and *in peace* from Abra
 peace* (Genesis 15:15) — and adds a third object, *your grave*, in the WLC only here and in Chronicles' copy (2
 Chronicles 34:28). Said to a king who will die in battle (23:29); the tension is flagged on the passage page. Source:
 stored WEB Genesis 15:15; Judges 2:10; 2 Kings 22:20; 23:29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *ʾāsap̄* (622) with *qeḇer* (6913) only 2 Kings 22:20 and 2 Chronicles 34:28.
+
+### 2 Kings 23:29–30 now ingested
+
+In [[Josiah's Passover and Death]] the king promised *gathered to your grave in peace* (22:20) is killed by Pharaoh Necoh at Megiddo
+and brought home *dead* to be buried *in his own tomb* (23:29–30), before the evil on the city. The tension flagged on
+[[The Book of the Law Found]] stands, both claims recorded. Source: stored WEB 2 Kings 22:20; 23:29–30.

@@ -37,7 +37,7 @@ Jeremiah (1:16; 4:4; 7:20; 19:4; 25:6–7; 32:30; 44:8), and so is her pair *a d
 you to me to inquire of me* (Jeremiah 37:7).
 
 Her word to the king, *you will be gathered to your grave in peace* (22:20), stands beside his death in battle at
-Megiddo (23:29, stored WEB; not yet ingested). **Flagged as a tension** on [[The Book of the Law Found]], both claims
+Megiddo (23:29, [[Josiah's Passover and Death]]). **Flagged as a tension** on [[The Book of the Law Found]], both claims
 recorded and no resolution adopted.
 
 The *second quarter* where she lived (*hammišneh*) is named again only in Chronicles' copy and Zephaniah 1:10. Her
@@ -50,6 +50,14 @@ Source: stored WEB Exodus 15:20; Leviticus 11:29; Judges 4:4; 2 Kings 22:14–20
 Zephaniah 1:1, 10 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-14: lemma 2468 (*Ḥuldâ*) only 2 Kings 22:14 and 2 Chronicles 34:22; 5031 (*nəḇîʾâ*) in six verses.
 
+### *Buried him in his own tomb* — 2 Kings 23:29–30
+
+Her word to the king is kept in its second half: Josiah dies before the evil, and is brought to Jerusalem and buried
+*in his own tomb* (23:30) — but killed by Pharaoh Necoh at Megiddo and carried home *dead* (23:29–30). The sentence on
+*this place* that she gave is spoken again, by Yahweh, in the verses before his death: *I will also remove Judah out of
+my sight … and I will cast off this city* (23:27). The tension over *in peace* (22:20) stands, both claims recorded, on
+[[Josiah's Passover and Death]] and [[The Book of the Law Found]]. Source: stored WEB 2 Kings 22:15–20; 23:26–30.
+
 ## Timeline / key events
 - Consulted by Hilkiah, Ahikam, Achbor, Shaphan, and Asaiah — 2 Kings 22:14, [[The Book of the Law Found]]
 - Speaks evil on *this place* and deferral to the king — 2 Kings 22:15–20
@@ -60,6 +68,7 @@ files, 2026-12-14: lemma 2468 (*Ḥuldâ*) only 2 Kings 22:14 and 2 Chronicles 3
 - [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
 - [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
+- [[Josiah's Passover and Death]] — 2 Kings 23:26–30; the sentence on the city repeated; the king killed and buried in his own tomb
 
 ## Related people
 - [[Josiah (son of Amon)]] — *the man who sent you*; *the king of Judah* (22:15, 18)

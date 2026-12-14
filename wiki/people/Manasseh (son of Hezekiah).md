@@ -91,6 +91,18 @@ the altars out of the house and casts them out of the city (2 Chronicles 33:15).
 [[Josiah's Reform]]. Source: stored WEB 2 Kings 21:3–7; 23:4–12. WEB 2 Chronicles 33:15 checked at bible-api.com,
 2026-12-14.
 
+### *All the provocation with which Manasseh had provoked him* — 2 Kings 23:26
+
+After his grandson's reform and the verdict that no king turned to Yahweh as Josiah did, Kings names him again: *Yahweh
+didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the
+provocation with which Manasseh had provoked him* (23:26). The noun with its verb, *kəʿāsîm … hiḵʿîs*, is Kings' figure
+for Jeroboam (1 Kings 15:30) and Ahab (21:22), and these three are its only uses in Kings. The sentence of his reign
+(21:10–15) is recalled as in force after the best king's reform, and Yahweh speaks it: Judah removed as Israel was, the
+city and the house cast off (23:27). See [[Josiah's Passover and Death]] and
+[[The Provocation with Which He Provoked - 1 Kings 15.30, 21.22, and 2 Kings 23.26]]. Josiah also removes *those who had
+familiar spirits, the wizards* (23:24), the pair Manasseh *dealt with* (21:6). Source: stored WEB 1 Kings 15:30; 21:22; 2
+Kings 21:6, 10–15; 23:24–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 20:21, [[Envoys from Babylon]]
 - Reigns fifty-five years; rebuilds the high places, serves Baal and the army of the sky, passes his son through the
@@ -99,7 +111,8 @@ the altars out of the house and casts them out of the city (2 Chronicles 33:15).
 - 2 Chronicles 33:1–20 *(not yet ingested; WEB checked)* — the same reign, with his captivity in Babylon, his
   repentance, and his reform
 - His altars, his Asherah, and Topheth removed by Josiah — 2 Kings 23:4–12, [[Josiah's Reform]]
-- Named as the cause of the fall — 2 Kings 23:26; 24:3–4; Jeremiah 15:4 *(not yet ingested)*
+- Named as the cause of the wrath not turned — 2 Kings 23:26, [[Josiah's Passover and Death]]
+- Named as the cause of the fall — 2 Kings 24:3–4; Jeremiah 15:4 *(not yet ingested)*
 
 ## Appears in
 - [[Envoys from Babylon]] — 2 Kings 20:21; *Manasseh his son reigned in his place*
@@ -111,6 +124,9 @@ the altars out of the house and casts them out of the city (2 Chronicles 33:15).
 - [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]] — 2 Chronicles 33:11
 - [[Amon King of Judah]] — 2 Kings 21:20–21; *as Manasseh his father did*; *the idols that his father served*
 - [[Josiah's Reform]] — 2 Kings 23:12; *the altars which Manasseh had made in the two courts of Yahweh's house*
+- [[Josiah's Passover and Death]] — 2 Kings 23:24, 26; the familiar spirits and wizards removed; *all the provocation with which Manasseh had provoked him*
+- [[The Provocation with Which He Provoked - 1 Kings 15.30, 21.22, and 2 Kings 23.26]]
+- [[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]
 
 ## Related people
 - [[Hezekiah]] — his father (20:21)

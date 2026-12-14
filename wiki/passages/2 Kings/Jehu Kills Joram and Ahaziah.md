@@ -291,7 +291,8 @@ and only at Jezebel's death will he name *his servant Elijah the Tishbite* (9:36
 - [[The Inheritance of Manasseh]] (Joshua 17:11) — Ibleam and Megiddo
 - [[The Death of Jezebel]] (9:30–37) — Jezebel at the window; *This is Yahweh's word, which he spoke by his servant
   Elijah the Tishbite*
-- 2 Kings 10:9, 13–14; 11:1–3, 14; 23:29–30 *(stored WEB; not yet ingested)*; 2 Chronicles 22:7–9; 35:22–24;
+- [[Josiah's Passover and Death]] (2 Kings 23:29–30) — Josiah carried *in a chariot dead from Megiddo*
+- 2 Kings 10:9, 13–14; 11:1–3, 14 *(stored WEB; not yet ingested)*; 2 Chronicles 22:7–9; 35:22–24;
   Isaiah 13:1; 47:9, 12; Micah 5:12; Nahum 3:4; Zechariah 12:4, 11; Revelation 2:20; 16:16; 18:23 *(WEB checked)*
 
 ## Notes

@@ -10,6 +10,8 @@ tags: [connection]
 - [[The People Answer Amen to the Curses]] — Deuteronomy 27:26.
 - Galatians 3:10–14 — WEB verified from bible-api.com, 2026-11-10; not yet ingested.
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:22–23.
+- [[Josiah's Reform]] — 2 Kings 23:3; *to confirm the words of this covenant*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:24; *that he might confirm the words of the law*.
 
 ## Analysis
 
@@ -36,3 +38,16 @@ bible-api.com (translation=web) on 2026-11-10; paraphrased here. No raw book was
 ## Significance
 
 The connection distinguishes the curse on failure to do the law from the curse associated with hanging, then follows how Paul joins them.
+
+### 2 Kings 23:3, 24 now ingested — the king who upheld the words
+
+The Hebrew of the curse, *ʾăšer lōʾ-yāqîm ʾeṯ-diḇrê hattôrâ-hazzōʾṯ*, *who doesn't uphold the words of this law*, is
+used once more in the WLC with *the words of the law*: Josiah removes the mediums, wizards, teraphim, and idols *ləmaʿan
+hāqîm ʾeṯ-diḇrê hattôrâ*, *that he might confirm the words of the law which were written in the book that Hilkiah the
+priest found* (2 Kings 23:24, [[Josiah's Passover and Death]]). The covenant at the pillar had the same verb with *the words of this
+covenant* (23:3, [[Josiah's Reform]]). Deuteronomy curses the one who does not uphold the words; Kings says of one king
+that he did. The verse after calls him the king who *turned to Yahweh … according to all the law of Moses* (23:25), and
+the verse after that says the wrath was not turned (23:26). Kings draws no line from the curse to Josiah; the shared
+phrase is recorded. Source: stored WEB Deuteronomy 27:26; 2 Kings 23:3, 24–26. Hebrew WLC (OpenScriptures morphhb), all
+39 files, 2026-12-14: lemmas 6965, 853, 1697, and 8451 in sequence only Deuteronomy 27:26 and 2 Kings 23:24; lemmas 6965,
+853, and 1697 in sequence in thirteen verses, 2 Kings 23:3 among them.

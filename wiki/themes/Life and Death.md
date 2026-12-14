@@ -1363,6 +1363,13 @@ life going down (Psalm 102:11; 109:23). See [[Hezekiah's Illness]],
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Pharaoh Necoh killed him at Megiddo, when he had seen him* — 2 Kings 23:29
+
+The king of whom Kings says there was none like him (23:25) dies in a clause: *Pharaoh Necoh killed him at Megiddo,
+when he had seen him* (23:29). He is thirty-nine (22:1). *Mēṯ*, *dead*, is the word for the body carried home (23:30).
+Kings attaches no cause to the death and no comment, after giving one to the wrath it did not avert (23:26). See
+[[Josiah's Passover and Death]]. Source: stored WEB 2 Kings 22:1; 23:25–30.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1906,6 +1913,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[Hazael Kills Ben Hadad]] — 2 Kings 8:10, 15; *You will surely recover … he will surely die*; *so that he died*.
 - [[The Death of Elisha]] — 2 Kings 13:14, 20–21; *the illness of which he died*; *he revived, and stood up on his feet*.
 - [[Hezekiah's Illness]] — 2 Kings 20:1, 6–7; *you will die, and not live*; *I will add to your days fifteen years*; *and he recovered*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:29–30; the best king killed in one clause and carried home dead.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

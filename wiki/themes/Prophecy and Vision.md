@@ -903,6 +903,15 @@ discovered rather than planned — *As Josiah turned himself, he spied the tombs
 it was is the one thing spared. See [[Josiah's Reform]] and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]].
 Source: stored WEB 1 Kings 13:2, 32; 2 Kings 23:15–20.
 
+### *In peace* and Megiddo — 2 Kings 22:20 and 23:29–30
+
+Huldah's word to Josiah, *you will be gathered to your grave in peace. Your eyes will not see all the evil which I will
+bring on this place* (22:20), meets its outcome: the sentence on the place spoken again (23:26–27), and the king killed
+by Pharaoh Necoh at Megiddo and buried in his own tomb (23:29–30). **Flagged as a tension**, both claims recorded, on
+[[The Book of the Law Found]] and [[Josiah's Passover and Death]]; the second half of the promise is kept as worded, the first stands beside a
+violent death, and no resolution is adopted. Kings marks no fulfilment formula here. Source: stored WEB 2 Kings 22:20;
+23:26–30.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1235,6 +1244,7 @@ Source: stored WEB 1 Kings 13:2, 32; 2 Kings 23:15–20.
 - [[Manasseh King of Judah]] — 2 Kings 21:6, 10–15; the forbidden arts; the oracle *by his servants the prophets*.
 - [[The Book of the Law Found]] — 2 Kings 22:13–20; *Go inquire of Yahweh*; Huldah the prophetess; the word against the place and the word to the king.
 - [[Josiah's Reform]] — 2 Kings 23:16–18; *according to Yahweh's word which the man of God proclaimed*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:29–30; Huldah's *in peace* and the death at Megiddo (tension).
 
 ## Related themes
 

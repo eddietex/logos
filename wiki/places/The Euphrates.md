@@ -115,6 +115,16 @@ it. In the WLC *zārâ*, *scatter*, and *nāhār* share only this verse. It is k
 *Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (2 Kings 17:6; now [[The Fall of Samaria]]); the Habor is usually identified with the Khabur, which joins the Euphrates (reported, not adopted). See [[Habor]]. See [[Ahijah's Word Against Jeroboam]]. Source: stored WEB Joshua 24:2–3; 1 Kings 14:15. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
 
+### *To the river Euphrates* — 2 Kings 23:29
+
+*Pharaoh Necoh king of Egypt went up against the king of Assyria to the river Euphrates* (*ʿal-nəhar-pərāṯ*, 23:29). The
+bound of the land sworn to Abram (Genesis 15:18) is where Egypt and Assyria meet, and Judah's king is killed on the road
+to it. Chronicles names the place, *Carchemish by the Euphrates* (2 Chronicles 35:20), as does Jeremiah, *the army of
+Pharaoh Necoh king of Egypt, which was by the river Euphrates in Carchemish* (Jeremiah 46:2). *Nəhar-pərāṯ* is in the
+WLC in twelve verses. See [[Josiah's Passover and Death]] and [[From the River of Egypt to the Euphrates]]. Source: stored WEB Genesis
+15:18; 2 Kings 23:29. WEB 2 Chronicles 35:20; Jeremiah 46:2 checked at bible-api.com (`translation=web`), 2026-12-14.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:16; *the Syrians who were beyond the River*.
@@ -139,6 +149,7 @@ it. In the WLC *zārâ*, *scatter*, and *nāhār* share only this verse. It is k
   side the River*.
 - [[Ahijah's Word Against Jeroboam]] — 1 Kings 14:15; *scatter them beyond the River*.
 - [[The Fall of Samaria]] — 2 Kings 17:6; Israel settled in Halah, on the Habor, and in the cities of the Medes.
+- [[Josiah's Passover and Death]] — 2 Kings 23:29; *Pharaoh Necoh … went up … to the river Euphrates*.
 
 ## Related places
 
@@ -151,6 +162,7 @@ it. In the WLC *zārâ*, *scatter*, and *nāhār* share only this verse. It is k
 - [[Assyria]] — the empire on the Tigris that crosses it westward and takes the northern kingdom
 - [[Damascus]] — the great city between it and Canaan, and Abram's furthest point of pursuit
 - [[Tiphsah]] — *from Tiphsah even to Gaza* (1 Kings 4:24)
+- [[Megiddo]] — where Josiah met Necoh on the way to it (2 Kings 23:29)
 
 ## Events here
 
@@ -169,3 +181,4 @@ it. In the WLC *zārâ*, *scatter*, and *nāhār* share only this verse. It is k
 - Dried up for the kings from the sunrise — Revelation 16:12
 - The limit of Solomon's dominion and tribute — 1 Kings 4:21, 24
 - Named as the far side to which Israel will be scattered — 1 Kings 14:15, [[Ahijah's Word Against Jeroboam]]
+- Pharaoh Necoh goes up to it toward the king of Assyria; Josiah killed on the way — 2 Kings 23:29, [[Josiah's Passover and Death]]

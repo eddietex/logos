@@ -17,7 +17,7 @@ tags: [connection]
   prophets*
 - [[Manasseh King of Judah]] — **2 Kings 21:7–8** — Manasseh's image *in the house of which Yahweh said … "In this
   house, and in Jerusalem … will I put my name forever"*
-- **2 Kings 23:26–27** *(not yet ingested; WEB checked)* — *I will also remove Judah out of my sight, as I have removed
+- [[Josiah's Passover and Death]] — **2 Kings 23:26–27** — *I will also remove Judah out of my sight, as I have removed
   Israel, and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said, "My name
   shall be there."*
 - **2 Kings 24:20; 25:9** *(not yet ingested; WEB checked)* — *until he had cast them out from his presence*; *He
@@ -97,3 +97,15 @@ more out of the land which I gave their fathers*, and the condition, *if only th
 joins 1 Kings 9:3's *to put my name there forever* to 1 Kings 14:21's city *chosen out of all the tribes*. Its *if* is
 9:4–7's, and the next verse is *But they didn't listen* (21:9). The casting off that 9:7 threatened is spoken in the same
 chapter, not of the house but of *the remnant of my inheritance* (21:14), and of the house itself at 23:27. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 23:26–27 now ingested
+
+In [[Josiah's Passover and Death]] the sentence names three things, each from a promise: Judah removed *as I have removed Israel* (17:18,
+23); *this city which I have chosen* — Kings' phrase for the city kept for David (1 Kings 11:32, 36; 14:21) — *cast off*
+(*māʾas*, the verb of 17:20); and *the house of which I said, "My name shall be there"* (1 Kings 8:29). Solomon's prayer
+had joined the same three with the returning people, *if they return to you with all their heart … toward … the city
+which you have chosen, and the house which I have built for your name* (8:48); the verse before the sentence says Josiah
+*turned … with all his heart* (23:25). See [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. The removal of the
+house is narrated at 25:9 (stored WEB; not yet ingested). Source: stored WEB 1 Kings 8:29, 48; 11:32, 36; 14:21; 2 Kings
+17:18–23; 23:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 977, 5892, and 3389 together in
+six verses (1 Kings 11:32, 36; 14:21; 2 Kings 23:27; 2 Chronicles 12:13; Zechariah 1:17).

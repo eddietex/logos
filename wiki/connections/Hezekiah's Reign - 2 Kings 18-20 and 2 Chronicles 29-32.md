@@ -55,8 +55,8 @@ difference on [[The Resettlement of Samaria]], not harmonized.
 
 **Two incomparable Passovers.** Chronicles says of Hezekiah's Passover that *since the time of Solomon … there was
 nothing like this in Jerusalem* (2 Chronicles 30:26). Kings says of Josiah's that *surely there was not kept such a
-Passover from the days of the judges* (2 Kings 23:22, stored WEB; not yet ingested). Each book praises its Passover in
-its own terms; recorded, not flagged here, until Josiah's is ingested.
+Passover from the days of the judges* (2 Kings 23:22, [[Josiah's Passover and Death]]). Each book praises its Passover in
+its own terms. Now flagged as a tension; see the section below.
 
 **The dates.** Kings dates Sennacherib's coming to Hezekiah's fourteenth year (18:13), eight years after Samaria's fall
 in his sixth (18:10); Chronicles dates it by deeds, *after these things and this faithfulness* (32:1). The difficulty of
@@ -190,3 +190,14 @@ checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC
 Manasseh's reign is set side by side on [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Both books open
 it by undoing the father: *he built again the high places which Hezekiah his father had destroyed* (2 Kings 21:3; *had
 broken down*, 2 Chronicles 33:3). See [[Manasseh King of Judah]].
+
+### 2 Kings 23:22 now ingested — the two Passovers
+
+[[Josiah's Passover and Death]] says no such Passover was kept *from the days of the judges … nor in all the days of the kings of
+Israel, nor of the kings of Judah* (23:22). **Flagged as a tension**, both claims recorded: that verse, and Chronicles'
+Passover of Hezekiah, the greatest *since the time of Solomon* (2 Chronicles 30:26). Kings has no Passover of Hezekiah.
+The readings — different things compared (Josiah's *as it is written*, in the first month; Hezekiah's in the second,
+some eating it *other than the way it is written*, 30:2, 18); the joy and its length rather than the rite (30:23–26);
+or each book's praise of its own king — are reported, none adopted, on
+[[No Passover Like It - 2 Kings 23.22, 2 Chronicles 30.26, and 35.18]]. Source: stored WEB 2 Kings 23:21–23. WEB 2
+Chronicles 30:2, 18, 23–26; 35:18 checked at bible-api.com (`translation=web`), 2026-12-14.

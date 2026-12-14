@@ -600,7 +600,7 @@ and Amon (12:21; 14:20; 21:26), though Amaziah's is used two verses later as a d
 fathers* is Judges' phrase for the generation after Joshua (Judges 2:10); *gathered to your grave* is in the WLC only
 here and in Chronicles' copy; *to your fathers in peace* is Abram's promise (Genesis 15:15). The burial is promised as
 the boundary of the judgment — *Your eyes will not see all the evil*. Josiah is killed at Megiddo and *buried … in his
-own tomb* (23:29–30, stored WEB; not yet ingested); whether that fulfils *in peace* is left open, and the tension is
+own tomb* (23:29–30, [[Josiah's Passover and Death]]); whether that fulfils *in peace* is left open, and the tension is
 flagged on the passage page. See [[The Book of the Law Found]], [[Gathered to His People]], and
 [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB Genesis
 15:15; Judges 2:10; 2 Kings 22:20; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
@@ -615,6 +615,16 @@ One grave is protected: *What monument is that which I see?* … *Let him be! Le
 the old prophet who asked to be laid beside the man of God (1 Kings 13:31) is spared with him. See [[Josiah's Reform]]
 and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB Numbers 19:16; 1 Kings 13:31; 2 Kings
 23:6, 14–20. WEB Jeremiah 26:23 checked at bible-api.com, 2026-12-14.
+
+### *Buried him in his own tomb* — 2 Kings 23:30
+
+*His servants carried him in a chariot dead from Megiddo, and brought him to Jerusalem, and buried him in his own tomb*
+(23:30): the words of Ahaziah's burial from the same city (9:28), and *biqḇurāṯô*, *his own tomb*, Amon's too (21:26).
+Chronicles has *in the tombs of his fathers* (2 Chronicles 35:24), recorded as a difference. Huldah's promise, *gathered
+to your grave in peace* (22:20), is kept in its place and its timing — a grave in Jerusalem, before the evil — and the
+tension with his violent death stands, both claims recorded. See [[Josiah's Passover and Death]] and [[Gathered to His People]]. Source:
+stored WEB 2 Kings 9:28; 21:26; 22:20; 23:29–30. WEB 2 Chronicles 35:24 checked at bible-api.com (`translation=web`),
+2026-12-14.
 
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
@@ -786,6 +796,7 @@ and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB N
 - [[Amon King of Judah]] — 2 Kings 21:26; buried *in his tomb in the garden of Uzza*; no *slept with his fathers*.
 - [[The Book of the Law Found]] — 2 Kings 22:20; *gathered to your grave in peace*; the tension with Megiddo flagged.
 - [[Josiah's Reform]] — 2 Kings 23:6, 14–20; the dust on the graves of the common people; bones burned on the altars; *Let no one move his bones*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:30; carried home dead; *buried him in his own tomb*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

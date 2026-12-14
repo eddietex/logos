@@ -308,7 +308,8 @@ says: Israel was exiled because it did not keep the covenant, and Judah is warne
 - [[The Resettlement of Samaria]] (17:24–41) — the settlers, and the second and third *to this day*
 - [[Hezekiah King of Judah]] (18:8, 12) — *from the tower of the watchmen to the fortified city*; the reason in one verse
 - [[Josiah's Reform]] — 2 Kings 23:10; Topheth defiled, *that no man might make his son or his daughter to pass through the fire*
-- 2 Kings 21:2–15; 23:27; 24:2–3, 20 *(stored WEB; 23:27 and 24 not yet ingested)*; 2 Chronicles 36:13–16; Nehemiah 9:16–17, 29–30; Job 27:12; Psalm 62:10; Jeremiah 2:5; 7:25–26; 23:16; 25:4–5; 31:37; 33:24–26; Ezekiel 33:11; Zechariah 1:4–6 *(WEB checked)*
+- [[Josiah's Passover and Death]] (2 Kings 23:27) — *I will also remove Judah out of my sight, as I have removed Israel*
+- 2 Kings 21:2–15; 24:2–3, 20 *(stored WEB; 24 not yet ingested)*; 2 Chronicles 36:13–16; Nehemiah 9:16–17, 29–30; Job 27:12; Psalm 62:10; Jeremiah 2:5; 7:25–26; 23:16; 25:4–5; 31:37; 33:24–26; Ezekiel 33:11; Zechariah 1:4–6 *(WEB checked)*
 - [[The Golden Calf]] (Exodus 32) — *a stiff-necked people*; *a great sin*
 - [[Covenant Warnings and Remembered Promises]] (Leviticus 26:14–46) — *if you shall reject my statutes*; *I will not reject them*
 - [[No Form Seen and No Image Made]] (Deuteronomy 4:15–31) — *all the army of the sky*

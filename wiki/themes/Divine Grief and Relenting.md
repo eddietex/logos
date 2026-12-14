@@ -242,6 +242,18 @@ passage page. See [[The Book of the Law Found]] and
 [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]. Source: stored WEB 1 Kings 21:27–29; 2 Kings
 20:5; 22:18–20; 23:29.
 
+### *Yahweh didn't turn from the fierceness of his great wrath* — 2 Kings 23:25–26
+
+The phrase that in the earlier narratives names wrath turned aside — after Moses' intercession (Exodus 32:12, 14), the
+hanging of the chiefs at Peor (Numbers 25:4), Achan's stoning (Joshua 7:26) — is negated. The king *šāḇ*, *turned*, to
+Yahweh with all his heart (23:25); *lōʾ-šāḇ YHWH*, *Yahweh didn't turn*, from his anger, *because of all the provocation
+with which Manasseh had provoked him* (23:26). Huldah's word had already said the king's humbling would move the date
+and nothing else (22:19–20). Jonah's Nineveh will hope the opposite, *Who knows whether God will not turn and relent*,
+and be answered (Jonah 3:9–10); the two are recorded side by side, not reconciled. See [[Josiah's Passover and Death]] and
+[[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]. Source: stored WEB
+Exodus 32:12, 14; Numbers 25:4; Joshua 7:26; 2 Kings 22:19–20; 23:25–26. WEB Jonah 3:9–10 checked at bible-api.com
+(`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:22; relenting asked for in Joel's and Nineveh's words, and not granted.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:11, 29, 35; *it grieves me*, *will not … repent*, and *Yahweh grieved*, in one chapter.
@@ -286,6 +298,7 @@ passage page. See [[The Book of the Law Found]] and
 - [[Naboth's Vineyard]] — 1 Kings 21:27–29; *Because he humbles himself before me, I will not bring the evil in his days*.
 - [[Hezekiah's Illness]] — 2 Kings 20:1–6; *you will die, and not live*, reversed: *I will add to your days fifteen years*.
 - [[The Book of the Law Found]] — 2 Kings 22:19–20; *because your heart was tender, and you humbled yourself*; *I also have heard you*; the evil deferred.
+- [[Josiah's Passover and Death]] — 2 Kings 23:25–26; the king turned; *Yahweh didn't turn from the fierceness of his great wrath*.
 
 ## Related themes
 

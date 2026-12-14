@@ -1116,6 +1116,18 @@ they cannot be used again. See [[Josiah's Reform]], [[Beaten to Dust - Exodus 32
 and [[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]]. Source: stored WEB
 Deuteronomy 4:19; 9:21; 17:3; 2 Kings 23:4–20.
 
+### *The teraphim, and the idols, and all the abominations* — 2 Kings 23:24
+
+The purge's last list reaches into the household: *those who had familiar spirits, the wizards, and the teraphim, and
+the idols, and all the abominations that were seen in the land of Judah and in Jerusalem* (23:24). The familiar spirits
+and wizards are the pair Manasseh *dealt with* (21:6) and Deuteronomy forbids (18:11); the *teraphim*, Rachel's and
+Michal's household images, are in Kings only here; *gillulîm*, *idols*, is Kings' word for what Asa removed (1 Kings
+15:12), Ahab followed (21:26), Israel served (2 Kings 17:12), and Manasseh and Amon made and served (21:11, 21), and this
+is its last use in Kings. See [[Josiah's Passover and Death]], [[The Teraphim - Household Gods in Genesis and After]], and
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]]. Source: stored WEB
+Deuteronomy 18:11; 1 Kings 15:12; 21:26; 2 Kings 17:12; 21:6, 11, 21; 23:24. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1323,6 +1335,7 @@ Deuteronomy 4:19; 9:21; 17:3; 2 Kings 23:4–20.
 - [[Manasseh King of Judah]] — 2 Kings 21:2–11; the high places rebuilt, Baal, the Asherah, the army of the sky, the image in the house.
 - [[Amon King of Judah]] — 2 Kings 21:21; *served the idols that his father served, and worshiped them*.
 - [[Josiah's Reform]] — 2 Kings 23:4–20; Baal, the Asherah, the army of the sky, Molech, the sun, Ashtoreth, Chemosh, Milcom, and Jeroboam's altar removed.
+- [[Josiah's Passover and Death]] — 2 Kings 23:24; familiar spirits, wizards, teraphim, idols, and abominations removed.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

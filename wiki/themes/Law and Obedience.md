@@ -1886,6 +1886,18 @@ cut down their Asherah poles* (Deuteronomy 7:5; compare 12:3) — and is done, a
 of the law*. See [[Josiah's Reform]] and [[Hear Israel and Love Yahweh]]. Source: stored WEB Deuteronomy 6:5; 7:5; 12:3;
 1 Kings 2:3; 2 Kings 23:1–3, 24. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 
+### *To confirm the words of the law*; *according to all the law of Moses* — 2 Kings 23:24–25
+
+The reform ends with obedience named twice. The mediums, wizards, teraphim, and idols are removed *that he might confirm
+the words of the law which were written in the book that Hilkiah the priest found* (23:24) — *hēqîm ʾeṯ-diḇrê
+hattôrâ*, in the WLC otherwise only in the last curse at Ebal, *Cursed is he who doesn't uphold the words of this law by
+doing them* (Deuteronomy 27:26). Then the verdict: *no king like him … who turned to Yahweh with all his heart, and with
+all his soul, and with all his might, according to all the law of Moses* (23:25), the Shema's triple (Deuteronomy 6:5).
+Kings' fullest obedience is followed at once by *Notwithstanding, Yahweh didn't turn* (23:26): the law kept does not
+undo the sentence for the law broken. See [[Josiah's Passover and Death]], [[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]],
+and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored WEB Deuteronomy 6:5; 27:26; 2 Kings
+23:24–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2294,6 +2306,7 @@ of the law*. See [[Josiah's Reform]] and [[Hear Israel and Love Yahweh]]. Source
 - [[Manasseh King of Judah]] — 2 Kings 21:8–9; *if only they will observe … But they didn't listen*.
 - [[The Book of the Law Found]] — 2 Kings 22:8–13; *I have found the book of the law in Yahweh's house*; *our fathers have not listened to the words of this book*.
 - [[Josiah's Reform]] — 2 Kings 23:3; *to keep his commandments, his testimonies, and his statutes, with all his heart, and all his soul*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:24–25; *that he might confirm the words of the law*; *according to all the law of Moses*.
 
 ## Related themes
 

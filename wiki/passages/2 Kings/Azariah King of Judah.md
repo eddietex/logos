@@ -196,7 +196,8 @@ common reading, reported, not adopted. Isaiah has no page yet; he enters Kings a
 - [[Examining Diseases of the Skin]] (Leviticus 13:45–46) — *Unclean! Unclean!*; *He shall dwell alone*
 - [[Miriam and Aaron Against Moses]] (Numbers 12:10–15) — struck with leprosy, shut out seven days
 - [[Jotham King of Judah]] (15:32–38) — the son's frame; *according to all that his father Uzziah had done*; the high places a last time
-- 2 Kings 15:8–38; 18:4, 18; 19:2; 21:1, 24; 23:30 *(stored WEB; not yet ingested)*; 2 Chronicles 26:1–23; 27:1–2;
+- [[Josiah's Passover and Death]] (2 Kings 23:30) — the people of the land make Jehoahaz king
+- 2 Kings 15:8–38; 18:4, 18; 19:2; 21:1, 24 *(stored WEB; not yet ingested)*; 2 Chronicles 26:1–23; 27:1–2;
   32:32; Isaiah 1:1; 6:1–5; Hosea 1:1; Amos 1:1; Zechariah 14:5; Psalm 88:5; Jeremiah 52:11, 34 *(WEB checked)*
 
 ## Notes

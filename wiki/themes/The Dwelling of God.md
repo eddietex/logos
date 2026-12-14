@@ -1006,6 +1006,15 @@ the sun are removed (23:11); in its two courts Manasseh's altars are broken (23:
 put my name in Jerusalem* (21:4, 7) had held, by the end of Manasseh's reign, nearly every cult Kings condemns. See
 [[Josiah's Reform]]. Source: stored WEB 2 Kings 21:4, 7; 23:2–12.
 
+### *The house of which I said, "My name shall be there"* — 2 Kings 23:27
+
+The house Josiah cleared (23:4–12) is named in the sentence by the words of its dedication: *I will cast off … the house
+of which I said, "My name shall be there"* (23:27). *Yihyeh šəmî šām* is in the WLC only here and in Solomon's prayer
+(1 Kings 8:29), which asked that the people who *return to you with all their heart* be heard *toward … the house which
+I have built for your name* (8:48). Kings' verdict on Josiah is that he *turned to Yahweh with all his heart* (23:25).
+See [[Josiah's Passover and Death]] and [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB
+1 Kings 8:29, 48; 2 Kings 23:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1195,6 +1204,7 @@ put my name in Jerusalem* (21:4, 7) had held, by the end of Manasseh's reign, ne
 - [[Manasseh King of Judah]] — 2 Kings 21:4–8; altars in the house and its two courts; the image set where the name was set.
 - [[The Book of the Law Found]] — 2 Kings 22:3–8; the house repaired; the book found in it.
 - [[Josiah's Reform]] — 2 Kings 23:2–12; the covenant made in the house; the house cleared of Baal, the Asherah, the sodomites, the horses of the sun, and Manasseh's altars.
+- [[Josiah's Passover and Death]] — 2 Kings 23:27; *the house of which I said, "My name shall be there"*, to be cast off.
 
 ## Related themes
 

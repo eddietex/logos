@@ -1672,6 +1672,16 @@ mostly carry a *lest*, and hers does not. See [[The Book of the Law Found]],
 [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
 stored WEB 2 Kings 21:12; 22:15–20. WEB Jeremiah 4:4; 21:12 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *I will also remove Judah out of my sight, as I have removed Israel* — 2 Kings 23:26–27
+
+After the reform, the sentence is spoken by Yahweh himself, not a prophet: *I will also remove Judah out of my sight, as
+I have removed Israel, and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said,
+"My name shall be there"* (23:27). Its cause is *all the provocation with which Manasseh had provoked him* (23:26), the
+figure Kings used of Jeroboam's and Ahab's houses (1 Kings 15:30; 21:22). Israel's removal (17:18, 23) is the precedent
+and the measure. See [[Josiah's Passover and Death]], [[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]], and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 15:30; 21:22;
+2 Kings 17:18, 23; 23:26–27.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2176,6 +2186,7 @@ stored WEB 2 Kings 21:12; 22:15–20. WEB Jeremiah 4:4; 21:12 checked at bible-a
 - [[Manasseh King of Judah]] — 2 Kings 21:10–15; the line, the plummet, the dish, the remnant cast off.
 - [[The Book of the Law Found]] — 2 Kings 22:16–20; *I will bring evil on this place … it will not be quenched*; deferred past the king's life.
 - [[Josiah's Reform]] — 2 Kings 23:15–20; the word against Bethel's altar carried out by the king it named.
+- [[Josiah's Passover and Death]] — 2 Kings 23:26–27; the wrath not turned; Judah, the city, and the house to be cast off.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

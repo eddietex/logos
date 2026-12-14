@@ -61,7 +61,7 @@ king of Judah*: *because your heart was tender, and you humbled yourself before 
 wept before me; I also have heard you … you will be gathered to your grave in peace. Your eyes will not see all the
 evil* (22:18–20). With Ahab he is one of two kings in Kings said to humble himself (1 Kings 21:29), and both are told
 the evil will wait for their deaths. **Flagged as a tension**: *gathered to your grave in peace* (22:20) against his
-death at Megiddo, killed by Pharaoh Necoh (23:29, stored WEB; not yet ingested); no resolution adopted. Chronicles
+death at Megiddo, killed by Pharaoh Necoh (23:29, [[Josiah's Passover and Death]]); no resolution adopted. Chronicles
 places his seeking of God in his eighth year and his purge from his twelfth, before the book is found (2 Chronicles
 34:3–8); **flagged as a contradiction of sequence** with Kings. See [[The Book of the Law Found]],
 [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]],
@@ -93,6 +93,35 @@ and [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]]. Source: stored WEB E
 Kings 13:2; 2 Kings 11:14; 23:1–20. WEB 2 Chronicles 34:3–7, 29–33 checked at bible-api.com (`translation=web`),
 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *No king like him … who turned to Yahweh with all his heart* — 2 Kings 23:21–30
+
+He commands the Passover *as it is written in this book of the covenant*, and the narrator says none like it had been
+kept *from the days of the judges … nor in all the days of the kings of Israel, nor of the kings of Judah* (23:21–23).
+He removes *those who had familiar spirits, the wizards, and the teraphim, and the idols … that he might confirm the
+words of the law* (23:24), the verb of the last curse at Ebal (Deuteronomy 27:26). The verdict is the Shema made a
+description: *There was no king like him before him, who turned to Yahweh with all his heart, and with all his soul, and
+with all his might, according to all the law of Moses; and there was none like him who arose after him* (23:25) — the
+triple in the WLC only here and at Deuteronomy 6:5. And then: *Yahweh didn't turn from the fierceness of his great
+wrath … because of all the provocation with which Manasseh had provoked him* (23:26), and Judah, the chosen city, and
+the house are cast off (23:27). The king turned; Yahweh did not.
+
+His death is one verse. *Pharaoh Necoh king of Egypt went up against the king of Assyria to the river Euphrates; and
+king Josiah went against him; and Pharaoh Necoh killed him at Megiddo, when he had seen him* (23:29). Kings gives no
+battle, wound, or reason; Chronicles gives the disguise, Necoh's *God has commanded me*, the archers, and Jeremiah's
+lament (2 Chronicles 35:20–25). His servants bring him *in a chariot dead from Megiddo*, as Ahaziah was brought from the
+same city (9:28), and bury him *in his own tomb*; the people of the land anoint his son Jehoahaz (23:30). He is
+thirty-nine. **Flagged as tensions**, both claims recorded each time: Huldah's *gathered to your grave in peace* (22:20)
+and the death at Megiddo (restated); *dead from Megiddo* (23:30) and Chronicles' *brought him to Jerusalem; and he died*
+(35:24); and Kings' *not … such a Passover … in all the days of … the kings of Judah* (23:22) against Chronicles'
+Passover of Hezekiah (30:26). Jeremiah, to his son: *Didn't your father eat and drink, and do justice and righteousness?
+Then it was well with him* (Jeremiah 22:15). See [[Josiah's Passover and Death]],
+[[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]],
+[[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]],
+[[No Passover Like It - 2 Kings 23.22, 2 Chronicles 30.26, and 35.18]], and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB
+Deuteronomy 6:5; 27:26; 2 Kings 9:28; 22:20; 23:21–30. WEB 2 Chronicles 30:26; 35:1–27; Jeremiah 22:15 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named before his birth by the man of God at Bethel — 1 Kings 13:2, [[The Man of God from Judah]]
@@ -101,6 +130,9 @@ Kings 13:2; 2 Kings 11:14; 23:1–20. WEB 2 Chronicles 34:3–7, 29–33 checked
 - Reads the book of the covenant to the people and makes the covenant by the pillar — 2 Kings 23:1–3, [[Josiah's Reform]]
 - Purges the temple, Jerusalem, and the high places of Judah; defiles Topheth and Solomon's high places — 2 Kings 23:4–14
 - Breaks down the altar at Bethel and spares the man of God's tomb; kills the priests of the high places of Samaria — 2 Kings 23:15–20
+- Commands the Passover by the book of the covenant; removes the mediums, wizards, teraphim, and idols — 2 Kings 23:21–24, [[Josiah's Passover and Death]]
+- *No king like him … with all his heart, and with all his soul, and with all his might* — 2 Kings 23:25
+- Goes to meet Pharaoh Necoh and is killed at Megiddo; carried home dead and buried in his own tomb — 2 Kings 23:29–30
 
 ## Appears in
 
@@ -121,6 +153,13 @@ Kings 13:2; 2 Kings 11:14; 23:1–20. WEB 2 Chronicles 34:3–7, 29–33 checked
 - [[Burned at the Brook Kidron - 1 Kings 15.13, 2 Chronicles 29.16, 30.14, and 2 Kings 23.4-12]]
 - [[Beaten to Dust - Exodus 32.20, Deuteronomy 9.21, and 2 Kings 23.6, 15]]
 - [[Topheth - 2 Kings 23.10 and Jeremiah 7.31-32, 19.6-14]]
+- [[Josiah's Passover and Death]] — 2 Kings 23:21–30; *There was no king like him before him, who turned to Yahweh with all his heart*
+- [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]
+- [[No Passover Like It - 2 Kings 23.22, 2 Chronicles 30.26, and 35.18]]
+- [[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]
+- [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
+- [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]]
+- [[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]]
 
 ## Related people
 
@@ -137,7 +176,11 @@ Kings 13:2; 2 Kings 11:14; 23:1–20. WEB 2 Chronicles 34:3–7, 29–33 checked
 - [[Huldah]] — the prophetess who answers (22:14–20)
 - [[Ahab (son of Omri)]] — the other king in Kings who humbles himself and is told the evil will wait (1 Kings 21:29)
 - [[Solomon]], [[Ahaz (son of Jotham)]], [[Manasseh (son of Hezekiah)]] — kings whose high places and altars he removes (23:12–13)
+- [[Moses]] — *according to all the law of Moses* (23:25)
+- [[Necoh]] — Pharaoh Necoh, who kills him at Megiddo (23:29)
+- [[Jehoahaz (son of Josiah)]] — his son, anointed and made king by the people of the land (23:30)
+- [[Hezekiah]] — the other king of whom Kings says *no one like him* (18:5)
 
 ## Themes associated
 
-- [[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]], [[Judgment]], [[Law and Obedience]], [[Mourning and Lament]], [[Walking with God]], [[Covenant]], [[Clean and Unclean]], [[Priesthood]]
+- [[Prophecy and Vision]], [[Idolatry]], [[Kingship and Empire]], [[Judgment]], [[Law and Obedience]], [[Mourning and Lament]], [[Walking with God]], [[Covenant]], [[Clean and Unclean]], [[Priesthood]], [[Festivals and First Fruits]], [[Divine Grief and Relenting]], [[Burial and the Grave]], [[War]]

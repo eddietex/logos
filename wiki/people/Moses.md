@@ -1760,6 +1760,16 @@ Yahweh* is in the WLC in seventeen verses, from his death (Deuteronomy 34:5) thr
 [[Hezekiah King of Judah]] and [[From Healing Sign to Nehushtan - Numbers 21 and 2 Kings 18]]. Source: stored WEB
 Numbers 21:9; Deuteronomy 9:21; 34:5; 2 Kings 18:4–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *According to all the law of Moses* — 2 Kings 23:25
+
+Kings' last use of his name is the measure of Josiah: *There was no king like him before him, who turned to Yahweh with
+all his heart, and with all his soul, and with all his might, according to all the law of Moses; and there was none like
+him who arose after him* (23:25). The triple is Moses' Shema (Deuteronomy 6:5), and *none like him … arose after him*
+(*lōʾ-qām kāmōhû*) is the form of Moses' own epitaph, *there has not arisen a prophet in Israel like Moses* (Deuteronomy
+34:10). The Passover two verses earlier is kept *as it is written in this book of the covenant* (23:21). See
+[[Josiah's Passover and Death]] and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored WEB Deuteronomy 6:5;
+34:10; 2 Kings 23:21, 25.
+
 ## Timeline / key events
 
 - [[The Death of Moses]] — Deuteronomy 34:1–12; shown the land from Nebo, dies at 120 by Yahweh's word, buried in an unknown grave, mourned thirty days.
@@ -2467,6 +2477,7 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]]
 - [[Hezekiah King of Judah]] — 2 Kings 18:4, 6, 12; *the bronze serpent that Moses had made*; *Moses the servant of Yahweh*
 - [[Manasseh King of Judah]] — 2 Kings 21:8; *all the law that my servant Moses commanded them*
+- [[Josiah's Passover and Death]] — 2 Kings 23:25; not present; *according to all the law of Moses*
 
 ## Related people
 

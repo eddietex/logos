@@ -15,7 +15,7 @@ tags: [connection]
 - [[Amaziah King of Judah]] — **2 Kings 14:6** — *according to that which is written in the book of the law of Moses, as
   Yahweh commanded, saying, "The fathers shall not be put to death for the children …"* (stored WEB)
 - [[The Book of the Law Found]] — **2 Kings 22:8, 11** — *I have found the book of the law in Yahweh's house*; *When the king had heard the words of the book of the law, he tore his clothes*
-- **2 Kings 23:25** *(not yet ingested; stored WEB)* — Josiah turned to Yahweh *according to all the law of Moses*
+- [[Josiah's Passover and Death]] — **2 Kings 23:21, 24–25** — the Passover *as it is written in this book of the covenant*; Josiah turned to Yahweh *according to all the law of Moses*
 - **Nehemiah 8:1** *(not yet ingested; WEB checked)* — *they spoke to Ezra the scribe to bring the book of the law of
   Moses, which Yahweh had commanded to Israel*
 - [[Pledges, Wages, Justice, and Gleaning]] — **Deuteronomy 24:16** — the law 2 Kings 14:6 quotes
@@ -32,7 +32,7 @@ twice. Joshua builds *an altar of uncut stones, on which no one had lifted up an
 Exodus 20:25 and Deuteronomy 27:5–6. Amaziah spares the children of his father's killers, and the narrator gives
 Deuteronomy 24:16 nearly word for word (2 Kings 14:6). David's charge to Solomon cites *the law of Moses* as a whole and
 quotes nothing from it (1 Kings 2:3), and Josiah's Passover is kept *as it is written in this book of the covenant*
-(2 Kings 23:21, stored WEB; not yet ingested); Joshua 23:6 charges the leaders to keep *all that is written*. The first two
+(2 Kings 23:21, [[Josiah's Passover and Death]]); Joshua 23:6 charges the leaders to keep *all that is written*. The first two
 citations govern worship; Amaziah's governs a king's punishment, and it is the first time Kings says a king's act kept a
 quoted commandment.
 
@@ -72,3 +72,13 @@ identification with Deuteronomy or a form of it is reported, not adopted; Kings 
 [[Inside and Beside the Ark - Tablets and Book in Deuteronomy]]. Source: stored WEB Deuteronomy 28:61; 29:21; 30:10;
 31:26; Joshua 1:8; 8:34; 2 Kings 22:8–13; 23:2, 21, 25. WEB 2 Chronicles 34:14 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *Sēp̄er* (5612) with *tôrâ* (8451) in twenty-five verses.
+
+### 2 Kings 23:21–25 now ingested
+
+In [[Josiah's Passover and Death]] the book is cited three times in five verses: the Passover is kept *kakkāṯûḇ*, *as it is written
+in this book of the covenant* (23:21); the mediums and teraphim are removed *that he might confirm the words of the law
+which were written in the book that Hilkiah the priest found* (23:24); and the verdict measures the king *according to
+all the law of Moses* (23:25). *Hēqîm ʾeṯ-diḇrê hattôrâ*, *uphold the words of the law*, is in the WLC only at 23:24 and
+Deuteronomy 27:26, the last curse of Ebal; see [[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]]. Kings'
+last *law of Moses* is the measure of its last good king. Source: stored WEB Deuteronomy 27:26; 2 Kings 22:8; 23:21–25.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

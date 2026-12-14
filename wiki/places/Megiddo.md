@@ -58,6 +58,22 @@ killed *at Megiddo* by Pharaoh Necoh and carried home dead (23:29–30): the two
 [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB 2 Kings
 9:27–28; 23:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Pharaoh Necoh killed him at Megiddo* — 2 Kings 23:29–30
+
+The second king of Judah to die here. *Pharaoh Necoh king of Egypt went up against the king of Assyria to the river
+Euphrates; and king Josiah went against him; and Pharaoh Necoh killed him at Megiddo, when he had seen him. His servants
+carried him in a chariot dead from Megiddo, and brought him to Jerusalem* (23:29–30). Kings tells no battle; Chronicles
+places one *in the valley of Megiddo* (2 Chronicles 35:22). The city on the road from Egypt north to the Euphrates,
+where Ahaziah of Judah *fled … and died* (9:27), is where the best king of Judah is killed by Egypt. In the WLC
+*Məḡiddô* is in twelve verses, among them the king Joshua struck (Joshua 12:21), the kings of Canaan's battle (Judges
+5:19), and the deaths of two kings of Judah (2 Kings 9:27; 23:29–30). Zechariah's *mourning of Hadadrimmon in the valley of Megiddon* (Zechariah 12:11) is commonly read
+of Josiah, and Revelation's *Megiddo* (16:16) is the place of the kings' last gathering (both reported, not adopted as
+the text's meaning). See [[Josiah's Passover and Death]] and
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]. Source: stored WEB Joshua
+12:21; Judges 5:19; 2 Kings 9:27; 23:29–30. WEB 2 Chronicles 35:22; Zechariah 12:11 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 4023 in twelve
+verses.
+
 ## Appears in
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
@@ -67,10 +83,12 @@ killed *at Megiddo* by Pharaoh Necoh and carried home dead (23:29–30): the two
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15; built by the levy.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:27; *He fled to Megiddo, and died there*.
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
+- [[Josiah's Passover and Death]] — 2 Kings 23:29–30; *Pharaoh Necoh killed him at Megiddo*; carried *dead from Megiddo*.
 
 ## Related places
 - [[Taanach]] — paired with it in the list (12:21) and in 17:11.
 - [[Ibleam]] and [[The Ascent of Gur]] — where Ahaziah is struck before he reaches it (2 Kings 9:27)
+- [[The Euphrates]] — where Necoh was going when Josiah met him (2 Kings 23:29)
 
 ## Events here
 - Its king is struck (12:21); no account of the battle is given.
@@ -78,3 +96,4 @@ killed *at Megiddo* by Pharaoh Necoh and carried home dead (23:29–30): the two
 - In Solomon's fifth provisioning district — 1 Kings 4:12
 - Built by Solomon's levy — 1 Kings 9:15, [[Solomon's Cities, Forced Labor, and Fleet]].
 - Ahaziah of Judah dies here after Jehu's men strike him — 2 Kings 9:27, [[Jehu Kills Joram and Ahaziah]]
+- Josiah of Judah killed by Pharaoh Necoh; carried home dead — 2 Kings 23:29–30, [[Josiah's Passover and Death]]

@@ -18,7 +18,7 @@ tags: [connection]
   the kings have had who have been before you had, and none after you will have.*
 - [[Hezekiah King of Judah]] — **2 Kings 18:5** — *He trusted in Yahweh, the God of Israel; so that after him was no
   one like him among all the kings of Judah, nor among them that were before him.*
-- **2 Kings 23:25** *(not yet ingested; WEB checked)* — *There was no king like him before him, who turned to Yahweh with
+- [[Josiah's Passover and Death]] — **2 Kings 23:25** — *There was no king like him before him, who turned to Yahweh with
   all his heart, and with all his soul, and with all his might, according to all the law of Moses; and there was none
   like him who arose after him.*
 - **Joel 2:2** *(not yet ingested; WEB checked)* — *a great and strong people; there has never been the like, neither will
@@ -69,3 +69,14 @@ like him* (18:5) and Josiah's *There was no king like him before him* (23:25) ca
 excellence each, is recorded, not adopted as the text's own. The trust is followed through the next chapters on
 [[On Whom Do You Trust - 2 Kings 18.5, 18.19-30, and 19.10]]. See [[Hezekiah King of Judah]]. Source: stored WEB 1 Kings
 16:33; 2 Kings 17:2; 18:5; 23:25. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 23:25 now ingested
+
+In [[Josiah's Passover and Death]] Josiah's verdict has Hezekiah's clause about predecessors in another form, *wəḵāmōhû lōʾ-hāyâ
+ləp̄ānāyw meleḵ*, *there was no king like him before him*; in the WLC *kāmôhû*, *lōʾ hāyâ*, *ləp̄ānāyw*, and *meleḵ*
+share a verse only at 2 Kings 18:5 and 23:25. Josiah's *after him* is *lōʾ-qām*, *none arose*, the verb of Moses'
+epitaph (Deuteronomy 34:10); Hezekiah's is *lōʾ-hāyâ*. The flag on the two verdicts stands, both claims recorded;
+Josiah's excellence is the Shema's triple, *with all his heart, and with all his soul, and with all his might*, the
+third term said of no one else in the WLC — see [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. The next
+verse says it did not turn the wrath (23:26). Source: stored WEB Deuteronomy 6:5; 34:10; 2 Kings 18:5; 23:25–26. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

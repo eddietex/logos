@@ -557,6 +557,18 @@ places in a single chapter, and Huldah has already said it will not be spared (2
 Jerusalem itself *as Topheth* (Jeremiah 19:12). See [[Josiah's Reform]], [[Topheth]], and [[The Gate of Joshua]].
 Source: stored WEB 2 Kings 22:16–17; 23:1–20. WEB Jeremiah 19:12 checked at bible-api.com, 2026-12-14.
 
+### *This city which I have chosen* — 2 Kings 23:21–30
+
+The Passover is kept *to Yahweh in Jerusalem* (23:23), the first Passover Kings tells and the only one it sets in the
+city, at the place Deuteronomy's law requires (Deuteronomy 16:5–6; that it was kept at the temple is a reading). The
+mediums and idols *that were seen in the land of Judah and in Jerusalem* are removed (23:24). Then Yahweh speaks the
+sentence with the city's title: *I will cast off this city which I have chosen, even Jerusalem, and the house of which I
+said, "My name shall be there"* (23:27). *The city which I have chosen* had been Kings' phrase for the reason a tribe
+was kept for David (1 Kings 11:32, 36; 14:21); it is used once more, to reject it. Four verses later the king is brought
+to it dead from Megiddo and buried *in his own tomb* (23:30). See [[Josiah's Passover and Death]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB Deuteronomy 16:5–6;
+1 Kings 11:32, 36; 14:21; 2 Kings 23:21–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -659,6 +671,7 @@ Source: stored WEB 2 Kings 22:16–17; 23:1–20. WEB Jeremiah 19:12 checked at 
 - [[Amon King of Judah]] — 2 Kings 21:19, 23; *he reigned two years in Jerusalem*; killed in his own house.
 - [[The Book of the Law Found]] — 2 Kings 22:1, 14, 16–20; *he reigned thirty-one years in Jerusalem*; Huldah *in the second quarter*; *evil on this place*.
 - [[Josiah's Reform]] — 2 Kings 23:1–20; the covenant at the house; the vessels burned *outside of Jerusalem*; *he returned to Jerusalem*
+- [[Josiah's Passover and Death]] — 2 Kings 23:23–24, 27, 30; the Passover *in Jerusalem*; *this city which I have chosen* cast off; the king brought home dead
 
 ## Related places
 
@@ -752,3 +765,4 @@ Source: stored WEB 2 Kings 22:16–17; 23:1–20. WEB Jeremiah 19:12 checked at 
 - Babylon's envoys shown the king's treasures; Isaiah's word that they will be carried to Babylon; the pool and the conduit; Hezekiah dies and Manasseh reigns — 2 Kings 20:12–21, [[Envoys from Babylon]]
 - Manasseh reigns fifty-five years; altars in the temple and its courts; the image of Asherah; the prophets' word that the city will be wiped as a dish; innocent blood; Manasseh buried in the garden of his house (2 Kings 21:1–18)
 - Josiah reads the book of the covenant in Yahweh's house and makes the covenant by the pillar; the temple and city cleared of Baal, the Asherah, the army of the sky, the horses of the sun, and the altars — 2 Kings 23:1–14, [[Josiah's Reform]]
+- The Passover kept in the eighteenth year; the sentence that the chosen city and the house will be cast off; Josiah brought from Megiddo and buried — 2 Kings 23:21–30, [[Josiah's Passover and Death]]

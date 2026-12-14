@@ -137,6 +137,14 @@ place* (19:36–37). Isaiah 10:5–15 calls Assyria *the rod of my anger*. See
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Against the king of Assyria to the river Euphrates* — 2 Kings 23:29
+
+Assyria's last appearance in Kings is as the object of another empire's march: *Pharaoh Necoh king of Egypt went up
+against the king of Assyria to the river Euphrates* (23:29). The king is not named, and Kings does not tell Nineveh's
+fall or say whether Necoh came against him or to his help (*ʿal* can be either). That Egypt marched to support the last
+Assyrian king is the usual historical reading (reported, not adopted). After this the empire in Kings is Babylon. See
+[[King of Assyria (of Josiah's time)]] and [[Josiah's Passover and Death]]. Source: stored WEB 2 Kings 23:29.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -159,6 +167,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah's Prayer]] — 2 Kings 19:11–17; *what the kings of Assyria have done*; *Truly, Yahweh*
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the poem against its king; the camp struck; the king killed.
 - [[Hezekiah's Illness]] — 2 Kings 20:6; *I will deliver you and this city out of the hand of the king of Assyria*.
+- [[Josiah's Passover and Death]] — 2 Kings 23:29; *the king of Assyria*, unnamed, the last in Kings.
 
 ## Related places
 
@@ -186,3 +195,4 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - One hundred eighty-five thousand struck in its camp; its king returns and is killed; Esar Haddon reigns — 2 Kings 19:35–37, [[Isaiah's Answer and the Fall of Sennacherib]]
 
 - Its king named as the hand from which Hezekiah and Jerusalem will be delivered — 2 Kings 20:6, [[Hezekiah's Illness]]
+- Pharaoh Necoh goes up against or to its king at the Euphrates — 2 Kings 23:29, [[Josiah's Passover and Death]]

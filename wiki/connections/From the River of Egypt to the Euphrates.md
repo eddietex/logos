@@ -141,3 +141,14 @@ list; the ten of Genesis 15:19–21 are not repeated. See [[The Angel Sent Ahead
 life*, not as Israel's settled land. Psalm 72, headed *for Solomon*, prays *He shall have dominion also from sea to sea,
 from the River to the ends of the earth* (72:8, WEB checked). Source: stored WEB Genesis 15:18; 1 Kings 4:21, 24. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 2 Kings 23:29 now ingested — Egypt at the Euphrates
+
+In [[Josiah's Passover and Death]] *the river Euphrates* (*nəhar-pərāṯ*) is the place where Egypt goes up to meet Assyria: *Pharaoh
+Necoh king of Egypt went up against the king of Assyria to the river Euphrates* (23:29). The border of Genesis 15:18, the
+river where David struck Hadadezer *as he went to recover his dominion* (2 Samuel 8:3), and the reach of Solomon's dominion (1 Kings 4:21, 24) is now the meeting place of two
+empires, and Judah's king dies on the road between. Kings closes the theme at 24:7 — *from the brook of Egypt to the
+river Euphrates* lost to Egypt and held by Babylon (stored WEB; not yet ingested) — the bounds of the promise named for
+the last time in Kings as another king's. Source: stored WEB Genesis 15:18; 2 Samuel 8:3; 1 Kings 4:21, 24; 2 Kings
+23:29; 24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: *nəhar-pərāṯ* (5104 + 6578) in twelve
+verses.

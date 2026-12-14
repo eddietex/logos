@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Book of the Law Found]] — **2 Kings 22:1–20** — the frame with the queen mother; *all the way of David his father*; the repair in the eighteenth year; the book found, read, and heard; the inquiry; Huldah's two words
 - [[Josiah's Reform]] — **2 Kings 23:1–20** — the covenant, the purge of Jerusalem, Judah, Bethel, and the cities of Samaria
-- **2 Kings 23:21–30** *(stored WEB; not yet ingested)* — the Passover *in the eighteenth year*, *no king like him*, Manasseh's provocation not turned away, the death at Megiddo
+- [[Josiah's Passover and Death]] — **2 Kings 23:21–30** — the Passover *in the eighteenth year*, *no king like him*, Manasseh's provocation not turned away, the death at Megiddo
 - **2 Chronicles 34:1–28** *(not yet ingested; WEB checked)* — the frame without the mother; the seeking in the eighth year and the purge from the twelfth; the repair and the find in the eighteenth; the inquiry and Huldah's word
 - **2 Chronicles 34:29–35:27** *(not yet ingested)* — the covenant, the Passover at length, and the death at Megiddo with Jeremiah's lament
 
@@ -77,3 +77,34 @@ the priests on their altars (23:20; 34:5) and the dust on the graves (23:6; 34:4
 and 2 Chronicles 33:15 over who removed Manasseh's altars, is recorded at
 [[Manasseh's Reign - 2 Kings 21.1-18 and 2 Chronicles 33.1-20]]. Source: stored WEB 2 Kings 22:8–23:20. WEB 2 Chronicles
 33:15; 34:3–7, 29–33 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 23:21–30 now ingested — the Passover and Megiddo
+
+[[Josiah's Passover and Death]] gives Kings' close in ten verses; Chronicles has the Passover in nineteen and the death in eight (2
+Chronicles 35:1–27, WEB checked):
+
+| | 2 Kings 23:21–30 | 2 Chronicles 35 |
+|---|---|---|
+| The Passover | commanded *as it is written in this book of the covenant* (23:21); three verses | the priests and Levites in their divisions, the ark set in the house, the lambs and bulls numbered, the feast of unleavened bread seven days (35:1–17) |
+| The comparison | *from the days of the judges … nor of the kings of Judah* (23:22) | *from the days of Samuel the prophet* (35:18) |
+| The date | *the eighteenth year* (23:23) | the same (35:19) |
+| The mediums and teraphim | removed *that he might confirm the words of the law* (23:24) | not here; the purge was told at 34:3–7, 33 |
+| The verdict | *no king like him … with all his might, according to all the law of Moses* (23:25) | none; *his good deeds, according to that which is written in Yahweh's law* (35:26) |
+| The sentence | *Yahweh didn't turn … because of … Manasseh*; Judah, the city, and the house cast off (23:26–27) | none |
+| Necoh's aim | *went up against the king of Assyria to the river Euphrates* (23:29) | *to fight against Carchemish by the Euphrates*; the ambassadors and *God has commanded me* (35:20–21) |
+| The encounter | *killed him at Megiddo, when he had seen him* (23:29) | disguised; would not listen *to the words of Neco from the mouth of God*; the archers; *I am seriously wounded* (35:22–23) |
+| The death | *carried him in a chariot dead from Megiddo* (23:30) | *put him in the second chariot … brought him to Jerusalem; and he died* (35:24) |
+| The burial | *in his own tomb* (23:30) | *in the tombs of his fathers* (35:24) |
+| The mourning | none | *All Judah and Jerusalem mourned*; Jeremiah's lament; *written in the lamentations* (35:24–25) |
+| The successor | the people of the land *anointed him* (23:30) | *made him king*, no anointing (36:1) |
+
+**Flagged as a tension**, both claims recorded: Kings has Josiah carried *dead from Megiddo* (23:30); Chronicles has him
+brought to Jerusalem, *and he died* (35:24). The proposals — *mēṯ* as *dying*, or Chronicles' clauses not in sequence —
+are reported, none adopted. A second **tension**: Kings' *not … such a Passover … in all the days of … the kings of
+Judah* (23:22) against Chronicles' Passover of Hezekiah (2 Chronicles 30:26); recorded on
+[[No Passover Like It - 2 Kings 23.22, 2 Chronicles 30.26, and 35.18]]. Recorded as differences, not flagged: *the
+judges* and *Samuel*; *his own tomb* and *the tombs of his fathers*; the anointing. The **contradiction of sequence**
+above stands: Chronicles dates the Passover to the eighteenth year as Kings does, and the purge still six years before.
+Kings' reasons are theological and stop before Megiddo (23:26–27); Chronicles gives the battle a reason, Josiah's
+refusal of a word *from the mouth of God* (35:22), and gives Kings' verdict and sentence no place. Source: stored WEB 2
+Kings 23:21–30. WEB 2 Chronicles 35:1–27; 36:1 checked at bible-api.com (`translation=web`), 2026-12-14.

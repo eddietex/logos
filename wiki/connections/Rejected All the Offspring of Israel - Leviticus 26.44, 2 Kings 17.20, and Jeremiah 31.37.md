@@ -10,7 +10,7 @@ tags: [connection]
 - [[Covenant Warnings and Remembered Promises]] — **Leviticus 26:15, 43–44** — *if you shall reject my statutes … but break my covenant*; *because they rejected my ordinances*; *Yet for all that, when they are in the land of their enemies, I will not reject them, neither will I abhor them, to destroy them utterly, and to break my covenant with them*
 - [[The Death of Elisha]] — **2 Kings 13:23** — *because of his covenant with Abraham, Isaac, and Jacob, and would not destroy them, and he didn't cast them from his presence as yet*
 - [[Why Israel Was Exiled]] — **2 Kings 17:15, 20** — *They rejected his statutes, and his covenant*; *Yahweh rejected all the offspring of Israel, afflicted them, and delivered them into the hands of raiders, until he had cast them out of his sight*
-- **2 Kings 23:27** *(not yet ingested; stored WEB)* — *I will cast off this city which I have chosen, even Jerusalem*
+- [[Josiah's Passover and Death]] — **2 Kings 23:27** — *I will cast off this city which I have chosen, even Jerusalem*
 - **Jeremiah 31:37; 33:24–26** *(not yet ingested; WEB checked)* — *If heaven above can be measured … then I will also cast off all the offspring of Israel for all that they have done*; *then I will also cast away the offspring of Jacob, and of David my servant*
 
 ## Analysis
@@ -52,3 +52,13 @@ Sources: stored WEB Leviticus 26:15, 42–44; 2 Kings 13:23; 17:15, 20; 23:27. W
 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13:
 lemmas 3988 and 2233 together only 2 Kings 17:20; Jeremiah 31:37; 33:26; lemmas 3988 and 1285 only Leviticus 26:15, 44;
 2 Kings 17:15; Isaiah 33:8.
+
+### 2 Kings 23:27 now ingested
+
+In [[Josiah's Passover and Death]] the verb that rejected *all the offspring of Israel* (17:20) is used of the city: *ûmāʾastî
+ʾeṯ-hāʿîr hazzōʾṯ ʾăšer-bāḥartî*, *I will cast off this city which I have chosen*. *Māʾas* with *city* is in the WLC only
+here and at Isaiah 33:8 (*He has despised the cities*, WEB checked). The object is not the people of Judah but the
+chosen city and the house, and the narration of the fall is still ahead (24–25). The flag above, between Kings'
+rejection and Leviticus 26:44 and Jeremiah 31:37, stands. Source: stored WEB 2 Kings 17:20; 23:27. WEB Isaiah 33:8
+checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14: lemmas 3988 and 5892 together only Isaiah 33:8 and 2 Kings 23:27.

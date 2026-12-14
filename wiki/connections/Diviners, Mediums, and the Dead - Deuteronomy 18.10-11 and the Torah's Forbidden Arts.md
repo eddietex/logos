@@ -113,3 +113,13 @@ wəʿônēn wəniḥēš wəʿāśâ ʾôḇ wəyiddəʿōnîm*. *ʿÔnēn* with
 verses: the law (Leviticus 19:31; 20:6, 27; Deuteronomy 18:11), Saul's expulsion and his visit (1 Samuel 28:3, 9),
 Manasseh and Chronicles' copy, Josiah's removal (2 Kings 23:24), and Isaiah 8:19; 19:3. Saul sent them away and went
 to one; Manasseh *made* them (*ʿāśâ*); Josiah removed them. Source: stored WEB 2 Kings 21:1–18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 23:24 now ingested
+
+In [[Josiah's Passover and Death]] Josiah removes *hāʾōḇôṯ wəʾeṯ-hayyiddəʿōnîm*, *those who had familiar spirits, the wizards*, the pair
+of Deuteronomy 18:11 that Manasseh *made* (21:6), and with them the teraphim and idols, *that he might confirm the words
+of the law* (23:24). Of the three kings who act on them in the history, Saul sent them away and consulted one (1 Samuel
+28:3, 7), Manasseh made them, and Josiah removed them; his removal is the last mention of the pair in the narrative
+books. Of Deuteronomy 18:10–11's list, Manasseh's verse has five arts (21:6) and Josiah's removal names two. Source:
+stored WEB Deuteronomy 18:10–11; 1 Samuel 28:3, 7; 2 Kings 21:6; 23:24. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14.

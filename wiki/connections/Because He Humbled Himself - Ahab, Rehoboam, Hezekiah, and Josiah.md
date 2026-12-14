@@ -127,3 +127,12 @@ Ahab returns: Josiah is promised *you will be gathered to your grave in peace* (
 flagged on the passage page, both claims recorded, no resolution adopted. Source: stored WEB Deuteronomy 20:3; 1 Kings
 21:27–29; 2 Kings 20:5; 22:11–20; 23:29. WEB Isaiah 7:4; Jeremiah 51:46; 2 Chronicles 34:27 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. *Rak* (7401) with *lēḇāḇ* (3824) in five verses.
+
+### 2 Kings 23:25–30 now ingested — the deferral kept
+
+In [[Josiah's Passover and Death]] the evil Huldah deferred is pronounced again, by Yahweh, in the verses after Josiah's verdict
+(23:26–27), and Josiah dies before any of it comes: killed at Megiddo and buried in Jerusalem *in his own tomb* (23:29–
+30). *Your eyes will not see all the evil* (22:20) is kept; *in peace* stands beside the death by Pharaoh's hand, and
+the tension flagged on [[The Book of the Law Found]] stands, both claims recorded. With Ahab, the other king in Kings
+said to humble himself, the evil also waited and the king also died in battle (1 Kings 21:29; 22:34–37). Source:
+stored WEB 1 Kings 21:29; 22:34–37; 2 Kings 22:19–20; 23:25–30.

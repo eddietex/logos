@@ -84,3 +84,13 @@ time at Ramoth Gilead: the Syrian captains, ordered to fight only the king of Is
 and missed him (22:31–33). What found the king was not a man who saw through the disguise but one who was not looking.
 Source: stored WEB 1 Kings 22:29–40. WEB 2 Chronicles 18:33; 35:20–25 checked at bible-api.com (`translation=web`),
 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 2 Kings 23:29 now ingested — Kings has no disguise
+
+In [[Josiah's Passover and Death]] Kings tells Josiah's death without the disguise, the archers, or the wound: *king Josiah went
+against him; and Pharaoh Necoh killed him at Megiddo, when he had seen him* (23:29). The three-way parallel on this page
+— Saul, Ahab, Josiah — is Chronicles' (2 Chronicles 35:22–23), not Kings'. *Kirʾōṯô ʾōṯô*, *when he had seen him*, is
+the only thing Kings says of the moment, and what it means — first sight, battle, or an audience — is left open. The
+disguise of Chronicles hides a king; Kings' clause says he was seen. Recorded as a difference between the two accounts,
+on [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]. Source: stored WEB 2 Kings 23:29. WEB 2 Chronicles
+35:22–23 checked at bible-api.com (`translation=web`), 2026-12-14.

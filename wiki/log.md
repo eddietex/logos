@@ -41365,3 +41365,107 @@ Versification: WEB and WLC agree in 23:1–20. WEB from the stored books; 1 Chro
 11:13; 19:5–6, 11–14; 26:23; 31:40; 32:35; 36:6, 10, 21, 24; 51:25; Ezekiel 8:16; 39:15; 43:7; 44:10–13; Hosea 10:5; Amos
 7:13; Zephaniah 1:4–5; Zechariah 14:10 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 23.21-30 — Josiah's Passover and Death
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 23:21–30.
+Created [[Josiah's Passover and Death]]. WLC checks: 6453 with 6213 in twenty-four verses (6453 in forty-six); 3117
+immediately before 8199 only Judges 2:18; Ruth 1:1; 2 Kings 23:22; 5612 + 1285 as recorded at 23:1–20; 8083 + 6240 +
+8141 consecutive in seven (2 Kings 22:3; 23:23 the same year); 178 with 3049 in eleven; 8655 in fifteen, in Kings only
+23:24; 1544 in Kings only 1 Kings 15:12; 21:26; 2 Kings 17:12; 21:11, 21; 23:24; 6965 + 853 + 1697 consecutive in
+thirteen, with 8451 only Deuteronomy 27:26 and 2 Kings 23:24; 3605 immediately before 3966 only Deuteronomy 6:5 and 2
+Kings 23:25; 7725 with 3068, 3605, and 3824 in seven (1 Kings 2:44 and Deuteronomy 30:1 other senses); 3644 + 3808 + 1961
++ 6440 + 4428 only 2 Kings 18:5; 23:25; 7725 with 2740 in fourteen (Hosea 11:9 another sense); 3708 with 3707 only 1
+Samuel 1:6; Ecclesiastes 7:9; 1 Kings 15:30; 21:22; 2 Kings 23:26, and 3708 in Kings only those three; 5493 + 5921 + 6440
+in Kings only 17:18, 23; 23:27; 24:3; 3988 with 5892 only Isaiah 33:8 and 2 Kings 23:27; 977 + 5892 + 3389 in six; 8034
++ 8033 + 1961 as recorded (*yihyeh šəmî šām* only 1 Kings 8:29; 2 Kings 23:27); 4023 in twelve; 5104 + 6578 consecutive
+in twelve; 6549 (*Pharaoh Necoh* as one lemma) at 2 Kings 23:29, 33–35 and Jeremiah 46:2, 5224 (*Nəḵô*) only 2
+Chronicles 35:20, 22; 36:4; 4886 of kings in Kings at 1 Kings 1:34, 39, 45; 5:15; 19:15–16; 2 Kings 9:3, 6, 12; 11:12;
+23:30 (the last); 5971 + 776 with the hiphil of 4427 as recorded (21:24; 23:30 and Chronicles' copies).
+
+Created: passage [[Josiah's Passover and Death]]; persons [[Necoh]], [[Jehoahaz (son of Josiah)]], and
+[[King of Assyria (of Josiah's time)]]; connections
+[[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]] (`verbal-parallel`),
+[[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]] (`thread`),
+[[The Provocation with Which He Provoked - 1 Kings 15.30, 21.22, and 2 Kings 23.26]] (`verbal-parallel`), and
+[[No Passover Like It - 2 Kings 23.22, 2 Chronicles 30.26, and 35.18]] (`verbal-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Festivals and First Fruits, Covenant, Law
+and Obedience, Idolatry, Divine Grief and Relenting, Judgment, The Dwelling of God, Kingship and Empire, War, Burial and
+the Grave, Prophecy and Vision, and Life and Death extended; key people Josiah, Manasseh, Hilkiah, and Moses extended,
+Necoh, the king of Assyria, and Jehoahaz added; key places Megiddo, Egypt, Assyria, and Jerusalem extended, the
+Euphrates added); persons [[Josiah (son of Amon)]] (a section; timeline; appears-in; related people; themes),
+[[Manasseh (son of Hezekiah)]], [[Hilkiah (high priest)]], [[Moses]], and [[Huldah]] (a section and appears-in each;
+markers resolved); places [[Megiddo]], [[Jerusalem]], [[Egypt]], [[Assyria]], and [[The Euphrates]] (a section each;
+appears-in; events); themes [[Festivals and First Fruits]], [[Covenant]], [[Law and Obedience]], [[Idolatry]],
+[[Divine Grief and Relenting]], [[Judgment]], [[The Dwelling of God]], [[Kingship and Empire]], [[War]],
+[[Burial and the Grave]] (marker resolved), [[Prophecy and Vision]], and [[Life and Death]] (a section and key passage
+each); connections [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]] (bullet linked; a comparison table
+and the death tension),
+[[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]],
+[[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]],
+[[Because of Manasseh - 2 Kings 21.10-15, 23.26, 24.3-4, and Jeremiah 15.4]],
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]],
+[[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]],
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]] (the 23:30 bullet split out),
+[[The Book of the Law of Moses - Joshua 8.31, 2 Kings 14.6, and Nehemiah 8.1]], and
+[[The Teraphim - Household Gods in Genesis and After]] (bullet linked; a *now ingested* section each),
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (marker resolved; the two Passovers now flagged),
+[[The Disguised King Before Battle - Saul, Ahab, and Josiah]],
+[[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]], [[Gathered to His People]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]] (two bullets added), and
+[[From the River of Egypt to the Euphrates]] (a section each); passages [[The Book of the Law Found]],
+[[Josiah's Reform]], [[Manasseh King of Judah]], [[Amon King of Judah]], [[Amaziah King of Judah]],
+[[Azariah King of Judah]], [[Jehu Kills Joram and Ahaziah]], [[Athaliah Overthrown and Joash Crowned]],
+[[Hezekiah King of Judah]], [[Why Israel Was Exiled]], [[Solomon's Prayer of Dedication]], and
+[[Solomon Asks for Wisdom]] (forward references linked). Indexes: [[books/index|Books]] (2 Kings 52 / 58); people
+(three new rows, two in F–M and one in N–Z; five extended); places (five extended); themes (twelve extended);
+connections (one new row each in I–N and O–S, two in T–Z; seventeen extended); and [[index|Wiki Index]] counts (16 / 66
+started, 15 complete; 678 passages, 681 people, 721 places, 88 themes, 1508 connections).
+
+Judgment calls: boundary kept as planned, 23:21–30 — the Passover, the verdict and the sentence, the closing frame, and
+the death, ending on Jehoahaz made king; 23:31 opens Jehoahaz's own frame. Title kept from the plan; 2 Chronicles 35 may
+need the *(Book)* qualifier on both if the same title is used there. [[Necoh]] paged under his name alone, not
+*Pharaoh (of Josiah's time)*, because Kings names him, and with no qualifier, after Shishak and Tirhakah (*So* needed
+one; *Necoh* does not). The unnamed king of Assyria paged as [[King of Assyria (of Josiah's time)]], following the
+*King of Edom (of Jehoshaphat's time)* convention, though he is only the object of a verb. [[Jehoahaz (son of Josiah)]]
+created now, at his first appearance, rather than at his own frame (23:31); Jeremiah's *Shallum* kept as an alias,
+not a page, since *Shallum* would collide with [[Shallum (son of Jabesh)]] and Huldah's husband. The Deuteronomy 27:26
+link written into the existing [[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]] rather than a new
+connection. Solomon's prayer (1 Kings 8:48) folded into the *With All His Might* connection and the passage page rather
+than given its own. Not paged: the judges, the kings of Israel and Judah, Josiah's servants, the people of the land,
+the mediums and wizards, Judah, Yahweh's house, and Carchemish (Chronicles only). [[God]] not revised, following the
+practice of the 2 Kings ingests.
+
+Flagged: a **tension** — Kings has Josiah carried *dead from Megiddo* (23:30); Chronicles has him brought to Jerusalem,
+*and he died* (2 Chronicles 35:24); recorded on the passage page, Josiah, Josiah's Reign, and Carried in a Chariot. A
+**tension** — Kings' *not … such a Passover … in all the days of … the kings of Judah* (23:22) against Chronicles'
+Passover of Hezekiah (2 Chronicles 30:26); recorded on the passage page, No Passover Like It, Hezekiah's Reign, and
+Festivals and First Fruits (Hezekiah's Reign had held it unflagged until this ingest). A **tension**, recorded on the
+Turn from the Fierceness connection: the phrase of averted wrath used of Nineveh's repentance (Jonah 3:9–10) and denied
+after Judah's (23:26). Restated, not new: Huldah's *in peace* (22:20) against the death at Megiddo; the **contradiction of
+sequence** with 2 Chronicles 34:3–8; the two *no one like him* verdicts (18:5; 23:25). Recorded as differences, not
+flagged: *the judges* and *Samuel the prophet* (23:22; 35:18); *his own tomb* and *the tombs of his fathers* (23:30;
+35:24); the anointing omitted by Chronicles (36:1); no disguise, archers, or wound in Kings.
+
+Reported, not adopted: Necoh marching to help Assyria (*ʿal* as *to*, not *against*), Ashur-uballit II, Necho II, and
+the date 609 BC; *when he had seen him* as first sight, battle, or an audience at which Josiah was executed; the
+Passover as kept at the temple, and as the first kept by Deuteronomy's law of the one place; the superlatives of 23:22
+and 2 Chronicles 30:26 as measuring different things, or as each book's praise of its own king; *mēṯ* as *dying*;
+Chronicles' clauses as not in sequence; Zechariah 12:11's mourning as Josiah's; the people of the land choosing the son
+opposed to Egypt. Marked on the pages as the wiki's readings: Solomon's prayer (1 Kings 8:48) answered in reverse at
+23:25–27; the king's *šāḇ* and Yahweh's *lōʾ šāḇ* read as one verb across two verses (the WLC has the same verb; the
+reading is of its placement).
+
+Corrections made while drafting, before publishing: *gillulîm* in Kings includes Asa's removal (1 Kings 15:12), added;
+Josiah's source citation compared at first with Ahaziah's frame, which has none, removed; *the plague was stayed*, *any who
+breathed*, and 2 Chronicles 30:8's *from you* quoted as the WEB has them; 2 Samuel 8:3 is Hadadezer going *to recover his
+dominion*, not a campaign of David's to the river; 22:10 also calls Hilkiah *the priest*, so the title note on his page
+was corrected; Megiddo's count stated as a selection, not as *five of twelve*.
+
+Versification: WEB and WLC agree in 23:21–30 (Deuteronomy 13:17 is WLC 13:18; Psalm 85:3 is WLC 85:4). WEB from the
+stored books; 2 Chronicles 29:10; 30:2, 8, 17–20, 23–26; 34:33; 35:1–27; 36:1; Ezra 10:14; Isaiah 33:8; Jeremiah 1:2;
+4:8; 22:10–12, 15–16; 46:2; Jonah 3:9–10; Zechariah 12:11 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

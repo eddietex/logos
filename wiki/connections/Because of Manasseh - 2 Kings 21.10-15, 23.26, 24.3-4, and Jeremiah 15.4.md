@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[Manasseh King of Judah]] — **2 Kings 21:10–15** — *Because Manasseh king of Judah has done these abominations … therefore Yahweh the God of Israel says, "Behold, I bring such evil on Jerusalem and Judah …"*; and **21:16**, the innocent blood
-- **2 Kings 23:26–27** *(stored WEB; not yet ingested)* — after Josiah's reform: *Notwithstanding, Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him … I will also remove Judah out of my sight, as I have removed Israel*
+- [[Josiah's Passover and Death]] — **2 Kings 23:26–27** — after Josiah's reform: *Notwithstanding, Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him … I will also remove Judah out of my sight, as I have removed Israel*
 - **2 Kings 24:2–4** *(stored WEB; not yet ingested)* — the bands sent against Judah *according to Yahweh's word, which he spoke by his servants the prophets. Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did, and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon*
 - **Jeremiah 15:4** *(not yet ingested; WEB checked)* — *I will cause them to be tossed back and forth among all the kingdoms of the earth, because of Manasseh, the son of Hezekiah, king of Judah, for that which he did in Jerusalem*
 
@@ -70,3 +70,15 @@ people's (*they*), and the book's words as the measure. The king's humbling move
 nothing else (22:20). The recalls at 23:26 and 24:3 name Manasseh again. See
 [[Huldah's Oracle in the Words of Jeremiah - 2 Kings 22.16-20 and Jeremiah 1.16, 7.20, 19.3-4, and 25.18]]. Source:
 stored WEB 2 Kings 21:10–15; 22:15–20; 23:26; 24:3.
+
+### 2 Kings 23:26–27 now ingested — the first recall
+
+In [[Josiah's Passover and Death]] the recall follows the verdict without a break: the king *turned to Yahweh with all his heart*
+(23:25), and *Yahweh didn't turn from the fierceness of his great wrath … because of all the provocation with which
+Manasseh had provoked him* (23:26). *Kəʿāsîm … hiḵʿîs*, the noun with its verb, is Kings' figure for Jeroboam (1 Kings
+15:30) and Ahab (21:22), whose houses it ended; see
+[[The Provocation with Which He Provoked - 1 Kings 15.30, 21.22, and 2 Kings 23.26]]. *Šûḇ* with *ḥărôn ʾap̄* names, in
+the narratives before this, the turning that did happen — after Moses' intercession, Phinehas' spear, and Achan's death;
+see [[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]. The sentence
+(23:27) is spoken by Yahweh, not by a prophet, and Josiah's death follows four verses later. Source: stored WEB 1 Kings
+15:30; 21:22; 2 Kings 21:10–15; 23:25–29.

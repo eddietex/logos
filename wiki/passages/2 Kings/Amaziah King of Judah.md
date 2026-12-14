@@ -326,7 +326,8 @@ the usual proposal, reported, not adopted.
 - [[The Slaughter of Ahab's House]] (10:1–11) — sons killed for their father
 - [[Jehoram King of Judah]] (8:20–22) — Edom's revolt
 - [[Sennacherib Threatens Jerusalem]] (18:14–17) — Sennacherib at Lachish
-- 2 Kings 14:23–29; 15:1–7, 13, 19, 30–34; 16:6; 19:8; 23:30; 25:6, 10 *(stored WEB; not yet ingested)*;
+- [[Josiah's Passover and Death]] (2 Kings 23:30) — the people of the land make the king again
+- 2 Kings 14:23–29; 15:1–7, 13, 19, 30–34; 16:6; 19:8; 25:6, 10 *(stored WEB; not yet ingested)*;
   2 Chronicles 25; 26:1–23; Nehemiah 1:3; 8:1, 16; 12:39; Jeremiah 31:29–30, 38; Ezekiel 18:20; Isaiah 16:1; 42:11;
   Obadiah 3 *(WEB checked)*
 - [[Menahem, Pekahiah, and Pekah]] (15:19) — *to confirm the kingdom in his hand*, the phrase of 14:5, with Assyria's hand

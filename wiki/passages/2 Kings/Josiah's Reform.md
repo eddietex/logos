@@ -66,7 +66,7 @@ Jerusalem* (23:19–20).
 
 The pericope is the longest list of things destroyed in Kings, and nearly every item on it was put in place by a king
 the book has already judged. What the next verses add — the Passover, the praise, the sentence not turned away, and
-Megiddo (23:21–30) — is the next pericope (stored WEB; not yet ingested).
+Megiddo (23:21–30) — is the next pericope, [[Josiah's Passover and Death]].
 
 **The covenant (23:1–3).** The book that was *the book of the law* when it was found (22:8, 11) is now read to the people
 as *the book of the covenant* (*sēp̄er habbərîṯ*). In the WLC the phrase is in four verses: Exodus 24:7, where Moses
@@ -408,4 +408,4 @@ Verified against the WLC (OpenScriptures morphhb), 2026-12-14; lemma numbers and
 the WLC agree in 23:1–20. Quotations from Jeremiah, Zephaniah, Hosea, Ezekiel, Nehemiah, Zechariah, 1 Chronicles 26:18,
 and 2 Chronicles 29, 30, 33, and 34 are WEB, checked at bible-api.com (`translation=web`), 2026-12-14, and not stored.
 
-Not yet ingested and referred to above: 2 Kings 23:21–30 (stored WEB).
+2 Kings 23:21–30, referred to above, is now [[Josiah's Passover and Death]].
