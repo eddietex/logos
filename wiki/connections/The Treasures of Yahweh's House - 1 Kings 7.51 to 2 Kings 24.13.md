@@ -150,7 +150,17 @@ Israel had made* (24:13), as Shishak took *all the gold shields which Solomon ha
 *cut in pieces*, is in Kings only here and in Ahaz's and Hezekiah's stripping of the house for the king of Assyria (16:17;
 18:16): what Judah's kings cut to pay an empire, the empire now cuts for itself. It is the only removal called a
 fulfilment, *as Yahweh had said*, and the only one followed by the people: *He carried away all Jerusalem* (24:14). The
-bronze follows at the burning (25:13–17, stored WEB; not yet ingested). Whether the gold was destroyed or kept is flagged
+bronze follows at the burning (25:13–17), below. Whether the gold was destroyed or kept is flagged
 on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. Source: stored WEB 1 Kings 14:26; 2
 Kings 16:17; 18:16; 24:13–14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 7112 in Kings only at
 2 Kings 16:17; 18:16; 24:13.
+
+### 2 Kings 25:13–17 now ingested — the bronze, and the gold again
+
+After the last removal of the treasures (24:13), the house's own furnishings go: the pillars, the bases, and the sea
+broken up, the bronze vessels, the fire pans and basins, *that which was of gold, in gold, and that which was of
+silver, in silver* (25:13–15). The thread that began *Solomon brought in the things which David his father had
+dedicated … and put them in the treasuries of Yahweh's house* (1 Kings 7:51) ends with the founding's other phrase,
+*not weighed* (25:16; 1 Kings 7:47). The treasuries are not named; there is nothing left to name. See [[The Temple Burned]] and
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 1 Kings
+7:47, 51; 2 Kings 24:13; 25:13–16.

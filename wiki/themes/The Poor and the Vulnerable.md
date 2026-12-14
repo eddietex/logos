@@ -706,12 +706,21 @@ Kings 15:16. WEB Amos 1:13 checked at bible-api.com (`translation=web`), 2026-12
 
 *No one remained, except the poorest people of the land* (*dallaṯ ʿam-hāʾāreṣ*, 24:14). The poor are who the exile
 leaves: here, and again at the end, *the captain of the guard left some of the poorest of the land to work the vineyards
-and fields* (25:12, stored WEB; not yet ingested). *Dallâ* is in the WLC only in these verses, in Jeremiah's (40:7;
+and fields* (25:12, in [[The Temple Burned]]). *Dallâ* is in the WLC only in these verses, in Jeremiah's (40:7;
 52:15–16), and once of the thin cattle of Pharaoh's dream (Genesis 41:19). The body that made and anointed kings, *the
 people of the land* (21:24; 23:30), is counted now by its poorest. See [[Jehoiachin Taken to Babylon]] and
 [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]. Source: stored WEB Genesis 41:19; 2 Kings 21:24;
 23:30; 24:14; 25:12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 1803 b (*dallâ*, *poor*) in six verses, those named; 1803 a, a homonym, at Isaiah 38:12 and Song of
 Solomon 7:5 (WLC 7:6).
+
+### *Some of the poorest of the land* — 2 Kings 25:12
+
+*But the captain of the guard left some of the poorest of the land to work the vineyards and fields* (25:12). The
+exile takes the residue, the deserters, and the multitude, and leaves *dallaṯ hāʾāreṣ*: those who had least keep the
+land. *Yōḡəḇîm*, *field-workers*, is in the WLC only here. Jeremiah adds what Kings does not: Nebuzaradan *left of the
+poor of the people, who had nothing, in the land of Judah, and gave them vineyards and fields at the same time*
+(Jeremiah 39:10). See [[The Temple Burned]]. Source: stored WEB 2 Kings 24:14; 25:11–12. WEB Jeremiah 39:10; 52:16 checked at
+bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
@@ -844,6 +853,7 @@ Solomon 7:5 (WLC 7:6).
 - [[The Floating Axe Head]] — 2 Kings 6:5; *Alas, my master! For it was borrowed*.
 - [[Zechariah and Shallum]] — 2 Kings 15:16; *he ripped up all their women who were with child*.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14; *No one remained, except the poorest people of the land*.
+- [[The Temple Burned]] — 2 Kings 25:12; *the poorest of the land* left *to work the vineyards and fields*.
 
 ## Related themes
 

@@ -10,7 +10,7 @@ tags: [connection]
 - [[Jerusalem Besieged and Zedekiah Captured]] — **2 Kings 25:1, 3** — *In the ninth year of his reign, in the tenth
   month, in the tenth day of the month, Nebuchadnezzar king of Babylon came … against Jerusalem*; *On the ninth day of
   the fourth month, the famine was severe in the city* (stored WEB; *the fourth month* supplied from Jeremiah)
-- **2 Kings 25:8–9** *(stored WEB; not yet ingested)* — *Now in the fifth month, on the seventh day of the month … He
+- [[The Temple Burned]] — **2 Kings 25:8–9** — *Now in the fifth month, on the seventh day of the month … He
   burned Yahweh's house*
 - **2 Kings 25:25** *(stored WEB; not yet ingested)* — *But in the seventh month, Ishmael the son of Nethaniah … struck
   Gedaliah, so that he died*
@@ -59,3 +59,12 @@ Sources: stored WEB 2 Kings 25:1–9, 25. WEB Jeremiah 39:2; 41:1–2; 52:4–6;
 checked at bible-api.com (`translation=web`), 2026-12-14; Jeremiah 52:12–13 and Zechariah 7:1–2 cited from the WLC, WEB
 not checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 6218, 2320, and 6224 together only 2
 Kings 25:1; Jeremiah 52:4; Ezekiel 24:1.
+
+### 2 Kings 25:8–9 now ingested
+
+*Ûḇaḥōḏeš haḥămîšî bəšiḇʿâ laḥōḏeš*, *in the fifth month, on the seventh day* (25:8); Jeremiah's copy has *the tenth
+day* (Jeremiah 52:12), recorded as a difference on [[The Temple Burned]]. Either way the month is Zechariah's *fifth month*, the
+one the people of the return ask about by name, *Should I weep in the fifth month?* (Zechariah 7:3). The fourth month's
+date (25:3) and the tenth's (25:1) are the siege; the fifth's is the burning of the house; the seventh's (25:25) waits
+for Gedaliah's pericope (stored WEB; not yet ingested). Source: stored WEB 2 Kings 25:1–8, 25. WEB Jeremiah 52:12;
+Zechariah 7:3 checked at bible-api.com (`translation=web`), 2026-12-14.

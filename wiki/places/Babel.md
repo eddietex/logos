@@ -110,6 +110,16 @@ see it, though he will die there* (Ezekiel 12:13). See [[Jerusalem Besieged and 
 [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]. Source: stored WEB 2 Kings 24:12–15,
 20–25:7. WEB Ezekiel 12:13 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Carried the brass pieces to Babylon* — 2 Kings 25:8–21
+
+The burning is dated by Babylon's king, *the nineteenth year of king Nebuchadnezzar, king of Babylon*, and done by *a
+servant of the king of Babylon* (25:8). What Isaiah said would be *carried to Babylon* (20:17) goes there now in metal:
+*The Chaldeans broke up the pillars of brass … and carried the brass pieces to Babylon* (25:13), with *nāśāʾ …
+bāḇelâ*, the phrase Kings had used only at 20:17. The deserters *who fell to the king of Babylon* are carried away with
+the rest (25:11). The king of Babylon is at Riblah, not in his city, when the priests are brought to him (25:20–21). See
+[[The Temple Burned]] and [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings 20:17; 25:8–21.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
@@ -120,6 +130,7 @@ see it, though he will die there* (Ezekiel 12:13). See [[Jerusalem Besieged and 
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon*; *the king of Babylon had taken*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; *carried away Jehoiachin to Babylon*
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20–25:7; *rebelled against the king of Babylon*; *carried him to Babylon*
+- [[The Temple Burned]] — 2 Kings 25:8–21; *king of Babylon*; *carried the brass pieces to Babylon*
 
 ## Related places
 
@@ -140,3 +151,4 @@ see it, though he will die there* (Ezekiel 12:13). See [[Jerusalem Besieged and 
 - Its king Nebuchadnezzar comes up; Jehoiakim his servant, then rebel; all from the brook of Egypt to the Euphrates taken — 2 Kings 24:1, 7, [[Jehoahaz and Jehoiakim]]
 - Jehoiachin, his mother, his house, the treasures, and ten thousand captives carried *from Jerusalem to Babylon* — 2 Kings 24:10–16, [[Jehoiachin Taken to Babylon]]
 - Zedekiah, blinded and in fetters, carried here — 2 Kings 25:7, [[Jerusalem Besieged and Zedekiah Captured]]
+- The bronze of Yahweh's house carried here, broken up — 2 Kings 25:13, [[The Temple Burned]]

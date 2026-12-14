@@ -277,7 +277,7 @@ is trusted with it, and what it is not spent on.
 - [[Bezalel's Workmen and the Surplus]] (Exodus 36:5–7) — the willing gifts and the work
 - [[The Trespass Offering for Holy Things and Unknown Guilt]] (Leviticus 5:15–16) — silver by valuation, given to the
   priest
-- 2 Kings 12:17–21; 14:3–4; 17:27–28; 22:3–7; 25:14, 18 *(stored WEB; not yet ingested)*; 2 Chronicles 24:1–16; 34:8–13;
+- 2 Kings 12:17–21; 14:3–4; 17:27–28; 22:3–7 (since ingested); 25:14, 18 ([[The Temple Burned]]); 2 Chronicles 24:1–16; 34:8–13;
   Mark 12:41–44; Luke 21:1–4 *(WEB checked)*
 - [[The Book of the Law Found]] — 2 Kings 22:3–7; the repair ordered again in the same words, *for they dealt faithfully*, and the book found in it
 

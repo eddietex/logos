@@ -21,8 +21,8 @@ bands* and took Job's camels (Job 1:17); the Job ingest gave them no page, and t
 children of Ammon, and sent them against Judah to destroy it* (24:2). Their first appearance in Kings, named first of
 the four, as raiders (*gəḏûḏîm*) sent by Yahweh against Jehoiakim after his rebellion against
 [[Nebuchadnezzar]] (24:1). In the chapter that follows they are the army itself: they surround the city and pursue Zedekiah
-(25:4–5, ingested below); they break down the walls, carry off the bronze, and kill Gedaliah's guard, and the remnant
-flee to Egypt *for they were afraid of the Chaldeans* (25:10, 13, 24–26, stored WEB; not yet ingested). *Kaśdîm* is in seven verses of 2 Kings 25. See
+(25:4–5, ingested below); they break down the walls and carry off the bronze (25:10, 13, ingested below); Gedaliah's guard is killed with him, and
+the remnant flee to Egypt *for they were afraid of the Chaldeans* (25:24–26, stored WEB; not yet ingested). *Kaśdîm* is in seven verses of 2 Kings 25. See
 [[Jehoahaz and Jehoiakim]].
 
 **In the prophets** *(not yet ingested; WEB checked)*. *For, behold, I raise up the Chaldeans, that bitter and hasty
@@ -45,10 +45,19 @@ Jeremiah's two tellings (39:5; 52:8). Ezekiel names the destination by them: *to
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 3778 and 7291
 together only 2 Kings 25:5; Jeremiah 39:5; 52:8.
 
+### *All the army of the Chaldeans* — 2 Kings 25:8–21
+
+*All the army of the Chaldeans, who were with the captain of the guard, broke down the walls around Jerusalem* (25:10),
+with *nāṯaṣ*, the verb 2 Kings had used only for breaking down Baal's house and the high places (10:27; 11:18; 23:7–15).
+*The Chaldeans broke up the pillars of brass … and the bases and the bronze sea … and carried the brass pieces to
+Babylon* (25:13). The people are now theirs to sort: who goes, who stays (25:11–12). See [[The Temple Burned]]. Source: stored WEB
+2 Kings 10:27; 11:18; 23:7–15; 25:10–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Chaldeans*
 - [[The Wager in Heaven and the Four Messengers]] — Job 1:17; the raiders who take the camels
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–5; *the Chaldean army pursued the king*
+- [[The Temple Burned]] — 2 Kings 25:10, 13; *All the army of the Chaldeans*; *The Chaldeans broke up the pillars of brass*
 
 ## Related places
 - [[Babel]] — Babylon, their capital
@@ -59,3 +68,4 @@ together only 2 Kings 25:5; Jeremiah 39:5; 52:8.
 ## Events here
 - Their bands sent by Yahweh against Judah — 2 Kings 24:2, [[Jehoahaz and Jehoiakim]]
 - Their army surrounds Jerusalem, pursues Zedekiah, and overtakes him in the plains of Jericho — 2 Kings 25:4–5, [[Jerusalem Besieged and Zedekiah Captured]]
+- The Chaldean army breaks down the walls of Jerusalem and breaks up the temple's bronze — 2 Kings 25:10, 13, [[The Temple Burned]]

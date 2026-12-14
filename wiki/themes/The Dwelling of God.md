@@ -1024,6 +1024,20 @@ Jeremiah's prophets promise the vessels' return within two years and Jeremiah an
 [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. Source: stored WEB 2 Kings 24:13; 25:9,
 13–17. WEB Jeremiah 27:16–22; 28:3; Ezra 1:7–11 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *He burned Yahweh's house* — 2 Kings 25:8–17
+
+*Wayyiśrōp̄ ʾeṯ-bêṯ-YHWH* (25:9). Kings had burned the Asherah and the chariots of the sun brought out of Yahweh's house
+(23:6, 11), never the house. The house built as *a place for you to dwell in forever* (1 Kings 8:13), and warned of —
+*this house, which I have made holy for my name, I will cast out of my sight* (9:7) — is burned without comment; Kings
+gives no reason at the burning and no citation of the warning. Then its bronze is broken up and carried off, too much to
+weigh, as it was too much to weigh when it was made (25:13–16; 1 Kings 7:47), and its ministers are taken to Riblah and
+killed (25:18–21). Chronicles: *They burned God's house* (2 Chronicles 36:19); Psalm 74: *They have burned your
+sanctuary to the ground. They have profaned the dwelling place of your Name* (74:7), commonly read of this burning
+(reported, not adopted). See [[The Temple Burned]] and
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 1 Kings 7:47; 8:13;
+9:7; 2 Kings 23:6, 11; 25:9–21. WEB 2 Chronicles 36:19; Psalm 74:7 checked at bible-api.com (`translation=web`),
+2026-12-14.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1215,6 +1229,7 @@ Jeremiah's prophets promise the vessels' return within two years and Jeremiah an
 - [[Josiah's Reform]] — 2 Kings 23:2–12; the covenant made in the house; the house cleared of Baal, the Asherah, the sodomites, the horses of the sun, and Manasseh's altars.
 - [[Josiah's Passover and Death]] — 2 Kings 23:27; *the house of which I said, "My name shall be there"*, to be cast off.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; the treasures and Solomon's vessels of gold taken from the temple.
+- [[The Temple Burned]] — 2 Kings 25:9, 13–17; *He burned Yahweh's house*; the bronze broken up and the vessels taken.
 
 ## Related themes
 

@@ -680,6 +680,18 @@ commonly placed after this siege (reported, not adopted). See [[Jerusalem Besieg
 [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB 2
 Kings 25:1–3, 8, 25. WEB Jeremiah 52:6; Zechariah 7:3–5; 8:19 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *In the fifth month* — 2 Kings 25:8
+
+The burning is dated *in the fifth month, on the seventh day of the month* (25:8; Jeremiah 52:12 has the tenth). After
+the return, the priests and the prophets are asked *Should I weep in the fifth month, separating myself, as I have done these so many
+years?* (Zechariah 7:3), and the answer names *the fifth and … the seventh month for these seventy years* (7:5). That the
+fast of the fifth month kept this date is the usual identification (reported, not adopted). Kings itself records no
+lament. See [[The Temple Burned]] and
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Lamentations 2:6–9 —
+*He has violently taken away his tabernacle … The Lord has cast off his altar* — is commonly read of this burning
+(reported, not adopted). Source: stored WEB 2 Kings 25:8. WEB Zechariah 7:3–5; Lamentations 2:6–9 checked at
+bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -829,6 +841,7 @@ Kings 25:1–3, 8, 25. WEB Jeremiah 52:6; Zechariah 7:3–5; 8:19 checked at bib
 - [[Hezekiah's Illness]] — 2 Kings 20:3, 5; *Hezekiah wept bitterly*; *I have seen your tears*.
 - [[The Book of the Law Found]] — 2 Kings 22:11, 19; *he tore his clothes*; *have torn your clothes, and wept before me; I also have heard you*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1, 3; the siege's dates, later kept as fasts (Zechariah 8:19).
+- [[The Temple Burned]] — 2 Kings 25:8; the fifth month, later kept as a fast (Zechariah 7:3–5).
 
 ## Related themes
 

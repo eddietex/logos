@@ -335,7 +335,7 @@ gives neither the fuller name nor a date.
 - [[The Fall of Samaria]] (17:1) — *In the twelfth year of Ahaz*; Hoshea's accession, flagged against Ahaz's sixteen years and 18:1
 - [[Why Israel Was Exiled]] (2 Kings 17:17) — the people's sons and daughters through the fire
 - [[Hezekiah King of Judah]] (18:1–3) — the son's frame, *in the third year of Hoshea*, flagged; right *according to all that David his father had done*
-- 2 Kings 19:34; 20:21; 21:2, 6, 18, 26; 23:10, 30; 24:13; 25:13, 16 *(stored WEB; not yet ingested)*; 2 Chronicles 1:6; 4:1; 26:16–19; 28:1–27; 29:1; 33:2, 6; Isaiah 7:1–17; 8:1–4; 14:28–29; Amos 1:5; 9:7; 1 Chronicles 28:11–19; Ezekiel 20:31; Ezra 9:4–5 *(WEB checked)*
+- 2 Kings 19:34; 20:21; 21:2, 6, 18, 26; 23:10, 30; 24:13 (since ingested); 25:13, 16 ([[The Temple Burned]]); 2 Chronicles 1:6; 4:1; 26:16–19; 28:1–27; 29:1; 33:2, 6; Isaiah 7:1–17; 8:1–4; 14:28–29; Amos 1:5; 9:7; 1 Chronicles 28:11–19; Ezekiel 20:31; Ezra 9:4–5 *(WEB checked)*
 - [[Manasseh King of Judah]] (21:2, 6) — *the abominations of the nations*; *made his son to pass through the fire*
 
 ## Notes

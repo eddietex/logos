@@ -1672,6 +1672,16 @@ by a gate between two walls; pursuit and capture on the road to the Jordan, and 
 tile (Ezekiel 4:2). See [[Jerusalem Besieged and Zedekiah Captured]]. Source: stored WEB 2 Kings 25:1–5. WEB Ezekiel 4:1–3 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *All the army of the Chaldeans … broke down the walls* — 2 Kings 25:10
+
+After the breach (25:4), the walls themselves: *All the army of the Chaldeans, who were with the captain of the guard,
+broke down the walls around Jerusalem* (25:10). *Nāṯaṣ*, the verb of breaking down Baal's house and the high places in
+2 Kings (10:27; 11:18; 23:7–15), is used of the city's walls. Jehoash of Israel had broken a stretch of four hundred
+cubits (14:13); this is *the walls around*. *An officer who was set over the men of war* and *the scribe, the captain of
+the army, who mustered the people of the land* are among those killed at Riblah (25:19–21). See [[The Temple Burned]] and
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 2 Kings 10:27;
+11:18; 14:13; 23:7–15; 25:4, 10, 19–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1982,6 +1992,7 @@ tile (Ezekiel 4:2). See [[Jerusalem Besieged and Zedekiah Captured]]. Source: st
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1–2, 7; the raiding bands; Egypt's loss to Babylon told in a sentence.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the siege, the surrender, and the men *fit for war* taken.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–5; the siege works, the breach, the night flight, the pursuit.
+- [[The Temple Burned]] — 2 Kings 25:10, 19; the walls broken down; the officers of the army killed at Riblah.
 
 ## Related themes
 

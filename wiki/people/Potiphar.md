@@ -79,6 +79,16 @@ gives the clause no object.**
 records it as one and **adopts no reading of 39:19.** He is not named again after Genesis 39, and from
 39:21 the man Joseph deals with is the keeper of the prison.
 
+### The other captain of the guard — 2 Kings 25:8
+
+His title, *śar haṭṭabbāḥîm* (Genesis 37:36; 39:1), has one other holder in the WLC: *Nebuzaradan the captain of the
+guard*, *rab-ṭabbāḥîm*, who burns Jerusalem and carries Judah away (2 Kings 25:8–20; and in Jeremiah). Both men are
+also described with *sārîs* — Potiphar *an officer of Pharaoh's* (37:36), and Nebuzaradan takes *an officer*, *sārîs*,
+among the men brought to Riblah (25:19). The people's sojourn in Egypt begins in one captain of the guard's house and
+its kingdom ends at the other's hands. The connection is the wiki's reading. See
+[[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]], [[Nebuzaradan]], and [[The Temple Burned]].
+Source: stored WEB Genesis 37:36; 39:1; 2 Kings 25:8–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Buys Joseph from the traders; *sārîs* of Pharaoh and captain of the guard — Genesis 37:36,
@@ -114,6 +124,7 @@ records it as one and **adopts no reading of 39:19.** He is not named again afte
   final thing the book says about Potiphar is that Joseph belonged to him**, in the speech that ends
   Joseph's belonging to anyone. **The name is not used**, and the chapter never says what became of the
   ownership
+- [[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]]
 
 ## Related people
 
@@ -128,6 +139,7 @@ records it as one and **adopts no reading of 39:19.** He is not named again afte
 - [[Jacob]] — who will never learn that his son was owned by this man
 - [[Potiphera]] — **the same Egyptian name in its full form**, priest of [[On]] and Joseph's
   father-in-law; **a different man, on the evidence, and joined to him only by later tradition**
+- [[Nebuzaradan]] — the other *captain of the guard* in the WLC (2 Kings 25:8)
 
 ## Themes associated
 

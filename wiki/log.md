@@ -41762,3 +41762,113 @@ Kings 12:32–33; 22:17; 2 Kings 20:18); 2 Chronicles 33:11; 36:6, 11–17; Jere
 37:5–11; 38:17–23, 28; 39:1–7, 11–14; 41:1–2; 52:1–11; Ezekiel 4:1–3; 5:10; 12:6, 10–15; 17:13, 15–21; 24:1–2;
 Lamentations 4:9–10, 19–20; Isaiah 22:11; Nehemiah 3:15; Zechariah 7:3–5; 8:19 checked at bible-api.com; nothing fetched
 into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 25.8-21 — The Temple Burned
+
+Unattended (`/ingest auto`). Created [[The Temple Burned]]; people [[Nebuzaradan]], [[Seraiah (chief priest)]], and
+[[Zephaniah (second priest)]]; connections
+[[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]] (parallel),
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]] (prophecy-fulfillment),
+[[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]] (thread), and
+[[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]] (thread). Revised:
+[[2 Kings]] (box checked; overview paragraph; ten theme bullets, three people bullets, and six place bullets extended;
+two people bullets added); people [[Nebuchadnezzar]], [[Solomon]], [[Hilkiah (high priest)]], [[Potiphar]], and
+[[Hiram (bronze worker)]] (a section each); places [[Jerusalem]], [[Babel]], [[Chaldea]], [[Riblah (Hamath)]],
+[[Hamath]], and [[Jachin and Boaz]] (a section or paragraph and an event each; markers resolved on Jerusalem, Chaldea,
+Riblah, and Jachin and Boaz); themes [[Judgment]], [[The Dwelling of God]], [[Priesthood]], [[Wealth and Possessions]],
+[[The Poor and the Vulnerable]], [[Land and Sojourning]], [[Kingship and Empire]], [[War]], [[The Nations]], and
+[[Mourning and Lament]] (a section and a key passage each; markers resolved on the Poor and Land pages); connections
+[[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]],
+[[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]],
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]],
+[[Stay and Die or Go Out and Live - 2 Kings 7.4, 25.11, and Jeremiah 21.9]],
+[[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]],
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]], and
+[[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]] (markers resolved; a *now ingested* section each), and
+[[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]] (a section); passages
+[[Jerusalem Besieged and Zedekiah Captured]], [[Jehoiachin Taken to Babylon]], [[Jehoahaz and Jehoiakim]],
+[[Solomon's Prayer of Dedication]], [[Joash Repairs the Temple]], [[Amaziah King of Judah]], and [[Ahaz King of Judah]]
+(forward references linked), and [[Why Israel Was Exiled]], [[Hiram's Bronze Work]], [[Joseph Sold into Slavery]],
+[[Solomon Asks for Wisdom]], [[Yahweh Appears to Solomon Again]], and [[The Fall of Jericho]] (a cross-reference each).
+Indexes: [[books/index|Books]] (2 Kings 56 / 58); people (three new rows in N–Z; five extended); places (six extended);
+themes (ten extended); connections (three new rows in A–C, one in D–H; eleven extended); and [[index|Wiki Index]]
+counts (16 / 66 started, 15 complete; 682 passages, 691 people, 724 places, 88 themes, 1524 connections).
+
+Judgment calls: boundary kept as planned, 25:8–21 — 25:8 opens with its own date and a new actor; 25:21 closes with the
+summary *So Judah was carried away captive out of his land*; 25:22 turns to the people left and to Gedaliah. The bronze
+inventory (25:13–17) kept inside the unit where Kings places it. Title kept from the plan; no other book has a page by
+it (2 Chronicles and Jeremiah are not started). Three person pages created: [[Nebuzaradan]], unqualified (no other
+bearer); the chief priest as [[Seraiah (chief priest)]], qualified by Kings' title against
+[[Seraiah (scribe of David)]] — *Seraiah the son of Tanhumeth* (25:23) is next pericope's and will take his own
+qualifier; the second priest as [[Zephaniah (second priest)]], qualified by Kings' title rather than Jeremiah's
+patronymic, because the identification with *Zephaniah the son of Maaseiah* is reported, not adopted, and the bare name
+belongs to the book of [[Zephaniah]]. No pages for the three keepers of the threshold, the officer over the men of war,
+the five counsellors, the army's scribe, or the sixty men: unnamed. No pages for Yahweh's house, the king's house, the
+sea, or the bases, following practice (the bronze stays on [[Hiram's Bronze Work]] and [[Jachin and Boaz]]); Judah not
+paged. [[God]] not revised, following the practice of the 2 Kings ingests. Four connections created: the four-text
+parallel (following the Chronicles/Jeremiah parallels kept for the preceding reigns); the clause of 17:23 and 25:21 with
+Amos 7, joined by a phrase in five verses; the *captain of the guard*, a title with two holders in the WLC; and the three
+works of 1 Kings 3:1 undone at 25:9–10. Not created: a Jericho connection (Joshua 6:24 kept on the passage page as the
+wiki's reading); a *not weighed* connection (already on the pillars connection); a three-ranks connection for 23:4 and
+25:18 (folded into the passage, [[Hilkiah (high priest)]], and [[Priesthood]]).
+
+Flagged: as **differences** with both claims recorded — the seventh day (25:8) against Jeremiah 52:12's tenth; Kings'
+eighth and nineteenth years of Nebuchadnezzar (24:12; 25:8) against Jeremiah 52:28–29's seventh and eighteenth; the
+capital of three cubits (25:17) against five (1 Kings 7:16; Jeremiah 52:22), already tabulated on [[Jachin and Boaz]];
+the twelve bulls *under the bases* in Jeremiah 52:20, absent from Kings and under the sea in 1 Kings 7:25; five men who
+saw the king's face (25:19) against seven (Jeremiah 52:25); *the scribe, the captain of the army* against *the scribe of
+the captain*; *a servant of* against *who stood before the king of Babylon*; *hehāmôn* against *hāʾāmôn*. The **tension**
+of gold vessels taken at 25:15 after *all* were cut at 24:13 was already flagged on the vessels connection; an
+observation (gold *taken*, bronze *broken*) added there, nothing resolved.
+
+Reported, not adopted: *Nabû-zēr-iddin* as Nebuzaradan's name; the harmonizations of the seventh and tenth days and of
+the regnal-year reckonings; *hāʾāmôn* as *the artisans*; three cubits as the capital without its lily work; Kings'
+Seraiah as Chronicles' (Hilkiah's grandson, Jehozadak's father, Ezra's ancestor); Kings' Zephaniah as Jeremiah's son of
+Maaseiah; Psalm 74, Psalm 79:1, and Lamentations 2:6–9 as of this burning; the fast of the fifth month as this date.
+Marked on the pages as the wiki's readings: the captain of the guard of Joseph's Egypt and of Judah's exile; the three
+works of 1 Kings 3:1 undone; Jericho's bronze into Yahweh's house and the temple's out of it; Josiah's three ranks taken;
+the pillars first made and last described; no prophet and no comment in the fourteen verses.
+
+Corrections made while drafting, before publishing: the cross-references for 1 Kings 8:13 and 9:7–8 pointed at
+[[Solomon's Prayer of Dedication]] and were moved to [[The Ark Brought into the Temple]] and
+[[Yahweh Appears to Solomon Again]]; the Seraiah page first named Jehoiada as the high priest of 12:10, which names no
+one; Nebuchadnezzar's page first said seventy men at Riblah, corrected to seventy-two by Kings' count (arithmetic); the
+*mišneh* claim narrowed to the priestly rank after Deuteronomy 17:18 and 2 Kings 22:14 turned up in the lemma search;
+Hiram's inventory cited as 1 Kings 7:40–45, not 7:40–50 (7:48–50 is Solomon's gold); Jerusalem's page first claimed a
+mention after 25:10, corrected after checking that 25:10 is the city's last naming in Kings; the Mourning page first
+named the people of Bethel as the askers in Zechariah 7:3, not verified, rewritten without them.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas and counts: 2876 *ṭabbāḥ* in thirty-two verses
+(Genesis 37:36; 39:1; 40:3–4; 41:10, 12; 1 Samuel 9:23–24; 2 Kings 25:8, 10, 11, 12, 15, 18, 20; Jeremiah 39:9–13; 40:1,
+2, 5; 41:10; 43:6; 52:12, 14–16, 19, 24, 26, 30); 5018 *Nebuzaradan* in fifteen (2 Kings 25:8, 11, 20; twelve in
+Jeremiah); 2549 + 2320 + 7651 only 2 Kings 25:8 (Jeremiah 52:12 with 6218); 8313 with 1004 in Kings at 1 Kings 13:2;
+16:18; 2 Kings 10:26; 23:6, 11; 25:9; 1419 + 1004 + 8313 only 2 Kings 25:9; Jeremiah 52:13; 8313 + 1004 + 3068 also
+Joshua 6:24; 5422 in 2 Kings at 10:27; 11:18; 23:7, 8, 12, 15; 25:10; 5422 + 2346 at 2 Kings 25:10; 2 Chronicles 36:19;
+Isaiah 22:10; Jeremiah 39:8; 52:14; Ezekiel 26:9, 12; 2346 + 5439 + 3389 only 1 Kings 3:1; 2 Kings 25:10; Jeremiah 1:15;
+52:14; 2 Kings 14:13 with 6555 *pāraṣ*; 5307 + 4428 + 894 at 2 Kings 25:11; Jeremiah 52:15 (and in other senses Jeremiah
+20:4; Ezekiel 30:25); 1995 + 3499 only 2 Kings 25:11, Jeremiah 52:15 with 527; 1803 in eight verses (2 Kings 24:14; 25:12;
+Jeremiah 40:7; 52:15–16; Genesis 41:19; and the homonym at Isaiah 38:12; Song 7:6); 1461 only 2 Kings 25:12, 3009 at
+Jeremiah 52:16; 7665 + 5982 only 2 Kings 25:13; Jeremiah 52:17; 4948 + 5178 at 1 Kings 7:47; 2 Kings 25:16; Jeremiah
+52:20; 1 Chronicles 22:3, 14; 2 Chronicles 4:18; 1 Samuel 17:5; 2 Samuel 21:16; 5518 + 3257 at Exodus 27:3; 38:3; 1 Kings
+7:45; 2 Chronicles 4:11, 16; 2 Kings 25:14; Jeremiah 52:18; 4212 at 1 Kings 7:50; 2 Kings 12:14 (WEB 12:13); 25:14;
+Jeremiah 52:18; 2 Chronicles 4:22; 4289 + 4219 at Exodus 27:3; 38:3; Numbers 4:14; 1 Kings 7:50; 2 Chronicles 4:22; 2
+Kings 25:15; Jeremiah 52:19; 8010 in 2 Kings only 21:7; 23:13; 24:13; 25:16; 3548 + 7218 in Kings only 2 Kings 25:18;
+1419 + 3548 in 2 Kings at 12:11 (WEB 12:10); 22:4, 8; 23:4 (and incidentally 10:11, 19; 16:15; 23:2); 4932 + 3548 at 2
+Kings 23:4; 25:18; Jeremiah 52:24, and in other senses Deuteronomy 17:18; 2 Kings 22:14; 8104 + 5592 in ten verses
+(including 2 Kings 12:10 WLC; 22:4; 23:4; 25:18); 7200 + 6440 + 4428 at 2 Kings 25:19; Jeremiah 52:25; Esther 1:14 among
+twenty-four; 5631 in 2 Kings at 8:6; 9:32; 20:18; 23:11; 24:12, 15; 25:19; 6496 in Kings only 2 Kings 25:19; 5608 + 8269
++ 6635 at 2 Chronicles 26:11; 2 Kings 25:19 (with the article); Jeremiah 52:25 (without); 8304 in eighteen verses; 6846 in
+ten; 1540 + 127 only 2 Kings 17:23; 25:21; Amos 7:11, 17; Jeremiah 52:27; Ezekiel 39:28. One Kethiv/Qere in 25:8–21:
+25:17 *ʾmh* / *ʾammôṯ*.
+
+Versification: WEB and WLC agree in 25:8–21 (2 Kings 12 is offset by one in the WLC, as recorded on the book page; 1
+Chronicles 6:13–15 is WLC 5:39–41; 1 Chronicles 6:36 is WLC 6:21). WEB from the stored books (Genesis 37:36; 39:1;
+40:3–4; 41:10, 12–14; Exodus 27:3; Joshua 6:24; 1 Samuel 9:23; 2 Samuel 8:17; 1 Kings 3:1; 6:1, 38; 7:1, 15–16, 23, 25,
+27, 47, 50; 8:13, 46; 9:8, 15; 14:26; 15:18; 16:18; 2 Kings 12:9–10, 13; 14:13–14; 16:8, 17; 17:23; 18:15, 17; 21:13;
+22:4, 14; 23:4; 24:12–14); 2 Chronicles 36:17–21; 1 Chronicles 6:13–15, 36; Ezra 3:2; 7:1; Nehemiah 11:11; Jeremiah 1:15;
+21:1–2; 29:24–29; 35:4; 37:3, 13–14; 38:17, 19, 23; 39:8–14; 40:1–6; 41:10; 43:6; 52:12–30; Amos 7:11, 17; Ezekiel 39:28;
+Psalm 74:3–8; 79:1; Lamentations 2:6–9; Micah 3:12; Esther 1:14; Haggai 2:3; Ezra 3:12; Zechariah 6:10; 7:3–5; Zephaniah
+1:1 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
+not-yet-started book pages).

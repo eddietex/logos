@@ -86,11 +86,25 @@ Kings states neither. See [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12
 WEB 2 Kings 24:10–11, 20–25:7. WEB Jeremiah 39:1–7; 52:4–11; Ezekiel 17:15–21 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The nineteenth year of king Nebuchadnezzar* — 2 Kings 25:8–21
+
+The burning of the house is dated by his reign, *in the fifth month, on the seventh day of the month, which was the
+nineteenth year of king Nebuchadnezzar, king of Babylon* (25:8), as the first capture was dated *in the eighth year of
+his reign* (24:12). Jeremiah's list of deportations counts one year lower at both points (Jeremiah 52:28–29); recorded
+as a difference, the explanations reported, not adopted. He does not come to the city this time: his *servant*
+[[Nebuzaradan]] burns the house, breaks the walls, carries away the people, and takes the bronze. He acts once, at
+Riblah, where the chief priest, the second priest, and seventy-two men in all by Kings' count are brought to him: *The king of Babylon
+attacked them, and put them to death at Riblah in the land of Hamath* (25:20–21). The court that judged the king now
+kills the priests. See [[The Temple Burned]] and
+[[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]]. Source: stored
+WEB 2 Kings 24:12; 25:6–8, 18–21. WEB Jeremiah 52:12, 28–30 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Timeline / key events
 - Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
 - Takes everything of the king of Egypt's from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
 - Besieges Jerusalem; Jehoiachin surrenders; the treasures and the first exiles taken; Mattaniah made king and renamed Zedekiah — 2 Kings 24:10–17, [[Jehoiachin Taken to Babylon]]
 - Besieges Jerusalem from Zedekiah's ninth year to his eleventh; judges him at Riblah, kills his sons, blinds him, and takes him to Babylon — 2 Kings 25:1–7, [[Jerusalem Besieged and Zedekiah Captured]]
+- His nineteenth year dates the burning; his servant Nebuzaradan burns the house; he puts the priests and officers to death at Riblah — 2 Kings 25:8–21, [[The Temple Burned]]
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon came up*
@@ -106,6 +120,8 @@ WEB 2 Kings 24:10–11, 20–25:7. WEB Jeremiah 39:1–7; 52:4–11; Ezekiel 17:
 - [[The Reign of Zedekiah - 2 Kings 24.18-25.7, 2 Chronicles 36.11-17, and Jeremiah 39.1-7, 52.1-11]]
 - [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]
 - [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]
+- [[The Temple Burned]] — 2 Kings 25:8, 20–21; *the nineteenth year of king Nebuchadnezzar*; *put them to death at Riblah*
+- [[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]]
 
 ## Related people
 - [[Jehoiakim]] — his servant three years, then rebel (24:1)
@@ -114,6 +130,8 @@ WEB 2 Kings 24:10–11, 20–25:7. WEB Jeremiah 39:1–7; 52:4–11; Ezekiel 17:
 - [[Nehushta]] — the king's mother, carried away (24:15)
 - [[Zedekiah (son of Josiah)]] — made king and renamed by him (24:17); rebels; judged, blinded, and taken to Babylon by him (24:20–25:7)
 - [[Berodach Baladan]] — the earlier king of Babylon whose envoys came to Hezekiah (20:12)
+- [[Nebuzaradan]] — *a servant of the king of Babylon*, his captain of the guard (25:8)
+- [[Seraiah (chief priest)]] and [[Zephaniah (second priest)]] — put to death by him at Riblah (25:18–21)
 
 ## Themes associated
 - [[Kingship and Empire]] — Babylon replaces Egypt as Judah's overlord (24:1, 7)
@@ -123,3 +141,4 @@ WEB 2 Kings 24:10–11, 20–25:7. WEB Jeremiah 39:1–7; 52:4–11; Ezekiel 17:
 - [[Names and Naming]] — *changed his name to Zedekiah* (24:17)
 - [[War]] — the siege works, *he and all his army* (25:1)
 - [[Seeing and Being Seen]] — Zedekiah's sons killed before his eyes, and his eyes put out (25:7)
+- [[The Dwelling of God]] — Yahweh's house burned in his nineteenth year (25:8–9)

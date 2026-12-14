@@ -36,8 +36,8 @@ the craftsmen and the smiths*; *No one remained, except the poorest people of th
 *the king's mother, the king's wives, his officers, and the chief men of the land*; seven thousand men of might and a
 thousand craftsmen and smiths, *all of them strong and fit for war* (24:15–16). Last, *The king of Babylon made
 Mattaniah, Jehoiachin's father's brother, king in his place, and changed his name to Zedekiah* (24:17). Zedekiah's
-reign, the last siege, and the burning of the house are the next pericopes (24:18–25:21, stored WEB; not yet
-ingested).
+reign, the last siege, and the burning of the house are the next pericopes, [[Jerusalem Besieged and Zedekiah Captured]]
+(24:18–25:7) and [[The Temple Burned]] (25:8–21).
 
 **Three months (24:8–9).** *Ben-šəmōneh ʿeśrēh šānâ yəhôyāḵîn bəmolḵô ûšəlōšâ ḥŏḏāšîm mālaḵ*. Three months is
 Jehoahaz's length too (23:31); the two short reigns stand on either side of Jehoiakim's eleven years. Chronicles makes
@@ -258,7 +258,8 @@ said*, and no renaming. See [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Ch
 - [[No Smith in Israel]] — 1 Samuel 13:19; *no blacksmith found throughout all the land of Israel*
 - [[Pharaoh's Dreams and Joseph's Rise]] — Genesis 41:19; *dallôṯ*, the thin cattle
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; Zedekiah; the last siege; the king who fled
-- 2 Kings 25:8–30 *(stored WEB; not yet ingested)* — *the poorest of the land*; the vessels; Jehoiachin released
+- [[The Temple Burned]] — 2 Kings 25:8–21; *the poorest of the land*; the bronze and the vessels
+- 2 Kings 25:27–30 *(stored WEB; not yet ingested)* — Jehoiachin released
 - 2 Chronicles 36:9–10; 1 Chronicles 3:15–17; Jeremiah 1:3; 13:18; 21:9; 22:24–30; 23:5–6; 24:1; 26:22; 27:16–22; 28:3–4; 29:1–2; 36:12; 37:1; 38:17–18; 52:28–30; Ezekiel 1:1–3; 17:11–14; 40:1; Esther 2:5–6; Daniel 1:2; 5:2–3; Ezra 1:7–11; 8:16; Haggai 2:23; Matthew 1:11–12 *(not yet ingested; WEB checked)*
 
 ## Notes

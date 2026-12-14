@@ -332,6 +332,7 @@ does not say who worked the gold. It never says the temple was dedicated, and th
 - 1 Kings 8:64 *(not yet ingested; stored WEB)*
 - 2 Kings 11:14; 16:17; 23:3; 25:13–17; 1 Chronicles 18:8; 22:3, 14; 2 Chronicles 2:13–14; 3:15–17; 4:1–22; 5:1;
   Jeremiah 27:19–22; 52:17–23; Ezekiel 10:9–10; 47:1; Revelation 4:6 *(not yet ingested; WEB checked)*
+- [[The Temple Burned]] — 2 Kings 25:13–17; the pillars, the sea, the bases, the pots, and the shovels broken up and taken; *not weighed*
 
 ## Notes
 

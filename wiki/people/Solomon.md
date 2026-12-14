@@ -816,6 +816,16 @@ or carried away and later returned (Ezra 1:7–11) is flagged as a tension on
 Source: stored WEB 1 Kings 7:48–51; 14:26; 2 Kings 23:13; 24:13. WEB Ezra 1:7–11 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *Which Solomon had made for Yahweh's house* — 2 Kings 25:9–17
+
+The last time Kings names him (in 2 Kings only 21:7; 23:13; 24:13; 25:16): *The two pillars, the one sea, and the bases,
+which Solomon had made for Yahweh's house, the brass of all these vessels was not weighed* (25:16), the words of
+*Solomon left all the vessels unweighed* (1 Kings 7:47). The three works his reign opened with — *his own house,
+Yahweh's house, and the wall around Jerusalem* (1 Kings 3:1) — are burned and broken down in two verses (25:9–10). See
+[[The Temple Burned]] and
+[[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]. Source: stored WEB 1 Kings
+3:1; 7:47; 2 Kings 25:9–10, 16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemma 8010 in 2 Kings only at 21:7; 23:13; 24:13; 25:16.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -901,6 +911,7 @@ Source: stored WEB 1 Kings 7:48–51; 14:26; 2 Kings 23:13; 24:13. WEB Ezra 1:7�
 - His gold shields and the treasuries he filled are taken by Shishak in his son's fifth year — 1 Kings 14:25–27,
   [[Rehoboam's Reign in Judah]]
 - His high places before Jerusalem defiled by Josiah — 2 Kings 23:13, [[Josiah's Reform]]
+- His house, Yahweh's house, and the wall around Jerusalem burned and broken down; his bronze broken up, *not weighed* — 2 Kings 25:9–17, [[The Temple Burned]]
 
 ## Appears in
 
@@ -1069,6 +1080,8 @@ Source: stored WEB 1 Kings 7:48–51; 14:26; 2 Kings 23:13; 24:13. WEB Ezra 1:7�
 - [[Josiah's Reform]] — 2 Kings 23:13; *which Solomon the king of Israel had built for Ashtoreth*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *the vessels of gold, which Solomon king of Israel had made*
 - [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
+- [[The Temple Burned]] — 2 Kings 25:16; *which Solomon had made for Yahweh's house*
+- [[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]
 
 ## Related people
 

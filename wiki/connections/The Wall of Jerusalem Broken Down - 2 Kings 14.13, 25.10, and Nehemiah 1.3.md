@@ -14,7 +14,7 @@ tags: [connection]
   David* (stored WEB)
 - [[Amaziah King of Judah]] — **2 Kings 14:13** — *broke down the wall of Jerusalem from the gate of Ephraim to the corner
   gate, four hundred cubits* (stored WEB)
-- **2 Kings 25:10** *(not yet ingested; stored WEB)* — *All the army of the Chaldeans, who were with the captain of the
+- [[The Temple Burned]] — **2 Kings 25:10** — *All the army of the Chaldeans, who were with the captain of the
   guard, broke down the walls around Jerusalem*
 - **Nehemiah 1:3** *(not yet ingested; WEB checked)* — *The wall of Jerusalem is also broken down, and its gates are
   burned with fire*
@@ -48,3 +48,12 @@ Sources: stored WEB 1 Kings 3:1; 9:15; 11:27; 2 Kings 14:13; 25:10. WEB Nehemiah
 52:14; 2 Chronicles 26:6, 9 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Nehemiah 2:13; 4:3
 (WLC 3:35); and 2 Chronicles 32:5 from the WLC. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13; occurrence claims cover
 those files.
+
+### 2 Kings 25:10 now ingested
+
+*Wəʾeṯ-ḥômōṯ yərûšālaim sāḇîḇ nāṯəṣû kol-ḥêl kaśdîm*. Jehoash *broke* (*pāraṣ*) a stretch of the wall, four hundred
+cubits from the gate of Ephraim to the corner gate (14:13); the Chaldeans *broke down* (*nāṯaṣ*) *the walls around*.
+*Nāṯaṣ* in 2 Kings was until now the verb for demolishing Baal's house and the high places (10:27; 11:18; 23:7, 8, 12,
+15). *The wall around Jerusalem* was the third of Solomon's three works (1 Kings 3:1). See [[The Temple Burned]] and
+[[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]. Source: stored WEB 1 Kings
+3:1; 2 Kings 10:27; 11:18; 14:13; 23:7–15; 25:10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

@@ -1710,6 +1710,17 @@ judgment with him there for his trespass that he has trespassed against me* (Eze
 [[This House Cast Out of My Sight - 1 Kings 9.7, 2 Kings 17, 23.27, and 25.9]]. Source: stored WEB 2 Kings 13:23; 17:20;
 24:20–25:7. WEB Ezekiel 17:20 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *So Judah was carried away captive out of his land* — 2 Kings 25:8–21
+
+The sentence is carried out by an officer and an army, with no word of Yahweh and no prophet in the fourteen verses:
+the house, the king's house, and every great house burned; the walls broken down; the residue carried away; the bronze
+broken up; the priests and officers put to death at Riblah (25:8–21). The reasons were given before (21:10–15;
+23:26–27; 24:3–4, 20). The last clause is Israel's own sentence said of Judah: *So Israel was carried away out of their
+own land* (17:23); *So Judah was carried away captive out of his land* (25:21) — with no destination and no *to this
+day*. Amos had said the words first, at Bethel (Amos 7:11, 17). See [[The Temple Burned]] and
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB 2 Kings 17:23; 25:8–21.
+WEB Amos 7:11, 17 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2218,6 +2229,7 @@ judgment with him there for his trespass that he has trespassed against me* (Eze
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2–4; the bands sent *to destroy it*; *at the commandment of Yahweh*; *Yahweh would not pardon*.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the first exile of Jerusalem; *No one remained, except the poorest people of the land*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20; 25:6; *until he had cast them out from his presence*; judgment at Riblah.
+- [[The Temple Burned]] — 2 Kings 25:9–10, 21; the house, the city, and the walls destroyed; *So Judah was carried away captive out of his land*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

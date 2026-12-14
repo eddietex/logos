@@ -87,11 +87,24 @@ people agreed to the covenant*, *stood in* it, with the same verb (*ʿāmaḏ*).
 [[The King by the Pillar - 2 Kings 11.14 and 23.3]]. Source: stored WEB 2 Kings 11:14, 17; 23:3. WEB 2 Chronicles 34:31
 checked at bible-api.com, 2026-12-14.
 
+### *The height of the one pillar was eighteen cubits* — 2 Kings 25:13–17, read in place
+
+Now ingested in [[The Temple Burned]]. The pillars are the first and last items of Kings' inventory of the plunder: *the
+pillars of brass that were in Yahweh's house* broken up (25:13), and *the second pillar with its network was like
+these* (25:17). *Šibbərû kaśdîm*, *the Chaldeans broke*, is in the WLC with *ʿammûḏ* only here and in Jeremiah 52:17.
+The last description of the temple in Kings is of these two: eighteen cubits, a capital of *three* cubits (the
+difference against 1 Kings 7:16 is tabulated above), network and pomegranates, *all of brass*. They were the first
+thing Hiram made (1 Kings 7:15). The capital's three cubits carry a Kethiv/Qere in the WLC (*ʾmh* written, *ʾammôṯ*
+read). The text does not name them Jachin and Boaz at the end. See
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 1
+Kings 7:15–16; 2 Kings 25:13–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[Hiram's Bronze Work]] — 1 Kings 7:15–22, 41–42; cast by Hiram, set up at the porch, and named.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:14; *the king stood by the pillar, as the tradition was*.
 - [[The King by the Pillar - 2 Kings 11.14 and 23.3]]
 - [[Josiah's Reform]] — 2 Kings 23:3; *The king stood by the pillar, and made a covenant before Yahweh*
+- [[The Temple Burned]] — 2 Kings 25:13–17; *The Chaldeans broke up the pillars of brass*; measured one last time
 
 ## Related places
 - [[Jerusalem]] — the city of the temple whose porch they stood at
@@ -102,4 +115,4 @@ checked at bible-api.com, 2026-12-14.
 - Cast, set up at the porch of the temple, and named Jachin and Boaz — 1 Kings 7:15–22, [[Hiram's Bronze Work]].
 - A king stands *by the pillar* at his crowning — 2 Kings 11:14, [[Athaliah Overthrown and Joash Crowned]].
 - A king stands *by the pillar* at the covenant — 2 Kings 23:3, [[Josiah's Reform]].
-- Broken up by the Chaldeans and carried to Babylon — 2 Kings 25:13–17; Jeremiah 52:17–23 *(not yet ingested)*.
+- Broken up by the Chaldeans and carried to Babylon — 2 Kings 25:13–17, [[The Temple Burned]]; Jeremiah 52:17–23 *(not yet ingested)*.

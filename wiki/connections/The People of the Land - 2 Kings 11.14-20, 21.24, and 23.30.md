@@ -17,7 +17,7 @@ tags: [connection]
 - [[Josiah's Passover and Death]] — **2 Kings 23:30** — *The people of the land took Jehoahaz the son of Josiah, and anointed him, and made him king in his father's place*
 - [[Jehoahaz and Jehoiakim]] — **2 Kings 23:35** — Necoh's tax
 - [[Jehoiachin Taken to Babylon]] — **2 Kings 24:14** — *No one remained, except the poorest people of the land*
-- **2 Kings 25:3, 12, 19** *(stored WEB; not yet ingested)* — the famine; *the poorest of the land* left; the muster and the sixty men
+- [[Jerusalem Besieged and Zedekiah Captured]] and [[The Temple Burned]] — **2 Kings 25:3, 12, 19** — the famine; *the poorest of the land* left; the muster and the sixty men
 - **2 Chronicles 23:13, 20–21; 26:21; 33:25; 36:1; Jeremiah 1:18; 34:19; 37:2; 44:21; 52:6, 25; Ezekiel 7:27; 22:29; 45:22; 46:3, 9; Ezra 4:4; Haggai 2:4; Zechariah 7:5** *(not yet ingested)* — the phrase in the later books
 
 ## Analysis
@@ -74,6 +74,15 @@ WEB Genesis 41:19; 2 Kings 11:14–20; 21:24; 23:30, 35; 24:14; 25:12. Hebrew WL
 
 In [[Jerusalem Besieged and Zedekiah Captured]] the people of the land are named in the famine: *there was no bread for the people of the land* (25:3), the
 same words in Jeremiah 52:6. The body that made kings (21:24; 23:30), was taxed (23:35), and was left in its poorest
-(24:14) is counted now by its hunger; at 25:19 sixty of them are taken to Riblah (stored WEB; not yet ingested). Source:
+(24:14) is counted now by its hunger; at 25:19 sixty of them are taken to Riblah, below. Source:
 stored WEB 2 Kings 21:24; 23:30, 35; 24:14; 25:3, 19. WEB Jeremiah 52:6 checked at bible-api.com (`translation=web`),
 2026-12-14.
+
+### 2 Kings 25:12, 19 now ingested
+
+*The scribe, the captain of the army, who mustered the people of the land; and sixty men of the people of the land, who
+were found in the city* (25:19). *ʿAm hāʾāreṣ* appears twice in the verse and for the last time in Kings: once as the
+body a scribe mustered for war, once as sixty men killed at Riblah (25:21). *The poorest of the land*, *dallaṯ
+hāʾāreṣ* (25:12) — without *ʿam* here, with it at 24:14 — are left to the vineyards and fields. The body that crowned
+Joash, Josiah, and Jehoahaz ends as a muster roll and a remnant. See [[The Temple Burned]]. Source: stored WEB 2 Kings 11:14–20;
+21:24; 23:30; 24:14; 25:12, 19–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

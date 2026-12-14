@@ -1348,6 +1348,16 @@ on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 14:26; 2 Kings 16:17;
 18:16; 24:13.
 
+### *The brass of all these vessels was not weighed* — 2 Kings 25:13–17
+
+The temple's wealth goes out in an inventory: the pillars, the bases, and the sea broken up for their bronze; the pots,
+shovels, snuffers, and spoons; the fire pans and basins; *that which was of gold, in gold, and that which was of silver,
+in silver* (25:13–15). The last verse of the list uses the founding's words, *was not weighed* (25:16; 1 Kings 7:47) —
+too much to weigh at the beginning and at the end. Gold is taken here after *all the vessels of gold* were cut in pieces
+at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. See
+[[The Temple Burned]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 7:47;
+2 Kings 24:13; 25:13–17.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1733,6 +1743,7 @@ on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
 - [[Envoys from Babylon]] — 2 Kings 20:13–17; the treasures shown to Babylon; *will be carried to Babylon. Nothing will be left*.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33, 35; the fine; the land assessed and the silver and gold exacted for Pharaoh.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; the treasuries emptied the last time; Solomon's gold cut in pieces.
+- [[The Temple Burned]] — 2 Kings 25:13–17; the bronze, gold, and silver of the house taken; *not weighed*.
 
 ## Related themes
 

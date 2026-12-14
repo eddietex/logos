@@ -15,7 +15,7 @@ tags: [connection]
   Babylon, he, and his mother, and his servants, and his princes, and his officers … He carried out from there all the
   treasures of Yahweh's house, and the treasures of the king's house … as Yahweh had said … He carried away Jehoiachin
   to Babylon, with the king's mother, the king's wives, his officers.*
-- **2 Kings 25:13–15** *(not yet ingested; stored WEB)* — *The Chaldeans broke up the pillars of brass … and carried the
+- [[The Temple Burned]] — **2 Kings 25:13–15** — *The Chaldeans broke up the pillars of brass … and carried the
   brass pieces to Babylon*; the pots, shovels, snuffers, spoons, fire pans, and basins taken away
 - **Isaiah 39:6–7** *(not yet ingested; WEB checked)* — the same word, *Hear the word of Yahweh of Armies*
 - **2 Chronicles 33:11** *(not yet ingested; WEB checked)* — *took Manasseh in chains, bound him with fetters, and
@@ -100,5 +100,15 @@ files, 2026-12-14.
 In [[Jerusalem Besieged and Zedekiah Captured]] a king of Judah is carried to Babylon a second time, and this time alone: *bound him in fetters, and carried
 him to Babylon* (*wayḇiʾēhû bāḇel*, 25:7). Isaiah's *They will take away some of your sons who will issue from you, whom you will
 father* (20:18) is answered in Jehoiachin's house (24:12–15); Zedekiah's sons are killed before they can be
-taken (25:7). The treasures of the house's last stripping wait for 25:13–15 (stored WEB; not yet ingested). Source:
+taken (25:7). The treasures of the house's last stripping follow at 25:13–15, below. Source:
 stored WEB 2 Kings 20:17–18; 24:12–15; 25:7, 13–15.
+
+### 2 Kings 25:13–15 now ingested
+
+*Wayyiśʾû ʾeṯ-nəḥuštām bāḇelâ*, *and carried the brass pieces to Babylon* (25:13): *nāśāʾ … bāḇelâ* is the phrase of
+Isaiah's word, *all that is in your house … will be carried to Babylon* (20:17), and Kings has it only in these two
+verses. Isaiah's *Nothing will be left* is fulfilled at the end in bronze broken up for its metal, and in pots,
+shovels, snuffers, spoons, fire pans, basins, gold, and silver (25:13–15), *not weighed* (25:16). Kings cites neither
+Isaiah nor Jeremiah here. See [[The Temple Burned]] and
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 2 Kings
+20:17; 25:13–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

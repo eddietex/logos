@@ -1135,6 +1135,15 @@ judges him in a camp in the land of Hamath (25:6) and carries him to Babylon (25
 doing and places the cause in Yahweh's anger (24:20). See [[Jerusalem Besieged and Zedekiah Captured]] and [[Chaldea]]. Source: stored WEB 2 Kings
 24:20–25:7.
 
+### *The Chaldeans broke up the pillars of brass* — 2 Kings 25:8–21
+
+The foreign army inside Yahweh's house: *The Chaldeans broke up the pillars of brass that were in Yahweh's house and the
+bases and the bronze sea that were in Yahweh's house* (25:13), the phrase *in Yahweh's house* said twice. The bronze
+that came into Yahweh's treasury from the first city of the land (Joshua 6:24) goes out to Babylon. Psalm 79's *God, the
+nations have come into your inheritance. They have defiled your holy temple* (79:1) is commonly read of this event
+(reported, not adopted). See [[The Temple Burned]]. Source: stored WEB Joshua 6:24; 2 Kings 25:13. WEB Psalm 79:1 checked at
+bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1542,6 +1551,7 @@ doing and places the cause in Yahweh's anger (24:20). See [[Jerusalem Besieged a
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:2, 7; Egypt and Babylon over Judah; the bands of four nations sent against it.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; Babylon besieges, empties, deports, and appoints.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–7; the Chaldeans besiege, pursue, and judge Judah's king.
+- [[The Temple Burned]] — 2 Kings 25:10, 13; the Chaldean army breaks the walls and the bronze *in Yahweh's house*.
 
 ## Related themes
 

@@ -303,6 +303,7 @@ him, to do justice* (3:28); see [[Solomon Judges Between Two Mothers]].
 - [[Josiah's Passover and Death]] (2 Kings 23:25) — *There was no king like him before him … and there was none like him who arose after him*
 - 2 Chronicles 1:1–13; 2 Kings 2:9; 18:5; Zechariah 3:7; Isaiah 11:6 *(not yet ingested; WEB checked)*
 - [[Solomon's Adversaries]] (1 Kings 11:17, 19) — Hadad *still a little child*; another marriage into Pharaoh's house
+- [[The Temple Burned]] — 2 Kings 25:9–10; Yahweh's house, the king's house, and *the walls around Jerusalem* burned and broken down; see [[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]
 
 ## Notes
 

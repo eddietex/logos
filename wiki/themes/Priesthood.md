@@ -1123,6 +1123,17 @@ priests Jeroboam *placed in Bethel* (1 Kings 12:32). See [[Josiah's Reform]] and
 [[The Priests of the High Places - Deuteronomy 18.6-8 and 2 Kings 23.9]]. Source: stored WEB Deuteronomy 18:6–8; 1
 Kings 12:31–32; 2 Kings 23:4–9, 20.
 
+### *Seraiah the chief priest, Zephaniah the second priest* — 2 Kings 25:18–21
+
+The last priests of the first temple are named as they are taken: *Seraiah the chief priest, Zephaniah the second
+priest, and the three keepers of the threshold* (25:18), the three ranks of Josiah's command, *Hilkiah the high priest,
+and the priests of the second order, and the keepers of the threshold* (23:4). *Kōhēn hārōʾš*, *the chief priest*, is in
+Kings only here. They are put to death at Riblah (25:21). Chronicles' line of the high priests continues through
+Seraiah's son: *Jehozadak went into captivity* (1 Chronicles 6:15), and his son Jeshua builds the altar of the return
+(Ezra 3:2). The vessels *with which they ministered* (*yəšārəṯû*) go to Babylon (25:14). See [[The Temple Burned]],
+[[Seraiah (chief priest)]], and [[Zephaniah (second priest)]]. Source: stored WEB 2 Kings 23:4; 25:14, 18–21. WEB 1
+Chronicles 6:13–15; Ezra 3:2 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1387,6 +1398,7 @@ Kings 12:31–32; 2 Kings 23:4–9, 20.
 - [[The Resettlement of Samaria]] — 2 Kings 17:27–32; a deported priest sent back to teach at Bethel; *priests of the high places* made *from among themselves*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2; *the elders of the priests, covered with sackcloth*, sent to Isaiah.
 - [[Josiah's Reform]] — 2 Kings 23:4–9, 20; the high priest and the priests of the second order; the idolatrous priests; the priests of the high places kept from the altar, and in Samaria killed.
+- [[The Temple Burned]] — 2 Kings 25:14, 18–21; the vessels *with which they ministered*; the chief priest, the second priest, and the keepers of the threshold put to death.
 
 ## Related themes
 

@@ -1397,7 +1397,7 @@ his own vine and fig tree, as in Solomon's days (18:31; 1 Kings 4:25). See [[Sen
 Until now the exile in Kings has been Israel's, *carried … away to Assyria* (17:6, 23). Isaiah's word to Hezekiah is
 the first time Kings names where Judah will go: *all that is in your house … will be carried to Babylon*, and the
 king's sons to *the palace of the king of Babylon* (20:17–18). The word sends goods and sons, not yet the people; the
-people's exile follows in 24:14–16 (in [[Jehoiachin Taken to Babylon]]) and 25:11 (stored WEB; not yet ingested). See [[Envoys from Babylon]] and
+people's exile follows in 24:14–16 (in [[Jehoiachin Taken to Babylon]]) and 25:11 (in [[The Temple Burned]]). See [[Envoys from Babylon]] and
 [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]].
 
 Source: stored WEB 2 Kings 20:12–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
@@ -1430,6 +1430,19 @@ this. Then Riblah, and Babylon (25:6–7). Deuteronomy had said *Yahweh will bri
 over yourselves, to a nation that you have not known* (Deuteronomy 28:36). The reading of Jericho is the wiki's. See
 [[Jerusalem Besieged and Zedekiah Captured]] and [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]]. Source: stored WEB Deuteronomy
 28:36; Joshua 4:13; 5:10; 2 Kings 25:4–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### *Carried away captive out of his land* — 2 Kings 25:11–21
+
+Two sentences divide the people from the land. *Nebuzaradan the captain of the guard carried away captive the residue of
+the people* (25:11); *So Judah was carried away captive out of his land* (25:21), the clause that ended Israel (17:23)
+and that Amos had spoken at Bethel (Amos 7:11, 17). Between them, some of *the poorest of the land* are left *to work the
+vineyards and fields* (25:12): the land is not emptied. Chronicles gives the land's side: *until the land had enjoyed its
+Sabbaths. As long as it lay desolate, it kept Sabbath* (2 Chronicles 36:21). The title of the officer who carries them
+away, *captain of the guard*, is in the WLC otherwise only Potiphar's, in whose house Israel's sojourn in Egypt began
+(Genesis 37:36; 39:1). See [[The Temple Burned]],
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]], and
+[[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]]. Source: stored WEB Genesis 37:36; 39:1; 2 Kings
+17:23; 25:11–21. WEB Amos 7:11, 17; 2 Chronicles 36:21 checked at bible-api.com (`translation=web`), 2026-12-14.
 
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
@@ -1948,6 +1961,7 @@ over yourselves, to a nation that you have not known* (Deuteronomy 28:36). The r
 - [[Manasseh King of Judah]] — 2 Kings 21:8, 14; the feet that will not wander, *if only*; the remnant given to enemies.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14–16; *all Jerusalem* carried away; *gôlâ* enters Scripture.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–7; the king overtaken in the plains of Jericho and carried to Babylon.
+- [[The Temple Burned]] — 2 Kings 25:11–12, 21; the residue carried away, the poorest left; *So Judah was carried away captive out of his land*.
 
 ## Related themes
 

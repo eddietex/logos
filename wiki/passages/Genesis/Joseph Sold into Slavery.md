@@ -699,6 +699,7 @@ The descent that will become the Exodus starts as a freight consignment. See
 - [[A Garment of Various Colors - Genesis 37 and 2 Samuel 13.18-19]] — the only other *kəṯōneṯ passîm*, Tamar's
 - [[Absalom Kills Amnon]] (2 Samuel 13:31, 37) — *the king … tore his garments*; *David mourned for his son every day*;
   see [[He Mourned for His Son - Genesis 37.34-35 and 2 Samuel 13.31-39]]
+- [[The Temple Burned]] — 2 Kings 25:8; *Nebuzaradan the captain of the guard*, the title's only other holder; see [[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]]
 
 ## Notes
 

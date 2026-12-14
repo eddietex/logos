@@ -14,7 +14,7 @@ tags: [connection]
 - **Jeremiah 21:9** — *He who remains in this city will die by the sword, by the famine, and by the pestilence; but he
   who goes out, and passes over to the Chaldeans who besiege you, he will live, and he will escape with his life.*
   (WEB, checked at bible-api.com, 2026-12-12; not yet ingested; repeated without *nāp̄al* at 38:2)
-- **2 Kings 25:11** — *those who fell away, who fell to the king of Babylon* (stored WEB; not yet ingested)
+- [[The Temple Burned]] — **2 Kings 25:11** — *those who fell away, who fell to the king of Babylon*
 
 ## Analysis
 
@@ -46,5 +46,15 @@ Source: stored WEB 2 Kings 6:25; 7:3–4; 25:3, 11. WEB Jeremiah 21:8–9; 37:13
 In [[Jerusalem Besieged and Zedekiah Captured]] the famine inside the city is given one clause: *On the ninth day of the fourth month, the famine was severe in
 the city, so that there was no bread for the people of the land* (25:3). The city is breached the same day by Jeremiah's
 dating (Jeremiah 39:2), and its men of war go out by night not to the Chaldeans but away from them (25:4). The deserters
-*who fell to the king of Babylon* are counted at 25:11 (stored WEB; not yet ingested). Source: stored WEB 2 Kings 25:3–4,
+*who fell to the king of Babylon* are counted at 25:11, below. Source: stored WEB 2 Kings 25:3–4,
 11. WEB Jeremiah 39:2 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 25:11 now ingested
+
+*Wəʾeṯ-hannōp̄əlîm ʾăšer nāp̄əlû ʿal-hammeleḵ bāḇel*: those who took Jeremiah's counsel, *he who goes out, and passes over
+to the Chaldeans … he will live* (Jeremiah 21:9), are counted among those *carried away captive*, between *the residue
+of the people who were left in the city* and *the residue of the multitude* (25:11). They live, as the lepers at Samaria
+lived (7:4–5), and they go to Babylon with the rest. Zedekiah had feared them, *the Jews who have defected to the
+Chaldeans* (Jeremiah 38:19). In the WLC *nāp̄al ʿal/ʾel* with *the king of Babylon* in this sense is only here and in
+Jeremiah's copy (52:15). See [[The Temple Burned]]. Source: stored WEB 2 Kings 7:4–5; 25:11. WEB Jeremiah 21:9; 38:19; 52:15
+checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

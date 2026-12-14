@@ -21,7 +21,7 @@ tags: [connection]
   Israel, and I will cast off this city which I have chosen, even Jerusalem, and the house of which I said, "My name
   shall be there."*
 - [[Jerusalem Besieged and Zedekiah Captured]] — **2 Kings 24:20** — *until he had cast them out from his presence*
-- **2 Kings 25:9** *(stored WEB; not yet ingested)* — *He burned Yahweh's house*
+- [[The Temple Burned]] — **2 Kings 25:9** — *He burned Yahweh's house*
 - **Jeremiah 7:14–15; 15:1** *(not yet ingested; WEB checked)* — *I will do to the house which is called by my name …
   as I did to Shiloh. I will cast you out of my sight*; *Cast them out of my sight, and let them go out!*
 
@@ -106,7 +106,7 @@ In [[Josiah's Passover and Death]] the sentence names three things, each from a 
 had joined the same three with the returning people, *if they return to you with all their heart … toward … the city
 which you have chosen, and the house which I have built for your name* (8:48); the verse before the sentence says Josiah
 *turned … with all his heart* (23:25). See [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. The removal of the
-house is narrated at 25:9 (stored WEB; not yet ingested). Source: stored WEB 1 Kings 8:29, 48; 11:32, 36; 14:21; 2 Kings
+house is narrated at 25:9, in [[The Temple Burned]]. Source: stored WEB 1 Kings 8:29, 48; 11:32, 36; 14:21; 2 Kings
 17:18–23; 23:25–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 977, 5892, and 3389 together in
 six verses (1 Kings 11:32, 36; 14:21; 2 Kings 23:27; 2 Chronicles 12:13; Zechariah 1:17).
 
@@ -127,5 +127,16 @@ Israel *as yet* and 17:20 used of Israel; Judah's earlier sentences had *hēsîr
 for Yahweh casting a people from his presence three times — 13:23 and 24:20 with *mēʿal pānāyw*, 17:20 with
 *mippānāyw* — and Jeremiah's copy of 24:20 has it (Jeremiah 52:3). Its
 subject is *Jerusalem and Judah*, and *this city which I have chosen* of 23:27 is besieged in the next verse (25:1). The
-house itself is burned at 25:9 (stored WEB; not yet ingested). Source: stored WEB 2 Kings 13:23; 17:20; 23:27; 24:3, 20;
+house itself is burned at 25:9, below. Source: stored WEB 2 Kings 13:23; 17:20; 23:27; 24:3, 20;
 25:1, 9. WEB Jeremiah 52:3 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 25:9 now ingested
+
+*He burned Yahweh's house, the king's house, and all the houses of Jerusalem, even every great house, he burned with
+fire* (25:9). The sentence of 1 Kings 9:7 — *this house, which I have made holy for my name, I will cast out of my
+sight* — is carried out without being cited: no *as Yahweh had said*, which Kings gave the first plunder (24:13), and no
+reason at the burning; the reasons stand earlier, at 23:26–27, 24:3, and 24:20. Kings' verbs for the casting out were
+*hēsîr* and *hišlîḵ*; at the end the verb is *śārap̄*, *burn*. The pericope closes with the people: *So Judah was carried
+away captive out of his land* (25:21), Israel's sentence of 17:23. See [[The Temple Burned]] and
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB 1 Kings 9:7; 2 Kings
+17:23; 23:26–27; 24:3, 13, 20; 25:9, 21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

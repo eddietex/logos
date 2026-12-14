@@ -62,6 +62,17 @@ supplies one. See [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]] and
 Source: stored WEB Genesis 2:2; 4:22; Exodus 31:3–6; 35:31, 35; 40:33; 1 Kings 7:13–51. WEB 2 Chronicles 2:13–14;
 4:11–16 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The Chaldeans broke up the pillars of brass* — 2 Kings 25:13–17
+
+His work is broken up for its metal: *the pillars of brass … and the bases and the bronze sea … and carried the brass
+pieces to Babylon*, with *the pots, the shovels*, the snuffers, the spoons, the fire pans, and the basins (25:13–15) —
+the vessels of his inventory (1 Kings 7:40–45). Kings credits them to Solomon, *which Solomon had made for Yahweh's
+house*, and ends as the founding ended: *the brass of all these vessels was not weighed* (25:16; 1 Kings 7:47). The
+pillars, the first thing he made (7:15), are the last thing Kings describes, with a capital of *three cubits* where he
+cast five (7:16) — recorded as a difference. See [[The Temple Burned]] and
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]]. Source: stored WEB 1
+Kings 7:15–16, 40–47; 2 Kings 25:13–17.
+
 ## Timeline / key events
 - Fetched from Tyre by Solomon; the son of a widow of Naphtali and a Tyrian bronze worker; filled with wisdom,
   understanding, and knowledge — 1 Kings 7:13–14, [[Hiram's Bronze Work]].
@@ -72,6 +83,7 @@ Source: stored WEB Genesis 2:2; 4:22; Exodus 31:3–6; 35:31, 35; 40:33; 1 Kings
 ## Appears in
 - [[Hiram's Bronze Work]] — 1 Kings 7:13–45; fetched from Tyre; *filled with wisdom and understanding and skill*; the
   pillars, the sea, the bases, the basins, and *all the work*.
+- [[The Temple Burned]] — 2 Kings 25:13–17; related: his bronze broken up and carried to Babylon
 
 ## Related people
 - [[Hiram (king of Tyre)]] — the king who shares his name; in Chronicles, the one who sends him (2 Chronicles 2:13)

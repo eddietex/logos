@@ -59,6 +59,15 @@ between the two walls* and *by the way of the Arabah* (25:4). The verb *yāṣā
 the men of war) but is in Jeremiah's copy, *fled, and went out of the city by night* (Jeremiah 52:7), and in Jeremiah
 39:4, *they fled, and went out of the city by night*: the same verb as the surrender, in the other direction. Jeremiah's
 *if you will not go out … you won't escape out of their hand* (38:18) is done at Jericho (25:5), and *you will cause this
-city to be burned with fire* (38:23) waits for 25:9 (stored WEB; not yet ingested). Kings does not cite Jeremiah's
+city to be burned with fire* (38:23) is done at 25:9, in [[The Temple Burned]]. Kings does not cite Jeremiah's
 counsel; the contrast between the king who went out and the king who fled remains the wiki's reading. Source: stored WEB
 2 Kings 24:12; 25:4–9. WEB Jeremiah 38:17–23; 39:4; 52:7 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 2 Kings 25:9 now ingested
+
+Jeremiah's counsel had a second clause: *If you will go out to the king of Babylon's princes, then your soul will live,
+and this city will not be burned with fire* (Jeremiah 38:17). The king did not go out, and *He burned Yahweh's house,
+the king's house, and all the houses of Jerusalem* (25:9), with *śārap̄ bāʾēš*, Jeremiah's words. Those who did go out,
+*those who fell away, who fell to the king of Babylon*, are carried away with the rest (25:11). Kings cites none of
+this; the contrast remains the wiki's reading. See [[The Temple Burned]]. Source: stored WEB 2 Kings 25:9, 11. WEB Jeremiah
+38:17, 23 checked at bible-api.com (`translation=web`), 2026-12-14.

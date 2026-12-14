@@ -53,6 +53,17 @@ God's house* who give two thousand six hundred small livestock for the Passover 
 [[Josiah's Passover and Death]]. Source: stored WEB 2 Kings 22:4, 8; 23:4, 24. WEB 2 Chronicles 35:8 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *Seraiah the chief priest, Zephaniah the second priest, and the three keepers of the threshold* — 2 Kings 25:18
+
+The three ranks Josiah sent into the house — *Hilkiah the high priest, and the priests of the second order, and the
+keepers of the threshold* (23:4) — are the three ranks Nebuzaradan takes out of it after the burning: *Seraiah the chief
+priest, Zephaniah the second priest, and the three keepers of the threshold* (25:18). As a priestly rank, *mišneh* with
+*kōhēn* is in the WLC only in 23:4, 25:18, and Jeremiah 52:24. Chronicles' line of the high priests makes
+the chief priest his grandson: *Hilkiah became the father of Azariah. Azariah became the father of Seraiah*
+(1 Chronicles 6:13–14); that Kings' Seraiah is this one is the usual identification (reported, not adopted). See
+[[The Temple Burned]] and [[Seraiah (chief priest)]]. Source: stored WEB 2 Kings 23:4; 25:18–21. WEB 1 Chronicles
+6:13–15 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Counts the money for the temple repair — 2 Kings 22:4, [[The Book of the Law Found]]
 - Finds the book of the law and gives it to Shaphan — 2 Kings 22:8
@@ -66,6 +77,7 @@ God's house* who give two thousand six hundred small livestock for the Passover 
 - [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
 - [[Josiah's Reform]] — 2 Kings 23:4; *Hilkiah the high priest*, commanded to bring out the vessels
 - [[Josiah's Passover and Death]] — 2 Kings 23:24; *the book that Hilkiah the priest found in Yahweh's house*
+- [[The Temple Burned]] — 2 Kings 25:18; related: his three ranks taken to Riblah; Seraiah his grandson in Chronicles' line
 
 ## Related people
 - [[Josiah (son of Amon)]] — the king (22:3)
@@ -74,6 +86,7 @@ God's house* who give two thousand six hundred small livestock for the Passover 
 - [[Huldah]] — the prophetess they consult (22:14)
 - [[Jehoiada (priest)]] — the high priest of Joash's repair (12:9–10)
 - [[Eliakim (son of Hilkiah)]] — son of another Hilkiah (18:18)
+- [[Seraiah (chief priest)]] — his grandson in Chronicles' line (1 Chronicles 6:13–14); the chief priest killed at Riblah (25:18–21)
 
 ## Themes associated
 - [[Priesthood]] — the high priest in the repair and the find (22:4, 8)

@@ -64,7 +64,7 @@ verdict stepping past the father who could not be its measure; Kings does not co
 **Bonds at Riblah (23:33).** *Wayyaʾasrēhû p̄arʿōh nəḵōh bəriḇlâ bəʾereṣ ḥămāṯ*. *Bound him* is the verb of Hoshea's
 end (17:4) and of Zedekiah's (25:7); see [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]].
 [[Riblah (Hamath)]], *in the land of Hamath*, enters Kings here as Pharaoh's camp; it will be Nebuchadnezzar's, where Zedekiah is judged and blinded
-(25:6–7; see [[Jerusalem Besieged and Zedekiah Captured]]) and the chief priest is killed (25:20–21, stored WEB; not yet ingested). The two empires sit in turn at the same
+(25:6–7; see [[Jerusalem Besieged and Zedekiah Captured]]) and the chief priest is killed (25:20–21; see [[The Temple Burned]]). The two empires sit in turn at the same
 place to settle Judah's kings. *That he might not reign in Jerusalem* is the Qere, *mimmᵊlōḵ*; the Kethiv is *bimlōḵ*,
 *when he reigned* (WLC), which would date the arrest rather than give its purpose; the WEB follows the Qere. Chronicles
 has *removed him from office at Jerusalem* (2 Chronicles 36:3) and no Riblah.

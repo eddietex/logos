@@ -13,7 +13,7 @@ tags: [connection]
 - [[Jehoiachin Taken to Babylon]] — **2 Kings 24:13** — *He carried out from there all the treasures of Yahweh's house
   … and cut in pieces all the vessels of gold, which Solomon king of Israel had made in Yahweh's temple, as Yahweh had
   said*
-- **2 Kings 25:15** *(stored WEB; not yet ingested)* — *The captain of the guard took away the fire pans, the basins,
+- [[The Temple Burned]] — **2 Kings 25:15** — *The captain of the guard took away the fire pans, the basins,
   that which was of gold, in gold, and that which was of silver, in silver*
 - **2 Chronicles 36:7, 10, 18** *(not yet ingested; WEB checked)* — *some of the vessels of Yahweh's house*; *with the
   valuable vessels of Yahweh's house*; *all the vessels of God's house, great and small*
@@ -62,3 +62,12 @@ Sources: stored WEB 1 Kings 7:48–51; 10:14–21; 2 Kings 16:17; 18:16; 20:17; 
 18; Jeremiah 27:16–22; 28:3; Daniel 1:2; 5:2–3; Ezra 1:7–11 checked at bible-api.com (`translation=web`), 2026-12-14;
 not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 7112 (*qāṣaṣ*) in Kings only at 2 Kings
 16:17; 18:16; 24:13.
+
+### 2 Kings 25:15 now ingested
+
+Read in place, *ʾăšer zāhāḇ zāhāḇ waʾăšer-kesep̄ kāsep̄*: *that which was of gold, in gold, and that which was of
+silver, in silver*, the nouns doubled, with no verb of breaking. The fire pans and basins are the altar's vessels of
+Exodus 27:3 and Solomon's gold of 1 Kings 7:50. The bronze in the same list is *broken up* (*šibbərû*, 25:13); the gold
+and silver are *taken* (*lāqaḥ*). Whether that difference means the gold went whole, as Daniel 5:2–3 and Ezra 1:7–11
+would need, Kings does not say; the tension above stands as recorded, with this observation added. See [[The Temple Burned]].
+Source: stored WEB Exodus 27:3; 1 Kings 7:50; 2 Kings 24:13; 25:13–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

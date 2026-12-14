@@ -1996,6 +1996,14 @@ stops open. See [[Jerusalem Besieged and Zedekiah Captured]], [[Became His Serva
 [[The Reign of Zedekiah - 2 Kings 24.18-25.7, 2 Chronicles 36.11-17, and Jeremiah 39.1-7, 52.1-11]]. Source: stored WEB 2
 Kings 24:17–25:7.
 
+### *The nineteenth year of king Nebuchadnezzar* — 2 Kings 25:8–21
+
+Judah's history is now dated by Babylon's king: *the nineteenth year of king Nebuchadnezzar, king of Babylon* (25:8), as
+at 24:12. Nebuchadnezzar does not come; *a servant of the king of Babylon* does the work, and the king acts at his camp
+at Riblah, where he puts the priests and officers to death (25:20–21). The house built by Solomon, *the king's house*,
+is burned with the temple (25:9), and *five men of those who saw the king's face* — the counsellors of a king who is no
+longer there — are taken (25:19). See [[The Temple Burned]] and [[Nebuzaradan]]. Source: stored WEB 2 Kings 24:12; 25:8–21.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2399,6 +2407,7 @@ Kings 24:17–25:7.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–24:7; a king bound and another made and renamed by Pharaoh; Babylon's servant and rebel; Egypt's reach ended.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:12, 15, 17; the king goes out; the court carried away; Zedekiah made king by Babylon.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; the vassal king rebels, is judged at Riblah, his sons killed, and blinded; no successor.
+- [[The Temple Burned]] — 2 Kings 25:8, 19–21; dated by Nebuchadnezzar's year; *the king's house* burned; the king's counsellors killed at Riblah.
 
 ## Related themes
 

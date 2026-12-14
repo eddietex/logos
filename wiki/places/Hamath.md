@@ -109,6 +109,12 @@ whose entrance marked Israel's northern border (14:25) holds the camp where Egyp
 stored WEB; not yet ingested), settles the fate of Judah's kings. See [[Riblah (Hamath)]] and [[Jehoahaz and Jehoiakim]].
 Source: stored WEB 2 Kings 14:25; 23:33; 25:6, 20–21.
 
+### *At Riblah in the land of Hamath* — 2 Kings 25:21
+
+Hamath's last mention in Kings: the chief priest, the second priest, and the officers of Jerusalem are *put to death at
+Riblah in the land of Hamath* (25:21), the phrase of Jehoahaz's binding (23:33). See [[The Temple Burned]] and
+[[Riblah (Hamath)]]. Source: stored WEB 2 Kings 23:33; 25:21.
+
 ## Appears in
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
   Judah*, recovered.
@@ -124,6 +130,7 @@ Source: stored WEB 2 Kings 14:25; 23:33; 25:6, 20–21.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:34; *Where are the gods of Hamath, and of Arpad?*
 - [[Hezekiah's Prayer]] — 2 Kings 19:13; *Where is the king of Hamath?*
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33; *Riblah in the land of Hamath*
+- [[The Temple Burned]] — 2 Kings 25:21; *at Riblah in the land of Hamath*
 
 ## Related places
 
@@ -144,3 +151,4 @@ Source: stored WEB 2 Kings 14:25; 23:33; 25:6, 20–21.
 - Its gods named first among those that did not deliver their land — 2 Kings 18:34, [[Sennacherib Threatens Jerusalem]]
 - Its king named among those that are gone — 2 Kings 19:13, [[Hezekiah's Prayer]]
 - Jehoahaz bound at Riblah in its land — 2 Kings 23:33, [[Jehoahaz and Jehoiakim]]
+- Judah's priests and officers put to death at Riblah *in the land of Hamath* — 2 Kings 25:21, [[The Temple Burned]]

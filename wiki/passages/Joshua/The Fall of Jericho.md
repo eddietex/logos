@@ -76,6 +76,7 @@ living among Israel. Joshua curses the future rebuilder, and his fame spreads as
 The warning of 6:18 is broken in the next pericope, [[The Sin of Achan]] (Joshua 7:1–26).
 - [[The Covenant at Shechem]] — Joshua 24:11 says *the men of Jericho fought against you*,
   though this chapter narrates no battle; the difference is recorded there, not harmonized.
+- [[The Temple Burned]] — 2 Kings 25:9, 13; burned with fire, and the bronze carried out of Yahweh's house, where Jericho's was put (Joshua 6:24); the echo is the wiki's reading
 
 ## Notes
 

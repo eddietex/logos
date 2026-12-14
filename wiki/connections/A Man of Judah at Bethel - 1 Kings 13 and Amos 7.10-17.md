@@ -51,3 +51,12 @@ as saved and his death as *slept with his fathers* (14:29); the priest reports A
 sword* (Amos 7:11), where Amos's own words were against *the house of Jeroboam* (7:9). **Flagged**, not resolved, on
 [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 2 Kings
 14:23–29. WEB Amos 7:9–11 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 2 Kings 25:21 now ingested — the priest's report, said of Judah
+
+The words Amaziah of Bethel reported, *Israel shall surely be led away captive out of his land* (Amos 7:11), and Amos
+repeated as Yahweh's word (7:17), are the clause Kings uses to close Israel (17:23) and, at the burning of Jerusalem, to
+close Judah: *So Judah was carried away captive out of his land* (25:21). The man of God from Judah had spoken against
+Bethel's altar; Kings ends Judah with Bethel's priest's own summary of a prophet's word. See [[The Temple Burned]] and
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB 2 Kings 17:23; 25:21. WEB
+Amos 7:11, 17 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

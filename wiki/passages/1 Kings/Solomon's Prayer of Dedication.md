@@ -346,7 +346,7 @@ fire from heaven (7:1). Kings has no fire. See [[Solomon's Prayer - 1 Kings 8.22
 - [[The Fall of Samaria]] (2 Kings 17:6) — Israel carried away to Assyria
 - [[Why Israel Was Exiled]] (2 Kings 17:7)
 - [[Josiah's Passover and Death]] (2 Kings 23:25, 27) — *turned to Yahweh with all his heart, and with all his soul*; *this city which I have chosen … the house of which I said, "My name shall be there"*
-- 2 Kings 25:21 *(not yet ingested; WEB checked)*
+- [[The Temple Burned]] (2 Kings 25:21) — *So Judah was carried away captive out of his land*
 - 2 Chronicles 2:6; 6:12–42; 7:1–3, 12–15; 20:5–9; Ezra 9:5; Nehemiah 1:5–6, 11; 9:6; 13:26; Psalm 106:6, 44–47;
   148:4; Isaiah 56:6–7; 66:1; Jeremiah 11:4; Daniel 1:9; 6:10; 9:4–5; Jonah 2:4, 7; Mark 11:17; John 4:21–23; Acts
   1:24; 7:47–50; 17:24 *(not yet ingested; WEB checked)*

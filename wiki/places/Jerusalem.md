@@ -595,11 +595,25 @@ siege works *around it* (25:1); *the city came into the siege*, the formula of t
 eleventh year* (25:2). By the ninth day of the fourth month *there was no bread for the people of the land* (25:3). *The
 city was broken into* (25:4); the men of war go out by night *by the way of the gate between the two walls, which was by
 the king's garden* (25:4), a gate and a garden named only in this event and in Nehemiah's *the wall of the pool of Shelah
-by the king's garden* (Nehemiah 3:15). The king's flight ends at Riblah. The burning of the house and the city waits for
-25:8–10 (stored WEB; not yet ingested). See [[Jerusalem Besieged and Zedekiah Captured]] and
+by the king's garden* (Nehemiah 3:15). The king's flight ends at Riblah. The burning of the house and the city follows at
+25:8–10, below. See [[Jerusalem Besieged and Zedekiah Captured]] and
 [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB 2
 Kings 24:10, 18–25:10. WEB Nehemiah 3:15 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### *He burned Yahweh's house, the king's house, and all the houses of Jerusalem* — 2 Kings 25:8–21
+
+In the fifth month of Nebuchadnezzar's nineteenth year, [[Nebuzaradan]] *came to Jerusalem* (25:8) and burned *Yahweh's
+house, the king's house, and all the houses of Jerusalem, even every great house*; the Chaldean army *broke down the
+walls around Jerusalem* (25:9–10). The three works named at the start of Solomon's reign — *his own house, Yahweh's
+house, and the wall around Jerusalem* (1 Kings 3:1) — are the three undone here; *ḥômaṯ yərûšālaim sāḇîḇ* is in the WLC
+only in 1 Kings 3:1, 2 Kings 25:10, and Jeremiah (1:15; 52:14). The residue left *in the city* and the deserters are
+carried away; seventy-two men *found in the city* — priests, officers, counsellors, and sixty of the people of the land
+— are taken to Riblah and killed (25:11, 18–21). 25:10 is the last verse of Kings to name Jerusalem; the rest of the
+book is set at Riblah, Mizpah, and Babylon (25:20–30, the last two pericopes stored WEB; not yet ingested). See [[The Temple Burned]],
+[[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]], and
+[[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 1 Kings 3:1; 2 Kings
+25:8–25. WEB Jeremiah 1:15; 52:13–14 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
@@ -707,6 +721,7 @@ Kings 24:10, 18–25:10. WEB Nehemiah 3:15 checked at bible-api.com (`translatio
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31, 33, 36; 24:4; *that he might not reign in Jerusalem*; *filled Jerusalem with innocent blood*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–15; besieged; *all Jerusalem* carried away
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:4; *eleven years in Jerusalem*; besieged; *the city was broken into*
+- [[The Temple Burned]] — 2 Kings 25:8–21; *came to Jerusalem*; *all the houses of Jerusalem*; *the walls around Jerusalem*
 
 ## Related places
 
@@ -804,3 +819,4 @@ Kings 24:10, 18–25:10. WEB Nehemiah 3:15 checked at bible-api.com (`translatio
 - Jehoahaz reigns three months and Jehoiakim eleven years; the city remembered as filled with innocent blood — 2 Kings 23:31–24:4, [[Jehoahaz and Jehoiakim]]
 - Besieged by Nebuchadnezzar's servants; Jehoiachin goes out to the king of Babylon; the treasures taken; *all Jerusalem* carried away, the poorest left; Mattaniah made king as Zedekiah — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]
 - Besieged by Nebuchadnezzar from the tenth month of Zedekiah's ninth year; famine; breached in his eleventh; the king flees by night by the gate between the two walls — 2 Kings 25:1–4, [[Jerusalem Besieged and Zedekiah Captured]]
+- Nebuzaradan burns Yahweh's house, the king's house, and every great house; the walls are broken down; the residue carried away — 2 Kings 25:8–11, [[The Temple Burned]]
