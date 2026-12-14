@@ -200,7 +200,8 @@ back to his king at Libnah.
 - [[David Comes to the Camp]] (1 Samuel 17:26, 36) — *the armies of the living God*
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] (Genesis 35:3) — *who answered me in the day of my distress*
 - [[Offerings in the Land and Sins of Ignorance]] (Numbers 15:30) — *the same blasphemes Yahweh*
-- 2 Kings 19:8–37; 21:14 *(stored WEB; not yet ingested)*; Isaiah 1:1; 7:4; 37:1–7; 66:9; Hosea 13:13; Jeremiah 7:16; 11:14; 19:1; Amos 5:15; Psalm 20:1; 44:16; 50:15; Nehemiah 9:18; Ezekiel 20:27; 35:12; Jonah 3:6, 8; Esther 4:1; 1 Chronicles 21:16; 2 Chronicles 26:22; 32:20 *(WEB checked)*
+- [[Hezekiah's Prayer]] (19:8–19) and [[Isaiah's Answer and the Fall of Sennacherib]] (19:20–37) — the prayer; the oracle of 19:7 fulfilled at 19:36–37
+- 2 Kings 21:14 *(stored WEB; not yet ingested)*; Isaiah 1:1; 7:4; 37:1–7; 66:9; Hosea 13:13; Jeremiah 7:16; 11:14; 19:1; Amos 5:15; Psalm 20:1; 44:16; 50:15; Nehemiah 9:18; Ezekiel 20:27; 35:12; Jonah 3:6, 8; Esther 4:1; 1 Chronicles 21:16; 2 Chronicles 26:22; 32:20 *(WEB checked)*
 
 ## Notes
 

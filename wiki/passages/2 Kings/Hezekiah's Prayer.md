@@ -278,7 +278,8 @@ against Sennacherib king of Assyria, and I have heard you* (19:20).
 - [[Yahweh's Covenant with David]] (2 Samuel 7:28) — *you are God*
 - [[The Ark Is Captured]] (1 Samuel 4:4) — *Yahweh of Armies, who sits above the cherubim*
 - [[No Form Seen and No Image Made]] (Deuteronomy 4:28) — *the work of men's hands, wood and stone, which neither see, nor hear*
-- 2 Kings 19:20, 34–37 *(stored WEB; not yet ingested)*; Isaiah 37:8–20; Daniel 9:18; Psalm 83:18; 86:10; 115:4–7; Nehemiah 9:6; Ezekiel 27:23; Amos 1:5; 1 Chronicles 14:12; 17:26; 2 Chronicles 32:13–20 *(WEB checked)*
+- [[Isaiah's Answer and the Fall of Sennacherib]] (19:20, 34–37) — *I have heard you*; *to save it*; the answer
+- Isaiah 37:8–20; Daniel 9:18; Psalm 83:18; 86:10; 115:4–7; Nehemiah 9:6; Ezekiel 27:23; Amos 1:5; 1 Chronicles 14:12; 17:26; 2 Chronicles 32:13–20 *(WEB checked)*
 
 ## Notes
 

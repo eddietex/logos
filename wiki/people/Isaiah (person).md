@@ -29,8 +29,7 @@ contradiction. See [[Hezekiah Sends to Isaiah]].
 whom the WEB calls *Jeshaiah*. *Amoz*, lemma 531, is in thirteen verses, always as his father; no page. The name is
 built on *yāšaʿ*, *save*, with the divine name; reported as the ordinary reading.
 
-**Ahead — not yet ingested (WEB checked or stored).** He answers Hezekiah's prayer with the long oracle against
-Sennacherib (19:20–34); tells the sick king *you will die* and then *I will add to your days fifteen years*, with the
+**Ahead — not yet ingested (WEB checked or stored).** After the oracle against Sennacherib (19:20–34, now ingested), he tells the sick king *you will die* and then *I will add to your days fifteen years*, with the
 shadow on the steps (20:1–11); and questions the envoys from Babylon and foretells the exile (20:14–19). Chronicles
 says he *wrote* *the rest of the acts of Uzziah* (2 Chronicles 26:22) and that Hezekiah's acts are *written in the
 vision of Isaiah the prophet* (32:32). The book under his name dates *the vision of Isaiah the son of Amoz* to *the
@@ -43,10 +42,26 @@ Source: stored WEB 2 Kings 16:5–9; 18:17; 19:1–37; 20:1–21. WEB Isaiah 1:1
 32 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13: lemma 3470 in thirty-six verses; lemma 531 in thirteen.
 
+### *You have prayed to me … and I have heard you* — 2 Kings 19:20–34
+
+Isaiah *the son of Amoz* sends Yahweh's answer to Hezekiah's prayer (19:20), the longest oracle Kings gives any
+prophet: a poem against the king of Assyria (19:21–28), with Isaiah's title for God, *the Holy One of Israel* (19:22),
+in Kings only here; a sign of three years for Hezekiah (19:29); the remnant that *will again take root downward, and
+bear fruit upward*, closed with the clause of Isaiah 9:7, *Yahweh's zeal will perform this* (19:30–31); and the city
+defended *for my own sake, and for my servant David's sake* (19:32–34). The narrative then carries out his oracle of
+19:7 in three verses (19:35–37). Chronicles has no oracle; king and prophet pray, and *Yahweh sent an angel* (2
+Chronicles 32:20–21). See [[Isaiah's Answer and the Fall of Sennacherib]],
+[[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]], and
+[[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - *(Isaiah 7, not yet ingested)* Meets Ahaz at the conduit of the upper pool: *Don't be afraid* — Isaiah 7:1–9
 - Sent to by Hezekiah in sackcloth; answers *Don't be afraid*, and the king of Assyria will return to his land and fall by the sword there — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
-- 2 Kings 19:20–20:19; 2 Chronicles 32:20, 32; Isaiah 37–39 *(not yet ingested)* — the oracle against Sennacherib; the illness and the sign; the envoys from Babylon
+- Sends the answer to Hezekiah's prayer: the poem against Sennacherib, the sign, the remnant, the city defended — 2 Kings 19:20–34, [[Isaiah's Answer and the Fall of Sennacherib]]
+- 2 Kings 20:1–19; 2 Chronicles 32:32; Isaiah 37–39 *(not yet ingested)* — the illness and the sign; the envoys from Babylon
 
 ## Appears in
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2–7; *Isaiah the prophet the son of Amoz*; the oracle.
@@ -56,6 +71,8 @@ Source: stored WEB 2 Kings 16:5–9; 18:17; 19:1–37; 20:1–21. WEB Isaiah 1:1
 - [[Could Not Overcome Him - 2 Kings 16.5 and Isaiah 7.1-9]] — Isaiah 7:1–9 (ahead)
 - [[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]]
 - [[Azariah's Reign - 2 Kings 15.1-7 and 2 Chronicles 26]] — 2 Chronicles 26:22
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–34; the answer, the poem, the sign, and the oracle on the city.
+- [[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]]
 
 ## Related people
 - [[Hezekiah]] — the king who sends to him (19:2)

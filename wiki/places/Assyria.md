@@ -125,6 +125,18 @@ Yahweh, the kings of Assyria have laid waste the nations and their lands*, and r
 *were no gods* (19:17–18). See [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *In the camp of the Assyrians* — 2 Kings 19:20–37
+
+Isaiah's poem answers the empire's claims (19:21–28): its conquests were Yahweh's plan, *I have done it long ago …
+that it should be yours to lay waste fortified cities* (19:25), and its king will be led back *by the way by which you
+came* (19:28). Then *Yahweh's angel went out, and struck one hundred eighty-five thousand in the camp of the
+Assyrians* (19:35); the king returns to [[Nineveh]] and is killed by his sons, and *Esar Haddon his son reigned in his
+place* (19:36–37). Isaiah 10:5–15 calls Assyria *the rod of my anger*. See
+[[Isaiah's Answer and the Fall of Sennacherib]] and [[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -145,6 +157,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–37; Sennacherib's campaign; *the great king, the king of Assyria*
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *his own land*
 - [[Hezekiah's Prayer]] — 2 Kings 19:11–17; *what the kings of Assyria have done*; *Truly, Yahweh*
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the poem against its king; the camp struck; the king killed.
 
 ## Related places
 
@@ -169,3 +182,4 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - Israel in Assyria *to this day* — 2 Kings 17:23, [[Why Israel Was Exiled]]
 - Its king brings men from five places into the cities of Samaria — 2 Kings 17:24, [[The Resettlement of Samaria]]
 - Hezekiah rebels against its king — 2 Kings 18:7, [[Hezekiah King of Judah]]
+- One hundred eighty-five thousand struck in its camp; its king returns and is killed; Esar Haddon reigns — 2 Kings 19:35–37, [[Isaiah's Answer and the Fall of Sennacherib]]

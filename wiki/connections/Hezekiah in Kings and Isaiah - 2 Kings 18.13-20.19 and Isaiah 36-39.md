@@ -10,11 +10,13 @@ tags: [connection]
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:13–37** — the cities taken; the submission and tribute; the Rabshakeh at the conduit; the two speeches; silence and torn clothes
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — sackcloth and the temple; the embassy to Isaiah; *Don't be afraid*; the spirit, the news, and the sword
 - [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the Rabshakeh's return; Tirhakah; the letter; the letter spread before Yahweh; the prayer
-- **2 Kings 19:20–20:19** *(not yet ingested; stored WEB)* — Isaiah's answer and the angel; the illness and the sign; the envoys from Babylon
+- [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:20–37** — Isaiah's answer; the sign; the angel; the death of Sennacherib
+- **2 Kings 20:1–19** *(not yet ingested; stored WEB)* — the illness and the sign; the envoys from Babylon
 - **Isaiah 36:1–22** *(not yet ingested; WEB checked)* — the same scene, without the submission and tribute
 - **Isaiah 37:1–7** *(not yet ingested; WEB checked)* — the same scene
 - **Isaiah 37:8–20** *(not yet ingested; WEB checked)* — the letter and the prayer
-- **Isaiah 37:21–39:8** *(not yet ingested)* — the rest of the account, with Hezekiah's psalm in his illness (38:9–20), which Kings does not have
+- **Isaiah 37:21–38** *(not yet ingested; WEB checked)* — Isaiah's answer and the end of Sennacherib
+- **Isaiah 38:1–39:8** *(not yet ingested)* — the rest of the account, with Hezekiah's psalm in his illness (38:9–20), which Kings does not have
 
 ## Analysis
 
@@ -81,6 +83,29 @@ More small differences than in 19:1–7, and still none of substance.
 Kings has the shorter. At the end, Isaiah's kingdoms are to know the name, Kings' that Yahweh is God. See
 [[Hezekiah's Prayer]]. Source: stored WEB 2 Kings 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13., compared word by word.
+
+### Isaiah's answer — 2 Kings 19:20–37 and Isaiah 37:21–38
+
+The poem, the sign, the oracle on the city, and the three verses of narrative are the same text in both books, with
+these differences. Kings' qere supplies two of Isaiah's readings (*of Armies*, *his sons*), and its ketiv in 19:23
+stands against Isaiah's text.
+
+| | 2 Kings 19:20–37 | Isaiah 37:21–38 |
+|---|---|---|
+| The answer | *You have prayed to me … and I have heard you* (19:20) | *Because you have prayed to me*, no *I have heard you* (37:21) |
+| The boast | *By your messengers* (19:23) | *By your servants* (37:24) |
+| Chariots | ketiv *with the chariotry of my chariots*; qere *with the multitude of* (19:23) | *with the multitude of my chariots* (37:24) |
+| Waters | *I have dug and drunk strange waters* (19:24) | *I have dug and drunk water* (37:25) |
+| The grass | *like grain blasted before it has grown up*, *šəḏēp̄â* (19:26) | *like a field before its crop has grown*, *šəḏēmâ* (37:27) |
+| The zeal | *Yahweh's zeal*; qere *of Armies* (19:31) | *The zeal of Yahweh of Armies* (37:32) |
+| The night | *That night, Yahweh's angel went out* (19:35) | *Then Yahweh's angel went out* (37:36) |
+| The killers | *Adrammelech and Sharezer*; qere *his sons* (19:37) | *Adrammelech and Sharezer his sons* (37:38) |
+
+**What it means.** Kings alone has *I have heard you*, the word the crisis had turned on, and *That night*, which
+joins the oracle to the deliverance. Neither changes the sense. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

@@ -566,6 +566,18 @@ Jerusalem out of my hand?* He quotes the people's hope to refute it, *Yahweh wil
 (18:30). The pericope ends before the answer. See [[Sennacherib Threatens Jerusalem]]. Source: stored WEB 2 Kings
 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I will defend this city to save it* — 2 Kings 19:34
+
+Hezekiah asked *save us … out of his hand* (19:19), *hôšîʿēnû*. The answer is *wəḡannôṯî ʾel-hāʿîr hazzōʾṯ ləhôšîʿāh*,
+*I will defend this city to save it* (19:34), with *gānan*, *shield*, in the WLC in seven verses (2 Kings 19:34; 20:6;
+Isaiah 31:5; 37:35; 38:6; Zechariah 9:15; 12:8). Isaiah 31:5 had promised it: *As birds hovering, so Yahweh of Armies
+will protect Jerusalem. He will protect and deliver it. He will pass over and preserve it.* Ahaz asked the king of
+Assyria to *save me* (16:7); his son is saved from him. See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -661,6 +673,7 @@ Jerusalem out of my hand?* He quotes the people's hope to refute it, *Yahweh wil
 - [[Why Israel Was Exiled]] — 2 Kings 17:7; the Exodus as the ground of the charge.
 - [[The Resettlement of Samaria]] — 2 Kings 17:36, 39; *with great power and with an outstretched arm*; *he will deliver you*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:29–35; *deliver* nine times, and always denied.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *I will defend this city to save it*.
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

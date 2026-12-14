@@ -456,6 +456,19 @@ Yahweh only *your God in whom you trust* (19:10). See [[Hezekiah's Prayer]] and
 Source: stored WEB 1 Samuel 4:4; 2 Samuel 6:2; 7:28; 2 Kings 18:22; 19:1–19. WEB Isaiah 37:16; 1 Chronicles 17:26 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The Holy One of Israel* — 2 Kings 19:22–23, 31
+
+Three names in Isaiah's answer. *The Holy One of Israel* (19:22), Isaiah's title, in Kings only here. *The Lord*,
+*ʾăḏōnāy*: *By your messengers, you have defied the Lord* (19:23); the Rabshakeh's *Has my master sent me to your
+master?* (18:27) used the same noun for men. And at 19:31 the qere of Kings supplies *ṣəḇāʾôṯ*, *Yahweh of Armies*, in
+the clause *the zeal of Yahweh of Armies will perform this*, the clause of Isaiah 9:7; the written text, which the WEB
+follows, has *Yahweh's zeal*. The oracle itself is closed with *nəʾum-yhwh*, *says Yahweh* (19:33), in Kings in three
+verses only (2 Kings 9:26; 19:33; 22:19). See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -714,6 +727,7 @@ Source: stored WEB 1 Samuel 4:4; 2 Samuel 6:2; 7:28; 2 Kings 18:22; 19:1–19. W
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:13, 28; *you will know that I am Yahweh*; *Yahweh is a god of the hills*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *to defy the living God*, *ʾĕlōhîm ḥay*; *Yahweh your God*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:15–19; *who sit above the cherubim*; *you are the God, even you alone*; *Yahweh our God*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:22–23, 31, 33; *the Holy One of Israel*; *the Lord*; *Yahweh of Armies* in the qere; *says Yahweh*.
 
 ## Related themes
 

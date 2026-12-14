@@ -763,6 +763,17 @@ and gives a reason beyond the one praying, *that all the kingdoms of the earth m
 Source: stored WEB 1 Kings 8:22, 54; 2 Kings 19:8–19. WEB Isaiah 37:14–20; Daniel 9:18; 2 Chronicles 6:12 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *You have prayed to me … and I have heard you* — 2 Kings 19:20
+
+The answer to Hezekiah's prayer comes by the prophet, and it begins by naming the prayer: *ʾăšer hiṯpallaltā ʾēlay …
+šāmāʿtî*, *You have prayed to me against Sennacherib king of Assyria, and I have heard you* (19:20). Hezekiah had
+hoped *it may be Yahweh your God will hear* (19:4) and prayed *Incline your ear … and hear* (19:16); the answer is *I
+have heard*. Isaiah 37:21 has *Because you have prayed* and no *I have heard you*. The prayer asked *save us* (19:19),
+and the oracle ends *I will defend this city to save it* (19:34). See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1026,6 +1037,7 @@ Source: stored WEB 1 Kings 8:22, 54; 2 Kings 19:8–19. WEB Isaiah 37:14–20; D
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *Jehoahaz begged Yahweh, and Yahweh listened to him*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *It may be Yahweh your God will hear*; *lift up your prayer for the remnant that is left*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:14–19; the letter spread before Yahweh; *Incline your ear … Open your eyes*; *save us … that all the kingdoms of the earth may know*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20, 34; *You have prayed to me … and I have heard you*; *I will defend this city to save it*.
 
 ## Related themes
 

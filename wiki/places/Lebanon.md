@@ -154,6 +154,17 @@ place of cedars and of the image, not of the event, which is fought at Beth Shem
 [[The Bramble and the Thistle - Plant Fables in Judges 9 and 2 Kings 14]]. Source: stored WEB Judges 9:15; 2 Kings
 14:9–11.
 
+### *To the innermost parts of Lebanon* — 2 Kings 19:23
+
+In the king of Assyria's boast as Isaiah's poem quotes it: *With the multitude of my chariots, I have come up to the
+height of the mountains, to the innermost parts of Lebanon, and I will cut down its tall cedars and its choice cypress
+trees* (19:23). Lebanon's cedars had built Yahweh's house (1 Kings 5:6); the conqueror claims to cut them. Isaiah
+10:34, of the same king, turns it round: *Lebanon will fall by the Mighty One*. See
+[[Isaiah's Answer and the Fall of Sennacherib]] and [[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[Jotham's Fable]] — Judges 9:15; *the cedars of Lebanon*, in the bramble's threat.
 - [[The Nations Left to Test Israel]] — Judges 3:3; *Mount Lebanon*, home of the Hivites.
@@ -178,6 +189,7 @@ place of cedars and of the image, not of the event, which is fought at Beth Shem
 - [[Solomon's Palace]] — 1 Kings 7:2–12; *the House of the Forest of Lebanon*; cedar in every building.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:19; *that which Solomon desired to build … in Lebanon*.
 - [[Amaziah King of Judah]] — 2 Kings 14:9; the thistle, the cedar, and the wild animal, all *in Lebanon*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:23; the cedars and cypresses in the Assyrian boast.
 
 ## Related places
 
@@ -199,3 +211,4 @@ listed within the land Israel is told to possess ([[Leave Horeb and Possess the 
 - Its cedar becomes Solomon's hall of pillars, *the House of the Forest of Lebanon* — 1 Kings 7:2, [[Solomon's Palace]].
 - Among the places of Solomon's desired building — 1 Kings 9:19, [[Solomon's Cities, Forced Labor, and Fleet]].
 - The scene of Jehoash's fable of the thistle and the cedar — 2 Kings 14:9, [[Amaziah King of Judah]]
+- The king of Assyria boasts of cutting its cedars — 2 Kings 19:23, [[Isaiah's Answer and the Fall of Sennacherib]]

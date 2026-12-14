@@ -28,7 +28,7 @@ with vowels supplied.
 
 The rest of the Bible treats it as an ordinary geopolitical fact rather than a sacred site. When
 Sennacherib is murdered by his sons, they *"escaped into the land of Ararat"* (2 Kings 19:37;
-Isaiah 37:38) — the obvious refuge, being the great power on Assyria's northern frontier. When
+Isaiah 37:38; see [[Isaiah's Answer and the Fall of Sennacherib]]) — the obvious refuge, being the great power on Assyria's northern frontier. When
 Jeremiah summons the nations that will bring Babylon down, Ararat heads the list with Minni and
 Ashkenaz (Jeremiah 51:27). Nobody in Scripture goes looking for the ark there, or anywhere.
 
@@ -49,6 +49,7 @@ stories agree that the world begins again on high ground.
 ## Appears in
 
 - [[The Waters Recede]] — Genesis 8:4, where the ship comes to rest as the waters go down
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:37; Adrammelech and Sharezer *escaped into the land of Ararat*
 
 ## Related places
 
@@ -64,3 +65,4 @@ stories agree that the world begins again on high ground.
   twenty-seventh of the second month of the following year (8:14)
 - Noah, his family, and every creature disembark; Noah builds the first altar in Scripture and offers
   burnt offerings (8:15–20)
+- Sennacherib's killers escape there — 2 Kings 19:37, [[Isaiah's Answer and the Fall of Sennacherib]]

@@ -72,3 +72,15 @@ the world should *know*. David said it to the enemy, before the stone; Hezekiah 
 [[Hezekiah's Prayer]] and [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]].
 Source: stored WEB 1 Samuel 17:45–47; 2 Kings 19:4, 16–19. WEB Isaiah 37:17, 20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 19:22–23 now ingested
+
+The verb comes back twice more, in Yahweh's mouth: *Whom have you defied and blasphemed? … Against the Holy One of
+Israel!* and *By your messengers, you have defied the Lord* (19:22–23). *Ḥārap̄* is in 2 Kings in those four verses
+only (19:4, 16, 22, 23). Goliath's defiance ended in a stone and a sword (1 Samuel 17:49–51); Sennacherib's ends in a
+night, *Yahweh's angel went out, and struck … the camp of the Assyrians* (19:35), and in a sword in his own god's
+house (19:37). The likeness is still the wiki's observation, not a claim that Kings echoes Samuel. See
+[[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

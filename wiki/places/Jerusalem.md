@@ -479,6 +479,19 @@ given into the hand of the king of Assyria* (18:30; 19:10). The king *went up to
 Source: stored WEB 2 Kings 1 Kings 8:29–30; 2 Kings 18:30; 19:1–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I will defend this city to save it* — 2 Kings 19:20–37
+
+*The daughter of Jerusalem has shaken her head at you* (19:21); *out of Jerusalem a remnant will go out* (19:31); *He
+will not come to this city, nor shoot an arrow there … nor cast up a mound against it … For I will defend this city to
+save it, for my own sake, and for my servant David's sake* (19:32–34). The angel strikes the camp of the Assyrians,
+and the city sees no siege (19:35). In 2 Samuel 24:16 the angel's hand was stretched toward Jerusalem and stayed; here
+it falls on the army around it. Jerusalem's later sieges, with the *mound* denied here, are in Jeremiah 32:24 and
+Ezekiel 4:2. See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -574,6 +587,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:17–37; the army at the conduit; *this altar in Jerusalem*; *that Yahweh should deliver Jerusalem*
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:1–4; *went into Yahweh's house*; *the remnant that is left*
 - [[Hezekiah's Prayer]] — 2 Kings 19:10, 14; *Jerusalem will not be given*; the letter spread in Yahweh's house
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21, 31–35; *I will defend this city to save it*.
 
 ## Related places
 
@@ -657,3 +671,4 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - The Rabshakeh speaks to Hezekiah's officials and to the people on the wall, who answer not a word — 2 Kings 18:17–37, [[Sennacherib Threatens Jerusalem]]
 - Hezekiah in sackcloth goes into Yahweh's house and sends to Isaiah — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
 - Hezekiah spreads Sennacherib's letter before Yahweh in the temple and prays — 2 Kings 19:14–19, [[Hezekiah's Prayer]]
+- Not besieged: *He will not come to this city*; the Assyrian camp struck — 2 Kings 19:32–35, [[Isaiah's Answer and the Fall of Sennacherib]]

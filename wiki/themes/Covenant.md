@@ -980,6 +980,18 @@ listened to my voice* (Judges 2:20). In Kings the phrase is only here. See [[Hez
 [[The Angel at Bochim]]. Source: stored WEB Deuteronomy 17:2; Joshua 7:11, 15; 23:16; Judges 2:20; 2 Kings 18:12. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *For my own sake, and for my servant David's sake* — 2 Kings 19:34
+
+The last use in Kings' line of *for David's sake* that runs from Solomon (1 Kings 11:12–13), and the first in which
+what it keeps is the city itself: *I will defend this city to save it, for my own sake, and for my servant David's
+sake* (19:34; again at 20:6). *Ləmaʿănî*, *for my own sake*, is added; it is in the WLC at 2 Kings 19:34; 20:6; Isaiah
+37:35; 43:25; 48:11. The reason given is not Hezekiah's trust, which Kings has praised (18:5), but Yahweh's own name
+and his promise to David. See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1322,6 +1334,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[Why Israel Was Exiled]] — 2 Kings 17:15, 20; the covenant rejected; *Yahweh rejected all the offspring of Israel*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:35–39; *with whom Yahweh had made a covenant*; *You shall not forget the covenant*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:12; *transgressed his covenant*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my own sake, and for my servant David's sake*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

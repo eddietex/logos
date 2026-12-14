@@ -1623,6 +1623,18 @@ part to set riders on them* (18:23). The officials ask that the parley be held w
 understand it, and the Rabshakeh speaks to the soldiers instead (18:26–28). See [[Sennacherib Threatens Jerusalem]].
 Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Nor shoot an arrow there* — 2 Kings 19:32–35
+
+*He will not come to this city, nor shoot an arrow there. He will not come before it with shield, nor cast up a mound
+against it* (19:32): four negatives, the four stages of a siege. *Sōləlâ*, *mound*, is in eleven verses, most of them
+the siege works of Jerusalem's later fall in Jeremiah and Ezekiel; Chronicles' Sennacherib speaks of Jerusalem *under
+siege* (2 Chronicles 32:10), recorded as a difference of words. The war is ended without a battle: *That night,
+Yahweh's angel went out, and struck … the camp of the Assyrians* (19:35). See
+[[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1928,6 +1940,7 @@ Source: stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 
 - [[The Fall of Samaria]] — 2 Kings 17:5–6; the land overrun; Samaria besieged three years and taken.
 - [[Hezekiah King of Judah]] — 2 Kings 18:8–10; the Philistines struck; Samaria besieged and taken.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–24; the fortified cities taken; *counsel and strength for war*; two thousand horses.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:32–35; no arrow, shield, or mound; the camp struck in one night.
 
 ## Related themes
 

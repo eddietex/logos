@@ -10,7 +10,7 @@ tags: [person, deity]
 One of *the gods of Sepharvaim*, to whom *the Sepharvites burned their children in the fire*, named with [[Anammelech]]
 (2 Kings 17:31). Lemma 152, *ʾAḏrammeleḵ*, is in the WLC in three verses: this one, and the son of Sennacherib who kills
 his father in the house of Nisroch (2 Kings 19:37; Isaiah 37:38). The page is qualified *(deity)* from the start, on the
-model of [[Rimmon (deity)]], because the son is coming at 19:37 and will take *Adrammelech (son of Sennacherib)*.
+model of [[Rimmon (deity)]], because the son at 19:37 takes [[Adrammelech (son of Sennacherib)]].
 
 ### *The Sepharvites burned their children in the fire to Adrammelech* — 2 Kings 17:31
 
@@ -38,6 +38,7 @@ Source: stored WEB Deuteronomy 12:31; 2 Kings 17:29–31; 19:37. Hebrew WLC (Ope
 - [[Anammelech]] — named with him among *the gods of Sepharvaim* (17:31)
 - [[Molech]] — the god whose name shares the *-melech* element (Leviticus 18:21)
 - [[Succoth Benoth]], [[Nergal]], [[Ashima]], [[Nibhaz]], and [[Tartak]] — the other gods of the settlers (17:30–31)
+- [[Adrammelech (son of Sennacherib)]] — the son of Sennacherib with the same name (19:37)
 
 ## Themes associated
 

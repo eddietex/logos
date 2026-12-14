@@ -45,3 +45,14 @@ is now the one man allowed to *"come near"* (24:2). See [[The Blood of the Coven
 
 The exodus reaches a destination defined as meeting and serving God. Moses' authority rests on
 the one who sent him, and the sign first given privately becomes a public assembly.
+
+### A sign seen afterward — 2 Kings 19:29
+
+Isaiah's sign to Hezekiah has the shape of the sign at the bush: it can be checked only once the deliverance has
+happened. *This will be the sign to you: This year, you will eat that which grows of itself, and in the second year
+that which springs of the same; and in the third year sow, and reap* (2 Kings 19:29). Moses' sign was the assembly at
+the mountain after the exodus (Exodus 3:12); Hezekiah's is the third year's harvest after the siege. The comparison is
+the wiki's; neither text cites the other. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

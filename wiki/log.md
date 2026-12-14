@@ -40720,3 +40720,98 @@ morphhb files, from a cached copy of the OpenScriptures download), as listed abo
 36:18–20; 37:8–20, 38; Daniel 9:18–19; Psalm 83:18; 86:10; 115:4–7; Nehemiah 9:6; Ezekiel 27:23; Amos 1:5; 1 Chronicles
 14:12; 2 Chronicles 12:8; 32:13–20 checked at bible-api.com; nothing fetched into `raw/` this run.
 `scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).
+
+## [2026-12-13] ingest | 2 Kings 19.20-37 — Isaiah's Answer and the Fall of Sennacherib
+
+Unattended run (`/ingest auto`). [[2 Kings]] is the first `in-progress` book; its first unchecked box is 19:20–37.
+Created [[Isaiah's Answer and the Fall of Sennacherib]]. WLC checks: lemmas 1330, 1323, 6726 together in four verses, as
+a phrase in three (2 Kings 19:21; Isaiah 37:22; Lamentations 2:13); 7218 with 5128 (*shake the head*) in six (Job 16:4;
+Psalm 22:8 WLC; 109:25; Lamentations 2:15; 2 Kings 19:21; Isaiah 37:22); lemma 2778 (*ḥārap̄*) in 2 Kings only 19:4, 16,
+22, 23; lemma 1442 (*gādap̄*) in seven verses; 6918 with 3478 in forty-two verses, the title *the Holy One of Israel* in
+twenty-five verses of Isaiah and in Kings only 19:22; lemma 4693 (*Māṣôr*) in four verses; lemma 6213 qal 1cs perfect in
+eighty verses, including Isaiah 10:11, 13; lemmas 3335 and 7350 together in three (2 Kings 19:25; Isaiah 22:11; 37:26);
+3293 and 3759 in five; 2682 and 1406 in three (with Psalm 129:6); lemma 7711 in six; 3427, 3318, 935, 3045 together
+only 2 Kings 19:27; Isaiah 37:28; *rāḡaz* hithpael only 2 Kings 19:27, 28; Isaiah 37:28, 29; lemma 7600 in ten; lemma
+2397 (*ḥaḥ*) in seven; lemma 4964 (*meṯeg*) in four; lemma 226 (*ʾôṯ*) in Kings only 2 Kings 19:29; 20:8, 9; lemma
+5599 in five; lemma 7823 only 2 Kings 19:29; Isaiah 37:30; 6529 with 4605 in three (with Amos 2:9); 8328 with 4295 only
+2 Kings 19:30; Isaiah 37:31; 6413 with 7611 in six (with Genesis 45:7); 7068, 3068, 6213, 2063 in four (Isaiah 9:6 WLC;
+37:32; 2 Kings 19:31; Numbers 5:30, another construction); lemma 5550 in eleven; *nəʾum-yhwh* in Kings only 2 Kings
+9:26; 19:33; 22:19; lemma 1598 (*gānan*) in seven; *ləmaʿănî* at 2 Kings 19:34; 20:6; Isaiah 37:35; 43:25; 48:11;
+4397, 3068, 5221 together in seven; 6297 with 4191 in three (with Isaiah 66:24); lemma 5210 (*Nineveh*) in sixteen, in
+Kings only 19:36; lemma 5268 (*Nisroch*) in two; 8272 (*Sharezer*) in three (with Zechariah 7:2); 634 (*Esar Haddon*)
+in three (with Ezra 4:2); 780 (*Ararat*) in four; 152 (*Adrammelech*) in three (with 2 Kings 17:31); the lemma 5307
+hiphil in 2 Kings 19:7 and 2 Chronicles 32:21; ketiv/qere at 19:23, 31, 37 read from the WLC's variant notes; 2 Kings
+19:20–37 and Isaiah 37:21–38 compared word by word.
+
+Created: passage [[Isaiah's Answer and the Fall of Sennacherib]]; persons [[Adrammelech (son of Sennacherib)]],
+[[Sharezer (son of Sennacherib)]], [[Esar Haddon]], and [[Nisroch]]; connections
+[[Shaking the Head - 2 Kings 19.21, Psalm 22.7, Lamentations 2.15, and Matthew 27.39]] (`verbal-parallel`),
+[[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]] (`verbal-parallel`),
+[[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]] (`verbal-parallel`), and
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]] (`thematic-parallel`).
+
+Revised: book page [[2 Kings]] (box checked; overview paragraph; key themes Prayer, Pride and Self-Exaltation,
+Providence, Holiness, The Names of God, Signs and Wonders, Covenant, Judgment, Retribution, Idolatry, Prophecy and
+Vision, Kingship and Empire, War, Famine and Plenty, and Redemption extended; key people Isaiah, Hezekiah, Sennacherib,
+the Angel of Yahweh, and David extended, Nisroch, Adrammelech and Sharezer, and Esar Haddon added; key places Zion,
+Jerusalem, Lebanon, Egypt, and Assyria extended, Nineveh and Ararat added); persons [[Sennacherib]], [[Isaiah (person)]],
+[[Hezekiah]], [[The Angel of Yahweh]], and [[David]] (a section each; *not yet ingested* lines split and linked), and
+[[Adrammelech (deity)]] (the reserved qualifier now linked); places [[Zion]], [[Jerusalem]], [[Lebanon]], [[Egypt]],
+[[Assyria]], and [[Nineveh]] (a section, appears-in, and events each) and [[Ararat]] (linked, appears-in, events);
+themes [[Prayer]], [[Pride and Self-Exaltation]], [[Providence]], [[Holiness]], [[The Names of God]],
+[[Signs and Wonders]], [[Covenant]], [[Judgment]], [[Retribution]], [[Idolatry]], [[Prophecy and Vision]],
+[[Kingship and Empire]], [[War]], [[Famine and Plenty]], and [[Redemption]] (a section and key passage each);
+connections [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]] and
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] (bullets split and linked; a comparison table each),
+[[Struck in His Chamber - Judges 3.20-26, 2 Samuel 4.5-7, and 2 Kings 19.37]] and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]] (*not yet ingested* bullets linked; a section each),
+[[To Preserve a Remnant - Shearith from Genesis 45 to Romans 11]],
+[[Lift Up Your Prayer - 2 Kings 19.4, Jeremiah 7.16, and 11.14]],
+[[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]],
+[[On This Mountain - The Sign at the Bush and the Assembly at Sinai]],
+[[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]], and
+[[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]] (a section each), and
+[[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]] (*ahead* removed); passages [[Hezekiah's Prayer]] and
+[[Hezekiah Sends to Isaiah]] (cross-reference lines split and linked). Indexes: [[books/index|Books]] (2 Kings 45 /
+58); people (two new in A–E, two in N–Z; five extended); places (seven extended); themes (fifteen extended);
+connections (one new each in A–C, I–N, O–S, and T–Z; twelve extended); and [[index|Wiki Index]] counts (16 / 66
+started, 15 complete; 671 passages, 666 people, 716 places, 88 themes, 1485 connections).
+
+Judgment calls: boundary kept as planned, 19:20–37, the oracle and its fulfilment together, because 19:35–37 carry
+out 19:7 and 19:28, 33 within three verses; 20:1 opens *In those days*. Title kept from the plan; no collision now, but
+Isaiah 37:21–38 could take the same title, and then both pages need the *(Book)* qualifier. The son of Sennacherib
+takes the qualifier *(son of Sennacherib)* reserved for him on [[Adrammelech (deity)]]. *Sharezer* qualified from the
+start because Zechariah 7:2 names another Sharezer (lemma 8272, three verses); when Zechariah's Sharezer gets a page it
+takes its own qualifier and no rename is needed here. [[Nisroch]] filed with people as a deity, on the model of
+[[Adrammelech (deity)]] and [[Rimmon (deity)]]; no collision, so no qualifier. [[Esar Haddon]] uses the WEB's two-word
+spelling. No pages for *the virgin daughter of Zion* / *the daughter of Jerusalem* (the city personified, kept on
+[[Zion]] and [[Jerusalem]]), *the Holy One of Israel* (a title, kept on [[The Names of God]]), *Mount Zion* (= [[Zion]]),
+*the house of Judah*, or *his fruitful field* (*karmillô*, a common noun, not [[Carmel (mountain)]]). Four connections
+created for the four pairings with rare-phrase evidence (head-shaking, six verses; *ʿāśîṯî* and the forest/field pair
+with Isaiah 10; the zeal clause, three verses; the angel who strikes, three verses); the other echoes — *for David's
+sake*, the remnant, *lift up your prayer*, *to defy*, the sign after the event, Yahweh's zeal, the rod of Isaiah 10,
+*I have heard you*, *struck in his chamber* — added to existing pages instead. [[God]] not revised, following the
+practice of the 2 Kings ingests. [[Tirhakah]] not revised: the pericope does not mention him.
+
+Flagged, recorded, resolved: the question carried from [[Sennacherib Threatens Jerusalem]], Chronicles' *you remain
+under siege* (2 Chronicles 32:10) against *nor cast up a mound against it* (19:32), recorded on
+[[Hezekiah's Reign - 2 Kings 18-20 and 2 Chronicles 29-32]] as a difference of words, not a contradiction (the oracle
+denies siege works, not the army's presence). Left open, as Kings leaves it: whether *the news* of 19:7 is the report
+of Tirhakah or the loss of the army; what became of Tirhakah. Recorded as differences: Isaiah 37:21–38 (eight small
+differences, two of them supplied by the qere of Kings); Chronicles' angel *who cut off* the commanders, the return
+*with shame of face*, and Hezekiah's exaltation (2 Chronicles 32:21–23).
+
+Reported, not adopted: Herodotus' mice (*Histories* 2.141) and plague as the means; the 681 BC dating of Sennacherib's
+murder and the Babylonian Chronicle's single son; *Arda-Mulissi* for Adrammelech; *šar-uṣur* for Sharezer; Nusku,
+Ninurta, or *nešer* for Nisroch; Assyrian dates for Esar Haddon's reign. Marked on the pages as the wiki's readings:
+the exodus overtones of the boast (19:24; Joshua 3); the sign after the event compared with Exodus 3:12; Ahaz's refused
+sign (Isaiah 7:11–12) against Hezekiah's unasked one; the king killed in his god's house as the answer to *Where are
+the gods* (18:34); the forest and field of 19:23 read with Isaiah 10:18; the three angel passages (Exodus 12:23; 2
+Samuel 24:16; 2 Kings 19:35) read together.
+
+Versification: WEB and WLC agree in 19:20–37. Ketiv/qere: 19:23 (WEB follows the qere *multitude*), 19:31 (qere adds
+*of Armies*; WEB follows the ketiv), 19:37 (qere adds *his sons*; WEB follows the ketiv). WEB from the stored books;
+Isaiah 37:21–38; 7:10–14; 9:7; 10:5–19, 33–34; 22:11; 29:17; 31:4–9; 32:15; 40:6–8; Psalm 22:1, 7; 44:16; 109:25;
+121:8; 129:6; 139:1–3; Lamentations 2:10–15; Ezekiel 29:4; 38:4; Jeremiah 51:27; Ezra 4:2; Zechariah 7:2; Matthew 27:39,
+46; Mark 15:29, 34; 2 Chronicles 3:1; 32:21–23; 33:11 checked at bible-api.com; nothing fetched into `raw/` this run.
+`scripts/link-check.sh` clean (baseline 50 not-yet-started book pages).

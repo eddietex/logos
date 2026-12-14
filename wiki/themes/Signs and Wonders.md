@@ -434,6 +434,19 @@ only in Ezekiel's valley (Ezekiel 37:3, 5). See [[The Death of Elisha]] and
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. WEB Ezekiel 37:3–5 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *This will be the sign to you* — 2 Kings 19:29
+
+*ʾÔṯ*, *sign*, is in Kings in three verses only: here and at 20:8–9. The sign given Hezekiah is three years of the
+land: *that which grows of itself*, *sāp̄îaḥ*, the sabbatical year's word (Leviticus 25:5, 11); then *that which
+springs of the same*, *sāḥîš*, in the WLC only here and Isaiah 37:30; then *sow, and reap, and plant vineyards*
+(19:29). It can be seen only after the deliverance, as the sign at the bush could be seen only at the mountain (Exodus
+3:12). Hezekiah's father had refused a sign (Isaiah 7:11–12); Hezekiah is given one unasked. The comparisons are the
+wiki's. See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[On This Mountain - The Sign at the Bush and the Assembly at Sinai]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -567,6 +580,7 @@ files, 2026-12-13.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:6; *the Lord had made the army of the Syrians to hear the sound of chariots*.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:4; *all the great things that Elisha has done*.
 - [[The Death of Elisha]] — 2 Kings 13:15–21; the arrow and the three strikes; *he revived, and stood up on his feet*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:29; the sign of three years, *that which grows of itself*.
 
 ## Related themes
 

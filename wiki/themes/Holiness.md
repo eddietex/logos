@@ -906,6 +906,17 @@ recognized in a man passing by and given a place to stay. The same story shows t
 hidden it from me* (4:27) — and the holy man's bed is where the dead child is laid (4:21). See
 [[The Shunammite's Son]]. Source: stored WEB 2 Kings 4:9–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Against the Holy One of Israel* — 2 Kings 19:22
+
+*Qəḏôš yiśrāʾēl*, *the Holy One of Israel*, is Isaiah's title for God, in the book under his name in twenty-five
+verses and in Kings only here, in an oracle Kings gives to Isaiah (19:22; Isaiah 37:23). It is the answer to the
+question *Whom have you defied and blasphemed?* The Rabshakeh had set Yahweh among the gods of the lands (18:33–35);
+the title sets him apart from them, which is what *qāḏôš* means. Psalm 71:22, 78:41, 89:18 and Jeremiah 50:29 and 51:5
+have it too. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1117,6 +1128,7 @@ hidden it from me* (4:27) — and the holy man's bed is where the dead child is 
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:64; the king consecrates the middle of the court for the offerings.
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; *I have made this house holy*, and the holy house threatened.
 - [[The Shunammite's Son]] — 2 Kings 4:9; *a holy man of God*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:22; *Against the Holy One of Israel!*
 
 ## Related themes
 

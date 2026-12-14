@@ -42,3 +42,14 @@ Hezekiah's request; the pairing is the wiki's. Jeremiah 14:11 and 15:1 forbid in
 Sources: stored WEB 2 Kings 19:1–7, 35–36; 21:14. WEB Jeremiah 7:14, 16; 11:14; Isaiah 37:4 checked at bible-api.com
 (`translation=web`), 2026-12-13; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13: lemmas
 5375 and 8605 together only 2 Kings 19:4; Isaiah 37:4; Jeremiah 7:16; 11:14.
+
+### 2 Kings 19:20 now ingested — the answer
+
+The *it may be … will hear* of 19:4 is answered in one word: *You have prayed to me against Sennacherib king of
+Assyria, and I have heard you*, *šāmāʿtî* (19:20). The prayer Kings answers is the king's own (19:15–19), not one the
+prophet is recorded lifting up; and the *remnant* the king asked prayer for is promised growth, *out of Jerusalem a
+remnant will go out* (19:31). Jeremiah's *I will not hear* stands against this *I have heard*. See
+[[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

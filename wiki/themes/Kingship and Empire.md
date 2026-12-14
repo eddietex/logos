@@ -1908,6 +1908,18 @@ him from the king of Assyria (19:19). See [[Hezekiah's Prayer]] and [[Save Me Ou
 Source: stored WEB 2 Kings 16:7; 19:8–19. WEB Isaiah 37:8–20 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Esar Haddon his son reigned in his place* — 2 Kings 19:28–37
+
+The great king of the Rabshakeh's speeches (18:19, 28) is led *by the way by which you came* with a hook in his nose
+(19:28), loses his army in a night (19:35), goes home to Nineveh (19:36), and is killed by his sons in a temple
+(19:37). Kings closes his story with the formula it uses for its own kings, *Esar Haddon his son reigned in his
+place*, and gives him no burial. Chronicles adds what Kings does not: *he returned with shame of face to his own
+land*, and Hezekiah *was exalted in the sight of all nations from then on* (2 Chronicles 32:21, 23). See
+[[Isaiah's Answer and the Fall of Sennacherib]], [[Esar Haddon]], and [[Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2303,6 +2315,7 @@ Source: stored WEB 2 Kings 16:7; 19:8–19. WEB Isaiah 37:8–20 checked at bibl
 - [[Hezekiah King of Judah]] — 2 Kings 18:1–8; the last synchronism; David's full measure; none like him; rebellion against Assyria.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:13–19; *I have offended you*; the tribute; *the great king, the king of Assyria*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:8–19; the kings of Assyria, the kings that are gone, and *all the kingdoms of the earth*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28–37; the great king turned back and killed; *Esar Haddon his son reigned in his place*.
 
 ## Related themes
 

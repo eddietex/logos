@@ -106,3 +106,14 @@ spoke to Jehu … So it came to pass* (15:12). The commendation behind the promi
 its term is up; in Hosea, because of Jezreel. The readings above are unchanged, and none is adopted. See
 [[Zechariah and Shallum]]. Source: stored WEB 2 Kings 10:30; 15:8–12. WEB Hosea 1:4 checked at bible-api.com
 (`translation=web`), 2026-12-13.
+
+### 2 Kings 19:25–28 — the rod told to its face
+
+Isaiah 10's principle is spoken to the king of Assyria himself in Kings: *Haven't you heard how I have done it long
+ago … that it should be yours to lay waste fortified cities* (19:25), and then *because your arrogance has come up
+into my ears, therefore I will put my hook in your nose* (19:28). The conquests are Yahweh's doing; the boast is
+judged. Isaiah 10:13's *I have done it*, *ʿāśîṯî*, in the Assyrian's mouth, is Yahweh's word at 19:25. See
+[[Isaiah's Answer and the Fall of Sennacherib]] and [[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

@@ -421,6 +421,20 @@ with it?* (Isaiah 10:15; not yet ingested); Kings gives its verdict in the next 
 [[Sennacherib Threatens Jerusalem]] and [[Because He Struck Him - 1 Kings 16.7, Hosea 1.4, and Isaiah 10.5-12]]. Source:
 stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Your arrogance has come up into my ears* — 2 Kings 19:21–28
+
+Isaiah's poem quotes the king of Assyria's boast back to him: *With the multitude of my chariots, I have come up to
+the height of the mountains … I have dug and drunk strange waters, and with the sole of my feet will I dry up all the
+rivers of Egypt* (19:23–24). He has *exalted your voice and lifted up your eyes on high … Against the Holy One of
+Israel* (19:22). Yahweh answers with his own *I*: *I have done it long ago* (19:25), and names the fault, *your raging
+against me, and … your arrogance*, *šaʾănannəḵā*, *your ease* (19:28). The answer to the boast is *my hook in your
+nose, and my bridle in your lips*. Isaiah 10:13–15 says the same of the same king: *By the strength of my hand I have
+done it … Should an ax brag against him who chops with it?* See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:28; *your eyes are on the haughty, that you may bring them down*.
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:20–22; *How glorious the king of Israel was today*; *I will be yet more vile than this*.
@@ -531,6 +545,7 @@ stored WEB 2 Kings 18:13–37. Hebrew WLC (OpenScriptures morphhb), all 39 files
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:10–11; *the dust of Samaria*; *Don't let him who puts on his armor brag*.
 - [[Amaziah King of Judah]] — 2 Kings 14:10; *your heart has lifted you up*; *why should you meddle to your harm?*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:25, 33–35; *Have I now come up without Yahweh …?*; *out of my hand*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21–28; the boast quoted back; *your arrogance has come up into my ears*.
 
 ## Related themes
 

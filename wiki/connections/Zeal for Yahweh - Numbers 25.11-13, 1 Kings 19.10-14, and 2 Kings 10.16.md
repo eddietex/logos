@@ -64,3 +64,13 @@ bible-api.com (`translation=web`), 2026-12-12. Psalm 106:30–31 recalled, as re
 (OpenScriptures morphhb), all 39 files, 2026-12-12: lemma 7065 followed by *lə-* with Yahweh or God only Numbers 25:13;
 1 Kings 19:10, 14; lemma 7068 followed by *lə-* with Yahweh only 2 Kings 10:16; lemma 7068 in a verse with Yahweh in 16
 verses.
+
+### 2 Kings 19:31 now ingested
+
+Yahweh's own zeal, the other half of the contrast drawn above, is now in the wiki: *Yahweh's zeal will perform this*
+(19:31), where the written text of Kings lacks *of Armies* and the qere supplies it, as Isaiah 9:7 and 37:32 have it.
+See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

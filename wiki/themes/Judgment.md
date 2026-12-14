@@ -1621,6 +1621,18 @@ generation that died before the land (Joshua 5:6). See [[Hezekiah King of Judah]
 [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]. Source: stored WEB Joshua 5:6; 2 Kings 17:7–23; 18:11–12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Yahweh's angel went out, and struck* — 2 Kings 19:28, 35
+
+The poem's sentence on the king of Assyria is *I will put my hook in your nose, and my bridle in your lips, and I will
+turn you back* (19:28); the narrative's is one verse, *That night, Yahweh's angel went out, and struck one hundred
+eighty-five thousand in the camp of the Assyrians. When men arose early in the morning, behold, these were all dead
+bodies* (19:35). Kings gives no means. *The angel who struck the people* in David's census (2 Samuel 24:17) is the
+only other verse where *Yahweh's angel* is the one who strikes, and there his hand toward Jerusalem was stayed. See
+[[Isaiah's Answer and the Fall of Sennacherib]] and [[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2120,6 +2132,7 @@ generation that died before the land (Joshua 5:6). See [[Hezekiah King of Judah]
 - [[Why Israel Was Exiled]] — 2 Kings 17:18–23; Israel removed out of Yahweh's sight; Judah warned.
 - [[The Resettlement of Samaria]] — 2 Kings 17:25–26; *Yahweh sent lions among them, which killed some of them*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:11–12; the exile's reason in one verse.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:28, 35; the hook and the bridle; the camp struck in one night.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

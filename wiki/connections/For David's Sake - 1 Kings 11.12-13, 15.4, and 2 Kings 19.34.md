@@ -17,8 +17,9 @@ tags: [connection]
   in Jerusalem*
 - [[Jehoram King of Judah]] — **2 Kings 8:19** *(now ingested; stored WEB)* — *However Yahweh would not destroy Judah, for David his
   servant's sake, as he promised him to give to him a lamp for his children always*
-- **2 Kings 19:34; 20:6; Isaiah 37:35** *(not yet ingested; WEB checked)* — *For I will defend this city to save it,
-  for my own sake, and for my servant David's sake*
+- [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:34** — *For I will defend this city to save it, for my own sake, and for my servant David's
+  sake*
+- **2 Kings 20:6; Isaiah 37:35** *(not yet ingested; WEB checked)* — the same words
 - **Psalm 132:10** *(not yet ingested; WEB checked)* — *For your servant David's sake, don't turn away the face of
   your anointed one*
 
@@ -97,3 +98,18 @@ will establish his kingdom* (2 Samuel 7:12). One son survives, hidden six years 
 is not used in the chapter, and Yahweh is the subject of no verb in it; the promise is kept, and Kings does not say so.
 See [[Athaliah Overthrown and Joash Crowned]] and [[Hidden from the Slaughter - Moses, Joash, and Jesus]]. Source: stored WEB 2 Samuel 7:12; 2 Kings
 8:19; 11:1–3. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 19:34 now ingested — the city itself
+
+In [[Isaiah's Answer and the Fall of Sennacherib]] the phrase closes the oracle on the city: *For I will defend this
+city to save it, for my own sake, and for my servant David's sake*. Three things are new. What it keeps is Jerusalem
+itself, which 1 Kings 11:13, 32 had named beside David as a reason (*for Jerusalem's sake which I have chosen*) and
+here is the thing saved. It is joined for the first time to *ləmaʿănî*, *for my own sake*, which the WLC has at 2
+Kings 19:34; 20:6; Isaiah 37:35; 43:25; 48:11. And it is spoken in the reign of the one king of whom Kings says *He
+trusted in Yahweh … so that after him was no one like him* (18:5), and still the reason given is not his trust. The
+verb is *gānan*, *defend*, *shield* (2 Kings 19:34; 20:6; Isaiah 31:5; 37:35; 38:6; Zechariah 9:15; 12:8). The
+deliverance is in the next verse, *That night* (19:35). It is still a limit, not a cancellation: Kings will tell the
+fall of the city (2 Kings 25).
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

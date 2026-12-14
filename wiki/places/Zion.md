@@ -191,6 +191,18 @@ city, even in Jerusalem, because they didn't bring him into the tombs of the kin
 Source: stored WEB 2 Kings 15:38; 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicles 28:27 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The virgin daughter of Zion has despised you* — 2 Kings 19:21, 31
+
+Zion's second and third occurrences in Kings, both in Isaiah's answer. *The virgin daughter of Zion*, *bəṯûlaṯ
+baṯ-ṣiyyôn*, *has despised you and ridiculed you … has shaken her head at you* (19:21): the city is a girl not yet
+taken, laughing at the back of the king who besieged her. The phrase is in three verses, here, Isaiah 37:22, and
+Lamentations 2:13, where the city has been taken. *Out of Mount Zion those who shall escape*, *mēhar ṣiyyôn* (19:31):
+the remnant goes out from the hill David took. See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[Shaking the Head - 2 Kings 19.21, Psalm 22.7, Lamentations 2.15, and Matthew 27.39]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -218,6 +230,7 @@ Source: stored WEB 2 Kings 15:38; 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicl
 - [[Azariah King of Judah]] — 2 Kings 15:7; *they buried him with his fathers in David's city*.
 - [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
 - [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21, 31; *the virgin daughter of Zion*; *out of Mount Zion those who shall escape*.
 
 ## Related places
 
@@ -251,3 +264,4 @@ Source: stored WEB 2 Kings 15:38; 16:20; 20:21; 21:18, 26; 23:30. WEB 2 Chronicl
 - Azariah buried *with his fathers in David's city* — 2 Kings 15:7, [[Azariah King of Judah]]
 - Jotham buried *with his fathers in his father David's city* — 2 Kings 15:38, [[Jotham King of Judah]]
 - Ahaz buried *with his fathers in David's city*, the last king of Kings buried there — 2 Kings 16:20, [[Ahaz King of Judah]]
+- The virgin daughter of Zion shakes her head at the king of Assyria; the remnant goes out of Mount Zion — 2 Kings 19:21, 31, [[Isaiah's Answer and the Fall of Sennacherib]]

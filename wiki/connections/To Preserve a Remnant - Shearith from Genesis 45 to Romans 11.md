@@ -86,10 +86,24 @@ stored WEB 1 Kings 15:29; 16:11; 19:18. WEB Romans 11:4–5 checked at bible-api
 fortified cities of Judah* were taken (18:13), the remnant is Jerusalem, and Hezekiah asks the prophet to pray for it.
 With *ʾûlay*, *it may be*, the noun is in the WLC in three verses only — here, Isaiah 37:4, and Amos 5:15, *It may be
 that Yahweh, the God of Armies, will be gracious to the remnant of Joseph*, already on this page. *Šəʾērîṯ* is in 2
-Kings three times, all of Judah: prayed for (19:4), promised, *out of Jerusalem a remnant will go out* (19:31, ahead),
+Kings three times, all of Judah: prayed for (19:4), promised, *out of Jerusalem a remnant will go out* (19:31),
 and cast off, *I will cast off the remnant of my inheritance* (21:14, ahead). See [[Hezekiah Sends to Isaiah]].
 Source: stored WEB 2 Kings 18:13; 19:1–7, 31; 21:14. WEB Amos 5:15 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### *Out of Jerusalem a remnant will go out* — 2 Kings 19:30–31
+
+The answer to the prayer *for the remnant that is left* (19:4) is a promise that it will grow: *The remnant that has
+escaped of the house of Judah will again take root downward, and bear fruit upward. For out of Jerusalem a remnant
+will go out, and out of Mount Zion those who shall escape* (19:30–31). *Šəʾērîṯ* and *pəlêṭâ*, *remnant* and
+*escaped*, are together in the WLC in six verses, and this page's founding verse is one of them: *God sent me before
+you to preserve for you a remnant in the earth, and to save you alive by a great deliverance* (Genesis 45:7). The
+others are 1 Chronicles 4:43; Ezra 9:14; Isaiah 15:9; 37:32; and 2 Kings 19:31. The guarantee is *Yahweh's zeal will
+perform this*, the clause of Isaiah 9:7. See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[The Zeal of Yahweh Will Perform This - Isaiah 9.7 and 2 Kings 19.31]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

@@ -669,6 +669,17 @@ Ezekiel uses the same image of Egypt, *a staff of reed to the house of Israel* (
 WEB Isaiah 36:1–22 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *All the rivers of Egypt* — 2 Kings 19:24
+
+*With the sole of my feet will I dry up all the rivers of Egypt*, *kōl yəʾōrê māṣôr* (19:24), in the king of Assyria's
+boast. *Māṣôr*, lemma 4693, is a poetic name for Egypt, in the WLC in four verses: here, Isaiah 19:6; 37:25; and Micah
+7:12. The Rabshakeh had called Egypt *the staff of this bruised reed* (18:21); the boast puts it among the lands the
+Assyrian will walk over. The drying of waters under the feet is the work Joshua 3 gives to Yahweh at the Jordan; that
+echo is the wiki's reading. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -1041,6 +1052,7 @@ files, 2026-12-13.
 - [[Why Israel Was Exiled]] — 2 Kings 17:7; *who brought them up out of the land of Egypt from under the hand of Pharaoh king of Egypt*, the ground of the charge
 - [[The Resettlement of Samaria]] — 2 Kings 17:36; *who brought you up out of the land of Egypt with great power and with an outstretched arm*
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:21, 24; *the staff of this bruised reed*
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:24; *all the rivers of Egypt*, *yəʾōrê māṣôr*.
 
 ## Related places
 
@@ -1166,3 +1178,4 @@ files, 2026-12-13.
 - Hoshea sends messengers to So king of Egypt, and is imprisoned by the king of Assyria — 2 Kings 17:4, [[The Fall of Samaria]]
 - The Exodus remembered at the head of the reasons for the fall of Samaria — 2 Kings 17:7, [[Why Israel Was Exiled]]
 - Recalled as the place Yahweh brought Israel up from *with great power and with an outstretched arm*, in the covenant quoted to the settlers — 2 Kings 17:36, [[The Resettlement of Samaria]]
+- The king of Assyria boasts he will dry up *all the rivers of Egypt* — 2 Kings 19:24, [[Isaiah's Answer and the Fall of Sennacherib]]

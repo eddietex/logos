@@ -13,7 +13,7 @@ tags: [connection]
 - [[The Murder of Ishbosheth]] — **2 Samuel 4:5–7** — *they struck him in the body: and Rechab and Baanah his brother
   escaped. Now when they came into the house, as he lay on his bed in his bedroom, they struck him, killed him, beheaded
   him.* Stored WEB.
-- **2 Kings 19:37** *(not yet ingested)* — *As he was worshiping in the house of Nisroch his god, Adrammelech and
+- [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:37** — *As he was worshiping in the house of Nisroch his god, Adrammelech and
   Sharezer struck him with the sword; and they escaped into the land of Ararat.* WEB checked at bible-api.com,
   2026-12-01.
 
@@ -63,3 +63,17 @@ Sources: stored WEB Exodus 8:3; Judges 3:15–27; 2 Samuel 4:1–12. WEB 2 Kings
 bible-api.com (`translation=web`), 2026-12-01. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb),
 files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, and `1Chr`, checked 2026-12-01;
 occurrence claims cover those files only.
+
+### 2 Kings 19:37 now ingested
+
+In [[Isaiah's Answer and the Fall of Sennacherib]] the killing is the end of the oracle, *I will cause him to fall by
+the sword in his own land* (19:7). The private place is a temple, and the king is at worship, *mištaḥăweh*, not at
+rest or alone; Kings names no pretext and no wound, only *struck him with the sword*. The killers are
+[[Adrammelech (son of Sennacherib)]] and [[Sharezer (son of Sennacherib)]]; *his sons* is the qere of Kings and the
+text of Isaiah 37:38, and Chronicles has *those who came out of his own bowels* with the oracle's verb, *made him
+fall* (2 Chronicles 32:21). Of the three escapes, only theirs is to a foreign land, [[Ararat]], and the type-scene
+ends with neither the killers' triumph nor their punishment but a brother's accession, *Esar Haddon his son reigned in
+his place*. See [[Esar Haddon]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

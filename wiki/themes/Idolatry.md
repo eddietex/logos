@@ -1068,6 +1068,17 @@ narrator's voice (2 Chronicles 32:19). See [[Hezekiah's Prayer]] and
 Source: stored WEB Deuteronomy 4:28; 2 Kings 18:34; 19:8–19. WEB Isaiah 37:19; 2 Chronicles 32:19 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *As he was worshiping in the house of Nisroch his god* — 2 Kings 19:37
+
+The crisis began with the claim that no god had delivered its land from Assyria (18:33–35; 19:12–13), and Hezekiah's
+prayer answered that those gods *were no gods, but the work of men's hands* (19:18). It ends with the king of Assyria
+killed *as he was worshiping*, *mištaḥăweh*, *in the house of Nisroch his god* (19:37). [[Nisroch]] is named only here
+and in Isaiah 37:38 and is not said to do anything. One of the killers bears the name of a god of Sepharvaim,
+[[Adrammelech (deity)]] (17:31). See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1271,6 +1282,7 @@ Source: stored WEB Deuteronomy 4:28; 2 Kings 18:34; 19:8–19. WEB Isaiah 37:19;
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; the high places removed; the bronze serpent broken; *Nehushtan*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:33–35; *Where are the gods of Hamath …?*; Yahweh counted among the gods of the lands.
 - [[Hezekiah's Prayer]] — 2 Kings 19:17–18; *they were no gods, but the work of men's hands, wood and stone*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:37; *in the house of Nisroch his god*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

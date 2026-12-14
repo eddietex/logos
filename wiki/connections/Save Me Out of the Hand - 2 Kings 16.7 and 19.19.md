@@ -31,7 +31,7 @@ is the danger his son asks to be saved from. Hezekiah had already paid tribute w
 the requests three chapters apart and does not compare them; the comparison is the wiki's.
 
 **Hearing.** Both requests are heard, in the same verb: *The king of Assyria listened to him*, *wayyišmaʿ* (16:9), and
-*I have heard you*, *šāmaʿtî* (19:20, ahead).
+*I have heard you*, *šāmaʿtî* (19:20; see [[Isaiah's Answer and the Fall of Sennacherib]]).
 
 ## Significance
 

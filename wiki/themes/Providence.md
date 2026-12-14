@@ -807,6 +807,19 @@ him, and he will hear news, and will return to his own land* (19:7). The spirit 
 [[Hezekiah Sends to Isaiah]] and [[An Evil Spirit from God - Abimelech, Saul, and Ahab's Prophets]]. Source: stored
 WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *I have done it long ago* — 2 Kings 19:25
+
+The oracle of 19:7 (*I will put a spirit in him*) is filled out. The conquests Assyria boasted of were planned:
+*Haven't you heard how I have done it long ago, and formed it of ancient times? Now I have brought it to pass, that it
+should be yours to lay waste fortified cities* (19:25). *Yāṣar*, *form*, the potter's verb, with *mērāḥôq*, *long
+ago*, is in three verses: here, Isaiah 37:26, and Isaiah 22:11. *I know your sitting down, your going out, your coming
+in* (19:27). The king's whole course is known, and *I will turn you back by the way by which you came* (19:28) is
+fulfilled in *departed, and went and returned* (19:36). See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[I Have Done It - Isaiah 10.13-15 and 2 Kings 19.23-25]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1043,6 +1056,7 @@ WEB 2 Kings 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12
 - [[The Shunammite's Land Restored]] — 2 Kings 8:5; *as he was telling … behold, the woman*; the subject of the story arrives as it is told.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–3; *they hid him from Athaliah, so that he was not slain*; the lamp of David kept without a narrated word of Yahweh.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *I will put a spirit in him, and he will hear news, and will return to his own land*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:25–28; *I have done it long ago, and formed it of ancient times*.
 
 ## Related themes
 

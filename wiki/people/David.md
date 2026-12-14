@@ -1597,6 +1597,19 @@ only there and at 1 Samuel 18:14, *David behaved himself wisely in all his ways;
 WEB 1 Samuel 18:14; 1 Kings 15:11; 2 Kings 14:3; 16:2; 18:3, 7. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *For my servant David's sake* — 2 Kings 19:34
+
+Nearly three centuries after him, David is the reason given for Jerusalem's deliverance from Sennacherib: *I will
+defend this city to save it, for my own sake, and for my servant David's sake* (19:34; again 20:6). It is the last of
+the *for David's sake* sayings in Kings, and the first in which what is kept is the city he took. The angel who
+strikes the Assyrian camp (19:35) recalls the angel whose hand David saw over Jerusalem at the threshing floor (2
+Samuel 24:16–17). See [[Isaiah's Answer and the Fall of Sennacherib]],
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]], and
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -2000,6 +2013,7 @@ WEB 1 Samuel 18:14; 1 Kings 15:11; 2 Kings 14:3; 16:2; 18:3, 7. Hebrew WLC (Open
 - [[Amaziah King of Judah]] — 2 Kings 14:3, 20; *yet not like David his father*; *David's city*.
 - [[Why Israel Was Exiled]] — 2 Kings 17:21; *he tore Israel from David's house*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:3, 7; *according to all that David his father had done*; *Yahweh was with him*
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my servant David's sake*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

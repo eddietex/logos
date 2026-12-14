@@ -431,6 +431,17 @@ years' yield the famine did not take. See [[The Shunammite's Land Restored]],
 [[Sojourn Because of the Famine - Genesis 12.10, 47.4, Ruth 1.1, and 2 Kings 8.1-2]]. Source: stored WEB Genesis
 41:27–54; 2 Samuel 24:13; 2 Kings 8:1–6. WEB Psalm 105:16 checked at bible-api.com, 2026-12-12. Hebrew WLC, 2026-12-12.
 
+### *That which grows of itself* — 2 Kings 19:29
+
+The sign given Hezekiah is agricultural: *This year, you will eat that which grows of itself, and in the second year
+that which springs of the same; and in the third year sow, and reap, and plant vineyards, and eat its fruit* (19:29).
+The land had been occupied and not sown. *Sāp̄îaḥ* is the word of the sabbatical and jubilee years (Leviticus 25:5,
+11), when the land rests and its people eat what it gives. Two years without sowing, then the ordinary year. See
+[[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 
 - [[David at Mahanaim]] — 2 Samuel 17:27–29; grain, pulse, honey, butter, sheep, and cheese for the hungry.
@@ -545,6 +556,7 @@ years' yield the famine did not take. See [[The Shunammite's Land Restored]],
   fine flour … for a shekel*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:4, 16; *the famine is in the city*; flour and barley for a shekel *according to Yahweh's word*.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–2, 6; *Yahweh has called for a famine … seven years*; *all the fruits of the field* restored.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:29; two years of what grows of itself, then sowing and reaping.
 
 ## Related themes
 

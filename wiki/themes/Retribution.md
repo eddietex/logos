@@ -956,6 +956,17 @@ land*, *bəʾarṣô*, said twice in the verse with *will return to his own land
 the house of his god (19:37, ahead). See [[Hezekiah Sends to Isaiah]] and [[Sennacherib]]. Source: stored WEB 2 Kings
 19:1–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Adrammelech and Sharezer struck him with the sword* — 2 Kings 19:37
+
+The sentence of 19:7, *I will cause him to fall by the sword in his own land*, is carried out at 19:37 in the house of
+Nisroch his god, by Adrammelech and Sharezer, *his sons* in Isaiah 37:38 and in the qere of Kings. Chronicles' verb is
+the oracle's: *hippîluhû baḥereḇ*, *made him fall by the sword* (2 Chronicles 32:21; 19:7, *wəhippaltîw*). The king
+who asked *Where are the gods of Hamath …?* (18:34) dies at worship before his own god. Kings draws no conclusion in
+words; the arrangement is the reader's to see. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:21–28; *Yahweh rewarded me according to my righteousness*; each answered in kind.
 - [[The Death of Absalom]] — 2 Samuel 18:14; three darts *through the heart of Absalom*, who had stolen the hearts of Israel.
@@ -1331,6 +1342,7 @@ the house of his god (19:37, ahead). See [[Hezekiah Sends to Isaiah]] and [[Senn
   land*.
 - [[Amaziah King of Judah]] — 2 Kings 14:5–6; the killers executed, their children spared; *every man shall die for his own sin*.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *I will cause him to fall by the sword in his own land*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:37; the sword *in his own land*, in the house of his god.
 
 ## Related themes
 

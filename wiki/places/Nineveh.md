@@ -38,9 +38,21 @@ a century later, watches it fall and does not grieve (Nahum 3:7); Zephaniah 2:13
 The city that Genesis founds in a genealogy is the one place in the Bible that receives both a mission
 of mercy and an oracle of total destruction, and the canon does not reconcile them.
 
+### *And lived at Nineveh* — 2 Kings 19:36
+
+Nineveh's only appearance in Kings: *So Sennacherib king of Assyria departed, and went and returned, and lived at
+Nineveh* (19:36). Lemma 5210 is in the WLC in sixteen verses: Genesis 10:11–12; 2 Kings 19:36; Isaiah 37:37; nine in
+Jonah; three in Nahum; Zephaniah 2:13. The return is the one Isaiah foretold, *he will … return to his own land*
+(19:7), and it is in his own land that he is killed (19:37). The city is not where the text sets the killing; it says
+only *the house of Nisroch his god*. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:11–12: built, with Rehoboth Ir, Calah, and Resen
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:36; Sennacherib returns and lives there.
 
 ## Related places
 
@@ -51,3 +63,4 @@ of mercy and an oracle of total destruction, and the canon does not reconcile th
 ## Events here
 
 - Founded, with Rehoboth Ir, Calah, and Resen — Genesis 10:11–12, [[The Table of Nations]]
+- Sennacherib returns there from Judah — 2 Kings 19:36, [[Isaiah's Answer and the Fall of Sennacherib]]

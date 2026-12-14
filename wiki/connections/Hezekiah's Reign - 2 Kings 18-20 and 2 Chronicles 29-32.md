@@ -12,7 +12,8 @@ tags: [connection]
 - [[Sennacherib Threatens Jerusalem]] — **2 Kings 18:13–37** — Sennacherib, the submission and tribute, the Rabshakeh's two speeches
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:1–7** — the embassy to Isaiah; Chronicles' *Hezekiah the king and Isaiah the prophet … prayed* (2 Chronicles 32:20)
 - [[Hezekiah's Prayer]] — **2 Kings 19:8–19** — the letter and the prayer; Chronicles' *letters insulting Yahweh* and its narrator's *the work of men's hands* (2 Chronicles 32:17–19)
-- **2 Kings 19:20–20:21** *(not yet ingested; stored WEB)* — the deliverance, the illness, the envoys from Babylon, the closing frame
+- [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:20–37** — Isaiah's answer, the angel, and Sennacherib's death; Chronicles' *Yahweh sent an angel* (2 Chronicles 32:21–23)
+- **2 Kings 20:1–21** *(not yet ingested; stored WEB)* — the illness, the envoys from Babylon, the closing frame
 - **2 Chronicles 29:1–31:21** *(not yet ingested; WEB checked)* — the same frame and verdict; the temple opened and cleansed; a Passover for all Israel; the reform carried into Ephraim and Manasseh; the priests' portions and the tithes
 - **2 Chronicles 32:1–33** *(not yet ingested; 32:1–23, 30 WEB checked)* — *After these things and this faithfulness, Sennacherib king of Assyria came*
 
@@ -76,8 +77,8 @@ in his sixth (18:10); Chronicles dates it by deeds, *after these things and this
 | Summary | — | *They spoke of the God of Jerusalem as of the gods of the peoples of the earth* (32:19) |
 
 **Recorded as differences, not contradictions.** Chronicles has no submission and no tribute, and puts the defence works
-and Hezekiah's speech first; *intended to win them* (32:1) against *took them* (18:13). **Ahead:** Chronicles' *under
-siege* (32:10) against *nor cast up a mound against it* (2 Kings 19:32), for the ingest of Isaiah's answer. See
+and Hezekiah's speech first; *intended to win them* (32:1) against *took them* (18:13). Chronicles' *under
+siege* (32:10) against *nor cast up a mound against it* (2 Kings 19:32) is taken up below, under *The deliverance*. See
 [[Sennacherib Threatens Jerusalem]] and [[Hezekiah in Kings and Isaiah - 2 Kings 18.13-20.19 and Isaiah 36-39]].
 
 **Isaiah consulted (2 Kings 19:1–7 and 2 Chronicles 32:20).**
@@ -108,6 +109,28 @@ verdict. The judgment on the Assyrian's gods is the same, and given to a differe
 Chronicles keeps no counterpart to 19:15–19, is borne out. See [[Hezekiah's Prayer]].
 Source: stored WEB 2 Kings 19:8–19. WEB 2 Chronicles 32:13–20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### The deliverance — 2 Kings 19:20–37 and 2 Chronicles 32:21–23
+
+| | 2 Kings 19:20–37 | 2 Chronicles 32:21–23 |
+|---|---|---|
+| The oracle | Isaiah's answer: the poem, the sign, the city defended *for my servant David's sake* (19:20–34) | none |
+| The angel | *That night, Yahweh's angel went out, and struck one hundred eighty-five thousand* (19:35) | *Yahweh sent an angel, who cut off all the mighty men of valor, and the leaders and captains* (32:21) |
+| The return | *departed, and went and returned, and lived at Nineveh* (19:36) | *he returned with shame of face to his own land* (32:21) |
+| The death | *in the house of Nisroch his god, Adrammelech and Sharezer struck him with the sword* (19:37) | *When he had come into the house of his god, those who came out of his own bowels killed him there with the sword* (32:21) |
+| The successor | *Esar Haddon his son reigned in his place* (19:37) | not named |
+| Afterward | — | *Thus Yahweh saved Hezekiah … Many brought gifts … he was exalted in the sight of all nations* (32:22–23) |
+
+**Recorded as differences, not contradictions.** Chronicles gives no number and no names, and adds the gifts and
+Hezekiah's exaltation. Its verb for the killing, *hippîluhû*, *made him fall*, is the verb of Isaiah's oracle in
+Kings, *wəhippaltîw* (19:7). **The question carried from 18:13–37 answered.** Chronicles' *In whom do you trust, that
+you remain under siege in Jerusalem?* (32:10), *bəmāṣôr*, against *He will not come to this city … nor cast up a mound
+against it* (19:32): a difference of words, not a contradiction. The oracle denies the siege works and the arrow, not
+the army's presence, which both books place at Jerusalem (18:17; 32:9); *māṣôr* can name a confinement as well as a
+siege with works. See [[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Significance
 

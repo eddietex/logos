@@ -407,9 +407,22 @@ meet the messengers of the king of Samaria* (1:3) — the word *malʾāḵ* is u
 envoys and for Yahweh's. The *Arise* is his word to Elijah under the broom bush, *Arise and eat* (1 Kings 19:5, 7).
 Later, when the third captain of fifty kneels, he tells Elijah *Go down with him. Don't be afraid of him* (1:15): the
 king's three sendings fail to bring the prophet down, and the angel's one word does. In Kings *malʾaḵ YHWH* is named only
-at 1 Kings 19:7, here (2 Kings 1:3, 15), and at the Assyrian camp (2 Kings 19:35, not yet ingested). See
+at 1 Kings 19:7, here (2 Kings 1:3, 15), and at the Assyrian camp (2 Kings 19:35). See
 [[Ahaziah Inquires of Baal Zebub]]. Source: stored WEB 1 Kings 19:5–7; 2 Kings 1:2–3, 15; 19:35. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### *That night, Yahweh's angel went out* — 2 Kings 19:35
+
+*Wayhî ballaylâ hahûʾ wayyēṣēʾ malʾaḵ yhwh wayyaḵ bəmaḥănēh ʾaššûr*: *That night, Yahweh's angel went out, and struck
+one hundred eighty-five thousand in the camp of the Assyrians* (19:35). He does not speak and is not seen; the morning
+shows *dead bodies*. *Malʾaḵ yhwh* with *nāḵâ* is together in seven verses, and only here, Isaiah 37:36, and 2 Samuel
+24:17 is the angel the one who strikes. In 2 Samuel 24 his hand was stretched toward Jerusalem and stayed; here it
+falls on the army around the city. Chronicles: *Yahweh sent an angel, who cut off all the mighty men of valor, and the
+leaders and captains* (2 Chronicles 32:21). See [[Isaiah's Answer and the Fall of Sennacherib]] and
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
 ## Timeline / key events
 
@@ -454,6 +467,7 @@ at 1 Kings 19:7, here (2 Kings 1:3, 15), and at the Assyrian camp (2 Kings 19:35
 - Exodus 32 — The angel is promised before the people, with judgment still pending (32:34). [[The Golden Calf]]
 - Sends Elijah to meet Ahaziah's messengers; tells him to go down with the third captain, *Don't be afraid of him* — 2
   Kings 1:3, 15, [[Ahaziah Inquires of Baal Zebub]]
+- Strikes one hundred eighty-five thousand in the camp of the Assyrians in one night — 2 Kings 19:35, [[Isaiah's Answer and the Fall of Sennacherib]]
 
 ## Appears in
 
@@ -529,6 +543,7 @@ at 1 Kings 19:7, here (2 Kings 1:3, 15), and at the Assyrian camp (2 Kings 19:35
 - [[Elijah at Horeb]] — 1 Kings 19:5–7; *an angel touched him*; *Yahweh's angel came again the second time*; *Arise and eat*.
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:3, 15; *Arise, go up to meet the messengers*; *Go down with him. Don't
   be afraid of him*.
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:35; *went out, and struck … the camp of the Assyrians*.
 
 ## Related people
 
@@ -543,6 +558,7 @@ at 1 Kings 19:7, here (2 Kings 1:3, 15), and at the Assyrian camp (2 Kings 19:35
 - [[David]] — who sees him strike the people and asks that the hand fall on himself (2 Samuel 24:17)
 - [[Elijah the Tishbite]] — fed twice under the broom bush (1 Kings 19:5–7); sent to Ahaziah's messengers, and down to
   the king (2 Kings 1:3, 15)
+- [[Sennacherib]] — whose camp he strikes (2 Kings 19:35)
 
 ## Themes associated
 

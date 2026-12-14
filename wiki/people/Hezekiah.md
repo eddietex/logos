@@ -135,6 +135,19 @@ prayer (2 Chronicles 32:20); recorded as a difference. See [[Hezekiah's Prayer]]
 [[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]]. Source: stored WEB 2 Kings 16:7; 18:22, 29–30; 19:8–19. WEB Isaiah 37:8–20; 2 Chronicles 32:17–20 checked at
 bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *You have prayed to me … and I have heard you* — 2 Kings 19:20–37
+
+Hezekiah does not speak or act in the pericope. He receives the answer to his prayer (19:20) and a sign addressed to
+him, *This will be the sign to you* (19:29), and the city is defended *for my own sake, and for my servant David's
+sake* (19:34): not, as the reader might expect after 18:5, for his trust. Then the angel strikes the camp, the king of
+Assyria goes home, and is killed (19:35–37). Chronicles adds the sequel Kings does not have: *Thus Yahweh saved
+Hezekiah … Many brought gifts to Yahweh to Jerusalem, and precious things to Hezekiah king of Judah; so that he was
+exalted in the sight of all nations from then on* (2 Chronicles 32:22–23). See
+[[Isaiah's Answer and the Fall of Sennacherib]].
+
+Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -142,7 +155,8 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 - Submits to Sennacherib at Lachish and pays the tribute; strips the temple doors; the Rabshakeh's two speeches; *Don't answer him* — 2 Kings 18:13–37, [[Sennacherib Threatens Jerusalem]]
 - Tears his clothes and puts on sackcloth; goes into Yahweh's house; sends to Isaiah, *lift up your prayer for the remnant that is left* — 2 Kings 19:1–7, [[Hezekiah Sends to Isaiah]]
 - Receives the king of Assyria's letter, spreads it before Yahweh, and prays, *that all the kingdoms of the earth may know that you, Yahweh, are God alone* — 2 Kings 19:8–19, [[Hezekiah's Prayer]]
-- 2 Kings 19:20–20:21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, Isaiah's answer and the deliverance, his illness and recovery, the envoys from Babylon.
+- His prayer answered; the sign; the city defended; the Assyrian camp struck — 2 Kings 19:20–37, [[Isaiah's Answer and the Fall of Sennacherib]]
+- 2 Kings 20:1–21; Isaiah 36–39; 2 Chronicles 29–32 *(not yet ingested)* — the reform in Chronicles, his illness and recovery, the envoys from Babylon.
 - Proverbs 25:1 — his men copy out the second collection of Solomon's proverbs.
   [[The Glory of Kings]]
 
@@ -174,6 +188,7 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 - [[Wood and Stone, Which Neither See Nor Hear - Deuteronomy 4.28 and 2 Kings 19.16-18]]
 - [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]
 - [[Open His Eyes - Genesis 21.19, 2 Kings 6.17-20, and 19.16]]
+- [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20, 29, 34; the prayer heard; the sign; the city defended.
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed
