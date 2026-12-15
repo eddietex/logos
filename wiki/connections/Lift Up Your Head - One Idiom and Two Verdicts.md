@@ -11,7 +11,7 @@ tags: [connection]
   for execution, and for a head-count, in eight verses
 - Exodus 30:12; Numbers 1:2, 49; 4:2, 22; 26:2 — *nāśāʾ rōʾš* as the census idiom, *take the sum*
   (Exodus 30:12 is [[The Incense Altar, the Ransom, and the Holy Oil]])
-- 2 Kings 25:27–30 — Evil Merodach *"lifted up the head of Jehoiachin king of Judah out of prison"*: the
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30 — Evil Merodach *"lifted up the head of Jehoiachin king of Judah out of prison"*: the
   last four verses of the history of Israel and Judah
 - Jeremiah 52:31–34 — the same event, in the same words, closing the book of Jeremiah
 - Psalm 3:3 — *"you are… my glory, and the one who lifts up my head"*
@@ -93,3 +93,24 @@ three words**, and in both places the phrase means a prisoner brought back to a 
 **Numbers 1:49–50 turns the idiom.** Moses is told not to lift the head of Levi, and the next verse
 says the Levites shall lift the tabernacle (*yiśʾû*, the same verb, WLC). The census idiom is used
 to excuse a tribe and then given back to it as a job. See [[The Census in the Wilderness of Sinai]].
+
+### 2 Kings 25:27–30 now ingested
+
+[[Jehoiachin Released from Prison]]. In Kings the idiom *nāśāʾ … ʾeṯ-rōʾš* is used only here (the two words meet once more, at 4:19, but not as the
+idiom). Three statements above are corrected against the text, and the earlier wording is kept so the
+change can be seen:
+
+- **Whose head.** Above, *the first Israelite carried into a foreign country and the last king carried out of the land
+  are both described with these three words*. In Genesis 40 the head lifted up is the chief cupbearer's (40:13, 20) and
+  the chief baker's (40:19, 20), not Joseph's; Joseph speaks the idiom and is not its object. What Genesis 40 and 2 Kings
+  25 share is the idiom used of a prisoner of a foreign king; the claim about Joseph is withdrawn.
+- **Clause for clause.** The clothes and the dungeon are Joseph's, at 41:14, *they brought him hastily out of the
+  dungeon* (*bôr*) *… changed his clothing* (*wayḥallēp̄ śimlōṯāyw*); Kings has *prison* (*bêṯ keleʾ*) and *changed his
+  prison garments* (*wəšinnāʾ … bigdê kilʾô*). The scene corresponds, the words do not, and Genesis 41 has no table.
+- **Verbatim.** Jeremiah 52:31–34 is not verbatim: it gives the twenty-fifth day for the twenty-seventh, adds *and
+  released him from prison*, and adds *until the day of his death*; the differences are tabled on
+  [[The Release of Jehoiachin - 2 Kings 25.27-30 and Jeremiah 52.31-34]].
+
+See also [[Out of the Prison House - 1 Kings 22.27, 2 Kings 17.4, 25.27, and Isaiah 42.7]] and [[Evilmerodach]].
+Source: stored WEB Genesis 40:13–22; 41:14; 2 Kings 25:27–30. WEB Jeremiah 52:31–34 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

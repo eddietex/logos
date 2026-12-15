@@ -555,7 +555,7 @@ two verses to say so.**
 - Exodus 30:12; Numbers 1:2 — *nāśāʾ rōʾš* as the census idiom of 40:20
 - [[Captives, Firstborn Sons, and Public Shame]] — Deuteronomy 21:22–23; the body on the tree, and *"he who is hanged is accursed of God"*
 - Deuteronomy 28:26; 1 Samuel 17:44–46; Jeremiah 7:33 — birds eating the unburied
-- 2 Kings 25:27–30; Jeremiah 52:31–34 — Jehoiachin's head lifted up out of prison, in the same idiom,
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; Jeremiah 52:31–34 — Jehoiachin's head lifted up out of prison, in the same idiom,
   in the last lines of the history
 - Nehemiah 1:11 — a cupbearer with private access to a king, which is what Joseph was asking for
 - Esther 2:23; 7:9–10 — hanging on a tree, and a court verdict reversed at a banquet

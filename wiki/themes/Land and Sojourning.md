@@ -1455,6 +1455,15 @@ wiki's reading, not Kings' claim. See [[Gedaliah Governor of Judah]] and
 [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]. Source: stored WEB Deuteronomy 17:16; 28:68; 1 Kings
 6:1; 2 Kings 25:22–26. WEB Jeremiah 27:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *The kings who were with him in Babylon* — 2 Kings 25:27–30
+
+Kings ends outside the land. After the people go to Egypt (25:26), the last four verses are in Babylon, and the land of
+Judah is named only in a title, *Jehoiachin king of Judah* (25:27). The time is counted from the exile, *the
+thirty-seventh year of the captivity*, as Ezekiel will count it (Ezekiel 1:2). Deuteronomy had said *Yahweh will bring
+you, and your king whom you will set over yourselves, to a nation that you have not known* (Deuteronomy 28:36); the king
+is there, and is fed there. Kings cites no such word. See [[Jehoiachin Released from Prison]] and [[Curses for Disobedience]]. Source: stored
+WEB Deuteronomy 28:36; 2 Kings 25:26–30. WEB Ezekiel 1:2 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1974,6 +1983,7 @@ wiki's reading, not Kings' claim. See [[Gedaliah Governor of Judah]] and
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–7; the king overtaken in the plains of Jericho and carried to Babylon.
 - [[The Temple Burned]] — 2 Kings 25:11–12, 21; the residue carried away, the poorest left; *So Judah was carried away captive out of his land*.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; *the people who were left in the land*; *Dwell in the land*; the people go to Egypt.
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; the book ends in Babylon; the year counted from the captivity.
 
 ## Related themes
 

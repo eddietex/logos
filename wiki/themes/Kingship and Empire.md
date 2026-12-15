@@ -2015,6 +2015,18 @@ land is against Babylon's appointee. See [[Gedaliah Governor of Judah]] and
 [[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]. Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 27:11–17 checked at
 bible-api.com (`translation=web`), 2026-12-14.
 
+### *He set his throne above the throne of the kings* — 2 Kings 25:27–30
+
+The book of kings ends with a king who does not reign. [[Jehoiachin]], *king of Judah* twice in one verse (25:27), is
+brought out of prison by a new king of Babylon and given *his throne above the throne of the kings who were with him in
+Babylon* (25:28): a rank among captive kings, at the conqueror's court. Kings opened on a throne made *greater than the
+throne of my lord king David* (1 Kings 1:37, 47); it closes on David's heir set *above* other thrones in Babylon, eating
+*before him continually* on the king's allowance (25:29–30). The empire both keeps and honours the house of David, and
+the text does not say why. That the ending looks to the promise of 2 Samuel 7:16, and that it closes it, are both
+reported, not adopted. See [[Jehoiachin Released from Prison]], [[Evilmerodach]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:16;
+1 Kings 1:37, 47; 2 Kings 25:27–30.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2420,6 +2432,7 @@ bible-api.com (`translation=web`), 2026-12-14.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; the vassal king rebels, is judged at Riblah, his sons killed, and blinded; no successor.
 - [[The Temple Burned]] — 2 Kings 25:8, 19–21; dated by Nebuchadnezzar's year; *the king's house* burned; the king's counsellors killed at Riblah.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–25; a governor appointed by Babylon; *serve the king of Babylon*; killed by one *of the royal offspring*.
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; a new king of Babylon; Judah's king out of prison, enthroned among captive kings, and fed for life.
 
 ## Related themes
 

@@ -27,8 +27,8 @@ the scattered forces hear of it and come to him at Mizpah with their men: [[Ishm
 serve the king of Babylon, and it will be well with you* (25:24). In the seventh month Ishmael, *of the royal
 offspring*, comes with ten men and kills him, with the Jews and the Chaldeans at Mizpah (25:25). Then *all the people,
 both small and great, and the captains of the forces* go to Egypt, *for they were afraid of the Chaldeans* (25:26).
-Kings' account of the people in the land ends there. Jehoiachin's release in Babylon is the book's last pericope (25:27–30,
-stored WEB; not yet ingested).
+Kings' account of the people in the land ends there. Jehoiachin's release in Babylon is the book's last pericope,
+[[Jehoiachin Released from Prison]] (25:27–30).
 
 **Boundary.** Kept as planned. 25:22 turns from those carried away (*So Judah was carried away captive out of his
 land*, 25:21) to *the people who were left in the land of Judah*, a new subject and a new man; 25:26 ends with the
@@ -218,7 +218,7 @@ no Gedaliah. See [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]
 - [[Curses for Disobedience]] — Deuteronomy 28:68; *into Egypt again*
 - [[The People Refuse the Land]] — Numbers 14:3–4; *Let us make a captain, and let us return into Egypt*
 - [[David's Mighty Men]] — 2 Samuel 23:28–29, 34; the Netophathites and *the son of the Maacathite*
-- 2 Kings 25:27–30 *(stored WEB; not yet ingested)* — Jehoiachin released
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; Jehoiachin released
 - Jeremiah 7:23; 24:8; 27:6–17; 38:17–20; 39:10–14; 40:1–43:13; 44:1, 12; 52:30; Ezekiel 17:13; Daniel 1:3; Zechariah
   7:5; 8:19; Ezra 2:21–22; Nehemiah 7:26; 1 Chronicles 4:19 *(not yet ingested; WEB checked)*
 

@@ -20,9 +20,9 @@ tags: [connection]
 - [[Solomon's Officials and Provisions]] — **1 Kings 4:27** — *all who came to king Solomon's table*.
 - [[Elijah and Obadiah]] — **1 Kings 18:19** — *four hundred fifty of the prophets of Baal, and four hundred of the
   prophets of the Asherah, who eat at Jezebel's table* (stored WEB).
-- **2 Kings 25:27–30** *(not yet ingested)* — Evil-merodach *lifted up the head of Jehoiachin king of Judah out of
+- [[Jehoiachin Released from Prison]] — **2 Kings 25:27–30** — Evil-merodach *lifted up the head of Jehoiachin king of Judah out of
   prison … Jehoiachin ate bread before him continually all the days of his life; and for his allowance, there was a
-  continual allowance given him from the king*. WEB checked.
+  continual allowance given him from the king*. Stored WEB.
 
 ## Analysis
 
@@ -124,3 +124,17 @@ Samuel 9:7, 10, 11, 13; 19:28 (WLC 19:29); 1 Kings 2:7; 18:19; and Isaiah 21:5. 
 the ruler keeps; Jezebel keeps prophets. See [[Elijah and Obadiah]] and [[Prophets of Baal (of Elijah's time)]].
 Source: stored WEB 2 Samuel 9:7–13; 1 Kings 2:7; 18:4, 13, 19. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-11.
+
+### 2 Kings 25:27–30 now ingested
+
+In [[Jehoiachin Released from Prison]] the table is not named. Kings says *Jehoiachin ate bread before him* (*ləp̄ānāyw*), not *at his table*;
+*šulḥān* is absent from 25:27–30 and from Jeremiah's copy. What the verse shares with 2 Samuel 9 is the verb, the
+noun, and the adverb: *ʾāḵal* with *leḥem* and *tāmîḏ* is in the WLC only at 2 Samuel 9:7, 10; 2 Kings 25:29; and
+Jeremiah 52:33. The fifth row of the table above stands with that correction to its wording: the place is *before him*,
+the king's presence, and the provision is an *allowance* (*ʾăruḥâ*) *every day a portion* (25:30), the measure of the
+manna (Exodus 16:4). Kings gives the act no motive and does not call it *ḥeseḏ*: *he spoke kindly to him* renders
+*dibbēr ʾittô ṭōḇôṯ*, *spoke good things with him* (25:28). Mephibosheth was lame and set *like one of the king's sons*
+(2 Samuel 9:11); Jehoiachin is a king, given a throne *above the throne of the kings who were with him in Babylon*
+(25:28). See [[A Day's Portion Every Day - Exodus 5.13, 16.4, 1 Kings 8.59, 2 Kings 25.30, and Daniel 1.5]],
+[[The Release of Jehoiachin - 2 Kings 25.27-30 and Jeremiah 52.31-34]], and [[Evilmerodach]]. Source: stored WEB
+Exodus 16:4; 2 Samuel 9:7–13; 2 Kings 25:27–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

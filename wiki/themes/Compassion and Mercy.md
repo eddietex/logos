@@ -629,6 +629,15 @@ judged evil, under a king who keeps Jeroboam's sins (14:24). See [[Jeroboam the 
 [[Shut Up and Left at Large - Deuteronomy 32.36, 1 Kings 14.10, and 2 Kings 14.26]]. Source: stored WEB 2 Kings 14:23–29 and the verses cited. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Compassion before those who carried them captive* — 2 Kings 25:27–30
+
+Solomon asked that exiles be given *compassion before those who carried them captive, that they may have compassion on
+them* (1 Kings 8:50). The last verses of Kings show a captive king brought out of prison and fed for life by his captor
+(25:27–30), and use none of that prayer's words: no *raḥămîm*, no Yahweh. Whether the release is the prayer answered
+is reported, not adopted; the text records the act and not its cause. See [[Jehoiachin Released from Prison]] and
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]]. Source:
+stored WEB 1 Kings 8:50; 2 Kings 25:27–30.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -797,6 +806,7 @@ judged evil, under a king who keeps Jeroboam's sins (14:24). See [[Jeroboam the 
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:4; *for he saw the oppression of Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *had compassion on them*; *would not destroy them*; *as yet*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:26–27; *Yahweh saw the affliction of Israel*; *no helper*; *he saved them*.
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; a captive king treated well by his captor; 1 Kings 8:50 not cited.
 
 ## Related themes
 

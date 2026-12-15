@@ -426,6 +426,17 @@ drink, carried on donkeys — follows the same course (2 Chronicles 28:15). See 
 2 Chronicles 28:15 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12.
 
+### *Ate bread before him continually* — 2 Kings 25:27–30
+
+The king's table, a gift in 2 Samuel 9 and 1 Kings 2:7, is the last scene of Kings. Jehoiachin *ate bread before him
+continually all the days of his life*, with *a continual allowance … every day a portion* (25:29–30). *ʾĀḵal leḥem
+tāmîḏ* is in the WLC only here, Jeremiah's copy, and David's word to Mephibosheth (2 Samuel 9:7, 10); *every day a
+portion* is the manna's measure (Exodus 16:4). The host is the conqueror, the guest a captive king, and the text names
+no table and no motive. See [[Jehoiachin Released from Prison]],
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]], and
+[[A Day's Portion Every Day - Exodus 5.13, 16.4, 1 Kings 8.59, 2 Kings 25.30, and Daniel 1.5]]. Source: stored WEB
+Exodus 16:4; 2 Samuel 9:7, 10; 2 Kings 25:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -531,6 +542,7 @@ drink, carried on donkeys — follows the same course (2 Chronicles 28:15). See 
   eat at Jezebel's table*.
 - [[The Shunammite's Son]] — 2 Kings 4:8–17; bread whenever he passes; *a little room on the roof*; *What is to be done for you?*
 - [[The Blinded Arameans]] — 2 Kings 6:22–23; *Set bread and water before them*; *a great feast* for an enemy army.
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:29–30; *ate bread before him continually*; *every day a portion*.
 
 ## Related themes
 

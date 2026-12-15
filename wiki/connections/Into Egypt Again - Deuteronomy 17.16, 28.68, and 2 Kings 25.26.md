@@ -34,7 +34,7 @@ Kings 10:28), the thing Deuteronomy 17:16 forbade the king. It summed up Israel'
 brought them up out of the land of Egypt* (2 Kings 17:7). A king of Judah is the first taken there: Jehoahaz *came to
 Egypt and died there* (23:34). Then, after the governor's murder, *all the people, both small and great* go (25:26). The
 same verb, *wayyāḇōʾ*, *came*, is used of the king and of the people. Egypt is the last place Kings names before its
-epilogue in Babylon (25:27–30).
+epilogue in Babylon, [[Jehoiachin Released from Prison]] (25:27–30).
 
 **What the text does and does not claim.** Kings cites neither Deuteronomy verse. Its verb is *bôʾ*, *came*, not
 Deuteronomy's *šûḇ*, *return*; there are no ships, and no one is sold. The resonance with 28:68 is the wiki's reading,

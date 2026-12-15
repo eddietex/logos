@@ -41969,3 +41969,104 @@ Jeremiah 7:23; 24:8; 27:6–17; 35:3; 36:12; 38:17–20; 39:10–14; 40–43; 44
 1:3; Zechariah 7:5; 8:19; Ezra 2:21–22; Nehemiah 7:26; 1 Chronicles 4:19; 2 Chronicles 36:19–23 checked at
 bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
 pages).
+
+## [2026-12-14] ingest | 2 Kings 25.27-30 — Jehoiachin Released from Prison
+
+Unattended (`/ingest auto`). Created [[Jehoiachin Released from Prison]]; person [[Evilmerodach]]; connections
+[[The Release of Jehoiachin - 2 Kings 25.27-30 and Jeremiah 52.31-34]] (parallel),
+[[Out of the Prison House - 1 Kings 22.27, 2 Kings 17.4, 25.27, and Isaiah 42.7]] (thread), and
+[[A Day's Portion Every Day - Exodus 5.13, 16.4, 1 Kings 8.59, 2 Kings 25.30, and Daniel 1.5]] (phrase). Revised:
+[[2 Kings]] (last box checked; `status: complete`; overview paragraph; six theme bullets, three people bullets, and one
+place bullet extended; [[Evilmerodach]] added to the people); people [[Jehoiachin]] (a section; three markers resolved;
+appears-in, related, and theme bullets) and [[Nebuchadnezzar]] (a section; marker resolved); place [[Babel]] (a section;
+appears-in and events bullets); themes [[Kingship and Empire]], [[Hope]], [[Favor and Grace]], [[Hospitality]],
+[[Land and Sojourning]], and [[Compassion and Mercy]] (a section and a key passage each); connections
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]],
+[[Lift Up Your Head - One Idiom and Two Verdicts]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[To the Day of His Death - Judges 13.7, 1 Samuel 15.35, 2 Samuel 6.23, and 2 Kings 15.5]],
+[[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]], and
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]] (a *now ingested* section each; markers resolved on
+the first three), and
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]] and
+[[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]] (markers resolved); passages [[The Temple Burned]],
+[[Jerusalem Besieged and Zedekiah Captured]], [[Gedaliah Governor of Judah]], [[Jehoiachin Taken to Babylon]],
+[[David's Kindness to Mephibosheth]], and [[The Cupbearer and the Baker]] (forward references linked; on
+[[Jehoiachin Taken to Babylon]] a stale *not yet ingested* marker for 25:4–7 also linked). Indexes:
+[[books/index|Books]] (2 Kings complete, 58 / 58); people (one new row in A–E; two extended); places (one extended);
+themes (six extended); connections (one new row in D–H, two in O–S; eight extended); and [[index|Wiki Index]] counts
+(16 / 66 started, 16 complete; 684 passages, 697 people, 724 places, 88 themes, 1530 connections).
+
+2 Kings is complete. No book is now `in-progress`, and every book in the `## Priority` list is complete, so the next
+run falls through to canonical order and opens [[1 Chronicles]].
+
+Judgment calls: boundary kept as planned, 25:27–30 — 25:27 opens with its own date counted from the captivity and
+moves to Babylon; 25:30 ends the book. Title kept from the plan; no other book has a page by it (Jeremiah is not
+started; Jeremiah 52:31–34 will need the `(Book)` qualifier on both pages if it is drawn as its own pericope under the
+same title). Person page named by the WEB spelling, *Evilmerodach*, following [[Berodach Baladan]] and
+[[Tiglath Pileser]]; *Evil-merodach* and *Evil Merodach*, the forms used on earlier connection pages, kept as aliases
+and left as written there. No basename collision. No page for *the kings who were with him in Babylon* (unnamed) or for
+Judah as a place (following practice). [[God]] not revised, following the practice of the 2 Kings ingests (Yahweh is not
+named in 25:27–30). Three connections created: the Kings–Jeremiah parallel (following the parallels kept for the
+preceding pericopes; Chronicles has no release and is recorded on the same page); *bêṯ keleʾ*, the prison house, which
+in Kings holds Micaiah, Hoshea, and Jehoiachin; and *dəḇar-yôm bəyômô*, the daily portion, from Pharaoh's quota and the
+manna to Babylon's allowance and Daniel's. Not created: a *throne above* connection for 25:28 and Esther 3:1 (two
+verses; kept on the passage page); a *spoke good things* connection (three verses; kept on the passage page); a
+showbread connection for *leḥem … tāmîḏ* (kept on the passage page as the wiki's observation). The Mephibosheth echo
+is recorded on the existing [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]], and the
+idiom on the existing [[Lift Up Your Head - One Idiom and Two Verdicts]], rather than in new pages.
+
+Flagged: as a **tension**, both recorded — *the twenty-seventh day* (25:27) against Jeremiah 52:31's *twenty-fifth*. As
+**differences** — *bišnaṯ mālḵô* against *bišnaṯ malḵuṯô*; Jeremiah's added *and released him from prison* with
+another noun for the prison (lemma 3628, Kethiv/Qere); *mēʿal* against *mimmaʿal lə-*; lemma 8132 against 8138 for
+*changed*; the word order of *bread before him continually*; *from the king* against *from the king of Babylon*;
+Jeremiah's added *until the day of his death*.
+
+**Corrections to an existing page**, recorded in a new section with the earlier wording kept: on
+[[Lift Up Your Head - One Idiom and Two Verdicts]] the claim that *the first Israelite carried into a foreign country*
+(Joseph) is described with the idiom is withdrawn — in Genesis 40 the heads lifted are the cupbearer's and the baker's,
+and Joseph only speaks the phrase; *clause for clause* is qualified (Joseph's dungeon and changed clothing at 41:14 use
+other words, and Genesis 41 has no table); and Jeremiah 52:31–34 is shown not to be verbatim. On
+[[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]] the fifth row's *table* is qualified:
+Kings says *before him*, and *šulḥān* is not in 25:27–30.
+
+Reported, not adopted: Evilmerodach as Amel-Marduk, Nebuchadnezzar's son; the release as an accession amnesty; the
+Babylonian ration tablets for *Ya'ukin, king of the land of Yahud*; the ending as hope for David's line, and as a note
+of finality; the release as the answer to 1 Kings 8:50. Marked on the pages as the wiki's readings: Hoshea into the
+prison and Jehoiachin out of it; Isaiah 42:7's *mibbêṯ keleʾ* beside a blinded king and a released one; the throne made
+greater (1 Kings 1:37, 47) and the throne set above (25:28); the showbread *before me always* and the bread *before him
+continually*; Pharaoh's quota, the manna, and Babylon's allowance; the captain of the guard's ration to Jeremiah
+(Jeremiah 40:5) and the king's to the king; Jehoiachin's age, fifty-five by Kings' figures; Kings opening on a king who
+could not keep warm and ending on a king given clothes; Ahaziah's *whether I will recover* (1:2) and the last king
+who has recovered everything but his land.
+
+Corrections made while drafting, before publishing: a sentence calling the pericope the only unit of 2 Kings set
+wholly outside the land was removed (Elisha at Damascus, 8:7–15); a sentence saying Kings *says no more of Hoshea*
+after 17:4 was rewritten, since 18:1, 9–10 still date by his years; a sentence about earlier royal birthdays or
+accessions with captives was removed as unverified; *twenty verses later* (Isaiah 42:7 to 42:22) corrected to fifteen;
+*seventy years later* removed from the Chronicles comparison; the *Lift Up Your Head* section first said the idiom's
+other uses in Kings were not of disgrace, and was rewritten after checking that the two words meet in Kings only at
+4:19, not as the idiom.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas and counts: 192 only 2 Kings 25:27; Jeremiah
+52:31; 1546 + 8141 in five verses (2 Kings 25:27; Jeremiah 52:31; Ezekiel 1:2; 33:21; 40:1); 3608 in ten verses (1 Kings
+22:27; 2 Chronicles 18:26; 2 Kings 17:4; 25:27, 29; Isaiah 42:7, 22; Jeremiah 37:15, 18; 52:33), *bêṯ (hak)keleʾ* in
+nine of them; 3628 only Jeremiah 37:4; 52:31; 5375 + 853 + 7218 adjacent in eleven verses (Genesis 40:13, 19, 20 among
+them; 2 Kings 25:27 separated by the subject); 1696 + *ṭōḇôṯ* (plural) only 2 Kings 25:28; Jeremiah 12:6; 52:32;
+3678 + 5921 + 3678 adjacent only 2 Kings 25:28 (Jeremiah 52:32 has 4605); *kisʾô mēʿal … ʾăšer ʾittô* also Esther 3:1;
+3678 + 1431 in four verses (Genesis 41:40; 1 Kings 1:37, 47; Esther 3:1); 8132 + 899 only 2 Kings 25:29 (Jeremiah
+52:33 has 8138); 398 + 3899 + 8548 only 2 Samuel 9:7, 10; 2 Kings 25:29; Jeremiah 52:33; 3899 + 8548 also Exodus
+25:30; Numbers 4:7; 28:24; Nehemiah 10:34; 737 only 2 Kings 25:30; Jeremiah 40:5; 52:34; Proverbs 15:17; 1697 + 3117 +
+3117 adjacent in fifteen verses (Exodus 5:13, 19; 16:4; Leviticus 23:37; 1 Kings 8:59; 2 Kings 25:30; Jeremiah 52:34;
+Daniel 1:5; 1 Chronicles 16:37; 2 Chronicles 8:13, 14; 31:16; Ezra 3:4; Nehemiah 11:23; 12:47); 3068 last in 2 Kings at
+25:16; 4616 + 1732 in 2 Kings at 8:19; 19:34; 20:6; 5216 in 2 Kings only 8:19. No Kethiv/Qere in 25:27–30 (Jeremiah
+52:31, 32 have one each); *ḥayyāw* spelled defectively at 25:30, and at Jeremiah 52:33.
+
+Versification: WEB and WLC agree in 25:27–30. WEB from the stored books (Genesis 11:4; 40:13–22; 41:14, 42; Exodus
+5:13, 19; 16:4, 19–20; 25:30; Numbers 4:7; Leviticus 23:37; Deuteronomy 28:36; 2 Samuel 7:15–16; 9:7–13; 1 Kings 1:1,
+37, 47; 2:4; 8:46–50, 59; 9:7; 11:36; 12:7; 22:27, 37; 2 Kings 8:19; 17:4; 19:34; 20:6, 12; 24:8–15; 25:7–30); Jeremiah
+12:6; 22:24, 30; 29:5–7; 37:4, 15–21; 38:6; 40:5; 51:64; 52:11, 12, 31–34; Isaiah 42:6–7, 22; 61:1; Ezekiel 1:2; Daniel
+1:5, 8, 9; Esther 2:17; 3:1; Lamentations 4:20; Psalm 142:7; Proverbs 15:17 (stored); 1 Chronicles 3:17–19; 16:37;
+2 Chronicles 8:13–14; 18:26; 31:16; 36:22–23; Ezra 1:1–3; 3:4; Nehemiah 11:23; 12:47; Haggai 2:23 checked at
+bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
+pages).

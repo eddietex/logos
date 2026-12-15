@@ -122,3 +122,11 @@ for my servant David's sake* (20:6), with *ləmaʿanî* and *ləmaʿan dāwiḏ 
 pleaded his own walk, *in truth and with a perfect heart* (20:3). The answer neither rejects the plea nor gives it as
 the reason. Isaiah's parallel lacks the clause (Isaiah 38:6). See [[Hezekiah's Illness]]. Source: stored WEB 2 Kings
 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 2 Kings 25:27–30 now ingested
+
+The phrase does not return. The last time Kings says *for David's sake* is Isaiah's word over Jerusalem (19:34; 20:6);
+the last *lamp* is 8:19. Kings ends with David's heir alive in Babylon, released and fed *all the days of his life*
+([[Jehoiachin Released from Prison]], 25:27–30), and does not say whether that is the lamp kept. The lamp was promised *always before me in
+Jerusalem* (1 Kings 11:36); the heir is alive, and not in Jerusalem. Source: stored WEB 1 Kings 11:36; 2 Kings 8:19;
+19:34; 20:6; 25:27–30.

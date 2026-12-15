@@ -45,3 +45,10 @@ Sources: stored WEB Judges 13:5, 7; 16:19; 1 Samuel 15:35; 2 Samuel 6:23; 20:3; 
 26:21; Jeremiah 52:11, 34 checked at bible-api.com (`translation=web`), 2026-12-13; not stored. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13: *ʿaḏ yôm mōṯ-* at Judges 13:7; 1 Samuel 15:35; 2 Samuel 6:23; 20:3;
 2 Kings 15:5; 2 Chronicles 26:21; Jeremiah 52:11, 34 only.
+
+### 2 Kings 25:27–30 now ingested
+
+[[Jehoiachin Released from Prison]] confirms the absence: Kings ends Jehoiachin's account with *all the days of his life*, twice (25:29, 30), and
+not with *until the day of his death*, which only Jeremiah's copy adds (52:34). Kings does not mention Zedekiah's prison
+either. See [[The Release of Jehoiachin - 2 Kings 25.27-30 and Jeremiah 52.31-34]]. Source: stored WEB 2 Kings
+25:27–30. WEB Jeremiah 52:11, 34 checked at bible-api.com (`translation=web`), 2026-12-14.

@@ -54,3 +54,15 @@ them. See [[Compassion and Mercy]], [[Her Heart Yearned - Genesis 43.30 and 1 Ki
 Sources: stored WEB Genesis 43:14, 30; Deuteronomy 30:3; 1 Kings 8:34, 50. Psalm 106:44–47; Nehemiah 1:11; Daniel 1:9
 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures morphhb), all 39
 files, lemmas *raḥămîm* (7356), *nāṯan* (5414), *pānîm* (6440) in one verse.
+
+### 2 Kings 25:27–30 now ingested
+
+The idiom is not used at the end of Kings. In [[Jehoiachin Released from Prison]] the king of Babylon lifts Jehoiachin out of prison and *spoke
+kindly to him* (*dibbēr ʾittô ṭōḇôṯ*, 25:28), but neither *raḥămîm* nor *nāṯan … lip̄nê* appears, and Yahweh is not named.
+Solomon asked that exiles be given *compassion before those who carried them captive, that they may have compassion on
+them* (1 Kings 8:50); Kings' last verses show a captive king treated well by his captor and say nothing of why.
+Whether the release is the answer to 8:50 is the wiki's question, not the text's claim; the reading of it as such is
+reported, not adopted. Daniel 1:5, 9 sets *a daily portion* from the king beside *compassion* given by God, in two
+verses; see [[A Day's Portion Every Day - Exodus 5.13, 16.4, 1 Kings 8.59, 2 Kings 25.30, and Daniel 1.5]]. Source:
+stored WEB 1 Kings 8:50; 2 Kings 25:27–30. WEB Daniel 1:5, 9 checked at bible-api.com (`translation=web`),
+2026-12-14.

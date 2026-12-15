@@ -351,6 +351,16 @@ whom I will show mercy* (Exodus 33:19). See [[The Death of Elisha]].
 Source: stored WEB 2 Kings 13:14–25 and the verses cited. WEB Exodus 33:19 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *He spoke kindly to him* — 2 Kings 25:27–30
+
+Favour at the end of Kings comes from a foreign king and is given no reason. [[Evilmerodach]] *lifted up the head of
+Jehoiachin* — the idiom of Pharaoh restoring his cupbearer (Genesis 40:13, 20) — *spoke kindly to him*, set his throne
+above the others, changed his clothes, and fed him for life (25:27–30). *Kindly* renders *ṭōḇôṯ*, *good things*;
+neither *ḥēn* nor *ḥeseḏ* is used, and Kings does not say that Yahweh gave it, as Daniel says *God made Daniel find
+kindness and compassion in the sight of the prince of the eunuchs* (Daniel 1:9). The last favour Kings narrates is
+unexplained. See [[Jehoiachin Released from Prison]] and [[Lift Up Your Head - One Idiom and Two Verdicts]]. Source: stored WEB Genesis 40:13,
+20; 2 Kings 25:27–30. WEB Daniel 1:9 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:20, 26, 51; *because he delighted in me*; *loving kindness to his anointed*.
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *Let me find favor in your sight, my lord, O king*.
@@ -488,6 +498,7 @@ files, 2026-12-13.
 - [[Yahweh Bless You and Keep You]] — Numbers 6:25; grace as the content of a blessing.
 - [[David Anointed King over Judah]] — 2 Samuel 2:5–6; *this kindness* of Jabesh to Saul; *loving kindness and truth*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *Yahweh was gracious to them*.
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–28; *lifted up the head … out of prison*; *spoke kindly to him*; no reason given.
 
 ## Related themes
 

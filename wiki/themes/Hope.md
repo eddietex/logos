@@ -210,6 +210,17 @@ Yahweh's word … Tomorrow about this time* (7:1). See [[Famine in Besieged Sama
 [[Evil Has Come Down from Yahweh - 2 Kings 6.33 and Micah 1.12]]. Source: stored WEB 2 Kings 6:33–7:1. WEB Psalm
 130:5, 7; Micah 7:7 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *All the days of his life* — 2 Kings 25:27–30
+
+Kings ends without the word. Neither *tiqvâ* nor *yāḥal* is in its last verses, and Yahweh is not named. What it gives
+is a fact: David's heir, thirty-seven years a captive, is brought out of prison, spoken to kindly, given a throne among
+the captive kings, and fed *all the days of his life* (25:27–30). Whether the fact is a hope — the promise of 2 Samuel
+7:16 and the *lamp* of 2 Kings 8:19 still alive in a man — or a quiet ending to a dynasty kept by its conqueror is
+reported both ways, not adopted. Chronicles carries the line on to Zerubbabel (1 Chronicles 3:17–19), and Haggai makes
+Zerubbabel *a signet* (Haggai 2:23), the word Jeremiah had used of Jehoiachin plucked off (Jeremiah 22:24) (not yet
+ingested; WEB checked). See [[Jehoiachin Released from Prison]] and [[Jehoiachin]]. Source: stored WEB 2 Samuel 7:16; 2 Kings 8:19; 25:27–30.
+WEB 1 Chronicles 3:17–19; Jeremiah 22:24; Haggai 2:23 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *all my salvation, and all my desire, although he doesn't make it grow*.
@@ -344,6 +355,7 @@ Yahweh's word … Tomorrow about this time* (7:1). See [[Famine in Besieged Sama
 - [[Through Wisdom a House Is Built]] — Proverbs 24:14; Wisdom found gives a latter end; *"your hope will not be cut off"*.
 - [[Famine in Besieged Samaria]] — 2 Kings 6:33–7:1; *Why should I wait for Yahweh any longer?*; answered with *Tomorrow about this
   time*.
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; David's heir alive and fed at the end of Kings; the readings reported, not adopted.
 
 ## Related themes
 

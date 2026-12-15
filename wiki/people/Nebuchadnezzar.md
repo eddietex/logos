@@ -106,8 +106,17 @@ Judah, whom Nebuchadnezzar king of Babylon had left, even over them he made Geda
 Shaphan, governor* (25:22). The captains hear *that the king of Babylon had made Gedaliah governor* (25:23), and
 Gedaliah swears to them *serve the king of Babylon, and it will be well with you* (25:24). After the murder, the people go
 to Egypt *for they were afraid of the Chaldeans* (25:26). His name is not in Kings again; the epilogue's king of Babylon
-is his successor (25:27, stored WEB; not yet ingested). See [[Gedaliah Governor of Judah]], [[Gedaliah (son of Ahikam)]], and
+is his successor ([[Evilmerodach]], 25:27, [[Jehoiachin Released from Prison]]). See [[Gedaliah Governor of Judah]], [[Gedaliah (son of Ahikam)]], and
 [[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]. Source: stored WEB 2 Kings 25:22–27.
+
+### *In the year that he began to reign* — 2 Kings 25:27–30
+
+Kings does not record his death. His reign ends between two verses: *in the thirty-seventh year of the captivity of
+Jehoiachin*, [[Evilmerodach]] is *king of Babylon, in the year that he began to reign* (25:27), and the first act Kings
+gives the new king is to undo one of Nebuchadnezzar's — the king of Judah he carried away (24:15) is lifted out of
+prison and fed at the king's table *all the days of his life* (25:27–30). Kings does not say whether Evilmerodach is
+his son; the identification with Amel-Marduk, his son and successor in Babylonian sources, is reported, not adopted.
+Nebuchadnezzar is not named in the pericope. See [[Jehoiachin Released from Prison]]. Source: stored WEB 2 Kings 24:15; 25:27–30.
 
 ## Timeline / key events
 - Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
@@ -116,6 +125,7 @@ is his successor (25:27, stored WEB; not yet ingested). See [[Gedaliah Governor 
 - Besieges Jerusalem from Zedekiah's ninth year to his eleventh; judges him at Riblah, kills his sons, blinds him, and takes him to Babylon — 2 Kings 25:1–7, [[Jerusalem Besieged and Zedekiah Captured]]
 - His nineteenth year dates the burning; his servant Nebuzaradan burns the house; he puts the priests and officers to death at Riblah — 2 Kings 25:8–21, [[The Temple Burned]]
 - Leaves a people in Judah and appoints Gedaliah over them — 2 Kings 25:22–23, [[Gedaliah Governor of Judah]]
+- Leaves the throne between 25:26 and 25:27; his successor releases Jehoiachin — 2 Kings 25:27, [[Jehoiachin Released from Prison]]
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon came up*
@@ -136,6 +146,7 @@ is his successor (25:27, stored WEB; not yet ingested). See [[Gedaliah Governor 
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–24; *whom Nebuchadnezzar king of Babylon had left*; *serve the king of Babylon*
 - [[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]
 - [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]]
+- [[Jehoiachin Released from Prison]] — related: not named; his successor releases the king he carried away (25:27–30)
 
 ## Related people
 - [[Jehoiakim]] — his servant three years, then rebel (24:1)
@@ -147,6 +158,7 @@ is his successor (25:27, stored WEB; not yet ingested). See [[Gedaliah Governor 
 - [[Nebuzaradan]] — *a servant of the king of Babylon*, his captain of the guard (25:8)
 - [[Seraiah (chief priest)]] and [[Zephaniah (second priest)]] — put to death by him at Riblah (25:18–21)
 - [[Gedaliah (son of Ahikam)]] — appointed by him over the people left (25:22)
+- [[Evilmerodach]] — the next king of Babylon in Kings; kinship not stated (25:27)
 
 ## Themes associated
 - [[Kingship and Empire]] — Babylon replaces Egypt as Judah's overlord (24:1, 7)

@@ -197,5 +197,17 @@ In [[Josiah's Passover and Death]] Judah's removal is spoken: *I will also remov
 I will cast off this city which I have chosen* (23:27). *The city which I have chosen* is the phrase of 1 Kings 11:32,
 36, the city kept *for David my servant's sake*; it is now cast off, and the house with it. Kings does not say the
 promise to David's line is ended: the people of the land make Josiah's son king in the same pericope (23:30), and the
-book will end with Jehoiachin, David's heir, alive in Babylon (25:27–30, stored WEB; not yet ingested). The flag above
+book will end with Jehoiachin, David's heir, alive in Babylon (25:27–30, [[Jehoiachin Released from Prison]]). The flag above
 stands. Source: stored WEB 1 Kings 11:32, 36; 2 Kings 23:27, 30; 25:27–30.
+
+### 2 Kings 25:27–30 now ingested
+
+The book ends without resolving the flag. In [[Jehoiachin Released from Prison]] David's heir is released from prison, given *his throne above
+the throne of the kings who were with him in Babylon*, and fed *all the days of his life* (25:27–30). The throne is a
+seat of honour at a foreign court; it is not called David's, and Jehoiachin does not reign. Kings names Yahweh last at
+25:16 and cites neither the *forever* (2 Samuel 7:16) nor the *if* (1 Kings 2:4) in its last verses. Both outcomes are
+on the page together: the *if* has been broken and its penalty — the land and the house (1 Kings 9:7) — paid in full
+(25:9, 21); and the line is not ended, as Saul's was (2 Samuel 7:15). That the ending is a sign the *forever* still
+holds, and that it is a note of finality, are both reported, not adopted. See
+[[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 2 Samuel 7:15–16; 1 Kings 2:4;
+9:7; 2 Kings 25:9, 16, 21, 27–30.

@@ -78,9 +78,9 @@ it in sackcloth, *go out to the king of Israel. Maybe he will save your life* (1
 it of Jerusalem, *Make your peace with me, and come out to me* (2 Kings 18:31), and Hezekiah did not, and the city was
 delivered. Jehoiachin does, with *his mother, and his servants, and his princes, and his officers*. Jeremiah will urge
 the same on Zedekiah — *If you will go out to the king of Babylon's princes, then your soul will live, and this city will
-not be burned with fire* (Jeremiah 38:17–18; 21:9) — and Zedekiah will not, and flee, and be blinded (25:4–7, stored
-WEB; not yet ingested). The king who went out is the king who is alive in Babylon at the end of the book, *ate bread
-before him continually all the days of his life* (25:27–30). Kings draws no lesson from the contrast; the reading is the
+not be burned with fire* (Jeremiah 38:17–18; 21:9) — and Zedekiah will not, and flee, and be blinded (25:4–7,
+[[Jerusalem Besieged and Zedekiah Captured]]). The king who went out is the king who is alive in Babylon at the end of the book, *ate bread
+before him continually all the days of his life* (25:27–30, [[Jehoiachin Released from Prison]]). Kings draws no lesson from the contrast; the reading is the
 wiki's. See [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]].
 
 *Wayyiqqaḥ ʾōṯô meleḵ bāḇel bišnaṯ šəmōneh ləmolḵô*, *the king of Babylon captured him in the eighth year of his reign*.
@@ -259,7 +259,7 @@ said*, and no renaming. See [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Ch
 - [[Pharaoh's Dreams and Joseph's Rise]] — Genesis 41:19; *dallôṯ*, the thin cattle
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; Zedekiah; the last siege; the king who fled
 - [[The Temple Burned]] — 2 Kings 25:8–21; *the poorest of the land*; the bronze and the vessels
-- 2 Kings 25:27–30 *(stored WEB; not yet ingested)* — Jehoiachin released
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; Jehoiachin released
 - 2 Chronicles 36:9–10; 1 Chronicles 3:15–17; Jeremiah 1:3; 13:18; 21:9; 22:24–30; 23:5–6; 24:1; 26:22; 27:16–22; 28:3–4; 29:1–2; 36:12; 37:1; 38:17–18; 52:28–30; Ezekiel 1:1–3; 17:11–14; 40:1; Esther 2:5–6; Daniel 1:2; 5:2–3; Ezra 1:7–11; 8:16; Haggai 2:23; Matthew 1:11–12 *(not yet ingested; WEB checked)*
 
 ## Notes

@@ -36,7 +36,7 @@ the king goes *by the way of the Arabah* (25:4). The Chaldeans overtake him *in 
 scatters (25:5). He is brought *to the king of Babylon to Riblah* and judged; his sons are killed *before his eyes*; his
 eyes are put out; he is bound in bronze fetters and taken to Babylon (25:6–7). The burning of the house and the second
 deportation follow in [[The Temple Burned]] (25:8–21); Gedaliah follows in [[Gedaliah Governor of Judah]] (25:22–26), and
-Jehoiachin's release is the book's last pericope (25:27–30, stored WEB; not yet ingested).
+Jehoiachin's release is the book's last pericope, [[Jehoiachin Released from Prison]] (25:27–30).
 
 **Boundary.** Kept as planned: the regnal frame (24:18) opens a new reign, and Zedekiah's capture (25:7) closes it. The
 next unit opens with its own date, *in the fifth month, on the seventh day of the month* (25:8), and a new actor,
@@ -207,7 +207,7 @@ lament you* (Jeremiah 34:4–5). Kings: his sons killed before his eyes, his eye
 [[Zedekiah (son of Josiah)]] and the prophecy connection.
 
 **Going out and fleeing.** Jehoiachin *went out to the king of Babylon* (24:12) and lives at the end of the book at
-Babylon's table (25:27–30, stored WEB; not yet ingested). Jeremiah's word to Zedekiah was the same act: *If you will go
+Babylon's table (25:27–30, [[Jehoiachin Released from Prison]]). Jeremiah's word to Zedekiah was the same act: *If you will go
 out to the king of Babylon's princes, then your soul will live, and this city will not be burned with fire … But if you
 will not go out … you won't escape out of their hand* (Jeremiah 38:17–18). He goes out, by night, the other way. Kings
 does not tell Jeremiah's counsel; the line between the two kings is the wiki's reading. See
@@ -300,7 +300,7 @@ young men with the sword in the house of their sanctuary*. Zedekiah's end is not
 - [[The Battle at the Pool of Gibeon]] and [[The Murder of Ishbosheth]] — 2 Samuel 2:29; 4:7; by night through the Arabah
 - [[The Temple Burned]] — 2 Kings 25:8–21; the house burned; the second deportation; the priests killed at Riblah
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; Gedaliah at Mizpah
-- 2 Kings 25:27–30 *(stored WEB; not yet ingested)* — Jehoiachin released
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; Jehoiachin released
 - 2 Chronicles 36:11–17; Jeremiah 1:1, 16; 4:12; 32:3–5; 34:2–5; 37:5–11; 38:17–23; 39:1–7; 52:1–11; Ezekiel 4:1–3; 12:10–14; 17:15–21; 24:1–2; Lamentations 4:9–10, 19–20; Isaiah 22:11; Nehemiah 3:15; Zechariah 7:3–5; 8:19 *(not yet ingested; WEB checked)*
 
 ## Notes

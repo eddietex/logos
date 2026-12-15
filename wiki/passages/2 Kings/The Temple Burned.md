@@ -39,7 +39,7 @@ pans, and basins, gold and silver; the bronze is too much to weigh, and the pill
 threshold, an officer over the soldiers, five of the king's counsellors, the army's scribe, and sixty men of the people
 of the land, and brings them to the king of Babylon at Riblah, who has them killed. *So Judah was carried away captive
 out of his land* (25:18–21). Gedaliah at Mizpah follows in [[Gedaliah Governor of Judah]] (25:22–26); Jehoiachin's release is the book's last
-pericope (25:27–30, stored WEB; not yet ingested).
+pericope, [[Jehoiachin Released from Prison]] (25:27–30).
 
 **Boundary.** Kept as planned. 25:8 opens with its own date, *in the fifth month, on the seventh day*, and a new actor;
 25:21 closes with a summary sentence that is the last of its kind in Kings, *So Judah was carried away captive out of
@@ -299,7 +299,7 @@ of the kingdom of Persia*, and the seventy years of Jeremiah's word (2 Chronicle
 - [[The Fall of Jericho]] — Joshua 6:24; burned with fire, its bronze put into Yahweh's house
 - [[Joseph Sold into Slavery]] — Genesis 37:36; *Potiphar … the captain of the guard*
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; the people left; Gedaliah at Mizpah
-- 2 Kings 25:27–30 *(stored WEB; not yet ingested)* — Jehoiachin released
+- [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; Jehoiachin released
 - 2 Chronicles 36:18–21; 1 Chronicles 6:13–15; Ezra 3:2; 7:1; Jeremiah 1:15; 21:1, 9; 27:19–22; 29:25–29; 37:3, 13;
   38:17, 19; 39:8–14; 40:1–6; 41:10; 43:6; 52:12–30; Amos 7:11, 17; Psalm 74:3–8; 79:1; Lamentations 2:6–9; Esther
   1:14; Zechariah 7:3–5 *(not yet ingested; WEB checked)*

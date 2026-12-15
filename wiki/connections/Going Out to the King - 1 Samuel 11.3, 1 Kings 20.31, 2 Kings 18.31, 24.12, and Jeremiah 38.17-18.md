@@ -18,7 +18,7 @@ tags: [connection]
   who besiege you, he will live*; *If you will go out to the king of Babylon's princes, then your soul will live, and
   this city will not be burned with fire … But if you will not go out …*
 - [[Jerusalem Besieged and Zedekiah Captured]] — **2 Kings 25:4–7** — Zedekiah flees by night, is captured, and blinded
-- **2 Kings 25:27–30** *(stored WEB; not yet ingested)* — Jehoiachin, released, *ate bread before him continually all
+- [[Jehoiachin Released from Prison]] — **2 Kings 25:27–30** — Jehoiachin, released, *ate bread before him continually all
   the days of his life*
 
 ## Analysis
