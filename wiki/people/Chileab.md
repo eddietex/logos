@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### *The second, Daniel* — 1 Chronicles 3:1
+
+Ingested now in its own pericope: *the second, Daniel, of Abigail the Carmelitess* (3:1). *Dāniyyēʾl*, *God is my
+judge*, is the name of the prophet of the book of Daniel and of the Daniel of Ezekiel 14:14, 20; 28:3; David's son
+bears it only here, and *kilʾāḇ* occurs only at 2 Samuel 3:3. The two names are still recorded as a difference, not
+resolved; the page keeps the name of the book that first gives him. Nothing else of him is told in Chronicles either.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### David's second son — 2 Samuel 3:3
 
 *And his second, Chileab, of Abigail the wife of Nabal the Carmelite* (3:3). *Mišnēhû kilʾāḇ* (WLC): the second son
@@ -27,9 +37,11 @@ Source: stored WEB 2 Samuel 3:3. Stored WEB 1 Kings 1:5–6; 2:22 (2026-12-10). 
 
 ## Timeline / key events
 - Born at Hebron, David's second son, of Abigail — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
+- Named *Daniel* in Chronicles' list — 1 Chronicles 3:1, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *his second, Chileab, of Abigail the wife of Nabal the Carmelite*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1; *the second, Daniel, of Abigail the Carmelitess*.
 
 ## Related people
 - [[David]] — his father

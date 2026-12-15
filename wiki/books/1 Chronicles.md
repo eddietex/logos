@@ -109,6 +109,19 @@ the chapter ends on *the Kenites who came from Hammath, the father of the house 
 [[Two Calebs - The Son of Hezron and the Son of Jephunneh]] and
 [[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]].
 
+[[David's Sons in Hebron and Jerusalem]] (3:1–9) returns to *David the seventh* and gives his house before his kings:
+six sons born in Hebron, each with an ordinal and a mother, as in 2 Samuel 3:2–5; the reign, *seven years and six
+months* in Hebron and *thirty-three years in Jerusalem* (3:4), without Samuel's *over Judah*, so that this verse and
+29:27 are the book's only notice that David reigned in Hebron before all Israel came to him; and thirteen sons born in
+Jerusalem, four of them *of Bathshua the daughter of Ammiel* — Bathsheba's one appearance in the book, under another
+name and her father's name reversed, with Solomon fourth and first named here. Each group is counted, *six*, *four*,
+*nine*, and the passage ends *besides the sons of the concubines; and Tamar was their sister*. The names differ from
+Samuel's at five points — *Daniel* for Chileab, *Shimea* for Shammua, *Elishama* for Elishua, a second Eliphelet, and
+Nogah — and Chronicles names two sons Elishama and two Eliphelet in one list. Amnon, Absalom, Adonijah, Tamar, and
+Bathshua are named here and nowhere else in 1 Chronicles, and their stories are not told. See
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] and
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -149,7 +162,7 @@ merge, or reorder them freely.
 
 - [x] [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17
 - [x] [[The Clans of Hezron]] — 1 Chronicles 2:18–55
-- [ ] David's Sons in Hebron and Jerusalem — 1 Chronicles 3:1–9
+- [x] [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9
 - [ ] The Kings of Judah and the Line After the Exile — 1 Chronicles 3:10–24
 - [ ] The Clans of Judah and the Prayer of Jabez — 1 Chronicles 4:1–23
 - [ ] The Sons of Simeon — 1 Chronicles 4:24–43
@@ -231,7 +244,9 @@ merge, or reorder them freely.
 - [[Land and Sojourning]] — the hill country of Judah as Caleb's register; Jair's towns taken by Geshur and Aram
   (2:22–55)
 - [[Birthright and the Firstborn]] — Jerahmeel *the firstborn of Hezron* given second, between the halves of Caleb's
-  line (2:25)
+  line (2:25); *the firstborn, Amnon*, and Solomon fourth of four (3:1–5)
+- [[Kingship and Empire]] (3:4) — David's two reigns stated in a genealogy, eight chapters before they are told
+- [[Sexual Sin]] — Bathshua and Tamar named, and 2 Samuel 11 and 13 not told (3:5, 9)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -288,6 +303,13 @@ merge, or reorder them freely.
 - [[Sheshan]] and [[Jarha]] — *no sons, but daughters*; the Egyptian slave (2:31–41)
 - [[Achsah]] — *the daughter of Caleb* (2:49); [[Caleb (son of Jephunneh)]] her father in Joshua and Judges
 - [[Kenites]] — *who came from Hammath, the father of the house of Rechab* (2:55)
+- [[Amnon]], [[Chileab]] (*Daniel*), [[Absalom]], [[Adonijah]], [[Shephatiah (son of David)]], and [[Ithream]] — the
+  six born in Hebron (3:1–3)
+- [[Ahinoam (of Jezreel)]], [[Abigail (wife of David)]], [[Maacah (daughter of Talmai)]], [[Haggith]], [[Abital]], and
+  [[Eglah]] — their mothers; [[Talmai (king of Geshur)]] (3:1–3)
+- [[Bathsheba]] — *Bathshua the daughter of Ammiel* ([[Eliam (father of Bathsheba)]]), mother of four (3:5)
+- [[Nathan (son of David)]] and [[Solomon]] — third and fourth of Bathshua's four; Solomon first named (3:5)
+- [[Tamar (daughter of David)]] — *their sister* (3:9)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -311,3 +333,5 @@ merge, or reorder them freely.
 - [[Bethlehem]] — *Salma the father of Bethlehem*, and a son of Salma (2:51, 54)
 - [[Zorah]], [[Eshtaol]], [[Netophah]], and [[Jabez (place)]] — the families of Kiriath Jearim and of Salma, and the
   scribes (2:53–55)
+- [[Hebron]] and [[Jerusalem]] — the two cities of David's reign and of his sons; Jerusalem first named (3:1–5)
+- [[Geshur]] — *Talmai king of Geshur* (3:2); [[Jezreel (Judah)]] and [[Carmel (Judah)]] in the mothers' gentilics (3:1)

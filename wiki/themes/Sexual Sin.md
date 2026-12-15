@@ -454,6 +454,16 @@ temple. What the women's *hangings* (*bāttîm*, *houses*) were is not said. See
 [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]. Source: stored WEB 1 Kings
 14:24; 15:12; 22:46; 2 Kings 23:7.
 
+### Named and not told — 1 Chronicles 3:5, 9
+
+Chronicles names Bathshua (3:5) and Tamar (3:9) and tells nothing of 2 Samuel 11 or 13: no adultery, no Uriah, no
+rape, no Absalom's revenge. The two women are in the genealogy as a mother of four and a sister. The book names two
+Tamars, Judah's daughter-in-law (2:4) and David's daughter, and tells neither story. See
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:21–22; Absalom and his father's concubines, *in the sight of all Israel*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *Come, lie with me, my sister*; *he forced her, and lay with her*; a
@@ -541,6 +551,7 @@ temple. What the women's *hangings* (*bāttîm*, *houses*) were is not said. See
 - [[Abijam and Asa of Judah]] — 1 Kings 15:12; *He put away the sodomites out of the land*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:46; *The remnant of the sodomites … he put away out of the land*.
 - [[Josiah's Reform]] — 2 Kings 23:7; *the houses of the male shrine prostitutes that were in Yahweh's house*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5, 9; Bathshua and Tamar named, their stories not told.
 
 ## Related themes
 

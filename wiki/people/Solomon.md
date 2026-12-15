@@ -826,6 +826,19 @@ Yahweh's house, and the wall around Jerusalem* (1 Kings 3:1) — are burned and 
 [[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]. Source: stored WEB 1 Kings
 3:1; 7:47; 2 Kings 25:9–10, 16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemma 8010 in 2 Kings only at 21:7; 23:13; 24:13; 25:16.
 
+### Fourth of four — 1 Chronicles 3:5
+
+Solomon is first named in 1 Chronicles at 3:5, fourth of the sons *of Bathshua the daughter of Ammiel* and fourth of
+the second group, with nothing said of him; 3:10 then begins his line, *Solomon's son was Rehoboam*. The book that
+will say *he has chosen Solomon my son* (28:5) and *whom alone God has chosen* (29:1, *ʾeḥāḏ bāḥar-bô*) gives no sign
+of it in the list. 29:1 and 22:5 call him *young and tender* (*naʿar wāraḵ*); Proverbs 4:3 has *tender and an only
+child in the sight of my mother* (*raḵ wᵉyāḥîḏ*). Read as Solomon's own memory, Proverbs 4:3 would disagree with
+*four, of Bathshua*; the wiki's page on it declines that reading ([[Get Wisdom]]), and the observation is only
+recorded.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -912,6 +925,7 @@ Yahweh's house, and the wall around Jerusalem* (1 Kings 3:1) — are burned and 
   [[Rehoboam's Reign in Judah]]
 - His high places before Jerusalem defiled by Josiah — 2 Kings 23:13, [[Josiah's Reform]]
 - His house, Yahweh's house, and the wall around Jerusalem burned and broken down; his bronze broken up, *not weighed* — 2 Kings 25:9–17, [[The Temple Burned]]
+- First named in Chronicles, fourth of Bathshua's four — 1 Chronicles 3:5, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 
@@ -1082,6 +1096,8 @@ Yahweh's house, and the wall around Jerusalem* (1 Kings 3:1) — are burned and 
 - [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]
 - [[The Temple Burned]] — 2 Kings 25:16; *which Solomon had made for Yahweh's house*
 - [[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; *Shimea, Shobab, Nathan, and Solomon, four, of
+  Bathshua*.
 
 ## Related people
 

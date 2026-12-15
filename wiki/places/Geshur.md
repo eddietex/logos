@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Talmai king of Geshur* — 1 Chronicles 3:2
+
+*Absalom the son of Maacah the daughter of Talmai king of Geshur* (3:2): a chapter after Geshur took the towns of Jair
+(2:23), its king's daughter is the mother of David's third son. Absalom's three years in Geshur (2 Samuel 13:37–38)
+are not told in Chronicles.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### *Geshur and Aram took the towns of Jair* — 1 Chronicles 2:23
 
 Geshur appears in Chronicles first as a conqueror: *Geshur and Aram took the towns of Jair from them, with Kenath, and
@@ -94,6 +103,7 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 - [[The Land That Remains]] — Joshua 13:1–7.
 - [[The Kings Struck Down]] — Joshua 12:1–24
 - [[The Clans of Hezron]] — 1 Chronicles 2:23; with Aram, takes the towns of Jair.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:2; *Talmai king of Geshur*.
 
 ## Related places
 - [[Maacath]] — always paired with it on Bashan's border. · [[Bashan]] · [[Argob]]

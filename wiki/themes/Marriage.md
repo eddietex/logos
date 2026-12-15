@@ -809,6 +809,16 @@ Atarah* (2:26). And Sheshan, with no sons, *gave his daughter to Jarha his serva
 married into Judah by his master, to carry the line. None of it is commented on. See [[The Clans of Hezron]]. Source:
 stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Seven mothers and the concubines — 1 Chronicles 3:1–9
+
+Seven of David's wives are named in nine verses, each only as the mother of a son or of four; Abigail is *the
+Carmelitess*, no longer *the wife of Nabal*; Eglah alone is *his wife*. The concubines enter at 3:9 only so that their
+sons can be left out of the count, *besides the sons of the concubines*. Michal, who had no child (2 Samuel 6:23), is
+not named.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1082,6 +1092,7 @@ stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 f
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3–4, 16–17; Shua's daughter, Tamar, Zeruiah, Abigail.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; Hezron at sixty; Caleb's wives and concubines; Sheshan's daughter
   given to his slave.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; seven mothers; *besides the sons of the concubines*.
 
 ## Related themes
 

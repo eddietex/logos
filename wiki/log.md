@@ -42604,3 +42604,69 @@ Deuteronomy 3:4, 13–14; 23:7–8; Joshua 13:30–31; 14:6, 14; 15:13–17, 24,
 1 Kings 4:13; 22:42; 2 Kings 10:15; 25:23; 1 Chronicles 1:8, 11, 35–40, 53; 2:18–55; 3:1–9; 4:1–5, 9–10, 13, 15; 9:16;
 11:30, 40–41; 18:16; 27:13, 15). Micah 5:2 and Psalm 132:6 from the WLC only. `scripts/link-check.sh` clean (baseline
 49 not-yet-started book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 3.1-9 — David's Sons in Hebron and Jerusalem
+
+Unattended (`/ingest auto`). The eighth pericope of [[1 Chronicles]] (8 / 52): the six sons born to David in Hebron, each
+with an ordinal and a mother (3:1–3); *six were born to him in Hebron*, and the reign, *seven years and six months* there
+and *thirty-three years in Jerusalem* (3:4); four sons *of Bathshua the daughter of Ammiel* and nine more born in
+Jerusalem (3:5–8); *besides the sons of the concubines; and Tamar was their sister* (3:9). New passage
+[[David's Sons in Hebron and Jerusalem]]; new connection
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]] (`contrast`, files
+under N): Amnon, Absalom, Adonijah, Tamar, and Bathshua are named in 1 Chronicles only in this list, by lemma count over
+the 39 WLC files, and their stories in 2 Samuel 11 – 1 Kings 2 are not told.
+
+Revised: people [[David]] (an *In 1 Chronicles 3* section), [[Amnon]], [[Ahinoam (of Jezreel)]], [[Chileab]],
+[[Abigail (wife of David)]], [[Absalom]], [[Maacah (daughter of Talmai)]], [[Talmai (king of Geshur)]], [[Adonijah]],
+[[Haggith]], [[Shephatiah (son of David)]], [[Abital]], [[Ithream]], [[Eglah]], [[Bathsheba]],
+[[Eliam (father of Bathsheba)]], [[Nathan (son of David)]], [[Solomon]], and [[Tamar (daughter of David)]] (a section,
+and timeline and appears-in bullets; Tamar's *not yet ingested* timeline entry now linked); places [[Hebron]],
+[[Jerusalem]], [[Geshur]], [[Jezreel (Judah)]], and [[Carmel (Judah)]] (a section and an appears-in bullet each);
+themes [[Names and Naming]], [[Kingship and Empire]], [[Marriage]], [[Birthright and the Firstborn]],
+[[Call and Election]], and [[Sexual Sin]] (a section and a key passage each); connections
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] (its *not yet ingested*
+entry linked; a dated section on the counts, the reign between the groups, *Shimea*, the doubled Elishama and
+Eliphelet, and the *lᵉ-* on Absalom), [[The Number of the Days - David at Ziklag and at Hebron]] and
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] (a passage entry each), and
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] (link); passages
+[[Sons Born to David in Hebron]] and [[David Takes Jerusalem]] (cross-reference added), [[Amnon and Tamar]] and
+[[The Sons of Israel and the Line to David]] (*not yet ingested* entries for 3:9 and 3:5 linked); book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]]
+(8 / 52); people (nineteen rows extended); places (five extended); themes (six extended); connections (one new row in
+I–N; four extended); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 692 passages, 701 people, 726
+places, 88 themes, 1540 connections).
+
+**No new contradiction flagged.** The name differences against 2 Samuel — *Daniel* for Chileab, *Shimea* for Shammua,
+*Elishama* for Elishua, *Bathshua* for Bathsheba, *Ammiel* for Eliam — were all recorded when 2 Samuel 3, 5, and 11 were
+ingested, as differences of name not resolved, and are kept so. The thirteen names against Samuel's eleven, Solomon
+fourth of four with Bathsheba's first son not counted, and *seven years and six months* against 1 Kings 2:11 and
+1 Chronicles 29:27's *seven years* are likewise already on the four-lists and Number of the Days connections; this
+ingest adds detail, not a new tension. **Recorded, not resolved (new)**: Chronicles names two sons Elishama and two
+Eliphelet in one list (3:6, 8); a dead son's name given again and a copying error are both reported, neither adopted.
+**Recorded, nothing built on it**: the *lᵉ-* on Absalom's own name in 3:2 (*lᵉʾaḇšālôm*), where the preposition
+elsewhere in the list marks the mothers. **Reported only**: Proverbs 4:3's *tender and an only child in the sight of
+my mother* would disagree with *four, of Bathshua* if read as Solomon's memory; [[Get Wisdom]] declines that reading,
+and the shared words *raḵ* and *ʾeḥāḏ* / *yāḥîḏ* with 1 Chronicles 22:5 and 29:1 are recorded as the wiki's
+observation.
+
+Judgment calls: boundary 3:1–9 as planned. The WLC has a *sᵉṯûmâ* after 2:55 and 3:4 and a *pᵉṯûḥâ* after 3:9; the
+pericope was not split at 3:4 because 3:9 closes both groups together, and it ends before 3:10 because the royal line
+that follows is a different register, one name to a generation. No boundary redrawn. Title kept from the plan; checked
+against all passage titles, no collision (2 Samuel's is *Sons Born to David in Hebron*). No person page for the nine
+Jerusalem sons who are names only — Shimea/Shammua, Shobab, Ibhar, Elishama, Eliphelet, Nogah, Nepheg, Japhia, Eliada —
+following the decision recorded when 2 Samuel 5 was ingested; [[Japhia (person)]] is the king of Lachish, so a page for
+David's son would need `Japhia (son of David)`, and none is made. Chileab stays filed under the name of 2 Samuel, with
+*Daniel* as an alias, as decided at 2 Samuel 3; no `Daniel (son of David)` page, so no collision with the book
+*Daniel* arises. [[Shua's Daughter]] and [[Shammah (son of Jesse)]] are linked from the passage for the *Bathshua* and
+*Shimea* observations and were not revised. *Jerimoth the son of David* (2 Chronicles 11:18), in none of the four
+lists, is noted on the passage from the WLC and given no page until 2 Chronicles. The new connection's `contrast`
+reading — that Chronicles omits these stories because it presumes Samuel and Kings, or because they do not serve its
+account of the temple — is reported, not adopted.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 3:1–9 word by word, against 2 Samuel
+3:2–5; 5:5, 13–16; 11:3; 13:1; 1 Kings 2:11; 1 Chronicles 14:3–7; 22:5; 29:1, 27; 2 Chronicles 11:18; Proverbs 4:3.
+Lemmas as listed in the passage's Notes, among them 1340 (Bathshua) only 1 Chronicles 3:5, 1339 (Bathsheba) never in
+Chronicles; 3762 (*karmᵉlîṯ*) only 1 Samuel 27:3 and 1 Chronicles 3:1; 5052 (Nogah) only 3:7 and 14:6; 8092 (Shimea)
+at 2:13 and 3:5; 7727 (Shobab) at 2:18 and 3:5; 53, 550, 138, 8559 in 1–2 Chronicles as given on the new connection;
+3389 (Jerusalem) first in 1 Chronicles at 3:4; 3068 and 430 not in 3:1–9. Versification: WEB and WLC agree in 3:1–9.
+WEB from the stored books. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

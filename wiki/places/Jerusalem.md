@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *He reigned thirty-three years in Jerusalem* — 1 Chronicles 3:4–5
+
+The city's first mention in 1 Chronicles: *He reigned thirty-three years in Jerusalem; and these were born to him in
+Jerusalem* (3:4–5), thirteen sons, four of them by Bathshua. The reign in Jerusalem is stated here, in a genealogy,
+eight chapters before the book narrates the taking of the city (11:4–9).
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### The way of the gate — 2 Samuel 15:1–12
 
 Absalom stands *beside the way of the gate* (15:2), the road by which suits came *to the king for judgment*, and wins
@@ -722,6 +731,8 @@ book is set at Riblah, Mizpah, and Babylon (25:20–30, the last two pericopes s
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–15; besieged; *all Jerusalem* carried away
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:4; *eleven years in Jerusalem*; besieged; *the city was broken into*
 - [[The Temple Burned]] — 2 Kings 25:8–21; *came to Jerusalem*; *all the houses of Jerusalem*; *the walls around Jerusalem*
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:4–5; first named in the book; David's thirty-three years
+  and thirteen sons.
 
 ## Related places
 

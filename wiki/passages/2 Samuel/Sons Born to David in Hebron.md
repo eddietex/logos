@@ -198,6 +198,8 @@ will never depart from your house* (12:10, stored WEB; not yet ingested) is stil
 - [[Absalom Kills Amnon]] (2 Samuel 13:23–39) — the third son kills the firstborn and flees to his mother's father,
   Talmai of Geshur
 - [[Absalom's Conspiracy]] (2 Samuel 15:7–12) — Absalom proclaimed king in Hebron, where he was born
+- [[David's Sons in Hebron and Jerusalem]] (1 Chronicles 3:1–9) — the same six, with *Daniel* for Chileab, and the
+  Jerusalem sons after them
 
 ## Notes
 

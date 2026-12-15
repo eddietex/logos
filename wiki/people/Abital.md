@@ -7,6 +7,14 @@ tags: [person]
 
 ## Overview
 
+### Shephatiah's mother — 1 Chronicles 3:3
+
+Ingested now: *Shephatiah of Abital* (3:3), with *lᵉ-* where 2 Samuel 3:4 has *son of*. Still no father, town, or
+people is given.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### Mother of Shephatiah — 2 Samuel 3:4
 
 *The fifth, Shephatiah the son of Abital* (3:4; WLC *ʾăḇîṭāl*). One of [[David]]'s six wives at [[Hebron]], named
@@ -19,9 +27,11 @@ WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events
 - Bears Shephatiah to David at Hebron — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
+- Named as Shephatiah's mother — 1 Chronicles 3:3, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; mother of Shephatiah.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:3; *Shephatiah of Abital*.
 
 ## Related people
 - [[David]] — her husband

@@ -7,6 +7,14 @@ tags: [person]
 
 ## Overview
 
+### Adonijah's mother — 1 Chronicles 3:2
+
+Ingested now: *Adonijah the son of Haggith* (3:2). Chronicles keeps the form in which every list and Kings name her
+son. She is not named again in the book.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### Mother of Adonijah — 2 Samuel 3:4
 
 *The fourth, Adonijah the son of Haggith* (3:4; WLC *ḥaggîṯ*). One of [[David]]'s six wives at [[Hebron]], named
@@ -36,12 +44,14 @@ living. See [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 1:5
 - Bears Adonijah to David at Hebron — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
 - Named as her son exalts himself — 1 Kings 1:5–6, [[Adonijah Exalts Himself]].
 - Named as her son comes to Bathsheba; he is put to death — 1 Kings 2:13–25, [[The Death of Adonijah]].
+- Named as Adonijah's mother — 1 Chronicles 3:2, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; mother of Adonijah.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5; not present; *Adonijah the son of Haggith*.
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:11; *Adonijah the son of Haggith reigns*.
 - [[The Death of Adonijah]] — 1 Kings 2:13; not present; *Adonijah the son of Haggith*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:2; *Adonijah the son of Haggith*.
 
 ## Related people
 - [[David]] — her husband

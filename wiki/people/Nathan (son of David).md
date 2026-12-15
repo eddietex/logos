@@ -38,13 +38,24 @@ Nathan*. If this Nathan, Solomon's full brother (2 Samuel 5:14; 1 Chronicles 3:5
 [[Nathan (prophet)]], the sons of the man who made him king. **Not decided.** See
 [[Solomon's Officials and Provisions]]. Source: stored WEB 2 Samuel 5:14; 1 Kings 4:5.
 
+### Third of Bathshua's four — 1 Chronicles 3:5
+
+Ingested now: *Shimea, Shobab, Nathan, and Solomon, four, of Bathshua the daughter of Ammiel* (3:5). He is third in
+this list as in the others, and only Chronicles makes him Solomon's full brother. 1 Chronicles 3:10–24 follows
+Solomon's line; Luke 3:31 follows his (not yet ingested).
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Born to David in Jerusalem, third of eleven — 2 Samuel 5:14, [[David Takes Jerusalem]].
+- Third of Bathshua's four sons — 1 Chronicles 3:5, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:14; third of the sons born in Jerusalem.
 - [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:5; *the son of Nathan*, twice; this Nathan or the prophet.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; third of *four, of Bathshua*.
 
 ## Related people
 - [[Nathan (prophet)]] — the prophet with the same name, who enters at 7:2; the text does not connect them

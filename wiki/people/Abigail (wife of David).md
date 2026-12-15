@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### *Abigail the Carmelitess* — 1 Chronicles 3:1
+
+*The second, Daniel, of Abigail the Carmelitess* (3:1). Chronicles drops *the wife of Nabal* and gives her the
+feminine gentilic, *hakkarmᵉlîṯ*, which the Hebrew Bible otherwise uses only at 1 Samuel 27:3, *Abigail the
+Carmelitess, Nabal's wife*. Nabal is not named in Chronicles, and neither is anything of 1 Samuel 25. Her son is
+*Daniel*, not *Chileab*; see [[Chileab]]. A second Abigail, David's sister, was named eighteen verses earlier (2:16);
+see [[Abigail (sister of Zeruiah)]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### Mother of Chileab — 2 Samuel 3:3
 
 *And his second, Chileab, of Abigail the wife of Nabal the Carmelite* (3:3). She bears David's second son,
@@ -100,6 +111,8 @@ morphhb), 2026-11-30.
 - Captured by the Amalekites at Ziklag and rescued — 1 Samuel 30:5, 18, [[David Recovers the Captives of Ziklag]].
 - Goes up with David to Hebron — 2 Samuel 2:2, [[David Anointed King over Judah]].
 - Bears David's second son, Chileab (*Daniel* in 1 Chronicles 3:1) — 2 Samuel 3:3, [[Sons Born to David in Hebron]].
+- Named as Daniel's mother, *the Carmelitess*, without Nabal — 1 Chronicles 3:1,
+  [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Abigail the wife of Nabal the Carmelite*, mother of Chileab.
@@ -109,6 +122,7 @@ morphhb), 2026-11-30.
   at Gath.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:3, 14, 18–42; intercepts David, delivers the speech on bloodguilt and a
   sure house, and becomes David's wife after Nabal's death.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1; *of Abigail the Carmelitess*.
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — another woman of the name, mother of Amasa (2 Samuel 17:25)

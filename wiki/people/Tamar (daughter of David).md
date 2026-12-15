@@ -7,6 +7,18 @@ tags: [person]
 
 ## Overview
 
+### *And Tamar was their sister* — 1 Chronicles 3:9
+
+Ingested now: *All these were the sons of David, besides the sons of the concubines; and Tamar was their sister*
+(*wᵉṯāmār ʾăḥôṯām*, 3:9). She is named last, after nineteen sons and the sons not counted, and *their* makes her
+sister to all of them. She is the only daughter of David named anywhere, though *sons and daughters* were born to him
+in Jerusalem (2 Samuel 5:13; 1 Chronicles 14:3). Nothing of 2 Samuel 13 is told in Chronicles. The book names two
+Tamars, Judah's daughter-in-law (2:4) and this one, and tells neither story. See
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### *Absalom the son of David had a beautiful sister* — 2 Samuel 13:1–22
 
 The daughter of [[David]], and the full sister of [[Absalom]]. The text never calls her David's daughter in the chapter
@@ -62,13 +74,14 @@ Source: stored WEB Genesis 37:3; Leviticus 18:9, 11; 20:17; Deuteronomy 22:29; 2
 - Named as the cause of Absalom's hatred — 2 Samuel 13:22, [[Amnon and Tamar]]; and of Amnon's death, 13:32,
   [[Absalom Kills Amnon]].
 - Her name given to Absalom's daughter — 2 Samuel 14:27, [[Absalom Returns to the King]].
-- Listed as the sister of David's sons — 1 Chronicles 3:9 *(not yet ingested; WEB checked)*.
+- Listed as the sister of David's sons — 1 Chronicles 3:9, [[David's Sons in Hebron and Jerusalem]].
 
 ## Appears in
 - [[Absalom Returns to the King]] — 2 Samuel 14:27; not present; Absalom's daughter bears her name.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:32; not present; *determined from the day that he forced his sister Tamar*.
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *No, my brother, do not force me*; *where would I carry my shame?*; *speak to
   the king*; the torn robe; *desolate in her brother Absalom's house*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:9; *and Tamar was their sister*.
 
 ## Related people
 - [[David]] — her father, who sends her to Amnon's house and is *very angry*

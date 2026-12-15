@@ -17,6 +17,9 @@ tags: [connection]
   bible-api.com, 2026-12-01)
 - Compare **1 Chronicles 10:14** *(not yet ingested)* — *he turned the kingdom over to David the son of Jesse*, and
   **1 Chronicles 12:38** — *all the rest also of Israel were of one heart to make David king* (WEB checked).
+- [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:4** — *he reigned there seven years and six months*: one of
+  the two places in Chronicles (with 29:27) that give David years in Hebron before Jerusalem, and it drops 2 Samuel
+  5:5's *over Judah* (ingested 2026-12-14).
 
 ## Analysis
 

@@ -26,7 +26,7 @@ the death of the child. 1 Chronicles 20:1 runs Samuel's first verse straight int
 at Jerusalem. Joab struck Rabbah, and overthrew it* (*wayyak yôʾāḇ ʾeṯ-rabbâ wayyehersehā*, WLC). The adultery, Uriah's
 death, and Nathan's parable are not narrated in Chronicles' account of David's reign (recalled for the rest of
 1 Chronicles, not checked; the gap between 20:1 and 20:2 checked); Bathsheba appears there only as *Bathshua*, mother of
-four sons (1 Chronicles 3:5). See
+four sons (1 Chronicles 3:5, [[David's Sons in Hebron and Jerusalem]]). See
 [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
 
 **Joab's message is missing, and so is David's journey.** Samuel has Joab send messengers, *gather the rest of the

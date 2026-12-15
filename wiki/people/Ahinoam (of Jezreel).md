@@ -7,6 +7,15 @@ tags: [person]
 
 ## Overview
 
+### *Ahinoam the Jezreelitess* — 1 Chronicles 3:1
+
+Chronicles names her once, as Amnon's mother, in the words of 2 Samuel 3:2: *the firstborn, Amnon, of Ahinoam the
+Jezreelitess* (3:1). She is the first of seven mothers the passage names. Her marriage, the flight to Gath, and her
+capture at Ziklag (1 Samuel 25:43; 27:3; 30:5) are not in the book.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### David's wife from Jezreel — 1 Samuel 25:43
 
 *David also took Ahinoam of Jezreel; and they both became his wives* (25:43). She enters in one verse right after
@@ -50,6 +59,7 @@ See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]].
 - Goes up with David to Hebron — 2 Samuel 2:2, [[David Anointed King over Judah]].
 - Bears David's firstborn, Amnon, at Hebron — 2 Samuel 3:2, [[Sons Born to David in Hebron]].
 - Not named; her son forces his half-sister Tamar — 2 Samuel 13:1–22, [[Amnon and Tamar]].
+- Named as Amnon's mother — 1 Chronicles 3:1, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; not named; mother of Amnon.
@@ -58,6 +68,7 @@ See [[David, Nabal, and Abigail]] and [[David Among the Philistines at Ziklag]].
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:5, 18; *Ahinoam the Jezreelitess*, taken captive and rescued.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:3; *Ahinoam the Jezreelitess*, living with David at Gath.
 - [[David, Nabal, and Abigail]] — 1 Samuel 25:43; taken by David as wife alongside Abigail.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1; *of Ahinoam the Jezreelitess*.
 
 ## Related people
 - [[David]] — her husband (25:43)

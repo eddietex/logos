@@ -7,6 +7,18 @@ tags: [person]
 
 ## Overview
 
+### *The third, Absalom* — 1 Chronicles 3:2
+
+*The third, Absalom the son of Maacah the daughter of Talmai king of Geshur* (3:2), as in 2 Samuel 3:3, with one
+difference: the Hebrew sets *lᵉ-*, *of*, on Absalom's own name, *lᵉʾaḇšālôm*, where elsewhere in the list it marks the
+mothers; the WEB does not render it, and the wiki builds nothing on it. This is the only place 1 Chronicles names him.
+His revenge on Amnon, his exile, his revolt, and his death are not told in the book; Chronicles' only other mention of
+him is as the father of Maacah, Rehoboam's wife (2 Chronicles 11:20–21, WLC; not yet ingested). See
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### David's third son, a king's grandson — 2 Samuel 3:3
 
 *The third, Absalom the son of Maacah the daughter of Talmai king of Geshur* (3:3). *Wəhaššəlîšî ʾaḇšālôm
@@ -283,6 +295,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - Named as the brother Adonijah was *born after*, and whose outfit he repeats — 1 Kings 1:5–6, [[Adonijah Exalts Himself]].
 - Named for the last time in David's mouth, *when I fled from Absalom your brother* — 1 Kings 2:7, [[David's Charge to Solomon]].
 - Named for the last time in Kings, *although he didn't follow Absalom* — 1 Kings 2:28, [[Abiathar Banished and Joab Killed]].
+- Listed third of David's sons; the only mention in 1 Chronicles — 1 Chronicles 3:2,
+  [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:5–6; not present; *he was born after Absalom*.
@@ -318,6 +332,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28; not present; *Joab had followed Adonijah, although he didn't
   follow Absalom*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:2, 10; *Maacah the daughter of Abishalom*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:2; *the third, Absalom the son of Maacah the daughter of
+  Talmai king of Geshur*.
 
 ## Related people
 - [[Amasa]] — his commander, in Joab's place (17:25)

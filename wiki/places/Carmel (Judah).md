@@ -43,6 +43,14 @@ Source: stored WEB 2 Samuel 3:3. Hebrew WLC (OpenScriptures morphhb), 2026-11-30
 *Hezro the Carmelite* (written *Hezro*, read *Hezrai*, WLC) is among David's Thirty (2 Samuel 23:35), from the town of
 Nabal and Abigail. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:35.
 
+### *The Carmelitess* — 1 Chronicles 3:1
+
+Ingested now: *Abigail the Carmelitess* (3:1). The feminine gentilic, *hakkarmᵉlîṯ*, occurs elsewhere only at 1 Samuel
+27:3; 2 Samuel 3:3 gives the masculine to Nabal, *the Carmelite*, and Chronicles drops him.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:35; *Hezro the Carmelite*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:3; *Abigail the wife of Nabal the Carmelite*, mother of Chileab.
@@ -51,6 +59,7 @@ Nabal and Abigail. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored
   fetch Abigail.
 - [[Saul Rejected over Amalek]] — 1 Samuel 15:12; presumably, where Saul sets up a monument for himself.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1; *Abigail the Carmelitess*.
 
 ## Related places
 - [[Maon]] · [[Ziph (hill country)]] — listed beside it (15:55).

@@ -1630,6 +1630,22 @@ Israel's to be given in the book: Judah taken first of the twelve, Ram first of 
 him but on his sisters' four sons, the commanders of his reign (2:16–17). See
 [[Gathered from Seven Books - The Sources of 1 Chronicles 2.1-17]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+## In 1 Chronicles 3
+
+*Now these were the sons of David* (3:1). Chapter 3 gives David's house before it gives his kings: six sons born in
+[[Hebron]], each with an ordinal and a mother, *six were born to him in Hebron*; the years of the reign, *seven years
+and six months* there and *thirty-three years in Jerusalem* (3:4); four sons *of Bathshua the daughter of Ammiel* and
+nine more born in [[Jerusalem]]; *besides the sons of the concubines; and Tamar was their sister* (3:9). The lists of
+2 Samuel 3:2–5 and 5:14–16 are joined and counted — six, four, nine — with differences of name recorded on
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]]. 3:4 drops 2 Samuel
+5:5's *over Judah* and *over all Israel and Judah*: Chronicles will narrate no reign over Judah alone, and this verse
+and 29:27 are the only places the book says he reigned in Hebron before Jerusalem. Amnon, Absalom, Adonijah, Tamar,
+and Bathshua are named here and nowhere else in 1 Chronicles; see
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1837,6 +1853,8 @@ him but on his sisters' four sons, the commanders of his reign (2:16–17). See
   [[The Death of Solomon]].
 - 2 Kings 11:10 — his spears and shields, kept in Yahweh's house, arm the guard that crowns Joash. [[Athaliah Overthrown and Joash Crowned]]
 - First named in Chronicles, *David the seventh* son of Jesse — 1 Chronicles 2:15, — [[The Sons of Israel and the Line to David]]
+- Nineteen sons and a daughter named, by the cities of his reign; *seven years and six months* in Hebron,
+  *thirty-three years* in Jerusalem — 1 Chronicles 3:1–9, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2039,6 +2057,8 @@ him but on his sisters' four sons, the commanders of his reign (2:16–17). See
 - [[Manasseh King of Judah]] — 2 Kings 21:7; *the house of which Yahweh said to David and to Solomon his son* — the promise of the name, quoted over Manasseh's image
 - [[The Book of the Law Found]] — 2 Kings 22:2; Josiah *walked in all the way of David his father*
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:9–17; *David the seventh*; his sisters and their sons.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; *these were the sons of David*; the reign's two
+  cities and two lengths.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

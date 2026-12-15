@@ -530,6 +530,15 @@ the others wait: Judah, fourth of the twelve, is taken first; Ram, Hezron's seco
 and David is the last of Jesse's seven, numbered. The observation is the wiki's. See
 [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Not marked in the list — 1 Chronicles 3:5
+
+Solomon is first named in Chronicles as the last of four sons of Bathshua (3:5), with nothing said of him. The book
+that will call him the son God chose *alone* (29:1) and *of all my sons* (28:5) does not mark the choice where it
+first names him. The election is told, not registered.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -725,6 +734,7 @@ and David is the last of Jesse's seven, numbered. The observation is the wiki's.
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; the line from Shem narrowed to Abram alone, with no call narrated.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; Isaac named first and taken last, after Ishmael's and Keturah's lines are closed.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–15; the chosen line first; David *the seventh*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; Solomon fourth of four, unmarked.
 
 ## Related themes
 

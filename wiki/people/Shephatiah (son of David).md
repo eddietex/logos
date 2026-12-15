@@ -7,6 +7,14 @@ tags: [person]
 
 ## Overview
 
+### *The fifth, Shephatiah of Abital* — 1 Chronicles 3:3
+
+Ingested now: *the fifth, Shephatiah of Abital* (3:3) — *lᵉ-*, *of*, where 2 Samuel 3:4 has *son of*, bringing him
+into the pattern of the first, second, and sixth sons. Nothing else of him is told.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### David's fifth son — 2 Samuel 3:4
 
 *And the fifth, Shephatiah the son of Abital* (3:4; WLC *wəhaḥămîšî šəp̄aṭyâ ḇen-ʾăḇîṭāl*). The fifth son born to
@@ -23,9 +31,11 @@ WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events
 - Born at Hebron, David's fifth son, of Abital — 2 Samuel 3:4, [[Sons Born to David in Hebron]].
+- Listed fifth — 1 Chronicles 3:3, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; *the fifth, Shephatiah the son of Abital*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:3; *the fifth, Shephatiah of Abital*.
 
 ## Related people
 - [[David]] — his father

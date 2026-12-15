@@ -10,7 +10,7 @@ tags: [connection]
 - [[Sons Born to David in Hebron]] — **2 Samuel 3:2–5** — six sons born in Hebron, each with his mother.
 - [[David Takes Jerusalem]] — **2 Samuel 5:13–16** — *David took more concubines and wives for himself out of
   Jerusalem … These are the names of those who were born to him in Jerusalem* — eleven names.
-- **1 Chronicles 3:1–9** *(not yet ingested; WEB checked)* — both groups together: six in Hebron, *four, of Bathshua the
+- [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:1–9** — both groups together: six in Hebron, *four, of Bathshua the
   daughter of Ammiel*, then nine more; *besides the sons of the concubines; and Tamar was their sister*.
 - **1 Chronicles 14:3–7** *(not yet ingested; WEB checked)* — the Jerusalem sons again, thirteen names.
 
@@ -71,6 +71,27 @@ unnamed first son of Bathsheba (11:27; 12:15–18), whom none of the four lists 
 Solomon, and does not say whether Shammua, Shobab, and Nathan were born before or after. Whether the dead child is
 missing from Chronicles' count, or Chronicles orders the sons other than by birth, is not stated and not resolved. See
 [[The Death of Bathsheba's Child]] and [[Bathsheba's First Son]]. Source: stored WEB 2 Samuel 5:14; 11:27; 12:15–25.
+
+### 1 Chronicles 3:1–9 ingested (added 2026-12-14)
+
+Read word by word against 2 Samuel in [[David's Sons in Hebron and Jerusalem]]. Five details added to the tables above,
+none of which changes them:
+
+- **The counts.** Chronicles numbers each group — *six* (3:4), *four* (3:5), *nine* (3:8) — nineteen in all; no other
+  list counts.
+- **The reign between the groups.** 3:4 sets *seven years and six months* and *thirty-three years* between the Hebron and
+  Jerusalem sons, and drops 2 Samuel 5:5's *over Judah* and *over all Israel and Judah*.
+- ***Shimea*** (3:5) is the lemma Chronicles uses for David's brother at 2:13, so a brother and a son bear one name in
+  its spelling.
+- **Elishama twice, Eliphelet twice.** 3:6 has *Elishama* where 2 Samuel 5:15 and 1 Chronicles 14:5 have *Elishua*; the
+  list then names *Elishama* again at 3:8, and *Eliphelet* at 3:6 and 3:8. A second son given a dead brother's name,
+  and a copying error, are both reported; neither is adopted.
+- **The *lᵉ-* on Absalom.** 3:2 has *lᵉʾaḇšālôm*, *of Absalom*, where the preposition elsewhere in the list marks the
+  mother. Recorded; nothing built on it.
+
+Amnon, Absalom, Adonijah, Tamar, and Bathshua appear in 1 Chronicles only in this list; see
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]]. Source: stored WEB
+1 Chronicles 3:1–9; 14:3–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Significance
 

@@ -13,6 +13,9 @@ tags: [connection]
   Judah was seven years and six months.*
 - [[David King over All Israel]] — **2 Samuel 5:5** — *In Hebron he reigned over Judah seven years and six months; and in
   Jerusalem he reigned thirty-three years over all Israel and Judah.*
+- [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:4** — *six were born to him in Hebron; and he reigned there
+  seven years and six months. He reigned thirty-three years in Jerusalem* — the figures of 5:5 without *over Judah* or
+  *over all Israel and Judah*.
 
 ## Analysis
 

@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### *The firstborn, Amnon* — 1 Chronicles 3:1
+
+*The firstborn, Amnon, of Ahinoam the Jezreelitess* (3:1), word for word with 2 Samuel 3:2 but for the heading. This
+is the one place 1 Chronicles names him — the Amnon of 4:20 is a Judahite of another line — and nothing of 2 Samuel 13
+is told: not Tamar's rape, not his death at Absalom's feast. Chronicles keeps his name, his mother, and his place as
+firstborn. See [[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### David's firstborn — 2 Samuel 3:2
 
 *Sons were born to David in Hebron. His firstborn was Amnon, of Ahinoam the Jezreelitess* (3:2). *Bəḵōrô ʾamnôn
@@ -67,6 +77,8 @@ Source: stored WEB 1 Samuel 25:36; 2 Samuel 12:10; 13:23–39. Hebrew WLC (OpenS
 - Feigns sickness, rapes his half-sister Tamar, and has her put out — 2 Samuel 13:1–22, [[Amnon and Tamar]].
 - Killed at Absalom's order at the sheep-shearing, *when his heart is merry with wine* — 2 Samuel 13:23–29,
   [[Absalom Kills Amnon]].
+- Listed first of David's sons, *the firstborn*, and not again in the book — 1 Chronicles 3:1,
+  [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Absalom Kills Amnon]] — 2 Samuel 13:26–39; sent to the feast; killed *when his heart is merry with wine*; *Amnon
@@ -74,6 +86,7 @@ Source: stored WEB 1 Samuel 25:36; 2 Samuel 12:10; 13:23–39. Hebrew WLC (OpenS
 - [[Amnon and Tamar]] — 2 Samuel 13:1–22; *loved her*; *pretend to be sick*; *he forced her*; *hated her with
   exceedingly great hatred*.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2; *his firstborn was Amnon, of Ahinoam the Jezreelitess*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1; *the firstborn, Amnon, of Ahinoam the Jezreelitess*.
 
 ## Related people
 - [[David]] — his father

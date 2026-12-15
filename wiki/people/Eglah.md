@@ -7,6 +7,14 @@ tags: [person]
 
 ## Overview
 
+### *Eglah his wife* — 1 Chronicles 3:3
+
+Ingested now: *Ithream by Eglah his wife* (3:3), *ʾištô*, where 2 Samuel 3:5 has *ʾēšeṯ dāwiḏ*, *David's wife*. In
+both lists she is the one mother called a wife, though all six were.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### *David's wife* — 2 Samuel 3:5
 
 *The sixth, Ithream, of Eglah, David's wife* (3:5; WLC *ləʿeḡlâ ʾēšeṯ dāwiḏ*). The sixth of the mothers in
@@ -23,9 +31,11 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 ## Timeline / key events
 - Bears Ithream to David at Hebron — 2 Samuel 3:5, [[Sons Born to David in Hebron]].
+- Named as Ithream's mother, *his wife* — 1 Chronicles 3:3, [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:5; *Eglah, David's wife*, mother of Ithream.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:3; *by Eglah his wife*.
 
 ## Related people
 - [[David]] — her husband

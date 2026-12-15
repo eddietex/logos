@@ -766,6 +766,17 @@ before it is a man whose mother named him for her pain (4:9). The man of 2:9, *C
 [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
 
+### Two names for one son — 1 Chronicles 3:1–9
+
+The list of David's sons in Chronicles differs from Samuel's in a name at almost every turn: *Daniel* for *Chileab*
+(3:1); *Shimea* for *Shammua* (3:5), the name Chronicles gave David's third brother at 2:13; *Elishama* for *Elishua*
+(3:6), so that two sons in one list are Elishama and two Eliphelet; *Eliada* here and *Beeliada* at 14:7, *ʾēl* and
+*baʿal*; *Bathshua the daughter of Ammiel* for *Bathsheba, the daughter of Eliam*, the father's two elements reversed.
+None is explained, and the wiki records them without choosing.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1010,6 +1021,8 @@ before it is a man whose mother named him for her pain (4:9). The man of 2:9, *C
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; nine names a letter apart from Genesis 36; a Saul in Edom; Timna among the sons.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17; *Achar, troubler*; five spellings against the sources.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; *the father of* a town; Ephrath a woman; Jabez a town.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; Daniel and Chileab; Shimea; two Elishamas; Bathshua
+  and Ammiel.
 
 ## Related themes
 

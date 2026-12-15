@@ -276,6 +276,16 @@ of Jerahmeel (2:25, 27), *Mesha his firstborn*, Caleb's (2:42), *Hur, the firstb
 [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
 
+### *The firstborn, Amnon* — 1 Chronicles 3:1–9
+
+*The firstborn, Amnon* (3:1) heads the list, and every son after him has an ordinal to the sixth. The son who will
+reign is fourth of Bathshua's four and fourth of the second group, and the list says nothing to set him apart: in
+Chronicles the firstborn's place is kept in the register and passed over in the narrative, where *he has chosen
+Solomon my son* (28:5).
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -451,6 +461,7 @@ of Jerahmeel (2:25, 27), *Mesha his firstborn*, Caleb's (2:42), *Hur, the firstb
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:9, 12; *a double portion of your spirit*, the firstborn's share; *My father, my father*.
 - [[The Clans of Hezron]] — 1 Chronicles 2:25; Hezron's firstborn given second, between the halves of the youngest's
   line.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–5; Amnon *the firstborn*; Solomon fourth of four.
 
 ## Related themes
 

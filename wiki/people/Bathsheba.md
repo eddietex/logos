@@ -102,6 +102,21 @@ Samuel 16:4. Psalm 110:1 and 2 Kings 24:15 checked at bible-api.com (`translatio
 Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 15–25; 1 Samuel 1:20; Genesis 24:16; Leviticus 15:19–28. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
+### *Bathshua the daughter of Ammiel* — 1 Chronicles 3:5
+
+Ingested now. *Shimea, Shobab, Nathan, and Solomon, four, of Bathshua the daughter of Ammiel* (3:5). *Baṯ-šûaʿ* (lemma
+1340) occurs only here; *baṯ-šeḇaʿ* (1339) never occurs in Chronicles; this verse is her one appearance in the book.
+Three things follow, and none is resolved: her name and her father's differ from 2 Samuel 11:3 (*šûaʿ* for *šeḇaʿ*,
+one letter; *ʿammîʾēl* for *ʾĕlîʿām*, the same elements reversed); she is given four sons, which Samuel does not say,
+and Solomon is the fourth, with the child who died (12:15–18) not counted; and her name has the consonants of
+*baṯ-šûaʿ*, the Canaanite mother of Judah's sons at 2:3, if that is a name. Uriah, the adultery, Nathan's parable, and
+her part in Solomon's accession are not told in Chronicles. See
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]] and
+[[Shua's Daughter]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Seen bathing from the king's roof; identified as Eliam's daughter and Uriah's wife — 2 Samuel 11:2–3
 - Taken by David; *purified from her uncleanness*; returns to her house — 11:4
@@ -114,6 +129,8 @@ morphhb), 2026-12-09.
   Solomon will reign *in my place* — 1 Kings 1:11–31
 - Asked by Adonijah to speak for him; carries his request for Abishag to Solomon, who bows to her and seats her at his
   right hand, then refuses her — 1 Kings 2:13–25
+- Named *Bathshua the daughter of Ammiel*, mother of four sons, her one appearance in Chronicles — 1 Chronicles 3:5,
+  [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[David and Bathsheba]] — 2 Samuel 11:2–5, 26–27; seen, taken, *I am with child*; mourns Uriah; becomes David's wife.
@@ -127,6 +144,7 @@ morphhb), 2026-12-09.
   throne *for the king's mother*, *on his right hand*; *one small petition*.
 - [[The Queen Mother - 1 Kings 15.13, 2 Kings 10.13, and Jeremiah 13.18]] — the throne at the king's right hand (1
   Kings 2:19), the office before its name.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; *four, of Bathshua the daughter of Ammiel*.
 
 ## Related people
 - [[David]] — who takes her, and later marries her (11:4, 27)

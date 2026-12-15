@@ -372,7 +372,7 @@ does not judge any of them aloud; the words, *folly*, *force*, *hate*, *desolate
 - [[Absalom Kills Amnon]] (2 Samuel 13:23–39) — *after two full years*; Amnon killed; *determined from the day that he
   forced his sister Tamar* (13:32); *don't let my lord the king take the thing to his heart* (13:33)
 - [[Absalom Returns to the King]] (2 Samuel 14:27) — Absalom's daughter Tamar, *a woman with a beautiful face*
-- 1 Chronicles 3:9 *(not yet ingested; WEB checked)* — *and Tamar was their sister*
+- [[David's Sons in Hebron and Jerusalem]] (1 Chronicles 3:9) — *and Tamar was their sister*
 - Jeremiah 2:37 *(not yet ingested; WEB checked)* — *your hands on your head*
 
 ## Notes

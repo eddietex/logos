@@ -2055,6 +2055,16 @@ own reason at 5:2, *Judah prevailed above his brothers, and from him came the pr
 children of Judah* (2:10). The first kings in the book were Edom's (1:43); the line of Israel's king ends
 two dozen verses later, on *David the seventh*. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### The reign stated in the genealogy — 1 Chronicles 3:1–9
+
+Chronicles gives David's reign its two cities and two lengths in a register of his sons — *he reigned there seven
+years and six months. He reigned thirty-three years in Jerusalem* (3:4) — eight chapters before it narrates the reign.
+It drops 2 Samuel 5:5's *over Judah* and *over all Israel and Judah*, and its narrative will have no reign over Judah
+alone. The king's house is laid out by its mothers and its sons before it is laid out by its kings (3:10–24).
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2464,6 +2474,7 @@ two dozen verses later, on *David the seventh*. See [[The Sons of Israel and the
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:10; Nimrod's *he began to be a mighty one* kept, his kingdom (Genesis 10:10–12) dropped.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43–51; eight kings of Edom *before any king reigned over the children of Israel*, the first kings in the book.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17; Judah first of the twelve, and the line to David first in Judah.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:4; the reign's two cities and two lengths, in a genealogy.
 
 ## Related themes
 

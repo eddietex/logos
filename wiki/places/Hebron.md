@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *Born to him in Hebron* — 1 Chronicles 3:1–4
+
+*These were the sons of David, who were born to him in Hebron … six were born to him in Hebron; and he reigned there
+seven years and six months* (3:1, 4). The city frames the first group of David's sons twice, and the length of the
+reign there follows them. 2 Samuel 5:5 says *In Hebron he reigned over Judah*; 3:4 drops *over Judah*, and Chronicles'
+narrative will bring all Israel to David at Hebron at once (11:1–3). This verse and 29:27 are the only places in the
+book that give David's years in Hebron.
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### *The sons of Hebron* — 1 Chronicles 2:42–43
 
 *Mareshah the father of Hebron. The sons of Hebron: Korah, Tappuah, Rekem, and Shema* (2:42–43). In Caleb son of
@@ -305,6 +316,8 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 - [[The Clans of Hezron]] — 1 Chronicles 2:42–43; Hebron a son of Mareshah, with four sons, in the line of Caleb son
   of Hezron.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–4; six sons born in Hebron; *he reigned there seven
+  years and six months*.
 
 ## Related places
 

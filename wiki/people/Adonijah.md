@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### *The fourth, Adonijah the son of Haggith* — 1 Chronicles 3:2
+
+Ingested now: *the fourth, Adonijah the son of Haggith* (3:2), as in 2 Samuel 3:4. This is the only place 1 Chronicles
+names him; the Adonijah of 2 Chronicles 17:8 is a Levite. His claim to the throne, the feast at En Rogel, the request
+for Abishag, and his death (1 Kings 1–2) are not told: in Chronicles David makes Solomon king *when he was old and
+full of days* (23:1), with no rival named. See
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
+
+See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### David's fourth son — 2 Samuel 3:4
 
 *And the fourth, Adonijah the son of Haggith* (3:4; WLC *wəhārəḇîʿî ʾăḏōnîyâ ḇen-ḥaggîṯ*). The fourth son born to
@@ -111,6 +122,8 @@ He is the third son of David to die by violence, after Amnon and Absalom (2 Samu
   oath, is spared on a condition, and sent home — 1 Kings 1:41–53, [[Adonijah Takes Hold of the Altar]].
 - Asks Bathsheba to ask Solomon for Abishag as wife; Solomon swears he will die *today*, and Benaiah kills him — 1
   Kings 2:13–25, [[The Death of Adonijah]].
+- Listed fourth of David's sons; the only mention in 1 Chronicles — 1 Chronicles 3:2,
+  [[David's Sons in Hebron and Jerusalem]]
 
 ## Appears in
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:4; *the fourth, Adonijah the son of Haggith*.
@@ -122,6 +135,7 @@ He is the third son of David to die by violence, after Amnon and Absalom (2 Samu
 - [[The Death of Adonijah]] — 1 Kings 2:13–25; *Do you come peaceably?*; *the kingdom was mine … for it was his from
   Yahweh*; *that he give me Abishag the Shunammite as wife*; *he fell on him, so that he died*.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:28; dead; *Joab had followed Adonijah*.
+- [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:2; *the fourth, Adonijah the son of Haggith*.
 
 ## Related people
 - [[David]] — his father
