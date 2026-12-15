@@ -37,17 +37,30 @@ deep entirely through women: *"the daughter of Matred, the daughter of Mezahab."
 the Hebrew Bible is traced that way.** Genesis supplies it for the wife of a foreign king in the last
 verse of a register and never explains why.
 
+## In 1 Chronicles 1
+
+Three things change in 1:50–51. The name is *hăḏaḏ*, *Hadad*; the city is *pāʿî*, *Pai*, for Genesis' *pāʿû*; and a
+sentence is added, *wayyāmāṯ hăḏāḏ*, *Then Hadad died*. The patronymic of Baal Hanan, given twice in Genesis 36:38–39, is
+given once. The two letter changes are of the kind found throughout the chapter — *dalet* for *resh*, *yod* for *waw* —
+and which form is original is not decided here; this page's reading above, that the theophoric *Hadad* is probably
+original, is its own and is not strengthened or weakened by Chronicles, which may have read *Hadad* or written it.
+After the added death a *sᵉṯûmâ*, and then *and the chiefs of Edom were*: whether the chiefs are meant to follow the kings
+in time, or the verb only opens the list, is reported and not decided. *The Chronicler noticed and fixed it*, above, is
+likewise a reading; Chronicles gives no reason for the added sentence. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Succeeds Baal Hanan the son of Achbor — Genesis 36:39
 - His city is Pau (or Pai, 1 Chronicles 1:50), named once and unlocated — Genesis 36:39
 - His wife is [[Mehetabel]], daughter of Matred, daughter of Mezahab — Genesis 36:39
-- Given a death notice only in the Chronicler's copy — 1 Chronicles 1:50–51
+- Given a death notice only in the Chronicler's copy, as *Hadad* of *Pai* — 1 Chronicles 1:50–51,
+  [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
 - [[The Descendants of Esau]] — Genesis 36:39; **the last king, the open end of the list, and the
   only verse in the chapter that names a woman's mother**
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:50–51; *Hadad*, of *Pai*, and the only king the Chronicler adds a death for.
 
 ## Related people
 

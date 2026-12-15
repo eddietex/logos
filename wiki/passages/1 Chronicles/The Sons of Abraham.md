@@ -200,7 +200,7 @@ the two places in Genesis' material where he acts, and both are in the dropped v
 - **Genesis 32:28; 35:10** — the two namings of Israel — [[Wrestling at the Jabbok]]
 - **1 Chronicles 1:9, 22** — Sheba and Dedan under Raamah, Sheba under Joktan — [[The Sons of Japheth, Ham, and Shem]]
 - **1 Chronicles 1:27** — *Abram (also called Abraham)* — [[Abram, Also Called Abraham]]
-- **1 Chronicles 1:35–54** — the sons of Esau, Seir, and the kings of Edom *(not yet ingested)*
+- **1 Chronicles 1:35–54** — the sons of Esau, Seir, and the kings of Edom — [[The Sons of Esau and the Kings of Edom]]
 - **1 Chronicles 2:1** — *These are the sons of Israel* *(not yet ingested)*
 - **1 Chronicles 4:25; 5:19** — Mibsam and Mishma in Simeon; Jetur and Naphish fought *(not yet ingested)*
 - **Isaiah 60:6–7** — Midian, Ephah, Sheba, Kedar, Nebaioth — [[Abraham's Other Sons in Isaiah 60]]

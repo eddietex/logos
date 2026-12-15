@@ -784,6 +784,14 @@ woman the book names. Hagar, whom Genesis called *his wife* (16:3) and *this ser
 Ishmael's twelve are given without a mother; Sarah is not named for Isaac. See [[The Sons of Abraham]] and [[Keturah]].
 Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Esau's wives not named — 1 Chronicles 1:35–54
+
+Genesis 36 opens with Esau's three wives and counts his sons and grandsons by their mothers; Chronicles names none of
+the wives and no mother. The contradiction between the wives' names in Genesis 26:34, 28:9, and 36:2–3 therefore has no
+third witness in Chronicles. What Chronicles keeps of the women of Genesis 36 is Timna — moved, at 1:36, into the list of
+Eliphaz's sons — and Mehetabel, the queen, with her two-generation pedigree through women (1:50); *Oholibamah* survives
+only as a chief (1:52). See [[The Sons of Esau and the Kings of Edom]] and [[The Names of Esau's Wives - Genesis 26 and Genesis 36]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1053,6 +1061,7 @@ Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenSc
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *for he married Ahab's daughter*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:27; *for he was the son-in-law of Ahab's house*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:32; Keturah *Abraham's concubine*, and the other two women of his house not named.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Esau's wives and every mother dropped; Timna and Mehetabel kept.
 
 ## Related themes
 

@@ -737,6 +737,15 @@ Other names in these seven verses repeat names already in the chapter: *Hanoch* 
 *Enoch* at 1:3, and *Sheba and Dedan* close 1:32 in the same words that closed 1:9, under Jokshan where they had been
 under Raamah. See [[The Sons of Abraham]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Zepho* and *Zephi*, *Hadar* and *Hadad* — 1 Chronicles 1:35–54
+
+Chronicles copies the names of Genesis 36 with nine single-letter differences, all within two pairs of letters that look
+alike in the square script: *waw* and *yod* (*Zepho*/*Zephi*, *Hemam*/*Homam*, *Alvan*/*Alian*, *Shepho*/*Shephi*,
+*Akan*/*Jaakan*, *Pau*/*Pai*, and *Alvah*, written *ʿlyh* at 1:51) and *dalet* and *resh* (*Hemdan*/*Hamran*,
+*Hadar*/*Hadad*). The changes run both ways, and which form is original is not decided. The sixth king of Edom is
+*šāʾûl*, the name of Israel's first king, which the WEB distinguishes as *Shaul* and the Hebrew does not; and Timna, a
+concubine in Genesis 36:12, stands in a list of sons at 1:36. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -978,6 +987,7 @@ under Raamah. See [[The Sons of Abraham]]. Source: stored WEB 1 Chronicles 1:28�
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; seventy names, seven spelled or given differently, and Peleg's naming kept.
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; ten names, and *Abram (also called Abraham)*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; *Israel*, never *Jacob*; Hanoch with Enoch's name; Sheba and Dedan in two lines.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; nine names a letter apart from Genesis 36; a Saul in Edom; Timna among the sons.
 
 ## Related themes
 

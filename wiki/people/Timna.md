@@ -51,12 +51,33 @@ they should not have rejected her."* **It is midrash, not exegesis**, and the wi
 reading rather than as a fact. Its interest is that it is one of the few places the tradition treats
 Amalek's existence as somebody's fault other than Amalek's.
 
+## In 1 Chronicles 1: among the sons
+
+**Flagged contradiction.** This page's timeline said, before 1 Chronicles was ingested, that the Chronicler repeats *the
+same three entries* (1:36, 39, 51). Two of them are the same. The first is not:
+
+> **1:36** The sons of Eliphaz: Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek.
+
+Genesis 36:12 makes Timna Eliphaz's *pîleḡeš*, *concubine*, and Amalek's mother. Chronicles sets *wᵉṯimnāʿ*,
+*and Timna*, sixth in a list of *the sons of Eliphaz*, immediately before Amalek, with no word for *concubine* and no
+mother for anyone. Two readings are reported and neither is adopted:
+
+- Chronicles has compressed Genesis 36:12 to its two names, as it compresses every sentence of Genesis 36, and the
+  mother's name stands beside her son's in the list — Genesis' account kept, in Chronicles' shorthand.
+- Chronicles knows a Timna who was a son, or a clan, of Eliphaz, as *chief Timna* (1:51; Genesis 36:40) heads the last
+  list of chiefs.
+
+Genesis 36:12 supports the first reading; the wording of 1:36 supports the second. The other two entries are copied
+unchanged — *and Timna was Lotan's sister* (1:39), *chief Timna* (1:51) — so the name stands three times in the chapter in
+both books. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Sister of Lotan, firstborn of [[Seir the Horite]] — Genesis 36:22
 - Concubine to [[Eliphaz (son of Esau)]]; bears [[Amalek]] — Genesis 36:12
 - Listed among the chiefs of Edom *according to their habitations* — Genesis 36:40
-- The same three entries repeated in the Chronicler's copy — 1 Chronicles 1:36, 39, 51
+- The three entries in the Chronicler's copy, the first changed: Timna listed among *the sons of Eliphaz* —
+  1 Chronicles 1:36, 39, 51, [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
@@ -64,6 +85,8 @@ Amalek's existence as somebody's fault other than Amalek's.
   speech and no act.** She is the point at which the chapter's two families — Esau's incomers and
   the Horites they displaced — are recorded as having merged, and she is the mother of the nation
   Israel is told to blot out
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:36, 39, 51; among Eliphaz's sons, Lotan's sister, and a chief; the first
+  against Genesis 36:12, flagged above
 
 ## Related people
 

@@ -52,13 +52,23 @@ an author placing a wisdom debate outside Israel would reach for exactly these n
 son at 36:5, 14, and 18. The Samaritan Pentateuch and part of the Greek tradition do not have him
 there. The passage page records the doubling rather than choosing between the lists.
 
+## In 1 Chronicles 1
+
+*The sons of Eliphaz: Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek* (1:36). Genesis gives him five sons and a
+concubine who bore him Amalek (36:11–12); Chronicles gives him seven names in one list, with Timna sixth, and no mother
+for any of them. The disagreement over Timna is flagged on [[Timna]] and not resolved. *Zepho* is *Zephi*, a final
+*waw* written as *yod*. Kenaz is named again among the chiefs of Edom (1:53), and the name recurs in Judah, *The sons of
+Kenaz: Othniel and Seraiah* (4:13). The fourteen chiefs of 36:15–19, among them his seven, are not copied. See [[The Sons of Esau and the Kings of Edom]].
+Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born in Canaan to Esau and [[Adah (wife of Esau)]], Esau's firstborn — Genesis 36:4, 15
 - Father of Teman, Omar, Zepho, Gatam, and Kenaz — Genesis 36:11
 - [[Timna]] bears him [[Amalek]] — Genesis 36:12
 - His line resolved into seven chiefs in the land of Edom — Genesis 36:15–16
-- Copied by the Chronicler — 1 Chronicles 1:35–36
+- Seven names under him in the Chronicler's copy, Timna and Amalek last — 1 Chronicles 1:35–36,
+  [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
@@ -66,6 +76,7 @@ there. The passage page records the doubling rather than choosing between the li
   over, and entirely without incident.** His branch supplies the chapter's two consequential names —
   Teman, which carries Edom's reputation for wisdom into the book of Job, and Amalek, which carries
   Edom's reputation for nothing else into the rest of the Bible
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–36; seven sons, Timna among them, and no mother named.
 
 ## Related people
 

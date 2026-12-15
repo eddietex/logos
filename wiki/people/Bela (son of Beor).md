@@ -37,13 +37,22 @@ the Jordan valley — **names *Balaam son of Beor, a seer of the gods***, indepe
 **The name and patronymic were real and regional**, which makes the coincidence in Genesis 36:32 less
 surprising and more interesting at once.
 
+## In 1 Chronicles 1
+
+Chronicles folds *Bela the son of Beor reigned in Edom* (Genesis 36:32) into the heading of the list: *Now these are the
+kings who reigned in the land of Edom, before any king reigned over the children of Israel: Bela the son of Beor; and the
+name of his city was Dinhabah* (1:43). *wayyāmāṯ belaʿ*, *Bela died* (1:44), is the first use of the verb *die* in
+1 Chronicles: the deaths of Genesis 5, 11, and 25 were not copied, and the first man to die in the book is this king of
+Edom. The name returns among Israel's tribes, for Benjamin's firstborn (7:6–7; 8:1) and a Reubenite (5:8). See [[The Sons of Esau and the Kings of Edom]].
+Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Reigns in Edom, first in the list, *"before any king reigned over the children of Israel"* —
   Genesis 36:31–32
 - His city is Dinhabah, named once in Scripture and unlocated — Genesis 36:32
 - Dies; [[Jobab]] of [[Bozrah]] reigns in his place — Genesis 36:33
-- Copied by the Chronicler — 1 Chronicles 1:43–44
+- Copied by the Chronicler; his death the first in the book — 1 Chronicles 1:43–44, [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
@@ -51,6 +60,7 @@ surprising and more interesting at once.
   that measures Edom's antiquity against Israel's monarchy.** Genesis 17:6 had promised [[Abraham]]
   that kings would come out of him and 35:11 repeated it to [[Jacob]] one chapter earlier; the next
   chapter gives the kings to Esau first
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43–44; the first king, and the first death in 1 Chronicles.
 
 ## Related people
 

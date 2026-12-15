@@ -111,3 +111,11 @@ rather than argued. See [[Eliphaz's Second Speech]].
 - **And it is the one place the wiki's two in-progress books touch.** Genesis 36 and the book of Job
   share four names and nothing else, and the connection between them is entirely a matter of what
   later readers made of the coincidence.
+
+### 1 Chronicles 1:44–45 — the king list copied
+
+Chronicles copies the line unchanged: *Bela died, and Jobab the son of Zerah of Bozrah reigned in his place. Jobab died,
+and Husham of the land of the Temanites reigned in his place* (1:44–45). It is the second Jobab in the chapter —
+Joktan's son is at 1:23 — and the Hebrew of Chronicles, like that of Genesis, connects him with Job in no way. Teman,
+Eliphaz's son and a chief, and Uz, the Horite, are both in the same passage (1:36, 42, 53). The Septuagint was not
+consulted for that ingest. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

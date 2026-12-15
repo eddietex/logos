@@ -495,6 +495,7 @@ Elisha's burial year (13:20) are now an instrument of the sentence. See [[Jehoah
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *the bands of the Moabites invaded the land at the coming in of the year*.
 - [[Josiah's Reform]] — 2 Kings 23:13; *Chemosh the abomination of Moab*, his high place before Jerusalem defiled
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Moabites*
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:46; *the field of Moab*, where Hadad son of Bedad struck Midian.
 
 ## Related places
 

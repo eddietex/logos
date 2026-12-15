@@ -98,6 +98,7 @@ copying, is reported, not adopted. See [[The Sons of Japheth, Ham, and Shem]].
   again (42:11), and the land of Uz is the *"all the land"* in which no women were as beautiful as his daughters
   (42:15). The book ends where it began, without once describing the country.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17, where Uz is listed among the sons of Shem, not of Aram; see *Where was it?*
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:42; the second Uz in the chapter, a Horite name — *the sons of Dishan* in the WEB, *of Dishon* in the WLC.
 
 ## Related places
 

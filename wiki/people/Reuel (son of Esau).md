@@ -45,17 +45,26 @@ uses exactly that link to make Job a great-grandson of Esau through Reuel. **Whe
 list to the king list at all, which is one of the signs that the chapter is an anthology of separate
 registers rather than a single document.
 
+## In 1 Chronicles 1
+
+*The sons of Reuel: Nahath, Zerah, Shammah, and Mizzah* (1:37) — Genesis 36:13 without its *and* before Zerah and
+without its colophon, *These were the sons of Basemath, Esau's wife*. His mother is not named in Chronicles, and the
+chiefs of his four sons (36:17) are not copied. Zerah's name recurs at once: Jobab, the second king, is *the son of
+Zerah of Bozrah* (1:44), and Judah's son Zerah follows at 2:4. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born in Canaan to Esau and [[Mahalath]], called Basemath in this register — Genesis 36:4–5, 10
 - Father of Nahath, Zerah, Shammah, and Mizzah — Genesis 36:13
 - His four sons made chiefs in the land of Edom — Genesis 36:17
-- Copied by the Chronicler — 1 Chronicles 1:35, 37
+- Copied by the Chronicler, without his mother or his sons' chiefdoms — 1 Chronicles 1:35, 37,
+  [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
 - [[The Descendants of Esau]] — Genesis 36:4, 10, 13, 17; **the second branch, four chiefs against
   Eliphaz's seven**, and the branch a later Greek translator ran the book of Job's genealogy through
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35, 37; four sons, as in Genesis, and no mother.
 
 ## Related people
 

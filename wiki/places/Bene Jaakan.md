@@ -23,6 +23,7 @@ Source: stored WEB Numbers 33:1–49. No modern site is assigned.
 
 - [[New Tablets and the Journey Onward]] — Deuteronomy 10:1–11.
 - [[The Stages of the Journey]] — Numbers 33:1–49
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:42; not this place, but *Jaakan*, a Horite son of Ezer, spelled *yʿqn* as the station is in Numbers 33:31–32 and Deuteronomy 10:6; whether the station is named for the clan is not settled.
 
 ## Related places
 - See the neighboring stages in [[The Stages of the Journey]].

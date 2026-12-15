@@ -36,18 +36,26 @@ child and asks to go back; his return is not narrated. Later
 Aramean kings of Damascus are *Ben-Hadad*, **son of Hadad**. **The name runs through the whole region
 for a thousand years**, which is the same point the chapter's Reuels, Eliphazes, and Uzzes make.
 
+## In 1 Chronicles 1
+
+1:46 keeps *who struck Midian in the field of Moab*. Of the two pieces of narrative in Genesis 36 it is the one
+Chronicles copies; Anah's hot springs, in the Horite genealogy, are dropped, and the battle, in the king list, stays. His
+city is written *ʿywt* and read *ʿăwîṯ*, Genesis' *Avith*. In Chronicles his name is borne by the eighth king as well,
+whom Genesis calls *Hadar* (1:50–51), so two of the eight are Hadad. See [[The Sons of Esau and the Kings of Edom]] and [[Hadar]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Succeeds Husham of the land of the Temanites — Genesis 36:35
 - Strikes Midian in the field of Moab — Genesis 36:35
 - His city is Avith, named once in Scripture and unlocated — Genesis 36:35
 - Dies; Samlah of Masrekah reigns in his place — Genesis 36:36
-- Copied by the Chronicler — 1 Chronicles 1:46–47
+- Copied by the Chronicler, his battle kept — 1 Chronicles 1:46–47, [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
 - [[The Descendants of Esau]] — Genesis 36:35; **the only king in the list given a deed, in a
   subordinate clause, about a war nothing else in the Bible mentions**
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:46–47; the battle with Midian, the one deed Chronicles copies from Genesis 36.
 
 ## Related people
 

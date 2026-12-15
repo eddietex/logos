@@ -149,3 +149,12 @@ reading the wiki records and does not adopt. The two funerals of *Two brothers a
 order in the names: *Isaac and Ishmael*, younger first (1:28), and *Esau and Israel*, elder first (1:34). See
 [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19;
 35:29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 1:35–54 now ingested
+
+[[The Sons of Esau and the Kings of Edom]] closes the chapter as the plan above said it would: Esau's sons, the sons of
+Seir, the kings, and the chiefs of Edom, and then *These are the sons of Israel* (2:1). In Genesis the same material is
+followed by *This is the history of the generations of Jacob* (37:2). Chronicles keeps the order and none of the
+headings — neither of Esau's two *toledot* (Genesis 36:1, 9) is copied — so the turn from the line not followed to the
+line followed is made in Chronicles by the order alone. The last of Genesis' *other lines* is also the longest in
+Chronicles, twenty verses. See [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

@@ -1379,6 +1379,14 @@ Enoch's taking, the one exception Genesis made, is also gone, so that in Chronic
 men on either side of him. See [[Adam, Seth, Enosh]] and [[From Adam to Noah]]. Source: stored WEB 1 Chronicles 1:1–4;
 Genesis 5:1–32.
 
+### *Bela died* — 1 Chronicles 1:44–51
+
+The first death in 1 Chronicles is a king of Edom's: *wayyāmāṯ belaʿ*, *Bela died* (1:44). Chapter 1 had dropped every
+death its sources told — Genesis 5's eight, Genesis 11's, Abraham's and Ishmael's in Genesis 25 — and then copies the
+eight deaths of Edom's king list, seven from Genesis 36 and one added, *Then Hadad died* (1:51). Each takes two words.
+The first death in Israel's line follows at 2:3, Er's, with the same verb in the causative and Yahweh as its subject.
+The observation is the wiki's. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1924,6 +1932,7 @@ Genesis 5:1–32.
 - [[Hezekiah's Illness]] — 2 Kings 20:1, 6–7; *you will die, and not live*; *I will add to your days fifteen years*; *and he recovered*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; the best king killed in one clause and carried home dead.
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; Genesis 5's register of deaths given without a death, or an age, or a life.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:44–51; the first eight deaths in the book, all kings of Edom, in two words each.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

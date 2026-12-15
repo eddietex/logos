@@ -83,3 +83,12 @@ David's house (1 Kings 12:19); see [[Revolted to This Day - 1 Kings 12.19 and 2 
 stands: the revolt makes *a king*, and whether the king of 3:9 was a deputy given the title is not decided by 8:20. Kings
 does not say how long the freedom lasted; Amaziah's war in the Valley of Salt (14:7) is ahead. Source: stored WEB 1 Kings
 12:19; 2 Kings 3:9; 8:20–22; 14:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 1:43 — now ingested
+
+Now ingested in [[The Sons of Esau and the Kings of Edom]]. The verse is Genesis 36:31 word for word, with Bela, the first king, attached to it from 36:32:
+*Now these are the kings who reigned in the land of Edom, before any king reigned over the children of Israel: Bela the
+son of Beor* (1:43). It is the first mention of kingship in Chronicles, and Chronicles closes the list Genesis left
+open — *Then Hadad died* (1:51) — before the chiefs of Edom. The thread's later stages are in Chronicles too: David's
+garrisons, *all the Edomites became servants to David* (18:13), and Edom's revolt under Jehoram (2 Chronicles 21:8–10),
+not yet ingested. The flag on 2 Kings 3:9 stands. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

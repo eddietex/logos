@@ -7,6 +7,15 @@ tags: [person]
 
 ## Overview
 
+### *The sons of Esau* — 1 Chronicles 1:35–54
+
+His five sons are named without their mothers, *Eliphaz, Reuel, Jeush, Jalam, and Korah* (1:35), and that is the last
+time Chronicles names him; in the whole book he is in only 1:34 and 1:35. The wives of Genesis 36:2–3, the move to Seir,
+the two *toledot* headings, and the sentences that join the lists — *Esau is Edom* (36:8, 19), *the father of the
+Edomites* (36:9, 43) — are not copied. Edom is named first at 1:43, at the head of the king list, and nothing in
+Chronicles says that the sons of Esau, the sons of Seir, and the kings of Edom are one people. See [[The Sons of Esau and the Kings of Edom]] and
+[[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### *The sons of Isaac: Esau and Israel* — 1 Chronicles 1:34
 
 Named once, first of Isaac's two sons, as he was named first when the two buried their father (Genesis 35:29). The
@@ -254,6 +263,8 @@ father of the Edomites"* (36:43). **After it he is not mentioned in the book aga
 - Fourteen chiefs by mother, eight kings of Edom, and eleven chiefs by district — Genesis 36:15–43
 - *"This is Esau, the father of the Edomites"* — his last words in the book — Genesis 36:43
 - Named first of Isaac's sons, *Esau and Israel* — 1 Chronicles 1:34, [[The Sons of Abraham]]
+- His sons and grandsons, Seir's line, the kings, and the chiefs of Edom copied without his wives or *Esau is Edom*; his
+  last mention in 1 Chronicles — 1 Chronicles 1:35–54, [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 - [[Ruddy - Esau and David]] — Genesis 25:25; *ʾaḏmônî*, *red*, used elsewhere in the files checked only of David (1 Samuel 16:12; 17:42).
@@ -315,6 +326,7 @@ father of the Edomites"* (36:43). **After it he is not mentioned in the book aga
   connected to the nation that fulfils it
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:7–8; not named; the Edomite *"is your brother"*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:34; *Esau and Israel*, the elder first, as at Isaac's grave.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35; five sons, no mothers, and never called *Edom*.
 
 ## Related people
 

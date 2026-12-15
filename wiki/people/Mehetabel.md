@@ -41,16 +41,24 @@ The rabbinic reading went the other way and made *Mezahab* a character: a man so
 nothing to him, or — in the harsher version — the phrase is a comment on the queen's ancestry rather
 than a compliment. **Both are midrash on an obscurity, and the wiki records them as such.**
 
+## In 1 Chronicles 1
+
+Her verse is copied whole (1:50), with *the daughter of Matred, the daughter of Mezahab*, though Chronicles names none of
+Esau's three wives and drops every mother from the lists of his sons. The women of Genesis 36 left in Chronicles are
+Mehetabel, [[Timna]], and *chief Oholibamah*; Mehetabel is the only one still given a pedigree. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Wife of [[Hadar]], the eighth and last king in Edom's list, whose city was Pau — Genesis 36:39
-- Copied by the Chronicler, with the same two-generation matrilineal pedigree — 1 Chronicles 1:50
+- Copied by the Chronicler, with the same two-generation matrilineal pedigree — 1 Chronicles 1:50,
+  [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
 - [[The Descendants of Esau]] — Genesis 36:39; **the only queen Genesis names, in the only pedigree
   in Scripture that runs mother to mother.** She appears in the last verse of the king list, attached
   to the one king the list does not bury
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:50; her pedigree kept where Esau's wives are dropped.
 
 ## Related people
 

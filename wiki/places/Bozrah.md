@@ -48,6 +48,7 @@ of. **Isaiah 63 builds its whole image on the pun Genesis planted**, and Bozrah 
 
 - [[The Descendants of Esau]] — Genesis 36:33; the home town of [[Jobab]], the second king of Edom,
   and the one royal seat in the list that survives as a place rather than as a name
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:44; Jobab's town, copied from Genesis 36:33 unchanged
 
 ## Related places
 

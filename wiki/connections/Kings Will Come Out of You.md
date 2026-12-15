@@ -145,3 +145,10 @@ fourth (17:16–17). It also adds two conditions the table above leaves out: the
 of Genesis 17:6 and the request of 1 Samuel 8, the law foresees the request in the words the elders
 will use; see [[Like All the Nations - Deuteronomy 17.14 and 1 Samuel 8.5, 20]]. Source: stored WEB
 Deuteronomy 17:14–20.
+
+### 1 Chronicles 1:43–51 — Edom first in Chronicles too
+
+The order this page records in Genesis — the promise to Abraham and Jacob, and then the kings given to Esau first — is
+kept in Chronicles. The first kings named in the book are the eight of Edom (1:43–51), under the heading *before any
+king reigned over the children of Israel*, and the first of Israel's, Saul, is named at 5:10, in a date, given his line
+at 8:33, and dies in chapter 10. The promise itself is not in Chronicles, which dropped Genesis 17 with the rest of Abraham's story. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

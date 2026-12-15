@@ -7,6 +7,15 @@ tags: [person]
 
 ## Overview
 
+### The last of Eliphaz's seven — 1 Chronicles 1:36
+
+*The sons of Eliphaz: Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek* (1:36). Genesis 36:12 named his mother and
+counted him among *the sons of Adah*; Chronicles names no mother and sets Timna beside him in the list of sons — the
+disagreement is flagged on [[Timna]]. The chiefs of 36:16, *chief Amalek* among them, are not copied. Chronicles names
+him twice more: *the remnant of the Amalekites who escaped*, struck from Mount Seir by five hundred Simeonites (4:42–43),
+and among the nations whose silver and gold David dedicated (18:11). See [[The Sons of Esau and the Kings of Edom]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### The raid on Ziklag, and the four hundred on camels — 1 Samuel 30:1–20
 
 While David is away at Aphek, *the Amalekites had made a raid on the South, and on Ziklag* (30:1), the same verb,
@@ -248,6 +257,7 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
   [[The People Refuse the Land]]
 - The Amalekite comes down from the hill country with the Canaanite and beats Israel to Hormah — Numbers
   14:43–45, [[The Defeat at Hormah]]
+- Listed last of *the sons of Eliphaz*, Timna beside him and no mother named — 1 Chronicles 1:36, [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:12; *of Amalek*, in the list of spoil dedicated to Yahweh.
@@ -285,6 +295,7 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
 - [[The Defeat at Hormah]] — Numbers 14:43–45; in *that mountain*, against 14:25.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:17–19; **the charge and the sentence.** Amalek struck the stragglers *"when you were faint and weary"*, and Israel is to blot out his memory and not forget
 - [[The Song of Deborah]] — Judges 5:14; *those whose root is in Amalek came out of Ephraim*.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:36; the last of seven, with Timna in the list of sons.
 
 ## Related people
 

@@ -69,6 +69,7 @@ that pair it with Bozrah as though the two were distinguishable.
   doing two jobs**, which is what the whole final register of that chapter does at scale.
 - [[The Restoration of Job]] — Job 42:7, 9; Eliphaz *the Temanite*, named in full in the epilogue as at 2:11, rebuked, and
   prayed for by Job.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:36, 45, 53; a son of Eliphaz, *the land of the Temanites* that Husham came from, and a chief.
 
 ## Related places
 

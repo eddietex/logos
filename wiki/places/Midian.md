@@ -219,6 +219,7 @@ caravan and pastoral clans rather than a kingdom**, and the Bible names five Mid
 - [[Solomon's Adversaries]] — 1 Kings 11:18; *They arose out of Midian*, on Hadad's road to Egypt.
 - [[The Sons of Abraham]] — 1 Chronicles 1:32–33; a son of Keturah, *Abraham's concubine*, with his five sons — Ephah,
   Epher, Hanoch, Abida, Eldaah — kept from Genesis 25:4; the gifts and the sending east are not.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:46; *who struck Midian in the field of Moab*, the one battle Chronicles copies from Genesis 36.
 
 ## Related places
 

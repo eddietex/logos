@@ -65,6 +65,15 @@ becomes the concubine of Esau's firstborn and the mother of [[Amalek]]. **The tw
 incompatible — displacement and intermarriage routinely happen together — but the book of Genesis
 records only the second, and it records it without comment.**
 
+## In 1 Chronicles 1
+
+*The sons of Seir: Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan* (1:38). Every name of Genesis 36:20–28 but
+*Oholibamah the daughter of Anah* is copied, and the gentilic is not: no *Horite*, no *the inhabitants of the land*, and
+no *chiefs of the Horites* (36:21, 29–30). The word *Horite* is not in 1 Chronicles. Five names differ by a letter —
+*Homam*, *Alian*, *Shephi*, *Hamran*, *Jaakan* for Genesis' *Hemam*, *Alvan*, *Shepho*, *Hemdan*, *Akan* — and in the
+WLC Chronicles gives both of the last two lists to *Dishon* (1:41–42) where Genesis gave both to *Dishan* (36:26, 28).
+Seir is a man here; the mountain is named once in the book, at 4:42. See [[The Sons of Esau and the Kings of Edom]] and [[The Horites]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Father of Lotan, Shobal, Zibeon, [[Anah]], Dishon, Ezer, and Dishan; *the inhabitants of the land*
@@ -72,13 +81,15 @@ records only the second, and it records it without comment.**
 - His sons and grandsons listed, including the Uz of 36:28 — Genesis 36:22–28
 - Seven chiefs of the Horites, *"according to their chiefs in the land of Seir"* — Genesis 36:29–30
 - His descendants dispossessed by the children of Esau — Deuteronomy 2:12, 22
-- Copied by the Chronicler — 1 Chronicles 1:38–42
+- Copied by the Chronicler, every grandson kept and *the Horite* dropped — 1 Chronicles 1:38–42,
+  [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
 - [[The Descendants of Esau]] — Genesis 36:20–30; **eleven verses for a people the rest of the Torah
   mentions only to say they were destroyed.** He is the reason the chapter has two genealogies in it
   instead of one, and the reason [[Edom]] has two names
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:38–42; *The sons of Seir*, all the names and not the people's name.
 
 ## Related people
 

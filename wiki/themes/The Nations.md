@@ -1163,6 +1163,16 @@ them Midian, Sheba, and Dedan. It keeps the names and drops the *villages*, *enc
 descendants (4:25) — and some as Israel's enemies — Jetur and Naphish (5:19). See [[The Sons of Abraham]] and
 [[Abraham's Other Sons in Isaiah 60]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Edom's sons, kings, and chiefs — 1 Chronicles 1:35–54
+
+The last nation in chapter 1 is given more room than any before it: Esau's sons and grandsons, the sons of Seir, eight
+kings with their towns, and eleven chiefs, twenty verses against the seven for Abraham's other sons. Chronicles copies
+the Horites' whole genealogy and drops their name, *the Horite, the inhabitants of the land* (Genesis 36:20); and it
+drops the sentences that tie the nation to its ancestor, *Esau is Edom* (36:8, 19). Some of the names — Kenaz, Shobal,
+Zerah, Korah, Onam — recur among Judah's clans in chapters 2 and 4; that Edomite and Horite clans were absorbed into
+Judah is a common reading, reported and not adopted. See [[The Sons of Esau and the Kings of Edom]] and [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]].
+Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1573,6 +1583,7 @@ descendants (4:25) — and some as Israel's enemies — Jetur and Naphish (5:19)
 - [[The Temple Burned]] — 2 Kings 25:10, 13; the Chaldean army breaks the walls and the bronze *in Yahweh's house*.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; the seventy of Genesis 10 again, without the word *nations* or the map.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–33; the Arabian peoples of Genesis 25 kept as Abraham's sons, without their villages or territory.
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Edom's genealogy, kings, and chiefs, and the Horites without their name.
 
 ## Related themes
 

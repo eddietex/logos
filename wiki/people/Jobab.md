@@ -59,12 +59,18 @@ identification started.
 Three other Jobabs appear in Scripture, none related: a son of Joktan (Genesis 10:29), a king of
 Madon (Joshua 11:1), and two Benjaminites (1 Chronicles 8).
 
+## In 1 Chronicles 1
+
+*Bela died, and Jobab the son of Zerah of Bozrah reigned in his place* (1:44) is Genesis 36:33 letter for letter, and
+*Jobab died* (1:45) follows. It is the second Jobab in the chapter: Joktan's son was named at 1:23, and two Benjaminites
+of the name come at 8:9 and 8:18. Chronicles, like Genesis, says nothing that connects him with Job. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Succeeds [[Bela (son of Beor)]] as king in Edom; son of Zerah, of [[Bozrah]] — Genesis 36:33,
   [[The Descendants of Esau]]
 - Dies; Husham of the land of the Temanites reigns in his place — Genesis 36:34
-- Repeated in the Chronicler's copy of the list — 1 Chronicles 1:44–45
+- Repeated in the Chronicler's copy of the list, unchanged — 1 Chronicles 1:44–45, [[The Sons of Esau and the Kings of Edom]]
 - Identified with Job in the Septuagint's appendix to the book of Job — *c.* second century BC
 
 ## Appears in
@@ -72,6 +78,7 @@ Madon (Joshua 11:1), and two Benjaminites (1 Chronicles 8).
 - [[The Descendants of Esau]] — Genesis 36:33; **the second of eight Edomite kings, and the only one
   a whole biblical book was later hung on.** Genesis gives him a father, a city, and a death, in that
   order, and shows no awareness of anything else
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:44–45; copied unchanged, the second Jobab in the chapter.
 
 ## Related people
 

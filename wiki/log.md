@@ -42341,3 +42341,78 @@ only in ten verses of Genesis; 8283 (Sarah) and 1904 not in 1 Chronicles; 3290 (
 1:34. Versification: WEB and WLC agree in 1:28–34. The Septuagint was not consulted. WEB from the stored books
 (Genesis 16:3, 16; 17:20; 21:5, 10; 25:1–26; 35:29; 1 Chronicles 1:1–35; 2:1, 46–47; 4:25; 5:10, 19). `scripts/link-check.sh`
 clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 1.35-54 — The Sons of Esau and the Kings of Edom
+
+Unattended (`/ingest auto`). The fifth pericope of [[1 Chronicles]] (5 / 52), and the last of chapter 1: Genesis 36 in
+twenty verses — Esau's sons and grandsons (1:35–37), the sons of Seir (1:38–42), the eight kings who reigned in Edom
+*before any king reigned over the children of Israel* (1:43–51a), and the eleven chiefs of Edom (1:51b–54). Dropped: the
+two *toledot* headings, Esau's three wives and every mother, the move to Seir and *Esau is Edom*, the fourteen chiefs of
+Esau's sons, the word *Horite* and the Horite chiefs, Anah's hot springs, and *Oholibamah the daughter of Anah*. The king
+list kept whole, with its towns and Hadad's battle, and *Then Hadad died* (1:51) added. New passage
+[[The Sons of Esau and the Kings of Edom]]; new connection [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]
+(`parallel`).
+
+Revised: people [[Esau]] and [[Amalek]] (a section at the head of the overview, following those pages' newest-first
+order, plus a timeline and an appears-in bullet); [[Eliphaz (son of Esau)]], [[Reuel (son of Esau)]], [[Timna]],
+[[Seir the Horite]], [[The Horites]], [[Anah]], [[Oholibamah]], [[Bela (son of Beor)]], [[Jobab]],
+[[Hadad (son of Bedad)]], [[Hadar]], and [[Mehetabel]] (an *In 1 Chronicles 1* section — *Not named in Chronicles* on
+The Horites — before the timeline, the existing *Copied by the Chronicler* timeline bullet rewritten with the link where
+there was one, and an appears-in bullet); places [[Edom]] (a section at the head of the overview and an appears-in
+bullet), [[Teman]], [[Bozrah]], [[Uz]], [[Rehoboth by the River]], [[Midian]], [[Moab (place)]], and [[Bene Jaakan]]
+(an appears-in bullet each); themes [[Kingship and Empire]], [[Life and Death]], [[Names and Naming]], [[The Nations]],
+and [[Marriage]] (a section and a key passage each); connections
+[[The Other Line First - The Order of the Toledot in Genesis]], [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]],
+[[Kings Will Come Out of You]], [[Jobab of Bozrah and the Septuagint's Job]],
+[[Amalek - From a Concubine's Son to Israel's First Enemy]], and
+[[The Names of Esau's Wives - Genesis 26 and Genesis 36]] (a closing section each); passages
+[[The Descendants of Esau]] (a flagged correction and two cross-references) and [[The Sons of Abraham]] (forward
+reference linked); book page [[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places).
+Indexes: [[books/index|Books]] (5 / 52); people (fourteen rows extended across A–E, F–M, and N–Z); places (eight
+extended); themes (five extended); connections (one new row in O–S; six extended in A–C, I–N, and O–S); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 689 passages, 697 people, 724 places, 88 themes, 1535
+connections).
+
+**Contradiction flagged**: 1 Chronicles 1:36 lists Timna among *the sons of Eliphaz*; Genesis 36:12 makes her
+Eliphaz's concubine and Amalek's mother. Two readings reported on [[Timna]] and the passage page — an abbreviation of
+Genesis 36:12, or a clan Timna under Eliphaz — and neither adopted. [[Timna]]'s timeline had said the Chronicler repeats
+*the same three entries*; the bullet is rewritten and the new section quotes the earlier claim.
+
+**Correction flagged**: [[The Descendants of Esau]] said *The Chronicler keeps the king list and drops the Horites*.
+Chronicles keeps the whole Horite genealogy (1:38–42) and drops only the gentilic, *the inhabitants of the land*, and
+the Horite chiefs; the earlier sentence stands, with a dated correction paragraph after it.
+
+**Nuance recorded, not a contradiction**: [[Hadar]] says *The Chronicler noticed and fixed it* and that the theophoric
+*Hadad* is probably original. The new section marks both as that page's readings: Chronicles gives no reason for the
+added death, and its *Hadad* fits the *dalet* / *resh* pattern of the chapter in both directions.
+
+Judgment calls: boundary 1:35–54 as planned — the WLC's *pᵉṯûḥâ* after 1:42 divides the genealogies from the kings and
+was recorded on the page, not made a boundary, because all four registers come from one chapter of Genesis and close
+under one colophon; no boundary redrawn. Title kept from the plan; checked against all existing passage titles, no
+collision. New connection title follows the pattern of the two earlier chapter-1 parallels; files under S. No person or
+place page created: the Seirite and Edomite eponyms, the five kings without pages (Husham, Samlah, Shaul, Baal Hanan,
+and their fathers), the chiefs, and the towns Dinhabah, Avith, Masrekah, and Pai are names in lists here as in Genesis
+36, following [[The Descendants of Esau]], which made none of them pages. [[Adah (wife of Esau)]], [[Mahalath]], and
+[[Basemath (daughter of Elon)]] are linked on the passage page as absent and were not revised; the wives' absence is
+recorded on [[The Names of Esau's Wives - Genesis 26 and Genesis 36]] and [[Marriage]] instead. [[Saul]] is linked for
+the Edomite king *šāʾûl* (1:48) and was not revised. [[Bene Jaakan]] got an appears-in bullet for the shared consonants
+*yʿqn* though it is not in the passage, marked as such.
+
+Reported, not adopted: the two readings of Timna at 1:36; whether *wayyihyû ʾallûpê ʾĕḏôm* (1:51) puts the chiefs after
+the kings in time; which of each *waw*/*yod* and *dalet*/*resh* pair is original; whether Kenaz, Shobal, Zerah, Korah,
+and Onam in Judah's lists record Edomite and Horite clans absorbed into Judah; whether the station Bene Jaakan is named
+for the Horite Jaakan. Marked as the wiki's: the narrowed rule of omission (frames cut, registers kept, with their places
+and deaths); the first-death observation; the comparison tables.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 1:35–54 against Genesis 36:1–43 word by
+word: nine single-letter differences in names, all *waw*/*yod* or *dalet*/*resh* (Zepho/Zephi, Hemam/Homam,
+Alvan/Alian, Shepho/Shephi, Hemdan/Hamran, Akan/Jaakan, Hadar/Hadad, Pau/Pai, Alvah written *ʿlyh* at 1:51 and read
+*ʿalwâ*); *Dishan* at Genesis 36:26, 28 and *Dishon* at 1 Chronicles 1:41b, 42b, the WEB dividing both; 1:46 written
+*ʿywt*, read *ʿăwîṯ*; *Husham* plene. Lemmas: 2752 (Horite) not in 1 Chronicles; 441 (*ʾallûp̄*) twenty verses; 4191
+(*mûṯ*) first at 1:44 in 1 Chronicles; 4428 (*meleḵ*) first at 1:43; 6215 (Esau) only 1:34–35; 8165 (Seir) the mountain
+only 4:42; 6002 (Amalek) 1:36; 4:43; 18:11; 7586 (*šāʾûl*) 1:48–49; 1924 (Hadar) only Genesis 36:39; 3292 (Jaakan) only
+1:42, Bene Jaakan under 1142 and 885; recurrences of Kenaz, Shobal, Onam, Zerah, Korah, Elah, Ithran, Bilhan, and Jeush
+in 1 Chronicles 2–9 and 23. Versification: WEB and WLC agree in 1:35–54. The Septuagint was not consulted. WEB from the
+stored books (Genesis 36:1–43; 37:1–2; 1 Chronicles 1:17, 23, 34–54; 2:1, 3–6, 26–28, 43, 50–52; 4:1–2, 13–15, 24,
+42–43; 5:8, 10; 7:6–7, 10, 37; 8:1, 3, 9, 18, 33; 18:11–13). `scripts/link-check.sh` clean (baseline 49 not-yet-started
+book pages).

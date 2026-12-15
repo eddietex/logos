@@ -71,6 +71,15 @@ princes*, and Ishmael's death and territory are dropped, so Abraham does not die
 generations* (1:29) is the book's only *toledot* heading. [[Keturah]], *Abraham's concubine*, is the first woman named in
 the book, and Jacob is named only *Israel*. See [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]].
 
+[[The Sons of Esau and the Kings of Edom]] (1:35–54) closes the chapter with Genesis 36 in twenty verses: Esau's sons
+and grandsons, the sons of Seir, the eight kings who reigned in Edom *before any king reigned over the children of
+Israel* (1:43), and the eleven chiefs of Edom. The frames are cut — the two *toledot* headings, Esau's wives, the move to
+Seir, *Esau is Edom*, and the word *Horite* — and so are Anah's hot springs and two lists of chiefs; the king list is kept
+whole, with its towns and its one battle, and *Then Hadad died* (1:51) is added, so that every king dies. *Bela died*
+(1:44) is the first death in the book. One reading is flagged as a contradiction: Timna, Eliphaz's concubine and
+Amalek's mother in Genesis 36:12, is listed among *the sons of Eliphaz* (1:36). The other differences are single letters,
+*waw* for *yod* and *dalet* for *resh*. See [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -105,7 +114,7 @@ merge, or reorder them freely.
 - [x] [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23
 - [x] [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27
 - [x] [[The Sons of Abraham]] — 1 Chronicles 1:28–34
-- [ ] The Sons of Esau and the Kings of Edom — 1 Chronicles 1:35–54
+- [x] [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54
 
 ### The tribes of Israel (2–9)
 
@@ -168,13 +177,18 @@ merge, or reorder them freely.
 
 ## Key themes
 - [[Names and Naming]] — thirteen names and no other word (1:1–4); seventy more, and Peleg's naming kept (1:5–23);
-  *Abram, he is Abraham*, the renaming as a gloss (1:27); *Israel*, never *Jacob* (1:34)
+  *Abram, he is Abraham*, the renaming as a gloss (1:27); *Israel*, never *Jacob* (1:34); Edomite names a letter apart
+  from Genesis' — *waw* and *yod*, *dalet* and *resh* (1:35–54)
 - [[Remembrance]] — the line from the first man kept, and everything said of it in Genesis 5 let go (1:1–4)
-- [[Life and Death]] — Genesis 5's *and he died*, said eight times, not said once (1:1–4)
+- [[Life and Death]] — Genesis 5's *and he died*, said eight times, not said once (1:1–4); *Bela died*, the first death
+  in the book, and the first eight deaths all Edom's kings (1:44–51)
 - [[The Nations]] — the seventy of Genesis 10 kept, the word *nations* and the map dropped (1:5–23); the Arabian peoples of
-  Genesis 25 kept as Abraham's sons (1:28–33)
-- [[Marriage]] — Keturah *Abraham's concubine*, the first woman named in the book; Hagar and Sarah not named (1:32)
-- [[Kingship and Empire]] — Nimrod's kingdom at Babel, the first in Scripture, not carried over (1:10)
+  Genesis 25 kept as Abraham's sons (1:28–33); Edom's sons, kings, and chiefs, and the Horites' genealogy without their
+  name (1:35–54)
+- [[Marriage]] — Keturah *Abraham's concubine*, the first woman named in the book; Hagar and Sarah not named (1:32); Esau's
+  wives not named, Timna among the sons, and Mehetabel's pedigree kept (1:35–54)
+- [[Kingship and Empire]] — Nimrod's kingdom at Babel, the first in Scripture, not carried over (1:10); the first kings
+  in the book are Edom's, *before any king reigned over the children of Israel* (1:43–51)
 - [[Call and Election]] — the line from Shem narrowed to one man, with no call told (1:24–27); Isaac named first and listed last
   (1:28–34)
 
@@ -200,6 +214,15 @@ merge, or reorder them freely.
 - [[Keturah]] — *Abraham's concubine*, the first woman named in the book; her line less the sons of Dedan (1:32–33)
 - [[Esau]] and [[Jacob]] — *Esau and Israel*, elder first; Jacob called only *Israel* (1:34)
 - [[Hagar]] and [[Sarah]] — not named in the book
+- [[Esau]] — his five sons without their mothers, named for the last time in the book; never called *Edom* (1:35)
+- [[Eliphaz (son of Esau)]], [[Reuel (son of Esau)]], and [[Amalek]] — Esau's grandsons, Amalek last of Eliphaz's seven
+  (1:36–37)
+- [[Timna]] — among *the sons of Eliphaz* (1:36), against Genesis 36:12; Lotan's sister (1:39); a chief (1:51)
+- [[Seir the Horite]] and [[Anah]] — *The sons of Seir*, without *the Horite*; Anah's hot springs dropped (1:38–42)
+- [[Bela (son of Beor)]], [[Jobab]], [[Hadad (son of Bedad)]], and [[Hadar]] — four of the eight kings of Edom with pages;
+  Hadar called *Hadad*, and given a death (1:43–51)
+- [[Mehetabel]] — the queen's two-generation pedigree kept (1:50)
+- [[Oholibamah]] — a chief only; Esau's wives are not named (1:52)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -209,3 +232,7 @@ merge, or reorder them freely.
   not named, and are not named as places anywhere in the book.
 - None in 1:28–34: [[Kedar]], [[Tema]], [[Midian]], [[Shuah]], and [[Sheba (land)]] are named as sons, and Machpelah,
   Beer Lahai Roi, Havilah, and Shur, the places of Genesis 25, are in the verses Chronicles drops.
+- [[Edom]] — named first at 1:43, the land of the eight kings, and the colophon of the chiefs (1:54)
+- [[Bozrah]], [[Rehoboth by the River]], and the land of the Temanites ([[Teman]]) — royal towns (1:44–48); Dinhabah,
+  Avith, Masrekah, and Pai are unlocated
+- [[Midian]] and [[Moab (place)]] — the one battle the chapter tells, *in the field of Moab* (1:46)

@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### The kings and chiefs of Edom — 1 Chronicles 1:43–54
+
+Edom is named first in Chronicles at 1:43, in the heading of Genesis 36:31 copied word for word: *Now these are the
+kings who reigned in the land of Edom, before any king reigned over the children of Israel*. The eight kings follow with
+their towns, and the chiefs after them, closed by *These are the chiefs of Edom* (1:54). The sentences Genesis uses to tie
+the country to Esau — *Esau is Edom* (36:8, 19), *the father of the Edomites* (36:9, 43) — are not copied, and *Seir* is a
+man (1:38), not the mountain. Edom is named again in the book only at 18:11–13, where David puts garrisons in it. See [[The Sons of Esau and the Kings of Edom]]
+and [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### Garrisoned throughout — 2 Samuel 8:13–14
 
 *He put garrisons in Edom. Throughout all Edom put he garrisons, and all the Edomites became servants to David* (8:14).
@@ -381,6 +390,7 @@ morphhb), all 39 files, 2026-12-13.
 - [[Jehoram King of Judah]] — 2 Kings 8:20–22; *Edom revolted from under the hand of Judah, and made a king over themselves*.
 - [[Amaziah King of Judah]] — 2 Kings 14:7, 10, 22; ten thousand struck; Sela taken; *You have indeed struck Edom*; Elath restored.
 - [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43, 51, 54; the land of the eight kings and the chiefs, never tied to Esau by name.
 
 ## Related places
 

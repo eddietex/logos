@@ -364,6 +364,8 @@ brother becomes a country; the other stays a sojourner in a land he does not own
 - [[Twelve Sons - Nahor, Ishmael, and Jacob]] — the other registers of the passed-over lines
 - [[The Death of Abraham and the Line of Ishmael]] — the same device at one-sixth the length
 - [[Solomon's Adversaries]] (1 Kings 11:14) — *Hadad the Edomite … of the king's offspring in Edom*
+- [[The Sons of Esau and the Kings of Edom]] (1 Chronicles 1:35–54) — the Chronicler's copy, twenty verses
+- [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]] — what the copy keeps and drops
 
 ## Notes
 
@@ -376,6 +378,15 @@ two registers that disagree without noticing. **The chapter is dull in the way a
 *Hadad* for *Hadar*, and a death notice added for the last king. The Chronicler keeps the king list
 and drops the Horites, which is a fair indication of what a later Israelite reader thought the
 chapter was for.
+
+**Correction, flagged (2026-12-14), now that 1 Chronicles 1:35–54 is ingested.** The sentence above says
+the Chronicler *drops the Horites*. He drops their name, their description as *the inhabitants of the
+land*, and their chiefs (36:21, 29–30); he keeps every name in their genealogy (36:20–28) but
+*Oholibamah the daughter of Anah*, under the heading *The sons of Seir* (1 Chronicles 1:38–42). What
+Chronicles drops entirely is the wives (36:2–3), the move to Seir (36:6–8), the fourteen chiefs of
+36:15–19, Anah's hot springs, and every sentence that says *Esau is Edom*. Chronicles also lists Timna
+among *the sons of Eliphaz* (1:36), against 36:12. See [[The Sons of Esau and the Kings of Edom]] and
+[[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]].
 
 **On the chapter's silences.** It never says Esau died. It never says how the household got from the
 grief of 26:35 to a nation with a capital. It never mentions God — **the only chapter in the Jacob

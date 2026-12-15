@@ -57,13 +57,22 @@ Esau's wives — note the difficulty, do not smooth it.
 **The ethnic label wobbles too**: *the Hivite* at 36:2, a Horite everywhere else. See
 [[Seir the Horite]].
 
+## In 1 Chronicles 1
+
+Chronicles keeps both Anahs — Seir's son (1:38) and Zibeon's (1:40) — and gives *The son of Anah: Dishon* (1:41), as
+Genesis 36:25 does, without the daughter Genesis adds, *Oholibamah, the daughter of Anah*. The hot springs are gone:
+*This is Anah who found the hot springs in the wilderness, as he fed the donkeys of Zibeon his father* (36:24b) is not
+copied, and neither is his place among the chiefs of the Horites (36:29). Genesis 36 has two pieces of narrative;
+Chronicles keeps the other, Hadad's battle with Midian (1:46), which belongs to the king list. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Son of Zibeon, grandson of [[Seir the Horite]]; brother of Aiah — Genesis 36:24
 - Finds *hayyēmim* in the wilderness while feeding his father's donkeys — Genesis 36:24
 - Father of Dishon and of [[Oholibamah]], who marries [[Esau]] — Genesis 36:25, 2
 - Listed among the seven chiefs of the Horites — Genesis 36:29
-- Copied by the Chronicler — 1 Chronicles 1:38–41
+- Copied by the Chronicler without the hot springs or his daughter — 1 Chronicles 1:38–41,
+  [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
@@ -71,6 +80,7 @@ Esau's wives — note the difficulty, do not smooth it.
   most tangled pedigree.** He is a chief of the people Esau's descendants displaced and the
   father-in-law of Esau himself, which makes him the exact point where the two families of the
   chapter meet
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:38, 40–41; two Anahs, a son Dishon, and no hot springs.
 
 ## Related people
 

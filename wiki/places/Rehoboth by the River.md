@@ -48,6 +48,7 @@ The two standard resolutions:
 
 - [[The Descendants of Esau]] — Genesis 36:37; the home of Shaul, the sixth of the eight kings who
   reigned in Edom *"before any king reigned over the children of Israel"*
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:48; Shaul's town; the king's name is *šāʾûl*, spelled as Israel's first king's
 
 ## Related places
 

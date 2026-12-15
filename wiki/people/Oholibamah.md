@@ -64,6 +64,13 @@ is one of the three discrepancies between the two registers**, and the one that 
 a woman having two names, because there is no one in the earlier list for her to be. See
 [[The Names of Esau's Wives - Genesis 26 and Genesis 36]].
 
+## In 1 Chronicles 1
+
+Chronicles does not make her a wife. Her sons *Jeush, Jalam, and Korah* are named as Esau's (1:35) with no mother, her
+descent from Anah and Zibeon (Genesis 36:2, 14, 25) is not copied, and she is in the book once, as *chief Oholibamah*
+(1:52), the fourth of the eleven chiefs of Edom. So the name Genesis gives a wife, a granddaughter of Seir's house, and a
+chiefdom stands in Chronicles only as the last of these. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Married by Esau; daughter of [[Anah]], of Zibeon's house, of the Horites of Seir — Genesis 36:2, 25
@@ -71,6 +78,7 @@ a woman having two names, because there is no one in the earlier list for her to
 - Moves with the household to the hill country of Seir — Genesis 36:6–8
 - Her three sons made chiefs in the land of Edom — Genesis 36:18
 - *Chief Oholibamah* among the chiefs listed by habitation — Genesis 36:41
+- Not named as a wife; *chief Oholibamah* only — 1 Chronicles 1:35, 52, [[The Sons of Esau and the Kings of Edom]]
 
 ## Appears in
 
@@ -78,6 +86,7 @@ a woman having two names, because there is no one in the earlier list for her to
   once it has stopped telling the story.** Her marriage is where the incoming family and the
   displaced one are recorded as having joined, her parentage is the chapter's most tangled line, and
   her name appears at the end as a place
+- [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:52; a chief, not a wife.
 
 ## Related people
 

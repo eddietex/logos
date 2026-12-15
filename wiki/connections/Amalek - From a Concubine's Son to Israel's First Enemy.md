@@ -218,3 +218,13 @@ stretched out his hand against *Yahweh's anointed* (1:14–16). The narrator con
 whether the man was one of the four hundred who escaped David at 1 Samuel 30:17; *gēr* makes him a resident among
 Israel, not a raider. See [[David Hears of Saul's Death]] and [[Amalekite Messenger (at Ziklag)]]. Source: stored WEB
 1 Samuel 15:26–28; 28:18; 30:17; 2 Samuel 1:1–16. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Chronicles 1:36 — the mother in the list of sons
+
+The descent this thread begins from is copied in Chronicles with a difference. *The sons of Eliphaz: Teman, Omar, Zephi,
+Gatam, Kenaz, Timna, and Amalek* (1:36): Genesis 36:12's *Timna was concubine to Eliphaz … and she bore to Eliphaz
+Amalek* has become two names at the end of a list of sons. Whether Chronicles has abbreviated Genesis or lists a clan
+Timna is flagged on [[Timna]] and not decided; either way Amalek has no mother in Chronicles. The thread's later stages
+are both in the book: *the remnant of the Amalekites who escaped*, struck from Mount Seir by Simeonites who *have lived
+there to this day* (4:42–43), and Amalek among the nations whose silver and gold David dedicated (18:11). See [[The Sons of Esau and the Kings of Edom]].
+Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

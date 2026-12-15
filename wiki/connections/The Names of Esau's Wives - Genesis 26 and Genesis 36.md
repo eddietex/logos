@@ -102,3 +102,10 @@ two**: *"besides the wives that he had."* See [[Mahalath]].
   called, Esau married two daughters of the land at forty, on his own initiative, against a rule his
   grandfather had made a servant swear to — and his mother used the grief it caused to get her other
   son out of the country.
+
+### 1 Chronicles 1:35 — no wives
+
+Chronicles is no third witness. Its copy of Genesis 36 begins at the sons, *The sons of Esau: Eliphaz, Reuel, Jeush,
+Jalam, and Korah* (1:35), and names no mother for them or for any grandson; Adah, Basemath, Oholibamah as a wife,
+Judith, and Mahalath are none of them in the book. *Chief Oholibamah* (1:52) is the only one of the names left. The
+contradiction stands as recorded above, with both halves in Genesis. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
