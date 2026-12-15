@@ -35,8 +35,8 @@ breached; the men of war go out by night through *the gate between the two walls
 the king goes *by the way of the Arabah* (25:4). The Chaldeans overtake him *in the plains of Jericho*, and his army
 scatters (25:5). He is brought *to the king of Babylon to Riblah* and judged; his sons are killed *before his eyes*; his
 eyes are put out; he is bound in bronze fetters and taken to Babylon (25:6–7). The burning of the house and the second
-deportation follow in [[The Temple Burned]] (25:8–21); Gedaliah and Jehoiachin's release are the book's last two pericopes
-(25:22–30, stored WEB; not yet ingested).
+deportation follow in [[The Temple Burned]] (25:8–21); Gedaliah follows in [[Gedaliah Governor of Judah]] (25:22–26), and
+Jehoiachin's release is the book's last pericope (25:27–30, stored WEB; not yet ingested).
 
 **Boundary.** Kept as planned: the regnal frame (24:18) opens a new reign, and Zedekiah's capture (25:7) closes it. The
 next unit opens with its own date, *in the fifth month, on the seventh day of the month* (25:8), and a new actor,
@@ -299,7 +299,8 @@ young men with the sword in the house of their sanctuary*. Zedekiah's end is not
 - [[The Twelve Stones from the Jordan]] and [[Passover at Gilgal and the End of the Manna]] — Joshua 4:13; 5:10; *the plains of Jericho*
 - [[The Battle at the Pool of Gibeon]] and [[The Murder of Ishbosheth]] — 2 Samuel 2:29; 4:7; by night through the Arabah
 - [[The Temple Burned]] — 2 Kings 25:8–21; the house burned; the second deportation; the priests killed at Riblah
-- 2 Kings 25:22–30 *(stored WEB; not yet ingested)* — Gedaliah; Jehoiachin released
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; Gedaliah at Mizpah
+- 2 Kings 25:27–30 *(stored WEB; not yet ingested)* — Jehoiachin released
 - 2 Chronicles 36:11–17; Jeremiah 1:1, 16; 4:12; 32:3–5; 34:2–5; 37:5–11; 38:17–23; 39:1–7; 52:1–11; Ezekiel 4:1–3; 12:10–14; 17:15–21; 24:1–2; Lamentations 4:9–10, 19–20; Isaiah 22:11; Nehemiah 3:15; Zechariah 7:3–5; 8:19 *(not yet ingested; WEB checked)*
 
 ## Notes

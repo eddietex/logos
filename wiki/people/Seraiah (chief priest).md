@@ -21,8 +21,8 @@ Seraiah — Hilkiah's grandson, Jehozadak's father, and Ezra's ancestor — is t
 adopted; Kings gives no father, and *son of* in Ezra 7:1 spans generations).
 
 **Disambiguation.** Qualified by Kings' title for him. [[Seraiah (scribe of David)]] is David's scribe (2 Samuel 8:17).
-*Seraiah the son of Tanhumeth the Netophathite*, one of the captains who come to Gedaliah, follows four verses later
-(25:23, stored WEB; not yet ingested) and will take his own qualifier. The name *Śərāyâ* (lemma 8304) is in the WLC in
+*Seraiah the son of Tanhumeth the Netophathite*, one of the captains who come to Gedaliah four verses later (25:23), is
+[[Seraiah (son of Tanhumeth)]]. The name *Śərāyâ* (lemma 8304) is in the WLC in
 eighteen verses and belongs to several more men (Jeremiah 36:26; 51:59; Nehemiah 11:11; and others).
 
 ### *The captain of the guard took Seraiah the chief priest* — 2 Kings 25:18–21
@@ -50,6 +50,7 @@ all 39 files, 2026-12-14: lemma 8304 in eighteen verses; 3548 with 7218 in Kings
 - [[Nebuzaradan]] — who took him (25:18)
 - [[Nebuchadnezzar]] — who put him to death (25:21)
 - [[Seraiah (scribe of David)]] — the same name; not the same man
+- [[Seraiah (son of Tanhumeth)]] — the other Seraiah of 2 Kings 25 (25:23); not the same man
 
 ## Themes associated
 - [[Priesthood]] — the last chief priest of the first temple (25:18)

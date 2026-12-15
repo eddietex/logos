@@ -205,6 +205,7 @@ Source: stored WEB, `raw/bible/Numbers.md`.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:11–13, Moses retells the sentence
 - Deuteronomy 1:34–40; 2:14–16 — the sentence, and thirty-eight years *(WEB checked, not yet
   ingested)*
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:26; *the captains of the forces* lead the people to Egypt
 
 ## Notes
 

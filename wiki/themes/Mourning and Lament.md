@@ -692,6 +692,15 @@ lament. See [[The Temple Burned]] and
 (reported, not adopted). Source: stored WEB 2 Kings 25:8. WEB Zechariah 7:3–5; Lamentations 2:6–9 checked at
 bible-api.com (`translation=web`), 2026-12-14.
 
+### *In the seventh month* — 2 Kings 25:25
+
+The fourth of Kings' dated months: *in the seventh month* Ishmael kills Gedaliah at Mizpah (25:25). Zechariah names the
+fast *in the fifth and in the seventh month for these seventy years* (Zechariah 7:5) and the four fasts together (8:19).
+That the seventh-month fast was kept for Gedaliah is the usual identification (reported, not adopted). The seventh month
+was the month of Solomon's dedication feast (1 Kings 8:2); the pairing is the wiki's reading. See [[Gedaliah Governor of Judah]] and
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB 1
+Kings 8:2; 2 Kings 25:25. WEB Zechariah 7:5; 8:19 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -842,6 +851,7 @@ bible-api.com (`translation=web`), 2026-12-14.
 - [[The Book of the Law Found]] — 2 Kings 22:11, 19; *he tore his clothes*; *have torn your clothes, and wept before me; I also have heard you*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1, 3; the siege's dates, later kept as fasts (Zechariah 8:19).
 - [[The Temple Burned]] — 2 Kings 25:8; the fifth month, later kept as a fast (Zechariah 7:3–5).
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:25; *in the seventh month*, a month Zechariah names as a fast.
 
 ## Related themes
 

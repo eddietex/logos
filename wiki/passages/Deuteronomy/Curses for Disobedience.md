@@ -187,6 +187,7 @@ Complete unit copied from stored WEB:
 - [[Yahweh Appears to Solomon Again]] (1 Kings 9:7) — *Israel will be a proverb and a byword among all peoples*; see
   [[A Proverb and a Byword - Deuteronomy 28.37, 1 Kings 9.7, and Jeremiah 24.9]]
 - [[The Book of the Law Found]] — 2 Kings 22:13, 16; *our fathers have not listened to the words of this book*; *all the words of the book* (Chronicles: *all the curses that are written in the book*, 2 Chronicles 34:24)
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:26; the people go to Egypt. See [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]
 
 ## Notes
 

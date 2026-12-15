@@ -314,6 +314,7 @@ adopted. See [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 C
 - [[Better Is the Poor Who Walks in Integrity]] — Proverbs 19:19; *ʿōneš*, *the penalty*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–17; Jehoiachin's three months; the first deportation; Zedekiah renamed
 - 2 Kings 24:18–25:30 *(stored WEB; not yet ingested)* — Zedekiah, Riblah, and the Chaldeans
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:26; *came to Egypt*, the verb of 23:34, now of the people
 
 ## Notes
 

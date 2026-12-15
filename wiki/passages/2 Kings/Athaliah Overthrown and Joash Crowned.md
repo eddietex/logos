@@ -353,6 +353,7 @@ king's daughter, a nurse, a priest, captains, and a crowd. There is no verdict o
   132:17–18; Ezekiel 21:14–17 *(WEB checked)*
 - [[The Upper Gate]] — *the gate of the guard* (11:19), where Chronicles' account has *the upper gate* (2 Chronicles 23:20)
 - [[Amon King of Judah]] (21:24) — *the people of the land made Josiah his son king*; see [[The People of the Land - 2 Kings 11.14-20, 21.24, and 23.30]]
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:25; Ishmael *of the royal offspring* (*zeraʿ hamməlûḵâ*; 11:1 has *zeraʿ hammamlāḵâ*)
 
 ## Notes
 

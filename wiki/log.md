@@ -41872,3 +41872,100 @@ Chronicles 6:13–15 is WLC 5:39–41; 1 Chronicles 6:36 is WLC 6:21). WEB from 
 Psalm 74:3–8; 79:1; Lamentations 2:6–9; Micah 3:12; Esther 1:14; Haggai 2:3; Ezra 3:12; Zechariah 6:10; 7:3–5; Zephaniah
 1:1 checked at bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50
 not-yet-started book pages).
+
+## [2026-12-14] ingest | 2 Kings 25.22-26 — Gedaliah Governor of Judah
+
+Unattended (`/ingest auto`). Created [[Gedaliah Governor of Judah]]; people [[Gedaliah (son of Ahikam)]],
+[[Ishmael (son of Nethaniah)]], [[Johanan (son of Kareah)]], [[Seraiah (son of Tanhumeth)]], and
+[[Jaazaniah (son of the Maacathite)]]; connections
+[[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]] (parallel),
+[[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]] (thread), and
+[[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]] (thread). Revised: [[2 Kings]] (box checked; overview
+paragraph; six theme bullets extended and one added; three people bullets extended and three added; three place bullets
+extended and two added); people [[Nebuchadnezzar]] and [[Ahikam]] (a section each), [[Shaphan (son of Azaliah)]] (the
+*house of Shaphan* section resolved and extended), [[Nebuzaradan]] and [[Seraiah (chief priest)]] (markers resolved),
+and [[Ishmael]] (disambiguation line); places [[Mizpeh]], [[Egypt]], [[Chaldea]], and [[Babel]] (a section each; marker
+resolved on Chaldea) and [[Maacath]] (a *possibly* paragraph); themes [[Kingship and Empire]], [[Land and Sojourning]],
+[[Oaths and Vows]], [[Judgment]], [[Mourning and Lament]], [[The Poor and the Vulnerable]], and
+[[Strife and Peacemaking]] (a section and a key passage each); connections
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]] (markers resolved; a
+*now ingested* section), [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]] (marker resolved; a
+section), and [[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]],
+[[A Captain to Return to Egypt - Numbers 14.4, Nehemiah 9.17, and Acts 7.39]],
+[[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]], and
+[[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]] (a section each); passages [[The Temple Burned]]
+and [[Jerusalem Besieged and Zedekiah Captured]] (forward references linked), and [[Josiah's Reform]],
+[[Athaliah Overthrown and Joash Crowned]], [[Abijam and Asa of Judah]], [[The Ark Brought into the Temple]],
+[[The Law for the King]], [[Curses for Disobedience]], [[The People Refuse the Land]], [[The Book of the Law Found]],
+[[David's Mighty Men]], [[Samuel Judges Israel at Mizpah]], [[Saul Chosen by Lot at Mizpah]], and
+[[Jehoahaz and Jehoiakim]] (a cross-reference each). Indexes: [[books/index|Books]] (2 Kings 57 / 58); people (four new
+rows in F–M, one in N–Z; five extended); places (five extended); themes (seven extended); connections (one new row each
+in D–H, I–N, and O–S; six extended); and [[index|Wiki Index]] counts (16 / 66 started, 15 complete; 683 passages, 696
+people, 724 places, 88 themes, 1527 connections).
+
+Judgment calls: boundary kept as planned, 25:22–26 — 25:22 turns from those carried away (25:21) to *the people who were
+left*; 25:27 opens with its own date and moves to Babylon. Title kept from the plan; no other book has a page by it
+(Jeremiah is not started). Person pages: Gedaliah qualified by his father against four other bearers of lemma 1436
+(1 Chronicles 25:3, 9; Ezra 10:18; Jeremiah 38:1; Zephaniah 1:1); Ishmael qualified by his father, with Abraham's son
+keeping the bare [[Ishmael]] (first bearer, fifty-four inbound files; the Bealoth precedent of an existing page keeping
+its bare name), and no basename collision results; Johanan qualified by his father (a common name later); Seraiah son of
+Tanhumeth qualified by his father, as [[Seraiah (chief priest)]] had announced; Jaazaniah qualified by Kings' only
+description, *the son of the Maacathite*, against three other Jaazaniahs (Jeremiah 35:3; Ezekiel 8:11; 11:1), his
+father's name not being given. No pages for Nethaniah, Elishama, Kareah, Tanhumeth, the ten men, or *the Jews and the
+Chaldeans* at Mizpah. Mizpah filed on [[Mizpeh]] (Benjamin), with Asa's, on the strength of Jeremiah 41:9's pit and the
+usual identification; no new place page. *Netophathite* left unlinked (no page), following the 2 Samuel 23 precedent;
+*Maacathite* recorded on [[Maacath]] as *possibly*, as at 2 Samuel 23:34. The land of Judah not paged. [[God]] not
+revised, following the practice of the 2 Kings ingests. Three connections created: the Kings–Jeremiah parallel
+(following the parallels kept for the preceding pericopes; Chronicles has no Gedaliah); *serve the king of Babylon*, a
+phrase in thirteen verses that Kings has only here; and the road to Egypt from Deuteronomy 17:16 and 28:68 to 25:26,
+filed as a thread, not prophecy-fulfilment, because Kings cites neither verse and uses *bôʾ*, not *šûḇ*. Not created: a
+*royal offspring* connection for 11:1 and 25:25 (the two verses use different nouns, *mamlāḵâ* and *məlûḵâ*; kept on the
+passage page); a *small and great* connection for 23:2 and 25:26 (kept on the passage page as the wiki's inclusio); a
+seventh-month connection (folded into the Fasts and Feast connections).
+
+Flagged: as **differences** with both readings recorded — *mēʿaḇdê*, *because of the servants of*, the Chaldeans (25:24)
+against Jeremiah 40:9's *mēʿăḇôḏ*, *to serve*; *Johanan the son of Kareah* against *Johanan and Jonathan the sons of
+Kareah* (Jeremiah 40:8); *Seraiah … the Netophathite* against *Seraiah the son of Tanhumeth, and the sons of Ephai the
+Netophathite*; *Jaazaniah* against *Jezaniah*. As a **tension**: Kings' *all the people … came to Egypt* (25:26) against
+Jeremiah 52:30's deportation of 745 Jews in Nebuchadnezzar's twenty-third year; that *all* is narrative sweep is reported,
+not adopted.
+
+Reported, not adopted: the murder in the year of the burning (no year given); the seventh-month fast as Gedaliah's; a
+royal motive for Ishmael; Elishama as David's son or Jehoiakim's scribe; Benjamin's Mizpah as the site; the Greek of
+Jeremiah lacking Jonathan; the identification of Jeremiah 42:1's *Jezaniah the son of Hoshaiah* with Jaazaniah. Marked
+on the pages as the wiki's readings: the seventh month of the dedication and of the murder; the royal offspring Athaliah
+failed to destroy ending the land's government; *all the people, both small and great* of 23:2 and 25:26; *Don't be
+afraid* and *for they were afraid*; Deuteronomy's road back; the captains of Numbers 14:4; the captain of the guard
+putting a man of Israel in charge (Genesis 40:4; Jeremiah 40:5; 41:10); Shaphan's family supplying the last man Kings
+puts over the land.
+
+Corrections made while drafting, before publishing: the passage first counted *śārê haḥăyālîm* as six times in 2 Kings
+from a lemma co-occurrence search (it caught Naaman's *mighty man of valor*); an adjacency search gave four verses in
+Kings (1 Kings 15:20; 2 Kings 9:5; 25:23, 26), and the sentence was rewritten. A claim that the remnant participle with
+*the land of Judah* occurs in three verses rested on co-occurrence and was dropped for a direct quotation of Jeremiah
+24:8 and 39:10. A sentence calling Gedaliah the first man since the judges set over the land without kingship was
+removed as unverified. An *oath with dwell in the land* count on [[Oaths and Vows]] also rested on co-occurrence and was
+removed. Netophah first described as *near Bethlehem*; rewritten as listed with Bethlehem (Ezra 2:21–22; Nehemiah 7:26).
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemmas and counts: 1436 *Gəḏalyāhû* in thirty-one
+verses (2 Kings 25:22–25; Jeremiah 38:1; 39:14; 40:5–16; 41:1–18; 43:6; 1 Chronicles 25:3, 9; Ezra 10:18; Zephaniah
+1:1); 3458 in Kings only 2 Kings 25:23, 25; 5418 in twenty verses; 476 in 2 Kings only 25:25; 3110 + 7143 in fourteen
+verses; 8576 only 2 Kings 25:23, Jeremiah 40:8; 2970 in four verses (Jeremiah 40:8 has 3153); 4602 in eight; 5200 in
+ten; 4709 in Kings only 1 Kings 15:22; 2 Kings 25:23, 25 (Jeremiah 40:8 has 4708); 6485 hiphil in twenty-eight verses,
+in Kings at 1 Kings 11:28; 14:27; 2 Kings 7:17; 25:22, 23; 6485 + 2876 only Genesis 40:4; Jeremiah 40:5; 41:10; 8269 +
+2428 adjacent with the article in sixteen verses (in Kings 1 Kings 15:20; 2 Kings 9:5; 25:23, 26); 7650 + 1436 only
+2 Kings 25:24; Jeremiah 40:9; 3372 + 408 + 5647 only 1 Samuel 12:20; 2 Kings 25:24; Jeremiah 40:9; 5647 + 4428 + 894 in
+thirteen verses; 3190 followed by *lāḵem* only 2 Kings 25:24; Jeremiah 7:23; 40:9 (Joshua 24:20 causative); 7637 + 2320
+in Kings only 1 Kings 8:2; 2 Kings 25:25; 2233 + 4410 only 2 Kings 25:25; Jeremiah 41:1; Ezekiel 17:13; Daniel 1:3;
+2233 + 4467 only 2 Samuel 7:12; 2 Kings 11:1; 2 Chronicles 22:10; 3064 in Kings only 2 Kings 16:6; 25:25; 3414 in Kings
+only 2 Kings 23:31; 24:18; 5971 + 6996 + 1419 in seven verses (2 Kings 23:2; 25:26; 2 Chronicles 34:30; Esther 1:5;
+Exodus 18:22; Jeremiah 42:1, 8); 3372 + 6440 + 3778 only 2 Kings 25:26; Jeremiah 41:18; 4714 in 2 Kings in eleven
+verses, the last 25:26; 4714 + 7725 in Deuteronomy only 17:16; 28:60, 68. No Kethiv/Qere in 25:22–26.
+
+Versification: WEB and WLC agree in 25:22–26. WEB from the stored books (Genesis 16:11; 39:4–5; 40:4; 41:34; Exodus
+14:12; Numbers 14:3–4; Deuteronomy 5:16; 6:18; 17:16; 28:47–48, 60, 68; Joshua 24:20; 1 Samuel 12:20; 2 Samuel 5:16;
+7:12; 23:28–29, 34; 1 Kings 6:1; 8:2; 10:28; 15:22; 2 Kings 7:17; 11:1; 16:6; 17:7; 23:2, 34; 24:14, 20; 25:22–26);
+Jeremiah 7:23; 24:8; 27:6–17; 35:3; 36:12; 38:17–20; 39:10–14; 40–43; 44:1, 12; 52:30; Ezekiel 8:11; 11:1; 17:13; Daniel
+1:3; Zechariah 7:5; 8:19; Ezra 2:21–22; Nehemiah 7:26; 1 Chronicles 4:19; 2 Chronicles 36:19–23 checked at
+bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
+pages).

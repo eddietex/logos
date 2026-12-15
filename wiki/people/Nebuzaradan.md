@@ -30,7 +30,11 @@ to Gedaliah (39:13–14); and at Ramah, releasing him from his chains, he says *
 this place; and Yahweh has brought it, and done according as he spoke. Because you have sinned against Yahweh, and have
 not obeyed his voice, therefore this thing has come on you* (40:1–3). He leaves the people at Mizpah in Gedaliah's
 charge (41:10; 43:6), and in Nebuchadnezzar's twenty-third year carries away *seven hundred forty-five* more (52:30).
-Kings tells none of this; Gedaliah follows in its next pericope (25:22–26, stored WEB; not yet ingested).
+Kings tells none of this. In [[Gedaliah Governor of Judah]] (25:22–26, now ingested) it is *Nebuchadnezzar king of
+Babylon* who leaves the people and appoints Gedaliah; Nebuzaradan is not named. In the WLC *pāqaḏ* with *the captain
+of the guard* is in three verses: Potiphar's captain of the guard *assigned them to Joseph* (Genesis 40:4), and
+Nebuzaradan commits the people to Gedaliah (Jeremiah 40:5; 41:10). See
+[[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]] and [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]].
 
 **Unqualified.** No other person, place, or book bears the name.
 
@@ -60,11 +64,13 @@ Samuel 9:23–24; 2 Kings 25:8, 10–12, 15, 18, 20; and seventeen in Jeremiah).
 - [[The Temple Burned]] — 2 Kings 25:8–21; *Nebuzaradan the captain of the guard, a servant of the king of Babylon*
 - [[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]]
 - [[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]]
+- [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]] — Jeremiah 40:5; 41:10; 43:6; he commits the people at Mizpah to Gedaliah (not named in 2 Kings 25:22–26)
 
 ## Related people
 - [[Nebuchadnezzar]] — his king; *a servant of the king of Babylon* (25:8)
 - [[Seraiah (chief priest)]] and [[Zephaniah (second priest)]] — taken by him to Riblah (25:18–20)
 - [[Potiphar]] — the other *captain of the guard* (Genesis 37:36; 39:1)
+- [[Gedaliah (son of Ahikam)]] — to whom he commits the people and Jeremiah (Jeremiah 40:5; 41:10)
 
 ## Themes associated
 - [[Judgment]] — the burning of the house and the city (25:9–10)

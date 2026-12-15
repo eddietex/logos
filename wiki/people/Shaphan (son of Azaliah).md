@@ -28,7 +28,7 @@ Maaseiah the governor of the city and Joah the recorder, and has Shaphan read *f
 (2 Chronicles 34:8, 18). See [[The Book of the Law Found]] and
 [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]].
 
-### The house of Shaphan — ahead, not yet ingested (WEB checked)
+### The house of Shaphan — 2 Kings 25:22; Jeremiah (not yet ingested; WEB checked)
 
 His sons and grandsons recur through the last years of Judah: *Ahikam the son of Shaphan* protects Jeremiah (Jeremiah
 26:24); *Elasah the son of Shaphan* carries Jeremiah's letter to the exiles (29:3); *Gemariah the son of Shaphan, the
@@ -37,7 +37,9 @@ pleads with Jehoiakim not to burn it (36:10–12, 25); and *Gedaliah the son of 
 governor after the fall and given charge of Jeremiah (2 Kings 25:22; Jeremiah 39:14; 40:5). The family that first read
 the book of the law to a king is the family in whose room the next book is read to a king who burns it. The thread is
 the wiki's reading; each link is in the text. See [[Ahikam]] and
-[[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]].
+[[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]]. The grandson's appointment is now
+ingested: Kings names him as it named Shaphan, to the third generation, and the family that read the book of the law to
+Josiah supplies the last man Kings puts in charge of the land. See [[Gedaliah Governor of Judah]] and [[Gedaliah (son of Ahikam)]].
 
 Source: stored WEB Leviticus 11:5; Deuteronomy 14:7; 2 Kings 12:10; 22:3–14; 25:22. WEB 2 Chronicles 34:8–22; Jeremiah
 26:24; 29:3; 36:10–12, 25; 39:14; 40:5; Ezekiel 8:11 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew
@@ -49,12 +51,14 @@ animal; 683 (*ʾĂṣalyāhû*) only 2 Kings 22:3 and 2 Chronicles 34:8; 5608 (*
 - Sent to Hilkiah to count the money for the repair — 2 Kings 22:3–7, [[The Book of the Law Found]]
 - Receives the book of the law and reads it; reads it before the king — 2 Kings 22:8–10
 - Sent with four others to inquire of Yahweh; goes to Huldah — 2 Kings 22:12–14
+- His grandson Gedaliah appointed over the people left — 2 Kings 25:22, [[Gedaliah Governor of Judah]]
 
 ## Appears in
 - [[The Book of the Law Found]] — 2 Kings 22:3–14; *Hilkiah the priest has delivered a book to me*
 - [[Repairing the Breach of the House - 2 Kings 12.4-16 and 22.3-7]]
 - [[Torn Garments and a Burned Scroll - 2 Kings 22.11-13 and Jeremiah 36.23-25]]
 - [[Josiah's Reign - 2 Kings 22.1-23.30 and 2 Chronicles 34-35]]
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22; *Gedaliah the son of Ahikam, the son of Shaphan*
 
 ## Related people
 - [[Josiah (son of Amon)]] — the king who sends him (22:3)
@@ -63,6 +67,7 @@ animal; 683 (*ʾĂṣalyāhû*) only 2 Kings 22:3 and 2 Chronicles 34:8; 5608 (*
 - [[Achbor (son of Micaiah)]], [[Asaiah (servant of Josiah)]] — sent with him (22:12)
 - [[Huldah]] — to whom they go (22:14)
 - Azaliah and Meshullam — his father and grandfather (22:3); no pages
+- [[Gedaliah (son of Ahikam)]] — his grandson (25:22)
 
 ## Themes associated
 - [[Law and Obedience]] — the first reader of the book of the law (22:8, 10)

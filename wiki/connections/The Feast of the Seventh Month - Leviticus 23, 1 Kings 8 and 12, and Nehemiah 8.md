@@ -94,3 +94,14 @@ Sources: stored WEB Leviticus 23:33–43; Numbers 29:12–38; Deuteronomy 16:13�
 bible-api.com (`translation=web`), 2026-12-11; not stored. Hebrew WLC (OpenScriptures morphhb), 2026-12-11: *šəmînî*
 (8066) in 1 Kings at 6:38; 8:66; 12:32, 33; with *ḥaḡ* or *ʿăṣereṯ* at Leviticus 23:36, 39; Numbers 29:35; 1 Kings
 12:32, 33; Nehemiah 8:18; 2 Chronicles 7:9.
+
+### 2 Kings 25:25 — the seventh month's last mention in Kings
+
+Kings names *the seventh month* twice in the WLC: *in the month Ethanim, which is the seventh month*, when all Israel
+assembled to Solomon at the feast and the ark was brought into the house (1 Kings 8:2), and *in the seventh month*, when
+Ishmael son of Nethaniah killed Gedaliah at Mizpah, after the house was burned (2 Kings 25:25). The house was dedicated
+in the seventh month, and in the seventh month the last government of the land ends. Zechariah later names *the seventh month* among
+the fasts (Zechariah 7:5; 8:19). The pairing within Kings is the wiki's reading. See [[Gedaliah Governor of Judah]] and
+[[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB
+1 Kings 8:2; 2 Kings 25:25. WEB Zechariah 7:5; 8:19 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14: 7637 with 2320 in Kings only 1 Kings 8:2; 2 Kings 25:25.

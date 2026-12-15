@@ -701,6 +701,18 @@ belonged to the king of Egypt* (24:7). See [[Jehoahaz and Jehoiakim]],
 [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]]. Source: stored WEB Exodus 3:7; 5:6; 2 Kings
 23:33–24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *And came to Egypt* — 2 Kings 25:26
+
+After Gedaliah is killed, *All the people, both small and great, and the captains of the forces, arose, and came to
+Egypt; for they were afraid of the Chaldeans* (25:26). It is Egypt's eleventh verse in 2 Kings and the last place Kings
+names before its epilogue in Babylon. The verb is the one used of Jehoahaz, *he came to Egypt and died there* (23:34),
+*wayyāḇōʾ*. Kings had dated the temple from the exodus (1 Kings 6:1); Deuteronomy had forbidden the road back (17:16)
+and made it the last curse (28:68). Kings cites neither; the resonance is the wiki's reading. Jeremiah's account names
+the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, *Don't go into Egypt!* (42:19). See [[Gedaliah Governor of Judah]],
+[[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]], and [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]]. Source: stored WEB Deuteronomy 17:16;
+28:68; 1 Kings 6:1; 2 Kings 23:34; 25:26. WEB Jeremiah 42:19; 43:7 checked at bible-api.com (`translation=web`),
+2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
@@ -1077,6 +1089,8 @@ belonged to the king of Egypt* (24:7). See [[Jehoahaz and Jehoiakim]],
 - [[Manasseh King of Judah]] — 2 Kings 21:15; *since the day their fathers came out of Egypt, even to this day* — the people's provocation dated from the exodus
 - Pharaoh Necoh goes up to the Euphrates and kills Josiah at Megiddo — 2 Kings 23:29, [[Josiah's Passover and Death]]
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:34–35; 24:7; Jehoahaz dies there; Pharaoh's tribute; *didn't come out of his land any more*
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:26; *all the people … came to Egypt; for they were afraid of the Chaldeans*.
+- [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]
 
 ## Related places
 
@@ -1205,3 +1219,4 @@ belonged to the king of Egypt* (24:7). See [[Jehoahaz and Jehoiakim]],
 - The king of Assyria boasts he will dry up *all the rivers of Egypt* — 2 Kings 19:24, [[Isaiah's Answer and the Fall of Sennacherib]]
 - Jehoahaz taken there and dies — 2 Kings 23:34, [[Jehoahaz and Jehoiakim]]
 - Its king no longer comes out of his land; Babylon holds all from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
+- The people and the captains go there after Gedaliah's murder — 2 Kings 25:26, [[Gedaliah Governor of Judah]]

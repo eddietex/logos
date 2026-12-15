@@ -249,6 +249,7 @@ against Benjamin held at the same place. The next pericope, at Jabesh Gilead, te
 - 1 Samuel 11:3, 12–13 — *no one to save us*; the doubters spared
 - Deuteronomy 31:26 — the book of the law laid by the ark
 - 2 Samuel 16:16 — *Long live the king* (Hebrew only; not stored)
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:23–25; Mizpah the seat of Gedaliah's government
 
 ## Notes
 

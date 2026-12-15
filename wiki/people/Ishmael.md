@@ -166,7 +166,7 @@ read as a permanent moral verdict on a people, which is more than the Hebrew sup
 
 - **Later in Scripture** — Ishmaelites buy Joseph and carry him to Egypt (37:25–28); Kedar and
   Nebaioth appear as Arabian peoples in the prophets (Isaiah 60:6–7; Jeremiah 49:28–33); a different
-  Ishmael son of Nethaniah murders Gedaliah (Jeremiah 40–41). Esau marries one of his daughters
+  Ishmael, [[Ishmael (son of Nethaniah)]], murders Gedaliah (2 Kings 25:25; Jeremiah 40–41). Esau marries one of his daughters
   (28:9), which joins the two non-covenant lines.
 - **Galatians 4:21–31** — Paul makes him the child *"born according to the flesh"* who persecutes the
   child of promise, in an allegory about two covenants. See [[Hagar and Sarah in Galatians]].
@@ -263,6 +263,7 @@ read as a permanent moral verdict on a people, which is more than the Hebrew sup
   bury Abraham together at 25:9
 - [[Mahalath]] — his daughter, married to Esau at 28:9 and called Basemath by the register at 36:3
 - [[Esau]] — his son-in-law, and the next elder son to lose an inheritance to a younger brother
+- [[Ishmael (son of Nethaniah)]] — the same name; Gedaliah's murderer (2 Kings 25:25); not the same man
 
 ## Themes associated
 

@@ -59,3 +59,10 @@ way again'"*. Numbers 14:4 proposed a leader to take the people back; Deuteronom
 leader to do it. In the WLC the saying, *lōʾ tōsipûn lāšûb baddereḵ hazzeh ʿôd*, uses *šûb*, the
 verb of Numbers 14:4's *wənāšûbâ*, and the *yāsap … ʿôd* construction of Exodus 14:13 and
 Deuteronomy 28:68 (morphhb). Source: stored WEB Deuteronomy 17:16.
+
+**2 Kings 25:26 — the captains lead the people to Egypt.** At the end of Kings, after Gedaliah's murder, *All the
+people, both small and great, and the captains of the forces* (*śārê haḥăyālîm*) *arose, and came to Egypt; for they
+were afraid of the Chaldeans* (25:26). Numbers 14:4's *rōʾš* is not Kings' *śar*, and Kings' verb is *bôʾ*, not *šûḇ*;
+what is shared is the scene — fear of the land's enemy, and leaders who take the people toward Egypt. The echo is the
+wiki's reading. See [[Gedaliah Governor of Judah]] and [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]. Source: stored WEB
+Numbers 14:3–4; 2 Kings 25:26.

@@ -1444,6 +1444,17 @@ away, *captain of the guard*, is in the WLC otherwise only Potiphar's, in whose 
 [[The Captain of the Guard - Genesis 37.36, 39.1, and 2 Kings 25.8]]. Source: stored WEB Genesis 37:36; 39:1; 2 Kings
 17:23; 25:11–21. WEB Amos 7:11, 17; 2 Chronicles 36:21 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Dwell in the land* — 2 Kings 25:22–26
+
+The people *left in the land of Judah* (25:22) are told by their governor *Dwell in the land, and serve the king of
+Babylon* (25:24), the promise of Jeremiah 27:11 that the nation which serves *will remain in their own land … and they
+will till it and dwell in it*. After his murder *all the people, both small and great* go to Egypt, *for they were afraid
+of the Chaldeans* (25:26). Kings dated the temple from the exodus (1 Kings 6:1); its account of the people in the land
+ends with them on the road Deuteronomy said they would not take again (Deuteronomy 17:16; 28:68). The fulfilment is the
+wiki's reading, not Kings' claim. See [[Gedaliah Governor of Judah]] and
+[[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]. Source: stored WEB Deuteronomy 17:16; 28:68; 1 Kings
+6:1; 2 Kings 25:22–26. WEB Jeremiah 27:11 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1962,6 +1973,7 @@ away, *captain of the guard*, is in the WLC otherwise only Potiphar's, in whose 
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14–16; *all Jerusalem* carried away; *gôlâ* enters Scripture.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–7; the king overtaken in the plains of Jericho and carried to Babylon.
 - [[The Temple Burned]] — 2 Kings 25:11–12, 21; the residue carried away, the poorest left; *So Judah was carried away captive out of his land*.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; *the people who were left in the land*; *Dwell in the land*; the people go to Egypt.
 
 ## Related themes
 

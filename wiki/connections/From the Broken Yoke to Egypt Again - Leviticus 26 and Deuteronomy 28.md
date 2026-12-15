@@ -40,7 +40,7 @@ witness to covenant preservation. See [[Covenant]], [[Curse]], and [[Slavery and
 In [[Jehoahaz and Jehoiakim]] Pharaoh Necoh takes Jehoahaz away, *and he came to Egypt and died there* (23:34): the first
 king of David's line to die in exile, and in Egypt. Kings does not cite Deuteronomy 28:68, *Yahweh will bring you into
 Egypt again*; the wiki records the resonance, not a fulfilment the text claims. The remnant's flight to Egypt *for they
-were afraid of the Chaldeans* closes the book (25:26, stored WEB; not yet ingested). Source: stored WEB Deuteronomy
+were afraid of the Chaldeans* closes the land's story in Kings (25:26), below. Source: stored WEB Deuteronomy
 28:68; 2 Kings 23:34; 25:26.
 
 ### 2 Kings 24:10 — *the city was besieged*
@@ -62,3 +62,12 @@ Your eyes will look, and fail with longing for them* (28:32); and the king is ca
 you, and your king whom you will set over yourselves, to a nation that you have not known* (28:36). Kings cites none of
 the three; the correspondences are the wiki's. Source: stored WEB Deuteronomy 28:32, 36, 52–57; 2 Kings 25:3, 7. WEB
 Lamentations 4:10 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 25:26 — the people taken to Egypt
+
+In [[Gedaliah Governor of Judah]] *all the people, both small and great, and the captains of the forces, arose, and came to Egypt; for they were
+afraid of the Chaldeans* (25:26). What Jehoahaz suffered alone (23:34), the remnant now chooses. Kings does not cite
+Deuteronomy 28:68, and its verb is *bôʾ*, *came*, not 28:68's causative *šûḇ*; there are no ships and no sale. The
+resonance with *Yahweh will bring you into Egypt again* remains the wiki's reading. The thread is drawn out on
+[[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]. Source: stored WEB Deuteronomy 28:68; 2 Kings 23:34;
+25:26.

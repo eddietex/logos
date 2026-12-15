@@ -978,6 +978,14 @@ that he has broken* (Ezekiel 17:13, 16, 19) — the vassal oath, sworn in Yahweh
 breach without the oath. See [[Jerusalem Besieged and Zedekiah Captured]] and [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB
 2 Kings 24:20. WEB Ezekiel 17:13–19; 2 Chronicles 36:13 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Gedaliah swore to them* — 2 Kings 25:24
+
+*Wayyiššāḇaʿ lāhem gəḏalyāhû*: the governor swears to the captains and their men. What he swears is not a pact but
+counsel and a promise — *Don't be afraid … Dwell in the land, and serve the king of Babylon, and it will be well with
+you* (25:24). The oath binds the one who swears, and Gedaliah keeps his — he stays at Mizpah and refuses to strike
+first (Jeremiah 40:10, 16); the men he swears to do not stay. Jeremiah's copy has the same oath (Jeremiah 40:9). See [[Gedaliah Governor of Judah]].
+Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 40:9–16 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:13, 23; *God do so to me, and more also*; *You will not die. The king swore to him*.
 - [[David Mourns for Absalom]] — 2 Samuel 19:7; *I swear by Yahweh, if you don't go out, not a man will stay with you this night*.
@@ -1267,6 +1275,7 @@ breach without the oath. See [[Jerusalem Besieged and Zedekiah Captured]] and [[
 - [[Famine in Besieged Samaria]] — 2 Kings 6:31; *God do so to me, and more also, if the head of Elisha the son of Shaphat stays on
   him today*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20; the rebellion Ezekiel and Chronicles call a broken oath.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:24; *Gedaliah swore to them and to their men*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

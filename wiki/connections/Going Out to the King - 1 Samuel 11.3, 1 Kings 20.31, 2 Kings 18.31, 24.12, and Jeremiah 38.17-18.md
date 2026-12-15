@@ -71,3 +71,12 @@ the king's house, and all the houses of Jerusalem* (25:9), with *śārap̄ bāʾ
 *those who fell away, who fell to the king of Babylon*, are carried away with the rest (25:11). Kings cites none of
 this; the contrast remains the wiki's reading. See [[The Temple Burned]]. Source: stored WEB 2 Kings 25:9, 11. WEB Jeremiah
 38:17, 23 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 25:24 — serve the king of Babylon, and it will be well
+
+After the burning, Gedaliah swears to the captains what Jeremiah had told Zedekiah: *Dwell in the land, and serve the
+king of Babylon, and it will be well with you* (25:24). Jeremiah's last offer to the king had been *Obey, I beg you,
+Yahweh's voice … so it will be well with you, and your soul will live* (Jeremiah 38:20). The king who would not go out
+is gone; the counsel is offered once more, to the remnant, by a governor. See [[Gedaliah Governor of Judah]] and
+[[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]. Source: stored WEB 2 Kings 25:24. WEB
+Jeremiah 38:20 checked at bible-api.com (`translation=web`), 2026-12-14.

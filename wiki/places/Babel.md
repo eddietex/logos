@@ -120,6 +120,15 @@ the rest (25:11). The king of Babylon is at Riblah, not in his city, when the pr
 [[The Temple Burned]] and [[Carried to Babylon - 2 Kings 20.17-18 and 24.12-25.15]]. Source: stored WEB 2 Kings 20:17; 25:8–21.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Serve the king of Babylon* — 2 Kings 25:22–24
+
+*The king of Babylon* three times in three verses: *Nebuchadnezzar king of Babylon* leaves the people and appoints
+Gedaliah (25:22); the captains hear *that the king of Babylon had made Gedaliah governor* (25:23); and Gedaliah swears
+*serve the king of Babylon, and it will be well with you* (25:24), Jeremiah's counsel (Jeremiah 27:11–17). The city is
+not named; its king governs the land from a distance through a man of Judah. See [[Gedaliah Governor of Judah]] and
+[[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]. Source: stored WEB 2 Kings 25:22–24. WEB
+Jeremiah 27:11–17 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
@@ -131,6 +140,7 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; *carried away Jehoiachin to Babylon*
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20–25:7; *rebelled against the king of Babylon*; *carried him to Babylon*
 - [[The Temple Burned]] — 2 Kings 25:8–21; *king of Babylon*; *carried the brass pieces to Babylon*
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22–24; *Nebuchadnezzar king of Babylon*; *serve the king of Babylon*
 
 ## Related places
 

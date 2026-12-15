@@ -401,6 +401,7 @@ will not save Jerusalem (22:16–17), and the next pericope says it again (23:26
 - [[The Portion of the Priests and Levites]] — Deuteronomy 18:6–8; the Levite who comes to the chosen place
 - [[Forbidden Unions and the Defiled Land]] — Leviticus 18:21; *any of your children as a sacrifice to Molech*
 - [[The Red Heifer]] — Numbers 19:16; *a bone of a man, or a grave*
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:26; *all the people, both small and great*, the people of 23:2, go to Egypt
 
 ## Notes
 

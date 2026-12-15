@@ -1721,6 +1721,16 @@ day*. Amos had said the words first, at Bethel (Amos 7:11, 17). See [[The Temple
 [[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB 2 Kings 17:23; 25:8–21.
 WEB Amos 7:11, 17 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *They came to Egypt* — 2 Kings 25:26
+
+Kings adds no comment to the last event in the land: the governor killed, and *all the people, both small and great …
+came to Egypt; for they were afraid of the Chaldeans* (25:26). The last of Deuteronomy's curses was *Yahweh will bring
+you into Egypt again … by the way of which I told to you that you would never see it again* (Deuteronomy 28:68). Kings
+does not cite it, and its verb is *came*, not *return*; the resonance is the wiki's reading. Jeremiah's account makes the
+going a refusal of Yahweh's word, *Don't go into Egypt!* (Jeremiah 42:19). See [[Gedaliah Governor of Judah]] and
+[[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]. Source: stored WEB Deuteronomy 28:68; 2 Kings
+25:26. WEB Jeremiah 42:19 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2230,6 +2240,7 @@ WEB Amos 7:11, 17 checked at bible-api.com (`translation=web`), 2026-12-14. Hebr
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the first exile of Jerusalem; *No one remained, except the poorest people of the land*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20; 25:6; *until he had cast them out from his presence*; judgment at Riblah.
 - [[The Temple Burned]] — 2 Kings 25:9–10, 21; the house, the city, and the walls destroyed; *So Judah was carried away captive out of his land*.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:26; the remnant goes to Egypt, *for they were afraid of the Chaldeans*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

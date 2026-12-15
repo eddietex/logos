@@ -12,7 +12,7 @@ tags: [connection]
   the fourth month, the famine was severe in the city* (stored WEB; *the fourth month* supplied from Jeremiah)
 - [[The Temple Burned]] — **2 Kings 25:8–9** — *Now in the fifth month, on the seventh day of the month … He
   burned Yahweh's house*
-- **2 Kings 25:25** *(stored WEB; not yet ingested)* — *But in the seventh month, Ishmael the son of Nethaniah … struck
+- [[Gedaliah Governor of Judah]] — **2 Kings 25:25** — *But in the seventh month, Ishmael the son of Nethaniah … struck
   Gedaliah, so that he died*
 - **Jeremiah 39:2; 41:1–2; 52:4–6** *(not yet ingested; WEB checked)* — the same months: the breach *in the fourth
   month, the ninth day*; Gedaliah killed *in the seventh month*
@@ -65,6 +65,19 @@ Kings 25:1; Jeremiah 52:4; Ezekiel 24:1.
 *Ûḇaḥōḏeš haḥămîšî bəšiḇʿâ laḥōḏeš*, *in the fifth month, on the seventh day* (25:8); Jeremiah's copy has *the tenth
 day* (Jeremiah 52:12), recorded as a difference on [[The Temple Burned]]. Either way the month is Zechariah's *fifth month*, the
 one the people of the return ask about by name, *Should I weep in the fifth month?* (Zechariah 7:3). The fourth month's
-date (25:3) and the tenth's (25:1) are the siege; the fifth's is the burning of the house; the seventh's (25:25) waits
-for Gedaliah's pericope (stored WEB; not yet ingested). Source: stored WEB 2 Kings 25:1–8, 25. WEB Jeremiah 52:12;
+date (25:3) and the tenth's (25:1) are the siege; the fifth's is the burning of the house; the seventh's (25:25) is
+Gedaliah's murder, below. Source: stored WEB 2 Kings 25:1–8, 25. WEB Jeremiah 52:12;
 Zechariah 7:3 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 2 Kings 25:25 now ingested
+
+*Wayhî baḥōḏeš haššəḇîʿî*, *But in the seventh month*, Ishmael son of Nethaniah kills Gedaliah at Mizpah (25:25). Kings
+gives no year, and neither does Jeremiah 41:1; that it is the year of the burning is the usual reading (reported, not
+adopted). It is the only one of the four months whose event is a murder rather than a stage of the siege. Zechariah names
+it with the fifth in his first answer, *When you fasted and mourned in the fifth and in the seventh month for these
+seventy years* (Zechariah 7:5); that the seventh-month fast is Gedaliah's remains the usual identification, reported, not
+adopted. The seventh month is named in Kings only twice, at Solomon's dedication feast (1 Kings 8:2) and here; see
+[[The Feast of the Seventh Month - Leviticus 23, 1 Kings 8 and 12, and Nehemiah 8]]. The table above is now complete for
+Kings. See [[Gedaliah Governor of Judah]] and [[Gedaliah (son of Ahikam)]]. Source: stored WEB 1 Kings 8:2; 2 Kings 25:25. WEB Jeremiah 41:1–2;
+Zechariah 7:5 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14: 7637 with 2320 in Kings only 1 Kings 8:2; 2 Kings 25:25.

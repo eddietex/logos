@@ -22,7 +22,7 @@ children of Ammon, and sent them against Judah to destroy it* (24:2). Their firs
 the four, as raiders (*gəḏûḏîm*) sent by Yahweh against Jehoiakim after his rebellion against
 [[Nebuchadnezzar]] (24:1). In the chapter that follows they are the army itself: they surround the city and pursue Zedekiah
 (25:4–5, ingested below); they break down the walls and carry off the bronze (25:10, 13, ingested below); Gedaliah's guard is killed with him, and
-the remnant flee to Egypt *for they were afraid of the Chaldeans* (25:24–26, stored WEB; not yet ingested). *Kaśdîm* is in seven verses of 2 Kings 25. See
+the remnant flee to Egypt *for they were afraid of the Chaldeans* (25:24–26, ingested below). *Kaśdîm* is in seven verses of 2 Kings 25. See
 [[Jehoahaz and Jehoiakim]].
 
 **In the prophets** *(not yet ingested; WEB checked)*. *For, behold, I raise up the Chaldeans, that bitter and hasty
@@ -53,11 +53,22 @@ with *nāṯaṣ*, the verb 2 Kings had used only for breaking down Baal's house
 Babylon* (25:13). The people are now theirs to sort: who goes, who stays (25:11–12). See [[The Temple Burned]]. Source: stored WEB
 2 Kings 10:27; 11:18; 23:7–15; 25:10–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Afraid of the Chaldeans* — 2 Kings 25:24–26
+
+The Chaldeans' last three verses in Kings. Gedaliah swears *Don't be afraid because of the servants of the Chaldeans*
+(25:24; Jeremiah's copy, *to serve the Chaldeans*, Jeremiah 40:9, recorded as a difference on the passage page). Ishmael
+kills *the Chaldeans that were with him at Mizpah* (25:25). And the people go to Egypt *for they were afraid of the
+Chaldeans* (25:26). In the WLC *yārēʾ mippənê kaśdîm* is in two verses, this one and Jeremiah 41:18. The army that burned
+the city is, at the end, the thing the remnant flees. See [[Gedaliah Governor of Judah]]. Source: stored WEB 2 Kings 25:24–26. WEB Jeremiah 40:9;
+41:18 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Chaldeans*
 - [[The Wager in Heaven and the Four Messengers]] — Job 1:17; the raiders who take the camels
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–5; *the Chaldean army pursued the king*
 - [[The Temple Burned]] — 2 Kings 25:10, 13; *All the army of the Chaldeans*; *The Chaldeans broke up the pillars of brass*
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:24–26; *the servants of the Chaldeans*; *afraid of the Chaldeans*
 
 ## Related places
 - [[Babel]] — Babylon, their capital
@@ -69,3 +80,4 @@ Babylon* (25:13). The people are now theirs to sort: who goes, who stays (25:11�
 - Their bands sent by Yahweh against Judah — 2 Kings 24:2, [[Jehoahaz and Jehoiakim]]
 - Their army surrounds Jerusalem, pursues Zedekiah, and overtakes him in the plains of Jericho — 2 Kings 25:4–5, [[Jerusalem Besieged and Zedekiah Captured]]
 - The Chaldean army breaks down the walls of Jerusalem and breaks up the temple's bronze — 2 Kings 25:10, 13, [[The Temple Burned]]
+- Chaldeans killed with Gedaliah at Mizpah; the remnant flees to Egypt for fear of them — 2 Kings 25:25–26, [[Gedaliah Governor of Judah]]

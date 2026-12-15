@@ -64,6 +64,19 @@ Ramah (15:22). This is the Benjamite Mizpah of Judges 20 and Samuel. Jeremiah re
 Ishmael threw Gedaliah's dead was *that which Asa the king had made for fear of Baasha king of Israel* (Jeremiah 41:9,
 WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:22. Hebrew WLC, 2026-12-11.
 
+### Gedaliah's seat — 2 Kings 25:23–25
+
+After Jerusalem is burned, the captains of the forces come *to Gedaliah to Mizpah* (*hammiṣpâ*, with the article, as in
+Judges 20, 1 Samuel 7 and 10, and 1 Kings 15:22, WLC), and in the seventh month Ishmael kills him there, *with the Jews
+and the Chaldeans that were with him at Mizpah* (25:23, 25). Kings does not name the tribe. The wiki files it here, with
+Asa's Mizpah, because Jeremiah's account puts the bodies in the pit *which Asa the king had made for fear of Baasha*
+(Jeremiah 41:9), and because Benjamin's Mizpah, a few miles north of Jerusalem, is the usual identification (reported,
+not adopted). Jerusalem burned and unwalled, the town where Samuel judged and Saul was chosen becomes the seat of the
+last government in the land. Jeremiah's account adds the meal *together in Mizpah* before the killing (41:1), the eighty
+pilgrims killed there (41:4–7), and the people of Mizpah carried off toward Ammon (41:10). See [[Gedaliah Governor of Judah]] and [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]]. Source:
+stored WEB 2 Kings 25:23–25. WEB Jeremiah 40:6–41:16 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: 4709 in Kings only 1 Kings 15:22; 2 Kings 25:23, 25.
+
 ## Appears in
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:17–25; the assembly, the lot, and the first king acclaimed.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:5–16; the fast, the confession, the battle, and Samuel's circuit.
@@ -71,6 +84,8 @@ WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:22.
 - [[The War Against Benjamin]] — Judges 20:1–3; the assembly *to Yahweh at Mizpah*.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:22; built by Asa.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:23, 25; *they came to Gedaliah to Mizpah*; Gedaliah killed there.
+- [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]]
 
 ## Related places
 - [[Mizpeh (Moab)]] — *Mizpeh of Moab* (1 Samuel 22:3); same name, a different place
@@ -80,9 +95,11 @@ WEB checked). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:22.
 - [[Shen]] · [[Beth Kar]] — the stone set between Mizpah and Shen; the pursuit to below Beth Kar (1 Samuel 7:11–12).
 - [[Ramah]] · [[Gilgal]] — the other towns of Samuel's circuit (1 Samuel 7:16–17).
 - [[Ramah]] · [[Geba]] — 1 Kings 15:22
+- [[Egypt]] — where the people go after Gedaliah's death (2 Kings 25:26)
 
 ## Events here
 - Israel fasts and confesses; Samuel judges, prays, and offers; Yahweh thunders on the Philistines — 1 Samuel 7:5–11, [[Samuel Judges Israel at Mizpah]]
 - All Israel assembles *as one man* and hears the Levite (Judges 20:1–11).
 - Named in Benjamin’s allotment; no separate conquest is narrated.
 - Built by Asa from Ramah's stones; the pit Asa made, remembered at Gedaliah's murder — 1 Kings 15:22; Jeremiah 41:9
+- The captains come to Gedaliah; he is killed there in the seventh month — 2 Kings 25:23–25, [[Gedaliah Governor of Judah]]

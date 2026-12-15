@@ -45,3 +45,15 @@ The word that opened Israel's sojourn in Egypt returns at its exile to Babylon. 
 Sources: stored WEB Genesis 37:36; 39:1; 40:3–4; 41:10, 12–14, 56–57; 47:20; 1 Samuel 9:23–24; 2 Kings 25:3, 8–21. WEB
 Jeremiah 39:9–13; 40:1–5; 41:10; 43:6; 52:6, 12–30 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 2876 in thirty-two verses as listed.
+
+### 2 Kings 25:22 — a man set over what was left
+
+In Genesis, Potiphar *made him overseer over his house* (*wayyap̄qiḏēhû*, Genesis 39:4–5), and *the captain of the guard
+assigned them to Joseph* (*wayyip̄qōḏ*, 40:4). In Kings, the king of Babylon *made Gedaliah … governor* over the people
+left (*wayyap̄qēḏ*, 2 Kings 25:22). In the WLC *pāqaḏ* with *the captain of the guard* is in three verses: Genesis 40:4,
+and Jeremiah's two verses in which Nebuzaradan commits the people at Mizpah to Gedaliah (Jeremiah 40:5; 41:10). In both
+stories a captain of the guard puts a man of Israel in charge. Kings itself does not name Nebuzaradan at the
+appointment; the link is through Jeremiah, and the reading is the wiki's. See [[Gedaliah Governor of Judah]] and [[Gedaliah (son of Ahikam)]].
+Source: stored WEB Genesis 39:4–5; 40:4; 2 Kings 25:22. WEB Jeremiah 40:5; 41:10 checked at bible-api.com
+(`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: 6485 with 2876 only
+Genesis 40:4; Jeremiah 40:5; 41:10.

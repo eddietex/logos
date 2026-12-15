@@ -99,12 +99,23 @@ kills the priests. See [[The Temple Burned]] and
 [[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]]. Source: stored
 WEB 2 Kings 24:12; 25:6–8, 18–21. WEB Jeremiah 52:12, 28–30 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Whom Nebuchadnezzar king of Babylon had left* — 2 Kings 25:22–26
+
+The last act Kings gives him is to leave a people and appoint a man over them: *the people who were left in the land of
+Judah, whom Nebuchadnezzar king of Babylon had left, even over them he made Gedaliah the son of Ahikam, the son of
+Shaphan, governor* (25:22). The captains hear *that the king of Babylon had made Gedaliah governor* (25:23), and
+Gedaliah swears to them *serve the king of Babylon, and it will be well with you* (25:24). After the murder, the people go
+to Egypt *for they were afraid of the Chaldeans* (25:26). His name is not in Kings again; the epilogue's king of Babylon
+is his successor (25:27, stored WEB; not yet ingested). See [[Gedaliah Governor of Judah]], [[Gedaliah (son of Ahikam)]], and
+[[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]. Source: stored WEB 2 Kings 25:22–27.
+
 ## Timeline / key events
 - Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
 - Takes everything of the king of Egypt's from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
 - Besieges Jerusalem; Jehoiachin surrenders; the treasures and the first exiles taken; Mattaniah made king and renamed Zedekiah — 2 Kings 24:10–17, [[Jehoiachin Taken to Babylon]]
 - Besieges Jerusalem from Zedekiah's ninth year to his eleventh; judges him at Riblah, kills his sons, blinds him, and takes him to Babylon — 2 Kings 25:1–7, [[Jerusalem Besieged and Zedekiah Captured]]
 - His nineteenth year dates the burning; his servant Nebuzaradan burns the house; he puts the priests and officers to death at Riblah — 2 Kings 25:8–21, [[The Temple Burned]]
+- Leaves a people in Judah and appoints Gedaliah over them — 2 Kings 25:22–23, [[Gedaliah Governor of Judah]]
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:1, 7; *Nebuchadnezzar king of Babylon came up*
@@ -122,6 +133,9 @@ WEB 2 Kings 24:12; 25:6–8, 18–21. WEB Jeremiah 52:12, 28–30 checked at bib
 - [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]
 - [[The Temple Burned]] — 2 Kings 25:8, 20–21; *the nineteenth year of king Nebuchadnezzar*; *put them to death at Riblah*
 - [[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]]
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22–24; *whom Nebuchadnezzar king of Babylon had left*; *serve the king of Babylon*
+- [[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]
+- [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]]
 
 ## Related people
 - [[Jehoiakim]] — his servant three years, then rebel (24:1)
@@ -132,6 +146,7 @@ WEB 2 Kings 24:12; 25:6–8, 18–21. WEB Jeremiah 52:12, 28–30 checked at bib
 - [[Berodach Baladan]] — the earlier king of Babylon whose envoys came to Hezekiah (20:12)
 - [[Nebuzaradan]] — *a servant of the king of Babylon*, his captain of the guard (25:8)
 - [[Seraiah (chief priest)]] and [[Zephaniah (second priest)]] — put to death by him at Riblah (25:18–21)
+- [[Gedaliah (son of Ahikam)]] — appointed by him over the people left (25:22)
 
 ## Themes associated
 - [[Kingship and Empire]] — Babylon replaces Egypt as Judah's overlord (24:1, 7)

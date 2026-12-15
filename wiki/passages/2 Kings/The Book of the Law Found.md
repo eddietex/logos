@@ -333,6 +333,7 @@ given *all the way of David*, and the one told most plainly that it will not sav
 - [[The Law for the King]] — Deuteronomy 17:18–20; the king's copy of the law, *not turn away … to the right hand, or to the left*
 - [[The Book Beside the Ark]] — Deuteronomy 31:24–26; *Take this book of the law*
 - [[Curses for Disobedience]] — Deuteronomy 28:58, 61; *all the words of this law that are written in this book*
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22; *Gedaliah the son of Ahikam, the son of Shaphan*
 
 ## Notes
 

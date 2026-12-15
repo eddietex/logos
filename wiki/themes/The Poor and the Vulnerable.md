@@ -722,6 +722,13 @@ poor of the people, who had nothing, in the land of Judah, and gave them vineyar
 (Jeremiah 39:10). See [[The Temple Burned]]. Source: stored WEB 2 Kings 24:14; 25:11–12. WEB Jeremiah 39:10; 52:16 checked at
 bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The people who were left in the land* — 2 Kings 25:22
+
+The people Gedaliah is set over are those the captain of the guard left, *some of the poorest of the land* (25:12, 22);
+Jeremiah's copy says he left *the poor of the people, who had nothing … and gave them vineyards and fields* (Jeremiah
+39:10). For a few months the land belongs to those who had least. Their governor is killed and they go to Egypt (25:26).
+See [[Gedaliah Governor of Judah]]. Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 39:10 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:3; the ten concubines *shut up to the day of their death, living in widowhood*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:5–8; the invented widow, and the king's answer.
@@ -854,6 +861,7 @@ bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphh
 - [[Zechariah and Shallum]] — 2 Kings 15:16; *he ripped up all their women who were with child*.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14; *No one remained, except the poorest people of the land*.
 - [[The Temple Burned]] — 2 Kings 25:12; *the poorest of the land* left *to work the vineyards and fields*.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:12, 22; the poorest left, and set under Gedaliah.
 
 ## Related themes
 

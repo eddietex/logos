@@ -650,6 +650,14 @@ Chronicles has Jehu son of Hanani ask *Should you help the wicked, and love thos
 [[Jehoshaphat King of Judah]] and [[I Am as You Are - 1 Kings 22.4 and 2 Kings 3.7]]. Source: stored WEB Joshua 10:1,
 4; 11:19; 2 Samuel 10:19; 1 Kings 14:30; 15:7, 16; 22:44.
 
+### *Struck Gedaliah, so that he died* — 2 Kings 25:25
+
+The captains come to Gedaliah and he swears peace to them (25:23–24); one of them, Ishmael, returns with ten men and kills
+him, *with the Jews and the Chaldeans that were with him* (25:25). Kings gives no motive; Jeremiah's account has Baalis
+of Ammon behind it and Gedaliah refusing to believe the warning (Jeremiah 40:14–16). The last violence in the land in
+Kings is Judahite against Judahite. See [[Gedaliah Governor of Judah]] and [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]].
+Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 40:14–16 checked at bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -874,6 +882,7 @@ Chronicles has Jehu son of Hanani ask *Should you help the wicked, and love thos
 - [[Abijam and Asa of Judah]] — 1 Kings 15:6, 16; *war … all their days* between the two kingdoms.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:21–22; *half of the people followed Tibni … and half followed Omri*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:44; *Jehoshaphat made peace with the king of Israel*.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:23–25; the governor killed by one of the captains he swore to.
 
 ## Related themes
 

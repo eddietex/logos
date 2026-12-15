@@ -2004,6 +2004,17 @@ at Riblah, where he puts the priests and officers to death (25:20–21). The hou
 is burned with the temple (25:9), and *five men of those who saw the king's face* — the counsellors of a king who is no
 longer there — are taken (25:19). See [[The Temple Burned]] and [[Nebuzaradan]]. Source: stored WEB 2 Kings 24:12; 25:8–21.
 
+### *Over them he made Gedaliah … governor* — 2 Kings 25:22–26
+
+After the last king is taken, the king of Babylon sets a man over *the people who were left in the land of Judah*
+(25:22). Kings gives [[Gedaliah (son of Ahikam)]] no title, no frame, and no verdict: the verb is *pāqaḏ*, *appoint
+over*, and the office is Babylon's. His oath makes the empire the condition of the promise: *Dwell in the land, and
+serve the king of Babylon, and it will be well with you* (25:24), Jeremiah's counsel (Jeremiah 27:11–17) in
+Deuteronomy's words. He is killed by a man *of the royal offspring* (25:25), and the house of David's last act in the
+land is against Babylon's appointee. See [[Gedaliah Governor of Judah]] and
+[[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]. Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 27:11–17 checked at
+bible-api.com (`translation=web`), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2408,6 +2419,7 @@ longer there — are taken (25:19). See [[The Temple Burned]] and [[Nebuzaradan]
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:12, 15, 17; the king goes out; the court carried away; Zedekiah made king by Babylon.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; the vassal king rebels, is judged at Riblah, his sons killed, and blinded; no successor.
 - [[The Temple Burned]] — 2 Kings 25:8, 19–21; dated by Nebuchadnezzar's year; *the king's house* burned; the king's counsellors killed at Riblah.
+- [[Gedaliah Governor of Judah]] — 2 Kings 25:22–25; a governor appointed by Babylon; *serve the king of Babylon*; killed by one *of the royal offspring*.
 
 ## Related themes
 
