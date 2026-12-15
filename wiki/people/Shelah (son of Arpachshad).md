@@ -60,6 +60,7 @@ Abraham, whom he outlives by the length of one of his own descendants' childhood
 
 - [[The Table of Nations]] — Genesis 10:24
 - [[From Shem to Abram]] — Genesis 11:14–15
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:18; between Arpachshad and Eber
 
 ## Themes associated
 

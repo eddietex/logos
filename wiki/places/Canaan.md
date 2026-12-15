@@ -843,6 +843,7 @@ explicitly named country in this unit; no arrival or conquest is narrated. See [
 - [[The Defeat at Hormah]] — Numbers 14:40–45; the land attempted after it was refused
 - [[Offerings in the Land and Sins of Ignorance]] — Numbers 15:2, 18; *the land of your habitations*, unnamed
 - [[Do Not Follow Other Gods]] — Deuteronomy 12:29–13:18; the nations' land and Israel's towns; an apostate town left a heap.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8, 13–16; Canaan son of Ham and his eleven, without the border of Genesis 10:19
 
 ## Related places
 

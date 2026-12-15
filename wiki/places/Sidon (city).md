@@ -118,6 +118,7 @@ counted or the route only skirted it. See [[David's Census and the Threshing Flo
   limit of [[Zebulun]]'s saying, and the last place-name Genesis adds to its map.** **The allotment
   Joshua 19:10–16 actually gives Zebulun lies inland in lower Galilee and reaches neither the sea nor
   Sidon**, a mismatch neither book remarks on. The wiki records it and does not harmonise it
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:13; *Sidon his firstborn*, without the border that ran from it
 
 ## Related places
 

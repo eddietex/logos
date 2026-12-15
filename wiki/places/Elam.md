@@ -41,6 +41,7 @@ the chapter's aggressor nation in the list that answers Babel. See
 
 - [[The Table of Nations]] — Genesis 10:22; Shem's firstborn
 - [[The Rescue of Lot and Melchizedek]] — Genesis 14:1, 9; Chedorlaomer's kingdom
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17; Shem's firstborn again
 
 ## Related places
 

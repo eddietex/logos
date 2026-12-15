@@ -252,6 +252,7 @@ WEB Jeremiah 35:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[Jotham King of Judah]] — 2 Kings 15:37; *Rezin the king of Syria*.
 - [[Ahaz King of Judah]] — 2 Kings 16:5–9; Rezin's siege; Elath; Damascus taken.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Syrians*
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17; Shem's fifth son, with no heading for his own sons
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·

@@ -1144,6 +1144,16 @@ nations have come into your inheritance. They have defiled your holy temple* (79
 (reported, not adopted). See [[The Temple Burned]]. Source: stored WEB Joshua 6:24; 2 Kings 25:13. WEB Psalm 79:1 checked at
 bible-api.com (`translation=web`), 2026-12-14.
 
+### Seventy names, and no *nations* — 1 Chronicles 1:5–23
+
+Chronicles repeats the Table of Nations in nineteen verses: the same seventy names below Noah's sons, in Genesis' order,
+and none of Genesis 10's refrains. The word *gôy* is not in the passage; *after their families, according to their
+languages, in their lands and their nations* (Genesis 10:5, 20, 31) and *The nations divided from these in the earth
+after the flood* (10:32) are dropped, with *the islands of the nations*, Canaan's border, and Joktan's dwelling. The
+nations are kept as persons in a family, and the map is taken off. See [[The Sons of Japheth, Ham, and Shem]] and
+[[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:5–23; Genesis 10:1–32.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1552,6 +1562,7 @@ bible-api.com (`translation=web`), 2026-12-14.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–17; Babylon besieges, empties, deports, and appoints.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–7; the Chaldeans besiege, pursue, and judge Judah's king.
 - [[The Temple Burned]] — 2 Kings 25:10, 13; the Chaldean army breaks the walls and the bronze *in Yahweh's house*.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; the seventy of Genesis 10 again, without the word *nations* or the map.
 
 ## Related themes
 

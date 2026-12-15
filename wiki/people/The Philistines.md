@@ -536,6 +536,8 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:27; *Gibbethon, which belonged to the Philistines*.
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:15; *Gibbethon, which belonged to the Philistines*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:8; struck *to Gaza and its borders*
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:12; *Casluhim (where the Philistines came from)*, the one comment on a people
+  Chronicles keeps from Genesis 10
 
 ## Related people
 

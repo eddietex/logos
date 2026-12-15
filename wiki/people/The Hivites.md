@@ -63,6 +63,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - [[The Nations Left to Test Israel]] — Judges 3:3, 5.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:7; *all the cities of the Hivites*, on the census route.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:15; *the Hivite*, among Canaan's sons
 
 ## Related people
 

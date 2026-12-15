@@ -54,6 +54,14 @@ service it is the outcome of a broken treaty rather than of Genesis 9. The verse
 warrant — including its long use to justify the enslavement of African peoples, which is a misreading
 on six separate counts set out on [[Ham]] and on the passage page — happens outside the canon.
 
+### *Canaan became the father of Sidon his firstborn* — 1 Chronicles 1:13–16
+
+His eleven descendants are copied in Genesis' order — Sidon his firstborn, Heth, and the nine gentilic peoples, singular
+with the article in both books though the WEB makes Genesis' plural — and the spreading of his families and the border
+from Sidon to Gaza and Lasha (Genesis 10:18b–19) are dropped. Chronicles never tells the story of Noah's tent, so the
+curse of Genesis 9:25 is absent here as it was absent from the Table; and the land is not drawn. In Chronicles he is a
+man with eleven sons. See [[The Sons of Japheth, Ham, and Shem]].
+
 ## Timeline / key events
 
 - Named as Ham's son twice before the episode that concerns him —
@@ -62,6 +70,7 @@ on six separate counts set out on [[Ham]] and on the passage page — happens ou
   [[Noah's Sons and the Curse of Canaan]]
 - Father of Sidon, Heth, and the peoples of the land, whose border runs from Sidon to Gaza to Sodom
   — [[The Table of Nations]]
+- His eleven copied in Chronicles, without the border — [[The Sons of Japheth, Ham, and Shem]]
 
 ## Appears in
 
@@ -69,6 +78,7 @@ on six separate counts set out on [[Ham]] and on the passage page — happens ou
   subject of a verb
 - [[The Table of Nations]] — eleven descendants and the chapter's only border, with no reference to
   the curse
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:13–16; eleven descendants, no border
 
 ## Related people
 

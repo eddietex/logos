@@ -59,6 +59,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - [[David Mourns for Absalom]] — 2 Samuel 18:21–32; only as the origin of *the Cushite* whom Joab sends to David. See
   [[Cushite Messenger (at Mahanaim)]].
 - [[Hezekiah's Prayer]] — 2 Kings 19:9; *Tirhakah king of Ethiopia*. See [[Tirhakah]].
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8–10; Cush son of Ham, father of Nimrod
 
 ## Related places
 

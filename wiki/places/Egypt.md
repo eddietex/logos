@@ -1091,6 +1091,7 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:34–35; 24:7; Jehoahaz dies there; Pharaoh's tribute; *didn't come out of his land any more*
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:26; *all the people … came to Egypt; for they were afraid of the Chaldeans*.
 - [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8, 11–12; *Mizraim*, Ham's second son, and father of seven peoples
 
 ## Related places
 

@@ -105,6 +105,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - [[The Table of Nations]] — Genesis 10:16.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–24; *Araunah the Jebusite* sells David his threshing floor.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:14; *the Jebusite*, among Canaan's sons
 
 ## Related people
 

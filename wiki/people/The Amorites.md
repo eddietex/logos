@@ -161,6 +161,7 @@ Yahweh destroyed* (21:9). In Kings the Amorites are named only at 1 Kings 4:19; 
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 - [[Naboth's Vineyard]] — 1 Kings 21:26; *according to all that the Amorites did*.
 - [[Manasseh King of Judah]] — 2 Kings 21:11; *above all that the Amorites did*
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:14; *the Amorite*, among Canaan's sons
 
 ## Related people
 - [[Canaan (son of Ham)]] — their ancestor in Genesis 10.

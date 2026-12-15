@@ -74,6 +74,7 @@ bible-api.com (`translation=web`), 2026-12-12.
 - [[The Queen of Sheba]] — 1 Kings 10:11; almug trees and precious stones from Ophir.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:22, not named; the fleet of Tarshish and its cargo, which some place on the Ophir route.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:48; *ships of Tarshish to go to Ophir for gold*, wrecked before they sail.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:23; Ophir son of Joktan
 
 ## Related places
 - [[Tarshish (place)]] — the other far voyage, *once every three years* (1 Kings 10:22); Jehoshaphat's *ships of

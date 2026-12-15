@@ -14,6 +14,7 @@ Source: stored WEB Numbers 23:27–24:25.
 
 ## Appears in
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:7; among the sons of Javan, beside *Rodanim* (Genesis 10:4 *Dodanim*)
 
 ## Related places
 - [[Assyria]]

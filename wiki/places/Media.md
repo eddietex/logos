@@ -37,6 +37,7 @@ Source: stored WEB Genesis 10:2; 2 Kings 17:6; 18:11. WEB Daniel 8:20 checked at
 - [[Samaria Was Taken - 2 Kings 17.3-6 and 18.9-12]]
 - [[The Table of Nations]] — Genesis 10:2; *Madai*, son of Japheth.
 - [[Hezekiah King of Judah]] — 2 Kings 18:11; the second telling
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5; *Madai*, son of Japheth
 
 ## Related places
 - [[Halah]], [[Habor]], and [[Gozan]] — named with it (17:6; 18:11)

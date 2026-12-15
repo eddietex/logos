@@ -125,6 +125,7 @@ See [[After the Death of Moses]]. Source: stored WEB Joshua 1:1–9.
   [[Ephron the Hittite]] name his price** (23:10–18) **survives in the book's memory as the counterparty
   to a sale**, recited by a dying man in [[Egypt]] to establish that the grave is legally his
 - [[The Twelve Spies]] — Numbers 13:29; the Hittites, in the hill country
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:13; *Heth*, Canaan's second son after Sidon
 
 ## Related people
 

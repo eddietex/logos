@@ -55,6 +55,14 @@ sentence. That asymmetry is the Table's method: the branch that receives detail 
 being closed off, and the branch that receives nothing is the one the book will follow. Genesis does
 the same with Cain against Seth, Ishmael against Isaac, and Esau against Jacob.
 
+### *For in his days the earth was divided* — 1 Chronicles 1:19
+
+Chronicles keeps his name and its reason to the letter, and it is the only one of Genesis 10's four sentences of dividing
+and spreading that Chronicles keeps: the refrains, *the nations divided* (10:5, 32), and *the families of the Canaanites
+were spread abroad* (10:18) are dropped. In Chronicles the division of the earth survives only as an etymology. As in
+Genesis, his brother Joktan's thirteen sons follow and he has none listed; the line runs through him at 1:25. See
+[[The Sons of Japheth, Ham, and Shem]].
+
 ## Timeline / key events
 
 - Born to [[Eber]], with a brother, Joktan — Genesis 10:25, [[The Table of Nations]]
@@ -63,6 +71,7 @@ the same with Cain against Seth, Ishmael against Isaac, and Esau against Jacob.
   sharply shortened life — [[From Shem to Abram]]
 - Named in the Chronicler's Table (1 Chronicles 1:19, 25) and in Luke's genealogy of Jesus
   (Luke 3:35)
+- His name and its reason kept in Chronicles, the only division the chapter keeps — [[The Sons of Japheth, Ham, and Shem]]
 
 ## Appears in
 
@@ -72,6 +81,7 @@ the same with Cain against Seth, Ishmael against Isaac, and Esau against Jacob.
   reckoning
 - [[From Shem to Abram]] — Genesis 11:16–19; the entry where the register's lifespans halve for the
   second time, and on its arithmetic the first of the ten to die
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:19; his name and its reason, kept to the letter
 
 ## Related people
 

@@ -7,6 +7,12 @@ tags: [person]
 
 ## Overview
 
+### *Shelah became the father of Eber* — 1 Chronicles 1:18–19
+
+Chronicles names him as Genesis 10:24–25 does and drops the verse that made him the name by which Shem is introduced,
+*the father of all the children of Eber* (10:21). In Chronicles he is a link in the line and the father of the two
+brothers at the fork, nothing more; the line resumes through him at 1:25. See [[The Sons of Japheth, Ham, and Shem]].
+
 ### Balaam’s last oracles — Numbers 23:27–24:25
 
 Numbers 24:24 names Eber beside Asshur as an object of affliction. This is a collective or regional
@@ -76,6 +82,7 @@ children of Eber"* — and the reader who has no idea yet what an Eberite is fin
   introduced by
 - [[From Shem to Abram]] — Genesis 11:14–17; the numbers that make him the register's longest-lived
   man after Shem and its last survivor, dying sixty-four years after Abraham
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:18–19; *Shelah became the father of Eber*, and the fork
 
 ## Related people
 

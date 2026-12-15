@@ -14,8 +14,9 @@ tags: [connection]
   See [[The Table of Nations]].
 - **Genesis 11:1–9** — the city and tower in Shinar, in which Nimrod is not mentioned; the passage
   names nobody at all. See [[The Tower of Babel]].
-- **1 Chronicles 1:10** — the Chronicler keeps the Nimrod sentence and drops nothing else in the
-  chapter but the geography.
+- **1 Chronicles 1:10** — the Chronicler keeps Genesis 10:8, the birth and *he began to be a mighty
+  one in the earth*, and drops 10:9–12: the hunter, the proverb with the chapter's one *Yahweh*, the
+  kingdom, and the cities. See [[The Sons of Japheth, Ham, and Shem]].
 - **Micah 5:6** — *"They will rule the land of Assyria with the sword, and the land of Nimrod in its
   gates."*
 - **2 Kings 17:5–23; 18–19; Daniel 1:1–2** — what those two kingdoms eventually do to Israel and to
@@ -69,6 +70,13 @@ The usual etymological support — *nimrōd* from *mārad*, **to rebel**, giving
 work as Hebrew morphology, and the identification of Nimrod with a historical king (Sargon of Akkad,
 Naram-Sin, Tukulti-Ninurta I) or with the god Ninurta each explains part of the profile and none of
 it.
+
+**Now ingested: Chronicles stops at 10:8.** This page's passage list earlier said that the Chronicler drops *nothing
+else in the chapter but the geography*; that was inaccurate and is corrected above. 1 Chronicles 1:10 copies Genesis 10:8
+and stops: the proverb, *like Nimrod, a mighty hunter before Yahweh*, the kingdom at Babel, and the building of Nineveh
+are all dropped, so the Chronicler's Nimrod is a *gibbōr* with no kingdom, and the one *Yahweh* of Genesis 10 is not in
+the Chronicler's Table. The question this page sets out, whether 10:11's subject is Nimrod or Asshur, therefore does
+not arise in Chronicles. See [[The Sons of Japheth, Ham, and Shem]].
 
 ## Significance
 

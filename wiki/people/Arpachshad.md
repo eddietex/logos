@@ -54,6 +54,7 @@ own descendants.
 - [[The Table of Nations]] — Genesis 10:22, 24; a name in Shem's branch, and the one it follows
 - [[From Shem to Abram]] — Genesis 11:10–13; the register's first entry after Shem, and its only
   absolute date
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17–18; Shem's third son, father of Shelah, with no Cainan between
 
 ## Related people
 

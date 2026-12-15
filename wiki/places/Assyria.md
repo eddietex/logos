@@ -168,6 +168,7 @@ Assyrian king is the usual historical reading (reported, not adopted). After thi
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20–37; the poem against its king; the camp struck; the king killed.
 - [[Hezekiah's Illness]] — 2 Kings 20:6; *I will deliver you and this city out of the hand of the king of Assyria*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *the king of Assyria*, unnamed, the last in Kings.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17; *Asshur*, Shem's second son; the Assyrian cities of Genesis 10:11–12 dropped
 
 ## Related places
 

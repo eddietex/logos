@@ -57,6 +57,12 @@ Job's names in forty-three verses. **It is the strongest single argument for the
 the weakest possible argument for the identification of any particular man**, because a shared
 onomastic pool is exactly what one expects of two texts about the same region.
 
+**A fourth listing, and a contradiction.** 1 Chronicles 1:17 copies the Table but has no heading *The sons of Aram*:
+*The sons of Shem: Elam, Asshur, Arpachshad, Lud, Aram, Uz, Hul, Gether, and Meshech.* Read as it stands, the Masoretic
+text makes Uz a son of Shem, where Genesis 10:23 makes him Aram's. The wiki flags the two claims rather than choosing:
+Genesis 10:23 says Aram's son; 1 Chronicles 1:17 says Shem's. The usual explanation, that *ûḇənê ʾărām* fell out in
+copying, is reported, not adopted. See [[The Sons of Japheth, Ham, and Shem]].
+
 ## Appears in
 
 - [[Job of Uz]] — named in the opening clause, as the man's only address.
@@ -91,6 +97,7 @@ onomastic pool is exactly what one expects of two texts about the same region.
 - [[The Restoration of Job]] — Job 42:7–17, **not named.** The epilogue takes place in Job's house, with a table
   again (42:11), and the land of Uz is the *"all the land"* in which no women were as beautiful as his daughters
   (42:15). The book ends where it began, without once describing the country.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17, where Uz is listed among the sons of Shem, not of Aram; see *Where was it?*
 
 ## Related places
 

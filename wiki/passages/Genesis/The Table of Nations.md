@@ -468,8 +468,9 @@ in the book is somewhere.
 - [[Solomon's Cities, Forced Labor, and Fleet]] (1 Kings 9:28); [[The Queen of Sheba]] (1 Kings 10:11); Job 28:16 — Ophir, Joktan's son and the Bible's gold country; and Job 28:19,
   the *"topaz of Ethiopia"* — [[Cush]], Ham's son — in the same catalogue
   ([[Where Shall Wisdom Be Found]]).
-- 1 Chronicles 1:5–23 — the Table repeated almost verbatim, with the Nimrod narrative kept (1:10) and
-  everything else stripped to names.
+- [[The Sons of Japheth, Ham, and Shem]] (1 Chronicles 1:5–23) — the Table repeated almost verbatim,
+  with the first sentence of the Nimrod narrative kept (1:10) and everything else stripped to names. See
+  [[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]].
 - Isaiah 11:11; 66:19 — Pathros, Cush, Elam, Shinar, Tarshish, Put, Lud, Tubal, and Javan named
   together as the places the scattered are gathered from: Isaiah reading the Table as a list of where
   the exiles are.

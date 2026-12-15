@@ -98,6 +98,15 @@ Ham* (1:8). Chronicles keeps nothing of the vineyard or of the curse that fell o
 Chronicles 1 his name is a name for Egypt in the Psalms (Psalm 78:51; 105:23, 27; 106:22), and those who lived near
 Gedor before Simeon came are *descended from Ham* (1 Chronicles 4:40). See [[Adam, Seth, Enosh]].
 
+### *The sons of Ham* — 1 Chronicles 1:8–16
+
+The same thirty names as Genesis 10:6–18, and still the largest branch. Of what made his branch the only one with a
+narrative and a border, Chronicles keeps one sentence of Nimrod, *He began to be a mighty one in the earth* (1:10), and
+the parenthesis *where the Philistines came from* (1:12), and drops the hunter, the kingdom, the cities, the spreading of
+the Canaanite families, and the border (Genesis 10:9–12, 18b–19). Chronicles does not tell the story of Noah's tent, so
+the curse of Genesis 9:25 has nothing to attach to here; his sons are listed as Genesis 10 listed them, without it. See
+[[The Sons of Japheth, Ham, and Shem]].
+
 ## Timeline / key events
 
 - Born to Noah, named second of three sons — [[From Adam to Noah]]
@@ -112,6 +121,7 @@ Gedor before Simeon came are *descended from Ham* (1 Chronicles 4:40). See [[Ada
 - Ancestor of Cush, Mizraim, Put, and Canaan, and of thirty peoples in all — the largest branch of
   the Table, and the only one given a border — [[The Table of Nations]]
 - Named after Shem in the opening list of Chronicles — [[Adam, Seth, Enosh]]
+- His thirty copied in Chronicles, Nimrod reduced to one sentence and Canaan's border dropped — [[The Sons of Japheth, Ham, and Shem]]
 
 ## Appears in
 
@@ -127,6 +137,7 @@ Gedor before Simeon came are *descended from Ham* (1 Chronicles 4:40). See [[Ada
 - [[The Table of Nations]] — thirty descendants, the largest branch, with Nimrod's kingdom inside it
   and Canaan's border at the end of it
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, second of the three sons, set in the row without a word for *son*
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8–16; thirty names, one sentence of Nimrod, no border
 
 ## Related people
 

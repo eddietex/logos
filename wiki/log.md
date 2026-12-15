@@ -42145,3 +42145,71 @@ Versification: WEB and WLC agree in 1:1–4. WEB from the stored books (Genesis 
 1 Chronicles 1:1–54; 4:18, 40; 5:3; 10:10, 13; 12:4–5; 21:1); Luke 3:36–38; 11:50–51; Jude 14; Matthew 1:1; 23:35;
 2 Chronicles 24:20–22; 36:22–23; Ezra 1:1–3; Isaiah 54:9; Nehemiah 11:4 checked at bible-api.com
 (`translation=web`). `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 1.5-23 — The Sons of Japheth, Ham, and Shem
+
+Unattended (`/ingest auto`). The second pericope of [[1 Chronicles]] (2 / 52): the Table of Nations of Genesis 10
+repeated in nineteen verses, the same seventy names below Noah's sons in the same order, Japheth, Ham, Shem, with every
+refrain, border, dwelling, the superscription, the colophon, Shem's introduction (10:21), and Nimrod's 10:9–12 dropped.
+New passage [[The Sons of Japheth, Ham, and Shem]]; new connection
+[[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]] (`parallel`).
+
+Revised: people [[Japheth]], [[Ham]], [[Shem]], [[Nimrod]], [[Peleg]], and [[Canaan (son of Ham)]] (a section, a
+timeline bullet, and an appears-in bullet each; Nimrod's existing timeline bullet rewritten to link the passage);
+[[Eber]] (a section at the head of the overview, following that page's newest-first order, and an appears-in bullet);
+[[Arpachshad]], [[Shelah (son of Arpachshad)]], [[The Philistines]], [[The Jebusites]], [[The Amorites]], [[The Hivites]],
+and [[The Children of Heth]] (an appears-in bullet each); places [[Egypt]], [[Cush]], [[Canaan]], [[Assyria]], [[Elam]],
+[[Aram (place)]], [[Media]], [[Uz]], [[Havilah]], [[Sheba (land)]], [[Ophir]], [[Tarshish (place)]], [[Kittim]],
+[[Sidon (city)]], [[Hamath]], and [[Caphtor]] (an appears-in bullet each; Uz also a paragraph in *Where was it?*);
+themes [[The Nations]], [[Names and Naming]], and [[Kingship and Empire]] (a section and a key passage each);
+connections [[Nimrod and the Kingdoms of Shinar and Assyria]] (passage-list entry corrected, *now ingested* section),
+[[Seventy Nations - Genesis 10 in Deuteronomy 32 and Luke 10]] (passage-list entry, *now ingested* section), and
+[[The Other Line First - The Order of the Toledot in Genesis]] (a sentence linking the passage); passage
+[[The Table of Nations]] (its forward reference to 1 Chronicles 1:5–23 now linked); book page [[1 Chronicles]] (box
+checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]] (2 / 52); people (fourteen
+rows extended across A–E, F–M, and N–Z); places (sixteen rows extended); themes (three extended); connections (one new
+row in O–S; Seventy Nations and The Other Line First extended in O–S, Nimrod in I–N); and [[index|Wiki Index]] counts
+(17 / 66 started, 16 complete; 686 passages, 697 people, 724 places, 88 themes, 1532 connections).
+
+**Contradiction flagged, not harmonised**: Genesis 10:23 makes Uz, Hul, Gether, and Mash the sons of Aram; 1 Chronicles
+1:17 in the Masoretic text has no heading for Aram and lists Uz, Hul, Gether, and *Meshech* among the sons of Shem.
+Recorded on the passage page, the new connection, [[Shem]], and [[Uz]]; the copying explanation (*ûḇənê ʾărām* lost,
+*maš* assimilated to *mešeḵ*) and a deliberate flattening are both reported, not adopted.
+
+**Correction to an existing page**: [[Nimrod and the Kingdoms of Shinar and Assyria]] said the Chronicler *keeps the
+Nimrod sentence and drops nothing else in the chapter but the geography*. Chronicles keeps Genesis 10:8 only and drops
+10:9–12 — the proverb with Genesis 10's one *Yahweh* and the kingdom, not only places — and also drops the refrains,
+10:21, and the colophon. The entry is rewritten and the correction is stated in the page's new section.
+
+Judgment calls: boundary 1:5–23 as planned — 1:5 changes from bare names to *The sons of …*, 1:24 returns to bare
+names, and the WLC closes 1:23 with a *sᵉṯûmâ*; no boundary redrawn. Title kept from the plan; checked against all
+existing passage titles, no collision. No person page created: following [[The Table of Nations]], the eponyms (Gomer,
+Javan, Mizraim, Asshur, the Joktanites, and the rest) wait for a passage that treats them as someone in particular, and
+Joktan still has none — 1 Chronicles 1:19–23 is the last place he is named and it is a list. Places that are only
+eponyms here received appears-in bullets, not sections, except Uz, where the contradiction lives; [[Tarshish (place)]]
+and [[Kittim]] note the spellings *Tarshishah* and *Rodanim*. [[God]] is not revised: he is not named in 1:5–23, and
+the passage page records that the one *Yahweh* of Genesis 10 is in the dropped verses and that the first divine name in
+1 Chronicles is at 2:3 (Er's death). A new parallel connection was created because no existing page set Genesis 10
+against 1 Chronicles 1:5–23 directly (unlike 1:1–4, which the existing Genesis 5 pages already carried). Not created:
+a connection for the Philistine parenthesis (Casluhim against Caphtor) — already set out on [[The Table of Nations]],
+and the passage page and the new connection record that Chronicles carries it over intact. The pairing of the
+Philistine parenthesis with the Philistines at Gilboa (10:1–14) is marked as the wiki's observation. The Septuagint of
+Chronicles was not consulted, and the passage page says so; nothing on it rests on the Greek.
+
+Reported, not adopted: the reasons for the Nimrod cut (loss of interest in Mesopotamian geography; reluctance to repeat
+the founding of Babel and Nineveh); the list as a claim that Israel stands within the whole human family, and as the
+clearing of collateral lines; *Rodanim* as Rhodes and *Dodanim* as Dodona. Marked as the wiki's: the rule of the
+omissions (names and begettings kept; places, numbers, and comment dropped), here and in 1:1–4; the table of the
+correspondence; the map turned back into a tree. Noted: the WEB's *Raama … Raamah* within 1:9 is the translation's
+inconsistency, since the WLC spells *raʿmāʾ* both times; the WEB's plural gentilics in Genesis 10:16–18 against
+singulars in 1 Chronicles 1:14–16 are likewise the translation's, the Hebrew being singular in both.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Genesis 10:2–29 against 1 Chronicles 1:5–23: consonants
+identical except *dîp̄aṯ*/*rîp̄aṯ* (1:6; 10:3), *taršîšâ* (paragogic *he*)/*taršîš* and *rôḏānîm*/*ḏōḏānîm* (1:7;
+10:4), *saḇtāʾ*, *raʿmāʾ*/*saḇtâ*, *raʿmâ* (1:9; 10:7), *ketiv* *lwdyym*, *qere* *lûḏîm* (1:11; 10:13), *mešeḵ* for *maš*
+with no *ûḇənê ʾărām* (1:17; 10:22–23), *ʿêḇāl*/*ʿôḇāl* (1:22; 10:28), and *plene*/*defective* and conjunction
+variants. Canaanite gentilics singular with the article in both. 1:1–9 have no finite verb; *yālaḏ* and *hēḥēl* (1:10)
+are the first. Lemmas: 4851 (*maš*) only Genesis 10:23; 3068 first in 1 Chronicles at 2:3; 430 first at 4:10; 4428
+first at 1:43. *Sᵉṯûmôt* after 1:5, 7, 9, 10, 12, 16, 17, 23; in Genesis 10 after 10:14, 20, and a *pᵉṯûḥâ* after
+10:32. Versification: WEB and WLC agree in 1:5–23. WEB from the stored books (Genesis 6:4; 9:25; 10:1–32; 1 Chronicles
+1:1–54; 2:3; 4:10). `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

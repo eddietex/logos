@@ -74,6 +74,7 @@ but the trade route is the same one.** See [[Abraham's Other Sons in Isaiah 60]]
   the chapter's two double entries
 - [[The Death of Abraham and the Line of Ishmael]] — Genesis 25:18; the eastern limit of the twelve
   princes' territory, paired with Shur
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:9 and 1:23; under Cush and under Joktan again
 
 ## Related places
 

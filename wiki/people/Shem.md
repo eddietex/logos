@@ -110,6 +110,16 @@ of*: nothing in 1:1–4 says he is Noah's son rather than the next generation. A
 branch comes last (1:17), as in Genesis 10; and at 1:24 he heads the second run of bare names, Shem to Abram. See
 [[Adam, Seth, Enosh]] and [[The Other Line First - The Order of the Toledot in Genesis]].
 
+### *The sons of Shem* — 1 Chronicles 1:17–23
+
+Chronicles drops the verse that introduced him through a descendant (Genesis 10:21), so his branch opens *The sons of
+Shem* like the other two, and the phrase that can be read *the elder brother of Japheth* goes with it. His sons and
+Aram's then run together in one list of nine, *Elam, Asshur, Arpachshad, Lud, Aram, Uz, Hul, Gether, and Meshech* (1:17),
+with no heading for Aram and *Meshech* for Genesis' *Mash*. Read as it stands, the Masoretic text makes Uz, Hul, and
+Gether his sons rather than his grandsons. **This contradicts Genesis 10:23, which makes them Aram's sons; the wiki
+flags it rather than harmonising it**, and the copying explanation (*and the sons of Aram* lost) is reported, not
+adopted. His branch is still last, still twenty-six names, and still the one 1:24 will pick up. See [[The Sons of Japheth, Ham, and Shem]] and [[Uz]].
+
 ## Timeline / key events
 
 - Born to Noah in Noah's five hundredth year, first-named of three sons — [[From Adam to Noah]]
@@ -126,6 +136,7 @@ branch comes last (1:17), as in Genesis 10; and at 1:24 he heads the second run 
 - Fathers [[Arpachshad]] two years after the flood, at a hundred, and heads the second
   ten-generation register — [[From Shem to Abram]]
 - Named after Noah in the opening list of Chronicles, first of the three — [[Adam, Seth, Enosh]]
+- His branch copied in Chronicles without his introduction, Aram's sons run into his own — [[The Sons of Japheth, Ham, and Shem]]
 
 ## Appears in
 
@@ -143,6 +154,8 @@ branch comes last (1:17), as in Genesis 10; and at 1:24 he heads the second run 
 - [[From Shem to Abram]] — Genesis 11:10–11, the head of the post-flood register and the holder of
   its only fixed date; on its own numbers he outlives Abraham by thirty-five years
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, first of the three sons, set in the row without a word for *son*
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17–23; twenty-six names, his introduction dropped, Uz, Hul, and Gether listed as
+  his sons
 
 ## Related people
 

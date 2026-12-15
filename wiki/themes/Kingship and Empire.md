@@ -2027,6 +2027,15 @@ reported, not adopted. See [[Jehoiachin Released from Prison]], [[Evilmerodach]]
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:16;
 1 Kings 1:37, 47; 2 Kings 25:27–30.
 
+### The first kingdom not carried over — 1 Chronicles 1:10
+
+Genesis 10:10 is the first occurrence of *mamlākâ*, *kingdom*, in the Bible: *The beginning of his kingdom was Babel,
+Erech, Accad, and Calneh*. Chronicles copies the verse before it, *Cush became the father of Nimrod. He began to be a
+mighty one in the earth*, and stops. The kingdom at Babel and the cities of Assyria are not in the Chronicler's Table;
+the book's first word for rule will come with the kings of Edom, *before any king reigned over the children of Israel*
+(1:43). See [[The Sons of Japheth, Ham, and Shem]]. Source: stored WEB 1 Chronicles 1:5–23; Genesis 10:1–32. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2433,6 +2442,7 @@ reported, not adopted. See [[Jehoiachin Released from Prison]], [[Evilmerodach]]
 - [[The Temple Burned]] — 2 Kings 25:8, 19–21; dated by Nebuchadnezzar's year; *the king's house* burned; the king's counsellors killed at Riblah.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–25; a governor appointed by Babylon; *serve the king of Babylon*; killed by one *of the royal offspring*.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; a new king of Babylon; Judah's king out of prison, enthroned among captive kings, and fed for life.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:10; Nimrod's *he began to be a mighty one* kept, his kingdom (Genesis 10:10–12) dropped.
 
 ## Related themes
 

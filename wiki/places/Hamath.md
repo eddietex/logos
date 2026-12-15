@@ -131,6 +131,7 @@ Riblah in the land of Hamath* (25:21), the phrase of Jehoahaz's binding (23:33).
 - [[Hezekiah's Prayer]] — 2 Kings 19:13; *Where is the king of Hamath?*
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33; *Riblah in the land of Hamath*
 - [[The Temple Burned]] — 2 Kings 25:21; *at Riblah in the land of Hamath*
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:16; *the Hamathite*, last of Canaan's sons
 
 ## Related places
 

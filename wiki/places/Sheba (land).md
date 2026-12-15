@@ -50,6 +50,7 @@ Source: stored WEB Genesis 10:7, 28–29; 25:3; Joshua 19:2; 2 Samuel 20:1; 1 Ki
 - [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]
 - [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]
 - [[Abraham's Other Sons in Isaiah 60]]
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:9, 22; Sheba son of Raamah, and Sheba son of Joktan, again
 
 ## Related places
 

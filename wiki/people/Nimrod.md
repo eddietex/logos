@@ -81,6 +81,15 @@ The wiki records the reception history as reception history and keeps it separat
 verses, because the difference matters: **Genesis's Nimrod is a builder of cities whom a proverb
 remembers, and the rebel is an inference from two ambiguous words.**
 
+### *He began to be a mighty one* — 1 Chronicles 1:10
+
+Chronicles copies Genesis 10:8 and nothing after it. He is begotten and he begins, and the next verse is Mizraim's sons.
+The hunter, the proverb, the kingdom at Babel, and the cities of Assyria are not carried over, and with the proverb goes
+the only *Yahweh* of the Table. In the WLC the verse stands alone between two *sᵉṯûmôt*, a one-verse paragraph, and its
+two verbs, *yālaḏ* and *hēḥēl*, are the first finite verbs in the book. What Chronicles keeps of him is the word
+*gibbōr*, and nothing that the word led to in Genesis. See [[The Sons of Japheth, Ham, and Shem]] and
+[[Nimrod and the Kingdoms of Shinar and Assyria]].
+
 ## Timeline / key events
 
 - Born to Cush, son of [[Ham]] — Genesis 10:8, [[The Table of Nations]]
@@ -88,8 +97,8 @@ remembers, and the rebel is an inference from two ambiguous words.**
 - Founds the first kingdom in Scripture: Babel, Erech, Accad, and Calneh in Shinar — Genesis 10:10
 - Builds Nineveh, Rehoboth Ir, Calah, and Resen in Assyria, on the reading the WEB takes —
   Genesis 10:11–12
-- Named again only in the Chronicler's Table (1 Chronicles 1:10) and in Micah 5:6, *"the land of
-  Nimrod"*
+- Named again only in the Chronicler's Table, his birth and *he began to be a mighty one* and nothing else —
+  [[The Sons of Japheth, Ham, and Shem]] (1 Chronicles 1:10) — and in Micah 5:6, *"the land of Nimrod"*
 
 ## Appears in
 
@@ -98,6 +107,7 @@ remembers, and the rebel is an inference from two ambiguous words.**
   from the passage that tradition has assigned to him for two thousand years. Now that the pericope is
   ingested, the point can be checked rather than asserted: the builders are *"they"* throughout, and
   *"the children of men"* once.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:10; Genesis 10:8 alone, a one-verse paragraph
 
 ## Related people
 

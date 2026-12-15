@@ -68,6 +68,15 @@ proper names and one *wā-*, and it is his. Third in the list as everywhere, he 
 *The sons of Japheth* (1:5), as in Genesis 10, because his is the line the book will not follow. See
 [[Adam, Seth, Enosh]] and [[The Other Line First - The Order of the Toledot in Genesis]].
 
+### *The sons of Japheth* — 1 Chronicles 1:5–7
+
+Chronicles copies his fourteen from Genesis 10:2–4 in the same order, and they are the first branch here as there. Two
+names are spelled differently — *Diphath* for Riphath and *Rodanim* for Dodanim, a *resh* and a *dalet* trading places
+in adjacent verses — and *Tarshish* is *Tarshishah*. What is gone is Genesis 10:5, *the islands of the nations* and the
+first refrain: the one sentence in Scripture that gives his line a territory. In Chronicles his descendants are names
+only. Meshech, his sixth son, is also, in the Masoretic text of 1:17, listed among the sons of Shem. See [[The Sons of Japheth, Ham, and Shem]] and
+[[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]].
+
 ## Timeline / key events
 
 - Born to Noah, named third of three sons — [[From Adam to Noah]]
@@ -82,6 +91,7 @@ proper names and one *wā-*, and it is his. Third in the list as everywhere, he 
 - Ancestor of Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras, and of *"the islands of the
   nations"*; his branch is taken first, and it is fourteen names long — [[The Table of Nations]]
 - Last name in the opening list of Chronicles, carrying its one *and* — [[Adam, Seth, Enosh]]
+- His fourteen copied in Chronicles without the islands or the refrain — [[The Sons of Japheth, Ham, and Shem]]
 
 ## Appears in
 
@@ -96,6 +106,7 @@ proper names and one *wā-*, and it is his. Third in the list as everywhere, he 
 - [[The Table of Nations]] — fourteen descendants and the Mediterranean rim, taken first because his
   is the line the book is not following
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, the thirteenth name and the one *and* in the passage
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–7; the first branch again, fourteen names, no territory
 
 ## Related people
 

@@ -711,6 +711,15 @@ Abel* (4:25); *Noah*, *This one will comfort us* (5:29) — and none of the stor
 their spellings unchanged and their meanings unexplained. See [[Adam, Seth, Enosh]]. Source: stored WEB 1 Chronicles
 1:1–4; Genesis 4:25; 5:1–32. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 
+### *The name of the one was Peleg* — 1 Chronicles 1:5–23
+
+Nineteen verses of names, copied from Genesis 10 with seven of them changed in spelling or replaced — *Diphath*,
+*Rodanim*, *Tarshishah*, *Sabta*, *Raama*, *Ebal*, and *Meshech* for *Mash*. Every explanatory sentence of Genesis 10 is
+dropped but three, and one of them is a naming: *the name of the one was Peleg, for in his days the earth was divided*
+(1:19). The one naming explained in the first twenty-three verses of Chronicles is the one that carries the division of
+the earth. See [[The Sons of Japheth, Ham, and Shem]]. Source: stored WEB 1 Chronicles 1:5–23; Genesis 10:1–32. Hebrew
+WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -949,6 +958,7 @@ their spellings unchanged and their meanings unexplained. See [[Adam, Seth, Enos
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:34; Eliakim renamed Jehoiakim by Pharaoh Necoh; the queen mothers' names (23:31, 36).
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8, 17; Mattaniah renamed Zedekiah; *Nehushta*.
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; thirteen names and no other word; the naming stories of Adam, Seth, and Noah left behind.
+- [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; seventy names, seven spelled or given differently, and Peleg's naming kept.
 
 ## Related themes
 

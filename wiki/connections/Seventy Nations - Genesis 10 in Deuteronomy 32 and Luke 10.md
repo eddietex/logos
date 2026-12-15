@@ -26,6 +26,7 @@ tags: [connection]
   household** — *"All the souls of the house of Jacob, who came into Egypt, were seventy"* — **and
   walks it into one of the nations.** **Deuteronomy 32:8 is the verse that puts the two numbers
   together.** See [[Seventy Souls - The Count of Jacob's House in Genesis, Exodus and Acts]]
+- **1 Chronicles 1:5–23** — the Table again, the seventy names unchanged in count — [[The Sons of Japheth, Ham, and Shem]]
 
 ## Analysis
 
@@ -71,6 +72,13 @@ the connection is a resonance rather than a stated fulfilment — but Luke is th
 Jesus' genealogy back past Abraham to Adam (Luke 3:38), who quotes *"all flesh will see God's
 salvation"* (3:6), and who writes the second volume in which the nations arrive. He is unlikely to
 have chosen the number carelessly.
+
+**Now ingested: the seventy in Chronicles.** 1 Chronicles 1:5–23 copies Genesis 10's names and drops everything else —
+the refrains, the borders, the colophon, and four of Nimrod's five verses — and the count, reckoned as Genesis 10 is
+reckoned here, is still fourteen, thirty, and twenty-six. None of the omitted verses holds a counted name. In the
+Masoretic text of 1:17 *Meshech* stands where Genesis has *Mash*, so the same name now counts twice, once under Japheth
+and once under Shem, without changing the total. See [[The Sons of Japheth, Ham, and Shem]] and
+[[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]].
 
 ## Significance
 
