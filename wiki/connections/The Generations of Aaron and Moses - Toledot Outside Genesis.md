@@ -13,8 +13,8 @@ tags: [connection]
 - [[The Heads of the Fathers' Houses]] — Exodus 6:16, 19; *according to their generations*
 - [[The Priestly Garments]] — Exodus 28:10; the names on the stones
 - [[The Generations of Perez]] — Ruth 4:18; *the history of the generations of Perez*, ten names to David
-- 1 Chronicles 1:29 — the same phrase with a suffix, of Ishmael's line *(not yet ingested; Hebrew
-  checked in the WLC only)*
+- [[The Sons of Abraham]] — 1 Chronicles 1:29; *These are their generations*, the same phrase with a suffix, before
+  Ishmael's line
 
 ## Analysis
 
@@ -41,3 +41,13 @@ cut in half. That contrast is a reading.
   [[Aaron]] and [[Priesthood]].
 - Hebrew and lemma counts from the WLC (morphhb), all thirty-nine books, 2026-10-31. WEB from
   `raw/bible/` and bible-api.com.
+
+### 1 Chronicles 1:29 now ingested
+
+*ʾēlleh tôlᵉḏōṯām*, *These are their generations* (1:29), is the only *toledot* heading in 1 Chronicles; the other eight
+verses with the word use it with *lᵉ-* and a suffix, as a muster term. It stands where Genesis had two headings,
+Ishmael's (25:12) and Isaac's (25:19), and the suffix most naturally takes in both sons named in 1:28; whether it governs
+only Ishmael's list or all of 1:29–34 is not settled. The second half of Isaac's heading survives as 1:34a, *Abraham
+became the father of Isaac*. See [[The Sons of Abraham]] and
+[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:12, 19.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

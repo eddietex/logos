@@ -42276,3 +42276,68 @@ Genesis and 1 Chronicles 1; 5152 (Nahor) adds Joshua 24:2; 8646 (Terah) adds Jos
 The Septuagint was not consulted; whether the Greek of 1 Chronicles 1:24 has the second Cainan is left unchecked. WEB
 from the stored books (Genesis 11:10–32; 14:2–3, 7; 17:5; Joshua 24:2; 1 Chronicles 1:1–34; 11:4; 16:13–17; 29:18).
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 1.28-34 — The Sons of Abraham
+
+Unattended (`/ingest auto`). The fourth pericope of [[1 Chronicles]] (4 / 52): the genealogies of Genesis 25 —
+Keturah's line (25:1–4), Ishmael's twelve (25:12–16), and the first line of Isaac's *toledot* (25:19) — in seven verses
+and a new order: the heading *The sons of Abraham: Isaac and Ishmael* (1:28), then Ishmael's line, Keturah's, and
+Isaac's two, *Esau and Israel* (1:34). Every descendant's name kept but the three sons of Dedan; the will, the sending
+east, Abraham's death and burial, God's blessing of Isaac, Hagar's name, the count of *twelve princes*, and Ishmael's
+death and territory dropped. New passage [[The Sons of Abraham]]; new connection
+[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]] (`parallel`).
+
+Revised: people [[Abraham]], [[Isaac]], [[Ishmael]], [[Keturah]], and [[Jacob]] (a section before the timeline, a
+timeline bullet, and an appears-in bullet each; Keturah's timeline bullet inserted after the existing 1 Chronicles 1:32
+one); [[Esau]] (a section at the head of the overview, following that page's newest-first order, plus timeline and
+appears-in); [[Hagar]] (a section and an appears-in bullet, for her absence); places [[Kedar]], [[Tema]], [[Midian]],
+[[Sheba (land)]], and [[Shuah]] (an appears-in bullet each); themes [[Names and Naming]], [[Call and Election]],
+[[Marriage]], and [[The Nations]] (a section and a key passage each); connections
+[[The Other Line First - The Order of the Toledot in Genesis]] (its plan-based sentence updated, *now ingested*
+section), [[Twelve Sons - Nahor, Ishmael, and Jacob]] and [[Abraham's Other Sons in Isaiah 60]] (passage-list entry and a
+section each), [[Renamed and Still Called Jacob - The Two Namings of Israel]] (*now ingested* section), and
+[[The Generations of Aaron and Moses - Toledot Outside Genesis]] (its unlinked 1 Chronicles 1:29 entry linked, *now
+ingested* section); passages [[Abram, Also Called Abraham]] (forward reference linked),
+[[The Death of Abraham and the Line of Ishmael]] (its 1 Chronicles cross-reference corrected from 1:28–33 to 1:28–34 and
+linked), [[Jacob and Esau and the Sold Birthright]] and [[The Sons of Japheth, Ham, and Shem]] (a cross-reference each);
+book page [[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (4 / 52); people (seven rows extended across A–E and F–M); places (five extended); themes
+(four extended); connections (one new row in I–N; five extended in A–C, D–H, O–S, and T–Z, the D–H row's bare
+*1 Chronicles 1:29* replaced by the link); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 688 passages,
+697 people, 724 places, 88 themes, 1534 connections).
+
+**Nuance recorded, not a contradiction**: [[Keturah]] and the Genesis passage say Chronicles *resolves* the wife /
+concubine tension in favour of *concubine*. The passage page and Keturah's new section record that Chronicles is a
+witness for that reading, not a resolution of Genesis, which states both; the earlier sentences stand.
+
+Judgment calls: boundary 1:28–34 as planned — 1:28 resumes *The sons of …* after the bare names of 1:24–27, and 1:35
+begins *The sons of Esau*; the WLC's *sᵉṯûmôt* inside the seven verses mark small paragraphs, none a larger break; no
+boundary redrawn. Title kept from the plan (the WEB's own words); checked against all existing passage titles, no
+collision. No person page created: the eponyms (Nebaioth, Adbeel, Mibsam, Mishma, Massa, Hadad, Jetur, Naphish,
+Kedemah, Zimran, Jokshan, Medan, Ishbak, Dedan, Ephah, Epher, Hanoch, Abida, Eldaah) are names in lists here as in
+Genesis 25, following [[The Sons of Japheth, Ham, and Shem]]; those with place pages ([[Kedar]], [[Tema]], [[Midian]],
+[[Shuah]], [[Sheba (land)]]) got appears-in bullets. [[Dumah]] was not revised: the wiki's page is the town of Judah's
+hill country (Joshua 15:52), and the Ishmaelite Dumah of Genesis 25:14 and Isaiah 21:11 is another place with no page;
+the passage page says so. [[Hagar]] was revised for her absence (unlike Sarah, Lot, and the others left unrevised in
+earlier 1 Chronicles ingests) because the verse Chronicles does not copy, Genesis 25:12, is the one that named her as
+her son's list begins. [[Sarah]] and [[God]] are linked on the passage page as absent and were not revised. A new
+connection was created because no existing page set Genesis 25 against 1 Chronicles 1:28–34 as a whole; the
+[[Marriage]] theme was added because Keturah's title is the passage's one statement about a woman.
+
+Reported, not adopted: whether *These are their generations* (1:29) governs only Ishmael's list or all of 1:29–34;
+why Keturah's line moves after Ishmael's (the wiki's suggestion — the son named in the heading before the sons who are
+not — is marked as an observation); whether the sons of Dedan were lost by an eye-skip between *ûḇᵉnê dᵉḏān* and
+*ûḇᵉnê miḏyān* or cut deliberately; the connection of *the Hagrites* (5:10, 19–20) with Hagar. Marked as the wiki's: the
+rule of the omissions; the comparison tables; the order of the two pairs of brothers read against the two funerals.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 1:28–34 against Genesis 25:1–4, 12–16, 19:
+consonants of all twenty-five descendants' names as in Genesis except *nᵉḇāyôṯ* and *ḥănôḵ* (plene); 1:32 *yālᵉḏâ* (qal
+perfect 3fs, Genesis 25:12's form) and *ûḇᵉnê yoqšān šᵉḇāʾ ûḏᵉḏān*, the final words of 1:9; 1:34 *wayyôleḏ* (hiphil), the
+book's first causative *yālaḏ*. Lemmas: 6989 (Keturah) only Genesis 25:1, 4 and 1 Chronicles 1:32–33; 1904 (Hagar)
+only in ten verses of Genesis; 8283 (Sarah) and 1904 not in 1 Chronicles; 3290 (Jacob) in 1 Chronicles only 16:13, 17;
+8435 (*tôlᵉḏōṯ*) headed only at 1:29 in 1 Chronicles, eight other verses with *lᵉ-*; 6370 (*pîleḡeš*) 1:32; 2:46, 48;
+3:9; 7:14; 805, 3912, 3817 only Genesis 25:3; 4017, 4927 add 1 Chronicles 4:25 (4927 also 4:26); 3195, 5305 add 5:19;
+2585 (Hanoch/Enoch) includes 1 Chronicles 1:3, 33; 5:3. *Sᵉṯûmôt* after 1:27, 28, 31, 32, 33, within 1:34, and after
+1:34. Versification: WEB and WLC agree in 1:28–34. The Septuagint was not consulted. WEB from the stored books
+(Genesis 16:3, 16; 17:20; 21:5, 10; 25:1–26; 35:29; 1 Chronicles 1:1–35; 2:1, 46–47; 4:25; 5:10, 19). `scripts/link-check.sh`
+clean (baseline 49 not-yet-started book pages).

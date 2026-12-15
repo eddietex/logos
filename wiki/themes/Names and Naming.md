@@ -729,6 +729,14 @@ gloss an old place-name with a new one. The renaming of Genesis 17:5 arrives wit
 that hold both names, and after Genesis 17:5 the old name is used only to say that it was changed. See [[Abram, Also Called Abraham]] and [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]].
 Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Esau and Israel* — 1 Chronicles 1:28–34
+
+Chronicles calls the patriarch *Israel* at his first mention (1:34) and keeps to it; *Jacob* is in the book only in the
+psalm at 16:13, 17. The renamings of Abram and Jacob are both treated as settled, without the stories that made them.
+Other names in these seven verses repeat names already in the chapter: *Hanoch* (1:33) is *ḥănôḵ*, the name rendered
+*Enoch* at 1:3, and *Sheba and Dedan* close 1:32 in the same words that closed 1:9, under Jokshan where they had been
+under Raamah. See [[The Sons of Abraham]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -969,6 +977,7 @@ Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; thirteen names and no other word; the naming stories of Adam, Seth, and Noah left behind.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; seventy names, seven spelled or given differently, and Peleg's naming kept.
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; ten names, and *Abram (also called Abraham)*.
+- [[The Sons of Abraham]] — 1 Chronicles 1:28–34; *Israel*, never *Jacob*; Hanoch with Enoch's name; Sheba and Dedan in two lines.
 
 ## Related themes
 

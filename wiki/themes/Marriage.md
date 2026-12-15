@@ -776,6 +776,14 @@ reported). *Son-in-law of a house* is in the WLC only here. See [[Ahaziah King o
 [[Son-in-Law - Genesis 19.14, 1 Samuel 18.18, 2 Kings 8.27, and Nehemiah 13.28]]. Source: stored WEB 2 Kings 8:18,
 26–27. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *Keturah, Abraham's concubine* — 1 Chronicles 1:32
+
+Genesis calls Keturah *a wife* (25:1) and counts her among *Abraham's concubines* (25:6); Chronicles calls her
+*pîleḡeš* outright, the first of five verses in the book with the word (1:32; 2:46, 48; 3:9; 7:14). She is the first
+woman the book names. Hagar, whom Genesis called *his wife* (16:3) and *this servant* (21:10), is not named, and
+Ishmael's twelve are given without a mother; Sarah is not named for Isaac. See [[The Sons of Abraham]] and [[Keturah]].
+Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1044,6 +1052,7 @@ reported). *Son-in-law of a house* is in the WLC only here. See [[Ahaziah King o
 - [[Ahab King over Israel]] — 1 Kings 16:31; *he took as wife Jezebel the daughter of Ethbaal king of the Sidonians*.
 - [[Jehoram King of Judah]] — 2 Kings 8:18; *for he married Ahab's daughter*.
 - [[Ahaziah King of Judah]] — 2 Kings 8:27; *for he was the son-in-law of Ahab's house*.
+- [[The Sons of Abraham]] — 1 Chronicles 1:32; Keturah *Abraham's concubine*, and the other two women of his house not named.
 
 ## Related themes
 

@@ -781,6 +781,15 @@ descendants; the flag is on the passage page. See [[The Resettlement of Samaria]
 [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB Genesis 35:10; 1 Kings 18:31; 2 Kings
 17:28, 34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Esau and Israel* — 1 Chronicles 1:34
+
+Chronicles first names him in *The sons of Isaac: Esau and Israel* (1:34), and calls him *Israel* from there on — *These
+are the sons of Israel* (2:1), *the God of Abraham, Isaac, and Israel* (29:18). *Jacob* occurs in 1 Chronicles only at
+16:13 and 16:17, in the psalm quoted from Psalm 105. Genesis kept both names in use after the renaming; Chronicles, as
+with *Abraham* from 1:28, uses only the new one. See [[The Sons of Abraham]] and
+[[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB 1 Chronicles 1:34; 2:1; 16:13, 17;
+29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1), not personally present.
@@ -934,6 +943,8 @@ descendants; the flag is on the passage page. See [[The Resettlement of Samaria]
 - Numbers 1 — Named as Israel; his descendants mustered. [[The Census in the Wilderness of Sinai]]
 - 2 Kings 13 — Named in *his covenant with Abraham, Isaac, and Jacob*, the reason Israel was not destroyed under Hazael
   (13:23). [[The Death of Elisha]]
+- 1 Chronicles 1 — named *Israel*, second of Isaac's sons, and never *Jacob* outside the psalm of 16:8–36 (1:34).
+  [[The Sons of Abraham]]
 
 ## Appears in
 
@@ -1200,6 +1211,7 @@ descendants; the flag is on the passage page. See [[The Resettlement of Samaria]
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 - [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
 - [[The Resettlement of Samaria]] — 2 Kings 17:34; *the children of Jacob, whom he named Israel*.
+- [[The Sons of Abraham]] — 1 Chronicles 1:34; *Esau and Israel*, under the new name only.
 
 ## Related people
 

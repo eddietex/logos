@@ -171,3 +171,10 @@ asymmetry this page sets out in Genesis is not carried over: Chronicles treats b
 Genesis after 17:5 has *ʾaḇrām*: its sixty-one verses are Genesis 11:26–17:5, 1 Chronicles 1:27, and Nehemiah 9:7. The
 two retrospective uses are therefore Nehemiah 9:7 and 1 Chronicles 1:27, not Genesis. The sentence above is left as
 written; this records the correction. See [[Abram, Also Called Abraham]] and [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 1:34 now ingested
+
+*The sons of Isaac: Esau and Israel* (1:34). The section above recorded this verse from the plan; it is now ingested at
+[[The Sons of Abraham]]. In 1 Chronicles *Jacob* occurs only at 16:13 and 16:17, in the psalm quoted from Psalm 105;
+the patriarch is *Israel* everywhere else, including *the God of Abraham, Isaac, and Israel* (29:18). Source: stored
+WEB 1 Chronicles 1:34; 2:1; 16:13, 17; 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

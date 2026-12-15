@@ -89,6 +89,18 @@ Ephah … all from Sheba"* arriving at Zion with gold and incense, in the same o
 gathers Kedar and Nebaioth from Ishmael's line. **All five names are from this one pericope.** See
 [[Abraham's Other Sons in Isaiah 60]].
 
+### *Keturah, Abraham's concubine* — 1 Chronicles 1:32–33
+
+**The first woman named in 1 Chronicles**, and *yālᵉḏâ*, *she bore*, is the first verb in the book with a woman as its
+subject. Chronicles does not copy Genesis 25:1, so she never enters as *another wife*; she is *pîleḡeš ʾaḇrāhām* from
+her first word. That is the second of the two readings in *What she is called* above, and Chronicles is its witness,
+not a resolution of Genesis, which states both. Her six sons, Jokshan's two, and Midian's five are kept, the three sons
+of Dedan dropped (Genesis 25:3b), and her list ends as Genesis ends it, *All these were the sons of Keturah* (1:33). Her
+sons are *the sons of Keturah*, not *the sons of Abraham*, whose heading at 1:28 names only Isaac and Ishmael. Hagar
+and Sarah are not named in Chronicles at all; Keturah, of the three, is. Her line comes after Ishmael's here, where
+Genesis put it before. See [[The Sons of Abraham]] and [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]].
+Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Taken by Abraham as *another wife*, in a verse that gives her no ancestry, country, or age —
@@ -99,6 +111,8 @@ gathers Kedar and Nebaioth from Ishmael's line. **All five names are from this o
   still alive — Genesis 25:6
 - Counted among *"Abraham's concubines"* in that same verse, and called his concubine outright at
   1 Chronicles 1:32
+- Named first of all the women in 1 Chronicles, her line of thirteen after Ishmael's twelve — 1 Chronicles 1:32–33,
+  [[The Sons of Abraham]]
 
 ## Appears in
 
@@ -111,6 +125,9 @@ gathers Kedar and Nebaioth from Ishmael's line. **All five names are from this o
   and 39:1.** The two names are used of the same traders and the wiki adopts no resolution; see
   [[Ishmaelites or Midianites - The Caravan That Bought Joseph]]. **Both of Abraham's non-covenant lines
   are on the road to Egypt in this chapter**
+- [[The Sons of Abraham]] — 1 Chronicles 1:32–33; *Abraham's concubine*, the first woman named in the book, and her
+  line with the sons of Dedan left out
+- [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
 
 ## Related people
 

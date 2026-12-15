@@ -47,6 +47,7 @@ books was fetched. The modern location is not identified on this page beyond nor
 
 - [[The Death of Abraham and the Line of Ishmael]] — Genesis 25:13, Kedar as Ishmael's second son.
 - [[Dark and Lovely]] — Song of Solomon 1:5, *"like Kedar's tents"*.
+- [[The Sons of Abraham]] — 1 Chronicles 1:29; Kedar second of Ishmael's twelve again, as in Genesis 25:13.
 
 ## Related places
 

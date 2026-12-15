@@ -494,8 +494,10 @@ wife.
   sent east at 25:6, met again at the burning bush.
 - Numbers 20:24, 26; 27:13; 31:2; Deuteronomy 32:50 — *gathered to his people* used of Aaron and of
   Moses, the formula's only uses outside the patriarchs.
-- 1 Chronicles 1:28–33 — the whole pericope's genealogy in six verses, with Keturah called
-  *Abraham's concubine*.
+- 1 Chronicles 1:28–34 — the whole pericope's genealogy in seven verses, with Keturah called
+  *Abraham's concubine*, the sons of Dedan, Hagar, and every death dropped, and the order changed to
+  Ishmael, Keturah, Isaac — [[The Sons of Abraham]]; see
+  [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]].
 - Isaiah 21:11, 14; 60:6–7; Jeremiah 49:28–33; Ezekiel 27:20–21 — Kedar, Dumah, Tema, Nebaioth,
   Midian, Ephah, and Sheba as living peoples in the prophets.
 - Romans 4:19 — *"the deadness of Sarah's womb"* and a body *"as good as dead"*, against the six sons

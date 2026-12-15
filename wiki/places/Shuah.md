@@ -47,6 +47,7 @@ only Eliphaz's home is identifiable, and only Eliphaz's is famous for the thing 
   the sending eastward that the identification depends on.
 - [[The Restoration of Job]] — Job 42:9; Bildad *the Shuhite*, named in full in the epilogue as at 2:11, rebuked, and
   prayed for by Job.
+- [[The Sons of Abraham]] — 1 Chronicles 1:32; Shuah last of Keturah's six sons again, as in Genesis 25:2.
 
 ## Related places
 

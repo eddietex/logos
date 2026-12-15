@@ -135,6 +135,17 @@ Shem* (1:17). On the plan the same order holds for the rest of the chapter — *
 (1:35–54) before *the sons of Israel* (2:1). The Table itself is now ingested at [[The Sons of Japheth, Ham, and Shem]],
 where Shem's branch is last, and Peleg, the line to be followed, has no sons listed while Joktan has thirteen. What
 Genesis did across four *toledot* and twenty-five chapters, Chronicles
-does in one. The line of Cain, Genesis' first *other line*, is the one it leaves out altogether. Those verses are
-recorded here from the plan, ahead of their own ingests. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+does in one. The line of Cain, Genesis' first *other line*, is the one it leaves out altogether. 1:28–34 are now
+ingested (below); 1:35–2:1 are recorded here from the plan, ahead of their own ingests. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
+
+### 1 Chronicles 1:28–34 now ingested
+
+[[The Sons of Abraham]] keeps the order, and frames it. The heading names Isaac first, *The sons of Abraham: Isaac and
+Ishmael* (1:28), in the order of Genesis 25:9; the list then gives Ishmael's twelve (1:29–31) and Keturah's line
+(1:32–33), each closed with its own colophon, and comes back to Isaac last (1:34). Genesis had Keturah before Ishmael;
+Chronicles moves her line after his, so that the son named in the heading comes before the sons who are not — a
+reading the wiki records and does not adopt. The two funerals of *Two brothers at one grave, twice* above leave their
+order in the names: *Isaac and Ishmael*, younger first (1:28), and *Esau and Israel*, elder first (1:34). See
+[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19;
+35:29. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

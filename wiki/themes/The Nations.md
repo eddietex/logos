@@ -1154,6 +1154,15 @@ nations are kept as persons in a family, and the map is taken off. See [[The Son
 [[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:5–23; Genesis 10:1–32.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 
+### Abraham's other sons — 1 Chronicles 1:28–33
+
+After the seventy of 1:5–23, Chronicles lists twenty-five more names under *The sons of Abraham*: Ishmael's
+twelve, among them Nebaioth, Kedar, Dumah, and Tema, the peoples of the North Arabian desert, and Keturah's line, among
+them Midian, Sheba, and Dedan. It keeps the names and drops the *villages*, *encampments*, and *nations* of Genesis
+25:16 and the territory of 25:18. Some of the names recur inside Israel's own lists — Mibsam and Mishma among Simeon's
+descendants (4:25) — and some as Israel's enemies — Jetur and Naphish (5:19). See [[The Sons of Abraham]] and
+[[Abraham's Other Sons in Isaiah 60]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1563,6 +1572,7 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–7; the Chaldeans besiege, pursue, and judge Judah's king.
 - [[The Temple Burned]] — 2 Kings 25:10, 13; the Chaldean army breaks the walls and the bronze *in Yahweh's house*.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; the seventy of Genesis 10 again, without the word *nations* or the map.
+- [[The Sons of Abraham]] — 1 Chronicles 1:28–33; the Arabian peoples of Genesis 25 kept as Abraham's sons, without their villages or territory.
 
 ## Related themes
 

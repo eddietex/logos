@@ -229,6 +229,7 @@ eponyms whose names are also countries or cities, and which already have place p
   [[The Sons of God and the Corruption of the Earth]]
 - **1 Chronicles 1:1–4** — the bare names that come before — [[Adam, Seth, Enosh]]
 - **1 Chronicles 1:24–27** — Shem to Abram, the line through Peleg — [[Abram, Also Called Abraham]]
+- **1 Chronicles 1:32** — *The sons of Jokshan: Sheba and Dedan*, in the final words of 1:9 — [[The Sons of Abraham]]
 - **1 Chronicles 2:3** — the first divine name in the book, at Er's death *(not yet ingested)*
 - **1 Chronicles 10:1–14** — the Philistines on Mount Gilboa, the book's first narrative *(not yet ingested)*
 - **Amos 9:7; Jeremiah 47:4; Deuteronomy 2:23** — the Philistines from Caphtor

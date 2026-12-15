@@ -132,6 +132,14 @@ mistress's household; Genesis lets God meet the servant who fled it. See
   at Mecca, and her search for water between Ṣafā and Marwa is re-enacted by every pilgrim on the
   hajj. None of this is in Genesis; all of it is reception history and the wiki records it as such.
 
+### Not named in Chronicles — 1 Chronicles 1:28–31
+
+Chronicles gives her son's twelve (1:29–31) and leaves out the heading that named her, *whom Hagar the Egyptian, Sarah's
+servant, bore to Abraham* (Genesis 25:12). Keturah, three verses later, is named and given that verse's verb, *yālᵉḏâ*,
+*she bore* (1:32). In the Hebrew Bible Hagar's name stands in ten verses, all in Genesis 16, 21, and 25:12; she is not
+named in Chronicles or anywhere after Genesis. *The Hagrites* of 1 Chronicles 5:10, 19–20 bear a name often connected
+with hers; that connection is reported, not adopted. See [[The Sons of Abraham]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - An Egyptian slave in Sarai's possession; plausibly among the *"female servants"* Abram was paid for
@@ -176,6 +184,8 @@ mistress's household; Genesis lets God meet the servant who fled it. See
   ways: counted among the *concubines* whose sons are paid off, named in the heading of her son's
   genealogy exactly as she was introduced at 16:1, and the woman whose well the son of the promise
   makes his home in the verse immediately before it
+- [[The Sons of Abraham]] — 1 Chronicles 1:28–31; absent: her son's twelve are listed and the heading that named her
+  is the verse Chronicles does not copy
 
 ## Related people
 

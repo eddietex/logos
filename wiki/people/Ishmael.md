@@ -180,6 +180,17 @@ read as a permanent moral verdict on a people, which is more than the Hebrew sup
 36). See [[Ishmaelites or Midianites - The Caravan That Bought Joseph]] and [[Gideon's Ephod and Death]]. Source: stored WEB Judges
 8:24; Genesis 37:25–28.
 
+### *These are the sons of Ishmael* — 1 Chronicles 1:28–31
+
+Named second in *The sons of Abraham: Isaac and Ishmael* (1:28), and his line given first. Chronicles keeps all twelve
+names in Genesis' order, *the firstborn of Ishmael, Nebaioth*, and Genesis 25:16's first clause, *These are the sons of
+Ishmael*, word for word. It drops the heading that named his mother, *whom Hagar the Egyptian, Sarah's servant, bore to
+Abraham* (25:12), the villages and encampments, the count of *twelve princes* that answered 17:20, his age, his death,
+the formula *gathered to his people*, and his territory from Havilah to Shur. In Chronicles he is a father of twelve
+with no mother and no end. Two of his sons' names, Mibsam and Mishma, recur together as Simeonites at 4:25, and Jetur and
+Naphish are fought by the eastern tribes at 5:19. See [[The Sons of Abraham]] and
+[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Announced to Hagar by the angel of Yahweh, and named before birth — Genesis 16:11,
@@ -217,6 +228,8 @@ read as a permanent moral verdict on a people, which is more than the Hebrew sup
   device at six times the length**, and the two of them are the third and fourth runs of the book's
   habit of closing out the passed-over line before resuming the chosen one —
   [[The Other Line First - The Order of the Toledot in Genesis]]
+- His twelve sons listed again without their number, mother, or his death — 1 Chronicles 1:29–31,
+  [[The Sons of Abraham]]
 
 ## Appears in
 
@@ -249,6 +262,9 @@ read as a permanent moral verdict on a people, which is more than the Hebrew sup
   Bible**, and it is an insult: a hollow man will get sense when a wild donkey is born a man. See
   [[A Wild Donkey of a Man - Genesis 16.12 and Job 11.12]].
 - [[Gideon's Ephod and Death]] — Judges 8:24; *because they were Ishmaelites*.
+- [[The Sons of Abraham]] — 1 Chronicles 1:28–31; second in the heading, first in the list, his twelve kept and the
+  *twelve princes* not counted
+- [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
 
 ## Related people
 

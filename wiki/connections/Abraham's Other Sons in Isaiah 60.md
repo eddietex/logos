@@ -23,6 +23,7 @@ tags: [connection]
   precious stones*, narrated; see [[Sheba (land)]]
 - Compare Song of Solomon 1:5 — [[Dark and Lovely]]: *"like Kedar's tents"*, the same people as an
   image of dark beauty. See [[Kedar]].
+- [[The Sons of Abraham]] — 1 Chronicles 1:29, 32–33; all five names again, as Abraham's sons, without the sending east
 
 ## Analysis
 
@@ -103,3 +104,11 @@ Hebrew Bible picking the thread back up six centuries later and having the camel
 text.** What both texts do supply is that the promise was always stated in terms of *all the families
 of the earth*, and that the families in question turned out, in the end, to include the ones Abraham
 paid off. See [[Blessing]], [[Call and Election]], and [[Hope]].
+
+### 1 Chronicles 1:28–34 — the five names kept
+
+Chronicles repeats Keturah's and Ishmael's lines with only the sons of Dedan left out, so all five of Isaiah 60:6–7's
+names — Midian, Ephah, Sheba, Kedar, and Nebaioth — are in it, under *The sons of Abraham* (1:28). The gifts and the
+sending *eastward, to the east country* (Genesis 25:6) are not. The Chronicler's list therefore names the peoples as
+Abraham's sons without the move away that Isaiah's caravan reverses. See [[The Sons of Abraham]]. Source: stored WEB
+1 Chronicles 1:28–34; Genesis 25:1–16.

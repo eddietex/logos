@@ -40,6 +40,7 @@ spent about ten years of his reign in the sixth century BC, leaving Belshazzar a
   twelve sons, *"princes, according to their nations"*.
 - [[The Arrows of the Almighty]] — Job 6:19, the caravans of Tema at the dry wadi: Job's image for
   friends who were visible from far off and were not there on arrival.
+- [[The Sons of Abraham]] — 1 Chronicles 1:30; Tema ninth of Ishmael's twelve again, as in Genesis 25:15.
 
 ## Related places
 

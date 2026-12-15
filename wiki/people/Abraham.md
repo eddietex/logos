@@ -804,6 +804,15 @@ about how he is called; this records the two uses of the name it does not cover.
 [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]. Source: stored WEB Genesis 14:2; 17:5;
 1 Chronicles 1:24–34; 16:16; 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The sons of Abraham* — 1 Chronicles 1:28–34
+
+Named three times in seven verses, and only as a father: *The sons of Abraham: Isaac and Ishmael* (1:28); Keturah,
+*Abraham's concubine* (1:32); *Abraham became the father of Isaac* (1:34). Chronicles copies the names of Genesis 25 and
+none of its narrative, so there is no will, no gifts to the concubines' sons, no sending east, no age, no *good old
+age*, no *gathered to his people*, and no burial at Machpelah. Abraham does not die in Chronicles. Isaac and Ishmael stand
+in the heading in the order they stood at his grave (Genesis 25:9), younger first. See [[The Sons of Abraham]] and
+[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1). [[Show Me Your Glory]]
@@ -934,6 +943,8 @@ about how he is called; this records the two uses of the name it does not cover.
 - 2 Kings 13 — Named in *his covenant with Abraham, Isaac, and Jacob*, the reason Israel was not destroyed under Hazael
   (13:23). [[The Death of Elisha]]
 - 1 Chronicles 1 — the last of ten names from Shem, glossed *Abram, he is Abraham* (1:27). [[Abram, Also Called Abraham]]
+- 1 Chronicles 1 — his sons listed: Isaac and Ishmael, Ishmael's twelve, Keturah's line, and Isaac's two; no death
+  told (1:28–34). [[The Sons of Abraham]]
 
 ## Appears in
 
@@ -1087,6 +1098,8 @@ about how he is called; this records the two uses of the name it does not cover.
 - [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:27; *Abram (also called Abraham)*, the renaming in two words.
 - [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]
+- [[The Sons of Abraham]] — 1 Chronicles 1:28–34; named only as a father, with Genesis 25's will, death, and burial left out.
+- [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
 
 ## Related people
 

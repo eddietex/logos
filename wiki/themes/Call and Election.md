@@ -514,6 +514,15 @@ country*, no journey — here or anywhere in 1 Chronicles. Election appears only
 1:28 follows Abraham's sons. Nehemiah 9:7, praying the same history, says it outright: *you … chose Abram* (the wiki's
 rendering of the WLC). See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Named first, listed last — 1 Chronicles 1:28–34
+
+*The sons of Abraham: Isaac and Ishmael* (1:28) names the chosen son first; the list then gives Ishmael's twelve and
+Keturah's line, each closed with its own colophon, and comes back to Isaac last (1:34). The order of the Genesis
+*toledot*, lines not followed before the line followed, is kept within one paragraph. Nothing is said of choosing: the
+blessing of Isaac (Genesis 25:11), the will that gave him *all that he had* (25:5), and the covenant refused to Ishmael
+(17:21) are all absent, and election appears only as the order of the list. See [[The Sons of Abraham]] and
+[[The Other Line First - The Order of the Toledot in Genesis]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -707,6 +716,7 @@ rendering of the WLC). See [[Abram, Also Called Abraham]]. Source: stored WEB 1 
 - [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle thrown on him at the plow; *I will follow you*; *went after
   Elijah, and served him*.
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; the line from Shem narrowed to Abram alone, with no call narrated.
+- [[The Sons of Abraham]] — 1 Chronicles 1:28–34; Isaac named first and taken last, after Ishmael's and Keturah's lines are closed.
 
 ## Related themes
 

@@ -217,6 +217,8 @@ caravan and pastoral clans rather than a kingdom**, and the Bible names five Mid
   the friend; in Numbers it will be the enemy** (Numbers 25; 31)
 - [[The March from Sinai]] — Numbers 10:29–30; Hobab the son of Reuel *the Midianite*, who says he will go to his own land
 - [[Solomon's Adversaries]] — 1 Kings 11:18; *They arose out of Midian*, on Hadad's road to Egypt.
+- [[The Sons of Abraham]] — 1 Chronicles 1:32–33; a son of Keturah, *Abraham's concubine*, with his five sons — Ephah,
+  Epher, Hanoch, Abida, Eldaah — kept from Genesis 25:4; the gifts and the sending east are not.
 
 ## Related places
 

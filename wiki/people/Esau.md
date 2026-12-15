@@ -7,6 +7,13 @@ tags: [person]
 
 ## Overview
 
+### *The sons of Isaac: Esau and Israel* — 1 Chronicles 1:34
+
+Named once, first of Isaac's two sons, as he was named first when the two buried their father (Genesis 35:29). The
+birth, the oracle, the stew, and the blessing are not in Chronicles; his brother is called only *Israel*. His own line,
+with Seir and the kings of Edom, follows at 1:35–54, before *the sons of Israel* (2:1). See [[The Sons of Abraham]].
+Source: stored WEB 1 Chronicles 1:34–35; 2:1; Genesis 35:29.
+
 ### The covenant at Shechem — Joshua 24:1–28
 
 *I gave to Esau Mount Seir, to possess it* (4). Yahweh's own history of Israel includes Esau's gift of land, as Deuteronomy 2:5 did (*I have given Mount Seir to Esau for a possession*, stored WEB).
@@ -246,6 +253,7 @@ father of the Edomites"* (36:43). **After it he is not mentioned in the book aga
 - [[Amalek]] born to his firstborn's concubine, in a subordinate clause — Genesis 36:12
 - Fourteen chiefs by mother, eight kings of Edom, and eleven chiefs by district — Genesis 36:15–43
 - *"This is Esau, the father of the Edomites"* — his last words in the book — Genesis 36:43
+- Named first of Isaac's sons, *Esau and Israel* — 1 Chronicles 1:34, [[The Sons of Abraham]]
 
 ## Appears in
 - [[Ruddy - Esau and David]] — Genesis 25:25; *ʾaḏmônî*, *red*, used elsewhere in the files checked only of David (1 Samuel 16:12; 17:42).
@@ -306,6 +314,7 @@ father of the Edomites"* (36:43). **After it he is not mentioned in the book aga
   the longest by six times. **God is not mentioned in it**, and the charter of 27:39–40 is never
   connected to the nation that fulfils it
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:7–8; not named; the Edomite *"is your brother"*.
+- [[The Sons of Abraham]] — 1 Chronicles 1:34; *Esau and Israel*, the elder first, as at Isaac's grave.
 
 ## Related people
 

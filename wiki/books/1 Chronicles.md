@@ -62,6 +62,15 @@ book. The one word added to its source in the chapter so far is here: *ʾaḇrā
 after Genesis 17:5. See [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]] and
 [[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]].
 
+[[The Sons of Abraham]] (1:28–34) takes the genealogies of Genesis 25 — Keturah's line, Ishmael's twelve, and the first
+line of Isaac's *toledot* — in seven verses and a new order: the heading *The sons of Abraham: Isaac and Ishmael*, then
+Ishmael's line, then Keturah's, then Isaac's two, *Esau and Israel*. The chosen son is named first and taken last, as
+the *toledot* of Genesis give the other line first. Every descendant's name is kept but the three sons of Dedan; the
+will, the sending east, Abraham's death and burial, God's blessing of Isaac, Hagar's name, the count of *twelve
+princes*, and Ishmael's death and territory are dropped, so Abraham does not die in Chronicles. *These are their
+generations* (1:29) is the book's only *toledot* heading. [[Keturah]], *Abraham's concubine*, is the first woman named in
+the book, and Jacob is named only *Israel*. See [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -95,7 +104,7 @@ merge, or reorder them freely.
 - [x] [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4
 - [x] [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23
 - [x] [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27
-- [ ] The Sons of Abraham — 1 Chronicles 1:28–34
+- [x] [[The Sons of Abraham]] — 1 Chronicles 1:28–34
 - [ ] The Sons of Esau and the Kings of Edom — 1 Chronicles 1:35–54
 
 ### The tribes of Israel (2–9)
@@ -159,12 +168,15 @@ merge, or reorder them freely.
 
 ## Key themes
 - [[Names and Naming]] — thirteen names and no other word (1:1–4); seventy more, and Peleg's naming kept (1:5–23);
-  *Abram, he is Abraham*, the renaming as a gloss (1:27)
+  *Abram, he is Abraham*, the renaming as a gloss (1:27); *Israel*, never *Jacob* (1:34)
 - [[Remembrance]] — the line from the first man kept, and everything said of it in Genesis 5 let go (1:1–4)
 - [[Life and Death]] — Genesis 5's *and he died*, said eight times, not said once (1:1–4)
-- [[The Nations]] — the seventy of Genesis 10 kept, the word *nations* and the map dropped (1:5–23)
+- [[The Nations]] — the seventy of Genesis 10 kept, the word *nations* and the map dropped (1:5–23); the Arabian peoples of
+  Genesis 25 kept as Abraham's sons (1:28–33)
+- [[Marriage]] — Keturah *Abraham's concubine*, the first woman named in the book; Hagar and Sarah not named (1:32)
 - [[Kingship and Empire]] — Nimrod's kingdom at Babel, the first in Scripture, not carried over (1:10)
-- [[Call and Election]] — the line from Shem narrowed to one man, with no call told (1:24–27)
+- [[Call and Election]] — the line from Shem narrowed to one man, with no call told (1:24–27); Isaac named first and listed last
+  (1:28–34)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -180,7 +192,14 @@ merge, or reorder them freely.
 - [[The Philistines]] — *where the Philistines came from* (1:12)
 - [[Reu]], [[Serug]], [[Nahor (son of Serug)]], and [[Terah (person)]] — the line from Peleg to Abram, names only; Terah's
   other sons not named (1:25–26)
-- [[Abraham]] — *Abram (also called Abraham)*, the last of the ten from Shem (1:27)
+- [[Abraham]] — *Abram (also called Abraham)*, the last of the ten from Shem (1:27); named only as a father, his death not told
+  (1:28–34)
+- [[Isaac]] and [[Ishmael]] — *The sons of Abraham*, the younger first, as at their father's grave (1:28); Ishmael's
+  twelve without their number or his mother (1:29–31); Isaac's heading reduced to *Abraham became the father of Isaac*
+  (1:34)
+- [[Keturah]] — *Abraham's concubine*, the first woman named in the book; her line less the sons of Dedan (1:32–33)
+- [[Esau]] and [[Jacob]] — *Esau and Israel*, elder first; Jacob called only *Israel* (1:34)
+- [[Hagar]] and [[Sarah]] — not named in the book
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -188,3 +207,5 @@ merge, or reorder them freely.
   are listed as persons, and every place Genesis 10 names as a place is in the verses Chronicles drops.
 - None in 1:24–27 either: [[Ur of the Chaldees]] and [[Haran (city)]], where Genesis 11:28–32 sets Terah's family, are
   not named, and are not named as places anywhere in the book.
+- None in 1:28–34: [[Kedar]], [[Tema]], [[Midian]], [[Shuah]], and [[Sheba (land)]] are named as sons, and Machpelah,
+  Beer Lahai Roi, Havilah, and Shur, the places of Genesis 25, are in the verses Chronicles drops.

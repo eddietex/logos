@@ -14,6 +14,7 @@ tags: [connection]
 - **Genesis 35:22–26** — Jacob's twelve: six by Leah, two by Rachel, two by Bilhah, two by Zilpah
 - Genesis 36:10–14 — Esau's sons and the chiefs of Edom, counted differently
 - Deuteronomy 3:14; 2 Samuel 10:6 — Maacah as an Aramean kingdom
+- **1 Chronicles 1:29–31** — Ishmael's twelve again, in the same order, without the number — [[The Sons of Abraham]]
 
 ## Analysis
 
@@ -114,3 +115,11 @@ their nations"* — the same noun, *nəśîʾîm*, thirteen years and eight chap
 are simply reported; Jacob's have to be assembled out of four women and are still being counted
 differently in Numbers and Revelation. **The one that arrives exactly as specified belongs to the son
 the covenant was refused to**, which is the asymmetry this page exists to record.
+
+### 1 Chronicles 1:29–31 — the names without the number
+
+Chronicles copies Ishmael's twelve names in Genesis' order, keeps *the firstborn of Ishmael, Nebaioth* and *These are
+the sons of Ishmael* (Genesis 25:13, 16a), and drops the rest of 25:16: the villages, the encampments, and *twelve
+princes, according to their nations*. The noun and number that tied the list to 17:20 are the words left out. Nahor's
+twelve are not in Chronicles at all; Jacob's come at 2:1–2 as *the sons of Israel*. See [[The Sons of Abraham]].
+Source: stored WEB 1 Chronicles 1:28–34; 2:1–2; Genesis 17:20; 25:12–16.

@@ -517,6 +517,8 @@ handed the job.**
   place for a change of mind"*.
 - [[Adonijah Takes Hold of the Altar]] (1 Kings 1:51) — *Let king Solomon swear to me first*; see
   [[Swear to Me First - Genesis 25.33 and 1 Kings 1.51]]
+- [[The Sons of Abraham]] — 1 Chronicles 1:34, where 25:19's heading is reduced to *Abraham became the father of
+  Isaac* and the twins to two names, *Esau and Israel*.
 
 ## Notes
 

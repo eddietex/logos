@@ -547,6 +547,15 @@ the fathers. Isaac is recalled, not present. See [[The Death of Elisha]] and
 [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
 Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The sons of Abraham: Isaac and Ishmael* — 1 Chronicles 1:28–34
+
+Named first in the heading and taken last in the list: *The sons of Abraham: Isaac and Ishmael* (1:28), then Ishmael's
+twelve and Keturah's line, and then *Abraham became the father of Isaac. The sons of Isaac: Esau and Israel* (1:34).
+1:34a is the second half of his own *toledot* heading (Genesis 25:19), the only part of it Chronicles keeps. God's
+blessing of him after Abraham's death and his settling at Beer Lahai Roi (25:11) are left out, and so is everything of
+25:20–26 but his sons' names. See [[The Sons of Abraham]] and
+[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1). [[Show Me Your Glory]]
@@ -626,6 +635,8 @@ Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures mo
 - Leviticus 26 — Named in *my covenant* to be remembered in exile, between Jacob and Abraham (26:42). [[Covenant Warnings and Remembered Promises]]
 - 2 Kings 13 — Named in *his covenant with Abraham, Isaac, and Jacob*, the reason Israel was not destroyed under Hazael
   (13:23). [[The Death of Elisha]]
+- 1 Chronicles 1 — first in the heading *The sons of Abraham*, last in the list; his sons *Esau and Israel* (1:28, 34).
+  [[The Sons of Abraham]]
 
 ## Appears in
 
@@ -747,6 +758,9 @@ Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures mo
 - [[Elijah on Mount Carmel]] — 1 Kings 18:36; *Yahweh, the God of Abraham, of Isaac, and of Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 - [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
+- [[The Sons of Abraham]] — 1 Chronicles 1:28, 34; named before Ishmael and listed after him, with his heading reduced
+  to its begetting.
+- [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
 
 ## Related people
 

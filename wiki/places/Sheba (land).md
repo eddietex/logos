@@ -51,6 +51,8 @@ Source: stored WEB Genesis 10:7, 28–29; 25:3; Joshua 19:2; 2 Samuel 20:1; 1 Ki
 - [[The Kings of Sheba Shall Offer Gifts - 1 Kings 10.1-13 and Psalm 72]]
 - [[Abraham's Other Sons in Isaiah 60]]
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:9, 22; Sheba son of Raamah, and Sheba son of Joktan, again
+- [[The Sons of Abraham]] — 1 Chronicles 1:32; *The sons of Jokshan: Sheba and Dedan*, in the same final words as 1:9, so
+  that Sheba stands three times in the chapter (1:9, 22, 32).
 
 ## Related places
 
