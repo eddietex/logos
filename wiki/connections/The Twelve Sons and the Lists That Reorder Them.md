@@ -162,3 +162,13 @@ sequence narrated in Genesis 29:31–30:24 and 35:16–18 rather than to any lat
 (20–43) moves him to third behind Simeon, where he stands in the camp at 2:10–14. *Corrected
 2026-10-30: this page earlier said Levi was excluded because it has no land and no army; Numbers 1
 gives tabernacle service as the reason.* See [[The Census in the Wilderness of Sinai]].
+
+### 1 Chronicles 2:1–2 — Dan moved forward
+
+*These are the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun, Dan, Joseph, Benjamin, Naphtali, Gad,
+and Asher.* Leah's six in birth order, as Genesis 35:23; then Bilhah's Dan ahead of Rachel's two, and Bilhah's Naphtali
+after them; then Zilpah's two. The wiki has met no other list in this order, and Chronicles does not explain it. The
+genealogies that follow use yet another order — Judah, Simeon, Reuben, Gad, half Manasseh, Levi, Issachar, Benjamin,
+Naphtali, Manasseh, Ephraim, Asher, Benjamin again (2:3–8:40) — and give nothing to Dan or Zebulun. Joseph has no
+genealogy under his own name; 5:1–2 explains that the birthright went to his sons and the leadership to Judah. That
+7:12 keeps a trace of Dan in *Hushim* (compare Genesis 46:23) is a reading reported, not adopted. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

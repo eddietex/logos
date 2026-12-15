@@ -272,8 +272,8 @@ still 2:3.
 - **Deuteronomy 2:12, 22** — the Horites destroyed before the children of Esau — [[Around Seir and Past Moab and Ammon]]
 - **1 Kings 11:14–22** — another Hadad of Edom's royal house — [[Solomon's Adversaries]]
 - **1 Chronicles 1:34** — *The sons of Isaac: Esau and Israel* — [[The Sons of Abraham]]
-- **1 Chronicles 2:1** — *These are the sons of Israel* *(not yet ingested)*
-- **1 Chronicles 2:3** — Er's death, and the first divine name *(not yet ingested)*
+- **1 Chronicles 2:1** — *These are the sons of Israel* — [[The Sons of Israel and the Line to David]]
+- **1 Chronicles 2:3** — Er's death, and the first divine name — [[The Sons of Israel and the Line to David]]
 - **1 Chronicles 4:13–15, 42–43** — Kenaz in Judah; Mount Seir and the remnant of Amalek *(not yet ingested)*
 - **1 Chronicles 10** — the death of Saul *(not yet ingested)*
 - [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]

@@ -83,6 +83,17 @@ charge had *the two captains of the armies of Israel* (2:5). The title fits his 
 [[More Righteous Than I - Genesis 38.26, 1 Samuel 24.17, 1 Kings 2.32, and Habakkuk 1.13]]. Source: stored WEB 2 Samuel
 19:13; 20:4–10; 1 Kings 2:5, 32.
 
+## In 1 Chronicles 2
+
+*Abigail bore Amasa; and the father of Amasa was Jether the Ishmaelite* (2:17). The contradiction this page records —
+*Ithra the Israelite* (2 Samuel 17:25) against *Jether the Ishmaelite* — is now read from the ingested passage and is not
+resolved. The father's name is one name in two spellings, as 1 Kings 2:5, 32 shows with *Jether*; the gentilics differ
+by one letter, *resh* for *mem*. Inside Chronicles, *the Ishmaelite* points back to Ishmael's twelve, given as sons of
+Abraham at 1:29–31; the gentilic is used once more in the book, of *Obil the Ishmaelite* (27:30). That *the Israelite*
+is an odd title for a man of Israel, and so Chronicles' reading may be original, is a preference some interpreters
+state; it is reported, not adopted. 2:17 is the last verse of 1 Chronicles to name him; whether the *Amasai* of 12:18 is
+he is not settled. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Set by Absalom over the army in Joab's place — 2 Samuel 17:25, [[David at Mahanaim]]
 - Offered the army by David on oath, *instead of Joab* — 2 Samuel 19:13, [[Shimei and Mephibosheth Meet the King]]
@@ -90,6 +101,7 @@ charge had *the two captains of the armies of Israel* (2:5). The title fits his 
 - Named in David's charge to Solomon — 1 Kings 2:5, [[David's Charge to Solomon]].
 - *(Not yet ingested.)* Named in Joab's sentence — 1 Kings 2:32
 - Named by Solomon in Joab's sentence, *captain of the army of Judah* — 1 Kings 2:32, [[Abiathar Banished and Joab Killed]].
+- *Abigail bore Amasa*, *the father of Amasa was Jether the Ishmaelite* — 1 Chronicles 2:17, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Amasa the son of Jether*.
@@ -99,6 +111,7 @@ charge had *the two captains of the armies of Israel* (2:5). The title fits his 
 - [[David at Mahanaim]] — 2 Samuel 17:25; *Absalom set Amasa over the army instead of Joab*; his parentage.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Amasa the son of Jether, captain of the army of
   Judah*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:17; son of Abigail and *Jether the Ishmaelite*.
 
 ## Related people
 - [[Absalom]] — who appoints him (17:25)

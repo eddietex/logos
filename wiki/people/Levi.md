@@ -301,6 +301,10 @@ Numbers now gives the tribe a rite of its own. The Levites are sprinkled, shaved
 
 See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 
+## In 1 Chronicles 2
+
+Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line, the high priests and the singers, fills chapter 6 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her third son; *"now this time will my husband be joined to me"* — Genesis 29:34,
@@ -329,6 +333,7 @@ See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 - Numbers 4:46–49 — 8,580 working men counted. [[The Service of Kohath, Gershon, and Merari]]
 - Numbers 7:5–9 — The Levites receive the wagons and oxen. [[The Offerings of the Twelve Princes]]
 - Numbers 8:5–26 — The tribe cleansed, waved, and given service from twenty-five to fifty. [[The Lamps and the Levites Cleansed]]
+- Named third of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -440,6 +445,7 @@ See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:31; Jeroboam's priests *were not of the sons of Levi*; Chronicles adds that
   the Levites left the north for Judah (2 Chronicles 11:13–14).
 - [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; third of the twelve.
 
 ## Related people
 

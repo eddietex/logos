@@ -69,6 +69,17 @@ different tribes. Neither Carmi nor Zabdi has a page.
 
 Source: stored WEB Joshua 6–7, 22:20; WLC (morphhb), retrieved 2026-11-10.
 
+## In 1 Chronicles 2
+
+*The son of Carmi: Achar, the troubler of Israel, who committed a trespass in the devoted thing* (2:7). Two changes:
+the name is *ʿāḵār* for Joshua's *ʿāḵān*, *resh* for *nun*, and it is set beside *ʿôḵēr yiśrāʾēl*, *troubler of Israel*,
+from the verb of Joshua 7:25; and Carmi is given without his father, where Joshua 7:1, 18 has *Carmi, the son of Zabdi,
+the son of Zerah*. Chronicles lists *Zimri* first among Zerah's sons (2:6); that Zimri is Zabdi is likely and not
+stated. *māʿal baḥērem* is Joshua 7:1's phrase, said of Achar alone; it is the first use of *mʿl*, *trespass*, in
+1 Chronicles, the word the book will use for the exile of the eastern tribes (5:25), of Judah (9:1), and for Saul's death
+(10:13) (not yet ingested). *ʿōḵēr yiśrāʾēl* is used once more in the Hebrew Bible, by Ahab of Elijah (1 Kings 18:17). See
+[[The Valley of Achor - Trouble Turned to a Door of Hope]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Takes a robe, silver, and gold from Jericho's devoted things — Joshua 7:1, 21
@@ -77,6 +88,7 @@ Source: stored WEB Joshua 6–7, 22:20; WLC (morphhb), retrieved 2026-11-10.
 - Confesses; the goods are found in his tent — Joshua 7:19–23
 - Stoned and burned in the valley of Achor — Joshua 7:24–26
 - Cited as a warning — Joshua 22:20; named *Achar* in 1 Chronicles 2:7
+- *Achar, the troubler of Israel*, the book's first *maʿal* — 1 Chronicles 2:7, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -84,6 +96,7 @@ Source: stored WEB Joshua 6–7, 22:20; WLC (morphhb), retrieved 2026-11-10.
 
 - [[The Capture of Ai]] — Joshua 8:1–29.
 - [[The Sin of Achan]] — Joshua 7:1–26
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; *Achar, the troubler of Israel, who committed a trespass in the devoted thing*.
 
 ## Related people
 - [[Zerah]] — his ancestor, by whose clan name the selection narrows

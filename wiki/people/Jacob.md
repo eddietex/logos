@@ -790,6 +790,14 @@ with *Abraham* from 1:28, uses only the new one. See [[The Sons of Abraham]] and
 [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB 1 Chronicles 1:34; 2:1; 16:13, 17;
 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+## In 1 Chronicles 2
+
+*These are the sons of Israel* (2:1) heads the genealogies of chapters 2–9. The patriarch is *Israel* in Chronicles
+from 1:34 on, *The sons of Isaac: Esau and Israel*; the name *Jacob* is not used in the book until the psalm of 16:13,
+17, *you children of Jacob*. The twelve are listed in an order of Chronicles' own: Leah's six in birth order, then Dan,
+Joseph, Benjamin, Naphtali, Gad, and Asher, Bilhah's two split around Rachel's. See
+[[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1), not personally present.
@@ -945,6 +953,7 @@ with *Abraham* from 1:28, uses only the new one. See [[The Sons of Abraham]] and
   (13:23). [[The Death of Elisha]]
 - 1 Chronicles 1 — named *Israel*, second of Isaac's sons, and never *Jacob* outside the psalm of 16:8–36 (1:34).
   [[The Sons of Abraham]]
+- His twelve sons listed as *the sons of Israel*, Dan before Rachel's two — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -1212,6 +1221,7 @@ with *Abraham* from 1:28, uses only the new one. See [[The Sons of Abraham]] and
 - [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
 - [[The Resettlement of Samaria]] — 2 Kings 17:34; *the children of Jacob, whom he named Israel*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:34; *Esau and Israel*, under the new name only.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; *These are the sons of Israel*; named Israel, not Jacob.
 
 ## Related people
 

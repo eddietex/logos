@@ -30,6 +30,11 @@ See [[David Among the Philistines at Ziklag]]. Source: stored WEB 1 Samuel 27:8�
 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files `1Sam` and `1Chr`,
 2026-11-30.
 
+## In 1 Chronicles 2
+
+Jerahmeel, the clan's eponym, is named first of *the sons of Hezron* (2:9) and called *the firstborn of Hezron* at
+2:25, where his line begins (not yet ingested). In 2:1–17 his line is passed over for his younger brother Ram's. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Descended from Jerahmeel, firstborn son of Hezron of Judah — 1 Chronicles 2:9, 25–42 *(not yet ingested)*
 - Falsely named by David to Achish as a target of his raids (*the South of the Jerahmeelites*) — 1 Samuel 27:10,
@@ -41,6 +46,7 @@ checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScript
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:29; *the cities of the Jerahmeelites*, sent a share of the plunder.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:10; *the South of the Jerahmeelites*, named in David's false
   report to Achish.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:9; Jerahmeel, Hezron's firstborn, named; his line deferred to 2:25.
 
 ## Related people
 - [[David]] — who pretends to Achish that he raided them (27:10) and later sends them spoil (30:29)

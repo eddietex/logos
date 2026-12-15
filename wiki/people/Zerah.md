@@ -86,6 +86,14 @@ made by either text.
 **The Edomite Zerah is already on the wiki inside [[The Descendants of Esau]]** and has no page of his
 own, so **no collision arises here**; if he is ever given one, both take a qualifier.
 
+## In 1 Chronicles 2
+
+*The sons of Zerah: Zimri, Ethan, Heman, Calcol, and Dara; five of them in all* (2:6), followed by Carmi's son Achar
+(2:7) and Ethan's son Azariah (2:8). His line is given in three verses before his twin's is followed. Joshua 7:1 has
+*Achan, the son of Carmi, the son of Zabdi, the son of Zerah*; Chronicles gives Carmi without a father and puts
+*Zimri* first among Zerah's sons. That Zimri is Joshua's Zabdi — *zmry* and *zbdy*, *mem* / *bet* and *resh* /
+*dalet* — is likely from the sequence and not stated by either text. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Tamar (daughter-in-law of Judah)]] by [[Judah]]; the hand, the scarlet thread, and the second delivery —
@@ -97,6 +105,7 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 - 1 Chronicles 2:6 — five sons, including Ethan and Heman
 - 1 Kings 4:31 — four of the same names as the sages Solomon surpasses, *the sons of Mahol*
 - Matthew 1:3 — named in the genealogy of Jesus
+- Five sons, four of them Solomon's rival sages; Achar in his line — 1 Chronicles 2:6–8, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -113,6 +122,7 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
   settled twice**
 - [[Solomon's Wisdom]] — 1 Kings 4:31; not named; four of his sons' names in 1 Chronicles 2:6 are the sages Solomon
   surpasses.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:4, 6–8; five sons; Achar and Azariah his descendants.
 
 ## Related people
 

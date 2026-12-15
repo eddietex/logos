@@ -67,6 +67,12 @@ is the one who refuses to generate**, and Genesis makes nothing of it. See [[Nam
 **He is the second of the only two individuals the narrator says Yahweh killed in Genesis**, and the
 first is his brother. Both are in this paragraph, three verses apart. See [[Retribution]].
 
+## In 1 Chronicles 2
+
+*The sons of Judah: Er, Onan, and Shelah* (2:3). Chronicles names him and counts him among the *five* (2:4), and says
+nothing else: neither his levirate refusal nor his death is given. Genesis 46:12 and Numbers 26:19 both add *Er and Onan
+died in the land of Canaan*; Chronicles is the one register of Judah's sons that gives Onan no death. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Judah]] and [[Shua's Daughter]]; *"she named him Onan"* — Genesis 38:4, [[Judah and Tamar]]
@@ -76,6 +82,7 @@ first is his brother. Both are in this paragraph, three verses apart. See [[Retr
 - Listed among those who *"died in the land of Canaan"* — Genesis 46:12; Numbers 26:19 *(not yet
   ingested)*
 - 1 Chronicles 2:3 — named in the register with his brothers
+- Named and counted among Judah's five, with no death given — 1 Chronicles 2:3–4, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -88,6 +95,7 @@ first is his brother. Both are in this paragraph, three verses apart. See [[Retr
   Er and Onan died in the land of Canaan."* **The two of them are the only deaths the register
   reports**
 - [[Boaz Redeems at the Gate]] — not named; the nearer kinsman declines *lest I endanger* (*ʾašḥîṯ*) *my own inheritance* (Ruth 4:6), the verb of Genesis 38:9.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3–4; named and counted; his death not told.
 
 ## Related people
 

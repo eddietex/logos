@@ -319,6 +319,10 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
+## In 1 Chronicles 2
+
+Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, as in every list since Genesis 35:23. His own line is given at 5:1–10, after a parenthesis that explains why it is not first: *because he defiled his father's couch, his birthright was given to the sons of Joseph* (5:1) (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to Leah, the firstborn of the twelve; *"see, a son"* — Genesis 29:32,
@@ -347,6 +351,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 - Numbers 2 — Heads the south camp and sets out second. [[The Camp Around the Tent]]
 - Numbers 7:30–35 — Reuben gives fourth at the altar's dedication, through Elizur. [[The Offerings of the Twelve Princes]]
 - Numbers 10:18 — Reuben's camp sets out second. [[The March from Sinai]]
+- Named first of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -462,6 +467,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 - [[The Kings Struck Down]] — Joshua 12:1–24; the tribe receives the east bank.
 - [[The Song of Deborah]] — Judges 5:15–16; stays *among the sheepfolds*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; first of the twelve.
 
 ## Related people
 

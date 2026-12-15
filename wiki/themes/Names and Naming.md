@@ -746,6 +746,14 @@ alike in the square script: *waw* and *yod* (*Zepho*/*Zephi*, *Hemam*/*Homam*, *
 *šāʾûl*, the name of Israel's first king, which the WEB distinguishes as *Shaul* and the Hebrew does not; and Timna, a
 concubine in Genesis 36:12, stands in a list of sons at 1:36. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Achar, the troubler of Israel* — 1 Chronicles 2:1–17
+
+Joshua's *ʿāḵān* is *ʿāḵār* in Chronicles, set beside *ʿôḵēr yiśrāʾēl*, *troubler of Israel* (2:7): one letter
+changed, and the man's name becomes the word for his deed. The pericope's other differences from its sources are
+spellings — *Dara* for *Darda* (2:6), *Salma* for *Salmon* (2:11), *Shimea* for *Shammah* (2:13), Jesse with an
+initial *aleph* (2:13), *Jether* for *Ithra* (2:17) — and the patriarch is *Israel*, never Jacob (2:1). *Shua's
+daughter* at 2:3 is written with the consonants of *Bathshua*, David's wife, at 3:5. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -988,6 +996,7 @@ concubine in Genesis 36:12, stands in a list of sons at 1:36. See [[The Sons of 
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; ten names, and *Abram (also called Abraham)*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; *Israel*, never *Jacob*; Hanoch with Enoch's name; Sheba and Dedan in two lines.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; nine names a letter apart from Genesis 36; a Saul in Edom; Timna among the sons.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17; *Achar, troubler*; five spellings against the sources.
 
 ## Related themes
 

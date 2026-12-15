@@ -40,6 +40,12 @@ gives no reason. If Eliab was among them, his anger has given way to loyalty or 
 
 Source: stored WEB 1 Samuel 17:28; 22:1.
 
+## In 1 Chronicles 2
+
+*Jesse became the father of his firstborn Eliab* (2:13), as 1 Samuel 17:13. Whether *Elihu, one of the
+brothers of David*, the officer over Judah at 27:18, is Eliab under another name is a reading reported on
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]] and not adopted. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Looked at by Samuel as *Yahweh's anointed*, and rejected — 1 Samuel 16:6–7.
@@ -51,6 +57,7 @@ Source: stored WEB 1 Samuel 17:28; 22:1.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13, 28; *the firstborn*, with Saul at the war; *Eliab's anger burned against David*.
 - [[Samuel Anoints David]] — 1 Samuel 16:6–7; the eldest, tall; *I have rejected him … Yahweh looks at the heart*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:13; *his firstborn Eliab*.
 
 ## Related people
 - [[Jesse]] — his father

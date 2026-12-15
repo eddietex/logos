@@ -1042,6 +1042,14 @@ Chronicles 33:23), using *hirbâ*, the verb Kings used of Manasseh's *much evil*
 Source: stored WEB 2 Kings 21:6, 20–22; 23:32, 37; 24:9, 19. WEB 2 Chronicles 33:23 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### *who committed a trespass in the devoted thing* — 1 Chronicles 2:7
+
+*mʿl*, *trespass*, *act unfaithfully*, is first used in 1 Chronicles of Achar, *who committed a trespass in the
+devoted thing* (2:7), Joshua 7:1's phrase said of one man. The book uses it again for the exile of the eastern tribes
+(5:25), for Judah's exile, *for their disobedience* (*maʿal*, 9:1), and for Saul's death, *So Saul died for his
+trespass* (10:13). Neither verb nor noun occurs in Samuel or Kings (WLC lemmas 4603, 4604). The observation that the
+book's first *maʿal* belongs to the first sinner it names in Israel's line is the wiki's. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1382,6 +1390,7 @@ Source: stored WEB 2 Kings 21:6, 20–22; 23:32, 37; 24:9, 19. WEB 2 Chronicles 
 - [[Why Israel Was Exiled]] — 2 Kings 17:7, 21–22; *had sinned*; *a great sin*; the people in *all the sins of Jeroboam*.
 - [[Manasseh King of Judah]] — 2 Kings 21:11, 16–17; *made Judah to sin*; *his sin that he sinned*.
 - [[Amon King of Judah]] — 2 Kings 21:20, 22; *as Manasseh his father did*; *abandoned Yahweh, the God of his fathers*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; Achar's *maʿal*, the first in the book.
 
 ## Related themes
 

@@ -67,3 +67,12 @@ selective; none of the four says.
   1 Chronicles 2:9–15, Matthew 1:3–6, Luke 3:31–33 from the WEB at bible-api.com, 2026-11-17. Hebrew from
   the WLC (OpenScriptures morphhb) `Gen`, `Exod`, `Num`, `Josh`, `Judg`, `Ruth`, `1Sam`, `1Chr`,
   downloaded 2026-11-17. No Greek text consulted.
+
+### 1 Chronicles 2 ingested
+
+1 Chronicles 2:9–15 is now ingested, and the rows for Chronicles above are confirmed from the stored WEB: Hezron's
+three sons, Ram's line, *Nahshon, prince of the children of Judah* (2:10), *Salma* (*śalmāʾ*, 2:11), and Jesse's seven
+sons by number. Two details are added. Chronicles takes Ram, Hezron's second son, first; Jerahmeel the firstborn and
+Chelubai (Caleb) wait for 2:18–55. And Jesse's name at 2:13 is written *ʾîšay*, with an *aleph*, the only such spelling
+in the WLC, one word after *yišāy* at 2:12. The count of Jesse's sons, seven against 1 Samuel's eight, has its own page,
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

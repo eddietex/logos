@@ -255,3 +255,10 @@ he promised*, placed beside the treaty, so that the bargain with Tyre is shown a
 [[Solomon's Treaty with Hiram]] and [[A Wise Son Makes a Glad Father]]. Source: stored WEB Proverbs 10:1; 13:1; 15:20;
 1 Kings 3:12; 4:29; 5:7, 12. WEB 2 Chronicles 2:12 checked at bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 2:6 — the sages as sons of Zerah
+
+*The sons of Zerah: Zimri, Ethan, Heman, Calcol, and Dara; five of them in all* (2:6). The four sages of 1 Kings 4:31,
+*the sons of Mahol* there, are listed as sons of Judah's son Zerah, in the same order, with *Zimri* first and *Dara*
+(*dāraʿ*) for *Darda* (*dardaʿ*). Chronicles says nothing of their wisdom. *Ezrahite* read as *Zerahite* would agree with
+Chronicles; that reading is reported, and *sons of Mahol* against *sons of Zerah* is not resolved. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

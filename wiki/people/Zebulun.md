@@ -170,6 +170,10 @@ In Judah's camp, under Eliab son of Helon, third to move.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+## In 1 Chronicles 2
+
+Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Zebulun is one of two sons named here who are given no genealogy anywhere in chapters 2–9; the tribe is named only among those that gave cities to the Levites (6:63, 77) and in the lists of David's reign (12:33, 40; 27:19) (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her sixth son; *"God has endowed me with a good dowry"* — Genesis 30:19–20,
@@ -188,6 +192,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Numbers 2 — In Judah's camp on the east. [[The Camp Around the Tent]]
 - Numbers 7:24–29 — Zebulun gives third at the altar's dedication, through Eliab. [[The Offerings of the Twelve Princes]]
 - Numbers 10:16 — Zebulun marches in Judah's camp. [[The March from Sinai]]
+- Named sixth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -255,6 +260,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:24–29; gives third, through Eliab.
 - [[The March from Sinai]] — Numbers 10:16; in the first camp, under Eliab.
 - [[The Song of Deborah]] — Judges 5:14, 18; *jeopardized their lives to the death*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; sixth of the twelve.
 
 ## Related people
 

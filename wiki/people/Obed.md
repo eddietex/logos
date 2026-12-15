@@ -38,6 +38,10 @@ him to Boaz, the third of the book's three attributions of the child. See [[The 
 **Correction.** An earlier version of this page said the genealogy places Obed *tenth from Perez*; the
 list has him eighth of ten names (WEB and WLC, Ruth 4:18–22). Corrected 2026-11-17.
 
+## In 1 Chronicles 2
+
+*Boaz became the father of Obed, and Obed became the father of Jesse* (2:12), as Ruth 4:21–22. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to Boaz and Ruth; *Yahweh enabled her to conceive* — Ruth 4:13
@@ -49,6 +53,7 @@ list has him eighth of ten names (WEB and WLC, Ruth 4:18–22). Corrected 2026-1
 ## Appears in
 - [[The Birth of Obed]] — Ruth 4:13–17; born, blessed over, named; *the father of Jesse, the father of David*.
 - [[The Generations of Perez]] — Ruth 4:21–22; *Boaz became the father of Obed*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:12; in the line to Jesse.
 
 ## Related people
 - [[Boaz]] — his father (4:21)

@@ -367,6 +367,10 @@ war against Benjamin *my brother* (Judges 20:23). See [[The Kingdom Divided]]. S
 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11. Stored WEB Judges 20:23; 2 Samuel 20:1.
 
+## In 1 Chronicles 2
+
+Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given twice, at 7:6–12 and at 8:1–40, the second leading to Saul (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born on the road to Ephrath; [[Rachel]] dies in the labour — Genesis 35:16–19,
@@ -408,6 +412,7 @@ war against Benjamin *my brother* (Judges 20:23). See [[The Kingdom Divided]]. S
   [[The Murder of Ishbosheth]]
 - 2 Samuel 16:5, 11 — Shimei of Bahurim, *this Benjamite*, curses David in flight. [[Ziba and Shimei]]
 - 2 Samuel 19:16–20 — Shimei *the Benjamite* comes to the Jordan with a thousand men of Benjamin. [[Shimei and Mephibosheth Meet the King]]
+- Named ninth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -512,6 +517,7 @@ war against Benjamin *my brother* (Judges 20:23). See [[The Kingdom Divided]]. S
 - [[The Song of Deborah]] — Judges 5:14; among the tribes that came.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:18; a provisioning district under one of the twelve officers.
 - [[The Kingdom Divided]] — 1 Kings 12:21, 23; *all the house of Judah and the tribe of Benjamin*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; ninth of the twelve.
 
 ## Related people
 

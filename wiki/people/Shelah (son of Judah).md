@@ -52,6 +52,12 @@ and [[Shelah (son of Arpachshad)]], **renamed from `Shelah.md` in the pass that 
 `Shelah.md` without a word, while Obsidian picked one of them for every inbound link — **the silent
 double failure that `AGENTS.md` makes the qualifier mandatory for.**
 
+## In 1 Chronicles 2
+
+Third of the three *born to him of Shua's daughter the Canaanitess* (2:3). His line is held back: the passage follows
+Perez's and Zerah's, and *the sons of Shelah the son of Judah* are given only at 4:21–23, at the end of Judah's whole
+genealogy (not yet ingested). See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Judah]] and [[Shua's Daughter]] at [[Chezib]] — Genesis 38:5, [[Judah and Tamar]]
@@ -61,6 +67,7 @@ double failure that `AGENTS.md` makes the qualifier mandatory for.**
 - Goes down to Egypt in the roster — Genesis 46:12,
   [[Jacob's Family Settles in Egypt]]
 - Numbers 26:20 — the Shelanites; 1 Chronicles 4:21–23 — the linen-workers
+- Named third of Shua's daughter's sons, his line held to 4:21 — 1 Chronicles 2:3, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -72,6 +79,7 @@ double failure that `AGENTS.md` makes the qualifier mandatory for.**
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:12; **listed among the seventy, third of
   [[Judah]]'s five and the one who lived.** **Genesis 38's unpaid obligation is not mentioned**, and no
   sons are recorded for him here; Numbers 26:20 makes him a clan
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; third son; his line given last of Judah's.
 
 ## Related people
 

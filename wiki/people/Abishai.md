@@ -149,6 +149,11 @@ two* (1 Chronicles 11:21, WEB checked), and gives Jashobeam the same spear-lifti
 [[David's Mighty Men]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 23:18–19. 1 Chronicles 11:11, 20–21 checked at
 bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+## In 1 Chronicles 2
+
+*The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Named first, ahead of Joab, against *Joab, and Abishai, and Asahel* in 2 Samuel 2:18. Chronicles makes Zeruiah
+the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
 - Urges David to let him pin Saul to the ground *at one stroke*, and is restrained because Saul is *Yahweh's anointed* —
@@ -186,6 +191,7 @@ bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
   until sunset after Asahel's death.
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6–12; volunteers for the night raid; urges David to let him
   strike Saul with his own spear; restrained by David.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; among *the sons of Zeruiah … three*.
 
 ## Related people
 - [[David]] — his leader (and uncle, by 1 Chronicles 2:15–16), who restrains him at Hachilah and later over Shimei

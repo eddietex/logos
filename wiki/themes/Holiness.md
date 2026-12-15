@@ -917,6 +917,11 @@ have it too. See [[Isaiah's Answer and the Fall of Sennacherib]].
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *the devoted thing* — 1 Chronicles 2:7
+
+Chronicles keeps the word of Joshua 7:1, *baḥērem*, *in the devoted thing*, in its one sentence on Achar (2:7). The
+*ḥērem* of Jericho is not otherwise explained; the reader is expected to know Joshua 6–7. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1129,6 +1134,7 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:3, 7; *I have made this house holy*, and the holy house threatened.
 - [[The Shunammite's Son]] — 2 Kings 4:9; *a holy man of God*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:22; *Against the Holy One of Israel!*
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; *the devoted thing*, *ḥērem*.
 
 ## Related themes
 

@@ -103,3 +103,11 @@ Now ingested in [[The Campaign Against Moab]]. Elisha says *mah-lî wālāḵ* t
 with it: *Go to the prophets of your father, and to the prophets of your mother*. Like David's, it refuses someone who
 has come near asking for help; unlike David's, it is then partly withdrawn, for a third party's sake (3:14). Source:
 stored WEB 2 Kings 3:13–14.
+
+### 1 Chronicles 2:16 — David's nephews
+
+*and their sisters were Zeruiah and Abigail. The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Chronicles
+supplies what Samuel never says: Zeruiah is the sister of Jesse's sons, so the three are David's nephews, and Amasa,
+Abigail's son, their cousin (2:17). It also orders them differently, Abishai first, against *Joab, and Abishai, and
+Asahel* at 2 Samuel 2:18. David's phrase *these men the sons of Zeruiah are too hard for me* (2 Samuel 3:39) is, by
+Chronicles' genealogy, said of his sister's sons. Zeruiah's husband is named in neither book. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

@@ -792,6 +792,13 @@ third witness in Chronicles. What Chronicles keeps of the women of Genesis 36 is
 Eliphaz's sons — and Mehetabel, the queen, with her two-generation pedigree through women (1:50); *Oholibamah* survives
 only as a chief (1:52). See [[The Sons of Esau and the Kings of Edom]] and [[The Names of Esau's Wives - Genesis 26 and Genesis 36]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Shua's daughter the Canaanitess* — 1 Chronicles 2:3–17
+
+Four women in seventeen verses: Judah's Canaanite wife, *Shua's daughter*; *Tamar his daughter-in-law*; and David's
+sisters Zeruiah and Abigail, the second with a husband called *Jether the Ishmaelite*. No wife from Hezron to Jesse is
+named, as none is in Ruth 4:18–22. The royal line in Chronicles begins with a Canaanite marriage and a daughter-in-law,
+and says so in two words. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1062,6 +1069,7 @@ only as a chief (1:52). See [[The Sons of Esau and the Kings of Edom]] and [[The
 - [[Ahaziah King of Judah]] — 2 Kings 8:27; *for he was the son-in-law of Ahab's house*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:32; Keturah *Abraham's concubine*, and the other two women of his house not named.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Esau's wives and every mother dropped; Timna and Mehetabel kept.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3–4, 16–17; Shua's daughter, Tamar, Zeruiah, Abigail.
 
 ## Related themes
 

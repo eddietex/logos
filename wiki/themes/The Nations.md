@@ -1173,6 +1173,12 @@ Zerah, Korah, Onam — recur among Judah's clans in chapters 2 and 4; that Edomi
 Judah is a common reading, reported and not adopted. See [[The Sons of Esau and the Kings of Edom]] and [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]].
 Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *the Canaanitess* and *the Ishmaelite* — 1 Chronicles 2:3, 17
+
+The genealogy of Judah, in its first and last verses of this pericope, gives two foreigners by their peoples: Judah's
+wife *the Canaanitess* (2:3) and Amasa's father *Jether the Ishmaelite* (2:17), where 2 Samuel 17:25 has *Ithra the
+Israelite*. Neither is commented on. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1584,6 +1590,7 @@ Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (O
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23; the seventy of Genesis 10 again, without the word *nations* or the map.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–33; the Arabian peoples of Genesis 25 kept as Abraham's sons, without their villages or territory.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Edom's genealogy, kings, and chiefs, and the Horites without their name.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3, 17; *the Canaanitess* and *the Ishmaelite*.
 
 ## Related themes
 

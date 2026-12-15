@@ -1621,6 +1621,15 @@ and with a perfect heart* (20:3), the condition laid on David's sons (1 Kings 2:
 38:1–8, 21–22; 2 Chronicles 32:24–26 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+## In 1 Chronicles 2
+
+*Ozem the sixth, David the seventh* (2:15). The first time David is named in 1 Chronicles, he is a name and an ordinal,
+the last of Jesse's seven sons; 1 Samuel makes him the eighth (16:10–11; 17:12), and the disagreement is recorded on
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]] and not resolved. His line is the first of
+Israel's to be given in the book: Judah taken first of the twelve, Ram first of Hezron's three. The pericope ends not on
+him but on his sisters' four sons, the commanders of his reign (2:16–17). See
+[[Gathered from Seven Books - The Sources of 1 Chronicles 2.1-17]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -1827,6 +1836,7 @@ and with a perfect heart* (20:3), the condition laid on David's sons (1 Kings 2:
 - Dead; Solomon buried in *his father David's city* after forty years, as his own were — 1 Kings 11:42–43,
   [[The Death of Solomon]].
 - 2 Kings 11:10 — his spears and shields, kept in Yahweh's house, arm the guard that crowns Joash. [[Athaliah Overthrown and Joash Crowned]]
+- First named in Chronicles, *David the seventh* son of Jesse — 1 Chronicles 2:15, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2028,6 +2038,7 @@ and with a perfect heart* (20:3), the condition laid on David's sons (1 Kings 2:
 - [[Hezekiah's Illness]] — 2 Kings 20:3, 5–6; *walked before you in truth*; *the God of David your father*; *for my servant David's sake*.
 - [[Manasseh King of Judah]] — 2 Kings 21:7; *the house of which Yahweh said to David and to Solomon his son* — the promise of the name, quoted over Manasseh's image
 - [[The Book of the Law Found]] — 2 Kings 22:2; Josiah *walked in all the way of David his father*
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:9–17; *David the seventh*; his sisters and their sons.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

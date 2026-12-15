@@ -65,6 +65,11 @@ Rabbah (11:17). The roll is therefore not a muster of the living at one moment. 
 men of the armies* with him too (1 Chronicles 11:26, WEB checked), and gives him the fourth month's division (27:7,
 recorded above). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 11:17; 23:24, 39.
 
+## In 1 Chronicles 2
+
+*The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Named third, as in 2 Samuel 2:18. Chronicles makes Zeruiah
+the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Present with Joab and Abishai at the battle by the pool of Gibeon; described as *light of foot as a wild gazelle* —
   2 Samuel 2:18.
@@ -81,6 +86,7 @@ recorded above). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored W
   Abner's murder.
 - [[The Battle at the Pool of Gibeon]] — 2 Samuel 2:18–23, 30, 32; pursues Abner, ignores two warnings, killed with the
   butt of Abner's spear, and buried in his father's tomb at Bethlehem.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; among *the sons of Zeruiah … three*.
 
 ## Related people
 - [[Zeruiah]] — his mother (2:18; 1 Chronicles 2:16)

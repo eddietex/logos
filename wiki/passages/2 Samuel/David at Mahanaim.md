@@ -242,6 +242,7 @@ is promised; the only speech is about the people. See
 - [[David's Mighty Men]] (2 Samuel 23:11) — the field of lentils
 - 1 Chronicles 2:13–17; 1 Kings 2:5, 7, 32; 4:14; Ezra 2:61; Isaiah 21:14; 29:8; Psalm 107:4–5; Matthew 25:35
   *(WEB checked)*
+- **1 Chronicles 2:16–17** — now ingested; *Jether the Ishmaelite* and *their sisters*, unresolved — [[The Sons of Israel and the Line to David]]
 
 ## Notes
 

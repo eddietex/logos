@@ -534,6 +534,17 @@ From here *Judah* is the name of a kingdom as well as a tribe. See [[The Kingdom
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
+## In 1 Chronicles 2
+
+Fourth of the twelve in 2:1, and first of the twelve whose line is given: Judah's genealogy runs from 2:3 to 4:23,
+one hundred verses, before any other son of Israel is given a descendant. Chronicles gives its own reason three
+chapters on: *Judah prevailed above his brothers, and from him came the prince; but the birthright was Joseph's* (5:2)
+(not yet ingested). The first two verses of his line take Genesis 38 and 46:12 together: *Er, Onan, and Shelah; which
+three were born to him of Shua's daughter the Canaanitess*; Er *wicked in Yahweh's sight; and he killed him*; *Tamar
+his daughter-in-law bore him Perez and Zerah. All the sons of Judah were five* (2:3–4). Nothing of the story is told,
+and nothing in it is hidden: the Canaanite wife, the death, and the daughter-in-law are each given in a word. See
+[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her fourth son; *"this time will I praise Yahweh"* — Genesis 29:35,
@@ -579,6 +590,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - *Joined with their king* when Israel follows Sheba; summoned by Amasa — 2 Samuel 20:2–5. [[Sheba's Revolt]]
 - Alone follows David's house when the ten tribes secede; mustered with Benjamin against Israel and sent home by
   Shemaiah — 1 Kings 12:17–24, [[The Kingdom Divided]]
+- His line given first of the twelve, five sons by Shua's daughter and Tamar — 1 Chronicles 2:3–4, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -703,6 +715,7 @@ Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[The Kingdom Divided]] — 1 Kings 12:17, 20–23; *except for the tribe of Judah only*; *Rehoboam … king of Judah*.
 -  [[The Man of God from Judah]] — 1 Kings 13:1, 12, 14, 21; *a man of God came out of Judah by Yahweh's word to Beth
   El*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–4; fourth of the twelve, and his line first; five sons, Tamar *his daughter-in-law*.
 
 ## Related people
 

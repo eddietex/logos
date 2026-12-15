@@ -369,6 +369,11 @@ See [[Solomon's Adversaries]] and
 [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
 8:13–14; 1 Kings 2:34; 11:15–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+## In 1 Chronicles 2
+
+*The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Named second, after Abishai, where 2 Samuel 2:18 names him first. Chronicles makes Zeruiah
+the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
 - Leads David's servants against Abner at the pool of Gibeon; agrees to the twelve-on-twelve contest; pursues Abner
@@ -456,6 +461,7 @@ See [[Solomon's Adversaries]] and
   here*; *fell on him, and killed him*; *buried in his own house in the wilderness*.
 - [[Solomon's Adversaries]] — 1 Kings 11:15–16, 21; *until he had cut off every male in Edom*; *Joab the captain of
   the army was dead*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; among *the sons of Zeruiah … three*.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

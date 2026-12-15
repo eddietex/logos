@@ -26,13 +26,21 @@ recalled and not checked against a Greek edition). See
 Source: stored WEB Ruth 4:19; 1 Chronicles 2:9–10, Matthew 1:3–4, and Luke 3:33 from the WEB at
 bible-api.com; Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+## In 1 Chronicles 2
+
+*Jerahmeel, Ram, and Chelubai* (2:9): the second son of Hezron, and the one whose line is followed first. *Ram became
+the father of Amminadab* (2:10), as Ruth 4:19. Jerahmeel's own firstborn is also *Ram* (2:25, 27), the man this page's
+qualifier distinguishes. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Son of Hezron, father of Amminadab — Ruth 4:19; 1 Chronicles 2:9–10
 - In both genealogies of Jesus — Matthew 1:3–4; Luke 3:33 (*Aram* in the WEB)
+- Hezron's second son, his line followed first — 1 Chronicles 2:9–10, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[The Generations of Perez]] — Ruth 4:19; *Hezron became the father of Ram, and Ram became the father of Amminadab*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:9–10; second son, first followed.
 
 ## Related people
 - [[Hezron (son of Perez)]] — his father

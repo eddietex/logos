@@ -1387,6 +1387,13 @@ eight deaths of Edom's king list, seven from Genesis 36 and one added, *Then Had
 The first death in Israel's line follows at 2:3, Er's, with the same verb in the causative and Yahweh as its subject.
 The observation is the wiki's. See [[The Sons of Esau and the Kings of Edom]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *and he killed him* — 1 Chronicles 2:3
+
+The first death in Israel's line in Chronicles is Er's, and it is in the sentence where God is first named: *Er,
+Judah's firstborn, was wicked in Yahweh's sight; and he killed him* (2:3). Genesis 38:7 gives *Yahweh* as the subject of
+*killed*; Chronicles leaves it to the clause before. Onan, whose death Genesis 38:10, 46:12, and Numbers 26:19 all give,
+is counted among *the sons of Judah … five* (2:4) and given no death. The observation is the wiki's. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1933,6 +1940,7 @@ The observation is the wiki's. See [[The Sons of Esau and the Kings of Edom]]. S
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; the best king killed in one clause and carried home dead.
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; Genesis 5's register of deaths given without a death, or an age, or a life.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:44–51; the first eight deaths in the book, all kings of Edom, in two words each.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; Er's death, the first in Israel's line in the book; Onan given none.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

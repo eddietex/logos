@@ -523,6 +523,13 @@ blessing of Isaac (Genesis 25:11), the will that gave him *all that he had* (25:
 (17:21) are all absent, and election appears only as the order of the list. See [[The Sons of Abraham]] and
 [[The Other Line First - The Order of the Toledot in Genesis]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Judah fourth, Ram second, David seventh — 1 Chronicles 2:1–15
+
+In chapter 1 the chosen son came last, after the other line had been closed. In 2:1–17 the chosen line comes first and
+the others wait: Judah, fourth of the twelve, is taken first; Ram, Hezron's second son, before Jerahmeel and Chelubai;
+and David is the last of Jesse's seven, numbered. The observation is the wiki's. See
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -717,6 +724,7 @@ blessing of Isaac (Genesis 25:11), the will that gave him *all that he had* (25:
   Elijah, and served him*.
 - [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; the line from Shem narrowed to Abram alone, with no call narrated.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; Isaac named first and taken last, after Ishmael's and Keturah's lines are closed.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–15; the chosen line first; David *the seventh*.
 
 ## Related themes
 

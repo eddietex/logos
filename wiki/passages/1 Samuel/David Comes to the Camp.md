@@ -262,6 +262,7 @@ of brothers who mistake the youngest, which Genesis began with Joseph. See [[Fai
 - Deuteronomy 17:12; 18:22 — *zāḏôn*, presumption
 - Judges 20:16; 1 Samuel 25:29 — the sling
 - 1 Samuel 18:17–27 — the king's daughter
+- **1 Chronicles 2:13–15** — *he had eight sons* (17:12) against *David the seventh* — [[The Sons of Israel and the Line to David]] and [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]
 
 ## Notes
 

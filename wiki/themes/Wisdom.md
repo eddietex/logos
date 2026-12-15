@@ -1068,6 +1068,12 @@ ordained* it (2 Samuel 17:14). See [[The Kingdom Divided]] and
 [[No Counsel Against Yahweh - Ahithophel's Good Counsel Defeated]]. Source: stored WEB 1 Kings 12:1–24. Stored WEB 1
 Kings 10:8; Proverbs 15:1, 22; 2 Samuel 17:14.
 
+### *The sons of Zerah: Zimri, Ethan, Heman, Calcol, and Dara* — 1 Chronicles 2:6
+
+Four of the wise men Solomon surpassed — *Ethan the Ezrahite, Heman, Calcol, and Darda, the sons of Mahol* (1 Kings
+4:31) — are listed in Chronicles as sons of Zerah, Judah's son, with no word about wisdom. That *Ezrahite* means
+*Zerahite* is a common reading, reported and not adopted. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1366,6 +1372,7 @@ Kings 10:8; Proverbs 15:1, 22; 2 Samuel 17:14.
 - [[The Death of Solomon]] — 1 Kings 11:41; *the rest of the acts of Solomon, and all that he did, and his wisdom*;
   the last *ḥoḵmâ* in Kings.
 - [[The Kingdom Divided]] — 1 Kings 12:6–15; the old men's counsel abandoned.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:6; Solomon's rival sages made sons of Zerah.
 
 ## Related themes
 

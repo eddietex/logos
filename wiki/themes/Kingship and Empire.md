@@ -2047,6 +2047,14 @@ bears the name of Israel's first king, *šāʾûl* (1:48). Chronicles closes the
 (1:51) — and the chiefs of Edom follow. See [[The Sons of Esau and the Kings of Edom]], [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]],
 and [[Kings Will Come Out of You]]. Source: stored WEB 1 Chronicles 1:35–54; 2:3; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *David the seventh* — 1 Chronicles 2:1–17
+
+The genealogies of Israel open with Judah, the fourth son (2:1–4), and within Judah with the line from Ram to David
+(2:9–15), so that the first of Israel's lines the book follows is the one that ends in the king. Chronicles gives its
+own reason at 5:2, *Judah prevailed above his brothers, and from him came the prince*. Nahshon is *prince of the
+children of Judah* (2:10). The first kings in the book were Edom's (1:43); the line of Israel's king ends
+two dozen verses later, on *David the seventh*. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2455,6 +2463,7 @@ and [[Kings Will Come Out of You]]. Source: stored WEB 1 Chronicles 1:35–54; 2
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; a new king of Babylon; Judah's king out of prison, enthroned among captive kings, and fed for life.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:10; Nimrod's *he began to be a mighty one* kept, his kingdom (Genesis 10:10–12) dropped.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43–51; eight kings of Edom *before any king reigned over the children of Israel*, the first kings in the book.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17; Judah first of the twelve, and the line to David first in Judah.
 
 ## Related themes
 

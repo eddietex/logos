@@ -204,6 +204,10 @@ quotes him when Jesus settles *in the region of Zebulun and Naphtali* (Matthew 4
 [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings
 15:29. WEB Isaiah 9:1; Matthew 4:13–15 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+## In 1 Chronicles 2
+
+Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, parted from his full brother Dan, who is seventh. His line is one verse, 7:13, *and the sons of Bilhah* (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Bilhah]] and named by [[Rachel]]; *"I have wrestled with my sister… and have prevailed"* —
@@ -224,6 +228,7 @@ quotes him when Jesus settles *in the region of Zebulun and Naphtali* (Matthew 4
 - Numbers 10:27 — Naphtali marches in Dan's camp, last named. [[The March from Sinai]]
 - 1 Kings 15:20 — *all the land of Naphtali* struck by Ben Hadad's captains, at Asa's request. [[Abijam and Asa of Judah]]
 - *All the land of Naphtali* taken by Tiglath Pileser and deported — 2 Kings 15:29
+- Named tenth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -299,6 +304,7 @@ quotes him when Jesus settles *in the region of Zebulun and Naphtali* (Matthew 4
 - [[Abijam and Asa of Judah]] — 1 Kings 15:20; *all Chinneroth, with all the land of Naphtali*.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29
 - [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; tenth of the twelve.
 
 ## Related people
 

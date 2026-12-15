@@ -30,6 +30,10 @@ names none of the brothers and gives no reason for their coming. See [[The Cave 
 
 Source: stored WEB 1 Samuel 17:28; 22:1.
 
+## In 1 Chronicles 2
+
+*Abinadab the second* (2:13), as 1 Samuel 16:8; 17:13. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Passes before Samuel, and is not chosen — 1 Samuel 16:8.
@@ -40,6 +44,7 @@ Source: stored WEB 1 Samuel 17:28; 22:1.
 - [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13; *next to him Abinadab*, one of the three who followed Saul.
 - [[Samuel Anoints David]] — 1 Samuel 16:8; the second son; *Yahweh has not chosen this one, either*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:13; *the second*.
 
 ## Related people
 - [[Jesse]] — his father

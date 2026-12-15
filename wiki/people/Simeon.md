@@ -168,6 +168,10 @@ In Reuben's camp, under Shelumiel son of Zurishaddai.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+## In 1 Chronicles 2
+
+Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is the first after Judah's, at 4:24–43 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Leah]], her second son; *"Yahweh has heard that I am hated"* — Genesis 29:33,
@@ -194,6 +198,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Numbers 10:19 — Simeon marches in Reuben's camp. [[The March from Sinai]]
 - Judges 1:3 — Goes up with Judah *his brother* into Judah's lot; shares the victory at Bezek. [[Judah Goes Up First]]
 - Judges 1:17 — With Judah at Zephath, renamed Hormah, in Simeon's own lot — [[Judah's Conquests and Achsah's Springs]]
+- Named second of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -279,6 +284,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Camp Around the Tent]] — Numbers 2:1–34; in Reuben's camp on the south.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:36–41; gives fifth, through Shelumiel.
 - [[The March from Sinai]] — Numbers 10:19; in the second camp, under Shelumiel.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; second of the twelve.
 
 ## Related people
 

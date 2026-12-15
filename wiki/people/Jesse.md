@@ -126,6 +126,15 @@ Sheba's words at Gilgal (2 Samuel 20:1) said at Shechem against David's grandson
 for David, and Nabal's (1 Samuel 20:31; 25:10); in the mouth of the tribes it denies the house its claim on them. See
 [[The Kingdom Divided]]. Source: stored WEB 1 Samuel 20:31; 25:10; 2 Samuel 20:1; 1 Kings 12:16.
 
+## In 1 Chronicles 2
+
+*Obed became the father of Jesse; and Jesse became the father of his firstborn Eliab, and Abinadab the second, and
+Shimea the third, Nethanel the fourth, Raddai the fifth, Ozem the sixth, David the seventh; and their sisters were
+Zeruiah and Abigail* (2:12–16). Chronicles is the only book to number his sons and to name the fourth to sixth. The
+count of seven against 1 Samuel's eight (16:10–11; 17:12), recorded on this page, is now read from the ingested
+passage and is not resolved; see [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]. His name
+is written *yišāy* at 2:12 and *ʾîšay*, with an initial *aleph*, at 2:13, the only such spelling in the WLC. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named as Obed's son and David's father — Ruth 4:17, 22
@@ -138,6 +147,7 @@ for David, and Nabal's (1 Samuel 20:31; 25:10); in the mouth of the tribes it de
 - His name, *the son of Jesse*, used by Saul and Doeg for David at Gibeah — 1 Samuel 22:7–13, [[Saul Kills the Priests of Nob]]
 - *Who is the son of Jesse?* — used dismissively by Nabal — 1 Samuel 25:10, [[David, Nabal, and Abigail]]
 - *David the son of Jesse says* — David names himself by his father in his last words — 2 Samuel 23:1, [[David's Last Words]]
+- Seven sons numbered, David the seventh, and two daughters — 1 Chronicles 2:12–16, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[David's Last Words]] — 2 Samuel 23:1; not present; *David the son of Jesse says*, the patronymic in David's own mouth.
@@ -152,6 +162,7 @@ for David, and Nabal's (1 Samuel 20:31; 25:10); in the mouth of the tribes it de
 - [[The Birth of Obed]] — Ruth 4:17; *the father of Jesse, the father of David*.
 - [[The Generations of Perez]] — Ruth 4:22; ninth of ten; *Jesse became the father of David*.
 - [[The Kingdom Divided]] — 1 Kings 12:16; *We don't have an inheritance in the son of Jesse*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:12–16; seven sons by number and two daughters; his name spelled with an *aleph* at 2:13.
 
 ## Related people
 - [[King of Moab (of David's time)]] — who keeps him and his wife while David is in the stronghold (22:3–4)

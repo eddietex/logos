@@ -29,11 +29,21 @@ reconcile them. This Nahash is not identified with [[Nahash (king of Ammon)]].
 Source: stored WEB 1 Samuel 25:32; 2 Samuel 17:25. WEB 1 Chronicles 2:13–17 checked at bible-api.com
 (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+## In 1 Chronicles 2
+
+*and their sisters were Zeruiah and Abigail … Abigail bore Amasa; and the father of Amasa was Jether the Ishmaelite*
+(2:16–17). The page's two recorded disagreements — whose daughter she is (Jesse's sons' sister here, *the daughter of
+Nahash* at 2 Samuel 17:25) and *Jether the Ishmaelite* against *Ithra the Israelite* — are now read from the ingested
+passage and are not resolved. With Tamar (2:4) she is one of two women in 2:1–17 who are the subject of *bore*, and she is the last
+person named before Caleb's line begins. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Named as Amasa's mother and Zeruiah's sister, *the daughter of Nahash* — 2 Samuel 17:25, [[David at Mahanaim]]
+- Named David's sister and Amasa's mother — 1 Chronicles 2:16–17, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[David at Mahanaim]] — 2 Samuel 17:25; not present; named in Amasa's parentage.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16–17; *their sisters*; *Abigail bore Amasa*.
 
 ## Related people
 - [[Amasa]] — her son (17:25; 1 Chronicles 2:17)

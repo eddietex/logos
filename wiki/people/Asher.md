@@ -159,6 +159,10 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
 1 Kings 4:7, 16.
 
+## In 1 Chronicles 2
+
+Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given at 7:30–40 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Zilpah]] and named by [[Leah]]; *"the daughters will call me happy"* — Genesis 30:12–13,
@@ -177,6 +181,7 @@ fed the king's household for *a month in the year* (4:7). See [[Solomon's Offici
 - Numbers 2 — In Dan's camp on the north. [[The Camp Around the Tent]]
 - Numbers 7:72–77 — Asher gives eleventh at the altar's dedication, through Pagiel. [[The Offerings of the Twelve Princes]]
 - Numbers 10:26 — Asher marches in Dan's camp. [[The March from Sinai]]
+- Named twelfth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -247,6 +252,7 @@ fed the king's household for *a month in the year* (4:7). See [[Solomon's Offici
 - [[The March from Sinai]] — Numbers 10:26; in the rear camp, under Pagiel.
 - [[The Song of Deborah]] — Judges 5:17; sits still *at the haven of the sea*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:16; a provisioning district under one of the twelve officers.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; twelfth and last of the twelve.
 
 ## Related people
 

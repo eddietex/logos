@@ -21,6 +21,12 @@ decided.** The page is kept as a person page because the WEB prints the word as 
 See [[Solomon's Wisdom]]. Source: stored WEB 1 Kings 4:31. Psalm 30:11; 1 Chronicles 2:6; 15:17–19 checked at
 bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+## In 1 Chronicles 2
+
+Not named in 1 Chronicles. The four whom 1 Kings 4:31 calls *the sons of Mahol* are listed at 2:6 as four of *the sons
+of Zerah*, with *Zimri* first and *Dara* for *Darda*. The page's statement of the conflict stands; the ingested passage
+does not resolve it. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named as the father of the four sages — 1 Kings 4:31, [[Solomon's Wisdom]]
@@ -28,6 +34,7 @@ bible-api.com (`translation=web`), 2026-12-10. Hebrew WLC (OpenScriptures morphh
 ## Appears in
 
 - [[Solomon's Wisdom]] — 1 Kings 4:31; *the sons of Mahol*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:6; not named; his four *sons* listed as Zerah's.
 
 ## Related people
 

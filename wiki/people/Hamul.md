@@ -28,6 +28,11 @@ seventy names in the register — **and the reason this wiki gives pages to only
 He has one here because he is one of the two people in the fourth generation of the list, and the
 list only goes that deep once. See [[Names and Naming]].
 
+## In 1 Chronicles 2
+
+*The sons of Perez: Hezron and Hamul* (2:5), as Genesis 46:12 and Numbers 26:21. Named once in Chronicles, and given no
+line. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Perez]]; listed among the seventy who go down into Egypt — Genesis 46:12,
@@ -41,6 +46,7 @@ list only goes that deep once. See [[Names and Naming]].
 
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:12; **the fourth generation of the register, and
   the shallower half of it**
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:5; second son of Perez; no line given.
 
 ## Related people
 

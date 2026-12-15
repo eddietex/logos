@@ -42,6 +42,17 @@ mourning ending, not the mourning, that puts him on the road past [[Enaim]].** T
 ***wayyinnāḥem***, *he was comforted*; **the previous chapter closed on his father refusing exactly
 that** (37:35), and still refusing twenty-two years later.
 
+## In 1 Chronicles 2
+
+2:3 has *mibbaṯ-šûaʿ hakkᵉnaʿănîṯ*, which the WEB renders *of Shua's daughter the Canaanitess*. This page's overview
+says that *1 Chronicles 2:3 reads it as a name*, *Bath-shua the Canaanitess*. **Nuance recorded, not a
+contradiction:** that is one reading of the Hebrew, not the text's only one. The WEB, the wiki's text, reads a
+description, and the OpenScriptures morphhb tags the words as the noun *daughter* and a name *Shua* (lemmas 1323, 7774),
+where at 3:5 it tags *Bathshua the daughter of Ammiel*, David's wife, as one name (1340). The earlier sentence stands;
+this paragraph qualifies it (2026-12-14). Either way, the consonants *bt-šwʿ* are written of Judah's Canaanite wife at
+2:3 and of the mother of Solomon at 3:5, two chapters apart; the observation is the wiki's, and the book draws no line
+between them. See [[Bathsheba]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Married by [[Judah]] at [[Adullam]]; *"he took her, and went in to her"* — Genesis 38:2,
@@ -49,12 +60,14 @@ that** (37:35), and still refusing twenty-two years later.
 - Bears [[Er]], [[Onan]], and [[Shelah (son of Judah)]] — Genesis 38:3–5
 - Dies; Judah is comforted and goes up to [[Timnah]] — Genesis 38:12
 - 1 Chronicles 2:3 — *"Bath-shua the Canaanitess"*, the patronymic hardened into a name
+- *Shua's daughter the Canaanitess* in the WEB; *Bath-shua* as a reading — 1 Chronicles 2:3, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
 - [[Judah and Tamar]] — Genesis 38:2–5, 12; **four appearances, no words, and no name.** She is taken
   in three verbs, bears the three sons the chapter is about, and dies in the clause that starts the
   plot
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; mother of Er, Onan, and Shelah; *the Canaanitess*; the same consonants as *Bathshua* at 3:5.
 
 ## Related people
 

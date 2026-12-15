@@ -53,6 +53,12 @@ Judah moves first, and he is over its army. He is not called *prince* in the uni
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+## In 1 Chronicles 2
+
+*Nahshon, prince of the children of Judah* (*nᵉśîʾ bᵉnê yᵉhûḏâ*, 2:10) — the title of Numbers 2:3, *the prince of the
+children of Judah shall be Nahshon the son of Amminadab*, added to Ruth's bare name. He is the only man between Hezron
+and Jesse given anything but a name. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named as [[Elisheba]]'s brother — Exodus 6:23, [[The Heads of the Fathers' Houses]]
@@ -60,6 +66,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - Numbers 2 — Prince of Judah in the east camp. [[The Camp Around the Tent]]
 - Numbers 7:12–17 — Gives first at the altar's dedication. [[The Offerings of the Twelve Princes]]
 - Numbers 10:14 — Over the first army on the march. [[The March from Sinai]]
+- Called *prince of the children of Judah* in the line to David — 1 Chronicles 2:10, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -69,6 +76,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:12–17; first of the twelve to give.
 - [[The March from Sinai]] — Numbers 10:14; over the army that sets out first.
 - [[The Generations of Perez]] — Ruth 4:20; fifth in the line; *the father of Salmon*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:10–11; *prince of the children of Judah*.
 
 ## Related people
 

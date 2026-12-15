@@ -48,6 +48,13 @@ a bare `Hezron` would resolve to one of them by an unstated rule and the failure
 Reuben's Hezron has no page; he is named again at Exodus 6:14, in
 [[The Heads of the Fathers' Houses]].
 
+## In 1 Chronicles 2
+
+*The sons of Perez: Hezron and Hamul* (2:5); *The sons also of Hezron, who were born to him: Jerahmeel, Ram, and
+Chelubai* (2:9). Ruth 4:19 gives him only Ram. Chronicles gives three, and takes the second, Ram, first; Chelubai,
+Caleb, follows at 2:18–24 and Jerahmeel, the firstborn, at 2:25–41 (not yet ingested). The passage at 2:21–24 adds
+Hezron's late marriage, at sixty, to the daughter of Machir, and his death in *Caleb Ephrathah*. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Perez]]; listed among the seventy who go down into Egypt — Genesis 46:12,
@@ -56,6 +63,7 @@ Reuben's Hezron has no page; he is named again at Exodus 6:14, in
 - Ruth 4:18–19 — the second name in the genealogy that ends at David
 - 1 Chronicles 2:5, 9, 18–24 — his sons, and the Judahite register built on them
 - Matthew 1:3 · Luke 3:33 — in both genealogies of Jesus
+- Three sons, Jerahmeel, Ram, and Chelubai, Ram's line first — 1 Chronicles 2:5, 9, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -64,6 +72,7 @@ Reuben's Hezron has no page; he is named again at Exodus 6:14, in
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:12; **the fourth generation, in a clause about his
   father's sons**
 - [[The Generations of Perez]] — Ruth 4:18–19; second in the line from Perez to David.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:5, 9; three sons; Ram's line followed first.
 
 ## Related people
 

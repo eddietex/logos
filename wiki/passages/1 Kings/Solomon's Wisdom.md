@@ -236,6 +236,7 @@ one.
 - Psalm 30:11; 51:7; 72:1; 88:1; 89:1; 101:5; 127:1; 1 Chronicles 2:6; 6:33, 44; 15:17–19; 25:5; 2 Chronicles 9:3,
   22–23; Isaiah 60:5; Jeremiah 49:7; 2 Kings 14:9; Matthew 12:42; Luke 11:31; Acts 7:22 *(not yet ingested; WEB checked,
   psalm headings WLC)*
+- **1 Chronicles 2:6** — Ethan, Heman, Calcol, and *Dara* as *sons of Zerah* — [[The Sons of Israel and the Line to David]]
 
 ## Notes
 

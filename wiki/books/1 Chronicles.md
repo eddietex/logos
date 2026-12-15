@@ -80,6 +80,19 @@ whole, with its towns and its one battle, and *Then Hadad died* (1:51) is added,
 Amalek's mother in Genesis 36:12, is listed among *the sons of Eliphaz* (1:36). The other differences are single letters,
 *waw* for *yod* and *dalet* for *resh*. See [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]].
 
+[[The Sons of Israel and the Line to David]] (2:1–17) opens the genealogies of Israel with *These are the sons of
+Israel* and the twelve in an order of the book's own, Dan moved ahead of Rachel's sons, and then takes the fourth,
+Judah, first. Seventeen verses gather names from seven books — Genesis 35, 38, and 46, Numbers 2, Joshua 7, Ruth 4,
+1 Samuel 16–17, 2 Samuel 2 and 17, and 1 Kings 4 — and add seven names, two counts, and one epithet. *Er … was wicked in
+Yahweh's sight; and he killed him* (2:3) is the first divine name in the book and the first death in Israel's line; Onan
+is counted and given no death; *Tamar his daughter-in-law* is the first woman of Israel's line named. Solomon's rival
+sages are sons of Zerah (2:6), and Achan is *Achar, the troubler of Israel* (2:7), with the book's first *maʿal*. Ram,
+Hezron's second son, is followed first, to *David the seventh* (2:15) — seven sons where 1 Samuel gives eight, a
+contradiction recorded, not resolved — and the passage ends on David's sisters' sons and *Jether the Ishmaelite*, against
+*Ithra the Israelite*. Chapter 1 gave the other line first; from here the chosen line comes first. See
+[[Gathered from Seven Books - The Sources of 1 Chronicles 2.1-17]] and
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -118,7 +131,7 @@ merge, or reorder them freely.
 
 ### The tribes of Israel (2–9)
 
-- [ ] The Sons of Israel and the Line to David — 1 Chronicles 2:1–17
+- [x] [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17
 - [ ] The Clans of Hezron — 1 Chronicles 2:18–55
 - [ ] David's Sons in Hebron and Jerusalem — 1 Chronicles 3:1–9
 - [ ] The Kings of Judah and the Line After the Exile — 1 Chronicles 3:10–24
@@ -181,7 +194,8 @@ merge, or reorder them freely.
   from Genesis' — *waw* and *yod*, *dalet* and *resh* (1:35–54)
 - [[Remembrance]] — the line from the first man kept, and everything said of it in Genesis 5 let go (1:1–4)
 - [[Life and Death]] — Genesis 5's *and he died*, said eight times, not said once (1:1–4); *Bela died*, the first death
-  in the book, and the first eight deaths all Edom's kings (1:44–51)
+  in the book, and the first eight deaths all Edom's kings (1:44–51); Er's death, the first in Israel's line, and Onan
+  given none (2:3–4)
 - [[The Nations]] — the seventy of Genesis 10 kept, the word *nations* and the map dropped (1:5–23); the Arabian peoples of
   Genesis 25 kept as Abraham's sons (1:28–33); Edom's sons, kings, and chiefs, and the Horites' genealogy without their
   name (1:35–54)
@@ -190,7 +204,10 @@ merge, or reorder them freely.
 - [[Kingship and Empire]] — Nimrod's kingdom at Babel, the first in Scripture, not carried over (1:10); the first kings
   in the book are Edom's, *before any king reigned over the children of Israel* (1:43–51)
 - [[Call and Election]] — the line from Shem narrowed to one man, with no call told (1:24–27); Isaac named first and listed last
-  (1:28–34)
+  (1:28–34); Judah fourth and taken first, Ram second and taken first, *David the seventh* (2:1–15)
+
+- [[Sin]] — *Achar … who committed a trespass in the devoted thing*, the book's first *maʿal* (2:7)
+- [[Wisdom]] — Solomon's rival sages listed as sons of Zerah (2:6)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -223,6 +240,20 @@ merge, or reorder them freely.
   Hadar called *Hadad*, and given a death (1:43–51)
 - [[Mehetabel]] — the queen's two-generation pedigree kept (1:50)
 - [[Oholibamah]] — a chief only; Esau's wives are not named (1:52)
+- [[Reuben]], [[Simeon]], [[Levi]], [[Judah]], [[Issachar]], [[Zebulun]], [[Dan (person)]], [[Joseph]], [[Benjamin]],
+  [[Naphtali]], [[Gad (son of Jacob)]], and [[Asher]] — *the sons of Israel*, Dan seventh (2:1–2)
+- [[Judah]] — five sons by [[Shua's Daughter]] and [[Tamar (daughter-in-law of Judah)]]; his line first (2:3–4)
+- [[Er]] — *wicked in Yahweh's sight; and he killed him* (2:3); [[Onan]] and [[Shelah (son of Judah)]] named
+- [[Perez]], [[Zerah]], [[Hezron (son of Perez)]], and [[Hamul]] — the twins and Perez's sons (2:4–5, 9)
+- [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], and [[Darda]] — *sons of Zerah* (2:6)
+- [[Achan]] — *Achar, the troubler of Israel* (2:7)
+- [[Ram (son of Hezron)]], [[Amminadab]], [[Nahshon]], [[Salmon]], [[Boaz]], [[Obed]], and [[Jesse]] — the line to
+  David; Nahshon *prince of the children of Judah*, Salmon *Salma* (2:9–12)
+- [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], and [[Shammah (son of Jesse)]] — the first three of seven,
+  Shammah as *Shimea* (2:13)
+- [[David]] — *the seventh* (2:15)
+- [[Zeruiah]] and [[Abigail (sister of Zeruiah)]] — *their sisters*; [[Abishai]], [[Joab]], [[Asahel]], and [[Amasa]] —
+  their sons (2:16–17)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -236,3 +267,4 @@ merge, or reorder them freely.
 - [[Bozrah]], [[Rehoboth by the River]], and the land of the Temanites ([[Teman]]) — royal towns (1:44–48); Dinhabah,
   Avith, Masrekah, and Pai are unlocated
 - [[Midian]] and [[Moab (place)]] — the one battle the chapter tells, *in the field of Moab* (1:46)
+- None in 2:1–17; *Canaan* only in the gentilic *the Canaanitess* (2:3)

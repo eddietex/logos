@@ -575,6 +575,7 @@ comparison himself. See
 - Ruth 4:6 — the nearer kinsman's *ʾašḥîṯ*, the verb of Onan's *šiḥēṯ* (38:9); Ruth 4:12 — *the house of Perez, whom Tamar bore to Judah* — [[Boaz Redeems at the Gate]]
 - [[Absalom Kills Amnon]] (2 Samuel 13:23, 39) — Absalom's *sheep shearers*; David *comforted concerning Amnon*, as
   Judah *was comforted* (38:12)
+- **1 Chronicles 2:3–4** — now ingested: Er's verdict without the second *Yahweh*; *Shua's daughter the Canaanitess* in the WEB, *Bath-shua* as a reading of the Hebrew (a qualification of the sentences above, 2026-12-14); *Tamar his daughter-in-law* — [[The Sons of Israel and the Line to David]]
 
 ## Notes
 

@@ -42,6 +42,15 @@ closes with a birth in which the order of the firstborn is marked, reversed, and
 way — and the line runs through [[Perez]], the fourth son of his father by a different mother. See
 [[Birthright and the Firstborn]].
 
+## In 1 Chronicles 2
+
+*Er, Judah's firstborn, was wicked in Yahweh's sight; and he killed him* (2:3) is Genesis 38:7 nearly word for word,
+*wayhî ʿēr bᵉḵôr yᵉhûḏâ raʿ bᵉʿênê yᵉhwâ*. Genesis ends *wayᵉmiṯēhû yᵉhwâ*, *and Yahweh killed him*; Chronicles ends
+*wayᵉmîṯēhû*, with the subject left to the clause before. It is the first time God is named in 1 Chronicles, and the
+first death in Israel's line in the book; the eight deaths before it are the kings of Edom (1:44–51). He is still
+counted among *the sons of Judah … five* (2:4). No offence is named here either. A second Er, *the father of Lecah*, is a
+grandson through Shelah (4:21) (not yet ingested). See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Judah]] and [[Shua's Daughter]]; *"he named him Er"* — Genesis 38:3, [[Judah and Tamar]]
@@ -50,6 +59,7 @@ way — and the line runs through [[Perez]], the fourth son of his father by a d
 - Listed among those who went down to Egypt, with the note that he *"died in the land of Canaan"* —
   Genesis 46:12, [[Jacob's Family Settles in Egypt]]; Numbers 26:19
 - 1 Chronicles 2:3 — the verdict restated
+- Named first of Judah's sons, and his death the first in Israel's line in Chronicles — 1 Chronicles 2:3, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -62,6 +72,7 @@ way — and the line runs through [[Perez]], the fourth son of his father by a d
   he is not.** ***"But Er and Onan died in the land of Canaan"*** — **the register's only report of a
   death, and its one backward glance, and it lands on chapter 38.** **The subtraction is what makes
   [[Leah]]'s thirty-three arithmetically awkward**
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; *wicked in Yahweh's sight; and he killed him*; the first divine name in the book.
 
 ## Related people
 

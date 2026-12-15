@@ -92,6 +92,13 @@ with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Hims
 Solomon names Joab by her, *and for Joab the son of Zeruiah* (2:22), as David had in his charge (2:5). See
 [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 2:5.
 
+## In 1 Chronicles 2
+
+*and their sisters were Zeruiah and Abigail. The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Chronicles
+makes her the sister of Jesse's sons, and so David's sister; Samuel never says whose daughter she is. Her three sons are
+given a number, *three*, as at 2 Samuel 2:18, and a different order, Abishai first. Her husband is not named here or
+anywhere. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
 - Named as the mother of Joab and *the three sons of Zeruiah* — Joab, Abishai, and Asahel — at the battle of Gibeon;
@@ -107,6 +114,7 @@ Solomon names Joab by her, *and for Joab the son of Zeruiah* (2:22), as David ha
 - Named in Joab's patronymic as he follows Adonijah — 1 Kings 1:7, [[Adonijah Exalts Himself]].
 - Named in Joab's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
 - Named as Joab's mother in Solomon's answer to Bathsheba — 1 Kings 2:22, [[The Death of Adonijah]].
+- Named David's sister, with three sons, Abishai first — 1 Chronicles 2:16, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; not present; *Joab the son of Zeruiah*.
@@ -125,6 +133,7 @@ Solomon names Joab by her, *and for Joab the son of Zeruiah* (2:22), as David ha
   the son of Zeruiah*.
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Joab the son of Zeruiah*.
 - [[The Death of Adonijah]] — 1 Kings 2:22; not present; *Joab the son of Zeruiah*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; sister of Jesse's sons; *Abishai, Joab, and Asahel, three*.
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)

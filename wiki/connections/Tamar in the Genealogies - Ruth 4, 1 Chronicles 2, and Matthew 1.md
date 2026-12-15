@@ -92,3 +92,19 @@ excluded.** Judah marries a Canaanite; the son he needs comes from a woman whose
 refuses to state; Boaz marries a Moabite; **and the elders of Bethlehem bless the second marriage in
 the first one's name.** See [[Not from the Daughters of the Canaanites]], [[Kingship and Empire]], and
 [[Call and Election]].
+
+### 1 Chronicles 2 ingested — two nuances
+
+1 Chronicles 2:3–5 is now ingested, and two sentences above need a qualification. Both stand as written; this section
+qualifies them (2026-12-14).
+
+- *He names "Bath-shua the Canaanitess"*: the WEB, the wiki's text, has *Shua's daughter the Canaanitess*, and the
+  Hebrew *mibbaṯ-šûaʿ* can be read as a description or as a name. The morphhb tags it as *daughter* and *Shua* (1323,
+  7774), and tags *Bathshua the daughter of Ammiel* at 3:5, David's wife, as one name (1340). *Bath-shua* is a reading.
+  See [[Shua's Daughter]].
+- *Repeats Er's verdict verbatim*: nearly. Genesis 38:7 ends *wayᵉmiṯēhû yᵉhwâ*, *and Yahweh killed him*; Chronicles
+  ends *wayᵉmîṯēhû*, *and he killed him*, without the second *Yahweh*, and spells the verb with a *yod*.
+
+What the section above says of Chronicles' frankness holds: *kallāṯô*, *his daughter-in-law*, is in 2:4, and the
+Canaanite wife is named by her people. Onan, whom Numbers 26:19 gives a death, is counted in Chronicles' *five* and
+given none. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

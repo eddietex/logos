@@ -65,6 +65,12 @@ honouring an obligation, and from the child of that night.** Genesis attaches no
 Chronicles, and Matthew all name her anyway. **The wiki records that the text does not apologise for
 this and does not celebrate it either.**
 
+## In 1 Chronicles 2
+
+*Tamar his daughter-in-law bore him Perez and Zerah* (2:4); *The sons of Perez: Hezron and Hamul* (2:5), as Genesis
+46:12. His sons are given in one verse, and then Zerah's line takes three (2:6–8) before the passage comes back to
+Hezron (2:9). The line to David runs through him, as in Ruth 4:18. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Tamar (daughter-in-law of Judah)]] by [[Judah]], second conceived and first delivered; named for the breach —
@@ -75,6 +81,7 @@ this and does not celebrate it either.**
 - Ruth 4:12, 18–22 — the blessing at Bethlehem, and the genealogy to David
 - 1 Chronicles 2:4–5; 9:4 · Nehemiah 11:4–6 — the register, and the return
 - Matthew 1:3 · Luke 3:33 — the genealogies of Jesus
+- His two sons given in one verse before Zerah's line — 1 Chronicles 2:4–5, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -89,6 +96,7 @@ this and does not celebrate it either.**
   Gospel genealogies; [[Hamul]] carries a clan and stops
 - [[Boaz Redeems at the Gate]] — Ruth 4:12; *Let your house be like the house of Perez, whom Tamar bore to Judah*.
 - [[The Generations of Perez]] — Ruth 4:18; *the history of the generations of Perez*; first of ten names, ending at David.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:4–5; *Hezron and Hamul*.
 
 ## Related people
 

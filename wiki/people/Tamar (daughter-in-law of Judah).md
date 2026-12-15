@@ -93,6 +93,13 @@ verdict of the man she deceived, the two sons she bore, and the genealogies that
 of the clearest places in Scripture where narrative approval and moral tidiness come apart**, and the
 schema's instruction is to state that rather than resolve it.
 
+## In 1 Chronicles 2
+
+*Tamar his daughter-in-law bore him Perez and Zerah* (2:4): *wᵉṯāmār kallāṯô yālᵉḏâ lô*. The first woman of Israel's
+line named in 1 Chronicles, and the relation given in one word, *kallâ*, *daughter-in-law*, the word Genesis uses for her
+(38:11, 16, 24). Nothing else of Genesis 38 is told. She is the subject of the verb, and the sons are born *to him*,
+Judah. See [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Given to [[Er]], Judah's firstborn, who dies — Genesis 38:6–7, [[Judah and Tamar]]
@@ -108,6 +115,7 @@ schema's instruction is to state that rather than resolve it.
 - Ruth 4:12 — the elders of Bethlehem bless a marriage in her name
 - 1 Chronicles 2:4 — *"Tamar his daughter-in-law bore him Perez and Zerah"*
 - Matthew 1:3 — named in the genealogy of Jesus
+- *Tamar his daughter-in-law bore him Perez and Zerah* — 1 Chronicles 2:4, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -122,6 +130,7 @@ schema's instruction is to state that rather than resolve it.
 - [[Fugitives, Interest, Vows, and a Neighbor's Produce]] — not named; Deuteronomy 23:17 is the only other Torah use of *qǝdēšâ*, Hirah's word for her (Genesis 38:21–22).
 - [[Boaz Redeems at the Gate]] — Ruth 4:12; the town blesses Boaz's house *like the house of Perez, whom Tamar bore to Judah*.
 - [[The Generations of Perez]] — Ruth 4:18; not named in the list, but its heading is her son's name.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:4; *his daughter-in-law*; the first woman of Israel's line in the book.
 
 ## Related people
 

@@ -243,6 +243,7 @@ From here to the end of 2 Samuel, David is the main figure of the narrative.
   [[The Horn and the Vial - Anointing Oil in 1 Samuel 10, 16, 1 Kings 1, and 2 Kings 9]]
 - [[The Death of Adonijah]] (1 Kings 2:13) — Bathsheba's *Do you come peaceably?* to Adonijah; see
   [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]]
+- **1 Chronicles 2:13–15** — seven sons, *David the seventh* — [[The Sons of Israel and the Line to David]] and [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]
 
 ## Notes
 

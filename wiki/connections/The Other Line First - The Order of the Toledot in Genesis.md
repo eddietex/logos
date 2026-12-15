@@ -158,3 +158,11 @@ followed by *This is the history of the generations of Jacob* (37:2). Chronicles
 headings — neither of Esau's two *toledot* (Genesis 36:1, 9) is copied — so the turn from the line not followed to the
 line followed is made in Chronicles by the order alone. The last of Genesis' *other lines* is also the longest in
 Chronicles, twenty verses. See [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 2:1–17 — the chosen line first
+
+Chapter 2 reverses the order chapter 1 kept. Of the twelve sons of Israel, Judah, the fourth, is followed first
+(2:3); of Hezron's three, Ram, the second, is followed first (2:9–10), and Jerahmeel the firstborn and Chelubai wait
+(2:18–55). The other lines are no longer given first and closed; the chosen line is given first and the others are
+gathered after it. Chronicles gives its own reason for Judah at 5:2, *Judah prevailed above his brothers, and from him
+came the prince*. The observation of the reversal is the wiki's. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

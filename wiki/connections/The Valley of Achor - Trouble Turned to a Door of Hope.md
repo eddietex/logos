@@ -89,3 +89,12 @@ inherit the wind* (Proverbs 11:29; 15:27, stored WEB). See [[Elijah and Obadiah]
 15:27; 1 Kings 18:17–18. WEB 1 Chronicles 2:7 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, lemma 5916, 2026-12-11: *ʿāḵar* in Genesis 34:30; Joshua 6:18; 7:25; Judges 11:35; 1 Samuel
 14:29; 1 Kings 18:17, 18; 1 Chronicles 2:7; Psalm 39:3; Proverbs 11:17, 29; 15:6, 27.
+
+### 1 Chronicles 2:7 ingested
+
+*The son of Carmi: Achar, the troubler of Israel, who committed a trespass in the devoted thing* (2:7) is now ingested.
+The name is *ʿāḵār*, and the epithet *ʿôḵēr yiśrāʾēl*; the man's name has become the participle of the verb of Joshua
+7:25 with one vowel's difference. The phrase *troubler of Israel* stands only here and in Ahab's mouth at 1 Kings 18:17,
+as the section above records. Chronicles does not name the valley. *māʿal*, *trespass*, which Joshua 7:1 says of all
+Israel, is said here of Achar alone, and is the book's first use of the word it will later use for both exiles and for
+Saul's death (5:25; 9:1; 10:13). See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

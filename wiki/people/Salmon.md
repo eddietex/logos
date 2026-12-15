@@ -29,14 +29,23 @@ Source: stored WEB Ruth 4:20–21; 1 Chronicles 2:11, Matthew 1:4–5, Luke 3:32
 bible-api.com; Hebrew WLC (OpenScriptures morphhb) `Gen`, `Exod`, `Num`, `Josh`, `Judg`, `Ruth`, `1Sam`,
 `1Chr`, 2026-11-17.
 
+## In 1 Chronicles 2
+
+*Nahshon became the father of Salma, and Salma became the father of Boaz* (2:11). The Hebrew is *śalmāʾ*, a third
+spelling beside Ruth's *śalmâ* (4:20) and *śalmôn* (4:21); the WEB keeps *Salma* here. *Salma* is named again at 2:51
+and 2:54, *Salma the father of Bethlehem*, in Caleb's line (not yet ingested); whether that is the same man is not
+settled. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Son of Nahshon, father of Boaz — Ruth 4:20–21; 1 Chronicles 2:11 (*Salma*)
 - Father of Boaz *by Rahab* — Matthew 1:5
 - In Luke's genealogy — Luke 3:32
+- *Salma*, father of Boaz — 1 Chronicles 2:11, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[The Generations of Perez]] — Ruth 4:20–21; *Salmah* and *Salmon* in the Hebrew.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:11; *Salma*.
 
 ## Related people
 - [[Nahshon]] — his father

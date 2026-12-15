@@ -45,6 +45,13 @@ this man. His son [[Jonathan (son of Shimeah)]] kills the six-fingered Philistin
 the one who came *to defy Israel* (1 Samuel 17:25). See [[The Philistine Giants Fall]]. Source: stored WEB 1 Samuel
 17:25; 2 Samuel 13:3; 21:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+## In 1 Chronicles 2
+
+*Shimea the third* (2:13): *šimʿāʾ*, for 1 Samuel's *šammâ* (16:9; 17:13). The morphhb gives 2:13 the lemma it gives
+*Shimei/Shimeah* at 2 Samuel 21:21 (8092), and *Shimeah* at 2 Samuel 13:3 a neighbouring one (8093). The forms are
+taken as one man by the lists' order; see
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Passes before Samuel, and is not chosen — 1 Samuel 16:9.
@@ -53,6 +60,7 @@ the one who came *to defy Israel* (1 Samuel 17:25). See [[The Philistine Giants 
 
 - Named as father of Jonadab — 2 Samuel 13:3, [[Amnon and Tamar]]; again 13:32, [[Absalom Kills Amnon]].
 - Named as father of Jonathan, who kills the six-fingered man of Gath — 2 Samuel 21:21, [[The Philistine Giants Fall]].
+- *Shimea the third* — 1 Chronicles 2:13, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 - [[The Philistine Giants Fall]] — 2 Samuel 21:21; *Shimei* (kethiv), *Shimeah* (qere), *David's brother*, Jonathan's father.
@@ -61,6 +69,7 @@ the one who came *to defy Israel* (1 Samuel 17:25). See [[The Philistine Giants 
 - [[The Cave of Adullam]] — 1 Samuel 22:1; unnamed among *his brothers* who go down to David.
 - [[David Comes to the Camp]] — 1 Samuel 17:13; *the third Shammah*, one of the three who followed Saul.
 - [[Samuel Anoints David]] — 1 Samuel 16:9; the third son; *Yahweh has not chosen this one, either*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:13; *Shimea the third*.
 
 ## Related people
 - [[Jesse]] — his father

@@ -171,6 +171,10 @@ Issachar* (15:27). The tribe that had given Israel one judge, Tola (Judges 10:1)
 dynasty, as Ephraim had given it the first (11:26). See [[Nadab and Baasha of Israel]]. Source: stored WEB Judges 10:1;
 1 Kings 11:26; 15:27–33.
 
+## In 1 Chronicles 2
+
+Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given at 7:1–5 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Leah]] after *"God listened to Leah"*; *"God has given me my hire"* — Genesis 30:17–18,
@@ -190,6 +194,7 @@ dynasty, as Ephraim had given it the first (11:26). See [[Nadab and Baasha of Is
 - Numbers 7:18–23 — Issachar gives second at the altar's dedication, through Nethanel. [[The Offerings of the Twelve Princes]]
 - Numbers 10:15 — Issachar marches in Judah's camp. [[The March from Sinai]]
 - Baasha of Issachar takes the throne of Israel — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
+- Named fifth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -256,6 +261,7 @@ dynasty, as Ephraim had given it the first (11:26). See [[Nadab and Baasha of Is
 - [[Tola and Jair]] — Judges 10:1; Tola, *a man of Issachar*, judges Israel.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:17; a provisioning district under one of the twelve officers.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:27; *Baasha the son of Ahijah, of the house of Issachar*.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; fifth of the twelve.
 
 ## Related people
 

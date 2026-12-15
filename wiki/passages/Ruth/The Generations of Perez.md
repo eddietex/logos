@@ -139,6 +139,7 @@ elders' blessing of 4:12: Boaz's house did become *like the house of Perez*, bec
 - Judges 21:25 — *no king in Israel*
 - 1 Chronicles 2:9–15; Matthew 1:3–6; Luke 3:31–33 —
   [[From Perez to David - Ruth 4, 1 Chronicles 2, Matthew 1, and Luke 3]]
+- **1 Chronicles 2:9–15** — the same line, with Nahshon's title, *Salma*, and Jesse's seven sons by number — [[The Sons of Israel and the Line to David]]
 
 ## Notes
 

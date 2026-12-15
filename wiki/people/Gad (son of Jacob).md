@@ -219,6 +219,10 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
+## In 1 Chronicles 2
+
+Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given among the tribes east of the Jordan, at 5:11–17 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Zilpah]] and named by [[Leah]]; *"How fortunate!"* — Genesis 30:10–11,
@@ -236,6 +240,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 - Numbers 2 — In Reuben's camp on the south. [[The Camp Around the Tent]]
 - Numbers 7:42–47 — Gad gives sixth at the altar's dedication, through Eliasaph. [[The Offerings of the Twelve Princes]]
 - Numbers 10:20 — Gad marches in Reuben's camp. [[The March from Sinai]]
+- Named eleventh of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
 
@@ -316,6 +321,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 - [[The Kings Struck Down]] — Joshua 12:1–24; the tribe receives the east bank.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; *the land of Gad and Gilead*, where some Hebrews flee.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; eleventh of the twelve.
 
 ## Related people
 

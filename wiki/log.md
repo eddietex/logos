@@ -42416,3 +42416,92 @@ in 1 Chronicles 2–9 and 23. Versification: WEB and WLC agree in 1:35–54. The
 stored books (Genesis 36:1–43; 37:1–2; 1 Chronicles 1:17, 23, 34–54; 2:1, 3–6, 26–28, 43, 50–52; 4:1–2, 13–15, 24,
 42–43; 5:8, 10; 7:6–7, 10, 37; 8:1, 3, 9, 18, 33; 18:11–13). `scripts/link-check.sh` clean (baseline 49 not-yet-started
 book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 2.1-17 — The Sons of Israel and the Line to David
+
+Unattended (`/ingest auto`). The sixth pericope of [[1 Chronicles]] (6 / 52), and the first of the tribes: *These are
+the sons of Israel* and the twelve in Chronicles' own order (2:1–2), Judah's five sons by Shua's daughter and Tamar
+(2:3–4), Perez's two and Zerah's five, with Achar and Azariah (2:5–8), Hezron's three (2:9), and Ram to *David the
+seventh*, with David's sisters Zeruiah and Abigail and their sons (2:10–17). New passage
+[[The Sons of Israel and the Line to David]]; new connections
+[[Gathered from Seven Books - The Sources of 1 Chronicles 2.1-17]] (`parallel`, files under G) and
+[[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]] (`parallel`, files under S).
+
+Revised: people [[Jacob]], the eleven other sons — [[Reuben]], [[Simeon]], [[Levi]], [[Issachar]], [[Zebulun]],
+[[Dan (person)]], [[Joseph]], [[Benjamin]], [[Naphtali]], [[Gad (son of Jacob)]], [[Asher]] — and [[Judah]], [[Er]],
+[[Onan]], [[Shelah (son of Judah)]], [[Shua's Daughter]], [[Tamar (daughter-in-law of Judah)]], [[Perez]], [[Zerah]],
+[[Hezron (son of Perez)]], [[Hamul]], [[Ethan (the Ezrahite)]], [[Heman (the Ezrahite)]], [[Calcol]], [[Darda]],
+[[Mahol]], [[Achan]], [[The Jerahmeelites]], [[Ram (son of Hezron)]], [[Amminadab]], [[Nahshon]], [[Salmon]], [[Boaz]],
+[[Obed]], [[Jesse]], [[Eliab (son of Jesse)]], [[Abinadab (son of Jesse)]], [[Shammah (son of Jesse)]], [[David]],
+[[Zeruiah]], [[Abigail (sister of Zeruiah)]], [[Abishai]], [[Joab]], [[Asahel]], and [[Amasa]] (an *In 1 Chronicles 2*
+section before the timeline, a timeline bullet where the verse adds an event, and an appears-in bullet each); themes
+[[Life and Death]], [[Names and Naming]], [[Sin]], [[Holiness]], [[Kingship and Empire]], [[Call and Election]],
+[[Marriage]], [[The Nations]], and [[Wisdom]] (a section and a key passage each); connections
+[[From Perez to David - Ruth 4, 1 Chronicles 2, Matthew 1, and Luke 3]],
+[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]],
+[[The Twelve Sons and the Lists That Reorder Them]], [[The Valley of Achor - Trouble Turned to a Door of Hope]],
+[[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]],
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]], and
+[[The Other Line First - The Order of the Toledot in Genesis]] (a closing section each); passages
+[[The Sons of Esau and the Kings of Edom]] and [[The Sons of Abraham]] (forward references linked),
+[[The Generations of Perez]], [[Samuel Anoints David]], [[David Comes to the Camp]], [[Judah and Tamar]],
+[[David at Mahanaim]], [[The Sin of Achan]], and [[Solomon's Wisdom]] (a cross-reference each); book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]]
+(6 / 52); people (forty-six rows extended across A–E, F–M, and N–Z); themes (nine extended); connections (two new rows,
+in D–H and O–S; seven extended); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 690 passages, 697
+people, 724 places, 88 themes, 1537 connections).
+
+**Contradiction flagged (new page)**: Jesse's sons — *Jesse made seven of his sons to pass before Samuel* and *he had
+eight sons* (1 Samuel 16:10; 17:12) against seven numbered sons and *David the seventh* (1 Chronicles 2:13–15). Recorded
+on [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]], [[Jesse]], [[David]], and the passage;
+three readings reported (a son who died childless; *Elihu, one of the brothers of David*, 27:18; conventional
+numbers), none adopted.
+
+**Contradictions already on record, re-read from the ingested text and left unresolved**: *Ithra the Israelite*
+(2 Samuel 17:25) against *Jether the Ishmaelite* (2:17), on [[Amasa]]; Abigail *the daughter of Nahash* against the
+sister of Jesse's sons (2:16), on [[Abigail (sister of Zeruiah)]]; *the sons of Mahol* (1 Kings 4:31) against *the sons of
+Zerah* (2:6), on [[Mahol]] and the sages' pages; *Zabdi* (Joshua 7:1) against an unfathered Carmi and *Zimri* first among
+Zerah's sons (2:6–7), on [[Achan]] and [[Zerah]].
+
+**Nuance flagged, not a contradiction**: [[Shua's Daughter]], [[Judah and Tamar]], and
+[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]] say 1 Chronicles 2:3 *reads it as a name*, *Bath-shua
+the Canaanitess*. The WEB has *Shua's daughter the Canaanitess*, and the Hebrew *mibbaṯ-šûaʿ* can be read either way; the
+morphhb tags it as *daughter* + *Shua* (1323, 7774). The earlier sentences stand, each with a dated qualification. The
+Tamar connection's *repeats Er's verdict verbatim* is qualified the same way: Chronicles drops Genesis 38:7's second
+*Yahweh*.
+
+Judgment calls: boundary 2:1–17 as planned. The WLC has *sᵉṯûmôt* after 2:2–7 and none from 2:8 to 2:20, so Ram's line
+runs into Caleb's without a Masoretic break; the plan's boundary at 2:17/18 was kept because 2:18 turns back a
+generation to Hezron's third son, and the absence of a break is recorded on the page. No boundary redrawn. Title kept
+from the plan; checked against all existing passage titles, no collision. Two new connections rather than one: the
+source-by-source parallel (following the chapter-1 pattern, but titled for seven books rather than one chapter) and the
+seven-or-eight contradiction, which is a fact about 1 Samuel as much as Chronicles. No person page created: Zimri,
+Carmi, Azariah, Nethanel, Raddai, Ozem, and Jether are names in a list with no story in the books read; Chelubai is the
+Caleb son of Hezron whose line begins at 2:18 and will get a page (`Caleb (son of Hezron)`, beside the existing
+[[Caleb (son of Jephunneh)]]) in that pericope. [[Bathsheba]], [[Elijah the Tishbite]], and
+[[Caleb (son of Jephunneh)]] are linked from the passage page as not in the passage and were not revised; the *Bathshua*
+consonants are recorded on [[Shua's Daughter]] instead. No place page touched: no place is named in 2:1–17. The
+eleven brothers got a short section each, giving their place in 2:1 and where Chronicles gives (or does not give) their
+tribe's genealogy, since chapters 2–9 will revisit each.
+
+Reported, not adopted: why Dan is moved forward in 2:2; whether 7:12's *Hushim* keeps a trace of Dan; *Ezrahite* as
+*Zerahite*; whether Zimri is Zabdi; the significance of David's seventh place; whether the Elihu of 27:18 is an eighth
+son, Eliab, or a kinsman; whether *the Israelite* at 2 Samuel 17:25 or *the Ishmaelite* is original; whether *Salma*
+of 2:11 is the *Salma the father of Bethlehem* of 2:51. Marked as the wiki's: the reversal of chapter 1's other-line-first
+order; that the first *maʿal* in the book is Achar's; that the first divine name and the first death in Israel's line
+share a sentence; the *bt-šwʿ* observation at 2:3 and 3:5; the source table.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 2:1–17 word by word against Genesis
+35:23–26; 38:2–12; 46:12; Numbers 2:3; 26:19–21; Joshua 7:1, 18, 25–26; Ruth 4:18–22; 1 Samuel 16:9–10; 17:12–13;
+2 Samuel 2:32; 13:3; 17:25; 21:21; 1 Kings 2:5, 32; 5:11 (WEB 4:31); 18:17–18; Psalms 88:1; 89:1. 2:16 written
+*ʾḥytyhm*, read *ʾaḥyôṯêhem*; 2:13 *ʾîšay* with initial *aleph*, unique in the WLC; Genesis 38:7 *wayᵉmiṯēhû yᵉhwâ*
+against 2:3 *wayᵉmîṯēhû*. Lemmas: 4603 and 4604 (*mʿl*) in 1 Chronicles at 2:7; 5:25; 9:1; 10:13, in thirty-five and
+twenty-eight verses of the Hebrew Bible, none in Samuel or Kings; 5917 (Achar) only 2:7; *ʿōḵēr yiśrāʾēl* only 2:7 and
+1 Kings 18:17; 3621 (Chelubai), 1873 (Dara), 7288 (Raddai) only here; 684 (Ozem) 2:15, 25; 8007 (Salma) 2:11, 51, 54;
+3501 (Ithra) only 2 Samuel 17:25; 3459 (*yišmᵉʿēʾlî*) in 1 Chronicles only 2:17; 27:30; 8092 (Shimea) 2:13; 20:7;
+2 Samuel 21:21 and others; 8048 (Shammah) 1 Samuel 16:9; 17:13. Paragraphing: *pᵉṯûḥâ* after 1:54, *sᵉṯûmôt* after 2:2–7.
+Versification: WEB and WLC agree in 2:1–17. The Septuagint was not consulted. WEB from the stored books (Genesis 35:22–26;
+38:2–12; 46:12; Numbers 2:3; 26:19–22; Exodus 6:23; Joshua 7:1, 24–26; 21:5, 23; Ruth 4:18–22; 1 Samuel 16:6–12;
+17:12–14; 2 Samuel 2:18; 17:25; 1 Kings 4:31; 18:17–18; 1 Chronicles 2:1–17, 50–51, 54; 3:5; 4:1, 21; 5:1–2, 11, 23, 25;
+6:1, 33, 44, 63, 77; 7:1, 6, 13–14, 20, 30; 8:1; 9:1, 3; 10:13; 12:18, 35; 15:17, 24; 16:13, 17; 27:18–19, 22).
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

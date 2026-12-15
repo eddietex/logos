@@ -101,6 +101,11 @@ temple. He was Solomon's great-great-grandfather (Ruth 4:21–22). The text does
 or that it recalls him, and the wiki makes no claim that it does. See [[Jachin and Boaz]] and [[Hiram's Bronze Work]].
 Source: stored WEB Ruth 4:21–22; 1 Kings 7:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+## In 1 Chronicles 2
+
+*Salma became the father of Boaz, and Boaz became the father of Obed* (2:11–12), as Ruth 4:21. Ruth is not
+named. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Introduced as a kinsman of Elimelech, *a mighty man of wealth* — Ruth 2:1
@@ -116,6 +121,7 @@ Source: stored WEB Ruth 4:21–22; 1 Kings 7:21. Hebrew WLC (OpenScriptures morp
 - [[Boaz Redeems at the Gate]] — Ruth 4:1–12; gives the nearer kinsman the first right; *You are witnesses today*; blessed *like the house of Perez*.
 - [[The Birth of Obed]] — Ruth 4:13; takes Ruth as his wife; the father, not named again in the scene.
 - [[The Generations of Perez]] — Ruth 4:21; son of Salmon, father of Obed; seventh of ten.
+- [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:11–12; in the line, without Ruth.
 
 ## Related people
 - [[Ruth (person)]] — gleans in his field; asks him at the threshing floor to spread his garment over her (3:9); later his wife (4:13)
