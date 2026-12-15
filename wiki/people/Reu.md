@@ -31,16 +31,22 @@ he and his father live 239 apiece, his son [[Serug]] 230, and his grandson
 dies in 2026 — outliving his own father by thirty years, and dying inside Abram's lifetime on
 either reckoning of when Abram was born.
 
+### *Eber, Peleg, Reu* — 1 Chronicles 1:25
+
+His only appearance outside Genesis 11 in the Hebrew Bible: the sixth of ten bare names, Shem to Abram, with no age.
+The WLC names him in Genesis 11:18–21 and here, and nowhere else. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Peleg]] in Peleg's thirtieth year — Genesis 11:18
 - Fathers [[Serug]] at thirty-two and lives two hundred seven years after — Genesis 11:20–21,
   [[From Shem to Abram]]
-- Named in 1 Chronicles 1:25 and, as Ragau, in Luke 3:35
+- Named in 1 Chronicles 1:25, [[Abram, Also Called Abraham]], and, as Ragau, in Luke 3:35
 
 ## Appears in
 
 - [[From Shem to Abram]] — Genesis 11:18–21
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:25; sixth of the ten, his only appearance outside Genesis 11
 
 ## Related people
 

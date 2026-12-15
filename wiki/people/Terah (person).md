@@ -7,6 +7,13 @@ tags: [person]
 
 ## Overview
 
+### *Serug, Nahor, Terah* — 1 Chronicles 1:26
+
+Chronicles names him as the ninth of ten bare names and keeps none of what Genesis tells about him: no age, no *toledot*,
+no Ur, no Haran, no journey, and no death. Of his three sons only Abram is named; Nahor and Haran are dropped, here and
+everywhere in 1 Chronicles, and Lot with them. Joshua 24:2's verdict, that he *served other gods*, is not repeated. See
+[[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### The covenant at Shechem — Joshua 24:1–28
 
 Named in the opening line of Yahweh's history: *Your fathers lived of old time beyond the River, even Terah, the father of Abraham, and the father of Nahor: and they served other gods* (2). It is the only biblical statement about the family's religion, and it is made the ground of Joshua's demand to *put away the gods which your fathers served beyond the River* (14). See [[Out of Ur - Terah's Journey and Abram's Call]].
@@ -87,13 +94,14 @@ scattering and a call, and let the reader notice where he died.
 - His son is called out of the city he stopped in, and completes the journey he began — Genesis
   12:1–5, [[The Call of Abram]]
 - Named as an idolater by Joshua at Shechem — Joshua 24:2; see [[The Covenant at Shechem]]
-- Named in 1 Chronicles 1:26 and, as Thara, in Luke 3:34
+- Named in 1 Chronicles 1:26, [[Abram, Also Called Abraham]], with Abram his only son named, and, as Thara, in Luke 3:34
 
 ## Appears in
 
 - [[The Covenant at Shechem]] — Joshua 24:1–28; named as a father who *served other gods* beyond the River (2).
 - [[From Shem to Abram]] — the last entry of the register at 11:26, and the subject of his own
   *toledot* at 11:27–32
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:26; ninth of the ten, his story and two of his sons dropped
 
 ## Related people
 

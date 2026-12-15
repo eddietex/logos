@@ -120,6 +120,13 @@ Gether his sons rather than his grandsons. **This contradicts Genesis 10:23, whi
 flags it rather than harmonising it**, and the copying explanation (*and the sons of Aram* lost) is reported, not
 adopted. His branch is still last, still twenty-six names, and still the one 1:24 will pick up. See [[The Sons of Japheth, Ham, and Shem]] and [[Uz]].
 
+### *Shem, Arpachshad, Shelah* — 1 Chronicles 1:24
+
+Chronicles names him a third time, at the head of its second run of bare names, which carries his line to Abram in ten
+names and twelve words. The one date the register attached to him, *two years after the flood* (Genesis 11:10), is
+dropped with every other number. It is his last appearance in the Hebrew Bible: the WLC names him only in Genesis
+5:32–11:11 and 1 Chronicles 1:4, 17, 24. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to Noah in Noah's five hundredth year, first-named of three sons — [[From Adam to Noah]]
@@ -137,6 +144,7 @@ adopted. His branch is still last, still twenty-six names, and still the one 1:2
   ten-generation register — [[From Shem to Abram]]
 - Named after Noah in the opening list of Chronicles, first of the three — [[Adam, Seth, Enosh]]
 - His branch copied in Chronicles without his introduction, Aram's sons run into his own — [[The Sons of Japheth, Ham, and Shem]]
+- Heads the second run of bare names in Chronicles, Shem to Abram — [[Abram, Also Called Abraham]]
 
 ## Appears in
 
@@ -156,6 +164,7 @@ adopted. His branch is still last, still twenty-six names, and still the one 1:2
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, first of the three sons, set in the row without a word for *son*
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17–23; twenty-six names, his introduction dropped, Uz, Hul, and Gether listed as
   his sons
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:24; the first of ten names to Abram, his last appearance in the Hebrew Bible
 
 ## Related people
 

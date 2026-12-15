@@ -13,7 +13,7 @@ tags: [connection]
 - **Genesis 11:10–26** — the second ten-generation register, Shem to Abram, built on the same
   template — [[From Shem to Abram]]
 - **1 Chronicles 1:1–4**, and **1:17–27** — [[Adam, Seth, Enosh]]: the same ten names, stripped of every number, and then
-  Shem's line likewise
+  Shem's line likewise — [[The Sons of Japheth, Ham, and Shem]] and [[Abram, Also Called Abraham]]
 - **Matthew 1:1** *(not yet ingested)* — *"The book of the genealogy of Jesus Christ"*
 - **Luke 3:36–38** *(not yet ingested)* — the same ten names in reverse, from Jesus back to *"Adam,
   the son of God"*
@@ -120,3 +120,11 @@ the omission; Chronicles itself gives no reason for it, and the passage page rec
 Luke 3:36–38's second *Cainan* is between Arphaxad and Shelah, a stretch Chronicles covers at 1:18 and 1:24, and both
 times without him. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
+
+### 1 Chronicles 1:24–27 now ingested
+
+[[Abram, Also Called Abraham]] runs Shem to Abram in ten bare names, and its first five — Shem, Arpachshad, Shelah, Eber, Peleg — were given seven
+verses earlier in the branching list (1:17–19). Chronicles therefore keeps the doubling this page describes in Genesis,
+segmented form and then linear, while dropping everything else. There is no Cainan between Arpachshad and Shelah at
+1:18 or 1:24; the Hebrew of Chronicles agrees with the Hebrew of Genesis 11 against Luke 3:36. Whether the Greek of
+1 Chronicles 1:24 has him was not checked. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

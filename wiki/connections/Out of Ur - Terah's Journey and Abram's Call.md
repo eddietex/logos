@@ -23,6 +23,7 @@ tags: [connection]
   took your father Abraham from beyond the River"*
 - **Nehemiah 9:7** — *"you are Yahweh, the God who chose Abram, and brought him out of Ur of the
   Chaldees"*
+- **1 Chronicles 1:26–27** — Terah and Abram as bare names, with no Ur, no Haran, and no journey — [[Abram, Also Called Abraham]]
 - **Acts 7:2–4** — Stephen: God appeared to Abraham *"in Mesopotamia, before he lived in Haran"*, and
   he left Haran *"when his father was dead"*
 - **Hebrews 11:8** — *"he went out, not knowing where he went"*
@@ -148,3 +149,10 @@ other, and the difference between them is a voice.
 naming Ur as the thing God brought this family out of — Genesis 15:7, Nehemiah 9:7, Joshua 24:3, Acts
 7:2–4 — in the same grammatical form it will use of the exodus from Egypt: *I brought you out*.
 Israel's founding memory has two extractions in it, and this is the older one.
+
+### 1 Chronicles 1:24–27 now ingested
+
+Chronicles names Terah and *Abram (also called Abraham)* and nothing of the departure: no Ur of the Chaldees, no Haran,
+no journey, no call, and Terah's sons Nahor and Haran and his grandson Lot dropped. Neither Ur nor Haran is named as a
+place anywhere in 1 Chronicles. Of the three things Nehemiah 9:7 says God did for Abram — *chose*, *brought out of Ur*,
+*set his name Abraham* — Chronicles keeps only the last. See [[Abram, Also Called Abraham]] and [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

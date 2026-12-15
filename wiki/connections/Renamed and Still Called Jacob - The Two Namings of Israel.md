@@ -159,3 +159,15 @@ here. As at Carmel, the tribes are Jacob's sons and the name given is Israel, an
 kingdom that carried the name *Israel* has been removed from its land (17:23). The priest who teaches the settlers lives
 at Bethel (17:28), the place of the second naming (Genesis 35:10). See [[The Resettlement of Samaria]]. Source: stored
 WEB Genesis 35:10; 1 Kings 18:31; 2 Kings 17:23–34. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 1:27 now ingested, and a correction
+
+*Abram (also called Abraham)* (1:27): Chronicles uses the old name once, to retire it, and at 1:34 names Jacob only as
+*Israel* — *The sons of Isaac: Esau and Israel* — and goes on calling him *Israel* through the genealogies. The
+asymmetry this page sets out in Genesis is not carried over: Chronicles treats both renamings as settled.
+
+**Correction.** The section *The name does not take, and Abram's did* says the old name *Abram* is used after 17:5
+*only when the text is quoting history back — Nehemiah 9:7, and Genesis's own retrospect*. In the WLC no verse of
+Genesis after 17:5 has *ʾaḇrām*: its sixty-one verses are Genesis 11:26–17:5, 1 Chronicles 1:27, and Nehemiah 9:7. The
+two retrospective uses are therefore Nehemiah 9:7 and 1 Chronicles 1:27, not Genesis. The sentence above is left as
+written; this records the correction. See [[Abram, Also Called Abraham]] and [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

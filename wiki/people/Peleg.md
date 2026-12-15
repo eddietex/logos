@@ -63,6 +63,12 @@ were spread abroad* (10:18) are dropped. In Chronicles the division of the earth
 Genesis, his brother Joktan's thirteen sons follow and he has none listed; the line runs through him at 1:25. See
 [[The Sons of Japheth, Ham, and Shem]].
 
+### *Eber, Peleg, Reu* — 1 Chronicles 1:25
+
+Six verses after his name and its reason, Chronicles names him again as a bare link between Eber and Reu, and this time
+without the reason. The line that 1:19–23 left with no sons of his runs through him here to Abram. It is his last
+appearance in the Hebrew Bible. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Eber]], with a brother, Joktan — Genesis 10:25, [[The Table of Nations]]
@@ -72,6 +78,7 @@ Genesis, his brother Joktan's thirteen sons follow and he has none listed; the l
 - Named in the Chronicler's Table (1 Chronicles 1:19, 25) and in Luke's genealogy of Jesus
   (Luke 3:35)
 - His name and its reason kept in Chronicles, the only division the chapter keeps — [[The Sons of Japheth, Ham, and Shem]]
+- Named again, without his etymology, in the run from Shem to Abram — [[Abram, Also Called Abraham]]
 
 ## Appears in
 
@@ -82,6 +89,7 @@ Genesis, his brother Joktan's thirteen sons follow and he has none listed; the l
 - [[From Shem to Abram]] — Genesis 11:16–19; the entry where the register's lifespans halve for the
   second time, and on its arithmetic the first of the ten to die
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:19; his name and its reason, kept to the letter
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:25; the line through him to Abram, his last appearance in the Hebrew Bible
 
 ## Related people
 

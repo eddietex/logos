@@ -788,6 +788,22 @@ the fathers. Abraham is recalled, not present. See [[The Death of Elisha]] and
 [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
 Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Abram (also called Abraham)* — 1 Chronicles 1:27
+
+The last of ten bare names from Shem, and the only one with a word after it: *ʾaḇrām hûʾ ʾaḇrāhām*, *Abram, he is
+Abraham*, the construction used to gloss an old place-name with a new one (*Bela (also called Zoar)*, Genesis 14:2).
+Chronicles gives the renaming of Genesis 17:5 without its occasion or its meaning, and calls him *Abraham* from 1:28 on.
+It has no Ur, no call, no journey, no Sarah, and no Lot; beyond his name and his sons, it names him only in the covenant
+*which he made with Abraham* (16:16) and *the God of Abraham* (29:18).
+
+**A nuance to the Genesis 17 section above**, which says *Scripture never calls him Abram again*. No one in Scripture
+addresses him or narrates him as *Abram* after Genesis 17:5; but the name itself occurs twice more, here and in
+Nehemiah 9:7, *who chose Abram … and gave him the name Abraham*, both times only to say that it became *Abraham*.
+Those three verses are the only ones in the Hebrew Bible that hold both names. The sentence above stands as a statement
+about how he is called; this records the two uses of the name it does not cover. See [[Abram, Also Called Abraham]] and
+[[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]. Source: stored WEB Genesis 14:2; 17:5;
+1 Chronicles 1:24–34; 16:16; 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1). [[Show Me Your Glory]]
@@ -917,6 +933,7 @@ Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures mo
 - Leviticus 26 — Named in *my covenant* to be remembered in exile, third in a reversed list (26:42). [[Covenant Warnings and Remembered Promises]]
 - 2 Kings 13 — Named in *his covenant with Abraham, Isaac, and Jacob*, the reason Israel was not destroyed under Hazael
   (13:23). [[The Death of Elisha]]
+- 1 Chronicles 1 — the last of ten names from Shem, glossed *Abram, he is Abraham* (1:27). [[Abram, Also Called Abraham]]
 
 ## Appears in
 
@@ -1068,6 +1085,8 @@ Exodus 2:24; Leviticus 26:42; 2 Kings 8:19; 13:23. Hebrew WLC (OpenScriptures mo
 - [[Elijah on Mount Carmel]] — 1 Kings 18:36; *Yahweh, the God of Abraham, of Isaac, and of Israel*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *because of his covenant with Abraham, Isaac, and Jacob*.
 - [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:27; *Abram (also called Abraham)*, the renaming in two words.
+- [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]
 
 ## Related people
 

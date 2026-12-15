@@ -42,12 +42,18 @@ here and at 10:24.
 On the register's arithmetic he lives from 1693 to 2126 from creation — dying three years after
 Abraham, whom he outlives by the length of one of his own descendants' childhoods.
 
+### *Shem, Arpachshad, Shelah* — 1 Chronicles 1:24
+
+The third name in the run from Shem to Abram, and his last appearance in the Hebrew Bible: the WLC names him only in
+Genesis 10:24; 11:12–15; and 1 Chronicles 1:18, 24. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named as Arpachshad's son and Eber's father — Genesis 10:24, [[The Table of Nations]]
 - Fathers [[Eber]] at thirty and lives four hundred three years after — Genesis 11:14–15,
   [[From Shem to Abram]]
 - Named in 1 Chronicles 1:18, 24 and Luke 3:35
+- Named again in the run from Shem to Abram — [[Abram, Also Called Abraham]]
 
 ## Related people
 
@@ -61,6 +67,7 @@ Abraham, whom he outlives by the length of one of his own descendants' childhood
 - [[The Table of Nations]] — Genesis 10:24
 - [[From Shem to Abram]] — Genesis 11:14–15
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:18; between Arpachshad and Eber
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:24; third of the ten, his last appearance in the Hebrew Bible
 
 ## Themes associated
 

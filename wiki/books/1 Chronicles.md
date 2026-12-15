@@ -53,6 +53,15 @@ contradiction: 1:17, with no heading for Aram, lists Uz, Hul, Gether, and Meshec
 10:23 makes Uz, Hul, Gether, and Mash Aram's sons. See
 [[Seventy Names and No Map - Genesis 10 in 1 Chronicles 1]].
 
+[[Abram, Also Called Abraham]] (1:24–27) is the register of Genesis 11:10–26 by the method of 1:1–4: ten names, Shem to
+Abram, three to a verse, no numbers, no conjunction, and no verb. Its first five names were given seven verses earlier
+in Shem's branch, so the line to the fork at Peleg is said twice, as in Genesis. Genesis 11:26 ends on Terah's three
+sons; Chronicles ends on Abram alone, and Nahor, Haran, Lot, Sarai, Ur, Haran the city, and the journey are not in the
+book. The one word added to its source in the chapter so far is here: *ʾaḇrām hûʾ ʾaḇrāhām*, *Abram, he is Abraham*
+(1:27), the renaming of Genesis 17:5 given as a gloss. With Nehemiah 9:7 it is one of only two uses of the old name
+after Genesis 17:5. See [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]] and
+[[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -85,7 +94,7 @@ merge, or reorder them freely.
 
 - [x] [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4
 - [x] [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5–23
-- [ ] Abram, Also Called Abraham — 1 Chronicles 1:24–27
+- [x] [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27
 - [ ] The Sons of Abraham — 1 Chronicles 1:28–34
 - [ ] The Sons of Esau and the Kings of Edom — 1 Chronicles 1:35–54
 
@@ -149,11 +158,13 @@ merge, or reorder them freely.
 - [ ] The Acts of David, First and Last — 1 Chronicles 29:26–30
 
 ## Key themes
-- [[Names and Naming]] — thirteen names and no other word (1:1–4); seventy more, and Peleg's naming kept (1:5–23)
+- [[Names and Naming]] — thirteen names and no other word (1:1–4); seventy more, and Peleg's naming kept (1:5–23);
+  *Abram, he is Abraham*, the renaming as a gloss (1:27)
 - [[Remembrance]] — the line from the first man kept, and everything said of it in Genesis 5 let go (1:1–4)
 - [[Life and Death]] — Genesis 5's *and he died*, said eight times, not said once (1:1–4)
 - [[The Nations]] — the seventy of Genesis 10 kept, the word *nations* and the map dropped (1:5–23)
 - [[Kingship and Empire]] — Nimrod's kingdom at Babel, the first in Scripture, not carried over (1:10)
+- [[Call and Election]] — the line from Shem narrowed to one man, with no call told (1:24–27)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -165,10 +176,15 @@ merge, or reorder them freely.
 - [[Nimrod]] — begotten, and *began to be a mighty one in the earth*; nothing more (1:10)
 - [[Canaan (son of Ham)]] — eleven descendants, no border (1:13–16)
 - [[Arpachshad]], [[Shelah (son of Arpachshad)]], [[Eber]], and [[Peleg]] — Shem's line to the fork, Peleg's name kept
-  with its reason (1:17–19)
+  with its reason (1:17–19); all four named again, with Shem, in the run to Abram (1:24–25)
 - [[The Philistines]] — *where the Philistines came from* (1:12)
+- [[Reu]], [[Serug]], [[Nahor (son of Serug)]], and [[Terah (person)]] — the line from Peleg to Abram, names only; Terah's
+  other sons not named (1:25–26)
+- [[Abraham]] — *Abram (also called Abraham)*, the last of the ten from Shem (1:27)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
   [[Canaan]], [[Assyria]], [[Elam]], [[Aram (place)]], [[Media]], [[Uz]], [[Sheba (land)]], [[Havilah]], [[Ophir]] —
   are listed as persons, and every place Genesis 10 names as a place is in the verses Chronicles drops.
+- None in 1:24–27 either: [[Ur of the Chaldees]] and [[Haran (city)]], where Genesis 11:28–32 sets Terah's family, are
+  not named, and are not named as places anywhere in the book.

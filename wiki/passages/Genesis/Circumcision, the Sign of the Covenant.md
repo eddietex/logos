@@ -471,6 +471,8 @@ event, with foreigners in it.
   Testament's five other verdicts on the rite.
 - Job 5:17; 6:4; 40:2 — *Šadday* as the friends' and Job's ordinary name for God, thirty-one times in
   that book.
+- 1 Chronicles 1:27; Nehemiah 9:7 — the old name used twice more, only to say it became *Abraham* — [[Abram, Also Called Abraham]];
+  [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]
 
 ## Notes
 

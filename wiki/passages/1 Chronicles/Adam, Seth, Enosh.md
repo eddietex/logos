@@ -139,7 +139,7 @@ book begins on the first man's name. The pairing is set out, with its limits, on
 - **Genesis 4:17–26** — Cain's line, omitted; Seth's birth *instead of Abel*, omitted —
   [[The Line of Cain and the Birth of Seth]]
 - **Genesis 10:1–32** — the three sons, then the order turned round — [[The Table of Nations]]
-- **1 Chronicles 1:24–27** — the second run of bare names, Shem to Abram *(not yet ingested)*
+- **1 Chronicles 1:24–27** — the second run of bare names, Shem to Abram — [[Abram, Also Called Abraham]]
 - **2 Chronicles 36:22–23** — the work's last words *(not yet ingested)* —
   [[From Adam to Cyrus - The First and Last Verses of Chronicles]]
 - **Luke 3:36–38** — the same names in reverse, to *Adam, the son of God* *(not yet ingested)*

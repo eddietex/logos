@@ -13,7 +13,8 @@ tags: [connection]
   nor deaths — [[From Shem to Abram]]
 - **Genesis 6:3** — *"his days will be one hundred twenty years"*, the sentence the second register's
   numbers carry out
-- **1 Chronicles 1:1–4, 24–27** — both lists again, stripped of every number — [[Adam, Seth, Enosh]] for the first
+- **1 Chronicles 1:1–4, 24–27** — both lists again, stripped of every number — [[Adam, Seth, Enosh]] for the first, [[Abram, Also Called Abraham]]
+  for the second
 - **Luke 3:34–38** — both lists again, in reverse, with one extra name
 
 ## Analysis
@@ -106,3 +107,13 @@ three words to a verse except the last of the first run, which has four; the fir
 passage's one conjunction, the second on *Abram, he is Abraham*. Chronicles keeps the shape — ten and ten, each ending on the man with whom the next story begins — and
 drops the arithmetic that this page compares. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14.
+
+### 1 Chronicles 1:24–27 now ingested
+
+[[Abram, Also Called Abraham]] bears out what the section above expected: ten names, Shem to Abram, three to a verse, no numbers, no deaths, and
+the register's one date, *two years after the flood* (11:10), gone with the rest. One feature of the shared shape does
+not survive. Both Genesis registers end on a man and three sons (5:32; 11:26); Chronicles keeps the three at 1:4 and
+drops two of them at 1:27, ending on Abram alone, glossed *he is Abraham*. So the two runs in Chronicles are ten and
+ten, each ending on the man with whom the next section begins, but the first ends by opening into three lines and the
+second by closing to one. The runs are thirteen words and twelve: the first has one conjunction, the second none and one
+pronoun. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

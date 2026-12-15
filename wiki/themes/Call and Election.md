@@ -506,6 +506,14 @@ farewell. See [[The Call of Elisha]], [[Let Me Kiss My Father - 1 Kings 19.20 an
 [[He Served Him - Joshua for Moses and Elisha for Elijah]]. Source: stored WEB 2 Samuel 7:8; 1 Kings 19:16–21. WEB
 Amos 7:15; Luke 9:61–62 checked at bible-api.com, 2026-12-11.
 
+### Ten names to one man — 1 Chronicles 1:24–27
+
+Chronicles narrows the line from Shem to Abram in ten bare names and ends it on one man, where Genesis 11:26 ended on
+three sons: Nahor and Haran are dropped, and with them Lot. Nothing of the call is told — no Ur, no *Leave your
+country*, no journey — here or anywhere in 1 Chronicles. Election appears only as the shape of the list, which from
+1:28 follows Abraham's sons. Nehemiah 9:7, praying the same history, says it outright: *you … chose Abram* (the wiki's
+rendering of the WLC). See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–34; Genesis 11:10–32; 17:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -698,6 +706,7 @@ Amos 7:15; Luke 9:61–62 checked at bible-api.com, 2026-12-11.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:32–37; *David … whom I chose*; *the city which I have chosen*; *I will take you*.
 - [[The Call of Elisha]] — 1 Kings 19:19–21; the mantle thrown on him at the plow; *I will follow you*; *went after
   Elijah, and served him*.
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:24–27; the line from Shem narrowed to Abram alone, with no call narrated.
 
 ## Related themes
 

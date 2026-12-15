@@ -32,16 +32,22 @@ make him the generation in which idolatry was invented or consolidated, which is
 Joshua 24:2's report that Abraham's fathers *"served other gods"* rather than from anything in this
 chapter. See [[Out of Ur - Terah's Journey and Abram's Call]].
 
+### *Serug, Nahor, Terah* — 1 Chronicles 1:26
+
+His only appearance outside Genesis 11 in the Hebrew Bible: the seventh of ten bare names, Shem to Abram. The WLC names
+him in Genesis 11:20–23 and here, and nowhere else. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Reu]] in Reu's thirty-second year — Genesis 11:20
 - Fathers [[Nahor (son of Serug)]] at thirty and lives two hundred years after — Genesis 11:22–23,
   [[From Shem to Abram]]
-- Named in 1 Chronicles 1:26 and, as Saruch, in Luke 3:35
+- Named in 1 Chronicles 1:26, [[Abram, Also Called Abraham]], and, as Saruch, in Luke 3:35
 
 ## Appears in
 
 - [[From Shem to Abram]] — Genesis 11:20–23
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:26; seventh of the ten, his only appearance outside Genesis 11
 
 ## Related people
 

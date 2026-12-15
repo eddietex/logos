@@ -42213,3 +42213,66 @@ are the first. Lemmas: 4851 (*maš*) only Genesis 10:23; 3068 first in 1 Chronic
 first at 1:43. *Sᵉṯûmôt* after 1:5, 7, 9, 10, 12, 16, 17, 23; in Genesis 10 after 10:14, 20, and a *pᵉṯûḥâ* after
 10:32. Versification: WEB and WLC agree in 1:5–23. WEB from the stored books (Genesis 6:4; 9:25; 10:1–32; 1 Chronicles
 1:1–54; 2:3; 4:10). `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 1.24-27 — Abram, Also Called Abraham
+
+Unattended (`/ingest auto`). The third pericope of [[1 Chronicles]] (3 / 52): the register of Genesis 11:10–26 reduced
+to ten bare names, Shem to Abram, three to a verse, twelve words in the WLC, with no numbers, no conjunction, and no
+verb, and one word added to Genesis: *ʾaḇrām hûʾ ʾaḇrāhām*, *Abram, he is Abraham* (1:27). New passage
+[[Abram, Also Called Abraham]]; new connection
+[[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]] (`verbal-parallel`).
+
+Revised: people [[Shem]], [[Arpachshad]], [[Shelah (son of Arpachshad)]], [[Peleg]], [[Reu]], [[Serug]],
+[[Nahor (son of Serug)]], and [[Abraham]] (a section before the timeline, a timeline bullet or a rewritten *Named in
+1 Chronicles* bullet linking the passage, and an appears-in bullet each); [[Eber]] and [[Terah (person)]] (a section at
+the head of the overview, following those pages' newest-first order, plus timeline and appears-in); themes
+[[Names and Naming]] and [[Call and Election]] (a section and a key passage each); connections
+[[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]] (passage-list entry linked, *now ingested*
+section), [[From Adam to Jesus - The Genealogy of Genesis 5 in Chronicles and Luke]] (passage-list entry, *now ingested*
+section), [[Renamed and Still Called Jacob - The Two Namings of Israel]] (*now ingested* section with a correction), and
+[[Out of Ur - Terah's Journey and Abram's Call]] (passage-list entry, *now ingested* section); passages
+[[Adam, Seth, Enosh]] and [[The Sons of Japheth, Ham, and Shem]] (forward references to 1:24–27 now linked),
+[[From Shem to Abram]] (its 1 Chronicles cross-reference linked), and [[Circumcision, the Sign of the Covenant]] (a
+cross-reference to 1 Chronicles 1:27 and Nehemiah 9:7); book page [[1 Chronicles]] (box checked, overview paragraph, key
+themes, people, and places). Indexes: [[books/index|Books]] (3 / 52); people (ten rows extended across A–E and N–Z,
+Abraham's twice); themes (two extended); connections (one new row in A–C; From Adam to Jesus extended in D–H, Out of Ur
+and Renamed in O–S, Ten Before's bare 1 Chronicles 1:24–27 entry linked in T–Z); and [[index|Wiki Index]] counts
+(17 / 66 started, 16 complete; 687 passages, 697 people, 724 places, 88 themes, 1533 connections).
+
+**Correction to an existing page**: [[Renamed and Still Called Jacob - The Two Namings of Israel]] said the old name
+*Abram* is used after Genesis 17:5 *only when the text is quoting history back — Nehemiah 9:7, and Genesis's own
+retrospect*. In the WLC no verse of Genesis after 17:5 has *ʾaḇrām*; the two later uses are Nehemiah 9:7 and
+1 Chronicles 1:27. The original sentence is left as written and the correction is stated in the page's new section.
+
+**Nuance recorded, not a contradiction**: [[Abraham]]'s Genesis 17 section says *Scripture never calls him Abram
+again*. That holds of address and narration; the name itself occurs twice more (1 Chronicles 1:27; Nehemiah 9:7), both
+times only to say it became *Abraham*. Recorded in a new section on the page; the original sentence stands.
+
+Judgment calls: boundary 1:24–27 as planned — the WLC marks the four verses as their own paragraph (*sᵉṯûmôt* after
+1:23 and 1:27), and 1:24 returns to the bare-name form of 1:1–4 while 1:28 resumes *The sons of …*; no boundary
+redrawn. Title kept from the plan (the WEB's own wording); checked against all existing passage titles, no collision.
+No new person page: everyone named already had one. [[Nahor (brother of Abram)]], [[Haran (son of Terah)]], [[Lot]],
+and [[Sarah]] are linked on the passage page as absent and were not revised, as [[Cain]] and [[Abel]] were not for
+[[Adam, Seth, Enosh]]; likewise [[Ur of the Chaldees]] and [[Haran (city)]], which are not named. [[God]] is not
+revised: he is not named in 1:24–27. A new connection was created because no existing page set Genesis 17:5 beside the
+two later uses of the old name; Nehemiah 9:7 is not stored in WEB, so the connection and the passage page give it in
+the wiki's own rendering of the WLC and say so, rather than fetching a book ingestion has not reached. The
+[[Call and Election]] theme was added because the list's narrowing to one man is the only form election takes in the
+passage; [[Remembrance]] and [[Life and Death]], used for 1:1–4, were not, since 1:24–27 adds nothing to what those
+sections say.
+
+Reported, not adopted: whether Nahor and Haran were dropped because their lines were not to be traced or because the
+run ends on the man the next section begins from; the gloss as a pointer to the whole Abraham story, or as a scribal
+convenience for *the sons of Abraham* at 1:28. Marked as the wiki's: the rule of the omissions; the comparison table;
+the observation that the first run ends by opening into three lines and the second by closing to one; the contrast
+between Chronicles' and Nehemiah's handling of the name.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 1:24–27: twelve words, eleven proper nouns
+and *hûʾ*; consonants of all ten names as in Genesis 11:10–26; a *paseq* after *šēm* (1:24), reported only. Lemmas: 87
+(*ʾaḇrām*) in 61 verses — Genesis 11:26–17:5, 1 Chronicles 1:27, Nehemiah 9:7; 85 and 87 together only in Genesis 17:5,
+1 Chronicles 1:27, Nehemiah 9:7; 8035, 775, 7974, 6389, 7466, 8286 (Shem, Arpachshad, Shelah, Peleg, Reu, Serug) only in
+Genesis and 1 Chronicles 1; 5152 (Nahor) adds Joshua 24:2; 8646 (Terah) adds Joshua 24:2 and Numbers 33:27–28 (a camp).
+1 Chronicles 11:4 *yərûšālaim hîʾ yəḇûs*; Nehemiah 9:7–8 read in the WLC. Versification: WEB and WLC agree in 1:24–27.
+The Septuagint was not consulted; whether the Greek of 1 Chronicles 1:24 has the second Cainan is left unchecked. WEB
+from the stored books (Genesis 11:10–32; 14:2–3, 7; 17:5; Joshua 24:2; 1 Chronicles 1:1–34; 11:4; 16:13–17; 29:18).
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

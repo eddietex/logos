@@ -295,7 +295,7 @@ Acts pull in opposite directions on it — see the note on Terah's 205 years bel
 - Nehemiah 9:7 — *"you are Yahweh, the God who chose Abram, and brought him out of Ur of the
   Chaldees."*
 - 1 Chronicles 1:17–27 — the register again, stripped of every number, running Shem to Abram in
-  eleven verses.
+  eleven verses — [[The Sons of Japheth, Ham, and Shem]] and [[Abram, Also Called Abraham]].
 - Isaiah 51:1–2 — *"look to Abraham your father, and to Sarah who bore you; for when he was but one
   I called him"*, the prophets' own reading of this family's smallness.
 - Luke 3:34–36 — the same names in reverse, with Cainan between Arphaxad and Shelah.

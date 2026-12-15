@@ -7,6 +7,12 @@ tags: [person]
 
 ## Overview
 
+### *Eber, Peleg, Reu* — 1 Chronicles 1:25
+
+Named a second time in seven verses: at 1:18–19 as Shelah's son and the father of the fork, here as the fourth link in
+the run from Shem to Abram. Chronicles, like Genesis (10:21–25; 11:14–17), gives the line through him twice, once in the
+branching list and once as a single thread. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### *Shelah became the father of Eber* — 1 Chronicles 1:18–19
 
 Chronicles names him as Genesis 10:24–25 does and drops the verse that made him the name by which Shem is introduced,
@@ -72,6 +78,7 @@ children of Eber"* — and the reader who has no idea yet what an Eberite is fin
   [[From Shem to Abram]]
 - Named in the Chronicler's Table (1 Chronicles 1:18–19, 25) and in Luke's genealogy of Jesus
   (Luke 3:35)
+- Named again in the run from Shem to Abram — [[Abram, Also Called Abraham]]
 
 ## Appears in
 
@@ -83,6 +90,7 @@ children of Eber"* — and the reader who has no idea yet what an Eberite is fin
 - [[From Shem to Abram]] — Genesis 11:14–17; the numbers that make him the register's longest-lived
   man after Shem and its last survivor, dying sixty-four years after Abraham
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:18–19; *Shelah became the father of Eber*, and the fork
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:25; fourth of the ten
 
 ## Related people
 

@@ -41,6 +41,12 @@ He does nothing, says nothing, and goes nowhere. On the register's own arithmeti
 2096 from creation, twenty-seven years before Abraham — the first of the ten to be outlived by his
 own descendants.
 
+### *Shem, Arpachshad, Shelah* — 1 Chronicles 1:24
+
+Named again, second in the run from Shem to Abram, seven verses after 1:17–18 named him in the list of Shem's sons. As
+there, no Cainan follows him: the Hebrew of Chronicles agrees with the Hebrew of Genesis 11:12. It is his last
+appearance in the Hebrew Bible. See [[Abram, Also Called Abraham]]. Source: stored WEB 1 Chronicles 1:1–27; Genesis 10:21–25; 11:10–32. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Named third among Shem's five sons — Genesis 10:22, [[The Table of Nations]]
@@ -48,6 +54,7 @@ own descendants.
 - Fathers [[Shelah (son of Arpachshad)]] at thirty-five and lives four hundred three years after — Genesis 11:12–13
 - Named in the Chronicler's list (1 Chronicles 1:17–18, 24) and in Luke's genealogy of Jesus
   (Luke 3:36, with Cainan interposed)
+- Named again in the run from Shem to Abram, with no Cainan after him — [[Abram, Also Called Abraham]]
 
 ## Appears in
 
@@ -55,6 +62,7 @@ own descendants.
 - [[From Shem to Abram]] — Genesis 11:10–13; the register's first entry after Shem, and its only
   absolute date
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17–18; Shem's third son, father of Shelah, with no Cainan between
+- [[Abram, Also Called Abraham]] — 1 Chronicles 1:24; second of the ten, his last appearance in the Hebrew Bible
 
 ## Related people
 
