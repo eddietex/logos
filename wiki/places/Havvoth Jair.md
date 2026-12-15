@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *The towns of Jair* taken — 1 Chronicles 2:22–23
+
+Chronicles gives the founder a pedigree — Jair son of Segub son of Hezron of Judah, by Machir's daughter — and gives
+him *twenty-three cities in the land of Gilead* (2:22). Then *Geshur and Aram took the towns of Jair from them, with
+Kenath, and its villages, even sixty cities* (1 Chronicles 2:23). The Hebrew is *ḥawwōṯ yāʾîr*, the name of Numbers
+32:41, Joshua 13:30, and 1 Kings 4:13. No other book reports the loss, and the text does not say when it happened. The
+counts — twenty-three, sixty, thirty — are compared on
+[[The Villages of Jair - Numbers 32.41, Deuteronomy 3.14, Joshua 13.30, and Judges 10.4]]. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ### The judge's thirty cities — Judges 10:3–5
 
 The Judges account is now ingested. *Jair, the Gileadite*, a judge, *had thirty sons who rode on
@@ -63,6 +74,8 @@ Source: stored WEB Joshua 13:30; 1 Kings 4:13.
 - [[The Eastern Inheritance and the Charge to Joshua]] — Deuteronomy 3:12–22.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *the towns of Jair*, in Ben Geber's district.
+- [[The Clans of Hezron]] — 1 Chronicles 2:22–23; twenty-three cities, and the towns taken by Geshur and Aram with
+  Kenath, sixty cities.
 
 ## Related places
 - [[Gilead]] — where Numbers 32 and Judges 10 place it.

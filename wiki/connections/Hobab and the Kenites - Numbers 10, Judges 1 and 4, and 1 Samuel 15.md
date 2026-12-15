@@ -123,3 +123,11 @@ Kenites inside Israel's southern sphere, so raiding them would make David *utter
 (stored WEB; not yet ingested) David sends Amalekite plunder to *the cities of the Kenites*, sealing the southern
 friendship his cover story protected. See [[David Among the Philistines at Ziklag]] and [[The Jerahmeelites]]. Source:
 stored WEB 1 Samuel 27:10–12; 30:29. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Chronicles 2:55 — the Kenites in Judah's register
+
+*These are the Kenites who came from Hammath, the father of the house of Rechab* (2:55). The people who went up with
+Judah from the city of palm trees (Judges 1:16) are at the end of Hezron's clans in Chronicles, as *families of
+scribes who lived at Jabez*. Hobab is not named, and no line is drawn from Moses' in-law to Hammath; Chronicles counts
+the Kenites with Judah and gives no reason. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

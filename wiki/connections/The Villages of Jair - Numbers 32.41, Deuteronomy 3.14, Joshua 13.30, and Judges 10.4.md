@@ -60,3 +60,19 @@ records the four accounts and chooses none.
 Sources: all four verses copied from stored WEB (`raw/bible/Numbers.md`, `Deuteronomy.md`,
 `Joshua.md`, `Judges.md`). Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb,
 `wlc/Num.xml`, `Deut.xml`, `Josh.xml`, `Judg.xml`), 2026-11-15.
+
+### 1 Chronicles 2:21–23 — a pedigree, twenty-three cities, and the loss
+
+Chronicles is a fifth account, and adds three things. **A pedigree.** *Segub became the father of Jair, who had
+twenty-three cities in the land of Gilead* (2:22): Jair's father is Segub, son of Hezron of Judah by *the daughter of
+Machir the father of Gilead* (2:21), so *the son of Manasseh* is of Judah by his father's father and of Manasseh by
+his father's mother, and 2:23 counts him among *the sons of Machir*. That reading of how both titles stand is the
+wiki's. **Two more counts.** Twenty-three cities *in the land of Gilead* (2:22), and *the towns of Jair* (*ḥawwōṯ
+yāʾîr*) *with Kenath, and its villages, even sixty cities* (2:23). So the tally across the five books is: sixty cities
+of Argob, named Havvoth Jair (Deuteronomy 3:4, 14); sixty, *all the villages of Jair, which are in Bashan* (Joshua
+13:30); sixty *great cities with walls* in Argob (1 Kings 4:13); thirty, held by the later Jair's thirty sons, in
+Gilead (Judges 10:4); and twenty-three in Gilead, or sixty with Kenath (1 Chronicles 2:22–23). Chronicles' sixty
+includes Kenath, which Numbers 32:42 gives to Nobah. **A loss.** *Geshur and Aram took the towns of Jair from them*
+(2:23). No other book reports it, and the verse does not say when. The counts are recorded, not reconciled. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

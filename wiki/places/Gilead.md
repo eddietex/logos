@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *Twenty-three cities in the land of Gilead* — 1 Chronicles 2:21–23
+
+Machir is *the father of Gilead* twice in three verses (2:21, 23), the title of Numbers 26:29 and Joshua 17:1, and
+his grandson by Hezron of Judah, Jair, *had twenty-three cities in the land of Gilead* (2:22). Then *Geshur and Aram
+took the towns of Jair from them, with Kenath, and its villages, even sixty cities* (1 Chronicles 2:23) — the only
+notice anywhere of the loss of Jair's towns. Where Judges 10:4 puts the thirty cities of the later Jair *in the land
+of Gilead*, and Joshua 13:30 and 1 Kings 4:13 put sixty in Bashan or Argob, Chronicles has twenty-three in Gilead and
+sixty lost. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-14.
+
 ### The forest of Ephraim — 2 Samuel 18:6
 
 The battle between David's army and Absalom's is fought *in the forest of Ephraim* (18:6), joined from Mahanaim against
@@ -337,6 +347,8 @@ Chronicles 5:26 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Elijah Fed by Ravens]] — 1 Kings 17:1; Elijah *one of the settlers of Gilead*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:25, 29; the fifty Gileadites; Gilead taken by Tiglath Pileser
+- [[The Clans of Hezron]] — 1 Chronicles 2:21–23; Jair's twenty-three cities *in the land of Gilead*, and Machir *the
+  father of Gilead*.
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)

@@ -131,6 +131,18 @@ readers take that as the name's meaning and some look for another derivation; bo
 neither is in the text. *Jephunneh* (*yəpunneh*) occurs only for his father and a later Asherite by
 the tags (1 Chronicles 7:38). The father has no page of his own, since he is only a patronymic.
 
+## In 1 Chronicles 2
+
+1 Chronicles 2:18–55 is now ingested. It gives the son of Hezron, not this Caleb, a register of the towns this Caleb's
+story is set in — *Mareshah the father of Hebron*, Mesha *the father of Ziph*, Maon *the father of Beth Zur*, *Shaaph
+the father of Madmannah* — and ends *and the daughter of Caleb was Achsah* (2:49), the daughter Joshua 15:16–17 and
+Judges 1:12–13 give to this Caleb. Chronicles gives this Caleb, *the son of Jephunneh*, three sons and no daughter at
+4:15 (not yet ingested). The son of Hezron is Bezalel's great-grandfather (2:18–20), three generations above a man who
+was this Caleb's contemporary at Sinai. The paragraph *Two Calebs, or one* above stands; the evidence both ways is now
+on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the wiki keeps two pages. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ## Timeline / key events
 
 - Sent for Judah — Numbers 13:6, [[The Twelve Spies]]
@@ -165,6 +177,8 @@ the tags (1 Chronicles 7:38). The father has no page of his own, since he is onl
 - [[The Twelve Spies]] — Numbers 13:6, 30; first appearance, and the first to say the land can be
   taken
 - [[The People Refuse the Land]] — Numbers 14:6–9, 24, 30, 38; *my servant Caleb*
+- [[The Clans of Hezron]] — 1 Chronicles 2:42–49; not by this name: his daughter Achsah and the towns of his story set
+  in the line of Caleb son of Hezron.
 
 ## Related people
 
@@ -174,6 +188,7 @@ the tags (1 Chronicles 7:38). The father has no page of his own, since he is onl
 - [[Moses]] — who sent him
 - [[Judah]] — the tribe he goes for
 - [[Othniel]] — *Caleb's younger brother* (Judges 1:13; 3:9), and his son-in-law
+- [[Caleb (son of Hezron)]] — the other Caleb in Chronicles, perhaps the same man
 
 ## Themes associated
 

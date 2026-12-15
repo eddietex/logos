@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### *Shobal the father of Kiriath Jearim* — 1 Chronicles 2:50–53
+
+*Shobal the father of Kiriath Jearim* (2:50, 52) is a son of Hur, Caleb's son, and *the families of Kiriath Jearim:
+the Ithrites, the Puthites, the Shumathites, and the Mishraites; from them came the Zorathites and the Eshtaolites*
+(2:53). Chronicles gives the town where the ark stayed twenty years (1 Samuel 7:1–2) a Calebite ancestor, and makes it
+the mother clan of the people of Zorah and Eshtaol, the Danite towns of Judges 13 and 18. *Ira the Ithrite, Gareb the
+Ithrite*, two of David's thirty (2 Samuel 23:38), carry the name of one of its families. Shobal is also the name of a
+Horite chief of Seir (1:38–40); see [[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]]. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ### *Baale Judah* — 2 Samuel 6:2–4
 
 David goes *from Baale Judah, to bring up from there God's ark* (6:2), *mibbaʿălê yəhûḏâ* (WLC), and brings it *out of
@@ -83,12 +94,14 @@ Source: stored WEB Joshua 9:1–27.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 - [[The Gibeonite Deception]] — Joshua 9:1–27
 - [[The Announcement of Samson's Birth]] — Judges 13:25; Mahaneh Dan, which 18:12 places *behind Kiriath Jearim*.
+- [[The Clans of Hezron]] — 1 Chronicles 2:50–53; *Shobal the father of Kiriath Jearim*, and its families.
 
 ## Related places
 - [[Perez Uzzah]] — where the ark's first journey out of the town ended
 - [[Gibeon]]
 - [[Chephirah]]
 - [[Beeroth]]
+- [[Zorah]] and [[Eshtaol]] — whose families came from its families (1 Chronicles 2:53)
 
 ## Events here
 - Discovery of the cities and preservation under oath; labor assigned to the congregation and altar.

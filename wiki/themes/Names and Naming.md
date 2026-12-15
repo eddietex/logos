@@ -754,6 +754,18 @@ spellings — *Dara* for *Darda* (2:6), *Salma* for *Salmon* (2:11), *Shimea* fo
 initial *aleph* (2:13), *Jether* for *Ithra* (2:17) — and the patriarch is *Israel*, never Jacob (2:1). *Shua's
 daughter* at 2:3 is written with the consonants of *Bathshua*, David's wife, at 3:5. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The father of Ziph* — 1 Chronicles 2:18–55
+
+In Hezron's clans the same word, *ʾăḇî*, *father of*, names the father of a man and the father of a town: *Mesha … the
+father of Ziph*, *Mareshah the father of Hebron*, *Maon was the father of Beth Zur*, *Shobal the father of Kiriath
+Jearim*, *Salma the father of Bethlehem* (2:42–51). Towns are written as sons — Hebron has four sons, one of them
+Tappuah, and Bethlehem is a son of Salma (2:43, 54). That *father of* a town means its founder or leading clan is the
+usual reading, reported. The name of Bethlehem's old name, *Ephrath*, is a woman, Caleb's wife (2:19); *Caleb
+Ephrathah* is a place made of the husband's name and the wife's (2:24); and *Jabez* is a town (2:55) two chapters
+before it is a man whose mother named him for her pain (4:9). The man of 2:9, *Chelubai*, is *Caleb* at 2:18. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -997,6 +1009,7 @@ daughter* at 2:3 is written with the consonants of *Bathshua*, David's wife, at 
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; *Israel*, never *Jacob*; Hanoch with Enoch's name; Sheba and Dedan in two lines.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; nine names a letter apart from Genesis 36; a Saul in Edom; Timna among the sons.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17; *Achar, troubler*; five spellings against the sources.
+- [[The Clans of Hezron]] — 1 Chronicles 2:18–55; *the father of* a town; Ephrath a woman; Jabez a town.
 
 ## Related themes
 

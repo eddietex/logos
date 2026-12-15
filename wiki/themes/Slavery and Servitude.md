@@ -702,6 +702,15 @@ and then under Babylon. See [[Jehoahaz and Jehoiakim]],
 [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]. Source: stored WEB Exodus 3:7; 5:6; 2 Kings 17:3;
 23:33–24:1.
 
+### *Sheshan gave his daughter to Jarha his servant* — 1 Chronicles 2:34–35
+
+*Now Sheshan had no sons, but daughters. Sheshan had a servant, an Egyptian, whose name was Jarha. Sheshan gave his
+daughter to Jarha his servant as wife; and she bore him Attai* (2:34–35). An *ʿeḇeḏ*, a slave, becomes his master's
+son-in-law and the father of his line, which Chronicles follows for thirteen generations (2:36–41). Genesis 16 had the
+reverse: an Egyptian slave-girl given by her mistress to bear her master a son. Whether Jarha was freed the text does
+not say. The juxtaposition is the wiki's. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Adoram was over the men subject to forced labor*.
 - [[Ziba and Shimei]] — 2 Samuel 16:1–4; *the servant of Mephibosheth* made owner of his master's goods.
@@ -1032,6 +1041,8 @@ and then under Babylon. See [[Jehoahaz and Jehoiakim]],
 - [[The Fall of Samaria]] — 2 Kings 17:3–4; *Hoshea became his servant*; *bound him in prison*.
 - [[Envoys from Babylon]] — 2 Kings 20:18; *eunuchs in the palace of the king of Babylon*.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–35; 24:1; bound at Riblah; the taskmaster's verb; *became his servant three years*.
+- [[The Clans of Hezron]] — 1 Chronicles 2:34–35; an Egyptian slave given his master's daughter, and the line carried
+  through him.
 
 ## Related themes
 

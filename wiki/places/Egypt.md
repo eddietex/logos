@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *A servant, an Egyptian* — 1 Chronicles 2:34–35
+
+*Sheshan had a servant, an Egyptian, whose name was Jarha. Sheshan gave his daughter to Jarha his servant as wife*
+(2:34–35). Egypt is in Chronicles first as *Mizraim*, a son of Ham (1:8, 11; *miṣrayim* is the Hebrew name of Egypt), and here for the first time as the country of
+a man in Israel's register: an Egyptian slave, married into Jerahmeel's line, whose descendants are counted for
+thirteen generations. Chronicles does not comment. See [[Jarha]] and [[The Clans of Hezron]]. Source: stored WEB 1
+Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### *A young man of Egypt* — 1 Samuel 30:11–15
 
 David's men *found an Egyptian in the field* (30:11), *a young man of Egypt, servant to an Amalekite*, abandoned when
@@ -1092,6 +1100,7 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:26; *all the people … came to Egypt; for they were afraid of the Chaldeans*.
 - [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8, 11–12; *Mizraim*, Ham's second son, and father of seven peoples
+- [[The Clans of Hezron]] — 1 Chronicles 2:34; Jarha *an Egyptian*, Sheshan's slave and son-in-law.
 
 ## Related places
 

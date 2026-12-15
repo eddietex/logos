@@ -1464,6 +1464,14 @@ you, and your king whom you will set over yourselves, to a nation that you have 
 is there, and is fed there. Kings cites no such word. See [[Jehoiachin Released from Prison]] and [[Curses for Disobedience]]. Source: stored
 WEB Deuteronomy 28:36; 2 Kings 25:26–30. WEB Ezekiel 1:2 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### Clans as towns — 1 Chronicles 2:18–55
+
+Caleb son of Hezron's register is in large part a list of the towns of Judah's hill country — Ziph, Hebron, Maon, Beth
+Zur, Madmannah, Kiriath Jearim, Bethlehem, Tekoa — each with *a father* (2:24, 42–51). The land is held by being
+written into a family. And the land is also lost: Jair's twenty-three cities in Gilead and the sixty with Kenath are
+taken by Geshur and Aram (2:22–23), a loss no other book reports. See [[The Clans of Hezron]]. Source: stored WEB 1
+Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1984,6 +1992,7 @@ WEB Deuteronomy 28:36; 2 Kings 25:26–30. WEB Ezekiel 1:2 checked at bible-api.
 - [[The Temple Burned]] — 2 Kings 25:11–12, 21; the residue carried away, the poorest left; *So Judah was carried away captive out of his land*.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; *the people who were left in the land*; *Dwell in the land*; the people go to Egypt.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; the book ends in Babylon; the year counted from the captivity.
+- [[The Clans of Hezron]] — 1 Chronicles 2:18–55; towns with fathers; Jair's cities taken by Geshur and Aram.
 
 ## Related themes
 

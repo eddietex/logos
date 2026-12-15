@@ -81,3 +81,12 @@ said *Let's go up at once* (13:30), was given it (Joshua 14:13–14). David asks
 (2:2). The men of Judah anoint David king in Caleb's city (2:4). See [[David Anointed King over Judah]].
 Sources: stored WEB Numbers 13:22, 30; Deuteronomy 1:28; Joshua 14:13–14; 1 Samuel 25:3; 2 Samuel 2:1–4. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
+
+### 1 Chronicles 2:42–43 — Hebron in the line of the son of Hezron
+
+Chronicles gives Hebron to a different Caleb's family: *The sons of Caleb the brother of Jerahmeel were Mesha his
+firstborn, who was the father of Ziph; and the sons of Mareshah the father of Hebron. The sons of Hebron: Korah,
+Tappuah, Rekem, and Shema* (2:42–43). The Caleb of this page is *the son of Jephunneh*; the Caleb of 2:42 is *the son
+of Hezron* (2:18), *the brother of Jerahmeel*, and his register also holds Achsah (2:49). Whether the two are one is
+set out on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]]. See [[The Clans of Hezron]]. Source: stored
+WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

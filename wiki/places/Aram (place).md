@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### *Geshur and Aram took the towns of Jair* — 1 Chronicles 2:23
+
+Aram's first appearance in Chronicles as a power and not a son of Shem (1:17): *Geshur and Aram took the towns of Jair
+from them, with Kenath, and its villages, even sixty cities* (1 Chronicles 2:23). The verse does not say which Aramean
+kingdom, or when. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.
+
 ### *Geshur in Syria* — 2 Samuel 15:8
 
 Absalom places [[Geshur]] *in Aram* (*baʾărām*, 15:8, WLC), where he says he vowed to serve Yahweh if he was brought
@@ -253,6 +260,7 @@ WEB Jeremiah 35:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[Ahaz King of Judah]] — 2 Kings 16:5–9; Rezin's siege; Elath; Damascus taken.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Syrians*
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17; Shem's fifth son, with no heading for his own sons
+- [[The Clans of Hezron]] — 1 Chronicles 2:23; with Geshur, takes the towns of Jair.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·

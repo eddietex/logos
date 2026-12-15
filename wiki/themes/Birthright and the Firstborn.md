@@ -267,6 +267,15 @@ reported, not adopted. See [[Elijah Taken Up to Heaven]] and [[Loved and Hated -
 Deuteronomy 21:17; 2 Kings 2:9–12. WEB Zechariah 13:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
 
+### *Jerahmeel the firstborn of Hezron* — 1 Chronicles 2:25
+
+Chronicles gives Hezron's three sons out of order and in an arrangement: Ram, the second son, first (2:10–17); then
+Caleb, the third (2:18–24); then *Jerahmeel the firstborn of Hezron* (2:25–41); then Caleb again (2:42–55). The
+firstborn's line stands at the centre, not the head. The firstborns inside it are named as such — *Ram the firstborn*
+of Jerahmeel (2:25, 27), *Mesha his firstborn*, Caleb's (2:42), *Hur, the firstborn of Ephrathah* (2:50) — and none of them is the son whose line the book follows furthest. The arrangement is the wiki's description; the text names no pattern. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -440,6 +449,8 @@ morphhb), all 39 files, 2026-12-12.
 - [[The Death of Adonijah]] — 1 Kings 2:15, 22; *the kingdom was mine*; *he is my elder brother*.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *Abiram his firstborn … his youngest son Segub*.
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:9, 12; *a double portion of your spirit*, the firstborn's share; *My father, my father*.
+- [[The Clans of Hezron]] — 1 Chronicles 2:25; Hezron's firstborn given second, between the halves of the youngest's
+  line.
 
 ## Related themes
 

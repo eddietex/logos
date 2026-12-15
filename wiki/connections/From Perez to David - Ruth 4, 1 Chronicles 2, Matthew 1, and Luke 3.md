@@ -76,3 +76,11 @@ sons by number. Two details are added. Chronicles takes Ram, Hezron's second son
 Chelubai (Caleb) wait for 2:18–55. And Jesse's name at 2:13 is written *ʾîšay*, with an *aleph*, the only such spelling
 in the WLC, one word after *yišāy* at 2:12. The count of Jesse's sons, seven against 1 Samuel's eight, has its own page,
 [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 2:51, 54 — a second Salma
+
+*Salma the father of Bethlehem* (2:51; *The sons of Salma: Bethlehem…*, 2:54) is spelled *śalmāʾ*, as Boaz's father is
+at 2:11, and the lemma is found only in these three verses. The second Salma is a son of Hur, Caleb's son by Ephrath,
+and not of Nahshon. Both are tied to Bethlehem. Chronicles gives them different fathers in one chapter and does not
+join them. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-14.

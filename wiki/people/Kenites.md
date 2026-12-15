@@ -76,6 +76,17 @@ collectively; it does not identify Kain with Cain of Genesis 4.
 
 Source: stored WEB Numbers 23:27–24:25.
 
+## In 1 Chronicles 2
+
+*The families of scribes who lived at Jabez: the Tirathites, the Shimeathites, and the Sucathites. These are the
+Kenites who came from Hammath, the father of the house of Rechab* (2:55). The Kenites, who went up with Judah from the
+city of palm trees (Judges 1:16), are written into Judah's register as the last families of Hezron's clans, and their
+ancestor is a man, Hammath, *the father of the house of Rechab*, Jehonadab's house (2 Kings 10:15). It is the first
+time a genealogy of Israel counts them. Whether they are counted as Judahites by descent or as clans settled among
+Judah the verse does not say. Chapter 2 of Chronicles ends on them: its last word is *Rechab*. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ## Timeline / key events
 
 - Numbers 23:27–24:25 — named in Balaam’s oracle, not a separate narrated encounter.
@@ -84,6 +95,8 @@ Source: stored WEB Numbers 23:27–24:25.
 - 1 Samuel 27:10 — *The South of the Kenites*, falsely named by David to Achish as a raid target —
   [[David Among the Philistines at Ziklag]]
 - Their cities sent a share of the Amalekite plunder by David — 1 Samuel 30:29, [[David Recovers the Captives of Ziklag]]
+- Counted among Hezron's clans, *who came from Hammath, the father of the house of Rechab* — 1 Chronicles 2:55, —
+  [[The Clans of Hezron]]
 
 ## Appears in
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:29; *the cities of the Kenites*, sent a share of the Amalekite plunder.
@@ -95,6 +108,7 @@ Source: stored WEB Numbers 23:27–24:25.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:16; *the children of the Kenite, Moses' brother-in-law*, settle with Judah.
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
 - [[The Song of Deborah]] — Judges 5:24; Jael, *the wife of Heber the Kenite*, blessed.
+- [[The Clans of Hezron]] — 1 Chronicles 2:55; the families of scribes at Jabez, *the Kenites who came from Hammath*.
 
 ## Related people
 - [[Heber the Kenite]] — the household that separated (Judges 4:11).
@@ -103,6 +117,7 @@ Source: stored WEB Numbers 23:27–24:25.
 - [[Saul]] — who warns them to leave the Amalekites (1 Samuel 15:6).
 - [[David]] — who falsely claims to Achish to have raided them (1 Samuel 27:10) and later sends them spoil (30:29).
 - [[The Jerahmeelites]] — named beside them in David's cover story (27:10) and spoil list (30:29).
+- [[Jehonadab (son of Rechab)]] — of *the house of Rechab* (2:55)
 
 ## Themes associated
 - [[Kingship and Empire]]

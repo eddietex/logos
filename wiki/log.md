@@ -42505,3 +42505,102 @@ Versification: WEB and WLC agree in 2:1–17. The Septuagint was not consulted. 
 17:12–14; 2 Samuel 2:18; 17:25; 1 Kings 4:31; 18:17–18; 1 Chronicles 2:1–17, 50–51, 54; 3:5; 4:1, 21; 5:1–2, 11, 23, 25;
 6:1, 33, 44, 63, 77; 7:1, 6, 13–14, 20, 30; 8:1; 9:1, 3; 10:13; 12:18, 35; 15:17, 24; 16:13, 17; 27:18–19, 22).
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-14] ingest | 1 Chronicles 2.18-55 — The Clans of Hezron
+
+Unattended (`/ingest auto`). The seventh pericope of [[1 Chronicles]] (7 / 52): Hezron's other two sons, in the order
+Caleb (2:18–24), Jerahmeel (2:25–41), Caleb again (2:42–55). Caleb son of Hezron's wives Azubah and Ephrath and the line
+Hur–Uri–Bezalel (2:18–20); Hezron's marriage at sixty to Machir's daughter, Segub, Jair's twenty-three cities and their
+loss to Geshur and Aram (2:21–23); Hezron's death in *Caleb Ephrathah* and Ashhur born after it (2:24); Jerahmeel's line,
+Atarah, two men *died without children*, Sheshan and Jarha the Egyptian, thirteen generations to Elishama (2:25–41);
+Caleb's towns, two concubines, Achsah (2:42–49); Hur's sons, the fathers of Kiriath Jearim, Bethlehem, and Beth Gader,
+and the families down to the Kenites and *the house of Rechab* (2:50–55). New passage [[The Clans of Hezron]]; new people
+[[Caleb (son of Hezron)]], [[Ephrath (wife of Caleb)]], [[Sheshan]], and [[Jarha]]; new places [[Netophah]] and
+[[Jabez (place)]]; new connections [[Two Calebs - The Son of Hezron and the Son of Jephunneh]] (`tension`, files under
+T) and [[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]] (`parallel`, files under S).
+
+Revised: people [[Hezron (son of Perez)]], [[The Jerahmeelites]], [[Caleb (son of Jephunneh)]],
+[[Hur (grandfather of Bezalel)]], [[Uri]], [[Bezalel]], [[Machir (son of Manasseh)]], [[Jair (son of Manasseh)]],
+[[Achsah]], [[Salmon]], [[Kenites]], and [[Jehonadab (son of Rechab)]] (an *In 1 Chronicles 2* paragraph, and appears-in,
+timeline, and related-people bullets as the verse warrants), and [[Hur (companion of Moses)]] (a paragraph only: not in
+the passage); places [[Gilead]], [[Havvoth Jair]], [[Kenath]], [[Geshur]], [[Aram (place)]], [[Tekoa]], [[Egypt]],
+[[Ziph (hill country)]], [[Ziph (Negev)]], [[Mareshah]], [[Hebron]], [[Beth Tappuah]], [[Maon]], [[Beth Zur]],
+[[Madmannah]], [[Gibeah (Judah)]], [[Kiriath Jearim]], [[Bethlehem]], [[Zorah]], and [[Eshtaol]] (a section at the head
+of the overview and an appears-in bullet each); themes [[Names and Naming]], [[Marriage]], [[The Nations]],
+[[Slavery and Servitude]], [[Life and Death]], [[Land and Sojourning]], and [[Birthright and the Firstborn]] (a section
+and a key passage each); connections
+[[The Villages of Jair - Numbers 32.41, Deuteronomy 3.14, Joshua 13.30, and Judges 10.4]],
+[[Jonadab the Son of Rechab - 2 Kings 10.15-23 and Jeremiah 35]] (its *not yet ingested* entry for 2:55 now linked),
+[[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]],
+[[Hobab and the Kenites - Numbers 10, Judges 1 and 4, and 1 Samuel 15]],
+[[Achsah and the Springs - Joshua 15 and Judges 1]],
+[[From Perez to David - Ruth 4, 1 Chronicles 2, Matthew 1, and Luke 3]], and
+[[Rachel Weeping - Her Grave, Ramah, and Bethlehem]] (a closing section each); passage
+[[The Sons of Israel and the Line to David]] (forward reference to 2:18–55 linked; Chelubai's promised page linked);
+book page [[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (7 / 52); people (four new rows, in A–E, F–M, and N–Z; twelve extended); places (two new rows,
+twenty extended); themes (seven extended); connections (two new rows, in O–S and T–Z; seven extended); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 691 passages, 701 people, 726 places, 88 themes, 1539
+connections).
+
+**Contradiction flagged (new)**: *The son of Sheshan: Ahlai* (2:31) against *Sheshan had no sons, but daughters* (2:34),
+in one register. Recorded on the passage and on [[Sheshan]]; three readings reported (Ahlai the daughter of 2:35; a son
+of the marriage counted as Sheshan's; two registers not harmonized), none adopted. That *Zabad the son of Ahlai* (11:41)
+belongs to Jarha's line, where Zabad is Attai's grandson (2:36), is reported, not adopted.
+
+**Tension flagged (new page)**: Achsah, *the daughter of Caleb*, at the end of the line of Caleb son of Hezron (2:49),
+against Achsah daughter of Caleb son of Jephunneh (Joshua 15:16–17; Judges 1:12–13), whom Chronicles gives three sons and
+no daughter (4:15); and Hebron, Ziph, and Maon in the son of Hezron's line, against Hebron as the son of Jephunneh's
+inheritance (Joshua 14:13–14). Recorded on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], both Caleb pages,
+and [[Achsah]]; three readings reported, none adopted. Two pages kept, because 2:18–20 makes the son of Hezron Bezalel's
+great-grandfather, three generations above the son of Jephunneh's contemporary.
+
+**Counts extended, not reconciled**: Jair's cities — twenty-three in Gilead and sixty with Kenath (2:22–23), added to
+sixty (Deuteronomy 3:4; Joshua 13:30; 1 Kings 4:13) and thirty (Judges 10:4) on the Jair connection. The loss to Geshur
+and Aram is told nowhere else.
+
+**Not counted as a contradiction**: 2:50 *bᵉnê ḵālēḇ ben-ḥûr*, *son of Hur* in the singular, which with the WEB's commas
+could make Caleb Hur's son against 2:19; read with 4:4, *These are the sons of Hur, the firstborn of Ephrathah*, as a
+heading for Hur's sons. Recorded on the passage and on [[Hur (grandfather of Bezalel)]].
+
+Judgment calls: boundary 2:18–55 as planned. The WLC has no break at 2:17/18 (its paragraph runs 2:8–20) and
+*sᵉṯûmôt* after 2:20, 26, 30, 32, 46, 49, 53, 55; the pericope was not split at 2:41 because Caleb's line is divided
+around Jerahmeel's and a split would separate its halves. No boundary redrawn. Title kept from the plan; checked against
+all passage titles, no collision. Person pages created for Caleb son of Hezron (promised in the last ingest), Ephrath
+(her name's identity with Bethlehem's old name is the pericope's most consequential detail), Sheshan (a contradiction to
+hold), and Jarha (the one narrative clause in the register); no page for the other names, about seventy, which are names
+in a list with no story in the books read — including Shobal, who returns at 4:1–2 and may earn one there, and Ashhur,
+at 4:5. *Ephrath (wife of Caleb)* is qualified though no bare `Ephrath` page exists, since Genesis' Ephrath lives on
+[[Bethlehem]] and [[Rachel's Tomb]] and a bare person page would read as the place. **[[Jabez (place)]] is qualified from
+the start**: Jabez is a man at 4:9–10, so under the person-and-place rule neither page may take the bare name; creating
+the place as `Jabez (place)` now means the man will be `Jabez (person)` and no rename is needed. *Hammath* of 2:55 is a
+man and the morphhb gives him a different homonym number (2575 b) from the Naphtali town [[Hammath]] (2575 a); no person
+page, and the town page was not revised. *Hebron*, *Tappuah*, *Mareshah*, *Maon*, and the other towns written as sons
+were linked to their place pages and given no person pages, so no person-and-place collision arises. Which Ziph (hill
+country, likelier) and which Tappuah ([[Beth Tappuah]] near Hebron, or [[Tappuah (lowland)]]) are not settled, and the
+pages say so; *Gibea* (2:49) is its own lemma and is linked to [[Gibeah (Judah)]] only as a possibility. [[Netophah]] got
+a place page because the Netophathites recur (2 Samuel 23; 2 Kings 25; 1 Chronicles 9, 11, 27). Pages listed on the
+passage as *not in the passage* — [[Azubah (daughter of Shilhi)]], [[Jair (the Gileadite)]], [[Segub (son of Hiel)]],
+[[Ram (son of Hezron)]], [[Mesha (king of Moab)]], [[The Thirty]], [[Hammath]] — were not revised.
+
+Reported, not adopted: *the father of* a town as founder or leading clan; the Greek reading of 2:24 (Caleb going in to
+Ephrathah; the Septuagint was not consulted); the readings of Sheshan's Ahlai; Zabad son of Ahlai in Jarha's line;
+Seir's names as traces of absorbed southern clans; Danite towns left to Judahite clans; whether *scribes* at 2:55 is a
+profession or a clan name. Marked as the wiki's: the Ram–Caleb–Jerahmeel–Caleb arrangement with the firstborn at the
+centre; Jair of Judah by his father's father and of Manasseh by his father's mother; the Hagar and Deuteronomy 23
+juxtapositions with Jarha; that Jerahmeel's line names no town; that chapter 2 opens on a Canaanitess and closes on
+*Rechab*.
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 2:18–55 word by word. 2:55 written *yšbw*,
+read *yōšᵉḇê*; 2:48 masculine *yālaḏ* with Maacah as subject; 2:42 *mêšāʿ* (4337) against the Moabite king's *mêšaʿ*
+(4338). Lemmas as listed in the passage's Notes, among them 672 (Ephrath/Ephrathah) in nine verses; 3613 (*Caleb
+Ephrathah*), 3408 (Jerioth), 5851 (Atarah), 3398 (Jarha), 1388 (Gibea), 2679 and 2680 (Menuhoth, Manahathites) only here;
+304 (Ahlai) only 2:31 and 11:41; 208, 7732, 4506 (Onam, Shobal, Manahath) in Genesis 36 and 1 Chronicles 1–2; 3258
+(Jabez) 2:55; 4:9, 10; 5608 (*sōp̄ēr*) first in the book at 2:55; 3068 in 1 Chronicles 1–4 only at 2:3, and 430 first at
+4:10, so God is not named in the pericope. Versification: WEB and WLC agree in 2:18–55. WEB from the stored books
+(Genesis 16:1–3; 25:4; 35:16, 19; 36:5, 11, 15, 20–23, 42; 46:12; Exodus 31:2; Numbers 13:6; 26:21, 29; 32:12, 39–42;
+Deuteronomy 3:4, 13–14; 23:7–8; Joshua 13:30–31; 14:6, 14; 15:13–17, 24, 31, 33–34, 44, 53–59; Judges 1:12–13, 16;
+4:11; 10:3–4; 13:2, 25; 18:2, 11; Ruth 4:11; 1 Samuel 6:21; 7:1–2; 17:12; 27:10; 30:29; 2 Samuel 23:28–29, 38;
+1 Kings 4:13; 22:42; 2 Kings 10:15; 25:23; 1 Chronicles 1:8, 11, 35–40, 53; 2:18–55; 3:1–9; 4:1–5, 9–10, 13, 15; 9:16;
+11:30, 40–41; 18:16; 27:13, 15). Micah 5:2 and Psalm 132:6 from the WLC only. `scripts/link-check.sh` clean (baseline
+49 not-yet-started book pages).

@@ -36,6 +36,14 @@ spelling beside Ruth's *śalmâ* (4:20) and *śalmôn* (4:21); the WEB keeps *Sa
 and 2:54, *Salma the father of Bethlehem*, in Caleb's line (not yet ingested); whether that is the same man is not
 settled. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+2:51 and 2:54 are now ingested: *Salma the father of Bethlehem* and *The sons of Salma: Bethlehem, the
+Netophathites…*. The spelling, *śalmāʾ*, is the one 2:11 gives Boaz's father, and in the WLC the lemma stands only in
+these three verses. But the Salma of 2:51 is a son of Hur, Caleb's son, and the Salma of 2:11 a son of Nahshon: the
+same chapter gives them different fathers. Both are tied to Bethlehem, one as the father of Boaz of Bethlehem, the
+other as *the father of Bethlehem*. Chronicles does not join them, and the wiki does not; the question noted above
+stays open. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Son of Nahshon, father of Boaz — Ruth 4:20–21; 1 Chronicles 2:11 (*Salma*)
@@ -46,6 +54,8 @@ settled. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 
 ## Appears in
 - [[The Generations of Perez]] — Ruth 4:20–21; *Salmah* and *Salmon* in the Hebrew.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:11; *Salma*.
+- [[The Clans of Hezron]] — 1 Chronicles 2:51, 54; not this man: *Salma the father of Bethlehem*, son of Hur, spelled
+  as Salmon is at 2:11.
 
 ## Related people
 - [[Nahshon]] — his father

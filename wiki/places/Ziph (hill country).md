@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *Mesha … the father of Ziph* — 1 Chronicles 2:42
+
+*The sons of Caleb the brother of Jerahmeel were Mesha his firstborn, who was the father of Ziph* (2:42). Chronicles
+does not say which Ziph. The register sets it beside Hebron, Maon, and Beth Zur (2:42–45), the towns of the hill
+country around this Ziph (Joshua 15:55), which makes this one the likelier; the Negev Ziph of Joshua 15:24,
+[[Ziph (Negev)]], is not excluded. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 A town of Judah's inheritance, listed among the third group of the hill country (Joshua 15:55), one of the *ten cities with their villages* of the third hill-country group (55–57). The list is an allotment register: no event, inhabitant, or capture is narrated here.
 
 The second Ziph of the list; see [[Ziph (Negev)]] (24).
@@ -49,6 +57,8 @@ camp at night with [[Abishai]] to take the king's spear and water jar (26:3–12
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:15–24; Jonathan finds David *in the wood*; the Ziphites inform on him.
 - [[David Saves Keilah]] — 1 Samuel 23:14; *the wilderness of Ziph*, where David stays in the strongholds.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Clans of Hezron]] — 1 Chronicles 2:42; *Mesha his firstborn, who was the father of Ziph* — which Ziph is not
+  said; this one the likelier.
 
 ## Related places
 - [[Carmel (Judah)]] · [[Jutah]] — listed beside it (15:55).

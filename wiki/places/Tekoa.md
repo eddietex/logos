@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### *Ashhur the father of Tekoa* — 1 Chronicles 2:24
+
+Now ingested: *After Hezron died in Caleb Ephrathah, Abijah Hezron's wife bore him Ashhur the father of Tekoa* (2:24).
+Tekoa's ancestor in Chronicles is a son born after his father's death, and his two wives are named at 4:5 (not yet
+ingested). *The father of Tekoa* is read as the town's founder or leading clan, as with the other towns of Hezron's
+register (reported, not adopted). See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### Where Joab found a wise woman — 2 Samuel 14:2
 
 *Joab sent to Tekoa, and brought a wise woman from there* (14:2). *Wayyišlaḥ yôʾāḇ təqôʿâ* (WLC). In the books stored
@@ -35,6 +43,7 @@ Source: stored WEB 2 Samuel 14:2, 4, 9; 23:26. WEB 2 Chronicles 11:5–6; 20:20;
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:26; *Ira the son of Ikkesh the Tekoite*.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:2, 4, 9; Joab brings the wise woman from there.
+- [[The Clans of Hezron]] — 1 Chronicles 2:24; *Ashhur the father of Tekoa*, born after Hezron's death.
 
 ## Related places
 - [[Bethlehem]] — named with it among Rehoboam's cities (2 Chronicles 11:6)

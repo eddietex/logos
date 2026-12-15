@@ -135,3 +135,12 @@ road home from the anointing: the first of three signs, where two men will tell 
 that road began is not stated, since the city of chapter 9 is unnamed, so the verse does not fix the tomb's place
 any more exactly. See [[Rachel's Tomb]] and [[Zelzah]]. Sources: stored WEB 1 Samuel 10:2; Hebrew WLC (`1Sam.xml`),
 2026-11-17.
+
+### 1 Chronicles 2:19, 24, 50 now ingested
+
+Reading 2 above cites these verses. Ingested, they say: *Caleb married Ephrath, who bore him Hur* (2:19); *after
+Hezron died in Caleb Ephrathah* (2:24), a place-name found only here; and *Hur, the firstborn of Ephrathah*, whose son
+is *Salma the father of Bethlehem* (2:50–51; compare 4:4). The morphhb tags the woman and the place of Genesis 35:16,
+19 as one lemma (672). The verses make Ephrath a clan name as well as a place, which is what reading 2 needs; they do
+not place an Ephrath in Benjamin. See [[Ephrath (wife of Caleb)]] and [[The Clans of Hezron]]. Source: stored WEB 1
+Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

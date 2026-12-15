@@ -799,6 +799,16 @@ sisters Zeruiah and Abigail, the second with a husband called *Jether the Ishmae
 named, as none is in Ruth 4:18–22. The royal line in Chronicles begins with a Canaanite marriage and a daughter-in-law,
 and says so in two words. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Wives, concubines, and a slave son-in-law — 1 Chronicles 2:18–55
+
+Eleven women are named or described in 2:18–55, more than in any earlier passage of the book, and the marriages are of
+every kind the chapter can hold. Caleb son of Hezron has Azubah, perhaps Jerioth, and after Azubah's death Ephrath,
+and two concubines, Ephah and Maacah (2:18–19, 46–49). Hezron, at sixty, takes Machir's daughter, a woman of Manasseh,
+and after his death another wife, Abijah, bears his son (2:21, 24). Jerahmeel has *another wife, whose name was
+Atarah* (2:26). And Sheshan, with no sons, *gave his daughter to Jarha his servant as wife* (2:35): an Egyptian slave
+married into Judah by his master, to carry the line. None of it is commented on. See [[The Clans of Hezron]]. Source:
+stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1070,6 +1080,8 @@ and says so in two words. See [[The Sons of Israel and the Line to David]]. Sour
 - [[The Sons of Abraham]] — 1 Chronicles 1:32; Keturah *Abraham's concubine*, and the other two women of his house not named.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Esau's wives and every mother dropped; Timna and Mehetabel kept.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3–4, 16–17; Shua's daughter, Tamar, Zeruiah, Abigail.
+- [[The Clans of Hezron]] — 1 Chronicles 2:18–55; Hezron at sixty; Caleb's wives and concubines; Sheshan's daughter
+  given to his slave.
 
 ## Related themes
 

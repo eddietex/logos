@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Geshur and Aram took the towns of Jair* — 1 Chronicles 2:23
+
+Geshur appears in Chronicles first as a conqueror: *Geshur and Aram took the towns of Jair from them, with Kenath, and
+its villages, even sixty cities* (1 Chronicles 2:23). Deuteronomy 3:14 had Jair take Argob *to the border of the
+Geshurites and the Maacathites*; Chronicles reports the border crossed the other way. The verse does not say when.
+Geshur is next named at 3:2, *Talmai king of Geshur*, Absalom's grandfather (not yet ingested). See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ### *Geshur in Syria* — 2 Samuel 15:8
 
 Absalom says he made his vow *while I stayed at Geshur in Syria* (*biḡšûr baʾărām*, 15:8, WLC): *If Yahweh shall indeed
@@ -84,6 +93,7 @@ Source: stored WEB Joshua 12–21 and Deuteronomy 3 at the verses cited. No mode
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Land That Remains]] — Joshua 13:1–7.
 - [[The Kings Struck Down]] — Joshua 12:1–24
+- [[The Clans of Hezron]] — 1 Chronicles 2:23; with Aram, takes the towns of Jair.
 
 ## Related places
 - [[Maacath]] — always paired with it on Bashan's border. · [[Bashan]] · [[Argob]]

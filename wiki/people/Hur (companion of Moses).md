@@ -43,6 +43,14 @@ appearance or a new action by the companion.
 
 See [[Bezalel's Workmen and the Surplus]].
 
+## In 1 Chronicles 2
+
+1 Chronicles 2:19–20, 50 is now ingested, and does not change the question above. Chronicles gives Bezalel's
+grandfather parents, Caleb son of Hezron and Ephrath, and three more sons, the fathers of Kiriath Jearim, Bethlehem,
+and Beth Gader; it says nothing of Moses, Aaron, or Amalek. Whether he is the Hur of the hill remains unresolved, and
+this man is not counted as in the pericope. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Goes up the hill with Moses and Aaron during the battle with Amalek; holds up one of Moses' hands until sunset —

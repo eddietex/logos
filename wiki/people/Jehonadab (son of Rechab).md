@@ -50,6 +50,15 @@ Source: stored WEB 1 Kings 20:33; 2 Kings 10:12–17, 23. WEB Jeremiah 35:1–19
 bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-12: lemmas 3082 and 3122 for the two spellings.
 
+## In 1 Chronicles 2
+
+1 Chronicles 2:55, quoted above from the WEB, is now ingested: *These are the Kenites who came from Hammath, the
+father of the house of Rechab*. In the register, Rechab's house descends from Hammath, a man named only here (the
+morphhb distinguishes him from the Naphtali town, [[Hammath]]), and is counted among the families of scribes at Jabez,
+the last of Hezron's clans. Chronicles does not name Jehonadab. Whether Rechab here is the father of Jehonadab or the
+clan's older ancestor the text does not settle. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 - Meets Jehu on the road to Samaria; *Is your heart right?*; gives his hand; taken into the chariot to *see my zeal for
   Yahweh* — 2 Kings 10:15–16, [[The Slaughter of Ahab's House]]
@@ -62,6 +71,8 @@ bible-api.com (`translation=web`), 2026-12-12; not stored. Hebrew WLC (OpenScrip
 - [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]]
 - [[Greet No One on the Way - 2 Kings 4.29 and Luke 10.4]] — Jehu *greeted* him (10:15)
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:23; goes into the house of Baal with Jehu.
+- [[The Clans of Hezron]] — 1 Chronicles 2:55; not named: *the house of Rechab*, among the Kenites of Judah's
+  register.
 
 ## Related people
 - [[Jehu (son of Nimshi)]] — who asks after his heart and takes him into the chariot (10:15–16)

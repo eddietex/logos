@@ -60,3 +60,11 @@ The man who took Kiriath Sepher is raised up as the first judge in [[Othniel the
 3:9 repeats *ʾăḥî kālēb haqqāṭōn mimmennû* exactly as 1:13 (WLC), so the uncle/nephew question is
 neither settled nor changed. Joshua 15 does not mention his later role. Source: stored WEB Judges 3:9;
 Hebrew WLC.
+
+### 1 Chronicles 2:49 — a third mention, without the springs
+
+*And the daughter of Caleb was Achsah* (2:49). Chronicles names her once, at the end of the line of Caleb *son of
+Hezron*, with no request, no field, no springs, and no husband. Joshua and Judges call her father *Caleb the son of
+Jephunneh*, and Chronicles gives that Caleb three sons and no daughter (4:15, not yet ingested). The tension is on
+[[Two Calebs - The Son of Hezron and the Son of Jephunneh]]. See [[The Clans of Hezron]]. Source: stored WEB 1
+Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

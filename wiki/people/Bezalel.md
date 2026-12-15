@@ -88,6 +88,15 @@ Proverbs 2:6. See
 [[Wisdom, Understanding, and Knowledge - The Builder's Gifts in Proverbs, Exodus, and Kings]] and
 [[Through Wisdom a House Is Built]].
 
+## In 1 Chronicles 2
+
+*Hur became the father of Uri, and Uri became the father of Bezalel* (2:20). Chronicles gives the craftsman a
+great-grandfather, Caleb son of Hezron, and a great-grandmother, Ephrath (2:18–19), and so places him four generations
+from Hezron, who went down into Egypt with Jacob (Genesis 46:12). His name returns once more in Chronicles, at the
+bronze altar *that Bezalel the son of Uri, the son of Hur, had made*, before the tabernacle at Gibeon (2 Chronicles
+1:5; WLC; not yet ingested). See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - [[The Furnishings Made]] — Exodus 37:1–29; named as the ark maker; furnishings made.
@@ -98,6 +107,7 @@ Proverbs 2:6. See
   [[Bezalel, Oholiab, and the Sabbath Sign]].
 - [[Bezalel's Workmen and the Surplus]] — Exodus 35:30–36:7; Publicly announced, equipped to teach,
   and summoned with the wider workforce.
+- His line traced back through Hur to Caleb son of Hezron — 1 Chronicles 2:18–20 — [[The Clans of Hezron]]
 
 ## Appears in
 
@@ -120,6 +130,7 @@ Proverbs 2:6. See
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:4; not named. *So he made the lamp stand* has no stated subject, and Exodus 37:17 reports the making under him.
 - [[Hiram's Bronze Work]] — 1 Kings 7:14; not named; Hiram is *filled with wisdom and understanding and skill*,
   Bezalel's three gifts.
+- [[The Clans of Hezron]] — 1 Chronicles 2:20; the line of Exodus 31:2, taken back to Hezron.
 
 ## Related people
 
@@ -129,6 +140,7 @@ Proverbs 2:6. See
 - [[Moses]] — receives the command.
 - [[Judah]] — ancestor whose name identifies his tribe.
 - [[Hiram (bronze worker)]] — filled with the same three gifts for the temple's bronze (1 Kings 7:14).
+- [[Caleb (son of Hezron)]] and [[Ephrath (wife of Caleb)]] — his great-grandparents (2:19)
 
 ## Themes associated
 

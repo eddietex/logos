@@ -1179,6 +1179,17 @@ The genealogy of Judah, in its first and last verses of this pericope, gives two
 wife *the Canaanitess* (2:3) and Amasa's father *Jether the Ishmaelite* (2:17), where 2 Samuel 17:25 has *Ithra the
 Israelite*. Neither is commented on. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### An Egyptian, the Kenites, and Seir's names — 1 Chronicles 2:18–55
+
+Hezron's clans take in outsiders, and say nothing about it. *Sheshan had a servant, an Egyptian,
+whose name was Jarha*, and his descendants are counted thirteen generations (2:34–41). Three names of a Horite
+household of Seir, Shobal, Manahath, and Onam (1:40), return twenty verses later as clans of Judah (2:26, 50–54). And
+the chapter ends on *the Kenites who came from Hammath, the father of the house of Rechab* (2:55). With *the
+Canaanitess* (2:3) and *Jether the Ishmaelite* (2:17), chapter 2 names four peoples beside Israel in Judah's line.
+Geshur and Aram are here too, as the powers that took the towns of Jair (2:23). See
+[[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]]. See [[The Clans of Hezron]]. Source: stored WEB 1
+Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1591,6 +1602,7 @@ Israelite*. Neither is commented on. See [[The Sons of Israel and the Line to Da
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–33; the Arabian peoples of Genesis 25 kept as Abraham's sons, without their villages or territory.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Edom's genealogy, kings, and chiefs, and the Horites without their name.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3, 17; *the Canaanitess* and *the Ishmaelite*.
+- [[The Clans of Hezron]] — 1 Chronicles 2:18–55; Jarha the Egyptian; Seir's names; the Kenites; Geshur and Aram.
 
 ## Related themes
 

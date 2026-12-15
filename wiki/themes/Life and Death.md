@@ -1394,6 +1394,15 @@ Judah's firstborn, was wicked in Yahweh's sight; and he killed him* (2:3). Genes
 *killed*; Chronicles leaves it to the clause before. Onan, whose death Genesis 38:10, 46:12, and Numbers 26:19 all give,
 is counted among *the sons of Judah … five* (2:4) and given no death. The observation is the wiki's. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Died without children* — 1 Chronicles 2:18–55
+
+The deaths in Hezron's clans are four, and none has a cause. *Azubah died* (2:19), the first woman's death in the
+book. *After Hezron died in Caleb Ephrathah*, a son is born to him (2:24): the first death in Israel's line in the
+book that is not a killing, and life after it. And twice, *wayyāmāṯ … lōʾ bānîm*, *he died, no sons*: Seled (2:30) and
+Jether (2:32), lines recorded at the point where they end. Sheshan, who *had no sons, but daughters*, keeps his line
+alive through a daughter and a slave (2:34–35). God is not named in the pericope. See [[The Clans of Hezron]]. Source:
+stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1941,6 +1950,8 @@ is counted among *the sons of Judah … five* (2:4) and given no death. The obse
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; Genesis 5's register of deaths given without a death, or an age, or a life.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:44–51; the first eight deaths in the book, all kings of Edom, in two words each.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; Er's death, the first in Israel's line in the book; Onan given none.
+- [[The Clans of Hezron]] — 1 Chronicles 2:19, 24, 30, 32, 34; Azubah and Hezron die; two men *died without children*;
+  a son after his father's death.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

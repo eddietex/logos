@@ -93,6 +93,22 @@ contradiction recorded, not resolved — and the passage ends on David's sisters
 [[Gathered from Seven Books - The Sources of 1 Chronicles 2.1-17]] and
 [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]].
 
+[[The Clans of Hezron]] (2:18–55) goes back for Hezron's other two sons and gives their lines in an order of the
+book's own — Caleb, Jerahmeel, Caleb again — so that the firstborn's line stands between the two halves of the
+youngest's, and David's line, already given, at the front. Caleb son of Hezron, *Chelubai* at 2:9, marries Ephrath,
+whose name is everywhere else Bethlehem's old name, and is the great-grandfather of Bezalel; his register is mostly
+towns — *the father of Ziph*, *the father of Hebron*, *the father of Beth Zur*, *the father of Kiriath Jearim*, *the
+father of Bethlehem* — and ends *and the daughter of Caleb was Achsah* (2:49), the daughter Joshua gives to Caleb son
+of Jephunneh: a tension recorded, not resolved. Hezron marries Machir's daughter at sixty, the only age in chapters
+1–9, and so gives Jair of Havvoth Jair a Judahite grandfather; *Geshur and Aram took the towns of Jair* (2:23) is told
+nowhere else. Hezron dies in *Caleb Ephrathah*, and a son is born after his death. In Jerahmeel's line two men *died
+without children*, and *The son of Sheshan: Ahlai* (2:31) stands against *Sheshan had no sons, but daughters* (2:34),
+a contradiction flagged; Sheshan gives his daughter to his Egyptian slave Jarha, and the line runs thirteen
+generations. Three names of a Horite household of chapter 1 — Shobal, Manahath, Onam — return as clans of Judah, and
+the chapter ends on *the Kenites who came from Hammath, the father of the house of Rechab*. God is not named. See
+[[Two Calebs - The Son of Hezron and the Son of Jephunneh]] and
+[[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -132,7 +148,7 @@ merge, or reorder them freely.
 ### The tribes of Israel (2–9)
 
 - [x] [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17
-- [ ] The Clans of Hezron — 1 Chronicles 2:18–55
+- [x] [[The Clans of Hezron]] — 1 Chronicles 2:18–55
 - [ ] David's Sons in Hebron and Jerusalem — 1 Chronicles 3:1–9
 - [ ] The Kings of Judah and the Line After the Exile — 1 Chronicles 3:10–24
 - [ ] The Clans of Judah and the Prayer of Jabez — 1 Chronicles 4:1–23
@@ -208,6 +224,14 @@ merge, or reorder them freely.
 
 - [[Sin]] — *Achar … who committed a trespass in the devoted thing*, the book's first *maʿal* (2:7)
 - [[Wisdom]] — Solomon's rival sages listed as sons of Zerah (2:6)
+- [[Names and Naming]] (2:18–55) — towns written as sons, *the father of Ziph*, *the father of Bethlehem*; Ephrath a
+  woman; Jabez a town
+- [[Slavery and Servitude]] — Sheshan's daughter given to Jarha, *a servant, an Egyptian*, and the line carried
+  through him (2:34–41)
+- [[Land and Sojourning]] — the hill country of Judah as Caleb's register; Jair's towns taken by Geshur and Aram
+  (2:22–55)
+- [[Birthright and the Firstborn]] — Jerahmeel *the firstborn of Hezron* given second, between the halves of Caleb's
+  line (2:25)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -254,6 +278,16 @@ merge, or reorder them freely.
 - [[David]] — *the seventh* (2:15)
 - [[Zeruiah]] and [[Abigail (sister of Zeruiah)]] — *their sisters*; [[Abishai]], [[Joab]], [[Asahel]], and [[Amasa]] —
   their sons (2:16–17)
+- [[Caleb (son of Hezron)]] — *Chelubai*; Azubah, Ephrath, two concubines, and the towns of his line (2:18–20, 42–50)
+- [[Ephrath (wife of Caleb)]] — mother of Hur; Bethlehem's old name (2:19, 50)
+- [[Hur (grandfather of Bezalel)]], [[Uri]], and [[Bezalel]] — the line of Exodus 31:2; Hur *the firstborn of
+  Ephrathah* (2:19–20, 50)
+- [[Machir (son of Manasseh)]] and [[Jair (son of Manasseh)]] — Hezron's marriage at sixty; Jair's twenty-three
+  cities, and their loss (2:21–23)
+- [[The Jerahmeelites]] — the firstborn's line (2:25–41)
+- [[Sheshan]] and [[Jarha]] — *no sons, but daughters*; the Egyptian slave (2:31–41)
+- [[Achsah]] — *the daughter of Caleb* (2:49); [[Caleb (son of Jephunneh)]] her father in Joshua and Judges
+- [[Kenites]] — *who came from Hammath, the father of the house of Rechab* (2:55)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -268,3 +302,12 @@ merge, or reorder them freely.
   Avith, Masrekah, and Pai are unlocated
 - [[Midian]] and [[Moab (place)]] — the one battle the chapter tells, *in the field of Moab* (1:46)
 - None in 2:1–17; *Canaan* only in the gentilic *the Canaanitess* (2:3)
+- [[Gilead]], [[Havvoth Jair]], [[Kenath]], [[Geshur]], and [[Aram (place)]] — Jair's cities in Gilead, taken by
+  Geshur and Aram (2:22–23)
+- [[Tekoa]] — *Ashhur the father of Tekoa* (2:24); *Caleb Ephrathah*, where Hezron died, named only there
+- [[Egypt]] — Jarha *an Egyptian* (2:34)
+- [[Ziph (hill country)]], [[Mareshah]], [[Hebron]], [[Maon]], [[Beth Zur]], [[Madmannah]], and [[Kiriath Jearim]] —
+  towns with fathers in Caleb's line (2:42–52)
+- [[Bethlehem]] — *Salma the father of Bethlehem*, and a son of Salma (2:51, 54)
+- [[Zorah]], [[Eshtaol]], [[Netophah]], and [[Jabez (place)]] — the families of Kiriath Jearim and of Salma, and the
+  scribes (2:53–55)

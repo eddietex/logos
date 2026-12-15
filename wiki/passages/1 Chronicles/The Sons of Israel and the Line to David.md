@@ -256,7 +256,7 @@ settled. 2:17 is the last place the book names Amasa son of Abigail.
 - [[Elijah the Tishbite]] — not in the passage; the only other *troubler of Israel* (1 Kings 18:17)
 - [[God]] — named for the first time in the book, as *Yahweh*, at 2:3
 - Zimri, Carmi, Azariah, Chelubai, Nethanel, Raddai, Ozem, and Jether — names only here or with no further story in
-  the books read; no page. Chelubai is the Caleb whose line follows at 2:18, and will be given a page there.
+  the books read; no page. Chelubai is the Caleb whose line follows at 2:18, now [[Caleb (son of Hezron)]].
 
 ## Places
 
@@ -295,7 +295,7 @@ settled. 2:17 is the last place the book names Amasa son of Abigail.
 - **Matthew 1:3–6; Luke 3:31–33** — the line in the Gospels (not yet ingested)
 - **1 Chronicles 1:34** — *The sons of Isaac: Esau and Israel* — [[The Sons of Abraham]]
 - **1 Chronicles 1:44** — *Bela died*, the first death in the book — [[The Sons of Esau and the Kings of Edom]]
-- **1 Chronicles 2:18–55** — Caleb's and Jerahmeel's lines; *Salma the father of Bethlehem* *(not yet ingested)*
+- **1 Chronicles 2:18–55** — Caleb's and Jerahmeel's lines; *Salma the father of Bethlehem* — [[The Clans of Hezron]]
 - **1 Chronicles 3:5** — *Bathshua the daughter of Ammiel* *(not yet ingested)*
 - **1 Chronicles 5:25; 9:1; 10:13** — *maʿal* again *(not yet ingested)*
 - **1 Chronicles 27:18** — *Elihu, one of the brothers of David* *(not yet ingested)*

@@ -16,7 +16,7 @@ tags: [connection]
 - **Jeremiah 35:1–19** *(not yet ingested; WEB checked)* — *We will drink no wine; for Jonadab the son of Rechab, our
   father, commanded us … You shall not build a house, sow seed, plant a vineyard, or have any; but all your days you
   shall dwell in tents* (35:6–7); *Jonadab the son of Rechab will not lack a man to stand before me forever* (35:19).
-- **1 Chronicles 2:55** *(not yet ingested; WEB checked)* — *These are the Kenites who came from Hammath, the father of
+- [[The Clans of Hezron]] — **1 Chronicles 2:55** — *These are the Kenites who came from Hammath, the father of
   the house of Rechab.*
 
 ## Analysis
@@ -64,3 +64,13 @@ do there. The worshipers are told to search their ranks so that *none of the ser
 came in together are not searched (10:23). He is not named at the killing or the verdict (10:25–31), and the verdict's
 words are the ones this page set beside his: *right in my eyes … all that was in my heart* (10:30), and *took no heed …
 with all his heart* (10:31). Source: stored WEB 2 Kings 10:23–31.
+
+### 1 Chronicles 2:55 now ingested
+
+*The families of scribes who lived at Jabez: the Tirathites, the Shimeathites, and the Sucathites. These are the
+Kenites who came from Hammath, the father of the house of Rechab* (2:55). Chronicles places the Rechabites in Judah's
+register, as the last of Hezron's clans, and traces them through a man named Hammath to the Kenites. It does not name
+Jonadab. The morphhb distinguishes this Hammath from the Naphtali town (2575 b and a). Read with Jeremiah 35, the
+house that lives in tents and keeps its father's rule is in Chronicles a family of Judah's register, at a town, among
+scribes; how the two pictures fit the texts do not say. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles
+2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.

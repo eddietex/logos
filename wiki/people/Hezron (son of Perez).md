@@ -55,6 +55,17 @@ Chelubai* (2:9). Ruth 4:19 gives him only Ram. Chronicles gives three, and takes
 Caleb, follows at 2:18–24 and Jerahmeel, the firstborn, at 2:25–41 (not yet ingested). The passage at 2:21–24 adds
 Hezron's late marriage, at sixty, to the daughter of Machir, and his death in *Caleb Ephrathah*. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+2:18–55 is now ingested, and gives him more than any other book. After Caleb's family, *Hezron went in to the daughter
+of Machir the father of Gilead, whom he took as wife when he was sixty years old; and she bore him Segub* (2:21) — the
+only age given in 1 Chronicles 1–9, and a marriage of Judah into Manasseh. Segub's son is Jair of the twenty-three
+cities in Gilead, and Chronicles counts the whole family as *the sons of Machir* (2:23). Then: *After Hezron died in
+Caleb Ephrathah, Abijah Hezron's wife bore him Ashhur the father of Tekoa* (2:24). His is the first death in Israel's
+line in the book that is not a killing, and a son is born to him after it. *Caleb Ephrathah* is named only here, and a
+Greek reading of the verse is reported, not adopted, on the passage page. His firstborn Jerahmeel's line follows
+(2:25–41), and Caleb's again (2:42–55). The paragraph above that calls him *nothing but a link* stands for Genesis and
+Ruth; Chronicles gives him two marriages, an age, a death, and a place of death. See [[The Clans of Hezron]]. Source:
+stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ## Timeline / key events
 
 - Born to [[Perez]]; listed among the seventy who go down into Egypt — Genesis 46:12,
@@ -64,6 +75,8 @@ Hezron's late marriage, at sixty, to the daughter of Machir, and his death in *C
 - 1 Chronicles 2:5, 9, 18–24 — his sons, and the Judahite register built on them
 - Matthew 1:3 · Luke 3:33 — in both genealogies of Jesus
 - Three sons, Jerahmeel, Ram, and Chelubai, Ram's line first — 1 Chronicles 2:5, 9, — [[The Sons of Israel and the Line to David]]
+- At sixty marries Machir's daughter; Segub and Jair; dies in *Caleb Ephrathah*; Ashhur born after his death — 1
+  Chronicles 2:21–24 — [[The Clans of Hezron]]
 
 ## Appears in
 
@@ -73,6 +86,7 @@ Hezron's late marriage, at sixty, to the daughter of Machir, and his death in *C
   father's sons**
 - [[The Generations of Perez]] — Ruth 4:18–19; second in the line from Perez to David.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:5, 9; three sons; Ram's line followed first.
+- [[The Clans of Hezron]] — 1 Chronicles 2:18–55; his late marriage and death, and the lines of Caleb and Jerahmeel.
 
 ## Related people
 
@@ -83,6 +97,9 @@ Hezron's late marriage, at sixty, to the daughter of Machir, and his death in *C
 - [[Er]], [[Onan]], [[Shelah (son of Judah)]] — his father's half-brothers
 - [[Nahshon]], [[Elisheba]] — his descendants through Ram and Amminadab, on the line of Ruth 4:19–20
 - [[Ram (son of Hezron)]] — his son (Ruth 4:19)
+- [[Caleb (son of Hezron)]] — his third son, *Chelubai* (2:9, 18)
+- [[Machir (son of Manasseh)]] — whose daughter he married at sixty (2:21)
+- [[Jair (son of Manasseh)]] — his grandson through Segub (2:22)
 
 ## Themes associated
 

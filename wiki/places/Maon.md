@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### *Maon was the father of Beth Zur* — 1 Chronicles 2:45
+
+*The son of Shammai was Maon; and Maon was the father of Beth Zur* (2:45). Maon is a great-grandson of Hebron in Caleb
+son of Hezron's register, and the father of a town of its own. Nabal of Maon was *of the house of Caleb* (1 Samuel
+25:2–3); Chronicles puts Maon itself in Caleb's line. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles
+2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
 ### A people called Maon — Judges 10:12
 
 Yahweh names *the Maonites*, Hebrew *ûmāʿôn* (WLC), among the peoples he saved Israel from (12). The lemma (4584) is the same as this town's (Joshua 15:55, WLC). The text does not connect the two. See [[The Maonites]].
@@ -38,6 +45,7 @@ Source: stored WEB 1 Samuel 25:2; Hebrew WLC (OpenScriptures morphhb), 2026-11-3
 - [[Jonathan Strengthens David at Horesh]] — 1 Samuel 23:24–28; the wilderness of Maon, where Saul pursues David.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Israel's Repentance Under Ammon]] — Judges 10:12; the same name for a people; not connected.
+- [[The Clans of Hezron]] — 1 Chronicles 2:45; Maon, son of Shammai and *father of Beth Zur*, in Caleb's line.
 
 ## Related places
 - [[Carmel (Judah)]] — listed beside it (15:55).

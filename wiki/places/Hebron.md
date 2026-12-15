@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### *The sons of Hebron* — 1 Chronicles 2:42–43
+
+*Mareshah the father of Hebron. The sons of Hebron: Korah, Tappuah, Rekem, and Shema* (2:42–43). In Caleb son of
+Hezron's register Hebron is a son, with four sons of its own, one of them another town (Tappuah). The Hebron of Joshua
+14:13–14 is the inheritance of Caleb *the son of Jephunneh*; Chronicles sets it in the line of the son of Hezron. See
+[[Two Calebs - The Son of Hezron and the Son of Jephunneh]]. Chronicles has a Hebron son of Kohath among the Levites
+too (Exodus 6:18; 1 Chronicles 6:2, WLC 5:28), and no page is made for either man; the city keeps this page. See
+[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
+
 ### *Absalom is king in Hebron!* — 2 Samuel 15:7–12
 
 Absalom asks leave to *pay my vow, which I have vowed to Yahweh, in Hebron* (15:7), goes *to Hebron* (*ḥeḇrônâ*, 15:9),
@@ -293,6 +303,8 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
   other end of the road**
 - [[The Twelve Spies]] — Numbers 13:22; the children of Anak, and a founding date set against Zoan
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
+- [[The Clans of Hezron]] — 1 Chronicles 2:42–43; Hebron a son of Mareshah, with four sons, in the line of Caleb son
+  of Hezron.
 
 ## Related places
 
