@@ -1,0 +1,154 @@
+---
+type: book
+testament: Old
+genre: Genealogy and historical narrative — from Adam through the tribes of Israel, to Saul's death and David's reign, and David's preparations for the house of Yahweh
+author: Anonymous; the book names no author. In the Hebrew Bible 1 and 2 Chronicles are one book, *diḇrê hayyāmîm*, *the events of the days*. The tradition that Ezra wrote it (Babylonian Talmud, Bava Batra 15a) is reported, not adopted
+canonical_order: 13
+tags: [book]
+status: in-progress
+---
+# 1 Chronicles
+
+## Overview
+
+1 Chronicles begins further back than any book of the Bible except Genesis, and further back than Genesis in one sense:
+Genesis opens before there is a man, and Chronicles opens on the man himself. Its first word is *Adam*. The Hebrew name
+of the work, *diḇrê hayyāmîm*, is the phrase Kings used for its cited sources, *the book of the chronicles of the kings
+of Judah* (2 Kings 8:23), and the Greek title, *Paraleipomena*, *things left out*, reads it as a supplement to Samuel and
+Kings; both titles are reported here, not argued. In the Hebrew Bible 1 and 2 Chronicles are one book, and in the order
+of the Writings given in the Babylonian Talmud (Bava Batra 14b) and in printed Hebrew Bibles it is the last book of the
+canon, though the Aleppo and Leningrad codices set it first among the Writings; in the Greek and English order it
+follows Kings. The canonical position is reported, not adopted, and affects nothing on this page.
+
+As the pericope list below draws it, the book runs in four movements: nine chapters of genealogy, from Adam to the
+twelve sons of Israel and through the tribes, with Judah and David's line first, Levi at the centre, Benjamin and Saul's
+house last, and a register of those who lived in Jerusalem after the exile (1–9); the death of Saul, told in one chapter
+and judged in two verses (10); David's reign — made king at Hebron, Zion taken, the mighty men and the armies who came
+to him, the ark brought up, the promise of a house, the wars, the census, and the site of the altar (11–22:1); and
+David's preparations for the house his son will build — the materials, the charge, the divisions of Levites, priests,
+singers, gatekeepers, and officers, the pattern, the offerings, the prayer, Solomon made king, and David's death
+(22:2–29:30). Much of 10–21 runs parallel to 1 and 2 Samuel, often word for word; much of 22–29 has no parallel at all.
+Each passage page records the parallels it meets.
+
+[[Adam, Seth, Enosh]] (1:1–4) opens the book with thirteen names and nothing else: *Adam, Seth, Enosh, Kenan,
+Mahalalel, Jared, Enoch, Methuselah, Lamech, Noah, Shem, Ham, and Japheth.* In the Hebrew the four verses are thirteen
+words, every one a proper name, with one *and* before the last; there is no verb, no *son*, and no *father*, and the
+first common noun in the book is *sons of* at 1:5. It is the register of Genesis 5 — [[From Adam to Noah]] — with
+everything removed but its names, in the same order and the same spellings: no ages, no fatherings, no deaths, no
+Enoch walking with God, no Lamech naming Noah, and no Cain or Abel. Noah's three sons stand in the row as though they
+were three more generations, and only 1:5 shows them to be brothers. See
+[[From Adam to Jesus - The Genealogy of Genesis 5 in Chronicles and Luke]],
+[[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]],
+[[Two Lines from Adam - Cain's Genealogy and Seth's]],
+[[The Other Line First - The Order of the Toledot in Genesis]], and
+[[From Adam to Cyrus - The First and Last Verses of Chronicles]].
+
+## Structure
+
+1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
+   of Abraham by Hagar, Keturah, and Sarah; Esau, Seir, and the kings and chiefs of Edom.
+2. **The tribes of Israel** (2–9) — Israel's twelve sons; Judah, Hezron's clans, and the line to David; David's sons
+   and the kings of Judah to the exile and after; Judah's clans and Jabez; Simeon; Reuben, Gad, and half Manasseh east
+   of the Jordan; Levi, the high priests, the singers, and the Levitical cities; Issachar, Benjamin, Naphtali,
+   Manasseh, Ephraim, and Asher; Benjamin and the house of Saul; those who lived in Jerusalem; Saul's line again.
+3. **Saul's death** (10) — Mount Gilboa; Saul's head in Dagon's house; *So Saul died for his trespass*.
+4. **David's reign** (11–22:1) — anointed at Hebron; Zion taken; the mighty men; those who came at Ziklag and Hebron;
+   the ark from Kiriath Jearim and Uzza; Hiram, David's sons, and the Philistines; the ark carried by the Levites and
+   brought up; the psalm; Nathan's oracle and David's prayer; the wars with the nations, Ammon, and the giants; the
+   census, the plague, and Ornan's threshing floor.
+5. **The preparations for the house** (22:2–29) — the materials and the charge to Solomon; the Levites; the
+   twenty-four courses of the priests; the singers; the gatekeepers, treasurers, and officers; the army, the tribal
+   leaders, and the king's stewards; the pattern of the house given to Solomon; the willing offerings; David's
+   blessing; Solomon made king the second time; David's death.
+
+The plan uses WEB numbering. The WLC numbers WEB 6:1–15 as 5:27–41 and WEB 6:16–81 as 6:1–66, and has 41 verses in
+chapter 12 where the WEB has 40 (WEB 12:4 is WLC 12:4–5, and the WLC runs one ahead to the end of the chapter);
+elsewhere the chapter lengths agree, and each passage page records any difference it meets.
+
+## Pericopes
+
+Ingestion queue. `- [x]` = ingested (links to its passage page), `- [ ]` = not yet. The first
+unchecked box is what `/ingest` picks up next. Unchecked boxes are provisional — edit, split,
+merge, or reorder them freely.
+
+### From Adam to Israel (1)
+
+- [x] [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4
+- [ ] The Sons of Japheth, Ham, and Shem — 1 Chronicles 1:5–23
+- [ ] Abram, Also Called Abraham — 1 Chronicles 1:24–27
+- [ ] The Sons of Abraham — 1 Chronicles 1:28–34
+- [ ] The Sons of Esau and the Kings of Edom — 1 Chronicles 1:35–54
+
+### The tribes of Israel (2–9)
+
+- [ ] The Sons of Israel and the Line to David — 1 Chronicles 2:1–17
+- [ ] The Clans of Hezron — 1 Chronicles 2:18–55
+- [ ] David's Sons in Hebron and Jerusalem — 1 Chronicles 3:1–9
+- [ ] The Kings of Judah and the Line After the Exile — 1 Chronicles 3:10–24
+- [ ] The Clans of Judah and the Prayer of Jabez — 1 Chronicles 4:1–23
+- [ ] The Sons of Simeon — 1 Chronicles 4:24–43
+- [ ] Reuben, Gad, and the Half-Tribe of Manasseh — 1 Chronicles 5:1–26
+- [ ] The High Priests from Levi to the Exile — 1 Chronicles 6:1–15
+- [ ] The Levites and the Singers — 1 Chronicles 6:16–48
+- [ ] The Sons of Aaron and Their Cities — 1 Chronicles 6:49–81
+- [ ] Issachar, Benjamin, Naphtali, and Manasseh — 1 Chronicles 7:1–19
+- [ ] Ephraim and Asher — 1 Chronicles 7:20–40
+- [ ] The Sons of Benjamin and the House of Saul — 1 Chronicles 8:1–40
+- [ ] Those Who Dwelt in Jerusalem — 1 Chronicles 9:1–34
+- [ ] Saul's Line at Gibeon — 1 Chronicles 9:35–44
+
+### Saul's death (10)
+
+- [ ] Saul Died for His Trespass — 1 Chronicles 10:1–14
+
+### David's reign (11–22:1)
+
+- [ ] David Anointed at Hebron and Zion Taken — 1 Chronicles 11:1–9
+- [ ] The Mighty Men Who Strengthened David — 1 Chronicles 11:10–47
+- [ ] Those Who Came to David at Ziklag — 1 Chronicles 12:1–22
+- [ ] The Armies That Came to Hebron — 1 Chronicles 12:23–40
+- [ ] The Ark Brought from Kiriath Jearim — 1 Chronicles 13:1–14
+- [ ] David's House and the Philistines Defeated — 1 Chronicles 14:1–17
+- [ ] The Levites Prepare to Carry the Ark — 1 Chronicles 15:1–24
+- [ ] The Ark Brought Up with Joy — 1 Chronicles 15:25–16:6
+- [ ] David's Psalm of Thanksgiving — 1 Chronicles 16:7–36
+- [ ] Ministers Before the Ark and at Gibeon — 1 Chronicles 16:37–43
+- [ ] Nathan's Oracle to David — 1 Chronicles 17:1–15
+- [ ] David Sits Before Yahweh — 1 Chronicles 17:16–27
+- [ ] David's Victories over the Nations — 1 Chronicles 18:1–17
+- [ ] The Ammonites Shame David's Envoys — 1 Chronicles 19:1–19
+- [ ] Rabbah Taken and the Giants of Gath — 1 Chronicles 20:1–8
+- [ ] Satan Moves David to Take a Census — 1 Chronicles 21:1–17
+- [ ] The Threshing Floor of Ornan — 1 Chronicles 21:18–22:1
+
+### The preparations for the house (22:2–29)
+
+- [ ] David Prepares for the House — 1 Chronicles 22:2–19
+- [ ] The Divisions of the Levites — 1 Chronicles 23:1–32
+- [ ] The Twenty-Four Courses of the Priests — 1 Chronicles 24:1–19
+- [ ] The Rest of the Sons of Levi — 1 Chronicles 24:20–31
+- [ ] The Singers Who Prophesied — 1 Chronicles 25:1–31
+- [ ] The Divisions of the Gatekeepers — 1 Chronicles 26:1–19
+- [ ] Treasurers, Officers, and Judges — 1 Chronicles 26:20–32
+- [ ] The Twelve Divisions and the Tribal Leaders — 1 Chronicles 27:1–24
+- [ ] The King's Stewards and Counselors — 1 Chronicles 27:25–34
+- [ ] The Pattern of the House — 1 Chronicles 28:1–21
+- [ ] Willing Offerings for the House — 1 Chronicles 29:1–9
+- [ ] David Blesses Yahweh Before the Assembly — 1 Chronicles 29:10–20
+- [ ] Solomon Made King the Second Time — 1 Chronicles 29:21–25
+- [ ] The Acts of David, First and Last — 1 Chronicles 29:26–30
+
+## Key themes
+- [[Names and Naming]] — thirteen names and no other word (1:1–4)
+- [[Remembrance]] — the line from the first man kept, and everything said of it in Genesis 5 let go (1:1–4)
+- [[Life and Death]] — Genesis 5's *and he died*, said eight times, not said once (1:1–4)
+
+## Key people
+- [[Adam (person)]] — the book's first word (1:1)
+- [[Seth]], [[Enosh]], [[Kenan]], [[Mahalalel]], [[Jared]], [[Enoch (son of Jared)]], [[Methuselah]], and
+  [[Lamech (father of Noah)]] — the line from Adam to Noah, names only (1:1–3)
+- [[Noah]] — the tenth name (1:4)
+- [[Shem]], [[Ham]], and [[Japheth]] — set in the row after Noah, their relation to him left unsaid until 1:5 (1:4)
+
+## Key places
+- None named in 1:1–4.

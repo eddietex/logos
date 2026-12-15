@@ -115,3 +115,13 @@ the only two human speeches in either genealogy, both are made by a Lamech, and 
 life while the other is about relieving it. The Sethite Lamech's recorded lifespan is 777 years
 (5:31), against his namesake's claim to seventy-seven — a symmetry Genesis never points at and
 almost certainly built. See [[Comfort from the Cursed Ground - Naming Noah]].
+
+### 1 Chronicles 1:1–4 now ingested
+
+Chronicles keeps one of the two lines. [[Adam, Seth, Enosh]] gives Seth's register, name for name, and nothing of
+Cain's: no Cain, no Abel, no Enoch the city's namesake, no Lamech the boaster. In the WLC Abel's name occurs only in
+Genesis 4, and Cain's as a man's only there. The question this page sets — whether the six shared names are
+transmission, design, or a small name-pool — does not arise in Chronicles, because the list that would raise it is
+absent; Chronicles gives no reason for the omission. Enoch's name, *ḥănôḵ*, still comes round twice more in its
+genealogies, for a son of Midian (1:33) and for Reuben's firstborn (5:3). Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

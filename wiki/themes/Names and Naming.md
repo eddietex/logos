@@ -702,6 +702,15 @@ commonly read as a play on the king's name (reported, not adopted). The same per
 [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]]. Source: stored WEB 2 Kings
 18:4; 23:34; 24:8, 17. WEB Jeremiah 23:5–6 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Adam, Seth, Enosh* — 1 Chronicles 1:1–4
+
+Chronicles begins with a passage made of nothing but names: in the WLC, thirteen words, every one a proper noun, with a
+single *and* before the last (1:1–4). No verb says who named whom. Three of the names had naming stories in Genesis —
+*Adam*, given to the man and the woman *on the day they were created* (Genesis 5:2); *Seth*, *another child instead of
+Abel* (4:25); *Noah*, *This one will comfort us* (5:29) — and none of the stories is carried over. The names arrive with
+their spellings unchanged and their meanings unexplained. See [[Adam, Seth, Enosh]]. Source: stored WEB 1 Chronicles
+1:1–4; Genesis 4:25; 5:1–32. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -939,6 +948,7 @@ commonly read as a play on the king's name (reported, not adopted). The same per
 - [[Manasseh King of Judah]] — 2 Kings 21:1, 4, 7; *I will put my name*; *Hephzibah*.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:34; Eliakim renamed Jehoiakim by Pharaoh Necoh; the queen mothers' names (23:31, 36).
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8, 17; Mattaniah renamed Zedekiah; *Nehushta*.
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; thirteen names and no other word; the naming stories of Adam, Seth, and Noah left behind.
 
 ## Related themes
 

@@ -372,7 +372,7 @@ two being the same word.
   treaty, not a citation of Noah.
 - Judges 1:28–35; 1 Kings 9:20–21 — Canaanites put to forced labour under Israel and under Solomon.
 - 1 Chronicles 1:4–16 — the three sons and Ham's line repeated without the episode: the Chronicler
-  keeps the genealogy and drops the story.
+  keeps the genealogy and drops the story. 1:4 is ingested as [[Adam, Seth, Enosh]].
 - Psalm 104:15 — *"wine that makes glad the heart of man"*: the other verdict on the vineyard.
 - Proverbs 20:1; 23:29–35 — wine as mocker and the drunkard *"like one who lies on top of a mast"*.
 - Isaiah 5:1–7 — the vineyard planted with care that yields wild grapes; Israel as the vineyard.

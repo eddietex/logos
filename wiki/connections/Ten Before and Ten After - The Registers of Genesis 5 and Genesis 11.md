@@ -13,7 +13,7 @@ tags: [connection]
   nor deaths — [[From Shem to Abram]]
 - **Genesis 6:3** — *"his days will be one hundred twenty years"*, the sentence the second register's
   numbers carry out
-- **1 Chronicles 1:1–4, 24–27** — both lists again, stripped of every number
+- **1 Chronicles 1:1–4, 24–27** — both lists again, stripped of every number — [[Adam, Seth, Enosh]] for the first
 - **Luke 3:34–38** — both lists again, in reverse, with one extra name
 
 ## Analysis
@@ -95,3 +95,14 @@ years, and [[Eber]] outlives him by sixty-four. The flood survivor and the patri
 contemporaries. Genesis supplies every figure required to work this out, never states it, and never
 puts any of them in a room together — which is the strongest single indication that the numbers are
 doing something other than what a modern reader assumes they are doing.
+
+### 1 Chronicles 1:1–4 now ingested
+
+In [[Adam, Seth, Enosh]] the formal differences this page lists between the two registers disappear, because there is
+nothing left for them to differ in: no ages, no remainders, no totals, and no *and he died*. What survives of the first
+register in Chronicles is its ten names and its open ending — Noah followed by three sons — and the same holds, on the
+plan, for the second (1:24–27), which ends on Abram. The two runs of bare names are four verses each in the WLC,
+three words to a verse except the last of the first run, which has four; the first closes on *Japheth* with the
+passage's one conjunction, the second on *Abram, he is Abraham*. Chronicles keeps the shape — ten and ten, each ending on the man with whom the next story begins — and
+drops the arithmetic that this page compares. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

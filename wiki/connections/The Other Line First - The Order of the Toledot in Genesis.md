@@ -125,3 +125,14 @@ demonstrations that descent and precedence decide nothing. **That is a reading o
 pattern itself** — what Genesis does is arrange the material and stay silent. See
 [[Two Lines from Adam - Cain's Genealogy and Seth's]] and
 [[Seventy Nations - Genesis 10 in Deuteronomy 32 and Luke 10]].
+
+### 1 Chronicles 1 — the order kept inside one chapter
+
+The first verses of [[Adam, Seth, Enosh]] set Noah's sons in Genesis' order, *Noah, Shem, Ham, and Japheth* (1:4), and
+the next verses turn it round as Genesis 10 did: *The sons of Japheth* (1:5), *The sons of Ham* (1:8), *The sons of
+Shem* (1:17). On the plan the same order holds for the rest of the chapter — *The sons of Abraham: Isaac and Ishmael*
+(1:28), and then Ishmael's sons (1:29–31) and Keturah's (1:32–33) before Isaac's (1:34); Esau's line and Edom's kings
+(1:35–54) before *the sons of Israel* (2:1). What Genesis did across four *toledot* and twenty-five chapters, Chronicles
+does in one. The line of Cain, Genesis' first *other line*, is the one it leaves out altogether. Those verses are
+recorded here from the plan, ahead of their own ingests. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

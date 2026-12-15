@@ -915,6 +915,16 @@ with a perfect heart* (20:3). The answer does not use the verb: *I have heard yo
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Adam, Seth, Enosh* — 1 Chronicles 1:1–4
+
+For six of the thirteen men in Chronicles' opening row — Seth, Enosh, Kenan, Mahalalel, Jared, and Methuselah — this
+list is the only place outside Genesis 4–5 where the Hebrew Bible remembers them, and what it remembers is the name and
+the order. Ages, deaths, the image, Enoch's walk, and Lamech's hope are let go (Genesis 5:1–32). Chronicles keeps the
+line and nothing said about it; whether that is memory reduced to its minimum or memory distilled to what mattered, the
+book does not say. See [[Adam, Seth, Enosh]] and
+[[From Adam to Jesus - The Genealogy of Genesis 5 in Chronicles and Luke]]. Source: stored WEB 1 Chronicles 1:1–4;
+Genesis 5. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1240,6 +1250,7 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
   Kings' citations of a written record of a reign; see [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]].
 - [[The Resettlement of Samaria]] — 2 Kings 17:38; *You shall not forget the covenant that I have made with you*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3; *Remember now, Yahweh, I beg you, how I have walked before you*.
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; the line from the first man kept as names, and everything Genesis 5 says of it let go.
 
 ## Related themes
 

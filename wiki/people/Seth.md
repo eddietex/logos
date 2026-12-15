@@ -36,6 +36,14 @@ the son of Seth, the son of Adam, the son of God"* (Luke 3:38). That is the whol
 attestation, and it is enough: every promise the Bible makes after Genesis 4 travels through a man
 about whom nothing is narrated.
 
+### *Adam, Seth* — 1 Chronicles 1:1
+
+The second name in Chronicles, set directly after Adam's with no word for *son*. The two brothers before him are not
+in the book at all: Chronicles has no Cain and no Abel, and so no reason to say, as Eve did, *another child instead of
+Abel, for Cain killed him* (Genesis 4:25). Genesis 5:3's *in his own likeness, after his image* is not carried over
+either. In the Hebrew Bible his name is in Genesis 4:25–5:8 and in this verse, and nowhere else; Luke 3:38 has him as
+*the son of Adam*. See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Adam and Eve after the murder of Abel and the exile of Cain; named by Eve as *"another
@@ -44,6 +52,7 @@ about whom nothing is narrated.
   [[The Line of Cain and the Birth of Seth]]
 - Born when Adam is 130, *"in his own likeness, after his image"*; fathers Enosh at 105 and other
   sons and daughters; dies at 912 — [[From Adam to Noah]]
+- Second name in the opening list of Chronicles, with Cain and Abel absent from the book — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -51,6 +60,7 @@ about whom nothing is narrated.
 - [[From Adam to Noah]] — the first entry after Adam's in the register, and the one verse in
   Scripture (5:3) that says the image and likeness of Genesis 1:26 pass from a human father to a
   human son. Genesis 5 also treats him as Adam's first son: Cain and Abel are not mentioned.
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1: second in a row of bare names, the brothers before him omitted and his naming not told
 
 ## Related people
 

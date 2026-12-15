@@ -48,6 +48,17 @@ death, set against Christ as the head of a humanity under life (Romans 5:12–21
 [[The First Adam and the Last Adam]]. Luke's genealogy runs Jesus's descent all the way back to
 *"Adam, the son of God"* (Luke 3:38).
 
+### *Adam, Seth, Enosh* — 1 Chronicles 1:1
+
+The first word of Chronicles is his name. The book opens with no heading and no verb — *Adam, Seth, Enosh* — and
+everything Genesis says of him is left behind: the dust and the breath, the garden, the woman, the fall, Cain and Abel,
+the likeness passed to Seth, the 930 years. Genesis 5:1 headed its register *This is the book of the generations of
+Adam*; Chronicles keeps the register's first name and drops its heading. Nothing in 1:1–4 says that Seth is his son —
+the row of names assumes the reader has Genesis. Whether beginning at him sets Israel within all humanity, or claims the
+line through Seth and Noah as humanity's main line, Chronicles does not say; both readings are reported on
+[[Adam, Seth, Enosh]], not adopted. Luke's genealogy runs the same row the other way and ends with him, *the son of
+Adam, the son of God* (Luke 3:38).
+
 ## Timeline / key events
 
 - Formed from dust and given the breath of life; placed in the garden to cultivate and keep it;
@@ -59,6 +70,7 @@ death, set against Christ as the head of a humanity under life (Romans 5:12–21
 - Entered a second time into the record, now with ages attached: fathers Seth at 130 *"in his own
   likeness, after his image"*, fathers other sons and daughters, and dies at 930 —
   [[From Adam to Noah]]
+- First word of Chronicles, at the head of a list of thirteen names with no verb — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -91,6 +103,7 @@ death, set against Christ as the head of a humanity under life (Romans 5:12–21
   reading Job sets himself against the man who covered himself, hid among the trees and blamed the
   woman (Genesis 3:7–12), and the oath ends on the ground that cries and the briers that grow (31:38–40;
   Genesis 3:18; 4:10). See [[If Like Adam I Have Covered - Job 31.33 and Genesis 3]].
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1, the first word of the book: the name alone, with Genesis 5's heading, likeness, years, and death all dropped
 
 ## Related people
 

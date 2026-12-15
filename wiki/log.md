@@ -42070,3 +42070,78 @@ Versification: WEB and WLC agree in 25:27–30. WEB from the stored books (Genes
 2 Chronicles 8:13–14; 18:26; 31:16; 36:22–23; Ezra 1:1–3; 3:4; Nehemiah 11:23; 12:47; Haggai 2:23 checked at
 bible-api.com; nothing fetched into `raw/` this run. `scripts/link-check.sh` clean (baseline 50 not-yet-started book
 pages).
+
+## [2026-12-14] ingest | 1 Chronicles 1.1-4 — Adam, Seth, Enosh
+
+Unattended (`/ingest auto`). With 2 Kings complete, every `## Priority` book complete, and no book `in-progress`, this
+run opens [[1 Chronicles]] in canonical order: `raw/bible/1 Chronicles.md` fetched (29 chapters), the book page created
+with a 52-pericope plan, and the book marked `in-progress` (1 / 52). The first pericope: *Adam, Seth, Enosh, Kenan,
+Mahalalel, Jared, Enoch, Methuselah, Lamech, Noah, Shem, Ham, and Japheth* — in the WLC thirteen words, all proper
+names, one conjunction, no verb. New passage [[Adam, Seth, Enosh]]; new book page [[1 Chronicles]]; new connection
+[[From Adam to Cyrus - The First and Last Verses of Chronicles]] (`literary-parallel`).
+
+Revised: people [[Adam (person)]], [[Seth]], [[Enosh]], [[Kenan]], [[Mahalalel]], [[Jared]], [[Enoch (son of Jared)]],
+[[Methuselah]], [[Lamech (father of Noah)]], [[Noah]], [[Shem]], [[Ham]], and [[Japheth]] (a section, a timeline
+bullet, and an appears-in bullet each); themes [[Names and Naming]], [[Remembrance]], and [[Life and Death]] (a section
+and a key passage each); connections
+[[From Adam to Jesus - The Genealogy of Genesis 5 in Chronicles and Luke]],
+[[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]], and
+[[Two Lines from Adam - Cain's Genealogy and Seth's]] (a *now ingested* section each; the first two link the passage in
+their passage lists), and [[The Other Line First - The Order of the Toledot in Genesis]] (a section on the order kept
+inside 1 Chronicles 1); passages [[From Adam to Noah]] and [[Noah's Sons and the Curse of Canaan]] (forward references
+linked). Indexes: [[books/index|Books]] (1 Chronicles `in-progress`, 1 / 52); people (thirteen rows extended across
+A–E, F–M, and N–Z); themes (three extended); connections (one new row in D–H; From Adam to Jesus extended in D–H, Ten
+Before and Two Lines in T–Z, The Other Line First in O–S); and [[index|Wiki Index]] counts (17 / 66 started, 16
+complete; 685 passages, 697 people, 724 places, 88 themes, 1531 connections).
+
+Judgment calls: the pericope plan for 1 Chronicles is new and entirely provisional — 52 units: chapter 1 as five (the
+two runs of bare names, 1:1–4 and 1:24–27, each its own unit, with the nations, Abraham's sons, and Edom between and
+after); the tribal genealogies as fifteen, Levi as three (6:1–15, 16–48, 49–81) and Judah's as five (2:1–17, 18–55;
+3:1–9, 10–24; 4:1–23); Saul's death as one; David's reign as seventeen, with the ark in three movements (13; 15:1–24;
+15:25–16:6), the psalm (16:7–36) and the ministers (16:37–43) separate, and the census split at the angel's command to
+build the altar (21:1–17; 21:18–22:1); the preparations (22:2–29:30) as fourteen, chapter 29 as four. Titles were
+checked against all 684 existing passage titles and chosen to avoid the Samuel/Kings parallels already in the wiki
+(*David's Mighty Men*, *David's Charge to Solomon*, *The Ark Brought to the City of David*, *Yahweh's Covenant with
+David*, *David's Census and the Threshing Floor*, *The Capture of Rabbah*, *The Philistine Giants Fall*, *Sons Born to
+David in Hebron*, and others), so no `(Book)` qualifier is needed now; a planned title for 10:1–14 was changed from
+*Unfaithfulness* to *Trespass*, the WEB's word at 10:13. The plan uses WEB numbering; the WLC's 5:27–41 and 6:1–66
+(WEB 6:1–81) and its 41-verse chapter 12 are recorded on the book page. Boundary 1:1–4: the run of bare names, closed by
+the WLC's first *sᵉṯûmâ*; 1:5 changes form to *The sons of …*. Title from the opening words, since *From Adam to Noah*
+is Genesis 5's page. No places are named, so no place page was touched. No person page created: every name already has
+a page. [[Cain]] and [[Abel]] are named on the passage page for their absence but their pages are not revised, and
+[[God]] is not revised (God is not named in 1:1–4). Not created: a parallel connection *Genesis 5 and 1 Chronicles
+1:1–4* (the existing *From Adam to Jesus* and *Ten Before and Ten After* pages already carry it, and received sections
+instead); an *Enoch the seventh* connection for Jude 14 (kept on the passage page and Enoch's page). The new *From Adam
+to Cyrus* page records the first and last words of Chronicles, with the canon order and the Abel–Zechariah reading
+reported, not adopted.
+
+Reported, not adopted: Ezra's authorship (Bava Batra 15a); the canonical position of Chronicles (last in Bava Batra
+14b and printed Hebrew Bibles, first of the Writings in the Aleppo and Leningrad codices, after Kings in the Greek and
+English order); the opening as universal in scope, and as a claim that Israel's line is humanity's main line; the
+Abel-to-Zachariah saying as a span of the canon, with Matthew's *son of Barachiah* noted; whether Chronicles was meant to
+end at 2 Chronicles 36:23. Marked as the wiki's: Enoch at the head of 1:3 as *the seventh from Adam* (the verse division
+is Masoretic); the frame from a verbless list to a final verb; the numbers as freight, now marked on its page as that
+page's reading, since Chronicles gives no reason for dropping them.
+
+**Correction to an existing page**: [[Kenan]] said he *appears in the Bible three more times* and listed two (1
+Chronicles 1:2; Luke 3:37); now *twice more*. Corrected while drafting, before publishing: a sentence on the new
+connection called the last sentence of Chronicles *a single verb*; the WLC's last word is *wəyāʿal*, a verb with the
+conjunction, and the sentence now says so; a link to a misspelled Jehoiada page was replaced with
+[[Jehoiada (priest)]]; a sentence on *Ten Before and Ten After* said *three names to a verse* for both runs, and now says
+*three words*, since 1:27 is one name with its gloss and 1:4 has four words; a sentence that the people near Gedor were
+*of Ham* was rewritten to the WEB's *descended from Ham* (4:40).
+
+Hebrew: WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. 1 Chronicles 1:1–4 is thirteen words, all tagged
+proper nouns, the conjunction only on *Japheth*; 1:5 opens with *bənê*, the first common noun; 1:24–26 are three
+proper nouns each and 1:27 is *ʾaḇrām hûʾ ʾaḇrāhām*. Spellings of all thirteen names agree with Genesis 4:25–5:32.
+*Sᵉṯûmâ* after 1:4 and 1:5, none in 1:1–3. Lemmas: 8352 eight verses (Genesis 4:25–5:8; 1 Chronicles 1:1); 583 seven
+(Genesis 4:26; 5:6–11; 1 Chronicles 1:1); 7018 six; 4111 seven (Nehemiah 11:4 another man); 3382 seven (1 Chronicles
+4:18 another man); 4968 six; 2585 fifteen, four men; 3929 ten, two men; 5146 thirty-nine (Isaiah 54:9; Ezekiel 14:14,
+20 outside Genesis and 1 Chronicles 1:4); 8035 sixteen; 2526 fifteen (Psalm 78:51; 105:23, 27; 106:22; 1 Chronicles
+4:40); 3315 eleven; 1893 (Abel) only Genesis 4; 7014 as Cain only Genesis 4 (Joshua 15:57 a town, Numbers 24:22 the
+Kenites); 3999 (*mabbûl*) twelve verses, none in Chronicles; 2 Chronicles 36:23 ends on *wəyāʿal*.
+
+Versification: WEB and WLC agree in 1:1–4. WEB from the stored books (Genesis 4:25–26; 5:1–3, 24, 29, 32; 10:1–2, 6, 21;
+1 Chronicles 1:1–54; 4:18, 40; 5:3; 10:10, 13; 12:4–5; 21:1); Luke 3:36–38; 11:50–51; Jude 14; Matthew 1:1; 23:35;
+2 Chronicles 24:20–22; 36:22–23; Ezra 1:1–3; Isaiah 54:9; Nehemiah 11:4 checked at bible-api.com
+(`translation=web`). `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

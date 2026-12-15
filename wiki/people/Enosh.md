@@ -29,12 +29,19 @@ as the beginning of idolatry rather than of worship. The verse also sits awkward
 Genesis 5:6–11 gives him the formal entry — born when Seth was 105, father of Kenan, dead at 905 —
 and Luke 3:38 names him (as *Enos*) four steps from the top of Jesus's genealogy.
 
+### *Seth, Enosh* — 1 Chronicles 1:1
+
+The third name in Chronicles, closing the first verse. Genesis 4:26's note on his days, *At that time men began to
+call on Yahweh's name*, is not carried over. In the Hebrew Bible he is named in Genesis 4:26 and 5:6–11 and in this verse,
+and nowhere else; Luke 3:38 spells him *Enos*. See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Seth; in his time *"men began to call on Yahweh's name"* —
   [[The Line of Cain and the Birth of Seth]]
 - Born to Seth at 105; fathers Kenan at 90, then other sons and daughters; dies at 905 —
   [[From Adam to Noah]]
+- Third name in the opening list of Chronicles — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -42,6 +49,7 @@ and Luke 3:38 names him (as *Enos*) four steps from the top of Jesus's genealogy
 - [[From Adam to Noah]] — the third entry in the register, with the formal numbers Genesis 4:26
   withheld. The chapter says nothing about people calling on Yahweh's name; that note belongs to the
   other genealogy.
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1, the last word of the book's first verse
 
 ## Related people
 

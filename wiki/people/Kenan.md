@@ -21,18 +21,28 @@ between the two genealogies is transmission, design, or a small ancient name-poo
 records the name without a flicker of acknowledgement that the reader has met something very like
 it two paragraphs earlier.
 
-He appears in the Bible three more times, always as a name in a list: 1 Chronicles 1:2, and Luke
+He appears in the Bible twice more, always as a name in a list: 1 Chronicles 1:2, and Luke
 3:37 (as *Cainan*), where he is a link in the chain running from Jesus back to Adam.
+
+### *Kenan, Mahalalel, Jared* — 1 Chronicles 1:2
+
+The first name of Chronicles' second verse, spelled *qênān* exactly as in Genesis 5. Chronicles has no line of Cain,
+so the near-twin his name makes with *Qayin* never arises there; the book gives him no age, no son named, and no death.
+Luke 3:37 calls him *Cainan*, and Luke 3:36 has a second *Cainan*, between Arphaxad and Shelah, who is in neither
+Genesis 11 nor 1 Chronicles 1:24 — see [[From Adam to Jesus - The Genealogy of Genesis 5 in Chronicles and Luke]] and
+[[Adam, Seth, Enosh]].
 
 ## Timeline / key events
 
 - Born to Enosh in Enosh's ninetieth year — [[From Adam to Noah]]
 - Fathers Mahalalel at 70, then other sons and daughters — [[From Adam to Noah]]
 - Dies at 910 — [[From Adam to Noah]]
+- Fourth name in the opening list of Chronicles — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
 - [[From Adam to Noah]]
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:2, the name only
 
 ## Related people
 

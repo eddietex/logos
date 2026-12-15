@@ -43,6 +43,13 @@ which differs from the other page's title by two letters in a word most readers 
 This page is titled by his son instead, deliberately, because the pair has to be legible at a glance
 in a link.
 
+### *Enoch, Methuselah, Lamech* — 1 Chronicles 1:3
+
+The ninth name in Chronicles, closing the third verse. His naming of Noah, *This one will comfort us in our work and in
+the toil of our hands* (Genesis 5:29), is not carried over, and since Chronicles gives no line of Cain, the other Lamech
+of Genesis 4:18–24 has no place in the book: in Chronicles there is only one Lamech, and the question of this page's
+title does not arise there. See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Methuselah in Methuselah's one hundred eighty-seventh year — [[From Adam to Noah]]
@@ -53,6 +60,7 @@ in a link.
   [[From Adam to Noah]]
 - His hope for relief from the cursed ground is answered, in part, one year after the flood begins,
   in a sentence he did not live to hear — [[The Waters Recede]]
+- Ninth name in the opening list of Chronicles, his naming of Noah not told — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -69,6 +77,7 @@ in a link.
   it is partial: the verb is *qālal* rather than the *ʾārar* of 3:17, so no further curse is laid on
   the ground, and the one already in force is not lifted. The toil Lamech complained of outlasts him
   and outlasts the flood. See [[Comfort from the Cursed Ground - Naming Noah]].
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:3, the name only; the naming of Noah, and the other Lamech, both absent
 
 ## Related people
 

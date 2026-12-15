@@ -12,7 +12,7 @@ tags: [connection]
   consecutive links of the same chain, given here without numbers and in segmented form
 - **Genesis 11:10–26** — the second ten-generation register, Shem to Abram, built on the same
   template — [[From Shem to Abram]]
-- **1 Chronicles 1:1–4**, and **1:17–27** — the same ten names, stripped of every number, and then
+- **1 Chronicles 1:1–4**, and **1:17–27** — [[Adam, Seth, Enosh]]: the same ten names, stripped of every number, and then
   Shem's line likewise
 - **Matthew 1:1** *(not yet ingested)* — *"The book of the genealogy of Jesus Christ"*
 - **Luke 3:36–38** *(not yet ingested)* — the same ten names in reverse, from Jesus back to *"Adam,
@@ -107,3 +107,16 @@ names carry three different arguments.
 
 See also [[Two Lines from Adam - Cain's Genealogy and Seth's]] and
 [[The Protoevangelium - Genesis 3.15 and the Seed of the Woman]].
+
+### 1 Chronicles 1:1–4 now ingested
+
+[[Adam, Seth, Enosh]] bears out *removes everything but the names* above, and sharpens it. In the WLC the four verses are
+thirteen words, all proper names, with one conjunction, before Japheth: no *son*, no *father*, no verb. The list does
+not even say that Seth is Adam's son, or that Shem, Ham, and Japheth are brothers rather than three further
+generations; it gives the order and trusts Genesis for the relations. The spellings of all thirteen agree with Genesis
+4:25–5:32. The Chronicler does the same thing to Genesis 11's register at 1:24–27, with one word of gloss, *Abram — he is
+Abraham* (1:27). The sentence above, that the numbers were *freight the Chronicler was willing to drop*, is a reading of
+the omission; Chronicles itself gives no reason for it, and the passage page records the reading as this page's.
+Luke 3:36–38's second *Cainan* is between Arphaxad and Shelah, a stretch Chronicles covers at 1:18 and 1:24, and both
+times without him. Source: stored WEB 1 Chronicles 1:1–27; Genesis 4:17–5:32; 10:1–32. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.

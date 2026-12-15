@@ -61,6 +61,13 @@ first of which would make Japheth the firstborn. The listing order is probably t
 the son the narrative follows first and the most distant last. The wiki leaves it unsettled; see
 [[Shem]].
 
+### *Noah, Shem, Ham, and Japheth* — 1 Chronicles 1:4
+
+The last name of Chronicles' opening row, and the only one with a conjunction: in the WLC the four verses are thirteen
+proper names and one *wā-*, and it is his. Third in the list as everywhere, he is first when the branches are told,
+*The sons of Japheth* (1:5), as in Genesis 10, because his is the line the book will not follow. See
+[[Adam, Seth, Enosh]] and [[The Other Line First - The Order of the Toledot in Genesis]].
+
 ## Timeline / key events
 
 - Born to Noah, named third of three sons — [[From Adam to Noah]]
@@ -74,6 +81,7 @@ the son the narrative follows first and the most distant last. The wiki leaves i
   Japheth"* — [[Noah's Sons and the Curse of Canaan]]
 - Ancestor of Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras, and of *"the islands of the
   nations"*; his branch is taken first, and it is fourteen names long — [[The Table of Nations]]
+- Last name in the opening list of Chronicles, carrying its one *and* — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -87,6 +95,7 @@ the son the narrative follows first and the most distant last. The wiki leaves i
   his name
 - [[The Table of Nations]] — fourteen descendants and the Mediterranean rim, taken first because his
   is the line the book is not following
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, the thirteenth name and the one *and* in the passage
 
 ## Related people
 

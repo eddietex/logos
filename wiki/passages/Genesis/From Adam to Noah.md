@@ -247,7 +247,8 @@ consequences of the fall, and here time takes over the job.
   closes the entry Genesis 5:32 left open.
 - Genesis 11:10–26 — the second ten-generation register, Shem to Abram, built on the same template
   with the lifespans falling by half and then by half again.
-- 1 Chronicles 1:1–4 — the whole chapter reduced to ten names and no numbers.
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4: the whole chapter reduced to its ten names, with Noah's three sons after
+  them, and no numbers.
 - Luke 3:36–38 — the same ten names running the other way, from Jesus back to *"Adam, the son of
   God"*.
 - Hebrews 11:5 — *"By faith Enoch was taken away, so that he wouldn't see death"*, the only

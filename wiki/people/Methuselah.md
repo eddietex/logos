@@ -36,6 +36,12 @@ the corresponding figure is *Methushael* (4:18) — same first element, differen
 [[Two Lines from Adam - Cain's Genealogy and Seth's]]. Elsewhere in Scripture he appears only in the
 lists: 1 Chronicles 1:3, Luke 3:37.
 
+### *Enoch, Methuselah, Lamech* — 1 Chronicles 1:3
+
+The eighth name in Chronicles. The longest life recorded in Scripture, 969 years (Genesis 5:27), is not given, and
+the book never mentions the flood that by Genesis' numbers came in the year of his death: the word *mabbûl* is not in
+Chronicles. In the Hebrew Bible he is named only in Genesis 5:21–27 and here. See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Enoch in Enoch's sixty-fifth year; his birth is the point from which Enoch is said to walk
@@ -45,10 +51,12 @@ lists: 1 Chronicles 1:3, Luke 3:37.
   [[From Adam to Noah]]
 - Dies at 969, the longest recorded human life — by the chapter's own numbers, in the year the flood
   comes — [[From Adam to Noah]]
+- Eighth name in the opening list of Chronicles, his years not given — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
 - [[From Adam to Noah]]
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:3, the name only, without the 969 years
 
 ## Related people
 

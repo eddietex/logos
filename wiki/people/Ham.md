@@ -91,6 +91,13 @@ The interpretation is a later imposition with an identifiable history, and the w
 that. It belongs on this page rather than only on the passage page because the association attaches
 to his name. See [[The Curse of Canaan and the Conquest]].
 
+### *Noah, Shem, Ham, and Japheth* — 1 Chronicles 1:4
+
+Second of the three after Noah in Chronicles' opening row, and second again when the branches are told, *The sons of
+Ham* (1:8). Chronicles keeps nothing of the vineyard or of the curse that fell on his son. Outside Genesis and 1
+Chronicles 1 his name is a name for Egypt in the Psalms (Psalm 78:51; 105:23, 27; 106:22), and those who lived near
+Gedor before Simeon came are *descended from Ham* (1 Chronicles 4:40). See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Noah, named second of three sons — [[From Adam to Noah]]
@@ -104,6 +111,7 @@ to his name. See [[The Curse of Canaan and the Conquest]].
   Noah curses his son Canaan — [[Noah's Sons and the Curse of Canaan]]
 - Ancestor of Cush, Mizraim, Put, and Canaan, and of thirty peoples in all — the largest branch of
   the Table, and the only one given a border — [[The Table of Nations]]
+- Named after Shem in the opening list of Chronicles — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -118,6 +126,7 @@ to his name. See [[The Curse of Canaan and the Conquest]].
   that skips him for his son
 - [[The Table of Nations]] — thirty descendants, the largest branch, with Nimrod's kingdom inside it
   and Canaan's border at the end of it
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, second of the three sons, set in the row without a word for *son*
 
 ## Related people
 

@@ -187,6 +187,14 @@ supplies, never remarks on, and never uses. The register that follows him drops 
 his own entry closed with; see
 [[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]].
 
+### *Noah, Shem, Ham, and Japheth* — 1 Chronicles 1:4
+
+The tenth name in Chronicles, and the last of the line from Adam, followed without a break by his three sons. Nothing
+else of him is kept: not the favor, the ark, the altar, the covenant, the vineyard, or the death. The word *flood*,
+*mabbûl*, is not in Chronicles, and when the next verse begins the sons' descendants it drops Genesis 10:1's *after the
+flood*. Outside Genesis the Old Testament names him in Isaiah 54:9, *the waters of Noah*, and in Ezekiel 14:14, 20,
+beside Daniel and Job; Chronicles names him once. See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Lamech in Lamech's one hundred eighty-second year, and named for the relief of the curse
@@ -210,6 +218,7 @@ his own entry closed with; see
   Genesis 5's register closes on him — [[Noah's Sons and the Curse of Canaan]]
 - Named at the head and the foot of the roster of seventy peoples descended from him — his last
   mention in Genesis, and he is dead for all of it — [[The Table of Nations]]
+- Tenth name in the opening list of Chronicles, with no flood in the book — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -234,6 +243,7 @@ his own entry closed with; see
 - [[Though He Slay Me]] — Job 12:4, not named: Job calls himself *ṣaddîq tāmîm*, *"the just, the
   blameless man"*, the exact pair of Genesis 6:9, as a laughing-stock; and 14:13's *"remember me"* is
   the verb of Genesis 8:1, *"God remembered Noah"*
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, the tenth name, with his sons after him and nothing else of him kept
 
 ## Related people
 

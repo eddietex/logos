@@ -39,6 +39,14 @@ tradition. Hebrews 11:5 goes back to Genesis and reads the taking as a verdict o
 *"By faith Enoch was taken away, so that he wouldn't see death."* All of it is set out on
 [[The Taking of Enoch - Genesis 5.24 in Hebrews and Jude]].
 
+### *Enoch, Methuselah, Lamech* — 1 Chronicles 1:3
+
+The seventh name in Chronicles, at the head of its third verse — *the seventh from Adam*, as Jude 14 counts him, if
+Adam is the first. Chronicles does not say that he walked with God or that God took him: the one entry in Genesis 5 that
+ends without a death is, in Chronicles, an entry with nothing to end. His name, *ḥănôḵ*, comes round again in the same
+chapter for a son of Midian (1:33, *Hanoch* in the WEB), and in chapter 5 for Reuben's firstborn (5:3); in the Hebrew
+Bible it belongs to four men. See [[Adam, Seth, Enosh]].
+
 ## Timeline / key events
 
 - Born to Jared in Jared's one hundred sixty-second year — [[From Adam to Noah]]
@@ -47,10 +55,12 @@ tradition. Hebrews 11:5 goes back to Genesis and reads the taking as a verdict o
   [[From Adam to Noah]]
 - At 365, *"was not found, for God took him"* — the only entry in the register that does not end in
   a death — [[From Adam to Noah]]
+- Seventh name in the opening list of Chronicles, his walk with God not told — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
 - [[From Adam to Noah]]
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:3, seventh in the row, *the seventh from Adam* (Jude 14), the walk with God and the taking left out
 
 ## Related people
 

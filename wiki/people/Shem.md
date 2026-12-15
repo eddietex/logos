@@ -103,6 +103,13 @@ years after Abraham**. On the text's own numbers the son of Noah is alive for th
 Abraham's life, and Genesis never once puts them in the same place. See
 [[Ten Before and Ten After - The Registers of Genesis 5 and Genesis 11]].
 
+### *Noah, Shem, Ham, and Japheth* — 1 Chronicles 1:4
+
+First of the three after Noah in Chronicles' opening row, in Genesis 5:32's order and without Genesis' *became the father
+of*: nothing in 1:1–4 says he is Noah's son rather than the next generation. At 1:5 the order turns round and his
+branch comes last (1:17), as in Genesis 10; and at 1:24 he heads the second run of bare names, Shem to Abram. See
+[[Adam, Seth, Enosh]] and [[The Other Line First - The Order of the Toledot in Genesis]].
+
 ## Timeline / key events
 
 - Born to Noah in Noah's five hundredth year, first-named of three sons — [[From Adam to Noah]]
@@ -118,6 +125,7 @@ Abraham's life, and Genesis never once puts them in the same place. See
   children of Eber"* — [[The Table of Nations]]
 - Fathers [[Arpachshad]] two years after the flood, at a hundred, and heads the second
   ten-generation register — [[From Shem to Abram]]
+- Named after Noah in the opening list of Chronicles, first of the three — [[Adam, Seth, Enosh]]
 
 ## Appears in
 
@@ -134,6 +142,7 @@ Abraham's life, and Genesis never once puts them in the same place. See
   runs through Eber
 - [[From Shem to Abram]] — Genesis 11:10–11, the head of the post-flood register and the holder of
   its only fixed date; on its own numbers he outlives Abraham by thirty-five years
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, first of the three sons, set in the row without a word for *son*
 
 ## Related people
 

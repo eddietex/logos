@@ -1370,6 +1370,15 @@ when he had seen him* (23:29). He is thirty-nine (22:1). *Mēṯ*, *dead*, is th
 Kings attaches no cause to the death and no comment, after giving one to the wrath it did not avert (23:26). See
 [[Josiah's Passover and Death]]. Source: stored WEB 2 Kings 22:1; 23:25–30.
 
+### *Adam, Seth, Enosh* — 1 Chronicles 1:1–4
+
+Genesis 5 is the register of death: *and he died* closes eight of its ten entries, and Enoch's is the one that does not.
+Chronicles' copy of it has no deaths at all, and no lives either: no ages, no years, no *lived … and became the father
+of*. Death is not denied; it is simply not one of the things the list carries. The contrast is the sharper because
+Enoch's taking, the one exception Genesis made, is also gone, so that in Chronicles nothing distinguishes him from the
+men on either side of him. See [[Adam, Seth, Enosh]] and [[From Adam to Noah]]. Source: stored WEB 1 Chronicles 1:1–4;
+Genesis 5:1–32.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1914,6 +1923,7 @@ Kings attaches no cause to the death and no comment, after giving one to the wra
 - [[The Death of Elisha]] — 2 Kings 13:14, 20–21; *the illness of which he died*; *he revived, and stood up on his feet*.
 - [[Hezekiah's Illness]] — 2 Kings 20:1, 6–7; *you will die, and not live*; *I will add to your days fifteen years*; *and he recovered*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; the best king killed in one clause and carried home dead.
+- [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; Genesis 5's register of deaths given without a death, or an age, or a life.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15
