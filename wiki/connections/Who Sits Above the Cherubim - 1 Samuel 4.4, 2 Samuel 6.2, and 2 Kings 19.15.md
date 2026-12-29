@@ -14,8 +14,8 @@ tags: [connection]
   sits above the cherubim*.
 - [[Uzzah and the Ark]] — **2 Samuel 6:2** — *God's ark, which is called by the Name, even the name of Yahweh of Armies
   who sits above the cherubim*.
-- **1 Chronicles 13:6** *(not yet ingested; WEB checked)* — *God Yahweh's ark that sits above the cherubim, that is
-  called by the Name*.
+- [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:6** *(now ingested; stored WEB)* —
+  *God Yahweh's ark that sits above the cherubim, that is called by the Name*.
 - [[Hezekiah's Prayer]] — **2 Kings 19:15**, and **Isaiah 37:16** *(not yet ingested; WEB checked)* — Hezekiah's prayer: *Yahweh, the God of
   Israel, who sit above the cherubim, you are the God, even you alone, of all the kingdoms of the earth*.
 - [[David's Song of Deliverance]] — **2 Samuel 22:11** — *He rode on a cherub, and flew* (*wayyirkaḇ ʿal-kərûḇ*). Stored WEB.
@@ -77,3 +77,11 @@ it was taken. Hezekiah brings a letter to the ark's room instead, and asks the o
 us* (19:19). Kings has *Yahweh, the God of Israel*; Isaiah 37:16 has *Yahweh of Armies, the God of Israel*, the full
 form of 1 Samuel 4:4 and 2 Samuel 6:2. See [[Hezekiah's Prayer]]. Source: stored WEB 1 Samuel 4:3–4; 2 Samuel 6:2; 2 Kings 19:14–19. WEB Isaiah 37:16 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 13:6 now ingested
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles keeps the enthroned-cherubim title at the
+start of the ark's fatal journey from Kiriath Jearim, while revising 2 Samuel 6:2's wording: it
+drops *of Armies* and Samuel's doubled *Name*, reading *God Yahweh's ark that sits above the
+cherubim, that is called by the Name* (13:6) — the sole occurrence of *God Yahweh* across all
+stored WEB books ingested so far. Source: stored WEB 1 Chronicles 13:6; 2 Samuel 6:2.

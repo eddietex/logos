@@ -536,6 +536,41 @@ Israel* (12:39–40). See [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicl
 [[The Twelve Sons and the Lists That Reorder Them]], and
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]].
 
+[[The Ark Brought from Kiriath Jearim]] (13:1–14) makes fetching the ark [[David]]'s very first
+royal act after Hebron and Zion — placing the episode *before* Hiram, David's Jerusalem sons, and
+the Philistine wars (chapter 14, reversing 2 Samuel 5–6 and setting *Perez Uzza* ahead of *Baal
+Perazim*). Five verses unique to Chronicles (13:1–5) replace Samuel's thirty thousand chosen men
+with consultative rule: David confers with his captains and puts the proposal to *all the assembly
+of Israel* (first *assembly* and first *Yahweh our God* in 1 Chronicles), sending to *our brothers*
+and *the priests and Levites … in their cities that have suburbs* (recalling 6:54–81) to bring back
+the ark *for we didn't seek it in the days of Saul* (13:3 — tying 10:14's *dāraš* verdict to 15:13,
+while standing in tension with 1 Samuel 14:18, flagged). All approve (*right in the eyes of all the
+people*, 13:4), and David gathers *all Israel … from the Shihor the brook of Egypt even to the
+entrance of Hamath* (13:5; WEB gloss vs. WLC *šîḥôr miṣrayim* flagged). From verse 6 Chronicles
+parallels 2 Samuel 6:2–11 with sharp revisions: clarifying *Baalah, that is, to Kiriath Jearim,
+which belonged to Judah*, naming *God Yahweh's ark that sits above the cherubim, that is called by
+the Name* (sole *God Yahweh* in stored WEB; *of Armies* and doubled *Name* dropped), setting it on
+*a new cart* out of [[Abinadab (of Kiriath Jearim)]]'s house driven by *Uzza* and *Ahio* despite
+having summoned the priests and Levites (13:2, 7), playing *before God with all their might, even
+with songs* and *trumpets* (first *trumpets* in 1 Chronicles, vs. *cypress wood* and *castanets*),
+reaching *Chidon's threshing floor* (vs. *Nacon*), and stating explicitly that Yahweh struck Uzza
+*because he put his hand on the ark; and he died there before God* (vs. *for his error … by God's
+ark*, 13:10). David is *displeased* (first of two in 1 Chronicles, before 21:7), names *Perez Uzza,
+to this day*, is *afraid of God* (first of four *afraid* in 1 Chronicles, *How can I bring God's
+ark home to me?*), and turns the ark aside for three months to [[Obed-Edom (the Gittite)]]'s house,
+where *Yahweh blessed Obed-Edom's house and all that he had* (13:11–14; Philistine Gath vs.
+Levitical Gath Rimmon left open). See
+[[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]],
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]],
+[[Lest They Die - The Ark Carried and the Ark Looked Into]],
+[[Blessed for His Sake - Laban's House and Potiphar's]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]],
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]], and
+[[Right in His Own Eyes - Deuteronomy 12.8 and Judges 17.6 and 21.25]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -600,7 +635,7 @@ merge, or reorder them freely.
 - [x] [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47
 - [x] [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22
 - [x] [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40
-- [ ] The Ark Brought from Kiriath Jearim — 1 Chronicles 13:1–14
+- [x] [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14
 - [ ] David's House and the Philistines Defeated — 1 Chronicles 14:1–17
 - [ ] The Levites Prepare to Carry the Ark — 1 Chronicles 15:1–24
 - [ ] The Ark Brought Up with Joy — 1 Chronicles 15:25–16:6
@@ -785,6 +820,17 @@ merge, or reorder them freely.
   *understanding of the times*; Zebulun *not of double heart*, armed men *with a perfect heart*
   (first of four in 1 Chronicles), and all Israel *of one heart*; three days *eating and drinking*
   on northern provisions (*for there was joy in Israel*, first *joy* in 1 Chronicles)
+- [[The Dwelling of God]], [[Holiness]], [[The Fear of God]], [[Blessing]], [[Praise and Song]],
+  [[The Names of God]], [[Names and Naming]], [[Priesthood]], [[Kingship and Empire]], [[Prayer]],
+  and [[Brotherhood]] (13:1–14) — bringing back the ark as David's first royal act (before Hiram
+  and chapter 14, reversing *Baal Perazim* and *Perez Uzza*); consultative *assembly* (first in 1
+  Chronicles) and *Yahweh our God* (first in 1 Chronicles) sending to *the priests and Levites … in
+  their cities that have suburbs* to seek the ark neglected *in the days of Saul* (tension with
+  1 Samuel 14:18 flagged); *right in the eyes of all the people*; *God Yahweh's ark that sits above
+  the cherubim* (sole *God Yahweh* in stored WEB); *a new cart* despite summoning the Levites;
+  *songs* and first *trumpets* in 1 Chronicles; Uzza struck *because he put his hand on the ark* at
+  *Chidon's threshing floor* and dying *before God*; David *displeased* (first of two) and *afraid
+  of God* (first of four); and three months' blessing on Obed-Edom's house and *all that he had*
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -966,6 +1012,15 @@ merge, or reorder them freely.
   [[Dan (person)]] (28,600), [[Asher]] (40,000), [[Reuben]], [[Gad (son of Jacob)]], and [[God]]
   (*Yahweh* once at 12:23; *God* absent) — all-Israel armed muster and three-day coronation feast
   at Hebron (12:23–40)
+- [[David]], [[Saul]] (*we didn't seek it in the days of Saul*, tension with 1 Samuel 14:18),
+  [[Levi]] (*the priests and Levites … in their cities that have suburbs* summoned, yet not
+  carrying the ark), [[Cherubim]] (*that sits above the cherubim*),
+  [[Abinadab (of Kiriath Jearim)]] (*on the hill* omitted), [[Uzzah (son of Abinadab)]] (*Uzza*,
+  struck *because he put his hand on the ark*, dying *before God*), [[Ahio (son of Abinadab)]]
+  (drives the cart with Uzza; 2 Samuel 6:4 position omitted), [[Obed-Edom (the Gittite)]] (three
+  months' blessing on his house and *all that he had*), and [[God]] (*Yahweh our God*, sole *God
+  Yahweh* in stored WEB, *God* in prose, *Yahweh* in anger, breach, and blessing) — the ark's first
+  journey from Kiriath Jearim (13:1–14)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1053,3 +1108,9 @@ merge, or reorder them freely.
   in the wilderness* unnamed)
 - [[Hebron]] (coronation muster and three-day feast, 12:23, 38–40) and [[The Jordan]] (120,000
   armed men *on the other side of the Jordan*, 12:37)
+- [[Shihor]], [[The Brook of Egypt]], [[Egypt]], and [[Hamath]] (*from the Shihor the brook of
+  Egypt even to the entrance of Hamath*, 13:5; WEB gloss vs. WLC *šîḥôr miṣrayim* flagged),
+  [[Kiriath Jearim]] (*Baalah, that is, to Kiriath Jearim, which belonged to Judah*, 13:5–6),
+  [[Perez Uzzah]] (*Chidon's threshing floor*, renamed *Perez Uzza, to this day*, 13:9, 11),
+  [[Zion]] (*David's city*, 13:13), and [[Gath]] (*Obed-Edom the Gittite*, 13:13) — geography of
+  the ark's first journey (13:5–14)

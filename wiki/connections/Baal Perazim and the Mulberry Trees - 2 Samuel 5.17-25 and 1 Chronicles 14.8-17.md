@@ -17,9 +17,9 @@ tags: [connection]
 
 Both books tell the two battles in the same order and place them after the capture of Zion, Hiram's embassy, and the
 sons born in Jerusalem (2 Samuel 5:6–16; 1 Chronicles 11:4–9; 14:1–7). Chronicles then has a different sequel. In
-Samuel the battles come before the ark is brought up (2 Samuel 6). In Chronicles the first attempt to move the ark, and
-Uzza's death, come *before* the battles (1 Chronicles 13), so the battles are told between the ark's halt at the house
-of Obed-Edom for *three months* (13:14) and its coming up (15). Chronicles does not date them inside those months. The
+Samuel the battles come before the ark is brought up (2 Samuel 6). In Chronicles the first attempt to move the ark, and Uzza's death, come *before* the battles
+([[The Ark Brought from Kiriath Jearim]], 1 Chronicles 13), so the battles are told between the
+ark's halt at the house of Obed-Edom for *three months* (13:14) and its coming up (15). Chronicles does not date them inside those months. The
 differences (WEB; WLC):
 
 | | 2 Samuel 5 | 1 Chronicles 14 |

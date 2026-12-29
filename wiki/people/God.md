@@ -5429,6 +5429,12 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   silence (*to turn the kingdom of Saul to him, according to Yahweh's word*, third of four
   *according to Yahweh's word* clauses in 1 Chronicles), while *God* does not appear across
   12:23–40.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2–14; *Yahweh our God* (13:2, first in
+  1 Chronicles), *our God* (13:3), *God Yahweh's ark that sits above the cherubim, that is called
+  by the Name* (13:6, sole occurrence of *God Yahweh* in stored WEB), *God* across narrative prose
+  (*God's ark*, *before God*, *afraid of God*, 13:5, 7, 8, 10, 12, 14), and *Yahweh* in burning
+  anger against Uzza, breaking out against Uzza, and blessing Obed-Edom's house and *all that he
+  had* (13:10, 11, 14).
 
 ## Related people
 

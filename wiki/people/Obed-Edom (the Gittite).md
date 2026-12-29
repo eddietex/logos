@@ -39,16 +39,31 @@ before the ark and keep its door (1 Chronicles 15:18, 21, 24; 16:5, 38, WEB chec
 recorded above, not resolved. See [[The Ark Brought to the City of David]] and
 [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]].
 
+### *With the family of Obed-Edom* — 1 Chronicles 13:13–14
+
+In [[The Ark Brought from Kiriath Jearim]], David carries the ark aside *into Obed-Edom the
+Gittite's house*, and *God's ark remained with the family of Obed-Edom in his house three months;
+and Yahweh blessed Obed-Edom's house and all that he had* (13:13–14). Chronicles keeps *the
+Gittite*, adds *with the family of Obed-Edom*, shifts *Yahweh's ark* to *God's ark*, and folds
+2 Samuel 6:12's *all that belongs to him* into the three-month blessing while placing Hiram,
+David's Jerusalem sons, and the Philistine wars (chapter 14) before the ark's second journey.
+Whether *the Gittite* indicates Philistine [[Gath]] or Levitical [[Gath Rimmon]] and whether this
+man is the Levite doorkeeper of 1 Chronicles 15–16, 26 remain open. Source: stored WEB 1 Chronicles
+13:13–14; 15:18, 21, 24; 16:38; 26:4–5.
+
 ## Timeline / key events
 
-- Receives the ark into his house when David turns it aside — 2 Samuel 6:10.
-- Blessed by Yahweh, with all his house, while it stays three months — 2 Samuel 6:11.
+- Receives the ark into his house when David turns it aside — 2 Samuel 6:10; 1 Chronicles 13:13.
+- Blessed by Yahweh, with his family, his house, and *all that he had*, while it stays three
+  months — 2 Samuel 6:11; 1 Chronicles 13:14.
 - The blessing reported to David, who brings the ark up from his house — 2 Samuel 6:12.
 
 ## Appears in
 
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:12; *because of God's ark*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:13–14; *with the family of Obed-Edom
+  in his house three months; and Yahweh blessed Obed-Edom's house and all that he had*.
 
 ## Related people
 - [[Ittai (the Gittite)]] — the other *Gittite* of 2 Samuel, a foreigner from Gath (15:18–19)

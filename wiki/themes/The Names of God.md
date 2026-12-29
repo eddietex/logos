@@ -599,6 +599,20 @@ four *according to Yahweh's word* clauses in 1 Chronicles) — and neither *Yahw
 again across the muster and three-day feast (12:24–40). Source: stored WEB 1 Chronicles 11:3, 10;
 12:1–40; 15:15.
 
+### *Yahweh our God*, *God Yahweh*, and *God* in prose — 1 Chronicles 13:2–14
+
+After 12:23–40 named *Yahweh* once and *God* not at all, [[The Ark Brought from Kiriath Jearim]]
+concentrates divine titles across fourteen verses: *Yahweh our God* (13:2, first of four
+occurrences in 1 Chronicles, ahead of 15:13; 16:14; 29:16); *our God* (13:3); *God Yahweh's ark
+that sits above the cherubim, that is called by the Name* (13:6 — the **sole occurrence** of *God
+Yahweh* in all stored WEB books ingested so far, dropping 2 Samuel 6:2's *of Armies* and doubled
+*Name*); *God* seven times in narrative prose (*God's ark*, *before God*, *afraid of God*, 13:5, 7,
+8, 10, 12×2, 14, replacing Samuel's *Yahweh*); and *Yahweh* three times at the decisive divine
+acts — burning anger and striking Uzza (13:10), breaking out against Uzza (13:11), and blessing
+Obed-Edom's house (13:14). See
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]. Source: stored WEB
+1 Chronicles 13:2–14; 15:13; 16:14; 29:16; 2 Samuel 6:2–11.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -896,6 +910,9 @@ again across the muster and three-day feast (12:24–40). Source: stored WEB 1 C
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:23; *Yahweh* returns once after 12:1–22's
   silence (*according to Yahweh's word*, third of four in 1 Chronicles), while *God* does not
   appear in 12:23–40.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2–14; first *Yahweh our God* in 1
+  Chronicles (13:2), sole *God Yahweh* in stored WEB (13:6, *that sits above the cherubim, that is
+  called by the Name*), *God* across narrative prose, and *Yahweh* for anger, breach, and blessing.
 
 ## Related themes
 

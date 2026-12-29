@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Baalah, that is, to Kiriath Jearim, which belonged to Judah* — 1 Chronicles 13:5–6
+
+In [[The Ark Brought from Kiriath Jearim]], David assembles *all Israel* to bring *God's ark from
+Kiriath Jearim* (13:5), and goes up with all Israel *to Baalah, that is, to Kiriath Jearim, which
+belonged to Judah*, clarifying 2 Samuel 6:2's awkward *from Baale Judah* with Chronicles' glossing
+idiom (compare 1:27; 11:4) and echoing Joshua 15:9. They carry the ark out of Abinadab's house on a
+new cart (*on the hill* omitted, 13:7). Source: stored WEB 1 Chronicles 13:5–7; 2 Samuel 6:2–4;
+Joshua 15:9.
+
 ### *Shobal the father of Kiriath Jearim* — 1 Chronicles 2:50–53
 
 *Shobal the father of Kiriath Jearim* (2:50, 52) is a son of Hur, Caleb's son, and *the families of Kiriath Jearim:
@@ -95,6 +104,8 @@ Source: stored WEB Joshua 9:1–27.
 - [[The Gibeonite Deception]] — Joshua 9:1–27
 - [[The Announcement of Samson's Birth]] — Judges 13:25; Mahaneh Dan, which 18:12 places *behind Kiriath Jearim*.
 - [[The Clans of Hezron]] — 1 Chronicles 2:50–53; *Shobal the father of Kiriath Jearim*, and its families.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:5–7; *Baalah, that is, to Kiriath
+  Jearim, which belonged to Judah*; the ark brought out of Abinadab's house on a new cart.
 
 ## Related places
 - [[Perez Uzzah]] — where the ark's first journey out of the town ended
@@ -108,3 +119,6 @@ Source: stored WEB Joshua 9:1–27.
 - The ark housed with Abinadab, Eleazar consecrated to keep it — 1 Samuel 7:1, [[The Ark Returns to Israel]]
 - The ark stays *twenty years*; Israel laments after Yahweh — 1 Samuel 7:2, [[Samuel Judges Israel at Mizpah]]
 - David and thirty thousand bring the ark out of Abinadab's house on a new cart — 2 Samuel 6:1–4, [[Uzzah and the Ark]]
+- David and *all Israel* go up to *Baalah, that is, to Kiriath Jearim, which belonged to Judah*,
+  and bring God's ark out of Abinadab's house on a new cart — 1 Chronicles 13:5–7,
+  [[The Ark Brought from Kiriath Jearim]]

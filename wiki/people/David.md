@@ -1646,7 +1646,7 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 4, 6, 7, 9, and 10–12
+## In 1 Chronicles 4, 6, 7, 9, and 10–13
 
 In chapter 4 David appears once as the chronological limit of Simeon's southern cities: *These were
 their cities until David's reign* (4:31; compare 1 Samuel 27:6; 30:26–31). In chapter 6 he appears
@@ -1714,9 +1714,23 @@ explicit numbers summing to 340,822, weighted in the north and Transjordan's 120
 Yahweh's word* (12:23 — third of four in 1 Chronicles), *with a perfect heart* alongside *all the
 rest also of Israel … of one heart to make David king* (12:38), and spend *three days, eating and
 drinking* with David in abundant northern provisions *for there was joy in Israel* (12:39–40 —
-first *joy* in 1 Chronicles). Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 27:24; 1 Samuel
-25:1; 27:6; 30:26–31.
+first *joy* in 1 Chronicles). Immediately after, in [[The Ark Brought from Kiriath Jearim]]
+(13:1–14), bringing back the ark becomes David's very first royal act — placed *before* Hiram,
+David's Jerusalem sons, and the Philistine wars (chapter 14, reversing 2 Samuel 5–6). Rather than
+mustering thirty thousand unilaterally, David consults *the captains of thousands and of hundreds,
+even with every leader*, and puts the plan to *all the assembly of Israel* (*If it seems good to
+you, and if it is of Yahweh our God*, first *assembly* and first *Yahweh our God* in 1 Chronicles),
+sending to *the priests and Levites … in their cities that have suburbs* to bring back the ark
+*for we didn't seek it in the days of Saul* (13:1–3; tension with 1 Samuel 14:18 flagged). Yet
+despite summoning the Levites, the procession sets the ark on *a new cart* out of Abinadab's house;
+when Uzza is struck at *Chidon's threshing floor* *because he put his hand on the ark*, David is
+*displeased* (first of two in 1 Chronicles, ahead of 21:7), names *Perez Uzza, to this day*
+(preceding *Baal Perazim* in 14:11), is *afraid of God* (*How can I bring God's ark home to me?*,
+first of four *afraid* in 1 Chronicles), and turns the ark aside for three months to
+[[Obed-Edom (the Gittite)]]'s house, where Yahweh blesses Obed-Edom's house and *all that he had*
+(13:6–14). Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14; 14:11;
+21:7, 30; 27:24; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -1948,6 +1962,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   the kingdom of Saul to him, according to Yahweh's word*, crowned *with a perfect heart* and *one
   heart*, and feasts with them three days in *joy in Israel* — 1 Chronicles 12:23–40,
   [[The Armies That Came to Hebron]].
+- Consults his captains and *all the assembly of Israel* to bring back the ark as his first royal
+  act (before chapter 14), gathers all Israel from Shihor to Hamath, plays *before God*, is
+  *displeased* at Yahweh's breach against Uzza, names *Perez Uzza*, fears God, and turns the ark
+  aside to Obed-Edom's house — 1 Chronicles 13:1–14, [[The Ark Brought from Kiriath Jearim]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2177,6 +2195,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   Levi and Aaron's house come to Hebron *to turn the kingdom of Saul to him, according to Yahweh's
   word* and make him *king over all Israel* with *a perfect heart* and *one heart*, feasting three
   days in *joy in Israel*.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14; consults captains and *all the
+  assembly of Israel* to bring up *God Yahweh's ark* as his first royal act; plays before God with
+  songs and trumpets; displeased and afraid after Uzza's death; names *Perez Uzza* and turns the
+  ark aside to Obed-Edom's house.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

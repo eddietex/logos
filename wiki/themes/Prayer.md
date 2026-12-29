@@ -815,6 +815,17 @@ against both Jabez and the eastern tribes (4:10; 5:20) and David's answered inqu
 14). See [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored
 WEB 1 Chronicles 4:10; 5:20; 10:13–14; 14:10, 14; 1 Samuel 28:6.
 
+### *We didn't seek it in the days of Saul* — 1 Chronicles 13:3
+
+In [[The Ark Brought from Kiriath Jearim]], David grounds his proposal to bring back the ark in
+Chronicles' *seek* (*dāraš*) thread: *let us again bring the ark of our God back to us; for we
+didn't seek it in the days of Saul* (13:3). The verb joins 10:14's verdict on Saul (*didn't
+inquire of Yahweh*) directly to 15:13's later confession (*we didn't seek him according to the
+ordinance*), while standing in open tension with 1 Samuel 14:18's *Bring God's ark here* (see
+[[Jonathan's Attack at Michmash]] and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]). Source: stored WEB 1
+Chronicles 10:14; 13:3; 15:13; 1 Samuel 14:18–19.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1086,6 +1097,9 @@ WEB 1 Chronicles 4:10; 5:20; 10:13–14; 14:10, 14; 1 Samuel 28:6.
   answered them, because they put their trust in him*.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; Saul condemned because he consulted a
   familiar spirit *and didn't inquire of Yahweh* (tension with 1 Samuel 28:6 flagged).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:3; David proposes bringing back the ark
+  *for we didn't seek it in the days of Saul* (extending 10:14's *dāraš* thread; tension with
+  1 Samuel 14:18 flagged).
 
 ## Related themes
 

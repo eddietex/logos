@@ -12,6 +12,10 @@ tags: [connection]
   on the hill.
 - [[Uzzah and the Ark]] — **2 Samuel 6:3–11** — David's *new cart* out of the same house; Uzzah struck; *How could
   Yahweh's ark come to me?*; the ark turned aside into Obed-Edom's house.
+- [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:7–14** — Chronicles' parallel: *a new
+  cart* despite summoning *the priests and Levites* (13:2); Uzza struck *because he put his hand on
+  the ark; and he died there before God*; *How can I bring God's ark home to me?*; three months in
+  Obed-Edom's house.
 
 ## Analysis
 
@@ -65,3 +69,12 @@ sequence ends after three months: the blessing on Obed-Edom's house is reported 
 he brings it up, carried this time and not carted, into *the tent that David had pitched for it* (2 Samuel 6:12–17).
 The private house that kept the ark is replaced by a tent in the king's city. See
 [[The Ark Brought to the City of David]]. Source: stored WEB 1 Samuel 7:1–2; 2 Samuel 6:12–17.
+
+### 1 Chronicles 13:7–14 now ingested
+
+[[The Ark Brought from Kiriath Jearim]] preserves the full *new cart → rejoicing → death →
+frightened question → private house* sequence while sharpening two points: David had already
+summoned *the priests and Levites* in 13:2 before setting the ark on *a new cart* in 13:7, and
+13:10 names the fatal act explicitly (*because he put his hand on the ark; and he died there before
+God*), setting up David's later ordinance confession in 15:2, 13–15. Source: stored WEB 1
+Chronicles 13:2, 7–14; 15:2, 13–15.

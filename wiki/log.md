@@ -44013,3 +44013,91 @@ Sources: stored WEB 1 Chronicles 3:4; 5:18; 6:4–8; 7:1–12, 40; 8:33; 9:39; 1
 4:20; 12:15; 2 Kings 11–12. WLC and Septuagint were not newly consulted in this pass; WLC offset
 and Hebrew forms cited strictly from verified notes on [[1 Chronicles]] and linked connection
 pages. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 13.1-14 — The Ark Brought from Kiriath Jearim
+
+Ingested [[The Ark Brought from Kiriath Jearim]] (1 Chronicles 13:1–14; WEB and WLC verse
+numbering match across all fourteen verses), the Chronicles parallel to [[Uzzah and the Ark]]
+(2 Samuel 6:1–11). Chronicles moves the ark's first journey forward so that fetching the ark is
+[[David]]'s very first royal act after Hebron and Zion (11:1–12:40) — preceding Hiram, David's
+Jerusalem sons, and the Philistine wars of chapter 14 (reversing 2 Samuel 5–6 and setting *Perez
+Uzza* ahead of *Baal Perazim*). Five verses unique to Chronicles (13:1–5) replace Samuel's thirty
+thousand chosen men with consultative rule: David confers with *the captains of thousands and of
+hundreds, even with every leader*, addresses *all the assembly of Israel* (*If it seems good to
+you, and if it is of Yahweh our God* — first *assembly* and first *Yahweh our God* in 1
+Chronicles), sends to *our brothers who are left in all the land of Israel, with whom the priests
+and Levites are in their cities that have suburbs* (recalling 6:54–81), and proposes bringing back
+the ark *for we didn't seek it in the days of Saul* (13:3 — extending 10:14's *dāraš* verdict and
+preparing 15:13). Unanimously approved (*for the thing was right in the eyes of all the people*,
+13:4 — sole *in the eyes* in stored WEB 1 Chronicles), David gathers *all Israel … from the Shihor
+the brook of Egypt even to the entrance of Hamath* (13:5). From verse 6 onward Chronicles parallels
+2 Samuel 6:2–11 with sharp changes: glossing *Baalah, that is, to Kiriath Jearim, which belonged to
+Judah* (13:6); naming *God Yahweh's ark that sits above the cherubim, that is called by the Name*
+(13:6 — sole *God Yahweh* in stored WEB, dropping *of Armies* and doubled *Name*); carrying the ark
+on *a new cart* out of [[Abinadab (of Kiriath Jearim)]]'s house driven by *Uzza* and *Ahio* despite
+summoning the priests and Levites in 13:2 (13:7; *on the hill*, 2 Samuel 6:4's repetition, and
+Ahio's position dropped); playing *before God with all their might, even with songs* and *trumpets*
+(13:8 — first *trumpets* in 1 Chronicles, against *cypress wood* and *castanets*); reaching
+*Chidon's threshing floor* (13:9, vs. *Nacon*); stating explicitly that Yahweh's anger struck Uzza
+*because he put his hand on the ark; and he died there before God* (13:10, vs. *for his error … by
+God's ark*); recording David *displeased* (13:11, first of two in 1 Chronicles, ahead of 21:7),
+naming *Perez Uzza, to this day*, and *afraid of God* (13:12, first of four *afraid* in 1
+Chronicles, *How can I bring God's ark home to me?*); and turning the ark aside to
+[[Obed-Edom (the Gittite)]]'s house, where *God's ark remained with the family of Obed-Edom in his
+house three months; and Yahweh blessed Obed-Edom's house and all that he had* (13:13–14). Updated
+parallel passage [[Uzzah and the Ark]] (linked 1 Chronicles 13:1–14). Updated ten existing
+connection pages: [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+[[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]],
+[[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]],
+[[Lest They Die - The Ark Carried and the Ark Looked Into]],
+[[Blessed for His Sake - Laban's House and Potiphar's]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]],
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]], and
+[[Right in His Own Eyes - Deuteronomy 12.8 and Judges 17.6 and 21.25]]. Updated nine existing
+person pages: [[David]], [[Saul]], [[Levi]], [[Cherubim]], [[Abinadab (of Kiriath Jearim)]],
+[[Uzzah (son of Abinadab)]], [[Ahio (son of Abinadab)]], [[Obed-Edom (the Gittite)]], and [[God]].
+Updated eight existing place pages: [[Shihor]], [[The Brook of Egypt]], [[Egypt]], [[Hamath]],
+[[Kiriath Jearim]], [[Perez Uzzah]], [[Zion]], and [[Gath]]. Updated eleven existing theme pages:
+[[The Dwelling of God]], [[Holiness]], [[The Fear of God]], [[Blessing]], [[Praise and Song]],
+[[The Names of God]], [[Names and Naming]], [[Priesthood]], [[Kingship and Empire]], [[Prayer]],
+and [[Brotherhood]]. Updated book page [[1 Chronicles]] (box checked, overview paragraph, key
+themes, people, and places). Indexes: [[books/index|Books]] (26 / 52); people (4 extended in A–E,
+2 extended in F–M, 3 extended in N–Z); places (8 extended); themes (11 extended); connections (2
+extended in A–C, 2 extended in D–H, 2 extended in I–N, 1 extended in O–S, 3 extended in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 710 passages, 720 people, 731 places,
+88 themes, 1569 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Chronological order (1 Chronicles 13–14 vs. 2 Samuel 5–6).** Chronicles places the ark's first
+  journey *before* Hiram, David's Jerusalem sons, and the Philistine wars, reversing *Perez Uzza*
+  (13:11) and *Baal Perazim* (14:11). Both sequences stand without harmonization.
+- ***We didn't seek it in the days of Saul* (13:3) vs. 1 Samuel 14:18.** 1 Samuel 14:18 (stored
+  WEB, [[Jonathan's Attack at Michmash]]) has Saul command Ahijah *"Bring God's ark here"* before
+  cutting him off (*"Withdraw your hand!"*, 14:19; Septuagint *ephod* variant noted). Left open.
+- ***The Shihor the brook of Egypt* (WEB 13:5) vs. WLC *šîḥôr miṣrayim*.** Stored WEB inserts *the
+  brook of Egypt* alongside *Shihor*, whereas WLC reads *šîḥôr miṣrayim* (distinct from *naḥal
+  miṣrayim* in Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings 24:7; compare Joshua 13:3).
+- **Wording and site variants against 2 Samuel 6:1–11.** *With all their might, even with songs*
+  and *trumpets* (13:8) vs. *cypress wood* and *castanets* (6:5); *Chidon's threshing floor*
+  (13:9) vs. *the threshing floor of Nacon* (6:6); *because he put his hand on the ark … before
+  God* (13:10) vs. *for his error … by God's ark* (6:7); *Uzza* vs. *Uzzah*; *Ahio* (name vs. *his
+  brother*, with 2 Samuel 6:4 omitted); and the irony of summoning *the priests and Levites* (13:2)
+  yet using a cart (13:7) until David's confession at 15:2, 13–15.
+- **Obed-Edom the Gittite (13:13–14).** Philistine [[Gath]] vs. Levitical [[Gath Rimmon]], and
+  relation to the Levite doorkeeper/musician Obed-Edom of 1 Chronicles 15–16, 26, kept open.
+
+Judgment calls: boundary 13:1–14 and title *The Ark Brought from Kiriath Jearim* kept as planned on
+[[1 Chronicles]] with no title collision. Every named person and place already has a page (*Chidon*
+entered on [[Perez Uzzah]] alongside *Nacon*), and ten existing connection pages already cover all
+parallels, verbal threads, and tensions in the chapter, so they were updated rather than adding
+redundant pages.
+
+Sources: stored WEB 1 Chronicles 1:27; 6:54–81; 10:13–14; 11:4; 12:23–40; 13:1–14; 14:1–17;
+15:1–29; 16:6, 10–11, 14, 38, 42; 21:7, 30; 22:13; 26:4–5; 28:8–9, 20; 29:1, 10, 16, 20; Numbers
+4:15, 20; 7:9; 34:5, 8; Joshua 13:3; 15:4, 9, 47, 60; 18:14; 21:24; 1 Samuel 4:4; 5:8–9; 6:7–7:2;
+14:18–19; 28:6; 2 Samuel 5:11–25; 6:1–12; 1 Kings 8:65; 2 Kings 24:7. WLC and Septuagint were not
+newly consulted in this pass; Hebrew forms cited strictly from verified notes on linked pages, and
+the Septuagint *ephod* reading at 1 Samuel 14:18 remains marked recalled, not checked.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

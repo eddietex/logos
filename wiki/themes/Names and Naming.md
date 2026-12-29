@@ -924,6 +924,17 @@ Chronicles names; *Haruphite* (12:5) is a hapax in stored WEB; and *Amasai* (12:
 loyalty: *"We are yours, David, and on your side, you son of Jesse"* (12:18). Source: stored WEB
 1 Chronicles 2:17; 7:6; 8:20, 31; 11:11, 45; 12:1–22; 27:2.
 
+### *Baalah, that is, to Kiriath Jearim*, *Chidon*, and *Perez Uzza* — 1 Chronicles 13:6, 9, 11
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles glosses the ark's town as *Baalah, that is,
+to Kiriath Jearim, which belonged to Judah* (13:6 — clarifying 2 Samuel 6:2's *from Baale Judah* in
+the same explanatory idiom as 1:27 and 11:4), calls the site of the stumbling oxen *Chidon's
+threshing floor* against 2 Samuel 6:6's *Nacon* (13:9, kept unresolved on [[Perez Uzzah]]), spells
+the driver *Uzza* (WEB, vs. *Uzzah*), and records David's naming *Perez Uzza, to this day* (13:11)
+— set *before* *Baal Perazim* (14:11) in Chronicles' reversed order. See
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB 1 Chronicles 1:27;
+11:4; 13:6–11; 14:11; 2 Samuel 6:2–8.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1203,6 +1214,9 @@ loyalty: *"We are yours, David, and on your side, you son of Jesse"* (12:18). So
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; forty-two named warriors with
   internal duplicates (three *Jeremiah*s, three *Jozabad*s), *Korahite* *Jashobeam* and *Amasai*
   homonyms, and *you son of Jesse* redeemed in loyalty (12:18).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:6–11; gloss *Baalah, that is, to
+  Kiriath Jearim*, *Chidon's threshing floor* (vs. *Nacon*), *Uzza*, and *Perez Uzza, to this day*
+  placed ahead of *Baal Perazim*.
 
 ## Related themes
 

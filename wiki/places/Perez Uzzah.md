@@ -27,9 +27,20 @@ not link them.
 Source: stored WEB 2 Samuel 5:20; 6:6–8; 24:16–25. WEB 1 Chronicles 13:9–11 checked at bible-api.com, 2026-12-01.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### *Chidon's threshing floor* and *Perez Uzza* — 1 Chronicles 13:9–11
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles names the spot *Chidon's threshing floor*
+(*gōren kîḏōn*) against Samuel's *the threshing floor of Nacon* (*gōren nāḵôn*) and spells the
+renamed place *Perez Uzza, to this day* (13:9, 11). Because Chronicles places chapter 13 *before*
+the Philistine battles of chapter 14, *Perez Uzza* (13:11) becomes the *first* *pāraṣ* place-name
+of David's reign, ahead of *Baal Perazim* (14:11) — reversing 2 Samuel 5–6. Both names for the
+threshing floor are kept without harmonizing. Source: stored WEB 1 Chronicles 13:9–11; 14:11.
+
 ## Appears in
 
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–8.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:9–11 (*Chidon's threshing floor*;
+  *Perez Uzza, to this day*).
 
 ## Related places
 
@@ -42,3 +53,6 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 - The oxen stumble; Uzzah takes hold of the ark and is struck dead; David names the place — 2 Samuel 6:6–8,
   [[Uzzah and the Ark]].
+- At *Chidon's threshing floor*, Uzza puts out his hand to hold the ark, is struck dead *before
+  God*, and David names the place *Perez Uzza, to this day* — 1 Chronicles 13:9–11,
+  [[The Ark Brought from Kiriath Jearim]].

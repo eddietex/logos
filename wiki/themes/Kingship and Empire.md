@@ -2212,6 +2212,20 @@ sealed in a three-day coronation feast of *joy in Israel* (12:39–40). See
 [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB
 1 Chronicles 10:6, 14; 11:1–10; 12:23–40.
 
+### Consultative rule and the ark as David's first royal act — 1 Chronicles 13:1–5
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles moves the ark's first journey *ahead* of
+Hiram's palace, David's Jerusalem sons, and the Philistine wars (chapter 14, reversing 2 Samuel
+5–6), making Israel's worship the opening act of David's united throne. Rather than acting
+unilaterally with thirty thousand chosen men (2 Samuel 6:1), David consults *the captains of
+thousands and of hundreds, even with every leader* (13:1) and submits his proposal to *all the
+assembly of Israel* (*If it seems good to you, and if it is of Yahweh our God*, 13:2 — first
+occurrence of *assembly* in 1 Chronicles), contrasting his reign with Saul's (*for we didn't seek
+it in the days of Saul*, 13:3) and assembling *all Israel … from the Shihor the brook of Egypt even
+to the entrance of Hamath* (13:5). Yet unanimous royal and popular approval (*right in the eyes of
+all the people*, 13:4) cannot substitute for Yahweh's ordinance (13:10; 15:13). Source: stored WEB
+1 Chronicles 13:1–14; 15:13; 2 Samuel 5:11–6:11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2655,6 +2669,9 @@ sealed in a three-day coronation feast of *joy in Israel* (12:39–40). See
   Levi and Aaron's house come to Hebron *to turn the kingdom of Saul to him, according to Yahweh's
   word* with *a perfect heart* and *one heart* (12:23, 38), overcoming Benjamin's lingering
   allegiance to Saul's house (12:29) and feasting three days in *joy in Israel* (12:39–40).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14; David makes fetching the ark his
+  first royal act, consulting captains and *all the assembly of Israel* (first *assembly* in 1
+  Chronicles) and gathering all Israel from Shihor to Hamath to reverse Saul's neglect.
 
 ## Related themes
 

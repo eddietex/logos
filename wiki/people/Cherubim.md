@@ -135,6 +135,15 @@ no ark carried out. Isaiah 37:16 reads *Yahweh of Armies*, as Samuel does. See [
 2 Samuel 6:2; 1 Kings 6:23–28; 8:6–7; 2 Kings 19:15. WEB Isaiah 37:16 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *God Yahweh's ark that sits above the cherubim* — 1 Chronicles 13:6
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles retains the enthroned-cherubim title at the
+start of the ark's first journey from Kiriath Jearim while shortening 2 Samuel 6:2: *to bring up
+from there God Yahweh's ark that sits above the cherubim, that is called by the Name* (13:6 —
+dropping *of Armies* and Samuel's doubled *Name*, and supplying the sole occurrence of *God Yahweh*
+in stored WEB). See [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]].
+Source: stored WEB 1 Chronicles 13:6; 2 Samuel 6:2.
+
 ## Timeline / key events
 
 - [[The Tabernacle Built]] — Exodus 36:8–38; Figures made on the curtains and inner veil (36:8, 35).
@@ -158,6 +167,8 @@ no ark carried out. Isaiah 37:16 reads *Yahweh of Armies*, as Samuel does. See [
   [[Hiram's Bronze Work]]
 - Spread their wings over the place of the ark when it is brought into the inner sanctuary — 1 Kings 8:6–7,
   [[The Ark Brought into the Temple]]
+- *God Yahweh's ark that sits above the cherubim* brought up from Kiriath Jearim — 1 Chronicles
+  13:6, [[The Ark Brought from Kiriath Jearim]]
 
 ## Appears in
 
@@ -181,6 +192,8 @@ no ark carried out. Isaiah 37:16 reads *Yahweh of Armies*, as Samuel does. See [
 - [[Hiram's Bronze Work]] — 1 Kings 7:29, 36; on the bronze bases, with lions, oxen, and palm trees.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:6–7; Solomon's cherubim cover the ark and its poles.
 - [[Hezekiah's Prayer]] — 2 Kings 19:15; *who sit above the cherubim*
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:6; *God Yahweh's ark that sits above
+  the cherubim, that is called by the Name*
 
 ## Related people
 

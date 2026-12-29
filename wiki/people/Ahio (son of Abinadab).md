@@ -22,13 +22,21 @@ Qualified because Chronicles' Benjamite genealogies have other men called Ahio (
 Source: stored WEB 2 Samuel 6:3–6. WEB 1 Chronicles 13:7 checked at bible-api.com, 2026-12-01. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-01.
 
+### Driving the cart — 1 Chronicles 13:7
+
+In [[The Ark Brought from Kiriath Jearim]], *Uzza and Ahio drove the cart* out of Abinadab's house
+(13:7), omitting *the sons of Abinadab*, *on the hill*, and 2 Samuel 6:4's repeated clause *and
+Ahio went before the ark*. Source: stored WEB 1 Chronicles 13:7.
+
 ## Timeline / key events
 
-- Drives the new cart with Uzzah; walks before the ark — 2 Samuel 6:3–4.
+- Drives the new cart with Uzzah (*Uzza*); walks before the ark in Samuel — 2 Samuel 6:3–4;
+  1 Chronicles 13:7.
 
 ## Appears in
 
 - [[Uzzah and the Ark]] — 2 Samuel 6:3–4.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:7 (*Uzza and Ahio drove the cart*).
 
 ## Related people
 

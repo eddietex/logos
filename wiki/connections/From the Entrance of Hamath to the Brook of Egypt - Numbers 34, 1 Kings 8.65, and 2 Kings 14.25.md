@@ -20,7 +20,9 @@ tags: [connection]
   entrance of Hamath to the sea of the Arabah* (stored WEB)
 - [[Jehoahaz and Jehoiakim]] — **2 Kings 24:7** — *the king of Babylon had taken, from the brook of Egypt to the
   river Euphrates, all that belonged to the king of Egypt*
-- **1 Chronicles 13:5; 2 Chronicles 7:8** *(not yet ingested; WEB checked)* — David's and Solomon's assemblies
+- [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:5** *(now ingested; stored WEB)* —
+  *from the Shihor the brook of Egypt even to the entrance of Hamath* (David's ark assembly)
+- **2 Chronicles 7:8** *(not yet ingested; WEB checked)* — Solomon's assembly
 - **Amos 6:14** *(not yet ingested; WEB checked)* — *they will afflict you from the entrance of Hamath to the brook of
   the Arabah*
 - **Isaiah 27:12** *(not yet ingested; WEB checked)* — *from the flowing stream of the Euphrates to the brook of
@@ -91,3 +93,13 @@ miṣrayim* is in the WLC at Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 King
 [[Hamath]] is in the same pericope as the land of Riblah, where Pharaoh bound Jehoahaz (23:33). See
 [[From the River of Egypt to the Euphrates]]. Source: stored WEB Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings
 23:33; 24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 13:5 now ingested
+
+In [[The Ark Brought from Kiriath Jearim]], David opens his united reign by gathering *all Israel
+together, from the Shihor the brook of Egypt even to the entrance of Hamath* (13:5) — reversing
+1 Kings 8:65's north-to-south order to sweep south-to-north toward Kiriath Jearim, and using
+*šîḥôr miṣrayim* (as verified above; stored WEB adds the gloss *the brook of Egypt*) in the
+southern slot where Numbers 34:5 and 1 Kings 8:65 have *naḥal miṣrayim*. As in 1 Kings 8:65, the
+ideal boundary measures a worshipping assembly rather than a military frontier. Source: stored WEB
+1 Chronicles 13:5; Joshua 13:3; 1 Kings 8:65.

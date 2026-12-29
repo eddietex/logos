@@ -1106,6 +1106,8 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
 - [[The Clans of Hezron]] — 1 Chronicles 2:34; Jarha *an Egyptian*, Sheshan's slave and son-in-law.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:23; an Egyptian *five cubits high*
   with *a spear like a weaver's beam*, killed by Benaiah with his own spear.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:5; *from the Shihor the brook of
+  Egypt*, southern limit of David's ark assembly (WLC *šîḥôr miṣrayim*).
 
 ## Related places
 
@@ -1235,3 +1237,5 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
 - Jehoahaz taken there and dies — 2 Kings 23:34, [[Jehoahaz and Jehoiakim]]
 - Its king no longer comes out of his land; Babylon holds all from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
 - The people and the captains go there after Gedaliah's murder — 2 Kings 25:26, [[Gedaliah Governor of Judah]]
+- *The Shihor the brook of Egypt* (WLC *šîḥôr miṣrayim*) marks the southern edge of *all Israel*
+  assembled by David to bring up the ark — 1 Chronicles 13:5, [[The Ark Brought from Kiriath Jearim]]

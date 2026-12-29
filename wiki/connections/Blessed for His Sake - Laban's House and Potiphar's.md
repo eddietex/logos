@@ -22,6 +22,9 @@ tags: [connection]
   [[Pharaoh's Dreams and Joseph's Rise]]. Continued at **47:13–26**, [[Joseph and the Famine]]
 - **2 Samuel 6:11** — *"Yahweh blessed Obed-Edom and all his house"* while the ark stayed there —
   [[Uzzah and the Ark]]; *because of God's ark* (6:12). See [[Obed-Edom (the Gittite)]]
+- **1 Chronicles 13:14** — *"God's ark remained with the family of Obed-Edom in his house three
+  months; and Yahweh blessed Obed-Edom's house and all that he had"* —
+  [[The Ark Brought from Kiriath Jearim]]
 - **Exodus 1:9–10** — *"Come, let us deal wisely with them, lest they multiply"*: the host who has
   noticed the increase — [[The Oppression in Egypt]]
 
@@ -108,3 +111,11 @@ because of God's ark* (2 Samuel 6:12), *baʿăḇûr ʾărôn hāʾĕlōhîm* (W
 the sake of the ark. Laban learned it by divination and Potiphar's house by the narrator; here the report is carried to
 the king, and it moves him to act. See [[The Ark Brought to the City of David]]. Source: stored WEB Genesis 30:27;
 39:5; 2 Samuel 6:11–12. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 1 Chronicles 13:14 now ingested
+
+[[The Ark Brought from Kiriath Jearim]] adds *with the family of Obed-Edom* and expands Samuel's
+*Obed-Edom and all his house* (2 Samuel 6:11) to *Obed-Edom's house and all that he had* (13:14),
+folding 2 Samuel 6:12's *all that belongs to him* directly into the three-month notice (while
+Chronicles omits 2 Samuel 6:12's report to David, moving instead to chapter 14 and then David's
+Levitical preparation in chapter 15). Source: stored WEB 1 Chronicles 13:14; 2 Samuel 6:11–12.

@@ -15,6 +15,10 @@ tags: [connection]
   because he asked counsel of one who had a familiar spirit, to inquire, and didn’t inquire of
   Yahweh. Therefore he killed him, and turned the kingdom over to David the son of Jesse.* (now
   ingested; stored WEB)
+- [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:3** — *Also, let us again bring the
+  ark of our God back to us; for we didn't seek it in the days of Saul* — beside
+  [[Jonathan's Attack at Michmash]] (**1 Samuel 14:18–19**, *Bring God's ark here*; Septuagint
+  *ephod* variant noted).
 
 ## Analysis
 
@@ -80,3 +84,15 @@ Chronicles 1–10 (after Achar at 2:7, the eastern tribes at 5:25, and Judah's e
 consecutive verses without a divine name (9:35–10:12), *Yahweh* breaks in three times in 10:13–14
 precisely on this charge. The direct tension between 1 Samuel 28:6 and 1 Chronicles 10:14 stands
 unresolved. Source: stored WEB 1 Chronicles 2:7; 5:25; 9:1; 10:1–14; 1 Samuel 28:6–7.
+
+### 1 Chronicles 13:3 — *we didn't seek it in the days of Saul*
+
+In [[The Ark Brought from Kiriath Jearim]], David extends 10:14's *dāraš* (*seek/inquire*)
+indictment from Saul's death to his whole reign as the motive for fetching the ark: *for we didn't
+seek it in the days of Saul* (13:3). That summary creates a second parallel tension with 1 Samuel:
+at [[Jonathan's Attack at Michmash]] (1 Samuel 14:18, stored WEB), Saul tells Ahijah at Gibeah,
+*"Bring God's ark here." For God's ark was with the children of Israel at that time*, before
+cutting the priest off (*"Withdraw your hand!"*, 14:19; the Septuagint's reported *ephod* reading
+is noted on [[Jonathan's Attack at Michmash]] without resolving it). Whether 13:3 generalizes across
+Saul's reign or reflects a tradition in which Saul never sought the ark at Kiriath Jearim is left
+open. Source: stored WEB 1 Chronicles 10:14; 13:3; 15:13; 1 Samuel 14:18–19.

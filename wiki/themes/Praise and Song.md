@@ -344,6 +344,17 @@ interruption. See [[Those Who Dwelt in Jerusalem]] and
 [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Source: stored WEB
 1 Chronicles 6:31–47; 9:15–16, 33.
 
+### *With all their might, even with songs … and with trumpets* — 1 Chronicles 13:8
+
+In [[The Ark Brought from Kiriath Jearim]], *David and all Israel played before God with all their
+might, even with songs, with harps, with stringed instruments, with tambourines, with cymbals, and
+with trumpets* (13:8). Against 2 Samuel 6:5's *before Yahweh with all kinds of instruments made of
+cypress wood* and *castanets*, Chronicles reads *with all their might, even with songs*, drops
+*castanets*, and adds *trumpets* — the first occurrence of *trumpets* in 1 Chronicles (ahead of
+15:24, 28; 16:6, 42). Yet this full-throated musical procession is interrupted at *Chidon's
+threshing floor* because the ark rides on a cart rather than on Levitical shoulders (13:7–10;
+15:13–16). Source: stored WEB 1 Chronicles 13:7–10; 15:16, 24, 28; 16:6, 42; 2 Samuel 6:5.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -397,6 +408,9 @@ interruption. See [[Those Who Dwelt in Jerusalem]] and
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:15–16, 33; Asaph and [[Jeduthun]] (first
   canonical appearance); chief singers living in the temple rooms, *free from other service; for
   they were employed in their work day and night*.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:8; *David and all Israel played before
+  God with all their might, even with songs*, harps, stringed instruments, tambourines, cymbals,
+  and *trumpets* (first *trumpets* in 1 Chronicles).
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

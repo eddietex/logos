@@ -151,9 +151,11 @@ harmonizing), prompting Ephraim to name his newborn son [[Beriah (son of Ephraim
 was trouble with his house* (7:22–23). One chapter later, in
 [[The Sons of Benjamin and the House of Saul]], a Benjamite *Beriah* and *Shema*, heads of
 [[Aijalon]], *put to flight the inhabitants of Gath* (1 Chronicles 8:13), reversing the defeat
-under the same personal and city names (distinct Beriahs, not conflated). See
-[[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. Source:
-stored WEB 1 Chronicles 7:21–23; 8:13.
+under the same personal and city names (distinct Beriahs, not conflated). See [[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. In
+[[The Ark Brought from Kiriath Jearim]] (13:13), Chronicles retains Samuel's gentilic in *Obed-Edom
+the Gittite's house* when David turns the ark aside for three months; whether *the Gittite* points
+to Philistine [[Gath]] or Levitical [[Gath Rimmon]] (1 Chronicles 6:69; Joshua 21:24) remains open
+(see [[Obed-Edom (the Gittite)]]). Source: stored WEB 1 Chronicles 6:69; 7:21–23; 8:13; 13:13–14.
 
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:39–41; *Achish, son of Maacah, king of Gath*; Shimei's slaves run there, and he
@@ -177,6 +179,8 @@ stored WEB 1 Chronicles 7:21–23; 8:13.
   Ephraim's Ezer and Elead during a livestock raid.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:13; *Beriah* and *Shema* of
   [[Aijalon]] *put to flight the inhabitants of Gath*.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:13; *Obed-Edom the Gittite* (Philistine
+  Gath vs. Levitical Gath Rimmon left open).
 
 ## Related places
 - [[Ekron]] — where the ark is sent next (5:10).
@@ -204,3 +208,6 @@ stored WEB 1 Chronicles 7:21–23; 8:13.
 - Taken by Hazael king of Syria, who then sets his face toward Jerusalem — 2 Kings 12:17, [[The End of Joash's Reign]]
 - *The men of Gath who were born in the land* kill Ephraim's Ezer and Elead when they come down to
   take their livestock — 1 Chronicles 7:21, [[Ephraim and Asher]]
+- *Obed-Edom the Gittite's house* shelters God's ark for three months and is blessed — 1 Chronicles
+  13:13–14, [[The Ark Brought from Kiriath Jearim]] (if *the Gittite* means Philistine Gath rather
+  than Gath Rimmon)

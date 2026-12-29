@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[Uzzah and the Ark]] — **2 Samuel 6:1–11**
-- **1 Chronicles 13:1–14** *(not yet ingested; WEB checked)*
+- [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:1–14** *(now ingested; stored WEB)*
 - **1 Chronicles 15:2, 13–15** *(not yet ingested; WEB checked)* — the Chronicler's explanation, given at the second
   attempt
 
@@ -62,3 +62,19 @@ applies. The wiki records both and does not read Chronicles' reason back into Sa
 The comparison continues for 2 Samuel 6:12–23 and 1 Chronicles 15–16, where the Chronicler's explanation is given and
 the Levites carry the ark, on [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]]. See
 [[The Ark Brought to the City of David]].
+
+### 1 Chronicles 13:1–14 now ingested
+
+[[The Ark Brought from Kiriath Jearim]] is now ingested against stored WEB and highlights four
+additional contrasts beyond the table above: (1) Chronicles sets the ark as David's first royal
+act immediately after Hebron and Zion (chapters 11–12), reversing the sequence of *Perez Uzza*
+(13:11) and *Baal Perazim* (14:11); (2) David's opening council introduces *all the assembly of
+Israel* (first *assembly* in 1 Chronicles), *Yahweh our God* (first in 1 Chronicles), and the
+unanimous *right in the eyes of all the people* (13:2, 4), while summoning *the priests and Levites
+… in their cities that have suburbs* (13:2, echoing 6:54–81) — sharpening the irony when 13:7 still
+uses a cart; (3) verse 6 uses *God Yahweh's ark* (sole *God Yahweh* in stored WEB, dropping *of
+Armies*), while prose shifts *Yahweh* to *God* (*before God*, *afraid of God*, *God's ark*) yet
+keeps *Yahweh* for anger, breach, and blessing (13:8–14); and (4) David's claim *we didn't seek it
+in the days of Saul* (13:3) connects 10:14's *dāraš* indictment to 15:13 while standing in open
+tension with 1 Samuel 14:18's *Bring God's ark here* (see [[Jonathan's Attack at Michmash]]).
+Source: stored WEB 1 Chronicles 6:54–81; 10:14; 13:1–14; 14:11; 15:2, 13; 1 Samuel 14:18–19.

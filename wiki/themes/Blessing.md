@@ -784,6 +784,17 @@ hand be with me, and may you keep me from evil, that I may not cause pain!* — 
 requested* (4:10). Blessing here answers a mother's sorrow-naming (4:9) inside a tribal register. See
 [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:9–10.
 
+### *Yahweh blessed Obed-Edom's house and all that he had* — 1 Chronicles 13:14
+
+In [[The Ark Brought from Kiriath Jearim]], after David refuses to bring the ark into *David's
+city* and turns it aside to [[Obed-Edom (the Gittite)]]'s house, *God's ark remained with the
+family of Obed-Edom in his house three months; and Yahweh blessed Obed-Edom's house and all that he
+had* (13:14). Chronicles adds *with the family of Obed-Edom* and folds 2 Samuel 6:12's *all that
+belongs to him* directly into the three-month notice, keeping the covenant name *Yahweh* for the
+blessing even as the surrounding verses shift toward *God*. See
+[[Blessed for His Sake - Laban's House and Potiphar's]]. Source: stored WEB 1 Chronicles 13:13–14;
+2 Samuel 6:11–12.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1135,6 +1146,8 @@ requested* (4:10). Blessing here answers a mother's sorrow-naming (4:9) inside a
 - [[The Queen of Sheba]] — 1 Kings 10:8–9; *Happy are your men*; *Blessed is Yahweh your God*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:10; *Oh that you would bless me indeed, and enlarge
   my border!* — granted by God.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:14; *Yahweh blessed Obed-Edom's house
+  and all that he had* during the ark's three-month stay.
 
 ## Related themes
 

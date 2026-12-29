@@ -273,7 +273,10 @@ moves David to try again (6:12).
 - [[David Flees Jerusalem]] (2 Samuel 15:18–19) — Ittai *the Gittite*
 - [[The Philistine Giants Fall]] (2 Samuel 21:19) — Goliath *the Gittite*
 - [[David's Census and the Threshing Floor]] (2 Samuel 24:16–25) — Araunah's threshing floor
-- 1 Chronicles 13:1–14; 15:2, 13–15; 16:38; 26:4–8 *(not yet ingested)* — the parallel; *according to the ordinance*;
+- [[The Ark Brought from Kiriath Jearim]] (1 Chronicles 13:1–14) — the Chronicles parallel, placed
+  before Hiram and the Philistine battles, with David's council and *all Israel* from Shihor to
+  Hamath
+- 1 Chronicles 15:2, 13–15; 16:38; 26:4–8 *(not yet ingested)* — *according to the ordinance*;
   Obed-Edom the doorkeeper
 - 2 Kings 19:15; Psalm 80:1; 99:1; Isaiah 37:16 *(not yet ingested)* — *who sits above the cherubim*
 - [[David's Song of Deliverance]] (2 Samuel 22:11) — *He rode on a cherub, and flew*

@@ -15,8 +15,11 @@ tags: [connection]
   before me, like the breach of waters." Therefore he called the name of that place Baal Perazim.*
 - [[Uzzah and the Ark]] — **2 Samuel 6:8** — *David was displeased, because Yahweh had broken out against Uzzah; and he
   called that place Perez Uzzah, to this day.*
-- **1 Chronicles 13:11; 14:11; 15:13** *(not yet ingested; WEB checked)* — Perez Uzza, Baal Perazim, and *Yahweh our God
-  broke out in anger against us, because we didn't seek him according to the ordinance*.
+- [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:11** *(now ingested; stored WEB)* —
+  *David was displeased, because Yahweh had broken out against Uzza. He called that place Perez
+  Uzza, to this day.*
+- **1 Chronicles 14:11; 15:13** *(not yet ingested; WEB checked)* — Baal Perazim, and *Yahweh our
+  God broke out in anger against us, because we didn't seek him according to the ordinance*.
 - **Isaiah 28:21** *(not yet ingested; WEB checked)* — *Yahweh will rise up as on Mount Perazim. He will be angry as in
   the valley of Gibeon; that he may do his work, his unusual work.*
 
@@ -81,3 +84,12 @@ In [[Gehazi's Greed]], *wayyip̄roṣ-bô*, *he urged him*, is Naaman pressing t
 verses earlier Naaman had *urged* Elisha with a different verb, *pāṣar*, and been refused (5:16); the second urging,
 with *pāraṣ*, succeeds. See [[Naaman the Syrian]]. Source: stored WEB 2 Kings 5:16, 23. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 13:11 now ingested
+
+[[The Ark Brought from Kiriath Jearim]] places *Perez Uzza* (13:11) *before* *Baal Perazim*
+(14:11), reversing 2 Samuel 5–6's sequence. In Chronicles, Yahweh's first named *breach* in David's
+reign falls against David's own man at the ark (*David was displeased, because Yahweh had broken
+out against Uzza*), and only in the next chapter does God break out against the Philistines
+(*God has broken my enemies by my hand*, 14:11) before David names the breach's cause at 15:13.
+Source: stored WEB 1 Chronicles 13:11; 14:11; 15:13; 2 Samuel 5:20; 6:8.

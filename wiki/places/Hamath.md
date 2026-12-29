@@ -115,6 +115,15 @@ Hamath's last mention in Kings: the chief priest, the second priest, and the off
 Riblah in the land of Hamath* (25:21), the phrase of Jehoahaz's binding (23:33). See [[The Temple Burned]] and
 [[Riblah (Hamath)]]. Source: stored WEB 2 Kings 23:33; 25:21.
 
+### *Even to the entrance of Hamath* — 1 Chronicles 13:5
+
+In [[The Ark Brought from Kiriath Jearim]], David gathers *all Israel together, from the Shihor the
+brook of Egypt even to the entrance of Hamath, to bring God's ark from Kiriath Jearim* (13:5) —
+using Numbers 34:8's northern marker (compare 1 Kings 8:65; 2 Chronicles 7:8) to measure the scope
+of David's worshipping assembly before chapter 18 narrates David's dealings with Tou king of Hamath.
+See [[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]].
+Source: stored WEB 1 Chronicles 13:5; 1 Kings 8:65.
+
 ## Appears in
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:25, 28; the north end of the restored border; *Hamath, which had belonged to
   Judah*, recovered.
@@ -132,6 +141,8 @@ Riblah in the land of Hamath* (25:21), the phrase of Jehoahaz's binding (23:33).
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33; *Riblah in the land of Hamath*
 - [[The Temple Burned]] — 2 Kings 25:21; *at Riblah in the land of Hamath*
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:16; *the Hamathite*, last of Canaan's sons
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:5; *even to the entrance of Hamath*,
+  northern limit of David's ark assembly.
 
 ## Related places
 
@@ -153,3 +164,5 @@ Riblah in the land of Hamath* (25:21), the phrase of Jehoahaz's binding (23:33).
 - Its king named among those that are gone — 2 Kings 19:13, [[Hezekiah's Prayer]]
 - Jehoahaz bound at Riblah in its land — 2 Kings 23:33, [[Jehoahaz and Jehoiakim]]
 - Judah's priests and officers put to death at Riblah *in the land of Hamath* — 2 Kings 25:21, [[The Temple Burned]]
+- Northern limit of *all Israel* assembled by David to bring up the ark — 1 Chronicles 13:5,
+  [[The Ark Brought from Kiriath Jearim]]

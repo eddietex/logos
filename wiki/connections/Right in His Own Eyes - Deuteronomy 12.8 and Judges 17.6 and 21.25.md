@@ -20,6 +20,8 @@ tags: [connection]
   weighs the hearts."*
 - [[Israel's Repentance Under Ammon]] — Judges 10:6, 15 — *evil in Yahweh's sight*; *whatever seems good to you* (stored WEB).
 - [[Samson's Riddle]] — Judges 14:3, 7; *she pleases me well*, literally *she is right in my eyes* (stored WEB; WLC).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:4; *for the thing was right in the eyes
+  of all the people* (corporate consensus before a breach of the ordinance; stored WEB).
 
 ## Analysis
 
@@ -136,3 +138,13 @@ complete: long form (17:6), short form (18:1), short form with the order turned 
 Deuteronomy 12 contrasted *right in his own eyes* with *right in Yahweh's eyes*; Judges 21 has no word
 from Yahweh at all after its question *why?* (21:3). See [[Wives for Benjamin]]. Source: stored WEB
 Judges 17:6; 18:1; 19:1; 21:3, 19–25; Hebrew WLC, 2026-11-17.
+
+### Corporate approval — 1 Chronicles 13:4
+
+In [[The Ark Brought from Kiriath Jearim]], David proposes bringing back the ark *If it seems good
+to you, and if it is of Yahweh our God*, and *All the assembly said that they would do so; for the
+thing was right in the eyes of all the people* (13:2, 4 — the sole occurrence of *in the eyes* in
+stored WEB 1 Chronicles). Unlike Judges' anarchic *every man*, Israel now has a king and acts as a
+unanimous assembly; yet what is *right in the eyes of all the people* still ends in Yahweh's breach
+against Uzza because they had not sought him *according to the ordinance* (15:13). Source: stored
+WEB 1 Chronicles 13:2, 4, 10; 15:13.

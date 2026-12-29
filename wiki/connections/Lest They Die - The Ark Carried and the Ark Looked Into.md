@@ -16,6 +16,8 @@ tags: [connection]
 - Joshua 3:3 — *the priests the Levites bearing it* *(not yet ingested; WEB verified)*
 - [[The Ark Returns to Israel]] — 1 Samuel 6:13–19; the Levites take the ark down, and the men of Beth Shemesh look into it
 - [[Uzzah and the Ark]] — 2 Samuel 6:3–7; the new cart, and Uzzah struck for touching the ark
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2, 7–10; priests and Levites summoned,
+  yet the ark rides on *a new cart* and Uzza is struck *because he put his hand on the ark*
 - 1 Chronicles 15:2, 13–15 — David's correction *(not yet ingested; WEB verified)*
 - [[The Ark Brought into the Temple]] — 1 Kings 8:3–4, the ark brought into the temple (stored WEB)
 
@@ -116,3 +118,12 @@ carry God's ark but the Levites*, and *the children of the Levites bore God's ar
 Moses commanded* (1 Chronicles 15:2, 15, WEB checked). See [[The Ark Brought to the City of David]] and
 [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]]. Source: stored WEB Numbers 7:9; 2 Samuel 6:13. WEB
 1 Chronicles 15:2, 15 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 1 Chronicles 13:1–14 now ingested
+
+[[The Ark Brought from Kiriath Jearim]] confirms the touching account against stored WEB and adds a
+structural irony unique to Chronicles: David explicitly sends for *the priests and Levites … in
+their cities that have suburbs* (13:2), yet 13:7 still puts the ark on *a new cart* driven by Uzza
+and Ahio, and 13:10 replaces Samuel's *for his error* with the explicit prohibition-act *because he
+put his hand on the ark; and he died there before God* — preparing David's admission in 15:2,
+13–15. Source: stored WEB 1 Chronicles 13:2, 7–10; 15:2, 13–15.

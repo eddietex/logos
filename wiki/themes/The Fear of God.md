@@ -706,6 +706,16 @@ serve him* (6:13). The settlers split them. See [[The Resettlement of Samaria]],
 [[You Shall Not Fear Other Gods - Judges 6.10 and 2 Kings 17.35-38]]. Source: stored WEB Deuteronomy 4:10; 6:13;
 31:12–13; 2 Kings 17:7, 24–41. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *David was afraid of God that day* — 1 Chronicles 13:12
+
+In [[The Ark Brought from Kiriath Jearim]], after Yahweh strikes Uzza dead *before God* for
+putting his hand on the ark, *David was afraid of God that day, saying, "How can I bring God's ark
+home to me?"* (13:12 — shifting both *Yahweh*s of 2 Samuel 6:9 to *God* and turning Samuel's
+*How could Yahweh's ark come to me?* into David's own active question). This is the first of four
+occurrences of *afraid* in stored WEB 1 Chronicles, answered later by David's fear before the
+angel's sword at Gibeon (21:30) and his twin *Don't be afraid* charges to Solomon (22:13; 28:20).
+Source: stored WEB 1 Chronicles 13:10–13; 21:30; 22:13; 28:20; 2 Samuel 6:9.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -1012,6 +1022,9 @@ serve him* (6:13). The settlers split them. See [[The Resettlement of Samaria]],
   from my youth*.
 - [[The Widow's Oil]] — 2 Kings 4:1; *You know that your servant feared Yahweh*.
 - [[The Resettlement of Samaria]] — 2 Kings 17:25–41; *taught them how they should fear Yahweh*; *They feared Yahweh, and also served their own gods*; *They don't fear Yahweh*.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:12; *David was afraid of God that day,
+  saying, "How can I bring God's ark home to me?"* (first of four *afraid* occurrences in 1
+  Chronicles).
 
 ## Related themes
 

@@ -859,9 +859,12 @@ brought in Israel* — adding *even* and dropping 2 Samuel 5:2's *over us*). In
 David will desert *to his master Saul*; and in [[The Armies That Came to Hebron]] (12:23, 29),
 all Israel comes to Hebron *to turn the kingdom of Saul to him, according to Yahweh's word*, while
 Benjamin sends only 3,000 *for until then, the greatest part of them had kept their allegiance to
-Saul's house* — a notice standing in open tension with 10:6's *all his house died together*.
+Saul's house* — a notice standing in open tension with 10:6's *all his house died together*. In
+[[The Ark Brought from Kiriath Jearim]] (13:3), David proposes fetching the ark *for we didn't seek
+it in the days of Saul* — extending 10:14's *dāraš* verdict over Saul's whole reign, in open
+tension with 1 Samuel 14:18 (*Bring God's ark here*; Septuagint *ephod* variant noted).
 Source: stored WEB 1 Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 12:1–2, 19, 23, 29;
-1 Samuel 28:6; 31:1–13; 2 Samuel 5:2.
+13:3; 1 Samuel 14:18–19; 28:6; 31:1–13; 2 Samuel 5:2.
 
 ## Timeline / key events
 
@@ -994,6 +997,9 @@ Source: stored WEB 1 Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:
 - His kingdom turned to David at Hebron *according to Yahweh's word*, while 12:29 notes *until
   then, the greatest part* of Benjamin *had kept their allegiance to Saul's house* (flagged against
   10:6) — 1 Chronicles 12:23, 29, [[The Armies That Came to Hebron]].
+- Cited by David as the foil for bringing back the ark (*for we didn't seek it in the days of
+  Saul*; tension with 1 Samuel 14:18 flagged) — 1 Chronicles 13:3,
+  [[The Ark Brought from Kiriath Jearim]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -1085,6 +1091,8 @@ Source: stored WEB 1 Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:23, 29; not present; *to turn the kingdom
   of Saul to him, according to Yahweh's word*, and Benjamin's 3,000 explained by *until then, the
   greatest part of them had kept their allegiance to Saul's house*.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:3; not present; David cites *we didn't
+  seek it in the days of Saul* as the reason to bring back the ark (tension with 1 Samuel 14:18).
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

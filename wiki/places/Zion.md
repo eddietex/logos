@@ -211,7 +211,10 @@ and *David lived in the stronghold; therefore they called it David's city* (11:7
 with *therefore*, against 2 Samuel 5:9's singular *David … called it*). Chronicles brings *David
 and all Israel* rather than *the king and his men* (11:4), omits 2 Samuel 5:6, 8's blind-and-lame
 taunt and watercourse, and uses Zion's capture to make [[Joab]] *chief* (11:6). *David's city*
-returns in 1 Chronicles only in the ark chapters (13:13; 15:1, 29). See
+returns in 1 Chronicles only in the ark chapters (13:13; 15:1, 29): in
+[[The Ark Brought from Kiriath Jearim]], after Uzza is struck at *Chidon's threshing floor*,
+*David didn't move the ark with him into David's city, but carried it aside into Obed-Edom the
+Gittite's house* (13:13). See
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
 1 Chronicles 11:4–8; 13:13; 15:1, 29; 2 Samuel 5:6–9.
 
@@ -246,6 +249,8 @@ returns in 1 Chronicles only in the ark chapters (13:13; 15:1, 29). See
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:5, 7; *the stronghold of Zion. The
   same is David's city* (sole occurrence of *Zion* in 1 Chronicles; *therefore they called it
   David's city*).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:13; *David didn't move the ark with
+  him into David's city*, turning it aside to Obed-Edom's house.
 
 ## Related places
 
@@ -283,3 +288,5 @@ returns in 1 Chronicles only in the ark chapters (13:13; 15:1, 29). See
 - In Chronicles, *David and all Israel* take *the stronghold of Zion*, Joab goes up first to become
   *chief*, and *they called it David's city* — 1 Chronicles 11:4–8,
   [[David Anointed at Hebron and Zion Taken]]
+- After Uzza's death, David refuses to move the ark into *David's city* — 1 Chronicles 13:13,
+  [[The Ark Brought from Kiriath Jearim]]

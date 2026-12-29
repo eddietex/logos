@@ -1080,6 +1080,18 @@ gatekeepers oversee *the rooms* and *the treasuries* and open *God's house* *mor
 [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
 1 Chronicles 9:11, 13, 18–29, 33; Numbers 2–3.
 
+### Bringing back *God Yahweh's ark* — 1 Chronicles 13:3–14
+
+In [[The Ark Brought from Kiriath Jearim]], David makes returning *the ark of our God* his very
+first royal act after Hebron and Zion (ahead of Hiram and chapter 14's wars, reversing 2 Samuel
+5–6). Calling all Israel from Shihor to the entrance of Hamath to fetch *God Yahweh's ark that sits
+above the cherubim, that is called by the Name* from [[Kiriath Jearim]] (13:5–6), David puts the
+ark on *a new cart* despite summoning *the priests and Levites* (13:2, 7). After Uzza is struck at
+*Chidon's threshing floor*, David refuses to bring the ark into *David's city* and turns it aside
+to [[Obed-Edom (the Gittite)]]'s house, where *God's ark remained with the family of Obed-Edom in
+his house three months; and Yahweh blessed Obed-Edom's house and all that he had* (13:13–14).
+Source: stored WEB 1 Chronicles 13:2–14.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1282,6 +1294,9 @@ gatekeepers oversee *the rooms* and *the treasuries* and open *God's house* *mor
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11, 13, 18–29, 33; *God's house*, *Yahweh's
   camp*, *Tent of Meeting*, and *Yahweh's house, even the house of the tent* fused into one
   continuous post-exilic sanctuary with rooms, treasuries, and four cardinal gates.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:3–14; *God Yahweh's ark that sits above
+  the cherubim* fetched as David's first royal act, halted outside *David's city* after Uzza's
+  death, and lodged three months in Obed-Edom's house.
 
 ## Related themes
 

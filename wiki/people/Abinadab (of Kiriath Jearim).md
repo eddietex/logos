@@ -32,15 +32,25 @@ Jesse's second son (16:8) and [[Abinadab (son of Saul)]] (31:2); hence the quali
 Source: stored WEB 1 Samuel 6:21–7:2; 16:8; 31:2. 2 Samuel 6:3 checked against the WEB at bible-api.com,
 2026-11-17; 2 Samuel 6:3–10 from stored WEB, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
+### Out of Abinadab's house — 1 Chronicles 13:7
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles shortens 2 Samuel 6:3–4 to a single clause:
+*They carried God's ark on a new cart, and brought it out of Abinadab's house; and Uzza and Ahio
+drove the cart* (13:7), dropping *that was on the hill*, *the sons of Abinadab*, and 2 Samuel 6:4's
+repetition. Source: stored WEB 1 Chronicles 13:7.
+
 ## Timeline / key events
 
 - Receives the ark into his house *on the hill* at Kiriath Jearim — 1 Samuel 7:1.
-- The ark leaves his house on a new cart, driven by his sons Uzzah and Ahio — 2 Samuel 6:3–4, [[Uzzah and the Ark]].
+- The ark leaves his house on a new cart, driven by Uzzah (*Uzza*) and Ahio — 2 Samuel 6:3–4,
+  [[Uzzah and the Ark]]; 1 Chronicles 13:7, [[The Ark Brought from Kiriath Jearim]].
 
 ## Appears in
 
 - [[Uzzah and the Ark]] — 2 Samuel 6:3–4; the ark brought out of his house on the hill.
 - [[The Ark Returns to Israel]] — 1 Samuel 7:1.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:7; the ark brought out of his house on
+  a new cart (*on the hill* omitted).
 
 ## Related people
 

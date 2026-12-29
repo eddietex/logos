@@ -643,6 +643,14 @@ David king* (12:38); and the three-day feast is sustained *for their brothers ha
 provisions for them* (12:39), with supplies arriving from as far north as Issachar, Zebulun, and
 Naphtali (12:40). Source: stored WEB 1 Chronicles 12:32, 38–40.
 
+### *Our brothers who are left in all the land of Israel* — 1 Chronicles 13:2
+
+In [[The Ark Brought from Kiriath Jearim]], David's opening appeal to *all the assembly of Israel*
+reaches out to *our brothers who are left in all the land of Israel, with whom the priests and
+Levites are in their cities that have suburbs, that they may gather themselves to us* (13:2),
+turning the kinship of Hebron's coronation feast (12:39) into a nationwide worshipping assembly
+from Shihor to the entrance of Hamath (13:5). Source: stored WEB 1 Chronicles 12:39; 13:2, 5.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -817,6 +825,8 @@ Naphtali (12:40). Source: stored WEB 1 Chronicles 12:32, 38–40.
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:32, 38–39; Issachar's *brothers* at their
   command, *all the rest also of Israel … of one heart*, and *their brothers* supplying provisions
   for the three-day feast.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2; David sends word to *our brothers
+  who are left in all the land of Israel* with the priests and Levites to bring back the ark.
 
 ## Related themes
 

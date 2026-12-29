@@ -301,7 +301,7 @@ Numbers now gives the tribe a rite of its own. The Levites are sprinkled, shaved
 
 See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 
-## In 1 Chronicles 2, 6, 9, and 12
+## In 1 Chronicles 2, 6, 9, and 12–13
 
 Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve; see
 [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -338,8 +338,13 @@ households of the Levites … These lived at Jerusalem* (9:34). In [[The Armies 
 the armed coronation muster (*those who were armed for war*, 12:23): *Of the children of Levi four
 thousand six hundred*, followed immediately by [[Jehoiada (leader of Aaron's house)]] with 3,700
 of Aaron's household and young [[Zadok (son of Ahitub)]] with twenty-two captains of his father's
-house (whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated). Source: stored WEB 1 Chronicles
-2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28.
+house (whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated). In
+[[The Ark Brought from Kiriath Jearim]] (13:2, 7), David explicitly sends word to *our brothers
+who are left in all the land of Israel, with whom the priests and Levites are in their cities that
+have suburbs* (recalling 6:54–81) to gather for bringing back the ark — yet in 13:7 the ark still
+rides on *a new cart* driven by Uzza and Ahio rather than on Levitical shoulders, an omission
+David names only at 15:2, 13–15. Source: stored WEB 1 Chronicles
+2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:2, 13–15.
 
 ## Timeline / key events
 
@@ -376,6 +381,9 @@ house (whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated). 
   leaders (Heman, Asaph, Ethan) traced back to him, and *their brothers the Levites* appointed for
   *all the service of the tabernacle of God's house* — 1 Chronicles 6:16–48,
   [[The Levites and the Singers]]
+- *The priests and Levites … in their cities that have suburbs* summoned by David to gather for
+  bringing up the ark, yet absent from carrying it on poles in 13:7 — 1 Chronicles 13:2,
+  [[The Ark Brought from Kiriath Jearim]]
 
 ## Appears in
 
@@ -503,6 +511,9 @@ house (whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated). 
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:26; 4,600 armed men join the tribes at
   Hebron to make David king, followed by Aaron's household under Jehoiada and Zadok (contrast
   Numbers 1:47–53).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2; *the priests and Levites … in their
+  cities that have suburbs* summoned in David's ark assembly, yet the ark rides on *a new cart*
+  (13:7; redressed at 15:2, 13–15).
 
 ## Related people
 

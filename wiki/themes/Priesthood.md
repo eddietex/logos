@@ -1206,6 +1206,17 @@ alongside Levi's 4,600, leaves open whether 12:27's Jehoiada is Benaiah's father
 introduces young Zadok as a warrior-priest at Hebron while omitting [[Abiathar]] until 15:11.
 Source: stored WEB Numbers 1:47–53; 2:33; 1 Chronicles 12:23, 26–28; 15:11; 27:5.
 
+### Summoned from their cities, absent from the ark — 1 Chronicles 13:2, 7
+
+In [[The Ark Brought from Kiriath Jearim]], David explicitly sends word *to our brothers who are
+left in all the land of Israel, with whom the priests and Levites are in their cities that have
+suburbs, that they may gather themselves to us* (13:2, directly echoing the Levitical city list of
+[[The Sons of Aaron and Their Cities]], 6:54–81). Yet when the ark leaves Abinadab's house, it
+rides on *a new cart* driven by Uzza and Ahio rather than on Levitical shoulders (13:7). The
+chapter leaves the irony unstated until David himself names it in chapter 15: *No one ought to
+carry God's ark but the Levites … because you didn't carry it at first, Yahweh our God broke out
+in anger against us* (15:2, 13). Source: stored WEB 1 Chronicles 6:54–81; 13:2, 7; 15:2, 13–15.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1488,6 +1499,9 @@ Source: stored WEB Numbers 1:47–53; 2:33; 1 Chronicles 12:23, 26–28; 15:11; 
   [[Jehoiada (leader of Aaron's house)]], and *Zadok, a young man mighty of valor* with twenty-two
   captains join the armed coronation muster at Hebron (contrast Numbers 1:47–53; [[Abiathar]]
   absent).
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2, 7; *the priests and Levites … in
+  their cities that have suburbs* summoned to gather for the ark, yet the ark rides on *a new cart*
+  until David's correction in 15:2, 13–15.
 
 ## Related themes
 

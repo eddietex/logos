@@ -922,6 +922,18 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 Chronicles keeps the word of Joshua 7:1, *baḥērem*, *in the devoted thing*, in its one sentence on Achar (2:7). The
 *ḥērem* of Jericho is not otherwise explained; the reader is expected to know Joshua 6–7. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Because he put his hand on the ark* — 1 Chronicles 13:9–10
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles replaces 2 Samuel 6:7's opaque *for his
+error* (*ʿal-haššal*) with the concrete forbidden touch: when the oxen stumble at *Chidon's
+threshing floor*, *Uzza put out his hand to hold the ark … Yahweh's anger burned against Uzza, and
+he struck him, because he put his hand on the ark; and he died there before God* (13:9–10). Good
+intent and unanimous corporate consent (*right in the eyes of all the people*, 13:4) do not relax
+the boundary around the holy; David later names the breach as failing to have the Levites carry
+the ark *according to the ordinance* (15:2, 13–15). See
+[[Lest They Die - The Ark Carried and the Ark Looked Into]]. Source: stored WEB 1 Chronicles
+13:4, 9–10; 15:2, 13–15; Numbers 4:15.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1135,6 +1147,8 @@ Chronicles keeps the word of Joshua 7:1, *baḥērem*, *in the devoted thing*, i
 - [[The Shunammite's Son]] — 2 Kings 4:9; *a holy man of God*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:22; *Against the Holy One of Israel!*
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; *the devoted thing*, *ḥērem*.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:9–10; Uzza struck dead *before God*
+  *because he put his hand on the ark* when the oxen stumble.
 
 ## Related themes
 

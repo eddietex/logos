@@ -43,6 +43,16 @@ assembly marks the edge of Babylon's holdings. *Naḥal miṣrayim* is in the WL
 [[From the River of Egypt to the Euphrates]]. Source: stored WEB Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings
 24:7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *From the Shihor the brook of Egypt* — 1 Chronicles 13:5
+
+In [[The Ark Brought from Kiriath Jearim]], stored WEB renders David's southern assembly limit as
+*from the Shihor the brook of Egypt even to the entrance of Hamath* (13:5). As recorded on
+[[From the Entrance of Hamath to the Brook of Egypt - Numbers 34, 1 Kings 8.65, and 2 Kings 14.25]],
+the WLC here reads *šîḥôr miṣrayim* (*Shihor of Egypt*) rather than *naḥal miṣrayim* (*the brook
+of Egypt* of Numbers 34:5; Joshua 15:4, 47; 1 Kings 8:65; 2 Kings 24:7); WEB adds *the brook of
+Egypt* as an explanatory gloss equating the southern slot. The wiki records both without merging
+the two Hebrew names. Source: stored WEB 1 Chronicles 13:5; Numbers 34:5; 1 Kings 8:65.
+
 ## Appears in
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:65; the south end of the assembly at the feast.
 - [[The Cities of Judah]] — Joshua 15:20–63.
@@ -50,10 +60,13 @@ assembly marks the edge of Babylon's holdings. *Naḥal miṣrayim* is in the WL
 
 - [[The Borders of the Land]] — Numbers 34:5.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:7; *from the brook of Egypt to the river Euphrates*
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:5 (*from the Shihor the brook of Egypt*
+  in stored WEB; WLC *šîḥôr miṣrayim*).
 
 ## Related places
 
 - [[Azmon]]
+- [[Shihor]] — juxtaposed in stored WEB 1 Chronicles 13:5
 - [[The Euphrates]] — the other end of the span in 2 Kings 24:7
 
 ## Events here
@@ -61,3 +74,5 @@ assembly marks the edge of Babylon's holdings. *Naḥal miṣrayim* is in the WL
 - All Israel gathered *to the brook of Egypt* for Solomon's feast — 1 Kings 8:65
 - Named in the commanded boundary; no journey or conquest here is narrated in this unit.
 - Named as the southern edge of what Babylon took from Egypt — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
+- Named in stored WEB's gloss (*the Shihor the brook of Egypt*) for the southern limit of David's
+  ark assembly — 1 Chronicles 13:5, [[The Ark Brought from Kiriath Jearim]]

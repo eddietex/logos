@@ -32,15 +32,31 @@ Chronicles has another Uzzah, a Levite of Merari (1 Chronicles 6:29, WEB checked
 Source: stored WEB 2 Samuel 6:3–8; Numbers 4:15; 1 Samuel 6:19; 7:1. WEB 1 Chronicles 6:29; 13:7–11 checked at
 bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
+### Struck before God — 1 Chronicles 13:7–11
+
+In [[The Ark Brought from Kiriath Jearim]], Chronicles spells his name *Uzza* (WEB), omits *the
+sons of Abinadab* and Ahio's position before the ark, and states the physical ground of his death
+directly: at *Chidon's threshing floor*, *Uzza put out his hand to hold the ark; for the oxen
+stumbled. Yahweh's anger burned against Uzza, and he struck him, because he put his hand on the
+ark; and he died there before God* (13:9–10, replacing 2 Samuel 6:7's *for his error … by God's
+ark*). David names the spot *Perez Uzza, to this day* (13:11) — in Chronicles placed *before* *Baal
+Perazim* (14:11) — and only later explains the breach as failing to have the Levites carry the ark
+*according to the ordinance* (15:2, 13–15), sharpening the irony that David had summoned the priests
+and Levites in 13:2. Source: stored WEB 1 Chronicles 13:2, 7–11; 14:11; 15:2, 13–15.
+
 ## Timeline / key events
 
-- Drives the new cart with Ahio, bringing the ark out of Abinadab's house — 2 Samuel 6:3.
-- Takes hold of the ark when the oxen stumble, and is struck dead — 2 Samuel 6:6–7.
-- The place named Perez Uzzah after him — 2 Samuel 6:8.
+- Drives the new cart with Ahio, bringing the ark out of Abinadab's house — 2 Samuel 6:3;
+  1 Chronicles 13:7.
+- Takes hold of the ark (*put out his hand to hold the ark*) when the oxen stumble, and is struck
+  dead (*because he put his hand on the ark … before God*) — 2 Samuel 6:6–7; 1 Chronicles 13:9–10.
+- The place named Perez Uzzah / *Perez Uzza* after him — 2 Samuel 6:8; 1 Chronicles 13:11.
 
 ## Appears in
 
 - [[Uzzah and the Ark]] — 2 Samuel 6:3–8.
+- [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:7, 9–11 (*Uzza*, struck *because he put
+  his hand on the ark; and he died there before God*).
 
 ## Related people
 
