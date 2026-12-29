@@ -1000,6 +1000,9 @@ Source: stored WEB 1 Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:
 - Cited by David as the foil for bringing back the ark (*for we didn't seek it in the days of
   Saul*; tension with 1 Samuel 14:18 flagged) — 1 Chronicles 13:3,
   [[The Ark Brought from Kiriath Jearim]].
+- Named as Michal's father (*Michal the daughter of Saul*) as she watches David dancing and
+  despises him in her heart (2 Samuel 6:20–23 omitted) — 1 Chronicles 15:29,
+  [[The Ark Brought Up with Joy]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -1093,6 +1096,8 @@ Source: stored WEB 1 Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:
   greatest part of them had kept their allegiance to Saul's house*.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:3; not present; David cites *we didn't
   seek it in the days of Saul* as the reason to bring back the ark (tension with 1 Samuel 14:18).
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:29; not present; named only in *Michal the
+  daughter of Saul* as she looks out at the window and despises David (2 Samuel 6:20–23 omitted).
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

@@ -1581,6 +1581,11 @@ stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19.
   priestly spice-mixing, Korahite pan-baked offerings, and Kohathite Sabbath showbread.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:18–19; Bethlehem's gate-well water
   *poured it out to Yahweh* as a drink offering rather than drunk as *the blood of these men*.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:26; 16:1–2; *When God helped the Levites*,
+  *they sacrificed seven bulls and seven rams* (against 2 Samuel 6:13's ox and fatling at six
+  paces; see [[Seven Bulls and Seven Rams - Numbers 23, Job 42, and 1 Chronicles 15.26]]),
+  followed inside David's tent by the first narrative *burnt offerings and peace offerings* in 1
+  Chronicles (plural *they offered* beside singular *When David had finished offering*).
 
 ## Related themes
 

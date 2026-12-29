@@ -13,8 +13,9 @@ tags: [connection]
 - [[Joash Repairs the Temple]] — 2 Kings 12:13 — trumpets among the temple vessels not made from the repair money
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:24 *(now ingested; stored WEB)* — seven
   named priests blow the trumpets *before God's ark*
-- 1 Chronicles 16:6 — two priests blow trumpets continually before the ark *(stored WEB, not yet
-  ingested)*
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:28; 16:6 *(now ingested; stored WEB)* —
+  *trumpets* paired with *cornet* in the procession (15:28), then two priests (*Benaiah and
+  Jahaziel*) stationed *with trumpets continually, before the ark of the covenant of God* (16:6)
 - 2 Chronicles 5:12–13 — 120 priests, and the cloud fills the house *(WEB checked, not yet ingested)*
 - 2 Chronicles 13:12–15 — Abijah's priests in battle *(WEB checked, not yet ingested)*
 - 2 Chronicles 29:26–28 — Hezekiah's burnt offering *(WEB checked, not yet ingested)*
@@ -103,3 +104,13 @@ Benaiah, and Eliezer, the priests, blew the trumpets before God's ark* (15:24). 
 without naming priests, 15:24 explicitly places the trumpets in seven priestly hands — aligning
 with Numbers 10:8's *The sons of Aaron, the priests, shall blow the trumpets* as part of David's
 correction of the first procession. Source: stored WEB Numbers 10:8; 1 Chronicles 13:8; 15:24.
+
+### 1 Chronicles 15:28 and 16:6 now ingested
+
+In [[The Ark Brought Up with Joy]], the trumpets sound alongside *the cornet* (*šôp̄ār*) and the
+Levitical choir during the procession (15:28), and once the ark rests in David's tent, *Benaiah
+and Jahaziel the priests* are appointed *with trumpets continually, before the ark of the covenant
+of God* (16:6 — first of four *continually* occurrences in 1 Chronicles). Notice the roster shift
+without explanation: 15:24 names seven priestly trumpeters for the march, whereas 16:6 stations two
+permanently — keeping *Benaiah* and introducing *Jahaziel* (absent from 15:24). Source: stored WEB
+1 Chronicles 15:24, 28; 16:6.

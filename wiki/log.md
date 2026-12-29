@@ -44274,3 +44274,80 @@ Sources: stored WEB 1 Chronicles 2:10; 4:10; 5:18, 26; 6:1–48; 9:16, 22; 10:13
 18:5; 21:5; 2 Samuel 6:1–23; 15:29; 20:25; 1 Kings 4:4; 8:3. WLC was not newly consulted in this
 pass; Hebrew forms cited strictly from verified notes on linked pages.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 15.25-16.6 — The Ark Brought Up with Joy
+
+Unattended ingest of [[The Ark Brought Up with Joy]] (1 Chronicles 15:25–16:6; WEB and WLC verse
+numbering match across chapters 15–16) — rejoining 2 Samuel 6:12–19a for the ark's joyful entry
+into *David's city* and pivoting straight into continual Levitical and priestly ministry before
+the ark while omitting Michal's confrontation and childlessness (2 Samuel 6:20–23).
+
+Created:
+- [[The Ark Brought Up with Joy]] (`wiki/passages/1 Chronicles/The Ark Brought Up with Joy.md`)
+- [[Seven Bulls and Seven Rams - Numbers 23, Job 42, and 1 Chronicles 15.26]] — contrasts the
+  exact *seven bulls and seven rams* sacrificial scale across Balak and Balaam's divination altars
+  (Numbers 23:1, 14, 29), Job's intercession for his three friends (Job 42:8–9), and the God-helped
+  ark-bearing Levites (1 Chronicles 15:26, diverging from 2 Samuel 6:13's ox and fatling)
+
+Revised:
+- Book page: [[1 Chronicles]] (29 / 52 pericopes checked; overview, key themes, key people, key
+  places updated)
+- Connections (9): [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+  [[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]],
+  [[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]],
+  [[Trumpet and Ram's Horn - Two Instruments, One English Word]],
+  [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]],
+  [[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]],
+  [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+  [[Lest They Die - The Ark Carried and the Ark Looked Into]], and
+  [[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]]
+- People (8): [[David]], [[Levi]], [[Chenaniah]], [[Michal]] (sole appearance in 1 Chronicles,
+  15:29), [[Saul]], [[Asaph (son of Berechiah)]], [[Obed-Edom (the Gittite)]], and [[God]]
+- Places (1): [[Zion]] (*David's city*, final mention in 1 Chronicles, 15:29; 16:1)
+- Themes (12): [[The Dwelling of God]], [[Praise and Song]], [[Joy and Enjoyment]],
+  [[Sacrifice and Offering]], [[Priesthood]], [[Blessing]], [[Covenant]], [[The Names of God]],
+  [[Seeing and Being Seen]], [[Remembrance]], [[Hospitality]], and [[Kingship and Empire]]
+- Indexes: `wiki/books/index.md` (29 / 52), `wiki/connections/Connections Index O-S.md`,
+  `wiki/index.md` (713 passages · 721 people · 731 places · 88 themes · 1573 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Processional sacrifice (15:26 vs. 2 Samuel 6:13).** *When God helped the Levites who bore the
+  ark of Yahweh's covenant, they sacrificed seven bulls and seven rams* stands beside 2 Samuel
+  6:13's *When those who bore Yahweh's ark had gone six paces, he sacrificed an ox and a fattened
+  calf*.
+- **Plural *they offered* (16:1) vs. singular *When David had finished offering* (16:2).** 16:1
+  replaces 2 Samuel 6:17's *David offered* with *they offered*, while 16:2 retains 2 Samuel 6:18's
+  singular *When David had finished offering*.
+- **Michal's truncated scene (15:29 vs. 2 Samuel 6:16, 20–23).** Chronicles keeps Michal's window
+  glance and inward contempt (*dancing and playing*, dropping *before Yahweh*) as her sole
+  appearance in the book and omits the household confrontation and childlessness notice completely.
+- **Festival gift rendering (16:3 vs. 2 Samuel 6:19).** *Kikkar leḥem* vs. *ḥallaṯ leḥem*, and the
+  obscure Hebrew *ʾešpār* rendered *a portion of meat* in WEB 1 Chronicles 16:3 vs. *dates* in WEB
+  2 Samuel 6:19.
+- **Internal discrepancies in the Levitical musician roster (15:18, 20–21 vs. 16:5).** Under *Asaph
+  the chief*, 16:5 lists *Jeiel* twice (slot 3 where 15:18 has *Jaaziel* / 15:20 has *Aziel*, and
+  the final slot), moves *Mattithiah* ahead of *Eliab*, and omits five names from 15:20–21 (*Unni*,
+  *Maaseiah*, *Eliphelehu*, *Mikneiah*, *Azaziah*).
+- **Priestly trumpeters (15:24 vs. 16:6).** Seven named priests blow trumpets in the procession
+  (15:24), whereas two priests (*Benaiah* and *Jahaziel* — *Jahaziel* absent from 15:24) serve
+  *continually* before the ark (16:6).
+- **Obed-Edom's identity and homonyms kept distinct.** *The house of Obed-Edom* (15:25) and Asaph's
+  musician *Obed-Edom* (16:5) keep the Gittite-vs.-Levite question open; priestly trumpeter
+  *Benaiah* (15:24; 16:6), Levitical musician *Benaiah* (15:18, 20; 16:5), and
+  [[Benaiah (son of Jehoiada)]] (11:22) remain distinct, as do priestly trumpeter *Jahaziel* (16:6),
+  Ziklag warrior *Jahaziel* (12:4), and Hebronite *Jahaziel* (23:19; 24:23).
+
+Judgment calls: boundary 15:25–16:6 and title *The Ark Brought Up with Joy* kept as planned on
+[[1 Chronicles]] with no title collision. Following [[The Levites Prepare to Carry the Ark]],
+roster-only musicians under Asaph and the two priestly trumpeters (*Benaiah* and *Jahaziel*,
+16:5–6) receive no individual person pages, while [[Asaph (son of Berechiah)]], [[Chenaniah]],
+[[Michal]], and [[Obed-Edom (the Gittite)]] are updated on their existing pages. One new connection
+page was created for the *seven bulls and seven rams* sacrificial motif, while nine existing
+connection pages were updated.
+
+Sources: stored WEB 1 Chronicles 4:10, 21; 5:20; 6:49; 11:22; 12:1, 4, 17–19, 21–22, 40; 13:1–14;
+15:1–29; 16:1–8, 25, 33–43; 17:1; 21:26; 22:6, 19; 23:5, 19, 25, 30–31; 24:19, 23; 25:3; 28:2, 4,
+18; 29:9–10, 13, 17, 21; Numbers 10:8; 23:1–2, 14, 19–20, 29–30; 29:32; Judges 20:27; 1 Samuel
+2:18; 4:4; 22:18; 2 Samuel 6:12–23; 15:24; Job 42:7–10. WLC was not newly consulted in this pass;
+Hebrew forms cited come strictly from verified notes on linked pages.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

@@ -1313,6 +1313,10 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24; David prepares *a place for God's
   ark, and pitched a tent for it* in *David's city*, the Levites bear it *on their shoulders with
   its poles*, and singers, ark doorkeepers, and seven priestly trumpeters are stationed before it.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6; *the ark of Yahweh's covenant* enters
+  *David's city*, is set *in the middle of the tent that David had pitched for it* (16:1), and
+  receives continual Levitical and priestly trumpet ministry *before Yahweh's ark* / *before the
+  ark of the covenant of God* (16:4–6).
 
 ## Related themes
 

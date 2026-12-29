@@ -1377,6 +1377,9 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; second archival copy of Saul's Gibeonite
   pedigree preserved thirty-five verses after 8:29–40 with nine unsmoothed divergences, launching
   into chapter 10.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 16:4; Levites appointed before Yahweh's ark *to
+  commemorate, to thank, and to praise Yahweh, the God of Israel* (sole occurrence of *commemorate*
+  in stored WEB 1 Chronicles, establishing perpetual liturgical remembrance).
 
 ## Related themes
 

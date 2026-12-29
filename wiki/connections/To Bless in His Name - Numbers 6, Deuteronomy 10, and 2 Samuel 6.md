@@ -16,6 +16,9 @@ tags: [connection]
 - 1 Chronicles 23:13 — Aaron and his sons *"to bless in his name, forever."* *(same)*
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:18, 20 — David *"blessed the people in the name of Yahweh of
   Armies"*, and *"returned to bless his household."* (stored WEB)
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 16:2 *(now ingested; stored WEB)* — David *blessed
+  the people in Yahweh's name* (shortening *Yahweh of Armies*, with *returned to bless his house*
+  deferred to 16:43).
 - 1 Kings 8:55 — Solomon *"stood, and blessed all the assembly of Israel with a loud voice."* *(same)*
 - 2 Chronicles 30:27 — *"the priests the Levites arose and blessed the people. Their voice was heard."*
   *(same)*
@@ -70,3 +73,12 @@ and it uses the name the narrator gave the ark at the start of the chapter, *Yah
 [[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]] for the king's priestly dress in the same scene.
 Source: stored WEB Leviticus 9:22; 2 Samuel 6:2, 18, 20. WEB 1 Chronicles 16:2, 43 checked at bible-api.com,
 2026-12-01.
+
+### 1 Chronicles 16:2 now ingested
+
+In [[The Ark Brought Up with Joy]], *When David had finished offering the burnt offering and the
+peace offerings, he blessed the people in Yahweh's name* (16:2). Chronicles shortens 2 Samuel
+6:18's *in the name of Yahweh of Armies* to *in Yahweh's name*, marks this as the first
+human-to-people blessing in 1 Chronicles, and separates it from *David returned to bless his house*
+by forty verses of Levitical worship (16:4–43) with no Michal confrontation at the door. Source:
+stored WEB 1 Chronicles 16:1–4, 43; 2 Samuel 6:18–20.

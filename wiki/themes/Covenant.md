@@ -1373,6 +1373,9 @@ while leaving its terms and Hebron's sanctuary unstated. See
 - [[Josiah's Passover and Death]] — 2 Kings 23:21; *as it is written in this book of the covenant*.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3; *David made a covenant with them
   in Hebron before Yahweh* ahead of his anointing *according to Yahweh's word by Samuel*.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–29; 16:6; sudden fourfold shift to *the ark
+  of Yahweh's covenant* (first four of nine occurrences in 1 Chronicles, after chapters 13 and
+  15:1–24 never use *covenant*), closing on *the ark of the covenant of God* (16:6).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

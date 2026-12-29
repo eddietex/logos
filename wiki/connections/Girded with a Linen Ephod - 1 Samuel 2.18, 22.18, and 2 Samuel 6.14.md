@@ -13,8 +13,10 @@ tags: [connection]
   ephod* (*nōśēʾ ʾēp̄ôḏ bāḏ*) (stored WEB; WLC)
 - [[The Ark Brought to the City of David]] — **2 Samuel 6:14** — *David danced before Yahweh with all his might; and
   David was clothed in a linen ephod* (*wədāwiḏ ḥāḡûr ʾēp̄ôḏ bāḏ*) (stored WEB; WLC)
-- **1 Chronicles 15:27** *(not yet ingested; WEB checked)* — *David was clothed with a robe of fine linen, as were all
-  the Levites who bore the ark … and David had an ephod of linen on him* (*wəʿal-dāwîḏ ʾēp̄ôḏ bāḏ*)
+- [[The Ark Brought Up with Joy]] — **1 Chronicles 15:27** *(now ingested; stored WEB)* — *David was
+  clothed with a robe of fine linen, as were all the Levites who bore the ark, the singers, and
+  Chenaniah the choir master with the singers; and David had an ephod of linen on him* (*wəʿal-dāwîḏ
+  ʾēp̄ôḏ bāḏ*)
 
 ## Analysis
 
@@ -55,3 +57,12 @@ Sources: stored WEB Exodus 28:6; Judges 8:27; 17:5; 18:14–20; Ruth 4:18–22; 
 (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files
 `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, checked
 2026-12-01; occurrence claims cover those files only.
+
+### 1 Chronicles 15:27 now ingested
+
+In [[The Ark Brought Up with Joy]], 15:27 is the **sole occurrence** of *ephod* in stored WEB 1
+Chronicles (and the second and final occurrence of *fine linen* after 4:21). While keeping David's
+*ephod of linen*, Chronicles frames it inside *a robe of fine linen* worn identically by *all the
+Levites who bore the ark, the singers, and Chenaniah the choir master with the singers*, placing
+the king in shared liturgical vestment and dropping Michal's accusation of uncovering (2 Samuel
+6:20). Source: stored WEB 1 Chronicles 4:21; 15:27–29; 2 Samuel 6:14, 20.

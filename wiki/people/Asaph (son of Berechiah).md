@@ -43,22 +43,34 @@ In [[The Levites Prepare to Carry the Ark]], Asaph is appointed second of the th
 sole occurrence of *cymbals of brass* in stored WEB; ark doorkeeper *Berechiah* at 15:23 is not
 identified with Asaph's father *Berechiah*).
 
+### *Asaph the chief* before Yahweh's ark — 1 Chronicles 16:4–5
+
+In [[The Ark Brought Up with Joy]], once the ark is placed inside David's tent, David appoints
+Levites *to minister before Yahweh's ark, and to commemorate, to thank, and to praise Yahweh, the
+God of Israel* (16:4), naming *Asaph the chief* alone of the three master singers in Jerusalem
+(*and Asaph with cymbals, sounding aloud*, 16:5), anticipating 16:37–42's two-site division where
+Asaph stays before the ark while Heman and Jeduthun serve at Gibeon. Nine named subordinate slots
+follow Asaph on *stringed instruments and with harps* (*second to him Zechariah, then Jeiel,
+Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, Obed-Edom, and Jeiel* — notably listing *Jeiel*
+twice where 15:18, 20 had *Jaaziel*/*Aziel* in slot 3 and *Jeiel* at the end, and omitting five
+names from 15:20–21; flagged without harmonizing).
+
 ### Later roles in Chronicles, Ezra, and Nehemiah *(stored WEB and checked WEB; not yet ingested)*
 
-When the ark enters Jerusalem David appoints *Asaph the chief* to minister continually before
-the ark and first ordains thanksgiving *by the hand of Asaph and his brothers* (16:4–7, 37). In 1
-Chronicles 25:1–2, 6 his four sons prophesy *under the hand of Asaph, who prophesied at the order
-of the king*. Later Chronicles titles him *Asaph the seer*, whose words Hezekiah commands the
-Levites to sing alongside David's (2 Chronicles 29:30, WEB checked), and recalls him with David,
-Heman, and Jeduthun at Solomon's temple dedication and Josiah's Passover (2 Chronicles 5:12; 35:15,
-WEB checked). After the exile, *the Levites the sons of Asaph with cymbals* lead the praise when
-the Second Temple's foundation is laid (Ezra 3:10–11, WEB checked; compare Nehemiah 12:45–46, WEB
+Directly afterward, David first ordains thanksgiving *by the hand of Asaph and his brothers* and
+leaves Asaph and his brothers to minister before the ark continually (16:7, 37). In 1 Chronicles
+25:1–2, 6 his four sons prophesy *under the hand of Asaph, who prophesied at the order of the
+king*. Later Chronicles titles him *Asaph the seer*, whose words Hezekiah commands the Levites to
+sing alongside David's (2 Chronicles 29:30, WEB checked), and recalls him with David, Heman, and
+Jeduthun at Solomon's temple dedication and Josiah's Passover (2 Chronicles 5:12; 35:15, WEB
+checked). After the exile, *the Levites the sons of Asaph with cymbals* lead the praise when the
+Second Temple's foundation is laid (Ezra 3:10–11, WEB checked; compare Nehemiah 12:45–46, WEB
 checked). Twelve psalms (Psalms 50 and 73–83) carry Asaph's name in their traditional headings.
 
-See [[The Levites and the Singers]] and [[The Levites Prepare to Carry the Ark]]. Sources: stored
-WEB 1 Chronicles 6:16–21, 31–32, 39–43; 15:17, 19, 23; 16:4–7, 37; 25:1–2, 6. Un-ingested WEB
-checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 5:12; 29:25–30; 35:15; Ezra
-3:10–11; Nehemiah 2:8; 12:45–46.
+See [[The Levites and the Singers]], [[The Levites Prepare to Carry the Ark]], and
+[[The Ark Brought Up with Joy]]. Sources: stored WEB 1 Chronicles 6:16–21, 31–32, 39–43; 15:17–23;
+16:4–7, 37–42; 25:1–2, 6. Un-ingested WEB checked at bible-api.com (`translation=web`), 2026-12-28:
+2 Chronicles 5:12; 29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46.
 
 ## Timeline / key events
 
@@ -67,8 +79,11 @@ checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 5:12; 29:
 - Appointed second of the three chief singers (*Asaph the son of Berechiah*) and given *cymbals of
   brass to sound aloud* for the ark procession — 1 Chronicles 15:17, 19,
   [[The Levites Prepare to Carry the Ark]]
-- *(Ahead in 1 Chronicles)*: left as chief minister of thanksgiving before the ark in Jerusalem
-  (16:4–7, 37); prophesies with his four sons at the king's order (25:1–2, 6)
+- Appointed *Asaph the chief* on cymbals before Yahweh's ark in Jerusalem *to commemorate, to
+  thank, and to praise Yahweh, the God of Israel* above nine subordinate slots (naming *Jeiel*
+  twice) — 1 Chronicles 16:4–5, [[The Ark Brought Up with Joy]]
+- *(Ahead in 1 Chronicles)*: receives David's psalm of thanksgiving and remains continually before
+  the ark (16:7, 37); prophesies with his four sons at the king's order (25:1–2, 6)
 
 ## Appears in
 
@@ -78,6 +93,8 @@ checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 5:12; 29:
   Zichri, the son of Asaph* among Jerusalem's Levites.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:17, 19; appointed second of the three
   chief singers (*Asaph the son of Berechiah*) and given *cymbals of brass to sound aloud*.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 16:4–5; *Asaph the chief* on cymbals before
+  Yahweh's ark in Jerusalem, heading nine subordinate musician slots (*Jeiel* listed twice).
 
 ## Related people
 

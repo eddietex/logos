@@ -433,6 +433,12 @@ Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
   of brass*, eight players on *stringed instruments set to Alamoth*, six on *harps tuned to the
   eight-stringed lyre*, skillful teacher [[Chenaniah]], and seven priestly trumpeters *before God's
   ark*.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:27–29; 16:4–6; [[Chenaniah]] *the choir master*
+  in fine linen; all Israel with *shouting*, *cornet* (*šôp̄ār*), *trumpets* (*ḥăṣōṣərâ*), cymbals,
+  stringed instruments, and harps (15:28); David *dancing and playing* (15:29); and Levites under
+  [[Asaph (son of Berechiah)]] appointed *to commemorate, to thank, and to praise Yahweh, the God
+  of Israel* (sole *commemorate*, first *thank* and *praise*, first *continually* in 1 Chronicles)
+  with two priestly trumpeters (16:4–6).
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

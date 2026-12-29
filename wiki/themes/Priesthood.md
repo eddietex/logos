@@ -1524,6 +1524,11 @@ Source: stored WEB 1 Chronicles 15:2–24; Numbers 4:15; 7:9; 10:8; Deuteronomy 
   (*chosen … to carry God's ark, and to minister to him forever*), six divisions (862), Zadok and
   Abiathar (first Abiathar in 1 Chronicles), sanctification, carrying on poles, three-house choir,
   ark doorkeepers, and seven priestly trumpeters.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:26–27; 16:1–2, 4–6; God helps the ark-bearing
+  Levites, who wear *fine linen* alongside David (also in *an ephod of linen*), the singers, and
+  [[Chenaniah]]; plural *they offered* stands beside David's finishing and blessing; and Levites
+  under [[Asaph (son of Berechiah)]] plus two priestly trumpeters (*Benaiah* and *Jahaziel*) are
+  stationed *continually* before the ark.
 
 ## Related themes
 

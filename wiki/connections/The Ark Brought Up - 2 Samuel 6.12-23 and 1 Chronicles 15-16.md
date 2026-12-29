@@ -10,8 +10,11 @@ tags: [connection]
 - [[The Ark Brought to the City of David]] — **2 Samuel 6:12–23**
 - [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:1–24** *(now ingested; stored WEB)* —
   the 24-verse preparation unique to Chronicles before the procession begins at 15:25
-- **1 Chronicles 15:25–16:3, 37–43** *(not yet ingested; stored WEB)* — the procession, the offerings,
-  and the Levites left before the ark
+- [[The Ark Brought Up with Joy]] — **1 Chronicles 15:25–16:6** *(now ingested; stored WEB)* —
+  the procession, seven bulls and seven rams, fine linen, Michal's silent window, tent offerings,
+  blessing, national gift, and continual Levitical/priestly appointment before the ark
+- **1 Chronicles 16:7–43** *(not yet ingested; stored WEB)* — David's psalm of thanksgiving,
+  ministers left before the ark and at Gibeon, and the deferred departure / household blessing (16:43)
 - [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] — the first attempt, compared the same way
 
 ## Analysis
@@ -106,3 +109,24 @@ seven named priests blow trumpets *before God's ark* (15:24, aligning with Numbe
 *Obed-Edom* serves both as harpist (15:18, 21) and ark doorkeeper (15:24) right before 15:25 fetches
 the ark from *the house of Obed-Edom*. Source: stored WEB 1 Chronicles 15:1–25; Numbers 10:8;
 Deuteronomy 10:8; 18:5.
+
+### 1 Chronicles 15:25–16:6 now ingested
+
+[[The Ark Brought Up with Joy]] confirms every point in the table above against stored WEB and
+highlights five additional features across 15:25–16:6: (1) corporate leadership (*David, the elders
+of Israel, and the captains over thousands*, 15:25) brings up *the ark of Yahweh's covenant* (four
+times in 15:25–29, the first four of nine in 1 Chronicles, closing on *the ark of the covenant of
+God* at 16:6); (2) *When God helped the Levites* (15:26) extends Chronicles' *help* thread from war
+(5:20; 12:1, 17–22) into ark-bearing, while *they sacrificed seven bulls and seven rams* links to
+Numbers 23:1, 29 and Job 42:8 (see
+[[Seven Bulls and Seven Rams - Numbers 23, Job 42, and 1 Chronicles 15.26]]); (3) shared *fine
+linen* for David, the ark-bearing Levites, the singers, and [[Chenaniah]] *the choir master* (sole
+*choir master* in stored WEB) beside David's *ephod of linen* (sole *ephod* in 1 Chronicles, 15:27)
+joins the full orchestra pairing *cornet* (*šôp̄ār*) and *trumpets* (*ḥăṣōṣərâ*) in one verse
+(15:28); (4) [[Michal]] makes her sole appearance in 1 Chronicles at the window (15:29, dropping
+*before Yahweh* and omitting 2 Samuel 6:20–23 completely); and (5) plural *they offered* (16:1)
+stands beside singular *When David had finished offering* (16:2), while 16:4–6 opens Chronicles'
+perpetual liturgy (*to commemorate, to thank, and to praise Yahweh, the God of Israel*,
+*continually*) under [[Asaph (son of Berechiah)]] (with *Jeiel* named twice in 16:5) and two
+priestly trumpeters (*Benaiah and Jahaziel*, vs. 15:24's seven). Source: stored WEB 1 Chronicles
+15:24–29; 16:1–6; 2 Samuel 6:12–23.

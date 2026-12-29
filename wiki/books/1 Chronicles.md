@@ -649,6 +649,45 @@ blowing *the trumpets before God's ark* (15:24, aligning with Numbers 10:8 again
 [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]], and
 [[Cleansed, Not Anointed - The Levites of Numbers 8 and the Priests of Leviticus 8]].
 
+[[The Ark Brought Up with Joy]] (15:25–16:6) rejoins 2 Samuel 6:12–19a for the procession into
+*David's city* and pivots straight into perpetual liturgy before the ark without Samuel's household
+quarrel. Without 2 Samuel 6:12's report on Obed-Edom, [[David]] goes with *the elders of Israel,
+and the captains over thousands* to bring up *the ark of Yahweh's covenant* (first four of nine
+occurrences in 1 Chronicles, 15:25, 26, 28, 29) *with joy* (third of six). *When God helped the
+Levites who bore the ark of Yahweh's covenant*, *they sacrificed seven bulls and seven rams*
+(15:26 — extending Chronicles' *help* thread from war into sanctuary obedience and diverging from
+2 Samuel 6:13's *six paces* and *an ox and a fattened calf*, flagged). David wears *a robe of fine
+linen* — shared with all the ark-bearing Levites, the singers, and [[Chenaniah]] *the choir master*
+(sole *choir master* in stored WEB) — alongside *an ephod of linen* (sole *ephod* in 1 Chronicles,
+15:27), and *all Israel* brings the ark up *with shouting, with sound of the cornet, with trumpets,
+and with cymbals, sounding aloud with stringed instruments and harps* (15:28 — sole *shouting* and
+*cornet* in 1 Chronicles, and one of four verses pairing *šôp̄ār* and *ḥăṣōṣərâ*). [[Michal]] *the
+daughter of Saul* makes her sole appearance in 1 Chronicles at the window (sole *window*,
+*dancing*, *playing*, and *despised* in 1 Chronicles, 15:29), seeing King David *dancing and
+playing* and despising him in her heart — while 2 Samuel 6:20–23 (the taunt, David's dynastic
+rebuke, and her childlessness) is completely omitted. Inside David's tent, *they offered burnt
+offerings and peace offerings before God* (plural *they* vs. 16:2's *When David had finished
+offering*, first narrative burnt/peace offerings in 1 Chronicles, 16:1–2); David blesses the people
+*in Yahweh's name* (shortening Samuel's *Yahweh of Armies*, first human-to-people blessing in 1
+Chronicles) and distributes *a loaf of bread, a portion of meat, and a cake of raisins* to every
+man and woman (*ʾešpār* rendered *dates* in WEB 2 Samuel 6:19, 16:3). Deferring the dismissal to
+16:43, David appoints Levites *to minister before Yahweh's ark, and to commemorate, to thank, and to
+praise Yahweh, the God of Israel* (sole *commemorate*, first *thank* and *praise*, third *Yahweh,
+the God of Israel*, 16:4) — stationing [[Asaph (son of Berechiah)]] as chief on cymbals with nine
+subordinate slots (naming *Jeiel* twice and omitting five names from 15:20–21, flagged, 16:5) —
+alongside two priests, *Benaiah and Jahaziel* (vs. 15:24's seven), *with trumpets continually,
+before the ark of the covenant of God* (first of four *continually* occurrences in 1 Chronicles,
+16:6). See [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+[[Seven Bulls and Seven Rams - Numbers 23, Job 42, and 1 Chronicles 15.26]],
+[[Girded with a Linen Ephod - 1 Samuel 2.18, 22.18, and 2 Samuel 6.14]],
+[[Through the Window - Proverbs 7.6, Genesis 26.8, and Judges 5.28]],
+[[Those Who Honor Me I Will Honor - 1 Samuel 2.30 and 2 Samuel 6.20-22]],
+[[Trumpet and Ram's Horn - Two Instruments, One English Word]],
+[[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]],
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[Lest They Die - The Ark Carried and the Ark Looked Into]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -716,7 +755,7 @@ merge, or reorder them freely.
 - [x] [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14
 - [x] [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–17
 - [x] [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24
-- [ ] The Ark Brought Up with Joy — 1 Chronicles 15:25–16:6
+- [x] [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6
 - [ ] David's Psalm of Thanksgiving — 1 Chronicles 16:7–36
 - [ ] Ministers Before the Ark and at Gibeon — 1 Chronicles 16:37–43
 - [ ] Nathan's Oracle to David — 1 Chronicles 17:1–15
@@ -935,6 +974,19 @@ merge, or reorder them freely.
   (*Alamoth*, *eight-stringed lyre*, 15:18 vs. 15:20–21 discrepancies flagged), skillful choir
   teacher [[Chenaniah]], ark doorkeepers (including *Obed-Edom*), and seven priestly trumpeters
   *before God's ark* (15:16–24)
+- [[The Dwelling of God]], [[Praise and Song]], [[Joy and Enjoyment]], [[Sacrifice and Offering]],
+  [[Priesthood]], [[Blessing]], [[Covenant]], [[The Names of God]], [[Seeing and Being Seen]],
+  [[Remembrance]], [[Hospitality]], and [[Kingship and Empire]] (15:25–16:6) — procession with
+  elders and captains over thousands *with joy* (third of six); fourfold *ark of Yahweh's covenant*
+  (first four of nine) plus *ark of the covenant of God*; *When God helped the Levites* they
+  sacrifice *seven bulls and seven rams* (vs. 2 Samuel 6:13); shared *robe of fine linen* + sole
+  *ephod* and sole *choir master*; sole *shouting* and *cornet* paired with *trumpets*; [[Michal]]
+  at the window (her sole appearance in 1 Chronicles, omitting 2 Samuel 6:20–23); first narrative
+  *burnt offerings and peace offerings* (*they offered* vs. *David had finished*); first
+  human-to-people blessing (*in Yahweh's name*) and national meal (*loaf of bread, portion of meat,
+  cake of raisins*); and continual Levitical ministry *to commemorate, to thank, and to praise
+  Yahweh, the God of Israel* under [[Asaph (son of Berechiah)]] (double *Jeiel*) and two priestly
+  trumpeters (*Benaiah* and *Jahaziel*, first *continually* in 1 Chronicles)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1140,6 +1192,14 @@ merge, or reorder them freely.
   [[God]] (*Yahweh, the God of Israel* 2x, first in 1 Chronicles; *Yahweh our God*; *God's ark* 5x;
   *Yahweh's ark*) — Levitical preparation, sanctification, carrying on poles, singers, doorkeepers,
   and seven priestly trumpeters (15:1–24)
+- [[David]], [[Obed-Edom (the Gittite)]] (*house of Obed-Edom* at 15:25 and Asaph's musician at
+  16:5, identity left open), [[Levi]] (God-helped ark-bearers in fine linen and appointed ministers
+  before the ark), [[Chenaniah]] (*the choir master* in fine linen, 15:27), [[Michal]] (*the
+  daughter of Saul* at the window, her sole appearance in 1 Chronicles, 15:29), [[Saul]] (Michal's
+  father, 15:29), [[Asaph (son of Berechiah)]] (*the chief* on cymbals before the ark, 16:5), and
+  [[God]] (fourfold *ark of Yahweh's covenant*, *God helped*, *before God*, *in Yahweh's name*,
+  third *Yahweh, the God of Israel*, *ark of the covenant of God*) — ark procession, seven bulls
+  and seven rams, offerings, blessing, national meal, and continual worship (15:25–16:6)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1241,3 +1301,5 @@ merge, or reorder them freely.
 - [[Zion]] (*David's city*, where David builds *houses*, prepares a place, and pitches *a tent*
   for God's ark, 15:1) and [[Jerusalem]] (where David assembles *all Israel* to bring up *Yahweh's
   ark to its place*, 15:3) — preparation of the ark's resting place (15:1–3)
+- [[Zion]] (*David's city*, into which *the ark of Yahweh's covenant* comes under Michal's window
+  and is set *in the middle of the tent that David had pitched for it*, 15:29; 16:1)

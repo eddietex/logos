@@ -64,6 +64,17 @@ Obed-Edoms — *Obed-Edom with their brothers, sixty-eight; Obed-Edom also the s
 not settled by the text and remains open. Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21,
 23–25; 16:38.
 
+### Out of his house and under Asaph — 1 Chronicles 15:25; 16:5
+
+In [[The Ark Brought Up with Joy]], *David, the elders of Israel, and the captains over thousands,
+went to bring the ark of Yahweh's covenant up out of the house of Obed-Edom with joy* (15:25 —
+omitting 2 Samuel 6:12's report of Yahweh's blessing, which 13:14 already recorded), and ten verses
+later *Obed-Edom* stands among the nine subordinate Levitical musicians appointed under
+[[Asaph (son of Berechiah)]] to play stringed instruments and harps before Yahweh's ark in
+Jerusalem (16:5). As in chapter 15, whether the Levitical musician of 16:5 (and doorkeeper of
+15:24; 16:38) is the same man as *Obed-Edom the Gittite* whose house held the ark remains open.
+Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21, 24–25; 16:5, 38.
+
 ## Timeline / key events
 
 - Receives the ark into his house when David turns it aside — 2 Samuel 6:10; 1 Chronicles 13:13.
@@ -73,6 +84,9 @@ not settled by the text and remains open. Source: stored WEB 1 Chronicles 13:13�
 - An *Obed-Edom* is appointed among the Levitical second-rank harpists (*eight-stringed lyre*) and
   as one of the *doorkeepers for the ark* (identification with *Obed-Edom the Gittite* left open) —
   1 Chronicles 15:18, 21, 24, [[The Levites Prepare to Carry the Ark]].
+- The ark is brought up *out of the house of Obed-Edom with joy* (15:25), and *Obed-Edom* is
+  appointed among Asaph's musicians before the ark in Jerusalem (16:5; identity left open) —
+  [[The Ark Brought Up with Joy]].
 
 ## Appears in
 
@@ -83,6 +97,9 @@ not settled by the text and remains open. Source: stored WEB 1 Chronicles 13:13�
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:18, 21, 24; named both as a Levitical
   second-rank harpist (*eight-stringed lyre*) and as one of the *doorkeepers for the ark*
   (identification with the Gittite host of 13:13–14 left open).
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25; 16:5; the ark leaves *the house of
+  Obed-Edom with joy* (15:25) and *Obed-Edom* stands among Asaph's Levitical musicians before the
+  ark (16:5; identity left open).
 
 ## Related people
 - [[Ittai (the Gittite)]] — the other *Gittite* of 2 Samuel, a foreigner from Gath (15:18–19)

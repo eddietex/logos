@@ -21,6 +21,9 @@ tags: [connection]
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2, 13–15 *(now ingested; stored WEB)* —
   David's correction: Levites chosen to carry God's ark *on their shoulders with its poles, as
   Moses commanded according to Yahweh's word*
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:26 *(now ingested; stored WEB)* — *When God
+  helped the Levites who bore the ark of Yahweh's covenant, they sacrificed seven bulls and seven
+  rams*
 - [[The Ark Brought into the Temple]] — 1 Kings 8:3–4, the ark brought into the temple (stored WEB)
 
 ## Analysis
@@ -141,3 +144,12 @@ him according to the ordinance*, and 15:15 supplies 1 Chronicles' sole *on their
 poles, as Moses commanded according to Yahweh's word*. The broader bearer tension across Numbers
 (Kohathites), Deuteronomy and Chronicles (Levites), and 1 Kings 8:3 (priests) stands recorded in
 the table above. Source: stored WEB 1 Chronicles 15:1–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5.
+
+### 1 Chronicles 15:26 now ingested
+
+In [[The Ark Brought Up with Joy]], *When God helped the Levites who bore the ark of Yahweh's
+covenant, they sacrificed seven bulls and seven rams* (15:26). Where 2 Samuel 6:13 marks safe
+progress by *six paces* and unnamed bearers, Chronicles names *the Levites* and credits safe
+portage directly to divine help — answering the *lest they die* peril of Numbers 4 and the breach
+of chapter 13 with a seven-bull, seven-ram thanksgiving sacrifice. Source: stored WEB 1 Chronicles
+15:25–26; 2 Samuel 6:13.

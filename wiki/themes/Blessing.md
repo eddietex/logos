@@ -1148,6 +1148,9 @@ blessing even as the surrounding verses shift toward *God*. See
   my border!* — granted by God.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:14; *Yahweh blessed Obed-Edom's house
   and all that he had* during the ark's three-month stay.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 16:2; after the burnt and peace offerings, David
+  *blessed the people in Yahweh's name* (shortening 2 Samuel 6:18's *Yahweh of Armies*, first
+  human-to-people blessing in 1 Chronicles; *returned to bless his house* deferred to 16:43).
 
 ## Related themes
 

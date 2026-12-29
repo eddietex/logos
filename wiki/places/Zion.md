@@ -218,9 +218,13 @@ Gittite's house* (13:13). In [[The Levites Prepare to Carry the Ark]] (15:1), *D
 houses in David's city; and he prepared a place for God's ark, and pitched a tent for it* —
 foregrounding the ark's prepared tent inside *David's city* before the procession even departs
 Obed-Edom's house (contrast 2 Samuel 6:17, where the tent appears only upon arrival, and 1
-Chronicles 16:39 / 21:29, where Moses' tabernacle remains at [[Gibeon]]). See
+Chronicles 16:39 / 21:29, where Moses' tabernacle remains at [[Gibeon]]). In
+[[The Ark Brought Up with Joy]] (15:29; 16:1), *the ark of Yahweh's covenant* enters *David's city*
+— the last occurrence of *David's city* in stored WEB 1 Chronicles — under Michal's window and is
+set *in the middle of the tent that David had pitched for it*, inaugurating continual worship
+before the ark (16:4–6). See
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
-1 Chronicles 11:4–8; 13:13; 15:1, 29; 16:39; 21:29; 2 Samuel 5:6–9; 6:17.
+1 Chronicles 11:4–8; 13:13; 15:1, 29; 16:1–6, 39; 21:29; 2 Samuel 5:6–9; 6:17.
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
@@ -257,6 +261,9 @@ Chronicles 16:39 / 21:29, where Moses' tabernacle remains at [[Gibeon]]). See
   him into David's city*, turning it aside to Obed-Edom's house.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1; *David made himself houses in
   David's city; and he prepared a place for God's ark, and pitched a tent for it*.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:29; 16:1; *the ark of Yahweh's covenant* comes
+  to *David's city* (final mention of *David's city* in 1 Chronicles) under Michal's window and is
+  set *in the middle of the tent that David had pitched for it*.
 
 ## Related places
 
@@ -298,3 +305,6 @@ Chronicles 16:39 / 21:29, where Moses' tabernacle remains at [[Gibeon]]). See
   [[The Ark Brought from Kiriath Jearim]]
 - David builds *houses* in *David's city*, prepares a place for God's ark, and pitches a tent for
   it — 1 Chronicles 15:1, [[The Levites Prepare to Carry the Ark]]
+- *The ark of Yahweh's covenant* enters *David's city* under Michal's window and is set *in the
+  middle of the tent that David had pitched for it*, inaugurating continual Levitical and priestly
+  worship — 1 Chronicles 15:29; 16:1–6, [[The Ark Brought Up with Joy]]

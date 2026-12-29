@@ -1073,6 +1073,10 @@ bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphh
 - [[Hezekiah's Prayer]] — 2 Kings 19:16; *Open your eyes, Yahweh, and see*; set against gods that *neither see, nor hear*.
 - [[Envoys from Babylon]] — 2 Kings 20:13–15; *he showed them*; *What have they seen in your house?*; *They have seen all*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:7; sons killed *before his eyes*; the eyes put out; *he will not see it*.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:29; *Michal the daughter of Saul looked out at
+  the window, and saw king David dancing and playing; and she despised him in her heart* (sole
+  *window*, *Michal*, and *despised* in 1 Chronicles, without 2 Samuel 6:20–23's verbal
+  confrontation).
 
 ## Related themes
 

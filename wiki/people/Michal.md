@@ -126,6 +126,18 @@ not checked). The wiki records all three and chooses none. She does not appear i
 [[The Gibeonites Avenged]], [[Merab]], and [[Adriel]]. Source: stored WEB 1 Samuel 18:19; 2 Samuel 6:23; 21:8–9. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Sole appearance in 1 Chronicles — 1 Chronicles 15:29
+
+In [[The Ark Brought Up with Joy]], Michal appears in a single verse — her only mention anywhere in
+1 Chronicles (where *Michal*, *window*, *dancing*, *playing*, and *despised* all occur once): *As
+the ark of Yahweh's covenant came to David's city, Michal the daughter of Saul looked out at the
+window, and saw king David dancing and playing; and she despised him in her heart* (15:29).
+Chronicles replaces 2 Samuel 6:16's *leaping and dancing before Yahweh* with *dancing and playing*
+(dropping *before Yahweh*) and omits 2 Samuel 6:20–23 completely — neither her sarcastic taunt, nor
+David's rebuke naming Saul's rejected house, nor the notice of her childlessness appears, and 16:43
+closes with David returning to bless his house without anyone meeting him at the door. Source:
+stored WEB 1 Chronicles 15:29; 16:43; 2 Samuel 6:16, 20–23.
+
 ## Timeline / key events
 - Named as Saul's younger daughter — 1 Samuel 14:49.
 - Loves David; made *a snare*; given to David for two hundred Philistine foreskins — 18:20–28. [[David Marries Michal]]
@@ -139,8 +151,15 @@ WLC (OpenScriptures morphhb), 2026-12-09.
   [[The Ark Brought to the City of David]]
 - Named as mother of Adriel's five sons, handed to the Gibeonites (reading disputed) — 2 Samuel 21:8.
   [[The Gibeonites Avenged]]
+- Looks out at the window as *the ark of Yahweh's covenant* comes to *David's city*, sees King
+  David *dancing and playing*, and *despised him in her heart* (her sole appearance in 1
+  Chronicles; confrontation and childlessness omitted) — 1 Chronicles 15:29,
+  [[The Ark Brought Up with Joy]]
 
 ## Appears in
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:29; *Michal the daughter of Saul* looks out at
+  the window, sees King David *dancing and playing*, and *despised him in her heart* (sole mention
+  in 1 Chronicles; 2 Samuel 6:20–23 omitted).
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:16, 20–23; *the daughter of Saul* at the window; *she despised
   him in her heart*; *How glorious the king of Israel was today*; *no child to the day of her death*.
 - [[Abner Comes Over to David]] — 2 Samuel 3:13–16; *my wife Michal*; taken from *her husband* Paltiel and brought

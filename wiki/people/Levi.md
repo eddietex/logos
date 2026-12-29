@@ -354,8 +354,13 @@ God broke out in anger against us, because we didn't seek him according to the o
 as Moses commanded according to Yahweh's word* (15:15), and ordering them to appoint three-house
 singers ([[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], [[Ethan (son of Kishi)]] on
 *cymbals of brass*), fourteen second-rank musicians, skillful choir teacher [[Chenaniah]], and
-ark doorkeepers (15:16–24). Source: stored WEB 1 Chronicles
-2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:1–24; Deuteronomy 10:8; 18:5.
+ark doorkeepers (15:16–24). In [[The Ark Brought Up with Joy]] (15:25–16:6), *God helped the
+Levites who bore the ark of Yahweh's covenant* (15:26, answered by *seven bulls and seven rams*),
+the ark-bearers, singers, and [[Chenaniah]] wear *fine linen* alongside David (15:27), and once
+the ark enters David's tent, David appoints Levites *to minister before Yahweh's ark, and to
+commemorate, to thank, and to praise Yahweh, the God of Israel* under [[Asaph (son of Berechiah)]]
+(16:4–5). Source: stored WEB 1 Chronicles
+2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:1–29; 16:1–6; Deuteronomy 10:8; 18:5.
 
 ## Timeline / key events
 
@@ -400,6 +405,11 @@ ark doorkeepers (15:16–24). Source: stored WEB 1 Chronicles
   shoulders with its poles, as Moses commanded according to Yahweh's word*, and organized into
   singers, musicians, choir master, and ark doorkeepers — 1 Chronicles 15:2–24,
   [[The Levites Prepare to Carry the Ark]]
+- Helped by God while bearing *the ark of Yahweh's covenant* (seven bulls and seven rams
+  sacrificed), marching in fine linen with the singers and [[Chenaniah]], and appointed under
+  [[Asaph (son of Berechiah)]] *to minister before Yahweh's ark, and to commemorate, to thank, and
+  to praise Yahweh, the God of Israel* — 1 Chronicles 15:26–27; 16:4–5,
+  [[The Ark Brought Up with Joy]]
 
 ## Appears in
 
@@ -534,6 +544,10 @@ ark doorkeepers (15:16–24). Source: stored WEB 1 Chronicles
   to minister to him forever* (15:2), gathered in six divisions (862), sanctified, carrying the ark
   *on their shoulders with its poles* (15:15), and appointed as singers, choir master
   ([[Chenaniah]]), and ark doorkeepers (15:16–24).
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:26–27; 16:4–5; *God helped the Levites who bore
+  the ark of Yahweh's covenant* (seven bulls and seven rams sacrificed), dressed in *fine linen*
+  like David, and appointed under [[Asaph (son of Berechiah)]] *to minister before Yahweh's ark,
+  and to commemorate, to thank, and to praise Yahweh, the God of Israel*.
 
 ## Related people
 

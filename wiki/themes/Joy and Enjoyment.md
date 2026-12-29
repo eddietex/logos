@@ -511,6 +511,10 @@ Mosaic carrying rule (15:12–15). Source: stored WEB 1 Chronicles 12:40; 15:12�
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:16; Levitical singers commissioned
   *sounding aloud and lifting up their voices with joy* (second of six *joy* occurrences in 1
   Chronicles), immediately after sanctification and Mosaic obedience.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–29; 16:3; David, elders, and captains bring
+  up *the ark of Yahweh's covenant* *with joy* (third of six *joy* occurrences in 1 Chronicles),
+  dancing, playing, and feeding every man and woman of Israel while Michal alone despises him in
+  her heart.
 
 ## Related themes
 

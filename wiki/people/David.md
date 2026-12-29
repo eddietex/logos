@@ -1758,10 +1758,21 @@ their shoulders with its poles, as Moses commanded according to Yahweh's word* (
 final *according to Yahweh's word* in the book); and orders the Levites to appoint singers *lifting
 up their voices with joy* (Heman, Asaph, Ethan on *cymbals of brass*, fourteen second-rank players,
 skillful choir teacher [[Chenaniah]], ark doorkeepers, and seven priestly trumpeters, 15:16–24).
-Source: stored WEB 1
+In [[The Ark Brought Up with Joy]] (15:25–16:6), David goes with *the elders of Israel, and the
+captains over thousands* to bring up *the ark of Yahweh's covenant* (fourfold in 15:25–29) *with
+joy*; *when God helped the Levites*, *they sacrificed seven bulls and seven rams* (15:26, vs. 2
+Samuel 6:13's *six paces* and ox/fatling); David wears *a robe of fine linen* like the bearers,
+singers, and [[Chenaniah]] *the choir master* alongside *an ephod of linen* (15:27, sole *ephod*
+in 1 Chronicles); [[Michal]] sees him *dancing and playing* from the window and *despised him in
+her heart* without 2 Samuel 6:20–23's quarrel (15:29); after *they offered burnt offerings and
+peace offerings before God* and *David had finished offering*, he blesses the people *in Yahweh's
+name* (first human-to-people blessing in 1 Chronicles) and gives every man and woman bread, meat,
+and a raisin cake (16:1–3); and before dismissing the people (deferred to 16:43), he appoints
+Levites under [[Asaph (son of Berechiah)]] *to commemorate, to thank, and to praise Yahweh, the
+God of Israel* alongside two priests with trumpets *continually* (16:4–6). Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–24; 16:25; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8; 18:5;
-1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+14:1–17; 15:1–29; 16:1–6, 25, 43; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8;
+18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2008,6 +2019,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   the ordinance breach behind Perez Uzza (*because we didn't seek him according to the ordinance*),
   has the Levites bear the ark on poles, and orders the Levitical singers appointed *with joy* —
   1 Chronicles 15:1–24, [[The Levites Prepare to Carry the Ark]].
+- Brings up *the ark of Yahweh's covenant* with the elders and captains *with joy*, clothed in *a
+  robe of fine linen* like the Levites plus *an ephod of linen*, dancing and playing under Michal's
+  silent gaze, finishing burnt and peace offerings, blessing the people *in Yahweh's name*, feeding
+  every man and woman, and appointing Asaph's Levites and two priestly trumpeters to minister
+  *continually* before the ark — 1 Chronicles 15:25–16:6, [[The Ark Brought Up with Joy]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2252,6 +2268,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   Levitical divisions, Zadok, and Abiathar, confesses the chapter 13 ordinance breach (*Sanctify
   yourselves … because we didn't seek him according to the ordinance*, 15:12–13), and directs the
   appointment of Levitical singers *with joy* (15:16).
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6; brings up *the ark of Yahweh's
+  covenant* with elders and captains *with joy*, dressed in *a robe of fine linen* and *an ephod of
+  linen* (15:27), dances and plays under Michal's gaze (15:29, no quarrel), finishes burnt and
+  peace offerings, blesses the people *in Yahweh's name*, feeds every man and woman (16:1–3), and
+  appoints Asaph's Levites and two priestly trumpeters *continually* before the ark (16:4–6).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

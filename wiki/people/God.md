@@ -5448,6 +5448,13 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   first two occurrences of *Yahweh, the God of Israel* in 1 Chronicles (15:12, 14) frame the second
   *Yahweh our God* (*broke out in anger against us, because we didn't seek him according to the
   ordinance*, 15:13).
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6; *God* helps the ark-bearing Levites
+  (15:26, extending Chronicles' *help* thread into worship) and receives the burnt and peace
+  offerings (*before God*, 16:1); *Yahweh* anchors the sudden fourfold *ark of Yahweh's covenant*
+  (15:25, 26, 28, 29 — first four of nine in 1 Chronicles), David's blessing (*in Yahweh's name*,
+  16:2, shortening 2 Samuel 6:18's *Yahweh of Armies*), *Yahweh's ark* (16:4), and the third
+  *Yahweh, the God of Israel* in 1 Chronicles (*to commemorate, to thank, and to praise*, 16:4),
+  closing on *the ark of the covenant of God* (16:6).
 
 ## Related people
 

@@ -83,3 +83,11 @@ Sources: stored WEB 1 Samuel 2:7–8, 29–30; 18:23; 2 Samuel 6:16, 20–23. WE
 from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`,
 `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, checked 2026-12-01; occurrence claims cover those files
 only, and follow morphhb's lemmas (3513 *kāḇēḏ*, 7043 *qālal*, 959 *bāzâ*).
+
+### 1 Chronicles 15:29 now ingested
+
+In [[The Ark Brought Up with Joy]], Chronicles retains only the first of the three verbs — *she
+despised him in her heart* (15:29, sole occurrence of *despised* and of [[Michal]] in stored WEB
+1 Chronicles) — and omits the entire household exchange of 2 Samuel 6:20–22 (*honored*, *vile* /
+*light*, *honored*). Without the confrontation, the Eli-oracle triad does not unfold in Chronicles.
+Source: stored WEB 1 Chronicles 15:29; 2 Samuel 6:16, 20–23.

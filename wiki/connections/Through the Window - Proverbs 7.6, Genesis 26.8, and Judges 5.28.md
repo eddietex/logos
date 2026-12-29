@@ -102,3 +102,13 @@ side of her: *two or three eunuchs looked out at him* (*wayyašqîp̄û ʾēlāy
 throw her down. Like Sisera's mother (Judges 5:28) she is a mother at a window on the day her son has died; like Michal (2 Samuel 6:16) she is a woman of a falling house looking down on the man who replaces it.
 Source: stored WEB Genesis 26:8; Judges 5:28; 2 Samuel 6:16; 2 Kings 9:21–33; Proverbs 7:6. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 15:29 now ingested
+
+In [[The Ark Brought Up with Joy]], 15:29 is the **sole occurrence** of *window*, [[Michal]],
+*dancing*, *playing*, and *despised* in stored WEB 1 Chronicles: *As the ark of Yahweh's covenant
+came to David's city, Michal the daughter of Saul looked out at the window, and saw king David
+dancing and playing; and she despised him in her heart.* Chronicles retains the watcher-at-the-window
+motif and the inward verdict (*she despised him in her heart*), omits *before Yahweh*, and drops
+2 Samuel 6:20–23 entirely — making Michal's window glance her entire appearance in the book.
+Source: stored WEB 1 Chronicles 15:29; 2 Samuel 6:16, 20–23.

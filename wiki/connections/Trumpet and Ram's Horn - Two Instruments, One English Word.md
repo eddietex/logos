@@ -174,3 +174,13 @@ The *ḥăṣōṣərâ* returns after Numbers 31:6 in [[Athaliah Overthrown and
 (haḥăṣōṣərôṯ) by the king*, and the people *blew trumpets* (*tōqēaʿ baḥăṣōṣərôṯ*). It is the silver trumpet, not the
 *šôp̄ār* blown at Solomon's anointing (1 Kings 1:34, 39) or Jehu's (2 Kings 9:13). Source: stored WEB 1 Kings 1:34, 39;
 2 Kings 9:13; 11:14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 15:28 now ingested
+
+In [[The Ark Brought Up with Joy]], *Thus all Israel brought the ark of Yahweh's covenant up with
+shouting, with sound of the cornet, with trumpets, and with cymbals, sounding aloud with stringed
+instruments and harps* (15:28). This is the **sole occurrence** of *cornet* and *shouting* in
+stored WEB 1 Chronicles, and the first ingested instance of the four verses where *šôp̄ār*
+(*cornet*) and *ḥăṣōṣərâ* (*trumpets*) stand side by side in one line — expanding 2 Samuel 6:15's
+ram's horn alone to include the priestly trumpets appointed four verses earlier (15:24). Source:
+stored WEB 1 Chronicles 15:24, 28; 2 Samuel 6:15.

@@ -2706,6 +2706,11 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–16; David builds royal *houses* and
   pitches the ark's tent, rules by Torah on Levitical carrying, confesses corporate fault (*against
   us … we didn't seek him*), and directs the appointment of Levitical singers.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6; David leads with elders and captains
+  over thousands (15:25), dresses in fine linen like the Levites plus an ephod (15:27), is silently
+  despised by Saul's daughter without Chronicles recording the dynastic quarrel (15:29), blesses
+  and feeds every man and woman of Israel (16:2–3), and ordains perpetual Levitical and priestly
+  worship before the ark (16:4–6).
 
 ## Related themes
 

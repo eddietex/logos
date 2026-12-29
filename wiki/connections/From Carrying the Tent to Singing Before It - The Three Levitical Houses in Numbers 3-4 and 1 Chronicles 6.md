@@ -20,7 +20,11 @@ tags: [connection]
   exact narrative bridge where Levi's three houses (with Kohath moved first and three Kohathite
   sub-clans added) bear the ark on poles (15:15) and immediately appoint their three-house choir
   (Heman, Asaph, Ethan on *cymbals of brass*, 15:16–22).
-- **1 Chronicles 16:4–7, 37–42; 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* — David's
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 16:4–6 *(now ingested; stored WEB)* — the ark
+  having entered David's tent (16:1), David appoints Levites *to minister before Yahweh's ark, and
+  to commemorate, to thank, and to praise Yahweh, the God of Israel* under [[Asaph (son of Berechiah)]]
+  and two priestly trumpeters *continually*.
+- **1 Chronicles 16:7, 37–42; 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* — David's
   explicit reorganization of the Levites once Yahweh gives Israel rest so they *no longer need to
   carry the tabernacle and all its vessels*.
 
@@ -74,3 +78,14 @@ the same three houses step forward under [[Heman (son of Joel)]], [[Asaph (son o
 [[Ethan (son of Kishi)]] (*son of Kushaiah*) with *cymbals of brass*, fourteen second-rank string
 and harp players, and choir teacher [[Chenaniah]] (15:20–22). Carrying and singing meet in one
 procession before the ark settles in Jerusalem. Source: stored WEB 1 Chronicles 15:5–22.
+
+### 1 Chronicles 15:26–16:6 now ingested
+
+[[The Ark Brought Up with Joy]] completes the transition in real time. God helps *the Levites who
+bore the ark of Yahweh's covenant* (15:26), the bearers and singers march together in *fine linen*
+(15:27), and the instant the ark is set inside David's tent (16:1), David appoints Levites *to
+minister before Yahweh's ark, and to commemorate, to thank, and to praise Yahweh, the God of
+Israel* (16:4 — sole *commemorate*, first *thank* and *praise*, first *continually* at 16:6).
+Only [[Asaph (son of Berechiah)]] is named as chief in Jerusalem here (with nine subordinate
+slots naming *Jeiel* twice, 16:5), anticipating 16:37–42's division that stations Heman and
+Jeduthun at Gibeon. Source: stored WEB 1 Chronicles 15:26–27; 16:1, 4–6, 37–42.

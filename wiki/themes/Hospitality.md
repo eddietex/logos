@@ -558,6 +558,9 @@ stored WEB 1 Samuel 25:18; 30:12; 2 Samuel 16:1; 1 Chronicles 12:39–40.
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:39–40; *their brothers had supplied
   provisions for them* and neighbors *as far as Issachar, Zebulun, and Naphtali* send bread, flour,
   fig cakes, raisin clusters, wine, oil, cattle, and sheep in abundance for three days of feasting.
+- [[The Ark Brought Up with Joy]] — 1 Chronicles 16:3; David distributes to every man and woman of
+  Israel *a loaf of bread, a portion of meat, and a cake of raisins* (*ʾešpār* rendered *dates* in
+  WEB 2 Samuel 6:19) to celebrate the ark's entry into *David's city*.
 
 ## Related themes
 
