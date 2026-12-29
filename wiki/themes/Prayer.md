@@ -1128,6 +1128,10 @@ must conform to Yahweh's revealed ordinance. See
   two opposite tactical directives.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:13; David confesses *because we didn't
   seek him according to the ordinance*, joining *seek* (*dāraš*) directly to Mosaic obedience.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:8, 11, 35–36; *Call on his name*, *Seek
+  Yahweh and his strength. Seek his face forever more*, the corporate exilic-sounding petition
+  *Say, "Save us, God of our salvation! Gather us together and deliver us from the nations..."*
+  (16:35), and congregational *Amen* (16:36).
 
 ## Related themes
 

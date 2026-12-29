@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### Promised in David's ark psalm — 1 Chronicles 16:18
+
+In [[David's Psalm of Thanksgiving]], *the land of Canaan* makes its **sole appearance as a
+land/place in 1 Chronicles** (chapters 1:8 and 1:13 name Canaan as a son of Ham, and 2:3 names
+*the Canaanitess*): *saying, "I will give you the land of Canaan, The lot of your inheritance,"
+when you were but a few men in number, yes, very few, and foreigners were in it* (16:18–19;
+parallel Psalm 105:11–12). Spoken before the ark in Jerusalem, the promise anchors Israel's
+dwelling in Yahweh's everlasting covenant with Abraham, Isaac, and Jacob. See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]]. Source: stored
+WEB 1 Chronicles 1:8, 13; 2:3; 16:15–19; WEB Psalm 105:11–12 checked at bible-api.com, 2026-12-29.
+
 ### Shiloh in the land of Canaan — Judges 21:12
 
 The virgins of Jabesh Gilead are brought *to the camp to Shiloh, which is in the land of Canaan* (21:12).
@@ -844,6 +855,8 @@ explicitly named country in this unit; no arrival or conquest is narrated. See [
 - [[Offerings in the Land and Sins of Ignorance]] — Numbers 15:2, 18; *the land of your habitations*, unnamed
 - [[Do Not Follow Other Gods]] — Deuteronomy 12:29–13:18; the nations' land and Israel's towns; an apostate town left a heap.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8, 13–16; Canaan son of Ham and his eleven, without the border of Genesis 10:19
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:18; *I will give you the land of Canaan, The
+  lot of your inheritance* — the sole occurrence of Canaan as a land/place in 1 Chronicles.
 
 ## Related places
 

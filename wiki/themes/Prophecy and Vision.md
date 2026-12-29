@@ -1327,6 +1327,9 @@ WEB 2 Samuel 23:8; 1 Chronicles 11:3, 10; 12:23; 15:15.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10; *according to Yahweh's word
   concerning Israel* (second of four *according to Yahweh's word* clauses in 1 Chronicles, framing
   the mighty men's support of David's kingship).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:22; *"Don't touch my anointed ones! Do my
+  prophets no harm!"* — first of only three *prophet* occurrences in 1 Chronicles (ahead of Nathan
+  at 17:1; 29:29), extending Genesis 20:7's title plurally across the wandering patriarchs.
 
 ## Related themes
 

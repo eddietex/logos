@@ -2103,6 +2103,10 @@ Benjamite houses plus Mikloth's Gibeonite branch settle in [[Jerusalem]] alongsi
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:7; *all the men of Israel who were in the
   valley* abandon their cities, and *the Philistines came and lived in them* (omitting 1 Samuel
   31:7's *beyond the Jordan*).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:18–20; *I will give you the land of Canaan,
+  The lot of your inheritance* (sole *land of Canaan* in 1 Chronicles), promised *when you were but
+  a few men in number, yes, very few, and foreigners were in it* (first of three *foreigner* uses
+  in 1 Chronicles, ahead of 22:2 and 29:15), wandering *from nation to nation*.
 
 ## Related themes
 

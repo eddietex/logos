@@ -1317,6 +1317,10 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
   *David's city*, is set *in the middle of the tent that David had pitched for it* (16:1), and
   receives continual Levitical and priestly trumpet ministry *before Yahweh's ark* / *before the
   ark of the covenant of God* (16:4–6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:27, 29; *Strength and gladness are in his
+  place* (replacing Psalm 96:6's *in his sanctuary*) and *Bring an offering, and come before him*
+  (replacing Psalm 96:8's *into his courts*), adapting the liturgy to David's tent before Solomon's
+  temple exists.
 
 ## Related themes
 

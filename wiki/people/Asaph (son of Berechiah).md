@@ -55,10 +55,20 @@ Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, Obed-Edom, and Jeiel* — notab
 twice where 15:18, 20 had *Jaaziel*/*Aziel* in slot 3 and *Jeiel* at the end, and omitting five
 names from 15:20–21; flagged without harmonizing).
 
+### First ordained psalm of thanksgiving — 1 Chronicles 16:7–36
+
+In [[David's Psalm of Thanksgiving]], *on that day David first ordained to give thanks to Yahweh,
+by the hand of Asaph and his brothers* (16:7). Asaph and his brothers serve as the founding
+custodians of the thirty-verse inaugural ark hymn (composite parallel to Psalms 105:1–15, 96:1–13,
+and 106:1, 47–48) — including the refrain *Oh give thanks to Yahweh, for he is good, for his
+loving kindness endures forever* (16:34), which *the sons of Asaph* still sing centuries later at
+the laying of the Second Temple's foundation (Ezra 3:10–11; see
+[[For He Is Good, For His Loving Kindness Endures Forever - 1 Chronicles 16, 2 Chronicles 5-7, Ezra 3, and the Psalms]]).
+
 ### Later roles in Chronicles, Ezra, and Nehemiah *(stored WEB and checked WEB; not yet ingested)*
 
-Directly afterward, David first ordains thanksgiving *by the hand of Asaph and his brothers* and
-leaves Asaph and his brothers to minister before the ark continually (16:7, 37). In 1 Chronicles
+Directly afterward, David leaves Asaph and his brothers to minister before the ark continually
+(16:37). In 1 Chronicles
 25:1–2, 6 his four sons prophesy *under the hand of Asaph, who prophesied at the order of the
 king*. Later Chronicles titles him *Asaph the seer*, whose words Hezekiah commands the Levites to
 sing alongside David's (2 Chronicles 29:30, WEB checked), and recalls him with David, Heman, and
@@ -67,10 +77,11 @@ checked). After the exile, *the Levites the sons of Asaph with cymbals* lead the
 Second Temple's foundation is laid (Ezra 3:10–11, WEB checked; compare Nehemiah 12:45–46, WEB
 checked). Twelve psalms (Psalms 50 and 73–83) carry Asaph's name in their traditional headings.
 
-See [[The Levites and the Singers]], [[The Levites Prepare to Carry the Ark]], and
-[[The Ark Brought Up with Joy]]. Sources: stored WEB 1 Chronicles 6:16–21, 31–32, 39–43; 15:17–23;
-16:4–7, 37–42; 25:1–2, 6. Un-ingested WEB checked at bible-api.com (`translation=web`), 2026-12-28:
-2 Chronicles 5:12; 29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46.
+See [[The Levites and the Singers]], [[The Levites Prepare to Carry the Ark]],
+[[The Ark Brought Up with Joy]], and [[David's Psalm of Thanksgiving]]. Sources: stored WEB 1
+Chronicles 6:16–21, 31–32, 39–43; 15:17–23; 16:4–42; 25:1–2, 6. Un-ingested WEB checked at
+bible-api.com (`translation=web`), 2026-12-28 and 2026-12-29: 2 Chronicles 5:12–13; 7:3; 20:21;
+29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46.
 
 ## Timeline / key events
 
@@ -82,8 +93,11 @@ See [[The Levites and the Singers]], [[The Levites Prepare to Carry the Ark]], a
 - Appointed *Asaph the chief* on cymbals before Yahweh's ark in Jerusalem *to commemorate, to
   thank, and to praise Yahweh, the God of Israel* above nine subordinate slots (naming *Jeiel*
   twice) — 1 Chronicles 16:4–5, [[The Ark Brought Up with Joy]]
-- *(Ahead in 1 Chronicles)*: receives David's psalm of thanksgiving and remains continually before
-  the ark (16:7, 37); prophesies with his four sons at the king's order (25:1–2, 6)
+- Entrusted with David's first ordained psalm of thanksgiving before the ark (*by the hand of
+  Asaph and his brothers*, launching *for he is good, for his loving kindness endures forever*) —
+  1 Chronicles 16:7–36, [[David's Psalm of Thanksgiving]]
+- *(Ahead in 1 Chronicles)*: remains continually before the ark (16:37); prophesies with his four
+  sons at the king's order (25:1–2, 6)
 
 ## Appears in
 
@@ -95,6 +109,8 @@ See [[The Levites and the Singers]], [[The Levites Prepare to Carry the Ark]], a
   chief singers (*Asaph the son of Berechiah*) and given *cymbals of brass to sound aloud*.
 - [[The Ark Brought Up with Joy]] — 1 Chronicles 16:4–5; *Asaph the chief* on cymbals before
   Yahweh's ark in Jerusalem, heading nine subordinate musician slots (*Jeiel* listed twice).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7; *by the hand of Asaph and his brothers*,
+  entrusted with David's first ordained psalm of thanksgiving before the ark.
 
 ## Related people
 

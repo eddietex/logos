@@ -1769,9 +1769,17 @@ peace offerings before God* and *David had finished offering*, he blesses the pe
 name* (first human-to-people blessing in 1 Chronicles) and gives every man and woman bread, meat,
 and a raisin cake (16:1–3); and before dismissing the people (deferred to 16:43), he appoints
 Levites under [[Asaph (son of Berechiah)]] *to commemorate, to thank, and to praise Yahweh, the
-God of Israel* alongside two priests with trumpets *continually* (16:4–6). Source: stored WEB 1
+God of Israel* alongside two priests with trumpets *continually* (16:4–6). In
+[[David's Psalm of Thanksgiving]] (16:7–36), *on that day David first ordained to give thanks to
+Yahweh, by the hand of Asaph and his brothers* (16:7), launching a thirty-verse inaugural hymn
+absent from 2 Samuel 6 (composite parallel to Psalms 105:1–15, 96:1–13, and 106:1, 47–48) that
+calls Israel to remember the patriarchal covenant, redirects 14:17's fear of David onto Yahweh
+*feared above all gods* (16:25), proclaims *"Yahweh reigns!"* (16:31), launches Chronicles' *for he
+is good, for his loving kindness endures forever* refrain (16:34), retains an exilic-sounding plea
+for gathering from the nations (16:35, flagged without harmonizing), and closes as *All the people
+said, "Amen," and praised Yahweh* (16:36). Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–29; 16:1–6, 25, 43; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8;
+14:1–17; 15:1–29; 16:1–36, 43; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8;
 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
@@ -2024,6 +2032,9 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   silent gaze, finishing burnt and peace offerings, blessing the people *in Yahweh's name*, feeding
   every man and woman, and appointing Asaph's Levites and two priestly trumpeters to minister
   *continually* before the ark — 1 Chronicles 15:25–16:6, [[The Ark Brought Up with Joy]].
+- First ordains thanksgiving to Yahweh *by the hand of Asaph and his brothers* on the day the ark
+  arrives, launching the thirty-verse inaugural hymn before the ark answered by *All the people
+  said, "Amen," and praised Yahweh* — 1 Chronicles 16:7–36, [[David's Psalm of Thanksgiving]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2273,6 +2284,9 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   linen* (15:27), dances and plays under Michal's gaze (15:29, no quarrel), finishes burnt and
   peace offerings, blesses the people *in Yahweh's name*, feeds every man and woman (16:1–3), and
   appoints Asaph's Levites and two priestly trumpeters *continually* before the ark (16:4–6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36; *on that day David first ordained to
+  give thanks to Yahweh, by the hand of Asaph and his brothers* (16:7), inaugurating the
+  thirty-verse ark liturgy (parallel to Psalms 105:1–15, 96:1–13, and 106:1, 47–48).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

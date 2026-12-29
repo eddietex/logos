@@ -24,6 +24,9 @@ tags: [connection]
 - [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:21** — Abishai: *Shouldn't Shimei be put to death for this, because he cursed Yahweh's anointed?*
   *(stored WEB)*.
 - **Psalm 105:15** — *Don't touch my anointed ones! Do my prophets no harm!* *(WEB checked; not yet ingested)*.
+- [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:22** *(now ingested; stored WEB)* —
+  *"Don't touch my anointed ones! Do my prophets no harm!"* — spoken in David's inaugural ark
+  psalm of the wandering patriarchs whom Yahweh protected before kings.
 
 ## Analysis
 
@@ -120,3 +123,15 @@ Abishai's question turns the phrase around. At Hachilah he wanted to kill *Yahwe
 David refuses, and both times the reason is in David's hands: at Hachilah *who can stretch out his hand against Yahweh's
 anointed, and be guiltless?*; here, *don't I know that I am king over Israel today?* (19:22). See [[Shimei and Mephibosheth Meet the King]] and
 [[No Man Shall Be Put to Death Today - 1 Samuel 11.13 and 2 Samuel 19.22]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Chronicles 16:22 now ingested — *my anointed ones*
+
+[[David's Psalm of Thanksgiving]] brings the parallel to Psalm 105:15 into the ingested corpus
+directly in David's inaugural ark liturgy: *He allowed no man to do them wrong. Yes, he reproved
+kings for their sakes, "Don't touch my anointed ones! Do my prophets no harm!"* (16:21–22). Where
+Samuel's narratives apply *Yahweh's anointed* strictly to Israel's kings (Saul and David), this
+hymn applies plural *my anointed ones* — paired with *my prophets* — to the unanointed, landless
+patriarchs wandering *from nation to nation* (16:19–20), making divine protection rather than a
+narrated oil-anointing the boundary foreign kings may not cross. See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]]. Source: stored
+WEB 1 Chronicles 16:19–22; WEB Psalm 105:12–15 checked at bible-api.com, 2026-12-29.

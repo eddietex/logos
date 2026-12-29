@@ -5455,6 +5455,15 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   16:2, shortening 2 Samuel 6:18's *Yahweh of Armies*), *Yahweh's ark* (16:4), and the third
   *Yahweh, the God of Israel* in 1 Chronicles (*to commemorate, to thank, and to praise*, 16:4),
   closing on *the ark of the covenant of God* (16:6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36; *Yahweh* (18x), *Yahweh our God*
+  (16:14, third of four), *God of our salvation* (16:35, replacing Psalm 106:47's *Yahweh, our
+  God*), and *Yahweh, the God of Israel* (16:36, fourth of nine, closing the frame opened at 16:4);
+  celebrated as covenant-maker to Abraham, Isaac, and Jacob, protector of his *anointed ones* and
+  *prophets*, creator of the heavens *feared above all gods* (second/final *fear*/*feared* and
+  *idols* in 1 Chronicles, 16:25–26), reigning king (*"Yahweh reigns!"*, sole application of
+  *reign* to Yahweh in 1 Chronicles, 16:31), coming judge of the earth (16:33), and good God whose
+  *loving kindness endures forever* (first *loving kindness* in 1 Chronicles, 16:34), blessed *from
+  everlasting even to everlasting* with corporate *Amen* (16:36).
 
 ## Related people
 

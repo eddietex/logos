@@ -1376,6 +1376,11 @@ while leaving its terms and Hebron's sanctuary unstated. See
 - [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–29; 16:6; sudden fourfold shift to *the ark
   of Yahweh's covenant* (first four of nine occurrences in 1 Chronicles, after chapters 13 and
   15:1–24 never use *covenant*), closing on *the ark of the covenant of God* (16:6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:15–18; *Remember his covenant forever, the
+  word which he commanded to a thousand generations*, made with Abraham, sworn as *his oath to
+  Isaac* (sole *oath* in 1 Chronicles), confirmed to Jacob *for a statute* and to Israel *for an
+  everlasting covenant* granting *the land of Canaan* (turning Psalm 105:8's indicative *He has
+  remembered* into an imperative to Israel).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -515,6 +515,10 @@ Mosaic carrying rule (15:12–15). Source: stored WEB 1 Chronicles 12:40; 15:12�
   up *the ark of Yahweh's covenant* *with joy* (third of six *joy* occurrences in 1 Chronicles),
   dancing, playing, and feeding every man and woman of Israel while Michal alone despises him in
   her heart.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:10, 27, 31–33, 35; *rejoice* (first two of
+  three in 1 Chronicles), *gladness* in *his place* (replacing Psalm 96:6's *beauty* in *his
+  sanctuary*), heavens glad and earth rejoicing, field exulting, *trees of the forest* singing
+  *for joy* (fourth of six *joy* uses in 1 Chronicles), and *triumph in your praise*.
 
 ## Related themes
 

@@ -35,6 +35,9 @@ tags: [connection]
 - **Numbers 10:9** — *"Then you will be remembered before Yahweh your God, and you will be saved from your
   enemies."* Israel remembered at a signal the priests sound; with 10:10 the trumpets are a *zikkārôn* —
   [[The Two Silver Trumpets]]
+- [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:12, 15** *(stored WEB)* — *Remember his
+  marvelous works ... Remember his covenant forever*, turning Psalm 105:8's *He has remembered his
+  covenant forever* into an imperative addressed to Israel.
 
 ## Analysis
 
@@ -106,6 +109,18 @@ says he *was gracious … had compassion … had respect for them, because of hi
 mercy to a people under an enemy for the fathers' sake — and the verb of memory is absent. See
 [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]]. Source: stored WEB
 Exodus 2:24; Leviticus 26:42; 2 Kings 13:23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 16:15 — turned from God's act to Israel's command
+
+Where Psalm 105:8 stands directly in the Exodus 2:24 tradition (*He has remembered his covenant
+forever, the word which he commanded to a thousand generations*), [[David's Psalm of Thanksgiving]]
+(1 Chronicles 16:15) turns the verb into an imperative addressed to the congregation before the
+ark: ***Remember** his covenant forever, the word which he commanded to a thousand generations, the
+covenant which he made with Abraham, his oath to Isaac* (16:15–16) — one of the only two
+occurrences of *remember* in 1 Chronicles (with 16:12). The covenant God remembered to rescue
+Israel now becomes the covenant Israel is commanded to remember in perpetual worship. See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]]. Source: stored
+WEB 1 Chronicles 16:12, 15–17; WEB Psalm 105:8–10 checked at bible-api.com, 2026-12-29.
 
 ## Significance
 

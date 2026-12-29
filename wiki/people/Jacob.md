@@ -805,6 +805,18 @@ settlements (*The children of Joseph the son of Israel lived in these*). See
 [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Levites and the Singers]], and
 [[Ephraim and Asher]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–3; 6:38; 7:29.
 
+### The only two *Jacob* occurrences in 1 Chronicles — 1 Chronicles 16:13, 17
+
+[[David's Psalm of Thanksgiving]] brings 1 Chronicles' **only two occurrences of the name
+*Jacob*** into the ingested corpus, both paired in poetic parallelism with *Israel*: *you
+offspring of Israel his servant, you children of Jacob, his chosen ones* (16:13) and *He confirmed
+the same to Jacob for a statute, and to Israel for an everlasting covenant* (16:17). Even inside
+this quoted psalm, 16:13 replaces Psalm 105:6's *Abraham* with *Israel*, reinforcing Chronicles'
+preference for *Israel* throughout the rest of the book (including 29:18). See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]] and
+[[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB 1 Chronicles
+16:13, 17; 29:18; WEB Psalm 105:6, 10 checked at bible-api.com, 2026-12-29.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1), not personally present.
@@ -1235,6 +1247,9 @@ settlements (*The children of Joseph the son of Israel lived in these*). See
   Kohathite lineage (*the son of Levi, the son of Israel*).
 - [[Ephraim and Asher]] — 1 Chronicles 7:29; named *Israel* alone in the Josephite settlement
   summary (*The children of Joseph the son of Israel lived in these*).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:13, 17; the **only two occurrences of *Jacob***
+  in all of 1 Chronicles, paired with *Israel* (*you offspring of Israel his servant, you children
+  of Jacob, his chosen ones*; *to Jacob for a statute, and to Israel for an everlasting covenant*).
 
 ## Related people
 

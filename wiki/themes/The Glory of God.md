@@ -310,6 +310,10 @@ mantle, as Moses was covered by Yahweh's hand (Exodus 33:22). See [[Elijah at Ho
 - [[The Song of Deborah]] — Judges 5:4–5; earth, sky, and Sinai shaking as Yahweh comes.
 - [[The Ark Brought into the Temple]] — 1 Kings 8:10–11; the cloud fills the temple, and the priests cannot stand to minister.
 - [[Elijah at Horeb]] — 1 Kings 19:11–13; *Yahweh passed by*; not in wind, earthquake, or fire; the face wrapped in the mantle.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:10, 24, 27–29; *Glory in his holy name*,
+  *Declare his glory among the nations*, *Honor and majesty are before him*, and *ascribe to Yahweh
+  glory and strength! Ascribe to Yahweh the glory due to his name* (first four of six *glory* uses
+  and first *majesty* in 1 Chronicles).
 
 ## Related themes
 

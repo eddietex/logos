@@ -439,6 +439,12 @@ Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
   [[Asaph (son of Berechiah)]] appointed *to commemorate, to thank, and to praise Yahweh, the God
   of Israel* (sole *commemorate*, first *thank* and *praise*, first *continually* in 1 Chronicles)
   with two priestly trumpeters (16:4–6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36; *on that day David first ordained to
+  give thanks to Yahweh, by the hand of Asaph and his brothers* (16:7); thirty-verse inaugural
+  hymn (parallel to Psalms 105:1–15, 96:1–13, and 106:1, 47–48) summoning Israel, *all the earth*,
+  and creation to sing, worship *in holy array*, and echo *for he is good, for his loving kindness
+  endures forever* (16:34), closing in narrative assent: *All the people said, "Amen," and praised
+  Yahweh* (16:36).
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

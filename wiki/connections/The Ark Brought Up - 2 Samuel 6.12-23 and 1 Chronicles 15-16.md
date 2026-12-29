@@ -13,8 +13,11 @@ tags: [connection]
 - [[The Ark Brought Up with Joy]] — **1 Chronicles 15:25–16:6** *(now ingested; stored WEB)* —
   the procession, seven bulls and seven rams, fine linen, Michal's silent window, tent offerings,
   blessing, national gift, and continual Levitical/priestly appointment before the ark
-- **1 Chronicles 16:7–43** *(not yet ingested; stored WEB)* — David's psalm of thanksgiving,
-  ministers left before the ark and at Gibeon, and the deferred departure / household blessing (16:43)
+- [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:7–36** *(now ingested; stored WEB)* —
+  David's inaugural hymn *by the hand of Asaph and his brothers* (composite parallel to Psalms
+  105:1–15, 96:1–13, and 106:1, 47–48), closing on corporate *Amen* and praise
+- **1 Chronicles 16:37–43** *(not yet ingested; stored WEB)* — ministers left before the ark and
+  at Gibeon, and the deferred departure / household blessing (16:43)
 - [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] — the first attempt, compared the same way
 
 ## Analysis
@@ -130,3 +133,21 @@ perpetual liturgy (*to commemorate, to thank, and to praise Yahweh, the God of I
 *continually*) under [[Asaph (son of Berechiah)]] (with *Jeiel* named twice in 16:5) and two
 priestly trumpeters (*Benaiah and Jahaziel*, vs. 15:24's seven). Source: stored WEB 1 Chronicles
 15:24–29; 16:1–6; 2 Samuel 6:12–23.
+
+### 1 Chronicles 16:7–36 now ingested
+
+[[David's Psalm of Thanksgiving]] confirms and analyzes the thirty-verse hymn Chronicles inserts
+between 2 Samuel 6:19a and 6:19b–20 (*Then on that day David first ordained to give thanks to
+Yahweh, by the hand of Asaph and his brothers*, 16:7). Checked verbatim against WEB Psalms
+105:1–15, 96:1–13, and 106:1, 47–48 (see
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]]), Chronicles'
+form adapts Psalm 96 to David's pre-temple tent (*Strength and gladness are in his place* for
+*Strength and beauty are in his sanctuary*, 16:27; *come before him* for *come into his courts*,
+16:29), turns Psalm 105:8's indicative *He has remembered* into imperative *Remember his covenant
+forever* (16:15), substitutes *Israel* for *Abraham* at 16:13 while keeping *Jacob* at 16:13 and
+16:17 (the only two occurrences of *Jacob* in 1 Chronicles), launches Chronicles' *for he is good,
+for his loving kindness endures forever* refrain (16:34), retains the exilic-sounding plea
+*Gather us together and deliver us from the nations* (16:35), and turns Psalm 106:48's jussive
+into narrative action: *All the people said, "Amen," and praised Yahweh* (16:36). Source: stored
+WEB 1 Chronicles 16:7–36; WEB Psalms 96:1–13; 105:1–15; 106:1, 47–48 checked at bible-api.com,
+2026-12-29.

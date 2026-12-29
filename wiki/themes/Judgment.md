@@ -2278,6 +2278,9 @@ Source: stored WEB 1 Chronicles 2:3; 10:13–14; 1 Samuel 31:1–13.
   for their disobedience* (*maʿal*), compressing the exile into nine words before resettlement.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; explicit verdict on Saul's *maʿal* —
   *Therefore he killed him, and turned the kingdom over to David the son of Jesse*.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:12, 14, 33; *the judgments of his mouth*,
+  *His judgments are in all the earth*, and *for he comes to judge the earth* (omitting Psalm
+  96:10c, 13b's equity, righteousness, and truth clauses).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

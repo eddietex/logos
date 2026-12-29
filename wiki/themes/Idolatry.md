@@ -1377,6 +1377,9 @@ Deuteronomy 7:5, 25; 2 Samuel 5:21; 1 Chronicles 10:10; 14:12; 16:25–26; 21:26
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:12; Philistines abandon *their
   gods* at Baal Perazim and *David gave a command, and they were burned with fire* (first of two
   *fire* uses in 1 Chronicles, obeying Deuteronomy 7:5, 25, against 2 Samuel 5:21's carrying off).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:25–26; *He also is to be feared above all
+  gods. For all the gods of the peoples are idols, but Yahweh made the heavens* (second and final
+  occurrence of *idols* in 1 Chronicles after 10:9).
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

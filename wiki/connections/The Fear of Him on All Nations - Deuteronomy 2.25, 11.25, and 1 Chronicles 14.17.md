@@ -22,9 +22,10 @@ tags: [connection]
   day, saying, "How can I bring God's ark home to me?"* (stored WEB)
 - [[David's House and the Philistines Defeated]] — **1 Chronicles 14:17** — *The fame of David went
   out into all lands; and Yahweh brought the fear of him on all nations.* (stored WEB)
-- **1 Chronicles 16:25; 22:5** *(not yet ingested; stored WEB)* — *He also is to be feared above
-  all gods* (16:25); *the house that is to be built for Yahweh must be exceedingly magnificent, of
-  fame and of glory throughout all countries* (22:5).
+- [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:25** *(now ingested; stored WEB)* — *For
+  great is Yahweh, and greatly to be praised. He also is to be feared above all gods.*
+- **1 Chronicles 22:5** *(not yet ingested; stored WEB)* — *the house that is to be built for
+  Yahweh must be exceedingly magnificent, of fame and of glory throughout all countries*.
 - [[The Queen of Sheba]] — **1 Kings 10:1** — *When the queen of Sheba heard of the fame of Solomon
   concerning Yahweh's name, she came to test him with hard questions.* (stored WEB)
 
@@ -79,9 +80,10 @@ Within stored WEB 1 Chronicles, 14:17 sits at the hinge of two remarkably sparse
 
 - **Fear.** Five verses earlier, after Uzza dies at the ark, *David was afraid of God that day*
   (13:12). Here *Yahweh brought the fear of him on all nations* (14:17 — the first of only two
-  occurrences of *fear* / *feared* in stored WEB 1 Chronicles). Two chapters later, in the psalm
-  before the ark, David turns the fear of the nations away from himself and back onto God: *For
-  great is Yahweh, and greatly to be praised. He also is to be feared above all gods* (16:25).
+  occurrences of *fear* / *feared* in stored WEB 1 Chronicles). Two chapters later, in
+  [[David's Psalm of Thanksgiving]] before the ark, David turns the fear of the nations away from
+  himself and back onto God: *For great is Yahweh, and greatly to be praised. He also is to be
+  feared above all gods* (16:25), followed by *Tremble before him, all the earth* (16:30).
 - **Fame.** *Fame* appears only twice in stored WEB 1 Chronicles: first of David (*The fame of
   David went out into all lands*, 14:17), and then of the temple David prepares for Solomon (*the
   house that is to be built for Yahweh must be exceedingly magnificent, of fame and of glory

@@ -2711,6 +2711,10 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   despised by Saul's daughter without Chronicles recording the dynastic quarrel (15:29), blesses
   and feeds every man and woman of Israel (16:2–3), and ordains perpetual Levitical and priestly
   worship before the ark (16:4–6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7, 20–21, 31; David inaugurates perpetual
+  thanksgiving before the ark, celebrates Yahweh reproving human kings for his wandering servants'
+  sake, and proclaims *"Yahweh reigns!"* among the nations (sole application of *reign* to Yahweh
+  in 1 Chronicles).
 
 ## Related themes
 

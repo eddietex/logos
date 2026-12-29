@@ -41,6 +41,9 @@ tags: [connection]
   to make intercession"*
 - [[The Seventy Elders and the Quail]] — Numbers 11:17, 25–29
 - [[Hezekiah Sends to Isaiah]] — **2 Kings 19:4** — *Therefore lift up your prayer for the remnant that is left* — a king asks the prophet to pray
+- [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:22** *(stored WEB)* — *"Don't touch my
+  anointed ones! Do my prophets no harm!"* — pluralizing the prophetic title across the wandering
+  patriarchs under Yahweh's rebuke of kings (compare Psalm 105:15).
 
 ## Analysis
 
@@ -200,3 +203,14 @@ first narrated, in praise.** See [[The Song of the Sea]] and [[Miriam]].
 ### The verb arrives — Numbers 11:25–29
 
 The noun came at Genesis 20:7 and Exodus 7:1. By the tags the verb *nāḇāʾ* first appears at Numbers 11:25, with the noun's third use at verse 29. See [[The Seventy Elders and the Quail]].
+
+### The wandering patriarchs as *my prophets* — 1 Chronicles 16:22
+
+In [[David's Psalm of Thanksgiving]], *prophet* enters 1 Chronicles for the first time (16:22, ahead
+of Nathan at 17:1 and 29:29) not for a royal seer but for the patriarchs wandering *from nation to
+nation*: *He allowed no man to do them wrong. Yes, he reproved kings for their sakes, "Don't touch
+my anointed ones! Do my prophets no harm!"* (16:21–22; parallel Psalm 105:14–15). Genesis gave the
+title *prophet* solely to Abraham in the Abimelech crisis (Genesis 20:7); the ark psalm generalizes
+it plurally across the patriarchs and pairs it with *my anointed ones* as the mark of Yahweh's
+inviolable protection before foreign kings. Source: stored WEB Genesis 20:7; 1 Chronicles 16:19–22;
+17:1; 29:29; WEB Psalm 105:14–15 checked at bible-api.com, 2026-12-29.

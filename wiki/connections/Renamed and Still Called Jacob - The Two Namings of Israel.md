@@ -178,3 +178,15 @@ written; this records the correction. See [[Abram, Also Called Abraham]] and [[A
 [[The Sons of Abraham]]. In 1 Chronicles *Jacob* occurs only at 16:13 and 16:17, in the psalm quoted from Psalm 105;
 the patriarch is *Israel* everywhere else, including *the God of Abraham, Isaac, and Israel* (29:18). Source: stored
 WEB 1 Chronicles 1:34; 2:1; 16:13, 17; 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 16:13, 17 now ingested
+
+[[David's Psalm of Thanksgiving]] brings the book's only two occurrences of *Jacob* into the
+ingested corpus, both in poetic parallelism with *Israel*: *you offspring of Israel his servant,
+you children of Jacob, his chosen ones* (16:13) and *He confirmed the same to Jacob for a statute,
+and to Israel for an everlasting covenant* (16:17). Remarkably, even inside this quoted psalm,
+16:13 substitutes *Israel* where Psalm 105:6 reads *Abraham* (*you offspring of Abraham, his
+servant*), underscoring Chronicles' sustained preference for *Israel* even when poetic parallelism
+retains *Jacob*. See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]]. Source: stored
+WEB 1 Chronicles 16:13, 17; WEB Psalm 105:6, 10 checked at bible-api.com, 2026-12-29.

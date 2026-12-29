@@ -688,6 +688,35 @@ before the ark of the covenant of God* (first of four *continually* occurrences 
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
 and [[Lest They Die - The Ark Carried and the Ark Looked Into]].
 
+[[David's Psalm of Thanksgiving]] (16:7–36) sets a thirty-verse inaugural hymn — absent from 2
+Samuel 6 — at the center of the ark's arrival (*Then on that day David first ordained to give
+thanks to Yahweh, by the hand of Asaph and his brothers*, 16:7). Running without breaks across
+three Psalter parallels — Psalm 105:1–15 (16:8–22), Psalm 96:1–13 (16:23–33), and Psalm 106:1,
+47–48 (16:34–36) — it adapts the text to Chronicles' pre-temple setting (*Strength and gladness
+are in his place* for *beauty ... sanctuary*, 16:27; *come before him* for *into his courts*,
+16:29), turns Psalm 105:8's indicative *He has remembered* into imperative *Remember his covenant
+forever* (16:15), substitutes *Israel* for *Abraham* at 16:13 while keeping the book's **only two
+occurrences of *Jacob*** (16:13, 17) and its sole *land of Canaan* (16:18) and *oath* (16:16),
+calls the wandering patriarchs *my anointed ones* and *my prophets* (16:22, first *prophet* in
+1 Chronicles), redirects 14:17's fear of David onto Yahweh *feared above all gods* (16:25) who
+*made the heavens* above all *idols* (16:26) and *reigns!* (16:31, sole *reign* of Yahweh in
+1 Chronicles), launches Chronicles' *for he is good, for his loving kindness endures forever*
+refrain (16:34, first *loving kindness* in the book), retains the exilic-sounding plea *Gather us
+together and deliver us from the nations* inside David's united-kingdom celebration (16:35,
+flagged without harmonizing), and turns Psalm 106:48's jussive into narrative assent: *All the
+people said, "Amen," and praised Yahweh* (16:36 — sole *Amen* and *Blessed be* in 1 Chronicles,
+closing the *Yahweh, the God of Israel* frame opened at 16:4). See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]],
+[[For He Is Good, For His Loving Kindness Endures Forever - 1 Chronicles 16, 2 Chronicles 5-7, Ezra 3, and the Psalms]],
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]],
+[[God Remembered - Noah, Abraham, Rachel, and Israel]],
+[[Renamed and Still Called Jacob - The Two Namings of Israel]],
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]],
+[[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+[[A Prophet Who Prays - The First Nabi in Scripture]], and
+[[Amen to the Curse - Numbers 5 and Deuteronomy 27]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -756,7 +785,7 @@ merge, or reorder them freely.
 - [x] [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–17
 - [x] [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24
 - [x] [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6
-- [ ] David's Psalm of Thanksgiving — 1 Chronicles 16:7–36
+- [x] [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36
 - [ ] Ministers Before the Ark and at Gibeon — 1 Chronicles 16:37–43
 - [ ] Nathan's Oracle to David — 1 Chronicles 17:1–15
 - [ ] David Sits Before Yahweh — 1 Chronicles 17:16–27
@@ -987,6 +1016,20 @@ merge, or reorder them freely.
   cake of raisins*); and continual Levitical ministry *to commemorate, to thank, and to praise
   Yahweh, the God of Israel* under [[Asaph (son of Berechiah)]] (double *Jeiel*) and two priestly
   trumpeters (*Benaiah* and *Jahaziel*, first *continually* in 1 Chronicles)
+- [[Praise and Song]], [[Covenant]], [[Remembrance]], [[The Nations]], [[Idolatry]], [[Creation]],
+  [[Joy and Enjoyment]], [[Holiness]], [[The Names of God]], [[The Glory of God]],
+  [[Kingship and Empire]], [[Judgment]], [[Land and Sojourning]], [[Prophecy and Vision]],
+  [[The Fear of God]], [[Prayer]], [[Redemption]], [[Love]], [[Blessing]], and
+  [[The Dwelling of God]] (16:7–36) — inaugural psalm ordained *by the hand of Asaph and his
+  brothers* (30 verses absent from 2 Samuel 6; composite parallel to Psalms 105:1–15, 96:1–13,
+  106:1, 47–48); only two *remember* uses in the book (16:12, 15, turning Psalm 105:8 into an
+  imperative); sole *Jacob* (16:13, 17), *oath* (16:16), *land of Canaan* (16:18), *worship*
+  (16:29), *Amen* and *Blessed be* (16:36), and *Yahweh reigns!* (16:31); first *prophet* (16:22,
+  patriarchs as *my anointed ones* and *my prophets*), *heavens* (16:26, 31), *glory* / *majesty*
+  / *strength*, *loving kindness* (16:34, launching Chronicles' refrain), and *foreigner* (16:19);
+  second/final *idols* (16:26) and *feared* (16:25, redirecting 14:17 onto Yahweh); pre-temple
+  *in his place* / *come before him* (16:27, 29); exilic gathering plea (16:35) flagged without
+  harmonizing; narrative *All the people said, "Amen," and praised Yahweh* (16:36)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1200,6 +1243,12 @@ merge, or reorder them freely.
   [[God]] (fourfold *ark of Yahweh's covenant*, *God helped*, *before God*, *in Yahweh's name*,
   third *Yahweh, the God of Israel*, *ark of the covenant of God*) — ark procession, seven bulls
   and seven rams, offerings, blessing, national meal, and continual worship (15:25–16:6)
+- [[David]], [[Asaph (son of Berechiah)]] (*by the hand of Asaph and his brothers*, 16:7),
+  [[Abraham]] (16:16; 16:13 reads *Israel* vs. Psalm 105:6's *Abraham*), [[Isaac]] (*his oath to
+  Isaac*, sole *oath* in 1 Chronicles, 16:16), [[Jacob]] (sole two uses of *Jacob* in 1 Chronicles,
+  16:13, 17), and [[God]] (*Yahweh* 18x, *Yahweh our God*, *God of our salvation*, fourth *Yahweh,
+  the God of Israel*, sole *Yahweh reigns!*, first *loving kindness*) — inaugural psalm of
+  thanksgiving before the ark (16:7–36)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1303,3 +1352,5 @@ merge, or reorder them freely.
   ark to its place*, 15:3) — preparation of the ark's resting place (15:1–3)
 - [[Zion]] (*David's city*, into which *the ark of Yahweh's covenant* comes under Michal's window
   and is set *in the middle of the tent that David had pitched for it*, 15:29; 16:1)
+- [[Canaan]] (*I will give you the land of Canaan, The lot of your inheritance*, 16:18 — sole
+  occurrence of Canaan as a land/place in 1 Chronicles)

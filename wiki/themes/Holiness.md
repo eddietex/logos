@@ -1166,6 +1166,9 @@ stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:12–15; *Sanctify yourselves* (first
   two of three *sanctify* uses in 1 Chronicles) directly answering Yahweh's breaking out against
   unsanctified cart-carrying, echoing Exodus 19:22.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:10, 29, 35; *Glory in his holy name*,
+  *Worship Yahweh in holy array* (sole *worship* in 1 Chronicles), and *give thanks to your holy
+  name* — the first applications of *holy* to God's name and worship in 1 Chronicles.
 
 ## Related themes
 

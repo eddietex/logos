@@ -19,6 +19,10 @@ tags: [connection]
 - [[Elijah on Mount Carmel]] — **1 Kings 18:36** — *Yahweh, the God of Abraham, of Isaac, and of Israel*: the only other
   verse in Kings that names Abraham. Stored WEB.
 - [[Why Israel Was Exiled]] — **2 Kings 17:15, 20** — *his covenant that he made with their fathers*; *until he had cast them out of his sight*
+- [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:15–18** *(now ingested; stored WEB)* —
+  *Remember his covenant forever ... the covenant which he made with Abraham, his oath to Isaac. He
+  confirmed the same to Jacob for a statute, and to Israel for an everlasting covenant, saying, "I
+  will give you the land of Canaan"*
 
 ## Analysis
 
@@ -75,3 +79,16 @@ fathers* (17:15), and the limit of 13:23 is reached in the same words: *until he
 the offspring of Israel* (17:20). The contrast is recorded on
 [[Rejected All the Offspring of Israel - Leviticus 26.44, 2 Kings 17.20, and Jeremiah 31.37]]. Source: stored WEB
 Leviticus 26:42–44; 2 Kings 13:23; 17:15, 20.
+
+### 1 Chronicles 16:15–18 now ingested
+
+[[David's Psalm of Thanksgiving]] now brings 1 Chronicles 16:15–18 into the ingested corpus. Unlike
+Exodus 2:24, Leviticus 26:42, 2 Kings 13:23, and even its own parallel Psalm 105:8 (*He has
+remembered his covenant forever*), 1 Chronicles 16:15 turns the verb into an imperative addressed
+to the worshiping assembly: ***Remember** his covenant forever, the word which he commanded to a
+thousand generations, the covenant which he made with Abraham, his oath to Isaac. He confirmed the
+same to Jacob for a statute, and to Israel for an everlasting covenant* (16:15–17). Notice too that
+16:13 and 16:17 are the only two verses in 1 Chronicles that use the name *Jacob* (paired with
+*Israel*), and 16:16 holds the book's sole *oath* while 16:18 holds its sole *land of Canaan*. See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]]. Source: stored
+WEB 1 Chronicles 16:13–18; WEB Psalm 105:8–11 checked at bible-api.com, 2026-12-29.

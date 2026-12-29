@@ -1015,6 +1015,9 @@ Source: stored WEB Ruth 1:14–16; 1 Kings 19:18–21. WEB Luke 9:61–62 checke
 - [[The Queen of Sheba]] — 1 Kings 10:9; *Because Yahweh loved Israel forever, therefore he made you king*.
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1–2; *Solomon loved many foreign women*; *joined to these in love*.
 - [[The Call of Elisha]] — 1 Kings 19:20; *Let me please kiss my father and my mother*.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:34; *Oh give thanks to Yahweh, for he is good,
+  for his loving kindness endures forever* (first of only three occurrences of *loving kindness*
+  in 1 Chronicles, launching Chronicles' signature sanctuary refrain).
 
 ## Related themes
 

@@ -466,6 +466,10 @@ Source: stored WEB Genesis 1:7–2:4; 2 Kings 19:8–19. WEB Isaiah 37:16; Nehem
 - [[Solomon's Wisdom]] — 1 Kings 4:33; trees from cedar to hyssop; beasts, birds, creeping things, and fish.
 - [[The Building of the Temple]] — 1 Kings 6:9, 14, 18, 29, 38; *finished*; seven years; carved trees and flowers.
 - [[Hezekiah's Prayer]] — 2 Kings 19:15; *You have made heaven and earth*.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:26, 30–33; *Yahweh made the heavens* (first
+  *heavens* in 1 Chronicles, set against *all the gods of the peoples are idols*), *The world also
+  is established that it can't be moved*, and heavens, earth, sea, field, and *trees of the forest*
+  rejoicing before the coming judge.
 
 ## Related themes
 

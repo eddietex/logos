@@ -687,6 +687,9 @@ Philistines; and Yahweh saved them by a great victory* (11:14, shifting 2 Samuel
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *I will defend this city to save it*.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:14; *Yahweh saved them by a great
   victory* (sole occurrence of *great victory* in 1 Chronicles, at Pasdammim's barley plot).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:23, 35; *Display his salvation from day to
+  day* (16:23) and *Save us, God of our salvation! Gather us together and deliver us from the
+  nations* (16:35, replacing Psalm 106:47's *Yahweh, our God* and adding *and deliver us*).
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

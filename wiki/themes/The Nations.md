@@ -1696,6 +1696,11 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1, 8–17; Hiram of Tyre's cedar
   embassy, two Philistine defeats, and the book's first occurrence of *nations* (*The fame of David
   went out into all lands; and Yahweh brought the fear of him on all nations*).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:8, 20, 23–31, 35; Yahweh's deeds and glory
+  declared *among the peoples* and *among the nations*; patriarchs wandering *from nation to
+  nation*; *all the gods of the peoples are idols*; *relatives of the peoples* called to ascribe
+  glory and bring offerings; *"Yahweh reigns!"* declared *among the nations*; and the corporate
+  plea *Gather us together and deliver us from the nations* (16:35).
 
 ## Related themes
 

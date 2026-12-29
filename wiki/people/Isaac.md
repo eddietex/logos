@@ -556,6 +556,18 @@ blessing of him after Abraham's death and his settling at Beer Lahai Roi (25:11)
 25:20–26 but his sons' names. See [[The Sons of Abraham]] and
 [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *His oath to Isaac* — 1 Chronicles 16:16
+
+Isaac returns in 1 Chronicles for the first time since 1:28, 34 inside
+[[David's Psalm of Thanksgiving]]: *the covenant which he made with Abraham, his oath to Isaac*
+(16:16 — the **sole occurrence of *oath*** in stored WEB 1 Chronicles, ahead of Isaac's final
+mention in the book at 29:18). The surrounding verses recall the land promise (*I will give you
+the land of Canaan*, 16:18) and Yahweh's protection of the few wandering patriarchs before kings
+(16:19–22, echoing [[Isaac in Gerar]] alongside Abraham's rescues). See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]] and
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]].
+Source: stored WEB 1 Chronicles 16:15–22; 29:18.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1). [[Show Me Your Glory]]
@@ -761,6 +773,8 @@ blessing of him after Abraham's death and his settling at Beer Lahai Roi (25:11)
 - [[The Sons of Abraham]] — 1 Chronicles 1:28, 34; named before Ishmael and listed after him, with his heading reduced
   to its begetting.
 - [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:16; *his oath to Isaac* (sole *oath* in
+  1 Chronicles; first return since chapter 1).
 
 ## Related people
 

@@ -950,6 +950,10 @@ WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 2
   offerings (*before God*, 16:1), *in Yahweh's name* (shortening 2 Samuel 6:18's *Yahweh of
   Armies*, 16:2), third *Yahweh, the God of Israel* (16:4), and *the ark of the covenant of God*
   (16:6).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36; *Yahweh* (18x), *Call on his name*
+  (16:8), *his holy name* (16:10, 35), *Yahweh our God* (16:14, third of four), *glory due to his
+  name* (16:29), *God of our salvation* (16:35, replacing Psalm 106:47's *Yahweh, our God*), and
+  *Yahweh, the God of Israel* (16:36, fourth of nine, closing the frame opened at 16:4).
 
 ## Related themes
 

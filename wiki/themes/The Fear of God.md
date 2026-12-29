@@ -1040,6 +1040,9 @@ stored WEB Deuteronomy 2:25; 11:25; 1 Chronicles 13:12; 14:17; 16:25.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:17; *The fame of David went out
   into all lands; and Yahweh brought the fear of him on all nations* (first of two *fear*/*feared*
   uses in 1 Chronicles, echoing Deuteronomy 2:25; 11:25).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:25, 30; *He also is to be feared above all
+  gods* (second and final *fear*/*feared* in 1 Chronicles, redirecting 14:17's international fear
+  of David onto Yahweh) and *Tremble before him, all the earth* (16:30).
 
 ## Related themes
 

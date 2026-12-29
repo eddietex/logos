@@ -1151,6 +1151,9 @@ blessing even as the surrounding verses shift toward *God*. See
 - [[The Ark Brought Up with Joy]] — 1 Chronicles 16:2; after the burnt and peace offerings, David
   *blessed the people in Yahweh's name* (shortening 2 Samuel 6:18's *Yahweh of Armies*, first
   human-to-people blessing in 1 Chronicles; *returned to bless his house* deferred to 16:43).
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:36; *Blessed be Yahweh, the God of Israel,
+  from everlasting even to everlasting* (sole *Blessed be* in 1 Chronicles, the assembly blessing
+  God and answering *"Amen"*).
 
 ## Related themes
 

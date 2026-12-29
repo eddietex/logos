@@ -813,6 +813,21 @@ age*, no *gathered to his people*, and no burial at Machpelah. Abraham does not 
 in the heading in the order they stood at his grave (Genesis 25:9), younger first. See [[The Sons of Abraham]] and
 [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Covenant ancestor in David's psalm — 1 Chronicles 16:16
+
+Abraham returns in 1 Chronicles for the first time since chapter 1 inside
+[[David's Psalm of Thanksgiving]]: *Remember his covenant forever, the word which he commanded to
+a thousand generations, the covenant which he made with Abraham, his oath to Isaac* (16:15–16;
+ahead of his only remaining mention in the book at 29:18). Notably, three verses earlier
+1 Chronicles 16:13 reads *you offspring of Israel his servant* where parallel Psalm 105:6 reads
+*you offspring of Abraham, his servant*. The wandering patriarchs protected before reproved kings
+as *my anointed ones* and *my prophets* (16:19–22) look back to Genesis 12 and 20 (where Abraham
+is first called *a prophet*, Genesis 20:7). See
+[[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]],
+[[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]],
+and [[A Prophet Who Prays - The First Nabi in Scripture]]. Source: stored WEB 1 Chronicles
+16:13–22; Genesis 20:7; WEB Psalm 105:6–15 checked at bible-api.com, 2026-12-29.
+
 ## Timeline / key events
 
 - Exodus 33 — recalled as a recipient of the land oath (33:1). [[Show Me Your Glory]]
@@ -1100,6 +1115,8 @@ in the heading in the order they stood at his grave (Genesis 25:9), younger firs
 - [[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]]
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; named only as a father, with Genesis 25's will, death, and burial left out.
 - [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:16; *the covenant which he made with
+  Abraham* (first return since chapter 1; 16:13 substitutes *Israel* for Psalm 105:6's *Abraham*).
 
 ## Related people
 

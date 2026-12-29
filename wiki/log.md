@@ -44351,3 +44351,79 @@ Sources: stored WEB 1 Chronicles 4:10, 21; 5:20; 6:49; 11:22; 12:1, 4, 17–19, 
 2:18; 4:4; 22:18; 2 Samuel 6:12–23; 15:24; Job 42:7–10. WLC was not newly consulted in this pass;
 Hebrew forms cited come strictly from verified notes on linked pages.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 16.7-36 — David's Psalm of Thanksgiving
+
+Ingested 1 Chronicles 16:7–36 (unattended `/ingest auto`) from stored WEB `raw/bible/1 Chronicles.md`
+(WEB and WLC verse numbering match across chapter 16). Thirty-verse inaugural ark hymn absent from
+2 Samuel 6, ordained *by the hand of Asaph and his brothers* (16:7), running continuously across
+three Book IV Psalter parallels — Psalm 105:1–15 (16:8–22), Psalm 96:1–13 (16:23–33), and Psalm
+106:1, 47–48 (16:34–36) — and closing as narrative assent (*All the people said, "Amen," and
+praised Yahweh*, 16:36).
+
+Created:
+- Passage: [[David's Psalm of Thanksgiving]] (`wiki/passages/1 Chronicles/David's Psalm of Thanksgiving.md`)
+- Connections (2):
+  [[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]] and
+  [[For He Is Good, For His Loving Kindness Endures Forever - 1 Chronicles 16, 2 Chronicles 5-7, Ezra 3, and the Psalms]]
+
+Revised:
+- Book: [[1 Chronicles]] (pericope 30 / 52 checked; overview, key themes, key people, and key
+  places updated)
+- Connections (8): [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+  [[His Covenant with Abraham, Isaac, and Jacob - Exodus 2.24, Leviticus 26.42, and 2 Kings 13.23]],
+  [[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]],
+  [[Renamed and Still Called Jacob - The Two Namings of Israel]],
+  [[I Will Not Stretch Out My Hand - Yahweh's Anointed at En Gedi, Hachilah, and Ziklag]],
+  [[Amen to the Curse - Numbers 5 and Deuteronomy 27]],
+  [[A Prophet Who Prays - The First Nabi in Scripture]], and
+  [[God Remembered - Noah, Abraham, Rachel, and Israel]]
+- People (6): [[David]], [[Asaph (son of Berechiah)]], [[Abraham]], [[Isaac]], [[Jacob]] (sole two
+  occurrences of *Jacob* in 1 Chronicles, 16:13, 17), and [[God]]
+- Places (1): [[Canaan]] (sole occurrence of *the land of Canaan* as a place in 1 Chronicles,
+  16:18)
+- Themes (20): [[Praise and Song]], [[Covenant]], [[Remembrance]], [[The Nations]], [[Idolatry]],
+  [[Creation]], [[Joy and Enjoyment]], [[Holiness]], [[The Names of God]], [[The Glory of God]],
+  [[Kingship and Empire]], [[Judgment]], [[Land and Sojourning]], [[Prophecy and Vision]],
+  [[The Fear of God]], [[Prayer]], [[Redemption]], [[Love]], [[Blessing]], and
+  [[The Dwelling of God]]
+- Indexes: `wiki/books/index.md` (30 / 52), `wiki/connections/Connections Index D-H.md`,
+  `wiki/index.md` (714 passages · 721 people · 731 places · 88 themes · 1575 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Exilic petition inside David's united-kingdom liturgy (16:35).** *Say, "Save us, God of our
+  salvation! Gather us together and deliver us from the nations..."* voices a scattered people
+  praying for ingathering (matching Psalm 106:47 and Chronicles' post-exilic horizon in 3:17–24;
+  9:1–2) directly inside David's inaugural Jerusalem celebration.
+- **Direction of dependence with Psalms 105, 96, and 106.** Every concrete divergence between
+  stored WEB 1 Chronicles 16:8–36 and checked WEB Psalms 105:1–15, 96:1–13, and 106:1, 47–48 is
+  recorded (*Israel* vs. *Abraham* at 16:13; imperative *Remember* vs. *He has remembered* at
+  16:15; *you* vs. *they* and *foreigners were in it* vs. *foreigners in it* at 16:19; omitted
+  *new song* at 16:23; pre-temple *gladness* / *place* and *come before him* vs. *beauty* /
+  *sanctuary* and *into his courts* at 16:27, 29; reordered heavens/earth and omitted *equity* /
+  *righteousness and truth* lines at 16:30–33; omitted *Praise Yahweh!* at 16:34; added *Say*,
+  *God of our salvation*, and *and deliver us* at 16:35; and narrative *All the people said,
+  "Amen," and praised Yahweh* vs. jussive *Let all the people say, "Amen." Praise Yah!* at 16:36)
+  without asserting a compositional direction.
+- **Patriarchs as *my anointed ones* and *my prophets* (16:22).** Genesis calls Abraham a *prophet*
+  once (Genesis 20:7) and narrates no patriarchal anointing; the psalm pluralizes both titles
+  across the wandering fathers before reproved kings.
+- **Chronicles' *Israel*-only rule broken only here (16:13, 17).** Outside these two poetic verses,
+  1 Chronicles names the patriarch exclusively *Israel* (including 29:18).
+- **Absent from 2 Samuel 6.** Samuel moves directly from the festival gift (2 Samuel 6:19) to the
+  dismissal and Michal's confrontation (deferred without quarrel to 16:43).
+
+Judgment calls: boundary 16:7–36 and title *David's Psalm of Thanksgiving* kept as planned on
+[[1 Chronicles]] with no title collision. No new person or place pages were needed (all six named
+people and [[Canaan]] already have pages; the unnamed *kings* of 16:21 remain unpageable
+allusions). Two new connection pages were created — one comparing the composite psalm seam-by-seam
+with Psalms 105, 96, and 106, and one tracing Chronicles' signature *for he is good, for his
+loving kindness endures forever* refrain — while eight existing connection pages were updated.
+
+Sources: stored WEB 1 Chronicles 1:8, 13, 27–34, 43–50; 2:1, 3; 3:4, 17–24; 4:31; 5:1–3; 6:38, 49;
+7:29; 9:1–2; 10:9; 13:2; 14:17; 15:1, 3, 12–14; 16:1–43; 17:1, 13; 18:14; 19:1; 22:2, 5, 13; 26:8,
+31; 29:9–19, 22, 25–30; Genesis 12:10–20; 20:1–18; 26:1–16; 2 Samuel 6:12–23; 1 Kings 8:10–11,
+54–66. Un-ingested comparison verses checked at bible-api.com (`translation=web`), 2026-12-29 (not
+stored): Psalms 96:1–13; 105:1–15; 106:1, 47–48; 107:1; 118:1; 136:1; 2 Chronicles 5:13; 7:3;
+20:21; Ezra 3:11; Jeremiah 33:11. WLC was not newly consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
