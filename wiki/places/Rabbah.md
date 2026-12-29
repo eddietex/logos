@@ -24,14 +24,21 @@ files checked. What remains is still *the city*, and Joab asks David to take it,
 by my name* (12:28). David gathers all the people and takes it (12:29), takes *the crown of their king* (or of Milcom)
 and *a great quantity of plunder* (12:30), and puts its people to saws, picks, axes, and the brick kiln (12:31). The
 city is not renamed; *Rabbah of the children of Ammon* is still its name when Shobi comes from it to Mahanaim (17:27).
-Chronicles tells the siege without Bathsheba: *Joab struck Rabbah, and overthrew it* (1 Chronicles 20:1, WEB checked).
-Amos and Jeremiah later prophesy fire on *the wall of Rabbah* and the exile of *malkām* (Amos 1:14–15; Jeremiah 49:2–3,
-WEB checked). See [[The Capture of Rabbah]],
-[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]], and
+Chronicles ([[Rabbah Taken and the Giants of Gath]], 1 Chronicles 20:1–3, now ingested from stored
+WEB — the **sole mention of Rabbah in 1 Chronicles**) tells the siege without Bathsheba, Uriah,
+*the royal city*, *the city of waters*, Joab's message, or David's journey: *Joab led out the army,
+and wasted the country of the children of Ammon, and came and besieged Rabbah. But David stayed at
+Jerusalem. Joab struck Rabbah, and overthrew it* (20:1 — answering 19:3's false accusation *to
+overthrow*, the book's only two uses of the verb), followed directly by David taking the
+talent-of-gold crown, *very much plunder*, and cutting the inhabitants with saws, iron picks, and
+axes (no brick kiln, 20:2–3). Amos and Jeremiah later prophesy fire on *the wall of Rabbah* and the exile of *malkām* (Amos 1:14–15; Jeremiah 49:2–3,
+WEB checked). See [[The Capture of Rabbah]], [[Rabbah Taken and the Giants of Gath]],
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]], and
 [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
 
-Source: stored WEB 2 Samuel 11:1; 12:26–31; 17:27. WEB 1 Chronicles 20:1–3; Amos 1:13–15; Jeremiah 49:1–3 checked at
-bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+Source: stored WEB 2 Samuel 11:1; 12:26–31; 17:27; 1 Chronicles 19:3; 20:1–3. WEB Amos 1:13–15;
+Jeremiah 49:1–3 checked at bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
 
 ### Besieged; Uriah dies at its wall — 2 Samuel 11:1, 16–25
 
@@ -72,6 +79,9 @@ Source: stored WEB Deuteronomy 3:1–11.
 ## Appears in
 - [[David at Mahanaim]] — 2 Samuel 17:27; Shobi's city.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; *the royal city*, *the city of waters*; taken by Joab and David.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–3; besieged, struck, and overthrown
+  by Joab (sole mention of Rabbah in 1 Chronicles); crown, plunder, and saws/picks/axes (no brick
+  kiln).
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
 - [[David and Bathsheba]] — 2 Samuel 11:1, 16–25; besieged by Joab; Uriah dies at its wall.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:8, 14; not named; *the city* whose gate Ammon holds.
@@ -88,5 +98,7 @@ Source: stored WEB Deuteronomy 3:1–11.
 - The bedstead is located here; no battle here is narrated.
 - Besieged by Joab; Uriah the Hittite and some of David's servants die near its wall — 2 Samuel 11:1, 16–24, [[David and Bathsheba]]
 - Taken by Joab and David; the crown of *their king* set on David's head; its people put to saws and the brick kiln —
-  2 Samuel 12:26–31, [[The Capture of Rabbah]]
+  2 Samuel 12:26–31, [[The Capture of Rabbah]]; besieged, struck, and overthrown by Joab with crown,
+  plunder, and saws/picks/axes (no Bathsheba, no brick kiln) — 1 Chronicles 20:1–3,
+  [[Rabbah Taken and the Giants of Gath]]
 - Shobi the son of Nahash comes from here with provisions for David — 2 Samuel 17:27, [[David at Mahanaim]]

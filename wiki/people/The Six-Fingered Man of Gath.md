@@ -20,17 +20,28 @@ great stature* (*ʾanšê middôṯ*, Numbers 13:32) and of the Egyptian Benaiah
 **He defied Israel.** *Wayḥārēp̄ ʾeṯ-yiśrāʾēl*, the words of Goliath's challenge as the soldiers report it: *He has
 surely come up to defy Israel* (1 Samuel 17:25; also 17:10, 26, 36, 45).
 
-The wiki gives him a page because he is one of the four whose deaths the passage counts (21:22), and the only one
-described. He is named by his city and his feature, as [[The Wise Woman of Abel]] is by hers. See
-[[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored
-WEB Numbers 13:32; 1 Samuel 17:10, 25; 2 Samuel 21:20–22. 1 Chronicles 20:6–7 checked at bible-api.com
-(`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+The wiki gives him a page because he is one of the champions whose deaths the passages count
+(2 Samuel 21:22; 1 Chronicles 20:8), and the only one described. In
+[[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:6–8, now ingested from stored WEB), he is
+the third and final giant (omitting [[Ishbibenob]]), described as *a man of great stature* (WLC
+*ʾîš middâ*, matching Benaiah's Egyptian in 11:23) with *twenty-four fingers and toes, six on each
+hand, and six on each foot* (sole *fingers* and *toes*, first of fifteen *twenty-four* occurrences
+in 1 Chronicles) who *defied Israel* (sole *defied* in 1 Chronicles) and is killed by *Jonathan the
+son of Shimea David's brother*. He is named by his city and his feature, as
+[[The Wise Woman of Abel]] is by hers. See [[The Philistine Giants Fall]],
+[[Rabbah Taken and the Giants of Gath]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers
+13:32; 1 Samuel 17:10, 25; 2 Samuel 21:20–22; 1 Chronicles 11:23; 20:6–8. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 
-- Defies Israel at Gath and is killed by Jonathan son of Shimeah — 2 Samuel 21:20–21, [[The Philistine Giants Fall]]
+- Defies Israel at Gath and is killed by Jonathan son of Shimeah — 2 Samuel 21:20–21,
+  [[The Philistine Giants Fall]]; 1 Chronicles 20:6–7, [[Rabbah Taken and the Giants of Gath]]
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:6–8; *a man of great stature* (*ʾîš
+  middâ*), *twenty-four fingers and toes*, *defied Israel* (sole *defied* in 1 Chronicles).
 - [[The Philistine Giants Fall]] — 2 Samuel 21:20–21; six fingers and six toes; *he also was born to the giant*.
 
 ## Related people

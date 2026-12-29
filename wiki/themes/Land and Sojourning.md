@@ -2111,6 +2111,11 @@ Benjamite houses plus Mikloth's Gibeonite branch settle in [[Jerusalem]] alongsi
   Israel, and will plant them, that they may dwell in their own place, and be moved no more*
   (sole *plant* in 1 Chronicles), no longer wasted by *the children of wickedness* as from the
   days of the judges.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1, 3; Joab *wasted the country of the
+  children of Ammon* and David treats *all the cities of the children of Ammon* with saws, iron
+  picks, and axes before returning to Jerusalem — narrating conquest and plunder rather than
+  possession alongside Deuteronomy 2:19's prohibition. See
+  [[Ammon Protected and Ammonite Land Allotted]].
 
 ## Related themes
 

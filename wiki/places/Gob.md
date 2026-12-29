@@ -14,12 +14,13 @@ Gob* (21:18), where Sibbecai killed Saph, and again, *There was again war with t
 Elhanan killed Goliath the Gittite (Hebrew; *Goliath the Gittite's brother* in the WEB). *Gôḇ* occurs in the files
 checked only in these two verses (lemma 1359). The site is not located by the text.
 
-The Chronicles parallel places the first of these fights *at Gezer* (1 Chronicles 20:4, WEB checked) and gives the second
-no place (20:5). Both readings are recorded; see [[Gezer]].
+The Chronicles parallel ([[Rabbah Taken and the Giants of Gath]], 1 Chronicles 20:4–5, now
+ingested from stored WEB) omits Gob completely, placing the first of these fights *at Gezer* (20:4)
+and giving the second no place (20:5). Both readings are recorded; see [[Gezer]].
 
-See [[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source:
-stored WEB 2 Samuel 21:18–19; 1 Chronicles 20:4–5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
-(OpenScriptures morphhb), 2026-12-09.
+See [[The Philistine Giants Fall]], [[Rabbah Taken and the Giants of Gath]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 2 Samuel
+21:18–19; 1 Chronicles 20:4–5. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Appears in
 - [[The Philistine Giants Fall]] — 2 Samuel 21:18–19; two wars with the Philistines.

@@ -15,6 +15,9 @@ tags: [connection]
 - [[Absalom's Conspiracy]] and [[The Death of Absalom]] — **2 Samuel 15–18** — Absalom's revolt and death.
 - [[Adonijah Exalts Himself]] and [[The Death of Adonijah]] — **1 Kings 1–2** — Adonijah's claim, Bathsheba and Nathan
   before the king, Solomon anointed, Adonijah killed.
+- [[Rabbah Taken and the Giants of Gath]] — **1 Chronicles 20:1–8** — jumps from *But David stayed
+  at Jerusalem* directly to Joab overthrowing Rabbah, David wearing its crown, and the three Gath
+  giants, omitting 2 Samuel 11:2–12:29 and 13:1–21:17.
 - **1 Chronicles 22:5–10; 28:5; 29:1, 22–23** — Solomon *chosen*, *young and tender*, made king *the second time*
   *(not yet ingested)*.
 
@@ -37,13 +40,17 @@ the daughter of Talmai king of Geshur*, as in Samuel; Adonijah is *the son of Ha
 Kings calls him (1 Kings 1:5, 11; 2:13); Tamar is *their sister*. It keeps no act.
 
 **What the narrative of Chronicles does instead.** The book's account of David's reign (1 Chronicles 10–29) does not
-tell the adultery, the rape of Tamar, Absalom's revolt, or Adonijah's claim. It goes from the fall of Rabbah to the
-crown of its king (20:1–2), where Samuel sets the whole of 11:2–12:25 between those two verses (see
-[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]); and where 1 Kings 1 has Solomon made
+tell the adultery, the rape of Tamar, Absalom's revolt, or Adonijah's claim. In
+[[Rabbah Taken and the Giants of Gath]] (20:1–8, now ingested from stored WEB), it goes straight
+from *But David stayed at Jerusalem* to Joab overthrowing Rabbah and David taking its crown
+(20:1–2), omitting 2 Samuel 11:2–12:29, and then leaps straight from Ammon's cities (20:3) to the
+Philistine giants of 2 Samuel 21:18–22 (20:4–8), omitting 2 Samuel 13–20 (see
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]); and where 1 Kings 1 has Solomon made
 king because of a rival's feast and his mother's appeal, Chronicles has David make Solomon king *when he was old and
 full of days* (23:1) and the assembly make him king *the second time* (29:22). Of the succession it says *Of all my sons
 (for Yahweh has given me many sons), he has chosen Solomon my son* (28:5). The *many sons* are the ones counted in 3:1–9.
-(The later chapters of 1 Chronicles are quoted from the stored WEB and the WLC; they are not yet ingested.)
+(Chapters 22–29 of 1 Chronicles are quoted from the stored WEB and the WLC; they are not yet ingested.)
 
 **The list as the trace.** For a reader who has only Chronicles, 3:1–9 is the one place where Amnon, Absalom, Adonijah,
 Tamar, and Bathshua exist. For a reader who has Samuel and Kings, the list is a register of the people the narrative of

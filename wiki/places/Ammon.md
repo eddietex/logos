@@ -20,16 +20,22 @@ The war that Hanun's insult began (10:4–6) ends at Rabbah. Joab takes *the roy
 comes with *all the people* and takes the rest (12:26–29). *The crown of their king*, or of *Milcom*, Ammon's god (the
 consonants *mlkm* allow both), is set on David's head, and the city's plunder is carried out (12:30). The people are put
 *under saws, under iron picks, under axes of iron*, and made to *pass through the brick kiln*, *and he did so to all the
-cities of the children of Ammon* (12:31): forced labor or execution, as the verse is read; Chronicles has *sawed*
-(1 Chronicles 20:3, WEB checked). Deuteronomy said *I will not give you any of the land of the children of Ammon for a
+cities of the children of Ammon* (12:31): forced labor or execution, as the verse is read; Chronicles
+([[Rabbah Taken and the Giants of Gath]], 1 Chronicles 20:1–3, now ingested from stored WEB — the
+**final two mentions of Ammon in 1 Chronicles**) omits Bathsheba, Uriah, Joab's message, and the
+brick kiln, has Joab *wasted the country of the children of Ammon* and overthrow Rabbah while
+David stays in Jerusalem, and reads *had them cut* (WLC *wayyāśar*, *sawed*) *with saws, with iron
+picks, and with axes* across *all the cities of the children of Ammon*. Deuteronomy said *I will not give you any of the land of the children of Ammon for a
 possession* (2:19). The passage narrates conquest and spoil, not settlement, and does not discuss the law; the tension
 is recorded on [[Ammon Protected and Ammonite Land Allotted]]. Ammon is next met in Samuel not as an enemy but in
 *Shobi the son of Nahash of Rabbah*, who feeds David in his flight (17:27–29). See [[The Capture of Rabbah]],
-[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]], and
+[[Rabbah Taken and the Giants of Gath]],
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]], and
 [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
 
-Source: stored WEB Deuteronomy 2:19; 2 Samuel 10:4–6; 12:26–31; 17:27–29. WEB 1 Chronicles 20:1–3 checked at
-bible-api.com, 2026-12-09. Hebrew WLC, 2026-12-09.
+Source: stored WEB Deuteronomy 2:19; 2 Samuel 10:4–6; 12:26–31; 17:27–29; 1 Chronicles 20:1–3.
+Hebrew WLC, 2026-12-09.
 
 ### *The sword of the children of Ammon* — 2 Samuel 12:9
 
@@ -316,6 +322,10 @@ after Josiah defiled the high place Solomon built for *Milcom the abomination of
 - [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19; Nahash dies, Hanun shames David's
   comforters, Hanun and Ammon spend 1,000 talents of silver on 32,000 Aramean chariots at Medeba,
   Ammon flees before Abishai into the city, and Aram refuses further help.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–3; Joab wastes Ammon's country and
+  overthrows Rabbah; David wears the talent-of-gold crown, carries out plunder, and treats *all
+  the cities of the children of Ammon* with saws, iron picks, and axes (final two mentions of
+  Ammon in 1 Chronicles).
 
 ## Related places
 

@@ -61,7 +61,8 @@ See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 10:1–4; 17:27–29.
 - Succeeds his father as king of Ammon — 2 Samuel 10:1
 - Receives David's comforters; on his princes' advice shaves half their beards and cuts their garments — 10:2–4
 - His people hire Arameans against David — 10:6; with silver in 1 Chronicles 19:6
-- Rabbah taken; *the crown of their king* set on David's head, the king unnamed — 12:30
+- Rabbah taken; *the crown of their king* set on David's head, the king unnamed — 2 Samuel 12:30;
+  1 Chronicles 20:2
 
 ## Appears in
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–4; *Hanun the son of Nahash*; shames David's servants.
@@ -69,6 +70,8 @@ See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 10:1–4; 17:27–29.
   servants and joins *the children of Ammon* in sending 1,000 talents of silver to hire Aramean
   chariots (all five mentions in 1 Chronicles).
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; not named; whether *their king* is he, the text does not say.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:2; not named; whether *their king* is
+  Hanun (last named at 19:6) or [[Milcom]], the text does not say.
 - [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]]
 
 ## Related people

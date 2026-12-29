@@ -12,6 +12,9 @@ tags: [connection]
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:25–27.
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:13–22; Ammon's king claims the land.
 - [[The Capture of Rabbah]] — 2 Samuel 12:26–31; Rabbah and *all the cities of the children of Ammon* taken.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–3; Joab wastes Ammon's country and
+  overthrows Rabbah; David treats *all the cities of the children of Ammon* with saws, iron picks,
+  and axes before returning to Jerusalem.
 
 ## Analysis
 
@@ -50,7 +53,13 @@ possession, allotment, or settlement, and it does not cite Deuteronomy. Ammon ha
 shaming David's envoys and hiring Aram (10:1–6), and Deuteronomy's prohibition does not address a
 war Ammon starts. Whether that distinction, or the absence of settlement, is what reconciles the
 texts, the texts do not say. The tension is recorded here and not resolved. See [[The Capture of Rabbah]].
-Source: stored WEB Deuteronomy 2:19; Judges 11:33; 2 Samuel 10:1–6; 12:26–31.
+[[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:1–3) repeats the conquest directly after
+Ammon's provocation (19:1–19): Joab *wasted the country of the children of Ammon* and *overthrew*
+Rabbah, and David *had them cut with saws, with iron picks, and with axes* across *all the cities
+of the children of Ammon* before returning to Jerusalem, again narrating plunder and return rather
+than territorial possession.
+Source: stored WEB Deuteronomy 2:19; Judges 11:33; 2 Samuel 10:1–6; 12:26–31; 1 Chronicles 19:1–7;
+20:1–3.
 
 ## Significance
 

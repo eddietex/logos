@@ -12,9 +12,9 @@ tags: [connection]
 - [[The Philistine Giants Fall]] — **2 Samuel 21:19** — *There was again war with the Philistines at Gob; and Elhanan
   the son of Jaare-Oregim the Bethlehemite killed Goliath the Gittite's brother, the staff of whose spear was like a
   weaver's beam.* Stored WEB.
-- **1 Chronicles 20:5** — *Again there was war with the Philistines; and Elhanan the son of Jair killed Lahmi the
-  brother of Goliath the Gittite, the staff of whose spear was like a weaver's beam.* WEB checked at bible-api.com,
-  2026-11-21; not stored.
+- [[Rabbah Taken and the Giants of Gath]] — **1 Chronicles 20:5** — *Again there was war with the
+  Philistines; and Elhanan the son of Jair killed Lahmi the brother of Goliath the Gittite, the
+  staff of whose spear was like a weaver's beam.* Stored WEB.
 
 ## Analysis
 
@@ -86,3 +86,14 @@ weaver's beam* (1 Chronicles 11:23 — the first of only two *weaver's beam* occ
 [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]], [[David's Mighty Men]], and
 [[The Mighty Men Who Strengthened David]]. Source: stored WEB 2 Samuel 21:19; 23:21, 24; 1 Chronicles
 11:23, 26; 20:5.
+
+### 1 Chronicles 20:5 ingested
+
+[[Rabbah Taken and the Giants of Gath]] is now ingested from stored WEB, and [[Lahmi]] now has his
+own person page alongside [[Ishbibenob]], [[Saph]], [[Goliath]], and
+[[The Six-Fingered Man of Gath]]. Inside 1 Chronicles itself, 20:5 is the book's **sole mention of
+Goliath** (1 Samuel 17 is never told) and drops both *Oregim* and *the Bethlehemite* from Elhanan's
+introduction (*Elhanan the son of Jair*). All three witnesses — 1 Samuel 17:50–51 (David kills
+Goliath), WLC 2 Samuel 21:19 (Elhanan the Bethlehemite kills Goliath), and 1 Chronicles 20:5
+(Elhanan son of Jair kills Lahmi the brother of Goliath) — stand recorded side by side without
+harmonizing. Source: stored WEB 1 Samuel 17:50–51; 2 Samuel 21:19; 1 Chronicles 20:5, 8.

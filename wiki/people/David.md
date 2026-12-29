@@ -1835,9 +1835,17 @@ the army of the mighty men* against Hanun's 1,000-talent coalition of 32,000 cha
 near Medeba (19:6–8); and when Aram rallies reinforcements from beyond the River under *Shophach*,
 personally gathers *all Israel*, crosses the Jordan, sets the battle in array himself (19:17),
 kills 7,000 chariots, 40,000 footmen, and Shophach (19:18), and receives personal peace and
-service from *the servants of Hadadezer* (*made peace with David, and served him*, 19:19). Source:
+service from *the servants of Hadadezer* (*made peace with David, and served him*, 19:19). In
+[[Rabbah Taken and the Giants of Gath]] (20:1–8), omitting Bathsheba, Uriah, Nathan, Joab's
+summons, Amnon, Absalom, Sheba, and David's fainting before Ishbibenob, Chronicles keeps *But
+David stayed at Jerusalem* (20:1) while Joab overthrows Rabbah, moves directly to David taking *the
+crown of their king* (*a talent of gold*, with *precious stones*) onto his head and carrying out
+*very much plunder* (20:2), cutting Ammon's inhabitants across all their cities with saws, iron
+picks, and axes (no brick kiln) before returning to Jerusalem (20:3), and crediting the fall of
+three Gath giants (Sippai, Lahmi, and the six-fingered giant) *by the hand of David, and by the
+hand of his servants* (20:4–8). Source:
 stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40;
-13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 21:7–8, 26, 30; 22:5, 8; 27:24;
+13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:7–8, 26, 30; 22:5, 8; 27:24;
 28:3; 29:10–19; Deuteronomy 7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
@@ -2115,6 +2123,10 @@ stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–1
   Israel*, crosses the Jordan, sets the array, kills 7,000 chariots, 40,000 footmen, and Shophach,
   and receives peace and service from Hadadezer's servants — 1 Chronicles 19:1–19,
   [[The Ammonites Shame David's Envoys]].
+- Stays at Jerusalem while Joab overthrows Rabbah (Bathsheba/Uriah omitted), wears Ammon's
+  talent-of-gold crown, carries out plunder, puts Ammon's cities to saws, picks, and axes, returns
+  to Jerusalem, and shares credit for three Gath giants — 1 Chronicles 20:1–8,
+  [[Rabbah Taken and the Giants of Gath]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2389,6 +2401,11 @@ stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–1
   *kindness* (*ḥeseḏ*, 19:2); shelters humiliated envoys at Jericho; sends Joab; leads *all
   Israel* across the Jordan, sets the battle in array himself, kills 7,000 chariots, 40,000
   footmen, and Shophach, and receives Hadadezer's servants' personal peace and service (19:17–19).
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–8; stays at Jerusalem while Joab
+  overthrows Rabbah (no Bathsheba/Uriah), wears the talent-of-gold crown, brings out *very much
+  plunder*, cuts Ammon's cities with saws, picks, and axes, returns to Jerusalem, and shares
+  credit *by the hand of David, and by the hand of his servants* for three Gath giants (no
+  fainting/Ishbibenob).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

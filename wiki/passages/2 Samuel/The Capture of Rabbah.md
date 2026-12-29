@@ -225,13 +225,15 @@ it; the narrator lets the kingdom go on gaining while the house is under judgmen
 - [[Around Seir and Past Moab and Ammon]] (Deuteronomy 2:19) — Ammon's land given to the children of Lot
 - [[The Ark, the Table, and the Lampstand]] (Exodus 25:39) — *a talent of pure gold*
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] — the parallel
+- [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]] — the
+  crown's weight beside the lampstand and Necoh's tribute
 - [[My Name Called over It - 2 Samuel 6.2 and 12.28, Deuteronomy 28.10, and Amos 9.12]] — the idiom
 - [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]] — the reading
 - [[Ammon Protected and Ammonite Land Allotted]] — Deuteronomy 2:19 and the conquest
 - [[Moab and Ammon - The Two Nations Born in the Cave]] — Ammon's thread
 - [[Amnon and Tamar]] (2 Samuel 13:1) — *After this*
 - 2 Samuel 17:27–29 *(not yet ingested)* — *Shobi the son of Nahash of Rabbah*
-- 1 Chronicles 20:1–3 *(not yet ingested; WEB checked)* — the parallel
+- [[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:1–3) — the parallel
 - [[Solomon's Wives Turn His Heart]] (1 Kings 11:5, 7) — *Milcom the abomination of the Ammonites*, and *Molech* two verses later; see [[Milcom]]
 - [[Ahijah's Torn Garment]] (1 Kings 11:33) — *Milcom the god of the children of Ammon*
 - [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*

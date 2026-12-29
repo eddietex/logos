@@ -491,6 +491,11 @@ Samuel 23:37's Qere) — yet never listed among the mighty men himself. Source: 
   brother*, speaks chapter 19's sole verse naming *God* or *Yahweh* (*for the cities of our God.
   May Yahweh do that which seems good to him*, 19:13), routes the Syrians, and returns to
   Jerusalem.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1; *At the time of the return of the
+  year, at the time when kings go out, Joab led out the army, and wasted the country of the
+  children of Ammon, and came and besieged Rabbah. But David stayed at Jerusalem. Joab struck
+  Rabbah, and overthrew it* (answering 19:3's *to overthrow*; omitting 2 Samuel 12:27–28's *city
+  of waters* and *lest … it be called by my name*).
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

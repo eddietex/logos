@@ -65,14 +65,16 @@ Source: stored WEB 1 Samuel 5:4; 17:4–6, 23, 41–54; 21:9. Hebrew WLC (OpenSc
 *There was again war with the Philistines at Gob; and Elhanan the son of Jaare-Oregim the Bethlehemite killed Goliath the
 Gittite's brother, the staff of whose spear was like a weaver's beam* (21:19, WEB). The WLC has no *brother*: *wayyaḵ
 ʾelḥānān … ʾēṯ golyaṯ haggittî*, *Elhanan … struck Goliath the Gittite*. The WEB supplies the word from 1 Chronicles
-20:5, *Lahmi the brother of Goliath the Gittite* (WEB checked). The spear *like a weaver's beam* (*kimnôr ʾōrəḡîm*) is
-the phrase of 1 Samuel 17:7. The summary counts him among *these four … born to the giant in Gath* (21:22), the first
+20:5 ([[Rabbah Taken and the Giants of Gath]], now ingested from stored WEB), where *Elhanan the son
+of Jair killed Lahmi the brother of Goliath the Gittite* — the **sole mention of Goliath in all of
+1 Chronicles**, since 1 Samuel 17 is never narrated in Chronicles. The spear *like a weaver's beam* (*kimnôr ʾōrəḡîm*) is
+the phrase of 1 Samuel 17:7 (and Benaiah's Egyptian in 1 Chronicles 11:23). The summary counts him among *these four … born to the giant in Gath* (21:22), the first
 time Scripture places Goliath among the giant's offspring; 1 Samuel 17 does not. The contradiction with 1 Samuel 17:50–51
-stands as recorded above. See [[The Philistine Giants Fall]], [[Elhanan (son of Jaare-Oregim)]],
+stands as recorded above. See [[The Philistine Giants Fall]], [[Rabbah Taken and the Giants of Gath]],
+[[Elhanan (son of Jaare-Oregim)]], [[Lahmi]],
 [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], and
 [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 1 Samuel 17:7, 50–51; 2 Samuel
-21:19, 22; 1 Chronicles 20:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures
-morphhb), 2026-12-09.
+21:19, 22; 1 Chronicles 11:23; 20:5, 8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 
@@ -87,6 +89,8 @@ morphhb), 2026-12-09.
 - Killed by Elhanan the Bethlehemite at Gob, by the Hebrew of 2 Samuel 21:19 (the WEB and Chronicles: his brother) — [[The Philistine Giants Fall]]
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:5; named solely as brother of [[Lahmi]]
+  (*Lahmi the brother of Goliath the Gittite*, sole mention of Goliath in 1 Chronicles).
 - [[The Philistine Giants Fall]] — 2 Samuel 21:19, 22; *Goliath the Gittite* (WLC), killed by Elhanan at Gob; among *these four … born to the giant in Gath*.
 - [[Saul Kills the Priests of Nob]] — 1 Samuel 22:10; not present; *the sword of Goliath the Philistine* in Doeg's report.
 - [[David at Nob]] — 1 Samuel 21:9; *the sword of Goliath the Philistine, whom you killed in the valley of Elah*, kept wrapped in a cloth behind the ephod and given to David (*There is none like that. Give it to me*).
@@ -105,6 +109,7 @@ morphhb), 2026-12-09.
 - [[The Anakim]] — the remnant left in Gath (Joshua 11:22); not named in 1 Samuel 17
 - [[David]] — who hears him, names him *uncircumcised*, goes out to him, and kills him (17:23–54)
 - [[Elhanan (son of Jaare-Oregim)]] — who kills *Goliath the Gittite* by the Hebrew of 2 Samuel 21:19
+- [[Lahmi]] — called *the brother of Goliath the Gittite* in 1 Chronicles 20:5
 - [[Ishbibenob]], [[Saph]], and [[The Six-Fingered Man of Gath]] — the other three *born to the giant* (21:22)
 
 ## Themes associated

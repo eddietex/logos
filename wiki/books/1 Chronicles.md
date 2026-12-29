@@ -894,6 +894,44 @@ capture of [[Rabbah]]. See
 [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]], and
 [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]].
 
+[[Rabbah Taken and the Giants of Gath]] (20:1–8) concludes David's foreign wars in eight
+compressed verses — naming neither *Yahweh* nor *God* once (extending a 16-verse gap from 19:13 to
+21:3) — by suturing two episodes that 2 Samuel separates by nine chapters of domestic ruin. *At
+the time of the return of the year, at the time when kings go out*, [[Joab]] wastes Ammon's
+country, besieges [[Rabbah]] (sole mention in 1 Chronicles), strikes it, and *overthrew it* (20:1
+— answering 19:3's false accusation *to overthrow*, the book's only two uses), while Chronicles
+retains *But David stayed at Jerusalem* even as it omits Bathsheba, Uriah, Nathan, Joab's *city of
+waters* message, and David's journey out. Verse 2 jumps directly to [[David]] taking *the crown of
+their king* (*ʿăṭereṯ malkām*, *their king* vs. [[Milcom]] left open; sole *crown* in 1
+Chronicles), finding it to weigh *a talent of gold* (second talent cluster after 19:6) with
+*precious stones* (first of three uses ahead of 29:2, 8), wearing it, and bringing out *very much
+plunder* (first of two uses ahead of 26:27), before cutting Rabbah's inhabitants and *all the
+cities of the children of Ammon* with saws, iron picks, and axes (*wayyāśar*, *sawed*, against 2
+Samuel 12:31's *wayyāśem*, *put*, with no brick kiln; Deuteronomy 2:19 tension flagged) and
+returning to [[Jerusalem]] (20:3). *After this* — leaping over Amnon, Absalom, Sheba, and David's
+fainting before [[Ishbibenob]] (2 Samuel 13–21:17) — three Philistine wars kill three champions
+*born to the giant in Gath* (final Ammon, Philistine, Gezer, Gath, and Gittite mentions in 1
+Chronicles): [[Sibbecai]] kills *Sippai* ([[Saph]], WLC *the Rephaim*) at [[Gezer]] (against 2
+Samuel 21:18's [[Gob]]) *and they were subdued* (20:4 — third of four *subdue*/*subdued* uses);
+*Elhanan the son of Jair* ([[Elhanan (son of Jaare-Oregim)]]) kills [[Lahmi]] *the brother of
+Goliath the Gittite* (sole mention of [[Goliath]] in 1 Chronicles; contradiction with 1 Samuel 17
+and WLC 2 Samuel 21:19 flagged) with a *weaver's beam* spear (20:5); and
+[[Jonathan (son of Shimeah)]] (*son of Shimea David's brother*) kills
+[[The Six-Fingered Man of Gath]] (*a man of great stature*, *ʾîš middâ*, *twenty-four fingers and
+toes*, who *defied Israel* — sole *defied* in 1 Chronicles, 20:6–7), all three credited *by the
+hand of David, and by the hand of his servants* (20:8; internal tension with 18:1's capture of
+Gath flagged). See
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]],
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]],
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]],
+[[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]],
+[[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]],
+[[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]],
+[[Ammon Protected and Ammonite Land Allotted]], [[The Nephilim and the Giants of Canaan]],
+[[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]], and
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -968,7 +1006,7 @@ merge, or reorder them freely.
 - [x] [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27
 - [x] [[David's Victories over the Nations]] — 1 Chronicles 18:1–17
 - [x] [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19
-- [ ] Rabbah Taken and the Giants of Gath — 1 Chronicles 20:1–8
+- [x] [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–8
 - [ ] Satan Moves David to Take a Census — 1 Chronicles 21:1–17
 - [ ] The Threshing Floor of Ornan — 1 Chronicles 21:18–22:1
 
@@ -1267,6 +1305,16 @@ merge, or reorder them freely.
   three *courageous*, 19:13); David crossing the Jordan to kill 7,000 chariots, 40,000 footmen,
   and Shophach; and Hadadezer's servants personally making peace with David and serving him
   (19:19)
+- [[War]], [[Kingship and Empire]], [[Wealth and Possessions]], [[Slavery and Servitude]],
+  [[Idolatry]], [[The Nations]], [[Land and Sojourning]], and [[Brotherhood]] (20:1–8) — zero
+  divine names across chapter 20 (16-verse gap 19:14–21:2); spring siege of Rabbah (*overthrew*,
+  answering 19:3, omitting Bathsheba/Uriah/Joab's message); *the crown of their king* (*malkām*
+  vs. [[Milcom]], sole *crown*, *a talent of gold*, first *precious stones* and *plunder*); saws,
+  iron picks, and axes (*wayyāśar*, no brick kiln, beside Deuteronomy 2:19); three Gath giants
+  killed at Gezer (*and they were subdued*), in an unnamed war ([[Lahmi]] *the brother of
+  Goliath*, sole Goliath mention), and at Gath (*man of great stature*, twenty-four digits, sole
+  *defied*), credited *by the hand of David, and by the hand of his servants* (omitting
+  Ishbibenob and David's fainting)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1523,6 +1571,17 @@ merge, or reorder them freely.
   (final two of nine mentions, 19:16, 19), and [[Shobach]] (*Shophach*, killed by David, sole two
   occurrences in Scripture, 19:16, 18) — shamed comforters, hired Aramean coalition, and two-stage
   war (19:1–19)
+- [[Joab]] (overthrows Rabbah, 20:1), [[David]] (stays at Jerusalem yet wears the talent-of-gold
+  crown, cuts Ammon's cities, and shares credit for the Gath giants, 20:1–3, 8),
+  [[Hanun (son of Nahash)]] / [[Milcom]] (unnamed *their king* vs. Ammon's god at 20:2),
+  [[Sibbecai]] (*the Hushathite*, 20:4), [[Saph]] (*Sippai*, sole occurrence, 20:4),
+  [[Elhanan (son of Jaare-Oregim)]] (*son of Jair*, 20:5), [[Lahmi]] (*brother of Goliath*, sole
+  occurrence in Scripture, 20:5), [[Goliath]] (sole mention in 1 Chronicles, 20:5),
+  [[The Six-Fingered Man of Gath]] (*man of great stature*, 24 fingers and toes, *defied Israel*,
+  20:6–7), [[Jonathan (son of Shimeah)]] and [[Shammah (son of Jesse)]] (*Shimea David's brother*,
+  20:7), [[The Rephaim]] (*the giant*, WLC *hārəp̄āʾîm* at 20:4), [[The Philistines]] (final two
+  mentions in 1 Chronicles, 20:4–5), and [[David's Men]] (*his servants*, 20:8) — Rabbah's fall
+  and three Gath champions (20:1–8; [[Ishbibenob]] omitted)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1654,3 +1713,7 @@ merge, or reorder them freely.
   [[The Euphrates]] (*beyond the River*, sole phrase, 19:16), [[The Jordan]] (19:17), and
   [[Rabbah]] (unnamed *gate of the city* / *into the city*, 19:9, 15; [[Rehob]], [[Tob]], and
   [[Helam]] omitted) — geography of the Ammonite–Aramean war (19:1–19).
+- [[Ammon]] (final two mentions in 1 Chronicles, 20:1, 3), [[Rabbah]] (sole mention in 1
+  Chronicles, 20:1), [[Jerusalem]] (20:1, 3), [[Gezer]] (fourth and final mention, against 2
+  Samuel 21:18's [[Gob]], 20:4), and [[Gath]] (fifth and sixth/final mentions, in tension with
+  18:1's capture of Gath, 20:6, 8) — closing geography of David's foreign wars (20:1–8).

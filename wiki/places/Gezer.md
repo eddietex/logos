@@ -46,11 +46,14 @@ Source: stored WEB Joshua 10:28–43. No modern identification or dynasty is ass
 
 ### *War arose at Gezer* — 1 Chronicles 20:4 against 2 Samuel 21:18
 
-Where Samuel places Sibbecai's fight with Saph *at Gob* (2 Samuel 21:18), the Chronicles parallel has *After this, war
-arose at Gezer with the Philistines* (1 Chronicles 20:4, WEB checked; not yet ingested). Both readings are recorded on
-[[Gob]]; neither is preferred. See [[The Philistine Giants Fall]] and
-[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 2 Samuel 21:18; 1 Chronicles
-20:4 checked at bible-api.com (`translation=web`), 2026-12-09.
+Where Samuel places Sibbecai's fight with Saph *at Gob* (2 Samuel 21:18), the Chronicles parallel
+([[Rabbah Taken and the Giants of Gath]], 1 Chronicles 20:4, now ingested from stored WEB — the
+**fourth and final mention of Gezer in 1 Chronicles**, after 6:67; 7:28; 14:16) reads *After this,
+war arose at Gezer with the Philistines. Then Sibbecai the Hushathite killed Sippai, of the sons of
+the giant; and they were subdued*. Both readings are recorded on [[Gob]]; neither is preferred. See
+[[The Philistine Giants Fall]], [[Rabbah Taken and the Giants of Gath]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 2 Samuel
+21:18; 1 Chronicles 6:67; 7:28; 14:16; 20:4.
 
 ### Taken by Pharaoh, given as a wedding gift, built by Solomon — 1 Kings 9:15–17
 
@@ -98,6 +101,9 @@ WEB 2 Samuel 5:25; 1 Chronicles 14:16.
   Joseph's settlements without non-expulsion or forced-labor notices.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:16; western limit of the second
   Philistine pursuit (*from Gibeon even to Gezer*).
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:4; *war arose at Gezer with the
+  Philistines*, where Sibbecai kills Sippai *and they were subdued* (against 2 Samuel 21:18's
+  [[Gob]]; fourth and final mention of Gezer in 1 Chronicles).
 
 ## Related places
 - [[Lachish]]
@@ -111,3 +117,5 @@ WEB 2 Samuel 5:25; 1 Chronicles 14:16.
   [[David Defeats the Philistines in the Valley of Rephaim]]; *from Gibeon even to Gezer* — 1
   Chronicles 14:16, [[David's House and the Philistines Defeated]]
 - Taken and burned by Pharaoh, its Canaanites killed; given to Pharaoh's daughter; built by Solomon — 1 Kings 9:15–17, [[Solomon's Cities, Forced Labor, and Fleet]].
+- War with the Philistines; Sibbecai kills Sippai *and they were subdued* (against 2 Samuel 21:18's
+  [[Gob]]) — 1 Chronicles 20:4, [[Rabbah Taken and the Giants of Gath]].

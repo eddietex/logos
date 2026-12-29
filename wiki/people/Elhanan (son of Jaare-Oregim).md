@@ -45,14 +45,18 @@ Source: stored WEB 2 Samuel 21:19; 23:9, 24. 1 Chronicles 11:26; 20:5 checked at
 
 ## Timeline / key events
 
-- Kills Goliath the Gittite (Hebrew) or his brother (WEB; Chronicles *Lahmi*) at Gob — 2 Samuel 21:19,
-  [[The Philistine Giants Fall]]
+- Kills Goliath the Gittite (Hebrew) or his brother (WEB) at Gob (2 Samuel 21:19,
+  [[The Philistine Giants Fall]]), or as *Elhanan the son of Jair* kills [[Lahmi]] *the brother of
+  Goliath the Gittite* in an unnamed war (1 Chronicles 20:5, [[Rabbah Taken and the Giants of Gath]])
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:5, 8; *Elhanan the son of Jair*
+  (omitting *Oregim* and *the Bethlehemite*) kills [[Lahmi]] *the brother of Goliath the Gittite*.
 - [[David's Mighty Men]] — 2 Samuel 23:24; *Elhanan the son of Dodo of Bethlehem*, a namesake, not identified with him.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:19; *the Bethlehemite*; kills *Goliath the Gittite*.
 
 ## Related people
+- [[Lahmi]] — whom he kills in 1 Chronicles 20:5 (*the brother of Goliath the Gittite*)
 - [[Goliath]] — whom he kills, by the Hebrew of 21:19
 - [[David]] — who kills Goliath in 1 Samuel 17; the other Bethlehemite
 - [[David's Men]] — among whom an *Elhanan the son of Dodo of Bethlehem* is listed (23:24)

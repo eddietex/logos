@@ -13,10 +13,10 @@ tags: [connection]
 - [[The Capture of Rabbah]] — **2 Samuel 12:26–31** — Joab takes *the royal city* and *the city of waters*, and sends
   for David *lest I take the city, and it be called by my name*; David takes Rabbah, wears its king's crown, and puts its
   people to saws, picks, axes, and the brick kiln.
-- **1 Chronicles 20:1–3** *(not yet ingested; WEB checked)* — *At the time of the return of the year, at the time when
-  kings go out, Joab led out the army, and wasted the country of the children of Ammon, and came and besieged Rabbah.
-  But David stayed at Jerusalem. Joab struck Rabbah, and overthrew it. David took the crown of their king from off his
-  head …*
+- [[Rabbah Taken and the Giants of Gath]] — **1 Chronicles 20:1–3** — *At the time of the return of
+  the year, at the time when kings go out, Joab led out the army, and wasted the country of the
+  children of Ammon, and came and besieged Rabbah. But David stayed at Jerusalem. Joab struck
+  Rabbah, and overthrew it. David took the crown of their king from off his head …* (stored WEB)
 
 ## Analysis
 
@@ -57,9 +57,15 @@ is earlier, or whether one is a copying slip for the other, the texts do not say
 2 Samuel 21:18–22 (WEB checked, 20:4–8 recalled in outline). Samuel's chapters 13–20, Amnon, Absalom, and Sheba, are not
 between them. See [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]].
 
-**Now ingested.** 2 Samuel 21:15–22 is [[The Philistine Giants Fall]]. 1 Chronicles 20:4–8 has since been checked in the
-WEB (2026-12-09): it opens *After this* and runs from Rabbah straight to the giants, without Samuel's first episode (David
-faint, Ishbibenob, the oath). See [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
+**Now ingested.** Both 2 Samuel 21:15–22 ([[The Philistine Giants Fall]]) and 1 Chronicles 20:1–8
+([[Rabbah Taken and the Giants of Gath]]) are now ingested from stored WEB. In Chronicles,
+omitting Bathsheba and Uriah puts 19:3's false accusation (*to overthrow*) directly ahead of
+20:1's *Joab struck Rabbah, and overthrew it* (the book's only two occurrences of the verb), leaves
+zero divine names across chapter 20, sets 20:2's *talent of gold* beside 19:6's *one thousand
+talents of silver* and David's later temple gifts (see
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]]), and runs
+straight into the three Philistine giants without David's fainting, Ishbibenob, or the oath. See
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
 
 ## Significance
 
@@ -68,6 +74,5 @@ faint, Ishbibenob, the oath). See [[The Giants of Gath - 2 Samuel 21.15-22 and 1
 - [[Slavery and Servitude]] — *put* or *sawed*: labor or death
 - [[Sin]] — the story of David's sin, which Samuel sets inside the siege and Chronicles leaves out
 
-Sources: stored WEB 2 Samuel 11:1; 12:26–31; 21:18–22. WEB 1 Chronicles 20:1–3 checked at bible-api.com
-(`translation=web`), 2026-12-09; 1 Chronicles 3:5; 20:4–8 and the absence of the Bathsheba story from the rest of
-1 Chronicles recalled, not checked. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `1Chr`, 2026-12-09.
+Sources: stored WEB 2 Samuel 11:1; 12:26–31; 21:18–22; 1 Chronicles 3:5; 19:3, 6; 20:1–8. Hebrew
+WLC (OpenScriptures morphhb), files `2Sam` and `1Chr`, 2026-12-09.

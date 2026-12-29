@@ -46,8 +46,9 @@ changes from *šiqquṣ* (11:5) to *tôʿēḇâ*. It is his last appearance by 
 
 ## Timeline / key events
 
-- 2 Samuel 12:30 — possibly the god whose crown David took at Rabbah, if *malkām* is read *Milcom* (the WEB has *their
-  king*). [[The Capture of Rabbah]]
+- 2 Samuel 12:30; 1 Chronicles 20:2 — possibly the god whose crown David took at Rabbah, if
+  *malkām* is read *Milcom* (the WEB has *their king*). [[The Capture of Rabbah]];
+  [[Rabbah Taken and the Giants of Gath]]
 - 1 Kings 11:5 — Solomon *went after* him. [[Solomon's Wives Turn His Heart]]
 - 1 Kings 11:33 — named in Ahijah's charge, *Milcom the god of the children of Ammon*. [[Ahijah's Torn Garment]]
 - 2 Kings 23:13 — his high place before Jerusalem defiled by Josiah. [[Josiah's Reform]]
@@ -56,6 +57,8 @@ changes from *šiqquṣ* (11:5) to *tôʿēḇâ*. It is his last appearance by 
 
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:5; *Milcom the abomination of the Ammonites*.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; *the crown of their king*, or of Milcom (undecided).
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:2; *the crown of their king*, or of
+  Milcom (undecided; WEB follows *their king*).
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Milcom the god of the children of Ammon*, the name of 11:5 and not
   11:7's *Molech*.
 - [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*, his high place defiled.

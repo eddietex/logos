@@ -220,6 +220,8 @@ and [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]]. Sourc
   12:1–22, [[Those Who Came to David at Ziklag]]
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:8; *by the hand of David, and by the
+  hand of his servants* (crediting Sibbecai, Elhanan, and Jonathan for the three Gath giants).
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; *his helpers in war*, *captains of
   the band*, and daily arrivals growing into *a great army, like God's army* (scale tension against
   1 Samuel's 600 men flagged).

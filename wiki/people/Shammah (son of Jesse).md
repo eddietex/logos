@@ -59,10 +59,14 @@ taken as one man by the lists' order; see
 - Presumably among *his brothers* who go down to David at the cave of Adullam — 1 Samuel 22:1. [[The Cave of Adullam]]
 
 - Named as father of Jonadab — 2 Samuel 13:3, [[Amnon and Tamar]]; again 13:32, [[Absalom Kills Amnon]].
-- Named as father of Jonathan, who kills the six-fingered man of Gath — 2 Samuel 21:21, [[The Philistine Giants Fall]].
+- Named as father of Jonathan, who kills the six-fingered man of Gath — 2 Samuel 21:21,
+  [[The Philistine Giants Fall]]; as *Shimea David's brother* in 1 Chronicles 20:7,
+  [[Rabbah Taken and the Giants of Gath]].
 - *Shimea the third* — 1 Chronicles 2:13, — [[The Sons of Israel and the Line to David]]
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:7; *Shimea David's brother*, father of
+  Jonathan who kills the six-fingered giant at Gath.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:21; *Shimei* (kethiv), *Shimeah* (qere), *David's brother*, Jonathan's father.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:32; *Jonadab, the son of Shimeah, David's brother*.
 - [[Amnon and Tamar]] — 2 Samuel 13:3; *Shimeah, David's brother*, Jonadab's father.

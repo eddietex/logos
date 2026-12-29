@@ -1718,6 +1718,12 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
   reinforcements under *Shophach*, until Hadadezer's servants submit to David and *The Syrians
   would not help the children of Ammon any more* (final *Syrians* mentions in 1 Chronicles). See
   [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–8; final Ammonite (20:1, 3) and
+  Philistine (20:4–5) mentions in 1 Chronicles: Ammon's country wasted, Rabbah overthrown, and
+  three champions *born to the giant in Gath* (WLC *the Rephaim* at 20:4) slain at Gezer, in an
+  unnamed battle, and at Gath. See
+  [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]] and
+  [[The Nephilim and the Giants of Canaan]].
 
 ## Related themes
 

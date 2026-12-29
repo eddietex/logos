@@ -1385,6 +1385,10 @@ Deuteronomy 7:5, 25; 2 Samuel 5:21; 1 Chronicles 10:10; 14:12; 16:25–26; 21:26
   Samuel 7:23's *and their gods* from the exodus sentence (*in driving out nations from before
   your people*, 17:21). See
   [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]].
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:2; *the crown of their king* (*ʿăṭereṯ
+  malkām*), where the consonants *mlkm* allow reading [[Milcom]], Ammon's god (undecided; WEB
+  follows *their king*). See
+  [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]].
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

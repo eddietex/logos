@@ -572,6 +572,11 @@ Deuteronomy 7:5, 25; 2 Samuel 5:17–25; 1 Chronicles 10:10; 14:8–16.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:1, 11; defeated and subdued (first of
   three *subdued* uses in 1 Chronicles), losing *Gath and its towns* (replacing 2 Samuel 8:1's
   *bridle of the mother city*), and listed among the nations whose silver and gold David dedicated.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:4–8; final two *Philistines* mentions
+  in 1 Chronicles (of 23 total): war *at Gezer* (Sibbecai kills Sippai, *and they were subdued*),
+  unnamed war (Elhanan kills [[Lahmi]] *the brother of Goliath the Gittite*), and war *at Gath*
+  (Jonathan kills the six-fingered giant who *defied Israel*); three champions *born to the giant
+  in Gath* fall *by the hand of David, and by the hand of his servants* (omitting Ishbibenob).
 
 ## Related people
 

@@ -832,6 +832,9 @@ tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1�
   taken from Hadadezer's servants.
 - [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:15; *Then Joab came to Jerusalem* after
   the first battle against Ammon and Aram.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1, 3; *But David stayed at Jerusalem*
+  while Joab overthrows Rabbah (with no Bathsheba episode and no journey out narrated), and *Then
+  David and all the people returned to Jerusalem*.
 
 ## Related places
 

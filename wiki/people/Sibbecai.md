@@ -45,12 +45,15 @@ other Hushathite appears in either list. See [[David's Mighty Men]],
 
 ## Timeline / key events
 
-- Kills Saph at Gob — 2 Samuel 21:18, [[The Philistine Giants Fall]]
+- Kills Saph at Gob (2 Samuel 21:18, [[The Philistine Giants Fall]]) or *Sippai* at Gezer, *and
+  they were subdued* (1 Chronicles 20:4, [[Rabbah Taken and the Giants of Gath]])
 - Possibly *Mebunnai the Hushathite* among the Thirty — 2 Samuel 23:27, [[David's Mighty Men]];
   explicitly *Sibbecai the Hushathite* — 1 Chronicles 11:29, [[The Mighty Men Who Strengthened David]]
 - Captain of the eighth month (1 Chronicles 27:11) — *not yet ingested*
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:4, 8; *Sibbecai the Hushathite killed
+  Sippai, of the sons of the giant; and they were subdued* at Gezer.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:29; *Sibbecai the Hushathite*,
   standing in *Mebunnai*'s slot of 2 Samuel 23:27.
 - [[David's Mighty Men]] — 2 Samuel 23:27; *Mebunnai the Hushathite*, if the same man.

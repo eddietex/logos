@@ -2743,6 +2743,13 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   service directly to David (*made peace with David, and served him*, 19:19). See
   [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] and
   [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–2, 8; opens *at the time when kings
+  go out* with *But David stayed at Jerusalem* (retaining the seam while omitting Bathsheba and
+  Joab's summons), sets *the crown of their king* (or [[Milcom]], *a talent of gold*, sole *crown*
+  in 1 Chronicles) on David's head, and credits three Gath giants' fall *by the hand of David, and
+  by the hand of his servants* (omitting David's fainting and the *lamp of Israel* oath). See
+  [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] and
+  [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]].
 
 ## Related themes
 

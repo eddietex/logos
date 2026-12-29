@@ -2173,6 +2173,15 @@ WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
   battle in array himself (19:17), and kills 7,000 chariots, 40,000 footmen, and *Shophach*
   (against 2 Samuel 10:18's 700 charioteers and 40,000 horsemen). See
   [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–8; closes David's foreign wars in 1
+  Chronicles without naming *Yahweh* or *God* once: Joab wastes Ammon and overthrows Rabbah *at
+  the time of the return of the year, at the time when kings go out* (omitting Bathsheba and
+  Uriah), David cuts Ammon's cities with saws, iron picks, and axes, and three Philistine wars
+  kill *Sippai* at Gezer (*and they were subdued*, third of four *subdue*/*subdued* uses),
+  [[Lahmi]] *the brother of Goliath the Gittite*, and the six-fingered giant who *defied Israel* at
+  Gath (omitting Ishbibenob and David's fainting). See
+  [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] and
+  [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
 
 ## Related themes
 

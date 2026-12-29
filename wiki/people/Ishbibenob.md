@@ -23,10 +23,12 @@ reading of it. Three hundred shekels of bronze is half the weight of Goliath's i
 with a new sword* is *ḥāḡûr ḥăḏāšâ*, *girded with a new* (feminine) *—*: the Hebrew has no noun, and the WEB supplies
 *sword*.
 
-He is not in the Chronicles parallel (1 Chronicles 20:4–8, WEB checked), which begins with Sippai. See
-[[The Philistine Giants Fall]] and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB
-1 Samuel 17:7; 21:9; 2 Samuel 21:15–17; 1 Chronicles 20:4–8 checked at bible-api.com (`translation=web`), 2026-12-09.
-Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+He is omitted completely from the Chronicles parallel ([[Rabbah Taken and the Giants of Gath]],
+1 Chronicles 20:4–8, now ingested from stored WEB), which begins with Sibbecai killing *Sippai* at
+Gezer and drops David's fainting, Abishai's rescue, and the *lamp of Israel* oath. See
+[[The Philistine Giants Fall]], [[Rabbah Taken and the Giants of Gath]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 1 Samuel
+17:7; 21:9; 2 Samuel 21:15–17; 1 Chronicles 20:4–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 

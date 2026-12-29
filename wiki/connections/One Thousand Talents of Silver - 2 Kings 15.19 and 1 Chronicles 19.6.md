@@ -49,11 +49,13 @@ of an adult male (Leviticus 27:3); it keeps him on the throne for ten years, yet
 generation his successor's killer watches Assyria carry Galilee and Naphtali into exile (2 Kings
 15:29).
 
-**First talent in 1 Chronicles.** In 1 Chronicles itself, 19:6 is the **first of ten occurrences
-of *talent* / *talents*** across the book (19:6; 20:2; 22:14; 29:4, 7). The sequence moves from
-a hostile nation spending *one thousand talents of silver* on hired war chariots (19:6) and
-losing its *talent of gold* crown at Rabbah (20:2) to David and Israel's leaders pouring vastly
-greater talents of gold and silver into the building of Yahweh's house (22:14; 29:4, 7).
+**First talent in 1 Chronicles.** In 1 Chronicles itself, 19:6 is the **first of five verse-clusters
+of *talent* / *talents*** across the book (19:6; 20:2; 22:14; 29:4, 7). The sequence moves from a
+hostile nation spending *one thousand talents of silver* on hired war chariots (19:6) and losing
+its *talent of gold* crown at Rabbah (20:2, [[Rabbah Taken and the Giants of Gath]]; see
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]]) to David
+and Israel's leaders pouring vastly greater talents of gold and silver into the building of
+Yahweh's house (22:14; 29:4, 7).
 
 ## Significance
 

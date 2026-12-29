@@ -281,6 +281,8 @@ adopted. See [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 C
 
 ## Cross-references
 - [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]]
+- [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]] — *a
+  talent of gold* beside the tabernacle lampstand and David's Rabbah crown
 - [[A Name Changed by the Overlord - Genesis 41.45, 2 Kings 23.34, 24.17, and Daniel 1.7]]
 - [[The Taskmaster's Verb - Exodus 3.7, 5.6-14, 2 Kings 23.35, and Isaiah 14.4]]
 - [[At the Commandment of Yahweh - Numbers 9.18-23, Deuteronomy 34.5, and 2 Kings 24.3]]

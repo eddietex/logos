@@ -53,9 +53,14 @@ valley at Jerusalem (2 Samuel 5:18, 22), and the Chronicles parallel writes *hā
 text does not say; some translations print *Rapha* as a name (recalled, not checked). The formula follows the Anakim's,
 *the children of Anak* (*yəlîḏê hāʿănāq*, Numbers 13:22, 28; Joshua 15:14), and the city is Gath, where Joshua left
 *some* of the Anakim (Joshua 11:22). The wiki records the shared lemma; it does not assert that the four are of the
-same descent as Og or the Emim. See [[The Philistine Giants Fall]] and
-[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers 13:22, 28; Joshua 11:22;
-15:14; 2 Samuel 5:18, 22; 21:15–22. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+same descent as Og or the Emim. [[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:4–8, now
+ingested from stored WEB) explicitly places *Sippai* among *the sons of the giant* (WLC
+*hārəp̄āʾîm*, *the Rephaim*, 20:4) and credits [[Lahmi]] and [[The Six-Fingered Man of Gath]] to
+*the giant in Gath* (WLC *hārāp̄āʾ*, 20:6, 8) — three champions rather than four (omitting
+[[Ishbibenob]]). See [[The Philistine Giants Fall]], [[Rabbah Taken and the Giants of Gath]], and
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers
+13:22, 28; Joshua 11:22; 15:14; 2 Samuel 5:18, 22; 21:15–22; 1 Chronicles 20:4–8. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 
@@ -63,6 +68,8 @@ same descent as Og or the Emim. See [[The Philistine Giants Fall]] and
 - Joshua 12:4 — Og as their remnant.
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:4, 6, 8; *the giant* (WLC *hārəp̄āʾîm*
+  at 20:4; *hārāp̄āʾ* at 20:6, 8), father of the three Gath champions.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:16, 18, 20, 22; *hārāp̄â*, *the giant*, the same lemma.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
@@ -73,8 +80,8 @@ same descent as Og or the Emim. See [[The Philistine Giants Fall]] and
 
 ## Related people
 - [[The Anakim]] — comparison for the tall peoples; no common genealogy asserted.
-- [[Ishbibenob]], [[Saph]], [[Goliath]], and [[The Six-Fingered Man of Gath]] — *born to the giant in Gath*
-  (2 Samuel 21:22)
+- [[Ishbibenob]], [[Saph]], [[Goliath]], [[Lahmi]], and [[The Six-Fingered Man of Gath]] — *born to
+  the giant in Gath* (2 Samuel 21:22; 1 Chronicles 20:4–8)
 
 ## Themes associated
 - [[The Nations]]

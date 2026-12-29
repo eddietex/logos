@@ -1052,6 +1052,11 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:19; *the servants of Hadadezer*
   (dropping 2 Samuel 10:19's *all the kings*) *made peace with David, and served him* (sole
   *served him* in 1 Chronicles, personalizing Samuel's *served them*).
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:3, 8; David brings out Rabbah's people
+  and *had them cut* (WLC *wayyāśar*, *sawed*, against 2 Samuel 12:31's *wayyāśem*, *put*, which
+  allows forced labor) *with saws, with iron picks, and with axes* (no brick kiln) across all
+  Ammonite cities; Gath's giants fall *by the hand of David, and by the hand of his servants*. See
+  [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]].
 
 ## Related themes
 

@@ -20,6 +20,9 @@ tags: [connection]
 - Joshua 14:12–15; 15:13–14 *(not yet ingested)* — Caleb and the Anakim at Hebron
 - [[Goliath Defies Israel]] — 1 Samuel 17:4–7; Goliath of Gath, six cubits and a span
 - [[The Philistine Giants Fall]] — 2 Samuel 21:15–22; the last four *"born to the giant in Gath"*
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:4–8; three champions ([[Saph]] /
+  *Sippai*, [[Lahmi]], and [[The Six-Fingered Man of Gath]]) *"born to the giant in Gath"*, writing
+  *the Rephaim* outright at 20:4 and *ʾîš middâ* (*man of great stature*) at 20:6
 
 ## Analysis
 
@@ -47,9 +50,12 @@ which morphhb files under the lemma of *Rephaim*; Chronicles writes *hārəp̄ā
 bronze (21:16), and a man *of great stature* with six fingers on each hand and six toes on each foot (21:20); Chronicles
 calls him *ʾîš middâ*, the spies' word, *men of great stature* (Numbers 13:32). They are killed by four of David's men,
 and the summary credits *the hand of David, and … the hand of his servants*. See [[The Philistine Giants Fall]],
-[[The Rephaim]], and [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers
-13:22, 28, 32; Joshua 15:14; 2 Samuel 21:15–22; 1 Chronicles 20:4–8 checked at bible-api.com. Hebrew WLC
-(OpenScriptures morphhb), 2026-12-09.
+[[The Rephaim]], [[Lahmi]], and [[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:4–8, now
+ingested from stored WEB — naming three champions rather than four, omitting [[Ishbibenob]], and
+closing 1 Chronicles' Philistine wars). See
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB Numbers
+13:22, 28, 32; Joshua 15:14; 2 Samuel 21:15–22; 1 Chronicles 20:4–8. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-09.
 
 ### Possession without merit — Deuteronomy 9:1–6
 

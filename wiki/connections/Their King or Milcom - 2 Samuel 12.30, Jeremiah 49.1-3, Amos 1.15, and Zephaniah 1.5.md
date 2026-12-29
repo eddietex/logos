@@ -8,7 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[The Capture of Rabbah]] — **2 Samuel 12:30** — *He took the crown of their king from off his head* (*ʿăṭereṯ
-  malkām*, WLC); parallel 1 Chronicles 20:2, the same words
+  malkām*, WLC); parallel [[Rabbah Taken and the Giants of Gath]] (**1 Chronicles 20:2**), the same
+  words (stored WEB)
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:5**; and **11:33** — *Milcom the abomination of the Ammonites*;
   *Milcom the god of the children of Ammon* (*milkōm*, WLC)
 - [[Solomon's Wives Turn His Heart]] — **1 Kings 11:7** — *Molech the abomination of the children of Ammon* (*mōleḵ*, WLC)
@@ -74,3 +75,13 @@ abomination of the children of Ammon*, defiled by Josiah (23:13). It lists the h
 where 11:7 has Molech, and calls him *tôʿēḇâ* where 11:5 had *šiqquṣ*. Zephaniah's *those who … swear by Malcam*
 (Zephaniah 1:5), dated to the same king, is the same consonants. Source: stored WEB 1 Kings 11:5, 7; 2 Kings 23:13. WEB
 Zephaniah 1:5 checked at bible-api.com, 2026-12-14.
+
+### 1 Chronicles 20:2 now ingested
+
+[[Rabbah Taken and the Giants of Gath]] repeats *the crown of their king* (*ʿăṭereṯ malkām*)
+weighing *a talent of gold* with *precious stones* set on David's head (1 Chronicles 20:2, stored
+WEB), leaving the *their king* vs. [[Milcom]] ambiguity unchanged. Like 2 Samuel, Chronicles does
+not name the Ammonite king in 20:2 (though [[Hanun (son of Nahash)]] is last named at 19:6) and
+never names Milcom. See
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]]. Source:
+stored WEB 1 Chronicles 19:6; 20:2.

@@ -202,8 +202,11 @@ after the fall of Rabbah (1 Chronicles 20:1–3, 4–8), without Samuel's chapte
 - [[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]] — *ḥārap̄*
 - [[David's Song of Deliverance]] (2 Samuel 22:11, 29) — *he flew*; *you are my lamp, Yahweh*
 - [[David's Mighty Men]] (2 Samuel 23:9, 24, 27) — *when they defied the Philistines*; Elhanan son of Dodo; Mebunnai the Hushathite
-- 1 Chronicles 4:4; 11:23, 26, 29; 20:4–8; 27:11 *(not yet ingested; WEB checked)* — Hushah; Benaiah's Egyptian; the
-  mighty men; the parallel; Sibbecai's division
+- [[The Clans of Judah and the Prayer of Jabez]] (1 Chronicles 4:4),
+  [[The Mighty Men Who Strengthened David]] (1 Chronicles 11:23, 26, 29), and
+  [[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:4–8) — Hushah; Benaiah's Egyptian; the
+  mighty men; the parallel (with [[Lahmi]] named in 20:5). 1 Chronicles 27:11 *(not yet ingested;
+  WEB checked)* — Sibbecai's division
 - [[Ahijah's Torn Garment]] (1 Kings 11:36) — *a lamp always*
 
 ## Notes

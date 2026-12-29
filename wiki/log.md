@@ -44885,3 +44885,94 @@ in [[The War with Ammon and Aram]],
 [[Made Odious - Baash from Shechem to Absalom]], and [[Menahem, Pekahiah, and Pekah]]. WLC was
 not newly consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 20.1-8 — Rabbah Taken and the Giants of Gath
+
+Unattended ingest (`/ingest auto`) of 1 Chronicles 20:1–8 from stored WEB
+`raw/bible/1 Chronicles.md`.
+
+Pages created (3):
+- Passage: [[Rabbah Taken and the Giants of Gath]] (`wiki/passages/1 Chronicles/Rabbah Taken and the Giants of Gath.md`)
+- Person: [[Lahmi]] (`wiki/people/Lahmi.md`)
+- Connection: [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]]
+  (`wiki/connections/A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33.md`)
+
+Pages revised (56, plus `wiki/log.md`):
+- Book: [[1 Chronicles]] (Overview, Pericopes checked 36 / 52, Key themes, Key people, Key places)
+- Passages (3): [[The Capture of Rabbah]] (resolved `(not yet ingested)` parallel link and linked
+  new talent-of-gold connection), [[The Philistine Giants Fall]] (resolved Chronicles parallel
+  links and linked [[Lahmi]]), [[Jehoahaz and Jehoiakim]] (linked new talent-of-gold connection)
+- Connections (11): [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+  [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]],
+  [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]],
+  [[At the Return of the Year - 2 Samuel 11.1 and 1 Kings 20.22-26]],
+  [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]],
+  [[The Nephilim and the Giants of Canaan]],
+  [[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]],
+  [[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]],
+  [[Ammon Protected and Ammonite Land Allotted]],
+  [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]], and
+  [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]
+- People (15): [[David]], [[Joab]], [[Hanun (son of Nahash)]], [[Milcom]], [[Sibbecai]],
+  [[Saph]], [[Elhanan (son of Jaare-Oregim)]], [[Goliath]], [[The Six-Fingered Man of Gath]],
+  [[Jonathan (son of Shimeah)]], [[Shammah (son of Jesse)]], [[The Rephaim]], [[The Philistines]],
+  [[David's Men]], plus parallel-omission link update on [[Ishbibenob]]
+- Places (6): [[Ammon]], [[Rabbah]], [[Jerusalem]], [[Gezer]], [[Gath]], plus parallel-omission
+  link update on [[Gob]]
+- Themes (8): [[War]], [[Kingship and Empire]], [[Wealth and Possessions]],
+  [[Slavery and Servitude]], [[Idolatry]], [[The Nations]], [[Land and Sojourning]], and
+  [[Brotherhood]]
+- Indexes (12): `wiki/books/index.md` (36 / 52), `wiki/connections/Connections Index A-C.md`,
+  `D-H.md`, `I-N.md`, `O-S.md`, `T-Z.md`, `wiki/people/People Index A-E.md`, `F-M.md`, `N-Z.md`,
+  `wiki/places/index.md`, `wiki/themes/index.md`, `wiki/index.md` (720 passages · 723 people ·
+  731 places · 88 themes · 1581 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Suture of 2 Samuel 11:1 and 12:26–31 (20:1–3).** Chronicles omits Bathsheba, Uriah, Nathan,
+  Joab's *city of waters* message, and David's journey to Rabbah, yet keeps *But David stayed at
+  Jerusalem* (20:1) right before David takes Ammon's crown (20:2) and *returned to Jerusalem*
+  (20:3), while placing Joab *overthrew it* (20:1) directly after the Ammonite princes' false
+  charge *to overthrow* (19:3 — the book's only two occurrences of the verb).
+- ***Their king* vs. [[Milcom]] (20:2) and labor vs. execution (20:3).** *ʿĂṭereṯ malkām* (*a
+  talent of gold* with *precious stones*) leaves the *their king* (unnamed; Hanun last named at
+  19:6) vs. *Milcom* reading open; *had them cut* (WLC *wayyāśar*, *sawed*) *with saws, with iron
+  picks, and with axes* (WLC *məḡērôṯ*, *saws*; no brick kiln) contrasts with 2 Samuel 12:31's
+  *wayyāśem* (*put*) and brick kiln, beside Deuteronomy 2:19's prohibition against taking Ammon's
+  land.
+- **Goliath vs. [[Lahmi]] (20:5 vs. 2 Samuel 21:19 vs. 1 Samuel 17).** 1 Samuel 17:50–51 has
+  David kill Goliath; WLC 2 Samuel 21:19 has *Elhanan the son of Jaare-Oregim the Bethlehemite*
+  kill *Goliath the Gittite* (WEB supplies *brother* from Chronicles); 1 Chronicles 20:5 has
+  *Elhanan the son of Jair* kill *Lahmi the brother of Goliath the Gittite* (sole mention of
+  Goliath in 1 Chronicles). All three witnesses stand recorded without harmonizing.
+- **Three vs. four champions, *Gezer* vs. *Gob*, and internal Gath tension (20:4–8).** Chronicles
+  leaps over 2 Samuel 13–21:17 (omitting David's fainting, [[Ishbibenob]], [[Abishai]]'s rescue,
+  and the *lamp of Israel* oath), moves Sibbecai's kill from [[Gob]] to [[Gezer]] (*Sippai*, WLC
+  *the Rephaim*, *and they were subdued*), drops *four* (*These*, 20:8), keeps *by the hand of
+  David, and by the hand of his servants* although David kills none of the three, and narrates
+  ongoing Philistine warfare *at Gath* (20:6, 8) two chapters after 18:1 said David *took Gath
+  and its towns out of the hand of the Philistines*.
+- **Zero divine names and closing foreign-war markers.** Neither *Yahweh* nor *God* appears in
+  chapter 20 (extending a 16-verse gap from 19:13 to 21:3); 20:1–8 holds the final mentions of
+  *Ammon*, *Philistines*, *Gezer*, *Gath*, and *Gittite* in 1 Chronicles, the sole mentions of
+  *Rabbah*, *crown*, *Sippai*, *Lahmi*, *Goliath*, *fingers*, *toes*, and *defied*, the second
+  *talent* cluster (after 19:6) and first *precious stones* and *plunder* uses ahead of 26:27 and
+  29:2–8, and the third of four *subdue*/*subdued* statements (17:10; 18:1; 20:4; 22:18).
+
+Judgment calls: boundary 20:1–8 and title *Rabbah Taken and the Giants of Gath* kept as planned on
+[[1 Chronicles]] with no title collision. [[Lahmi]] created as a person page matching
+[[Ishbibenob]], [[Saph]], [[Goliath]], and [[The Six-Fingered Man of Gath]]; *Jair* (Elhanan's
+father, 20:5) receives no separate page (matching *Jaare-Oregim* and kept distinct from
+[[Jair (son of Manasseh)]] and [[Jair (the Gileadite)]]).
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]] created
+as a verbal-parallel connection across the stored WEB corpus.
+
+Sources: stored WEB Exodus 25:39; 37:24; Deuteronomy 2:19; Judges 3:30; 8:28; 11:33; 1 Samuel
+7:13; 17:4–10, 25, 50–51; 2 Samuel 11:1; 12:26–31; 21:15–22; 1 Kings 11:5, 33; 2 Kings 23:13, 33;
+1 Chronicles 6:67, 69; 7:21, 28; 8:13; 11:23, 26, 29; 13:13; 14:16; 17:10; 18:1, 11; 19:3, 6, 13;
+20:1–8; 21:1–3; 22:14, 18; 23:4; 26:27; 27:1–15; 29:2, 4, 7–8. Verified Hebrew WLC readings rely
+on previously verified notes in [[The Capture of Rabbah]], [[The Philistine Giants Fall]],
+[[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]],
+[[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]], and
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]]; WLC was not newly consulted in this
+pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

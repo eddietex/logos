@@ -831,6 +831,9 @@ from Shihor to the entrance of Hamath (13:5). Source: stored WEB 1 Chronicles 12
   front against Ammon *into the hand of Abishai his brother* with a pact of mutual rescue (*If the
   Syrians are too strong for me, then you are to help me; but if the children of Ammon are too
   strong for you, then I will help you*), and Ammon flees before *Abishai his brother*.
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:5, 7; *Lahmi the brother of Goliath
+  the Gittite* (present in Chronicles against WLC 2 Samuel 21:19, which omits *brother*) and
+  *Jonathan the son of Shimea David's brother* killing the six-fingered giant who *defied Israel*.
 
 ## Related themes
 

@@ -1754,6 +1754,11 @@ at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Da
   *talent*/*talents* uses in 1 Chronicles, ahead of 20:2; 22:14; 29:4, 7) to hire 32,000 Aramean
   chariots and Maacah's king. See
   [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:2; David finds Rabbah's crown to weigh
+  *a talent of gold* (second talent cluster after 19:6, ahead of 22:14; 29:4, 7), set with
+  *precious stones* (first of three uses in 1 Chronicles ahead of 29:2, 8), and brings out *very
+  much plunder* (first of two *plunder* uses ahead of 26:27). See
+  [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]].
 
 ## Related themes
 

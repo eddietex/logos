@@ -27,15 +27,20 @@ does what the youngest brother did in the valley of Elah.
 [[Jonathan (son of Abiathar)]], and [[Jonathan (son of Gershom)]] are other men. The qualifier follows his brother's
 page.
 
-See [[The Philistine Giants Fall]] and [[The Six-Fingered Man of Gath]]. Source: stored WEB 1 Samuel 16:9; 17:25;
-2 Samuel 13:3; 21:20–21. 1 Chronicles 2:13; 20:7 checked at bible-api.com (`translation=web`). Hebrew WLC
-(OpenScriptures morphhb), 2026-12-09.
+See [[The Philistine Giants Fall]], [[Rabbah Taken and the Giants of Gath]] (1 Chronicles 20:7–8,
+now ingested from stored WEB — *Jonathan the son of Shimea David's brother* kills the six-fingered
+giant who *defied Israel*, the sole *defied* in 1 Chronicles), and
+[[The Six-Fingered Man of Gath]]. Source: stored WEB 1 Samuel 16:9; 17:25; 2 Samuel 13:3; 21:20–21;
+1 Chronicles 2:13; 20:7–8. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 
-- Kills the six-fingered man at Gath — 2 Samuel 21:20–21, [[The Philistine Giants Fall]]
+- Kills the six-fingered man at Gath — 2 Samuel 21:20–21, [[The Philistine Giants Fall]];
+  1 Chronicles 20:6–7, [[Rabbah Taken and the Giants of Gath]]
 
 ## Appears in
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:7–8; *Jonathan the son of Shimea
+  David's brother* kills the six-fingered giant at Gath.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:21; *Jonathan the son of Shimei* (qere *Shimeah*), *David's brother*.
 
 ## Related people

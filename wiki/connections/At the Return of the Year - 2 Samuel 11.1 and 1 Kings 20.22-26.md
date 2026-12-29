@@ -12,8 +12,8 @@ tags: [connection]
 - [[Ahab's Wars with Ben Hadad]] — **1 Kings 20:12, 16, 22, 26** — Ben Hadad *drinking … in the pavilions*; *at the
   return of the year the king of Syria will come up against you*; *At the return of the year, Ben Hadad mustered the
   Syrians*
-- **1 Chronicles 20:1** *(not yet ingested; WEB checked)* — the parallel to 2 Samuel 11:1, *At the time of the return of
-  the year, at the time when kings go out*
+- [[Rabbah Taken and the Giants of Gath]] — **1 Chronicles 20:1** — the parallel to 2 Samuel 11:1,
+  *At the time of the return of the year, at the time when kings go out* (stored WEB)
 - **2 Chronicles 36:10** *(not yet ingested)* — *at the return of the year*, when Nebuchadnezzar sends for Jehoiachin
   (WLC; WEB not quoted)
 
@@ -47,7 +47,7 @@ Both chapters open a season of war with a king who is not where the fighting is 
 pavilion — and in both the cost falls on others. See [[War]], [[Kingship and Empire]], and
 [[Drinking Himself Drunk - 1 Kings 16.9, 20.16, and Joel 1.5]].
 
-Sources: stored WEB 2 Samuel 11:1, 11, 13; 1 Kings 20:12, 16, 22, 26. WEB 1 Chronicles 20:1 checked at bible-api.com
-(`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: *təšûḇâ* (8666) with
+Sources: stored WEB 2 Samuel 11:1, 11, 13; 1 Kings 20:12, 16, 22, 26; 1 Chronicles 20:1. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: *təšûḇâ* (8666) with
 *šānâ* (8141) at 2 Samuel 11:1; 1 Kings 20:22, 26; 1 Chronicles 20:1; 2 Chronicles 36:10; *sukkôṯ* at 2 Samuel 11:11; 1
 Kings 20:12, 16 among others; *šākar* at 2 Samuel 11:13.

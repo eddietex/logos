@@ -183,6 +183,10 @@ to Philistine [[Gath]] or Levitical [[Gath Rimmon]] (1 Chronicles 6:69; Joshua 2
   Gath vs. Levitical Gath Rimmon left open).
 - [[David's Victories over the Nations]] — 1 Chronicles 18:1; *Gath and its towns* taken *out of
   the hand of the Philistines* (replacing 2 Samuel 8:1's *the bridle of the mother city*).
+- [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:5–8; *Goliath the Gittite* (20:5,
+  second/final *Gittite* in 1 Chronicles), war *at Gath* against the six-fingered giant (20:6–7),
+  and *These were born to the giant in Gath* (20:8 — fifth and sixth/final *Gath* mentions in 1
+  Chronicles, standing in chronological tension with 18:1's capture of Gath).
 
 ## Related places
 - [[Ekron]] — where the ark is sent next (5:10).
@@ -215,3 +219,5 @@ to Philistine [[Gath]] or Levitical [[Gath Rimmon]] (1 Chronicles 6:69; Joshua 2
   than Gath Rimmon)
 - *Gath and its towns* taken by David *out of the hand of the Philistines* — 1 Chronicles 18:1,
   [[David's Victories over the Nations]]
+- War at Gath; Jonathan kills the six-fingered giant; three champions *born to the giant in Gath*
+  (omitting Ishbibenob) — 1 Chronicles 20:4–8, [[Rabbah Taken and the Giants of Gath]]

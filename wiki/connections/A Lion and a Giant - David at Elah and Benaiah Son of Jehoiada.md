@@ -17,7 +17,8 @@ tags: [connection]
   and plucked the spear out of the Egyptian's hand, and killed him with his own spear.* (stored WEB)
 - [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:22–23** — *a man of great stature,
   five cubits high. In the Egyptian's hand was a spear like a weaver's beam* (stored WEB — sole
-  occurrence of *cubits* in 1 Chronicles, and first of two *weaver's beam* spears alongside 20:5).
+  occurrence of *cubits* in 1 Chronicles, and first of two *weaver's beam* and *man of great
+  stature* occurrences alongside [[Rabbah Taken and the Giants of Gath]], 1 Chronicles 20:5–6).
 - [[Samson's Riddle]] — **Judges 14:5–6** — *a young lion roared against him … and he tore him … and he had nothing in
   his hand* (stored WEB)
 
