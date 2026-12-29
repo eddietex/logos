@@ -26,8 +26,10 @@ Jordan. See [[David Anointed King over Judah]] and
 night, and took the body of Saul and the bodies of his sons from the wall of Beth Shan; and they came to Jabesh, and
 burned them there. They took their bones and buried them under the tamarisk tree in Jabesh, and fasted seven days*
 (31:11–13). Saul had heard the news from Jabesh and come by night to save it (11:4–11); Jabesh hears the news of Saul
-and comes by night to recover him. The burning is not explained, and 1 Chronicles 10:12 omits it and has *under the
-oak* (WEB checked; not yet ingested). David later blesses them for *this kindness to your lord* (2 Samuel 2:5) and
+and comes by night to recover him. The burning is not explained, and [[Saul Died for His Trespass]] (1 Chronicles 10:12) omits the
+night march, the wall of Beth Shan, and the burning, yet retains *buried their bones under the oak
+in Jabesh, and fasted seven days* (*oak* for *tamarisk*, without narrating Saul's rescue of Jabesh
+in 1 Samuel 11). David later blesses them for *this kindness to your lord* (2 Samuel 2:5) and
 takes the bones of Saul and Jonathan from them to the tomb of Kish (2 Samuel 21:12–14). See
 [[The Gibeonites Avenged]], [[The Death of Saul and His Sons]],
 [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]], and
@@ -90,6 +92,9 @@ twenty-one verses.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *the men of Jabesh Gilead, who had stolen them from the street of Beth
   Shan*.
 - [[Zechariah and Shallum]] — 2 Kings 15:10–14; not the town: *Shallum the son of Jabesh*, the one man of the name.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:11–12; *all Jabesh Gilead* hears all the
+  Philistines did; its valiant men recover the bodies, bury *their bones under the oak in Jabesh*
+  (omitting the night march, Beth Shan, and burning), and fast seven days.
 
 ## Related places
 - [[Gilead]] — the region it belongs to.
@@ -113,3 +118,6 @@ twenty-one verses.
   them Judah has anointed him (2 Samuel 2:4–7).
 - David takes the bones of Saul and Jonathan from its men to the tomb of Kish — 2 Samuel 21:12–14,
   [[The Gibeonites Avenged]]
+- In Chronicles, its valiant men recover Saul's and his sons' bodies and bury *their bones under
+  the oak in Jabesh*, fasting seven days (burning and Beth Shan omitted) — 1 Chronicles 10:11–12,
+  [[Saul Died for His Trespass]].

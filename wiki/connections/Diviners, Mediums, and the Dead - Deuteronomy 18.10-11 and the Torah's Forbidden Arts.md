@@ -26,6 +26,9 @@ tags: [connection]
 - [[Manasseh King of Judah]] — 2 Kings 21:6 — Manasseh *"made his son to pass through the fire, practiced sorcery, used
   enchantments, and dealt with those who had familiar spirits, and with wizards"* (stored WEB).
 - [[Why Israel Was Exiled]] — **2 Kings 17:17** — *used divination and enchantments*
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:13–14** — *and also because he asked counsel
+  of one who had a familiar spirit, to inquire, and didn’t inquire of Yahweh. Therefore he killed
+  him.* (stored WEB)
 
 ## Analysis
 
@@ -123,3 +126,13 @@ of the law* (23:24). Of the three kings who act on them in the history, Saul sen
 books. Of Deuteronomy 18:10–11's list, Manasseh's verse has five arts (21:6) and Josiah's removal names two. Source:
 stored WEB Deuteronomy 18:10–11; 1 Samuel 28:3, 7; 2 Kings 21:6; 23:24. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-14.
+
+### 1 Chronicles 10:13–14 now ingested
+
+[[Saul Died for His Trespass]] confirms the Chronicler's indictment against the stored WEB:
+without narrating Endor or naming [[The Medium of Endor]], Chronicles cites Saul's consulting *one
+who had a familiar spirit, to inquire* alongside not keeping Yahweh's word and not inquiring of
+Yahweh as the *maʿal* (*trespass*) for which Yahweh killed him and turned the kingdom over to
+David. See [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]] and
+[[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]]. Source: stored WEB 1
+Chronicles 10:13–14; Deuteronomy 18:10–11.

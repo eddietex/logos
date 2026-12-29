@@ -297,7 +297,10 @@ settled. 2:17 is the last place the book names Amasa son of Abigail.
 - **1 Chronicles 1:44** — *Bela died*, the first death in the book — [[The Sons of Esau and the Kings of Edom]]
 - **1 Chronicles 2:18–55** — Caleb's and Jerahmeel's lines; *Salma the father of Bethlehem* — [[The Clans of Hezron]]
 - **1 Chronicles 3:5** — *Bathshua the daughter of Ammiel* — [[David's Sons in Hebron and Jerusalem]]
-- **1 Chronicles 5:25; 9:1; 10:13** — *maʿal* again *(not yet ingested)*
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] (1 Chronicles 5:25),
+  [[Those Who Dwelt in Jerusalem]] (1 Chronicles 9:1), and [[Saul Died for His Trespass]]
+  (1 Chronicles 10:13) — *maʿal* again —
+  [[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]]
 - **1 Chronicles 27:18** — *Elihu, one of the brothers of David* *(not yet ingested)*
 - [[Gathered from Seven Books - The Sources of 1 Chronicles 2.1-17]]
 - [[Seven Sons or Eight - Jesse's Sons in 1 Samuel 16-17 and 1 Chronicles 2]]

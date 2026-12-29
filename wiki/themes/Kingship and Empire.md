@@ -2140,6 +2140,17 @@ lost the throne. See [[The Sons of Benjamin and the House of Saul]], [[Saul's Li
 and [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 Source: stored WEB 1 Chronicles 3:10–24; 8:29–40; 9:35–44; 10:6.
 
+### *All his house died together* and the kingdom turned — 1 Chronicles 10:1–14
+
+Skipping 1 Samuel 1–30, [[Saul Died for His Trespass]] opens Chronicles' narrative with Israel's
+first monarchy collapsing on Mount Gilboa: *So Saul died with his three sons; and all his house
+died together* (10:6, replacing 1 Samuel 31:6's *all his men*, right after 9:40–44 traced
+Jonathan's surviving line ten generations) and *Therefore he killed him, and turned the kingdom
+over to David the son of Jesse* (10:14 — bypassing Ishbosheth's reign and 2 Samuel 2–4's civil
+war). See [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]] and
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored
+WEB 1 Chronicles 9:40–44; 10:1–14; 1 Samuel 31:6; 2 Samuel 2:8–10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2567,6 +2578,8 @@ Source: stored WEB 1 Chronicles 3:10–24; 8:29–40; 9:35–44; 10:6.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; Saul's Gibeonite line repeated from
   [[Jeiel (father of Gibeon)]] through Azel's six sons directly ahead of Gilboa and 10:6's *all
   his house died together*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:1–14; Saul's kingship ends (*all his house died
+  together*, 10:6) and Yahweh turns the kingdom over to *David the son of Jesse* (10:14).
 
 ## Related themes
 

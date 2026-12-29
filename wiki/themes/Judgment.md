@@ -1751,6 +1751,17 @@ Nebuchadnezzar*), 9:1 names the moral cause under Chronicles' signature word *ma
 / trespass*) and immediately moves across the exile to *the first inhabitants* resettling their
 cities and Jerusalem (9:2–3). Source: stored WEB 1 Chronicles 6:15; 9:1–3.
 
+### *Therefore he killed him* — 1 Chronicles 10:13–14
+
+Where 1 Samuel 31 leaves Saul's death without a single word of evaluation or a mention of Yahweh,
+[[Saul Died for His Trespass]] closes Mount Gilboa with an unmistakable judicial verdict: Saul
+died *for his trespass which he committed against Yahweh* (unkept word, consulting a familiar
+spirit, not inquiring of Yahweh), and *Therefore he killed him, and turned the kingdom over to
+David the son of Jesse* (10:13–14). Yahweh's direct killing of Saul mirrors his killing of Judah's
+wicked firstborn [[Er]] at 2:3 — the only two individuals in 1 Chronicles 1–10 explicitly put to
+death by Yahweh. See [[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]].
+Source: stored WEB 1 Chronicles 2:3; 10:13–14; 1 Samuel 31:1–13.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2265,6 +2276,8 @@ cities and Jerusalem (9:2–3). Source: stored WEB 1 Chronicles 6:15; 9:1–3.
   Jerusalem away by the hand of Nebuchadnezzar* (second *Yahweh* in 1 Chronicles, both in judgment).
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1; *Judah was carried away captive to Babylon
   for their disobedience* (*maʿal*), compressing the exile into nine words before resettlement.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; explicit verdict on Saul's *maʿal* —
+  *Therefore he killed him, and turned the kingdom over to David the son of Jesse*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

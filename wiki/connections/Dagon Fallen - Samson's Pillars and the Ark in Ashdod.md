@@ -15,6 +15,8 @@ tags: [connection]
   the ground before Yahweh's ark* (5:2–3); *the head of Dagon and both the palms of his hands were cut off
   on the threshold* (5:4); *his hand is severe on us, and on Dagon our god* (5:7). (stored WEB; checked
   earlier at bible-api.com, 2026-11-16)
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:10** — *They put his armor in the house of
+  their gods, and fastened his head in the house of Dagon.* (stored WEB)
 
 ## Analysis
 
@@ -81,3 +83,11 @@ Another foreign god's house is filled for *a great sacrifice* and brought down w
 Samaria, under Jehu (2 Kings 10:19–27). *Zeḇaḥ gāḏôl* links it to Dagon's festival at Gaza (Judges 16:23). See
 [[A Great Sacrifice - Judges 16.23-30 and 2 Kings 10.18-27]] and [[Jehu Destroys the Worship of Baal]]. Source: stored
 WEB Judges 16:23–30; 2 Kings 10:19–27.
+
+### 1 Chronicles 10:10 now ingested — Saul's head in the house of Dagon
+
+[[Saul Died for His Trespass]] confirms the stored WEB of 10:10: *They put his armor in the house
+of their gods, and fastened his head in the house of Dagon* — where 1 Samuel 31:10 had *the house
+of the Ashtaroth* and *the wall of Beth Shan*. The temple where Dagon's own head fell on the
+threshold before Yahweh's ark (1 Samuel 5:4) receives Israel's fallen king's head in Chronicles'
+only mention of Dagon. Source: stored WEB 1 Samuel 5:4; 31:10; 1 Chronicles 10:10.

@@ -274,7 +274,7 @@ had declared metaphorically at Gilgal: *rebellion is as the sin of witchcraft* (
   and [[A Prophet Like Moses]] (Deuteronomy 18:9–14) — the Torah laws against mediums (*ʾôḇ*), wizards (*yiddəʿōnî*),
   diviners (*qōsēm*), and necromancers (*dōrēš ʾel-hammēṯîm*) —
   [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]]
-- 1 Chronicles 10:13–14 *(not yet ingested)* — the Chronicler's verdict that Saul died for consulting a medium *and
+- [[Saul Died for His Trespass]] (1 Chronicles 10:13–14) — the Chronicler's verdict that Saul died for consulting a medium *and
   didn't inquire of Yahweh* — [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]
 - [[Saul's Rash Oath]] (1 Samuel 14:37) and [[David Saves Keilah]] (1 Samuel 23:2–12) — Saul unanswered and David
   answered — [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]

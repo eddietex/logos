@@ -5406,6 +5406,10 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   of Israel*; *Yahweh's fire fell*; *Yahweh, he is God!*
 - [[The Drought Ends]] — 1 Kings 18:46; *Yahweh's hand was on Elijah*.
 - [[Elijah at Horeb]] — 1 Kings 19:9–18; *What are you doing here, Elijah?*; *Yahweh passed by*; not in the wind, the earthquake, or the fire; *Yet I reserved seven thousand*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; absent in 10:1–12, then named *Yahweh*
+  three times in two verses as the one transgressed against, not inquired of, who directly killed
+  Saul (*Therefore he killed him*, echoing Er at 2:3) and turned the kingdom over to David the son
+  of Jesse.
 
 ## Related people
 

@@ -14,8 +14,9 @@ tags: [connection]
   thing
   brought about from Yahweh, that he might establish his word, which Yahweh spoke by Ahijah the Shilonite to Jeroboam
   the son of Nebat.*
-- **1 Chronicles 10:14** *(not yet ingested; WEB checked)* — of Saul: *and didn't inquire of Yahweh. Therefore he killed
-  him, and turned the kingdom over to David the son of Jesse.*
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:14** *(now ingested; stored WEB)* — of Saul:
+  *and didn’t inquire of Yahweh. Therefore he killed him, and turned the kingdom over to David the
+  son of Jesse.*
 - **1 Chronicles 12:23** *(not yet ingested; WEB checked; WLC 12:24)* — *These are the numbers of the heads of those who
   were armed for war, who came to David to Hebron, to turn the kingdom of Saul to him, according to Yahweh's word.*
 
@@ -75,3 +76,13 @@ hāʾĕlōhîm* (lemma 5252, likewise only there), *from God* rather than *from 
 differ. The earlier sentence is left as written, with this note. See
 [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]. Source: stored WEB 1 Kings 12:15, 24. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Chronicles 10:14 now ingested
+
+[[Saul Died for His Trespass]] confirms the stored WEB of 10:14 at the close of Chronicles' first
+narrative chapter. By turning the kingdom directly from dead Saul *over to David the son of Jesse*
+(10:14), Chronicles skips Ishbosheth's two-year reign and the seven-and-a-half-year civil war of
+2 Samuel 2–4 (even though 1 Chronicles 3:4 already recorded David's *seven years and six months*
+in Hebron), leading straight into all Israel gathering to David at Hebron (11:1) *to turn the
+kingdom of Saul to him, according to Yahweh's word* (12:23). Source: stored WEB 1 Chronicles 3:4;
+10:13–14; 11:1; 12:23.

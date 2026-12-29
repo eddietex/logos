@@ -1137,6 +1137,17 @@ they turned to the gods of the very peoples God had already destroyed before the
 Assyrian deportation *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1
 Chronicles 5:25–26.
 
+### Philistine temples and a familiar spirit — 1 Chronicles 10:9–10, 13
+
+In [[Saul Died for His Trespass]], the Philistines carry the news of Saul's death *to their idols,
+and to the people*, put his armor *in the house of their gods* (replacing 1 Samuel 31:10's *house
+of the Ashtaroth*), and fasten his head *in the house of Dagon* (10:9–10 — unique to Chronicles).
+Then 10:13 indicts Saul himself for turning to forbidden inquiry: *because he asked counsel of one
+who had a familiar spirit, to inquire, and didn't inquire of Yahweh*. See
+[[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]] and
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]]. Source:
+stored WEB 1 Chronicles 10:9–10, 13–14; 1 Samuel 31:9–10.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1347,6 +1358,9 @@ Chronicles 5:25–26.
 - [[Josiah's Passover and Death]] — 2 Kings 23:24; familiar spirits, wizards, teraphim, idols, and abominations removed.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:25–26; *played the prostitute after the gods of the
   peoples of the land, whom God destroyed before them*, bringing Assyrian captivity.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:9–10, 13; Saul's armor in *the house of their
+  gods*, his head in *the house of Dagon*, and his own trespass in consulting *one who had a
+  familiar spirit*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

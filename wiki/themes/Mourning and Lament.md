@@ -865,6 +865,8 @@ wife, and names the newborn [[Beriah (son of Ephraim)]] *because there was troub
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:25; *in the seventh month*, a month Zechariah names as a fast.
 - [[Ephraim and Asher]] — 1 Chronicles 7:22–23; Ephraim mourns his slain sons *many days*,
   receives his brothers' comfort, and names [[Beriah (son of Ephraim)]] for *trouble with his house*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:12; the valiant men of Jabesh Gilead bury Saul
+  and his sons under the oak *and fasted seven days*.
 
 ## Related themes
 

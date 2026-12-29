@@ -20,9 +20,10 @@ son and of the man of Kiriath Jearim who kept the ark, hence the qualifier.
 Ishvi, and Malchishua* (14:49) and has no Abinadab. In
 [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33) and [[Saul's Line at Gibeon]]
 (9:39), Chronicles names *Jonathan, Malchishua, Abinadab, and Eshbaal* (placing Abinadab third,
-after Malchishua), while 1 Chronicles 10:2 repeats 1 Samuel 31:2's three slain sons (*Jonathan,
-Abinadab, and Malchishua*). Whether Abinadab is the Ishvi of 14:49 under another name, or a son
-that list leaves out, the text does not say. See [[Ishvi (son of Saul)]],
+after Malchishua), while [[Saul Died for His Trespass]] (1 Chronicles 10:2) repeats 1 Samuel
+31:2's three slain sons (*Jonathan, Abinadab, and Malchishua*) and narrates his burial *under the
+oak in Jabesh* without burning (10:12). Whether Abinadab is the Ishvi of 14:49 under another name,
+or a son that list leaves out, the text does not say. See [[Ishvi (son of Saul)]],
 [[The Death of Saul and His Sons]], and
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 
@@ -35,6 +36,8 @@ Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 
   burned, and buried at Jabesh — 31:8, 10–13.
 - Listed third of Saul's four sons in Benjamin's genealogy — 1 Chronicles 8:33,
   [[The Sons of Benjamin and the House of Saul]], and 9:39, [[Saul's Line at Gibeon]].
+- Killed on Mount Gilboa with Jonathan and Malchishua (second of the three, reversing 8:33 / 9:39)
+  and buried under the oak in Jabesh — 1 Chronicles 10:2, 6, 8, 12, [[Saul Died for His Trespass]].
 
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 6, 8, 12–13; killed on Gilboa and buried at Jabesh.
@@ -42,6 +45,8 @@ Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 
   (*Jonathan, Malchishua, Abinadab, and Eshbaal*).
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:39; third of Saul's four sons directly ahead of Mount
   Gilboa.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:2, 6, 8, 12; killed on Gilboa (*Jonathan,
+  Abinadab, and Malchishua*) and buried under the oak in Jabesh.
 
 ## Related people
 - [[Saul]] — his father

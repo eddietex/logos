@@ -16,6 +16,10 @@ tags: [connection]
   head, stripped off his armor, and sent into the land of the Philistines all around, to carry the news to the house of
   their idols, and to the people* (9); *They put his armor in the house of the Ashtaroth, and they fastened his body to
   the wall of Beth Shan* (10). Stored WEB.
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:9–10** — *They stripped him, and took his
+  head and his armor, and sent into the land of the Philistines all around, to carry the news to
+  their idols, and to the people. They put his armor in the house of their gods, and fastened his
+  head in the house of Dagon.* Stored WEB.
 - [[The Ark Among the Philistines]] — **1 Samuel 5:4** — *Dagon had fallen on his face to the ground before Yahweh's
   ark; and the head of Dagon and both the palms of his hands were cut off on the threshold.* Stored WEB.
 - [[The Sword of Yahweh and of Gideon]] — **Judges 7:25** — *Then they brought the heads of Oreb and Zeeb to Gideon
@@ -83,3 +87,12 @@ who had brought David to Saul *with the head of the Philistine in his hand* (1 S
 across Judges, Samuel, and Kings are gathered on
 [[The Head Brought to the King - Judges 7.25, 1 Samuel 17.57, 2 Samuel 4.8, and 2 Kings 10.7]]. Source: stored WEB
 1 Samuel 17:57; 2 Samuel 4:8, 12.
+
+### 1 Chronicles 10:9–10 now ingested
+
+[[Saul Died for His Trespass]] confirms the stored WEB of 10:9–10: *They stripped him, and took
+his head and his armor … They put his armor in the house of their gods, and fastened his head in
+the house of Dagon* — dropping 1 Samuel 31:9's *cut off* in favor of *took*, generalizing *the
+house of the Ashtaroth* to *the house of their gods*, omitting the wall of Beth Shan, and naming
+Dagon's house explicitly as the resting place of Saul's head. Source: stored WEB 1 Chronicles
+10:9–10; 1 Samuel 5:4; 31:9–10.

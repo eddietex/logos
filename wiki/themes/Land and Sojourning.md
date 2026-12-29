@@ -2100,6 +2100,9 @@ Benjamite houses plus Mikloth's Gibeonite branch settle in [[Jerusalem]] alongsi
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:6–13, 28–32; Geba heads removed
   to [[Manahath]], Shaharaim in *the field of Moab*, westward expansion to [[Ono]], [[Lod]], and
   [[Aijalon]], and residence in [[Gibeon]] and [[Jerusalem]].
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:7; *all the men of Israel who were in the
+  valley* abandon their cities, and *the Philistines came and lived in them* (omitting 1 Samuel
+  31:7's *beyond the Jordan*).
 
 ## Related themes
 

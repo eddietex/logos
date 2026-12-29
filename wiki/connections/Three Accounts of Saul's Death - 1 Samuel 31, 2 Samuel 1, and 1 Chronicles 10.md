@@ -17,10 +17,11 @@ tags: [connection]
   lingers in me." So I stood beside him and killed him, because I was sure that he could not live after that he had
   fallen. I took the crown that was on his head and the bracelet that was on his arm* (6–10). David: *Your blood be on
   your head; for your mouth has testified against you, saying, "I have slain Yahweh's anointed."* (16).
-- **1 Chronicles 10:1–14** *(not yet ingested; WEB checked at bible-api.com)* — the same events as 1 Samuel 31,
-  nearly word for word, with *all his house died together* (6), the head *fastened … in the house of Dagon* (10),
-  burial *under the oak* (12), and the verdict: *So Saul died for his trespass which he committed against Yahweh …
-  Therefore he killed him, and turned the kingdom over to David the son of Jesse* (13–14).
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:1–14** *(now ingested; stored WEB)* — the
+  same events as 1 Samuel 31, nearly word for word, with *all his house died together* (6), the
+  head *fastened … in the house of Dagon* (10), burial *under the oak* (12), and the verdict: *So
+  Saul died for his trespass which he committed against Yahweh … Therefore he killed him, and
+  turned the kingdom over to David the son of Jesse* (13–14).
 
 ## Analysis
 
@@ -102,3 +103,19 @@ the Philistines had hanged them, in the day that the Philistines killed Saul in 
 body *fastened* (*tāqʿû*) *to the wall*; here it is *hanged* (*tālâ*) in *the street* (*rəḥōḇ*) (WLC). The bones then go
 from Jabesh to the tomb of Kish (21:13–14). Recorded beside the three accounts, not harmonized. See [[The Gibeonites Avenged]]. Source:
 stored WEB 1 Samuel 31:10–13; 2 Samuel 21:12–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Chronicles 10:1–14 now ingested
+
+[[Saul Died for His Trespass]] confirms the third column against the stored WEB and sharpens five
+further details. First, 10:4–5 drops 1 Samuel 31:4's second *thrust me through* and 31:5's *with
+him*, and 10:6 omits the armor bearer and *that same day* alongside replacing *all his men* with
+*all his house died together* — standing just six verses after [[Saul's Line at Gibeon]]
+(9:40–44) traced Jonathan's line ten generations through *Merib Baal* and *Micah* to *Azel*'s six
+sons. Second, 10:7 narrows the abandoned region to *all the men of Israel who were in the valley*
+(dropping *on the other side of* and *beyond the Jordan*). Third, 10:10 omits both
+[[Ashtoreth (deity)]] and [[Beth Shean]] (*wall of Beth Shan*), substituting *the house of their
+gods* for Saul's armor and *the house of Dagon* for his head. Fourth, 10:12 omits *went all
+night*, *from the wall of Beth Shan*, and *burned them there*, yet retains *buried their bones
+under the oak in Jabesh* without explaining how the bodies became bones. Fifth, 10:14 adds
+Yahweh's direct agency (*Therefore he killed him*, echoing Er at 1 Chronicles 2:3) beside Saul's
+own sword (10:4). Source: stored WEB 1 Chronicles 2:3; 9:40–44; 10:1–14; 1 Samuel 31:1–13.

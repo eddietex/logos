@@ -148,6 +148,8 @@ is written *yišāy* at 2:12 and *ʾîšay*, with an initial *aleph*, at 2:13, t
 - *Who is the son of Jesse?* — used dismissively by Nabal — 1 Samuel 25:10, [[David, Nabal, and Abigail]]
 - *David the son of Jesse says* — David names himself by his father in his last words — 2 Samuel 23:1, [[David's Last Words]]
 - Seven sons numbered, David the seventh, and two daughters — 1 Chronicles 2:12–16, — [[The Sons of Israel and the Line to David]]
+- Named in Chronicles' verdict transferring Saul's kingdom *over to David the son of Jesse* — 1
+  Chronicles 10:14, [[Saul Died for His Trespass]].
 
 ## Appears in
 - [[David's Last Words]] — 2 Samuel 23:1; not present; *David the son of Jesse says*, the patronymic in David's own mouth.
@@ -163,6 +165,9 @@ is written *yišāy* at 2:12 and *ʾîšay*, with an initial *aleph*, at 2:13, t
 - [[The Generations of Perez]] — Ruth 4:22; ninth of ten; *Jesse became the father of David*.
 - [[The Kingdom Divided]] — 1 Kings 12:16; *We don't have an inheritance in the son of Jesse*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:12–16; seven sons by number and two daughters; his name spelled with an *aleph* at 2:13.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:14; *turned the kingdom over to David the son
+  of Jesse*, turning Saul's old hostile patronymic into the narrator's title for Yahweh's chosen
+  king.
 
 ## Related people
 - [[King of Moab (of David's time)]] — who keeps him and his wife while David is in the stronghold (22:3–4)

@@ -41,8 +41,9 @@ Source: stored WEB Judges 2:13. Hebrew from the Westminster Leningrad Codex (Ope
 
 *They put his armor in the house of the Ashtaroth* (*bêṯ ʿaštārôṯ*, 31:10, WLC). The goddesses Israel put away at
 Samuel's word (7:3–4) receive Israel's king's armor as a trophy, in a house the text does not locate; the body is
-fastened to the wall of Beth Shan in the same verse. 1 Chronicles 10:10 has instead *the house of their gods*, and puts
-the head *in the house of Dagon* (WEB checked; not yet ingested). See [[The Death of Saul and His Sons]] and
+fastened to the wall of Beth Shan in the same verse. [[Saul Died for His Trespass]] (1 Chronicles
+10:10) omits her name altogether, reading *the house of their gods*, and fastens Saul's head *in
+the house of Dagon*. See [[The Death of Saul and His Sons]] and
 [[The Head and the Armor - Goliath at Elah and Saul at Gilboa]].
 
 Source: stored WEB 1 Samuel 7:3–4; 31:10. 1 Chronicles 10:10 checked at bible-api.com (`translation=web`), 2026-11-30.
@@ -93,6 +94,8 @@ had built for Ashtoreth the abomination of the Sidonians* (23:13). *The goddess*
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:5; *Ashtoreth the goddess of the Sidonians*, the first singular.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *they have … worshiped Ashtoreth the goddess of the Sidonians*.
 - [[Josiah's Reform]] — 2 Kings 23:13; *Ashtoreth the abomination of the Sidonians*, her high place defiled.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:10; absent: Chronicles replaces 1 Samuel
+  31:10's *house of the Ashtaroth* with *the house of their gods*.
 
 ## Related people
 - [[Baal (deity)]] — named with her.

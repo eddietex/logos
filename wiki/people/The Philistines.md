@@ -468,6 +468,7 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - Muster at Aphek; their princes refuse to let David fight with them and he is sent home; they go up to Jezreel —
   1 Samuel 29:1–11. [[The Philistines Send David Away]]
 - Defeat Israel on Gilboa; kill Saul's three sons; occupy the abandoned cities; behead Saul, send the news to their idols' house, put his armor in the house of the Ashtaroth, and fasten his body to the wall of Beth Shan — 1 Samuel 31:1–10.
+- Same defeat retold in Chronicles: occupy the valley cities, carry news to their idols and people, put Saul's armor in *the house of their gods*, and fasten his head *in the house of Dagon* — 1 Chronicles 10:1–10, [[Saul Died for His Trespass]].
 - Named in David's lament: the news to be kept from Gath and Ashkelon, *lest the daughters of the Philistines rejoice* — 2 Samuel 1:20.
 - Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
@@ -538,6 +539,9 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - [[Hezekiah King of Judah]] — 2 Kings 18:8; struck *to Gaza and its borders*
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:12; *Casluhim (where the Philistines came from)*, the one comment on a people
   Chronicles keeps from Genesis 10
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:1–10; rout Israel on Gilboa, kill Saul's three
+  sons, occupy the valley cities, place his armor in *the house of their gods*, and fasten his head
+  *in the house of Dagon*.
 
 ## Related people
 

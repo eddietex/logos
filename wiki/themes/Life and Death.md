@@ -1403,6 +1403,15 @@ Jether (2:32), lines recorded at the point where they end. Sheshan, who *had no 
 alive through a daughter and a slave (2:34–35). God is not named in the pericope. See [[The Clans of Hezron]]. Source:
 stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Saul falls on his sword, and Yahweh kills him — 1 Chronicles 10:4–6, 13–14
+
+[[Saul Died for His Trespass]] sets human suicide and divine judgment side by side: Saul and his
+armor bearer each fall on their swords (10:4–5), *So Saul died with his three sons; and all his
+house died together* (10:6), and then 10:13–14 declares *So Saul died for his trespass … Therefore
+he killed him*. In 1 Chronicles 1–10 only two named men are explicitly killed by Yahweh: Judah's
+wicked firstborn [[Er]] (2:3) and Israel's first king [[Saul]] (10:14). Source: stored WEB 1
+Chronicles 2:3; 10:4–6, 13–14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1952,6 +1961,9 @@ stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 f
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; Er's death, the first in Israel's line in the book; Onan given none.
 - [[The Clans of Hezron]] — 1 Chronicles 2:19, 24, 30, 32, 34; Azubah and Hezron die; two men *died without children*;
   a son after his father's death.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:4–6, 13–14; Saul and his armor bearer fall on
+  their swords, *all his house died together*, and Yahweh is credited directly: *Therefore he
+  killed him* (echoing Er at 2:3).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

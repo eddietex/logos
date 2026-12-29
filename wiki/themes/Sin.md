@@ -1069,6 +1069,16 @@ exile (5:25–26) and Saul's death *for his trespass* (10:13). Chronicles offers
 specific kings' sins here — *maʿal* alone names the covenant breach behind exile. See
 [[Those Who Dwelt in Jerusalem]]. Source: stored WEB 1 Chronicles 2:7; 5:25; 9:1; 10:13.
 
+### Saul's *maʿal* — 1 Chronicles 10:13–14
+
+In [[Saul Died for His Trespass]], *maʿal* crowns chapters 1–10 as both noun and verb together:
+*So Saul died for his trespass which he committed against Yahweh, because of Yahweh's word, which
+he didn't keep; and also because he asked counsel of one who had a familiar spirit, to inquire,
+and didn't inquire of Yahweh* (10:13–14). Joining Achar (2:7), the eastern tribes (5:25), and
+Judah (9:1), Saul's death completes the fourfold *maʿal* spine of 1 Chronicles 1–10. See
+[[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]]. Source: stored WEB 1
+Chronicles 2:7; 5:25; 9:1; 10:13–14.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1415,6 +1425,9 @@ specific kings' sins here — *maʿal* alone names the covenant breach behind ex
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1; *Judah was carried away captive to Babylon
   for their disobedience* — Chronicles' third *maʿal*, between the eastern tribes (5:25) and Saul
   (10:13).
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; *his trespass which he committed against
+  Yahweh* — the fourth and climactic *maʿal* of 1 Chronicles 1–10 (unkept word, familiar spirit,
+  not inquiring of Yahweh).
 
 ## Related themes
 

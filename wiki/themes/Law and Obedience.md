@@ -1908,6 +1908,14 @@ commandment formulas from the Levitical city list. See [[The Sons of Aaron and T
 [[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
 Source: stored WEB 1 Chronicles 6:49, 54–81; Joshua 21:2–8.
 
+### *Yahweh's word, which he didn't keep* — 1 Chronicles 10:13
+
+In [[Saul Died for His Trespass]], the first reason named for Saul's death is disobedience to
+Yahweh's command: *because of Yahweh's word, which he didn't keep* (10:13, without specifying
+whether Gilgal in 1 Samuel 13, Amalek in 1 Samuel 15, or both are in view), joined to violating
+the Torah's ban on consulting *one who had a familiar spirit* (Leviticus 19:31; 20:6, 27;
+Deuteronomy 18:10–11). Source: stored WEB 1 Chronicles 10:13; 1 Samuel 13:13–14; 15:22–26.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2319,6 +2327,8 @@ Source: stored WEB 1 Chronicles 6:49, 54–81; Joshua 21:2–8.
 - [[Josiah's Passover and Death]] — 2 Kings 23:24–25; *that he might confirm the words of the law*; *according to all the law of Moses*.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *according to all that Moses the
   servant of God had commanded*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:13; Saul dies *because of Yahweh's word, which
+  he didn't keep* and for consulting *one who had a familiar spirit*.
 
 ## Related themes
 

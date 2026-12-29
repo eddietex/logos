@@ -65,6 +65,9 @@ Canaanite inhabitants; the tension is flagged without harmonizing. See [[Ephraim
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
 - [[Ephraim and Asher]] — 1 Chronicles 7:29; *Beth Shean and its towns*, listed among Joseph's
   settlements without Joshua 17 / Judges 1's non-expulsion notice.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:10, 12; absent: Chronicles omits 1 Samuel
+  31:10, 12's *wall of Beth Shan* altogether, fastening Saul's head in *the house of Dagon* and
+  leaving unstated where Jabesh Gilead's men recovered the bodies.
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]

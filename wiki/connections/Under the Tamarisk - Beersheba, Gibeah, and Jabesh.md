@@ -13,8 +13,8 @@ tags: [connection]
   Ramah, with his spear in his hand, and all his servants were standing around him."* Stored WEB.
 - [[The Death of Saul and His Sons]] — **1 Samuel 31:13** — *"They took their bones and buried them under the
   tamarisk tree in Jabesh, and fasted seven days."* Stored WEB.
-- **1 Chronicles 10:12** *(not yet ingested; WEB checked at bible-api.com)* — *"buried their bones under the oak in
-  Jabesh, and fasted seven days."*
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:12** *(now ingested; stored WEB)* —
+  *"buried their bones under the oak in Jabesh, and fasted seven days."*
 
 ## Analysis
 
@@ -51,3 +51,10 @@ The bones buried *under the tamarisk tree in Jabesh* (1 Samuel 31:13) do not sta
 of Jabesh Gilead* and buries them *in the country of Benjamin in Zela, in the tomb of Kish his father* (21:12–14). Saul,
 who held court *under the tamarisk tree in Ramah* at Gibeah (1 Samuel 22:6), ends in his father's tomb in Benjamin. See
 [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 22:6; 31:13; 2 Samuel 21:12–14.
+
+### 1 Chronicles 10:12 now ingested
+
+[[Saul Died for His Trespass]] confirms *buried their bones under the oak in Jabesh, and fasted
+seven days* against the stored WEB, while omitting 1 Samuel 31:12's night march, wall of Beth
+Shan, and burning of the bodies — leaving unexplained how the bodies recovered in 10:12 became
+*their bones*. Source: stored WEB 1 Chronicles 10:11–12; 1 Samuel 31:11–13.

@@ -273,7 +273,7 @@ night to recover him. See [[Saul Rescues Jabesh Gilead]] and
   [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]
 - [[David Anointed King over Judah]] (2 Samuel 2:4–7) — David blesses the men of Jabesh Gilead
 - [[The Gibeonites Avenged]] (2 Samuel 21:12–14) — the bones of Saul and Jonathan moved to the tomb of Kish
-- 1 Chronicles 10:1–14 *(not yet ingested)* — the parallel account and its verdict
+- [[Saul Died for His Trespass]] (1 Chronicles 10:1–14) — the parallel account and its verdict
 
 ## Notes
 

@@ -17,6 +17,9 @@ tags: [connection]
   bible-api.com, 2026-11-15; now ingested, stored WEB)
 - [[David Hears of Saul's Death]] — **2 Samuel 1:9** — the Amalekite's Saul: *Please stand beside me, and kill me*
   (stored WEB).
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:4–5** — *Draw your sword, and thrust me
+  through with it, lest these uncircumcised come and abuse me.* (stored WEB; drops 1 Samuel 31:4's
+  second *thrust me through* and 31:5's *with him*).
 
 ## Analysis
 
@@ -94,3 +97,12 @@ the uncircumcised would do; Zimri is given no words and no reason. He has no arm
 a counsellor and not a king, *hanged himself* when his counsel was not followed (2 Samuel 17:23, stored WEB). See
 [[Elah, Zimri, and Omri]] and [[We Will Burn Your House - Judges 12.1, 14.15, and 15.6]]. Source: stored WEB Judges
 9:54; 1 Samuel 31:4; 2 Samuel 17:23; 1 Kings 16:18.
+
+### 1 Chronicles 10:4–5, 14 now ingested
+
+[[Saul Died for His Trespass]] repeats Saul's order to his armor bearer (*Draw your sword, and
+thrust me through with it, lest these uncircumcised come and abuse me*, 10:4 — omitting 1 Samuel
+31:4's second *thrust me through*), the armor bearer's terrified refusal, and both men falling on
+their swords (10:4–5, omitting *with him* and dropping the armor bearer from 10:6's summary), then
+adds Yahweh's direct agency at 10:14: *Therefore he killed him*. Source: stored WEB 1 Chronicles
+10:4–6, 14; 1 Samuel 31:4–6.

@@ -157,6 +157,8 @@ life there. See [[The Shunammite's Land Restored]] and
 - [[The Ark Returns to Israel]] — 1 Samuel 6:1–18; the seven months end; the trespass offering for the five lordships.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:21; the western limit of Solomon's rule.
 - [[The Shunammite's Land Restored]] — 2 Kings 8:2–3; where the Shunammite sojourns seven years in the famine.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:9; news of Saul's death sent *into the land of
+  the Philistines all around, to carry the news to their idols, and to the people*.
 
 ## Related places
 
@@ -197,3 +199,5 @@ life there. See [[The Shunammite's Land Restored]] and
 - A limit of Solomon's dominion — 1 Kings 4:21
 - The Shunammite and her household sojourn here seven years in a famine, at Elisha's word — 2 Kings 8:2–3,
   [[The Shunammite's Land Restored]]
+- News of Saul's death carried round it *to their idols, and to the people*, with his head
+  fastened in the house of Dagon — 1 Chronicles 10:9–10, [[Saul Died for His Trespass]].

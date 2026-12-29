@@ -385,6 +385,33 @@ generations through *Merib Baal* and *Micah* to *Azel*'s six sons stands just si
 [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
 and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
 
+[[Saul Died for His Trespass]] (10:1–14) opens Chronicles' narrative history by skipping 1 Samuel
+1–30 and retelling Mount [[Gilboa]] from 1 Samuel 31:1–13 with pointed changes before adding a
+two-verse theological verdict (10:13–14). Across 10:1–12 Chronicles reverses 8:33 and 9:39's
+order back to *Jonathan, Abinadab, and Malchishua* (10:2); drops 1 Samuel 31:4's second *thrust me
+through*, 31:5's *with him*, and 31:6's armor bearer and *all his men*, declaring instead *and all
+his house died together* (10:6 — standing six verses after 9:40–44's ten-generation survival and
+against [[Ishbosheth]]'s two-year reign in 2 Samuel 2–4, flagged); narrows the abandoned cities to
+*all the men of Israel who were in the valley* (dropping *on the other side of* and *beyond the
+Jordan*, 10:7); replaces *the house of the Ashtaroth* and *the wall of Beth Shan* with *the house
+of their gods* and *fastened his head in the house of Dagon* (10:10 — omitting [[Ashtoreth (deity)]]
+and [[Beth Shean]]); and omits Jabesh's night march, Beth Shan, and the burning of the bodies
+while keeping *buried their bones under the oak in Jabesh, and fasted seven days* (10:12 — *oak*
+for *tamarisk*). After twenty-two verses without a divine name (9:35–10:12), *Yahweh* breaks in
+three times in 10:13–14: *So Saul died for his trespass which he committed against Yahweh* (the
+fourth and climactic *maʿal* of chapters 1–10, after Achar at 2:7, the eastern tribes at 5:25, and
+Judah at 9:1), *because of Yahweh's word, which he didn't keep; and also because he asked counsel
+of one who had a familiar spirit, to inquire, and didn't inquire of Yahweh* (flagged directly
+against 1 Samuel 28:6's unanswered inquiry). *Therefore he killed him* (echoing Er at 2:3) *and
+turned the kingdom over to David the son of Jesse* (bypassing Ishbosheth and 3:4's seven and a
+half years in Hebron). See
+[[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]],
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]], and
+[[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -441,7 +468,7 @@ merge, or reorder them freely.
 
 ### Saul's death (10)
 
-- [ ] Saul Died for His Trespass — 1 Chronicles 10:1–14
+- [x] [[Saul Died for His Trespass]] — 1 Chronicles 10:1–14
 
 ### David's reign (11–22:1)
 
@@ -591,6 +618,14 @@ merge, or reorder them freely.
   named, *Ner* and *Mikloth* restored, nine exact shifts against 8:29–40, internal 9:36 vs. 9:39
   *Kish*/*Ner* tension, *-baal* names kept, ten-generation survival set six verses before 10:6's
   *all his house died together*, and neither *Yahweh* nor *God* named
+- [[Sin]], [[Judgment]], [[Kingship and Empire]], [[Idolatry]], [[Prayer]], [[War]],
+  [[Life and Death]], [[Burial and the Grave]], [[Mourning and Lament]], [[Circumcision]],
+  [[Providence]], [[Law and Obedience]], [[Land and Sojourning]], and [[The Names of God]]
+  (10:1–14) — first full narrative chapter: fourth and climactic *maʿal* (*trespass*, 10:13),
+  *all his house died together* (10:6), head in *the house of Dagon* (10:10), bones *under the oak
+  in Jabesh* without burning (10:12), *didn't inquire of Yahweh* (tension with 1 Samuel 28:6),
+  Yahweh directly killing Saul (*Therefore he killed him*, echoing Er at 2:3) and turning the
+  kingdom to *David the son of Jesse* (10:14)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -738,6 +773,12 @@ merge, or reorder them freely.
   [[Mica (son of Mephibosheth)]] (*Micah*) — Saul's Gibeonite house repeated from *Jeiel* and
   *Maacah* through ten generations to *Azel*'s six sons directly ahead of chapter 10 (9:35–44;
   [[Abiel (father of Kish)]] absent)
+- [[Saul]], [[Jonathan (son of Saul)]], [[Abinadab (son of Saul)]], [[Malchishua]],
+  [[Saul's Armor Bearer (at Gilboa)]], [[The Philistines]], [[Dagon]], [[David]], [[Jesse]], and
+  [[God]] — Mount Gilboa, the armor bearer's refusal and suicide, *all his house died together*,
+  Saul's head in Dagon's house, Jabesh's burial under the oak, and Yahweh's verdict turning the
+  kingdom to *David the son of Jesse* (10:1–14; [[Ashtoreth (deity)]], [[The Medium of Endor]]
+  unnamed, and [[Ishbosheth]] absent)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -804,3 +845,6 @@ merge, or reorder them freely.
 - [[Gibeon]] and [[Jerusalem]] — [[Jeiel (father of Gibeon)]] living in Gibeon and Mikloth's branch
   living *with their brothers in Jerusalem, near their brothers* (9:35, 38; [[Gibeah (Benjamin)]]
   absent)
+- [[Gilboa]], [[The Valley of Jezreel]] (unnamed *the valley*), [[The Land of the Philistines]],
+  and [[Jabesh Gilead]] — Saul's last battlefield, abandoned valley cities, news carried round
+  Philistia, and burial *under the oak in Jabesh* (10:1–12; [[Beth Shean]] omitted)

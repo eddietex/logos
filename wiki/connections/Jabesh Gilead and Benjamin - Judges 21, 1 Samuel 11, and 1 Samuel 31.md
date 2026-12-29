@@ -19,6 +19,10 @@ tags: [connection]
   buried them under the tamarisk tree in Jabesh, and fasted seven days.*
 - [[David Anointed King over Judah]] — **2 Samuel 2:4–7** — *The men of Jabesh Gilead were those who buried Saul*;
   David blesses them for *this kindness to your lord*.
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:11–12** — *When all Jabesh Gilead heard all
+  that the Philistines had done to Saul, all the valiant men arose, and took away the body of Saul,
+  and the bodies of his sons, and brought them to Jabesh, and buried their bones under the oak in
+  Jabesh, and fasted seven days.* (stored WEB)
 
 ## Analysis
 
@@ -92,3 +96,12 @@ bones; David takes them back *from the men of Jabesh Gilead* and buries them *in
 tomb of Kish* (21:12–14). The narrator's verb for what Jabesh had done is *stolen* (*gānəḇû*), not the night march of
 1 Samuel 31:12. See [[The Gibeonites Avenged]]. Source: stored WEB 1 Samuel 31:11–13; 2 Samuel 21:12–14. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
+
+### 1 Chronicles 10:11–12 now ingested
+
+In [[Saul Died for His Trespass]], Chronicles preserves Jabesh Gilead's loyalty to Saul even
+though Chronicles never narrates Saul's rescue of Jabesh in 1 Samuel 11 (or Judges 21). It opens
+*all Jabesh Gilead heard all that the Philistines had done to Saul*, drops the night march, the
+wall of Beth Shan, and the burning of the bodies, keeps *their bones* buried *under the oak in
+Jabesh*, and keeps the seven-day fast. Source: stored WEB 1 Chronicles 10:11–12; 1 Samuel
+31:11–13.

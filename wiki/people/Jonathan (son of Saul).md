@@ -292,6 +292,9 @@ and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Sou
 - First of Saul's four sons in Chronicles; father of *Merib Baal*, whose line continues ten
   generations to Azel's six sons and (in chapter 8) Ulam's 150 archers — 1 Chronicles 8:33–40,
   [[The Sons of Benjamin and the House of Saul]], and 9:39–44, [[Saul's Line at Gibeon]].
+- Killed on Mount Gilboa with Abinadab and Malchishua and buried under the oak in Jabesh without
+  burning, right before *all his house died together* — 1 Chronicles 10:2, 6, 8, 12,
+  [[Saul Died for His Trespass]].
 
 ## Appears in
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 6–7; the kindness shown *for Jonathan's sake*.
@@ -315,6 +318,8 @@ and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Sou
   father of *Merib Baal* (*Mephibosheth*), anchoring a ten-generation Saulide lineage.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:39–44; first of Saul's four sons; father of *Merib
   Baal*, whose line runs to Azel's six sons six verses before Mount Gilboa.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:2, 6, 8, 12; killed on Gilboa with Abinadab and
+  Malchishua and buried under the oak in Jabesh.
 
 ## Related people
 - [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4), seated at David's table (9:13)

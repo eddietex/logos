@@ -626,6 +626,16 @@ tension with his violent death stands, both claims recorded. See [[Josiah's Pass
 stored WEB 2 Kings 9:28; 21:26; 22:20; 23:29–30. WEB 2 Chronicles 35:24 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *Buried their bones under the oak in Jabesh* — 1 Chronicles 10:12
+
+In [[Saul Died for His Trespass]], the valiant men of [[Jabesh Gilead]] recover the bodies of Saul
+and his sons, bring them to Jabesh, *and buried their bones under the oak in Jabesh, and fasted
+seven days* (10:12). Compared with 1 Samuel 31:12–13, Chronicles omits the night march, *the wall
+of Beth Shan*, and *burned them there* (leaving unexplained how the bodies became *their bones*),
+and shifts *the tamarisk tree* to *the oak*. See
+[[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]]. Source: stored WEB 1 Chronicles 10:11–12;
+1 Samuel 31:11–13.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:37; *that I may die in my own city, by the grave of my
   father and my mother*.
@@ -797,6 +807,8 @@ stored WEB 2 Kings 9:28; 21:26; 22:20; 23:29–30. WEB 2 Chronicles 35:24 checke
 - [[The Book of the Law Found]] — 2 Kings 22:20; *gathered to your grave in peace*; the tension with Megiddo flagged.
 - [[Josiah's Reform]] — 2 Kings 23:6, 14–20; the dust on the graves of the common people; bones burned on the altars; *Let no one move his bones*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:30; carried home dead; *buried him in his own tomb*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:12; Jabesh's valiant men bury Saul's and his
+  sons' *bones under the oak in Jabesh*, omitting 1 Samuel 31:12's burning and *wall of Beth Shan*.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:4, 8, 19–20, 29; **four things go into

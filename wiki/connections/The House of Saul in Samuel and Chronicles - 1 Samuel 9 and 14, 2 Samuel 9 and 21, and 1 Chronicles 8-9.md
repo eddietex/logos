@@ -13,6 +13,7 @@ tags: [connection]
 - [[Ishbosheth Made King over Israel]], [[The Murder of Ishbosheth]], [[David's Kindness to Mephibosheth]], and [[The Gibeonites Avenged]] — **2 Samuel 2:8; 4:4; 9:1–13; 21:1–14** — *Ishbosheth the son of Saul*; *Mephibosheth* and his *young son, whose name was Mica*; seven descendants (*Armoni*, *Mephibosheth* by Rizpah, and five sons of Merab/Michal) hanged at *Gibeah of Saul*; bones of Saul and Jonathan buried *in the tomb of Kish his father* at *Zela* (stored WEB)
 - [[The Sons of Benjamin and the House of Saul]] — **1 Chronicles 8:29–40** — *The father of Gibeon, whose wife's name was Maacah, lived in Gibeon … Ner became the father of Kish. Kish became the father of Saul. Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal. The son of Jonathan was Merib Baal. Merib Baal became the father of Micah …* down to *Azel*'s six sons and *Ulam*'s 150 archers (stored WEB)
 - [[Saul's Line at Gibeon]] — **1 Chronicles 9:35–44** — near-verbatim repetition headed *Jeiel the father of Gibeon*, restoring *Ner*, *Zechariah*, and *Mikloth*, ending on Azel's six sons directly before Saul's death in 10:1 (stored WEB)
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:2, 6** — *Jonathan, Abinadab, and Malchishua* (reversing 8:33 and 9:39's *Malchishua, Abinadab*), followed four verses later by *So Saul died with his three sons; and all his house died together* (stored WEB)
 
 ## Analysis
 
@@ -53,10 +54,12 @@ out plainly without harmonizing.
   [[David]]'s line past *Jeconiah, the captive* through [[Zerubbabel]] to Anani, 1 Chronicles
   8:34–40 carries [[Saul]]'s line past Gilboa and Gibeah through Jonathan's spared, lame son
   *Merib Baal* ([[Mephibosheth (son of Jonathan)]]) and [[Mica (son of Mephibosheth)]] across ten
-  generations to Azel's six sons and Ulam's 150 mighty archers. Even though 1 Chronicles 10:6 will
-  declare that Saul, his three sons, *and all his house died together*, Chronicles has already
-  documented twice (chapters 8 and 9) that Jonathan's posterity endured — quietly honoring David's
-  oath to Jonathan in 1 Samuel 20:15, 42 and 2 Samuel 21:7.
+  generations to Azel's six sons and Ulam's 150 mighty archers. Even though
+  [[Saul Died for His Trespass]] (1 Chronicles 10:6) declares that Saul, his three sons, *and all
+  his house died together* (and 10:2 reverses 8:33 / 9:39's *Malchishua, Abinadab* back to
+  1 Samuel 31:2's *Abinadab, and Malchishua*), Chronicles has already documented twice (chapters
+  8 and 9) that Jonathan's posterity endured — quietly honoring David's oath to Jonathan in
+  1 Samuel 20:15, 42 and 2 Samuel 21:7.
 - **Unresolved genealogical witnesses.** The clashes over *Abiel* vs. *Ner*, *Gibeah* vs. *Gibeon*,
   and the omissions of *Ner* and *Mikloth* in 8:30–31 (repaired in 9:36–37) illustrate how
   Chronicles preserved distinct archival lists without ironing out every seam.

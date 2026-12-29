@@ -43,6 +43,8 @@ Source: stored WEB Genesis 27:28; Deuteronomy 32:2; 1 Samuel 28:4; 31:1–8; Jud
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6; *Mount Gilboa*, where the Amalekite says he came on Saul by chance.
 - [[David's Lament for Saul and Jonathan]] — 2 Samuel 1:21; *You mountains of Gilboa*, cursed with no dew or rain.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *in the day that the Philistines killed Saul in Gilboa*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:1, 8; Mount Gilboa, where Israel falls slain and
+  Saul and his sons are found the next day.
 
 ## Related places
 
@@ -62,3 +64,5 @@ Source: stored WEB Genesis 27:28; Deuteronomy 32:2; 1 Samuel 28:4; 31:1–8; Jud
   [[David Hears of Saul's Death]].
 - Cursed in David's lament: no dew, no rain, no fields of offerings; the shield of Saul left there — 2 Samuel 1:21,
   [[David's Lament for Saul and Jonathan]].
+- Battle of Gilboa retold in Chronicles: *all his house died together*, followed by Yahweh's
+  verdict on Saul's trespass — 1 Chronicles 10:1–14, [[Saul Died for His Trespass]].

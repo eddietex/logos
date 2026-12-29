@@ -1666,8 +1666,15 @@ David is paired with *Samuel the seer* in establishing the 212 Levitical gatekee
 and Samuel the seer ordained in their office of trust* (9:22) — a joint institution recorded
 nowhere in 1–2 Samuel (where Samuel dies in 1 Samuel 25:1 while David is still a fugitive;
 chronological tension flagged on
-[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]). Source: stored
-WEB 1 Chronicles 4:28–31; 6:31–47; 7:2; 9:22; 27:24; 1 Samuel 25:1; 27:6; 30:26–31.
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]). In chapter 10
+([[Saul Died for His Trespass]]), David enters Chronicles' narrative for the first time in the
+verdict that closes Saul's reign: *Therefore he killed him, and turned the kingdom over to David
+the son of Jesse* (10:14) — bypassing Ishbosheth's two-year reign and the seven-and-a-half-year
+civil war of 2 Samuel 2–4 (even though 1 Chronicles 3:4 already recorded David's *seven years and
+six months* in Hebron) and turning Saul's hostile patronymic (*the son of Jesse*) into the
+narrator's title of Yahweh's chosen heir. See
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 6:31–47; 7:2; 9:22; 10:13–14; 27:24; 1 Samuel 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -1878,6 +1885,9 @@ WEB 1 Chronicles 4:28–31; 6:31–47; 7:2; 9:22; 27:24; 1 Samuel 25:1; 27:6; 30
 - First named in Chronicles, *David the seventh* son of Jesse — 1 Chronicles 2:15, — [[The Sons of Israel and the Line to David]]
 - Nineteen sons and a daughter named, by the cities of his reign; *seven years and six months* in Hebron,
   *thirty-three years* in Jerusalem — 1 Chronicles 3:1–9, [[David's Sons in Hebron and Jerusalem]]
+- Enters Chronicles' narrative as the heir to whom Yahweh directly turns the kingdom after
+  killing Saul: *turned the kingdom over to David the son of Jesse* — 1 Chronicles 10:14,
+  [[Saul Died for His Trespass]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2089,6 +2099,8 @@ WEB 1 Chronicles 4:28–31; 6:31–47; 7:2; 9:22; 27:24; 1 Samuel 25:1; 27:6; 30
   David was twenty-two thousand six hundred* (Tola's muster in Issachar).
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:22; *whom David and Samuel the seer ordained
   in their office of trust* (the 212 Levitical gatekeepers; tension with 1 Samuel 25:1 flagged).
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:14; *turned the kingdom over to David the son
+  of Jesse*, closing Saul's death and opening David's reign.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

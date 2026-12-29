@@ -830,6 +830,29 @@ mighty archers (8:39–40). See
 and [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]].
 Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 10:6; 1 Samuel 9:1; 14:49–51; 2 Samuel 9:12; 21:1–14.
 
+### *So Saul died for his trespass* — 1 Chronicles 10:1–14
+
+Chronicles passes over the whole of 1 Samuel 1–30 and opens its narrative history on Mount
+[[Gilboa]] ([[Saul Died for His Trespass]]). Across 10:1–12 it retells 1 Samuel 31:1–13 with
+pointed changes: listing his slain sons as *Jonathan, Abinadab, and Malchishua* (10:2, reversing
+8:33 and 9:39's *Malchishua, Abinadab*), declaring *and all his house died together* (10:6,
+replacing 1 Samuel 31:6's *and his armor bearer, and all his men, that same day together* —
+standing in tension with 9:40–44's ten-generation line and [[Ishbosheth]]'s reign in 2 Samuel
+2–4), placing his armor in *the house of their gods* and fastening his head *in the house of
+Dagon* (10:10, omitting [[Ashtoreth (deity)]] and [[Beth Shean]]), and having Jabesh Gilead bury
+*their bones under the oak in Jabesh* without narrating the burning (10:12, *oak* for *tamarisk*).
+Then 10:13–14 adds the explicit verdict 1 Samuel 31 withholds: Saul died for his *maʿal*
+(*trespass*, the fourth in 1 Chronicles 1–10), for not keeping Yahweh's word, for asking counsel
+of a familiar spirit, *and didn't inquire of Yahweh* (standing in unresolved tension with 1 Samuel
+28:6's unanswered inquiry); *Therefore he killed him, and turned the kingdom over to David the son
+of Jesse* (matching Er at 1 Chronicles 2:3 as the only two named men in 1 Chronicles 1–10 said to
+be killed directly by Yahweh). See
+[[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]],
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1
+Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 1 Samuel 28:6; 31:1–13.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -949,6 +972,11 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 10:6; 1 Samuel 9:1; 14:49�
   [[The Sons of Benjamin and the House of Saul]]; repeated from [[Jeiel (father of Gibeon)]]
   through Azel's six sons directly before Mount Gilboa — 1 Chronicles 9:35–44,
   [[Saul's Line at Gibeon]].
+- Killed on Gilboa in Chronicles' retelling (*all his house died together*, head fastened in
+  Dagon's house, bones buried under the oak in Jabesh without burning); judged for his *trespass*
+  (*maʿal*), unkept word, consulting a familiar spirit, and not inquiring of Yahweh — *Therefore
+  he killed him, and turned the kingdom over to David the son of Jesse* — 1 Chronicles 10:1–14,
+  [[Saul Died for His Trespass]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -1026,6 +1054,10 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 10:6; 1 Samuel 9:1; 14:49�
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; second copy of the Gibeon pedigree under
   [[Jeiel (father of Gibeon)]], closing chapters 1–9 on Azel's six sons six verses before 10:6's
   *all his house died together*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:1–14; Gilboa retold (*all his house died
+  together*, head in Dagon's house, buried under the oak) with Chronicles' explicit verdict
+  (*trespass*, familiar spirit, *didn't inquire of Yahweh*, *he killed him*, kingdom turned to
+  David).
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

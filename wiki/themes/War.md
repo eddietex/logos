@@ -2065,6 +2065,9 @@ WEB 1 Chronicles 7:21; 8:13, 40; 12:2; Judges 20:16; 2 Samuel 1:22.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:13, 40; Benjamite heads of
   [[Aijalon]] put [[Gath]]'s inhabitants to flight (reversing 7:21); *the sons of Ulam* close
   Saul's line as 150 *mighty men of valor, archers*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:1–10; Philistine archers overtake Saul on
+  Mount Gilboa, his three sons fall, Israel abandons the valley cities, and Philistines take his
+  armor and head as temple trophies.
 
 ## Related themes
 

@@ -270,6 +270,8 @@ Source: stored WEB 1 Samuel 14:6; 17:26, 36; 31:4; 2 Samuel 1:20. Hebrew WLC (Op
 - [[Samson's Riddle]] — Judges 14:3; *a wife of the uncircumcised Philistines*.
 - [[Samson Against the Philistines at Lehi]] — Judges 15:18; *the hands of the uncircumcised*.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:4; *lest these uncircumcised come … and abuse me*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:4; *lest these uncircumcised come and abuse me*
+  (omitting 1 Samuel 31:4's second *thrust me through*).
 
 ## Related themes
 

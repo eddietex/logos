@@ -843,6 +843,15 @@ through [[Jehozadak]], whose son Joshua later returns beside [[Zerubbabel]]. See
 [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Source: stored WEB
 1 Chronicles 5:26; 6:15.
 
+### Yahweh kills Saul and turns the kingdom — 1 Chronicles 10:14
+
+After 10:4 narrates Saul falling on his own sword on Mount Gilboa, [[Saul Died for His Trespass]]
+concludes with unadorned divine sovereignty: *Therefore he killed him, and turned the kingdom over
+to David the son of Jesse* (10:14). Behind Philistine archers and Saul's own blade stands Yahweh
+turning the crown (*sāḇaḇ*) from one house to another. See
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1
+Chronicles 10:4, 13–14.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1084,6 +1093,8 @@ through [[Jehozadak]], whose son Joshua later returns beside [[Zerubbabel]]. See
   king of Assyria, and the spirit of Tilgath Pilneser king of Assyria* to deport the eastern tribes.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
   Jerusalem away by the hand of Nebuchadnezzar*, preserving the priestly heir Jehozadak in exile.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:14; *Therefore he killed him, and turned the
+  kingdom over to David the son of Jesse* behind Saul's own sword at 10:4.
 
 ## Related themes
 

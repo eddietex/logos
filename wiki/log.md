@@ -43610,3 +43610,80 @@ Sources: stored WEB 1 Chronicles 2:39; 3:21, 23; 4:42; 5:5, 7; 6:60; 7:2, 8, 15�
 9:1–44; 10:1–14; 11:44; 15:18, 21; 16:5; 1 Samuel 9:1; 10:26; 11:4; 14:49–51; 15:34; 20:15, 42;
 22:6; 31:2, 6; 2 Samuel 2:8; 4:4; 9:6, 12; 21:1–14. WLC and Septuagint were not consulted directly
 in this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 10.1-14 — Saul Died for His Trespass
+
+Unattended ingest (`/ingest auto`). Created passage page [[Saul Died for His Trespass]]
+(1 Chronicles 10:1–14), Chronicles' first full narrative chapter, opening on Mount [[Gilboa]] and
+closing on Yahweh's verdict and transfer of the kingdom to [[David]]. Created one new connection
+page: [[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]] (gathering all
+four occurrences of *maʿal* in 1 Chronicles 1–10 — 2:7, 5:25, 9:1, 10:13 — previously deferred on
+[[The Sons of Israel and the Line to David]]). Updated ten existing connection pages:
+[[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]],
+[[The Head and the Armor - Goliath at Elah and Saul at Gilboa]],
+[[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]],
+[[Draw Your Sword - The Deaths of Abimelech and Saul]],
+[[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]],
+[[Jabesh Gilead and Benjamin - Judges 21, 1 Samuel 11, and 1 Samuel 31]], and
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Updated cross-references on three earlier passage pages: [[The Death of Saul and His Sons]],
+[[Saul and the Medium at Endor]], and [[The Sons of Israel and the Line to David]]. Updated
+thirteen existing person pages: [[Saul]], [[Jonathan (son of Saul)]], [[Abinadab (son of Saul)]],
+[[Malchishua]], [[Saul's Armor Bearer (at Gilboa)]], [[The Philistines]], [[Dagon]],
+[[Ashtoreth (deity)]], [[The Medium of Endor]], [[David]], [[Jesse]], [[God]], and [[Ishbosheth]].
+Updated five existing place pages: [[Gilboa]], [[Jabesh Gilead]], [[The Land of the Philistines]],
+[[The Valley of Jezreel]], and [[Beth Shean]]. Updated fourteen existing theme pages: [[Sin]],
+[[Judgment]], [[Kingship and Empire]], [[Idolatry]], [[Prayer]], [[War]], [[Life and Death]],
+[[Burial and the Grave]], [[Mourning and Lament]], [[Circumcision]], [[Providence]],
+[[Law and Obedience]], [[Land and Sojourning]], and [[The Names of God]]. Updated book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (21 / 52); people (4 extended in A–E, 6 extended in F–M, 3 extended in N–Z);
+places (5 extended); themes (14 extended); connections (6 extended in D–H, 2 extended in I–N, 1
+new row and 2 extended in T–Z); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 705
+passages, 718 people, 731 places, 88 themes, 1567 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Did Saul inquire of Yahweh? (10:14 vs. 1 Samuel 28:6).** 1 Chronicles 10:13–14 indicts Saul
+  because he consulted a familiar spirit *and didn't inquire of Yahweh*, directly colliding with
+  1 Samuel 28:6 (*When Saul inquired of Yahweh, Yahweh didn't answer him by dreams, by Urim, or by
+  prophets*). Recorded without harmonizing.
+- ***All his house died together* (10:6) vs. 1 Chronicles 9:40–44 and 2 Samuel 2–9.** Replaces
+  1 Samuel 31:6's *and his armor bearer, and all his men, that same day together* just six verses
+  after 9:40–44 traced Jonathan's line ten generations to *Azel*'s six sons, and while
+  [[Ishbosheth]] (*Eshbaal*) reigns two years in 2 Samuel 2–4 (also bypassed by 10:14's immediate
+  transfer of the kingdom to David, against 1 Chronicles 3:4's *seven years and six months* in
+  Hebron).
+- **Order of Saul's sons (10:2 vs. 8:33 and 9:39).** Three verses after 9:39 listed *Jonathan,
+  Malchishua, Abinadab, and Eshbaal*, 10:2 copies 1 Samuel 31:2's *Jonathan, Abinadab, and
+  Malchishua* (with [[Ishvi (son of Saul)]] absent from both).
+- **Revisions across 10:3–12 against 1 Samuel 31:3–13.** Drops *greatly* (10:3), second *thrust me
+  through* (10:4), *with him* (10:5), *on the other side of* and *beyond the Jordan* (10:7),
+  *three* (10:8), *house of the Ashtaroth* and *wall of Beth Shan* (10:10 — replacing them with
+  *house of their gods* and *fastened his head in the house of Dagon*), and *went all night*,
+  *from the wall of Beth Shan*, and *burned them there* (10:12 — keeping *their bones* unexplained
+  and shifting *tamarisk tree* to *oak*).
+- **Human suicide vs. divine agency (10:4 vs. 10:14) and Er parallel (2:3).** After Saul falls on
+  his own sword (10:4), 10:14 states *Therefore he killed him* — matching Judah's firstborn [[Er]]
+  at 2:3 as the only two named individuals in 1 Chronicles 1–10 explicitly put to death by Yahweh.
+- **Divine-name cadence (9:35–10:14).** Extends 9:35–44's silence across 10:1–12 (twenty-two
+  consecutive verses naming only Philistine *idols*, *gods*, and *Dagon* in 10:9–10), then breaks
+  in with *Yahweh* three times in 10:13–14 (against 1 Samuel 31's total silence).
+
+Judgment calls: boundary 10:1–14 and title *Saul Died for His Trespass* kept as planned on
+[[1 Chronicles]]; checked against all passage pages with no collision. Every person and place
+touched already had a wiki page, so no new entity pages were created. Created
+[[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]] to capture the fourfold
+*maʿal* thread of chapters 1–10, and updated all ten existing connection pages that tracked
+1 Chronicles 10 rather than duplicating them.
+
+Sources: stored WEB 1 Chronicles 2:3, 7; 3:4; 5:25; 8:29–40; 9:1, 35–44; 10:1–14; 11:1; 12:23;
+14:10, 14; 1 Samuel 5:4; 13:13–14; 14:49; 15:22–28; 17:49–54; 20:27–31; 22:7–13; 28:3–25;
+31:1–13; 2 Samuel 1:1–27; 2:4–10; 4:4; 9:1–13; 21:12–14; 1 Kings 2:15; 12:15; Deuteronomy
+18:10–11. WLC and Septuagint were not newly consulted in this pass; Hebrew root/lemma details
+cited strictly from prior verified WLC notes on [[The Sons of Israel and the Line to David]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. `scripts/link-check.sh` clean
+(baseline 49 not-yet-started book pages).

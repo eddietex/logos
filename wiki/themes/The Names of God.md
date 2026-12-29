@@ -553,8 +553,12 @@ individual**, spoken of [[Phinehas (son of Eleazar)]] before it is spoken of Dav
 Immediately afterward, [[Saul's Line at Gibeon]] (9:35–44) returns to silence on standalone divine
 names — naming neither *Yahweh* nor *God* (nor *Israel* nor *Benjamin*) across its ten verses —
 even as theophoric elements fill its personal names (*Jeiel*, *Zechariah*, *Jonathan*, *Rephaiah*,
-*Eleasah*, *Ishmael*, *Sheariah*, *Obadiah*; *Baal*, *Eshbaal*, *Merib Baal*). Source: stored WEB
-1 Chronicles 6:31–49; 7:1–9:44; 11:9.
+*Eleasah*, *Ishmael*, *Sheariah*, *Obadiah*; *Baal*, *Eshbaal*, *Merib Baal*). That silence runs
+twelve verses further through Mount Gilboa (10:1–12, twenty-two consecutive verses without a
+divine name while Philistine *idols*, *their gods*, and *Dagon* appear in 10:9–10) before
+[[Saul Died for His Trespass]] breaks it decisively with ***Yahweh*** three times in two verses
+(10:13–14: *against Yahweh*, *Yahweh's word*, *didn't inquire of Yahweh*) — replacing 1 Samuel
+31's total silence on Yahweh. Source: stored WEB 1 Chronicles 6:31–49; 7:1–10:14; 11:9.
 
 ## Key passages
 
@@ -838,6 +842,9 @@ even as theophoric elements fill its personal names (*Jeiel*, *Zechariah*, *Jona
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; neither *Yahweh* nor *God* named across the
   ten-verse hinge into chapter 10, while *-el*, *-yah*, and *-baal* elements saturate the personal
   names.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:1–14; extends 9:35–44's silence across 10:1–12
+  (twenty-two verses, naming only Philistine *idols*, *gods*, and *Dagon*), then breaks in with
+  *Yahweh* three times in 10:13–14 (against 1 Samuel 31's total silence).
 
 ## Related themes
 

@@ -32,9 +32,11 @@ reported without deciding which form he bore in life. See
 and [[Names and Naming]].
 
 **Recorded, not resolved — where he was at Gilboa.** He is not in Saul's list of sons at 1 Samuel 14:49 (*Jonathan,
-Ishvi, and Malchishua*) and not among the three sons killed on Gilboa (31:2); 1 Chronicles 10:6 says *all his house
-died together* (WEB checked). Whether [[Ishvi (son of Saul)]] is another name for him is proposed and not settled. See
-[[The Death of Saul and His Sons]] and [[Saul's Wars and Household]].
+Ishvi, and Malchishua*) and not among the three sons killed on Gilboa (31:2);
+[[Saul Died for His Trespass]] (1 Chronicles 10:6) says *all his house died together*, and 10:14
+moves straight from Saul's death to Yahweh turning the kingdom over to David, bypassing
+Ishbosheth's two-year reign altogether. Whether [[Ishvi (son of Saul)]] is another name for him is
+proposed and not settled. See [[The Death of Saul and His Sons]] and [[Saul's Wars and Household]].
 
 **Recorded, not resolved — two years and seven and a half.** His two years (2:10) do not match David's *seven years and
 six months* in Hebron (2:11; 5:5), and the narrative does not reconcile them. See
@@ -111,6 +113,9 @@ Source: stored WEB Genesis 6:9; 2 Samuel 2:23; 3:27; 4:1–12. Hebrew WLC (OpenS
   Saul's four sons, with no reign or death narrated.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:39; named *Eshbaal*, fourth of Saul's four sons,
   directly ahead of Mount Gilboa.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:6, 14; absent: *all his house died together*
+  and Yahweh turns the kingdom directly to David, standing in tension with his two-year reign in
+  2 Samuel 2–4.
 
 ## Related people
 - [[Saul]] — his father; *Ishbosheth the son of Saul* (2:8)

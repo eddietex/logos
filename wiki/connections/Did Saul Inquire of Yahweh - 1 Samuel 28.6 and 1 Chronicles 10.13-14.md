@@ -10,10 +10,11 @@ tags: [connection]
 - [[Saul and the Medium at Endor]] — **1 Samuel 28:6–7** — *When Saul inquired of Yahweh, Yahweh didn't answer him by
   dreams, by Urim, or by prophets. Then Saul said to his servants, "Seek for me a woman who has a familiar spirit, that
   I may go to her, and inquire of her."* (stored WEB)
-- **1 Chronicles 10:13–14** — *So Saul died for his trespass which he committed against Yahweh, because of Yahweh's
-  word, which he didn't keep; and also because he asked counsel of one who had a familiar spirit, to inquire, and didn't
-  inquire of Yahweh. Therefore he killed him, and turned the kingdom over to David the son of Jesse.* (checked at
-  bible-api.com, `translation=web`, 2026-11-30; not yet ingested)
+- [[Saul Died for His Trespass]] — **1 Chronicles 10:13–14** — *So Saul died for his trespass
+  which he committed against Yahweh, because of Yahweh’s word, which he didn’t keep; and also
+  because he asked counsel of one who had a familiar spirit, to inquire, and didn’t inquire of
+  Yahweh. Therefore he killed him, and turned the kingdom over to David the son of Jesse.* (now
+  ingested; stored WEB)
 
 ## Analysis
 
@@ -69,3 +70,13 @@ no reason for it and does not name Yahweh; 1 Chronicles 10:1–12 retells the ch
 10:13–14. The tension above is unchanged. See
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored WEB 1 Samuel
 31:1–13; 1 Chronicles 10:1–14 checked at bible-api.com (`translation=web`), 2026-11-30.
+
+### 1 Chronicles 10:1–14 now ingested
+
+[[Saul Died for His Trespass]] confirms the Chronicler's verdict against the stored WEB and sets
+10:13–14 inside the book's wider *maʿal* thread — the fourth and climactic trespass of 1
+Chronicles 1–10 (after Achar at 2:7, the eastern tribes at 5:25, and Judah's exile at 9:1; see
+[[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]]). After twenty-two
+consecutive verses without a divine name (9:35–10:12), *Yahweh* breaks in three times in 10:13–14
+precisely on this charge. The direct tension between 1 Samuel 28:6 and 1 Chronicles 10:14 stands
+unresolved. Source: stored WEB 1 Chronicles 2:7; 5:25; 9:1; 10:1–14; 1 Samuel 28:6–7.

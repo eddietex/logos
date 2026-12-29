@@ -61,6 +61,9 @@ Source: stored WEB Joshua 17:14–18.
 - [[Gideon's Three Hundred]] — Judges 7:1, 8; Midian below, Gideon at the spring of Harod.
 - [[The Fleece]] — Judges 6:33; Midian, Amalek, and the children of the east encamp here.
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:7; probably *the valley* (*all the men of
+  Israel who were in the valley* abandon their cities; unnamed, omitting 1 Samuel 31:7's *on the
+  other side of* and *beyond the Jordan*).
 
 ## Related places
 
@@ -74,3 +77,6 @@ Source: stored WEB Joshua 17:14–18.
 - The geography of the request in [[The Children of Joseph Ask for More]]; no battle is narrated.
 - Probably *the valley* of 1 Samuel 31:7, across which Israelites abandon their cities after Gilboa (the text does not
   name it) — [[The Death of Saul and His Sons]].
+- Retold in Chronicles as *all the men of Israel who were in the valley* (unnamed; dropping
+  *beyond the Jordan*) abandoning their cities to the Philistines — 1 Chronicles 10:7,
+  [[Saul Died for His Trespass]].

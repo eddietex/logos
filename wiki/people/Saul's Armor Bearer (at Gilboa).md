@@ -31,14 +31,27 @@ in Judges 9:54 obeyed the same order; this one does not. See [[Draw Your Sword -
 Source: stored WEB Judges 9:54; 1 Samuel 14:1; 16:21; 24:6; 26:9–11; 31:4–6. 2 Samuel 1:1, 14 checked at
 bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
+### Retold in 1 Chronicles 10:4–5
+
+[[Saul Died for His Trespass]] repeats his terrified refusal (*But his armor bearer would not; for
+he was terrified*) and his death (*When his armor bearer saw that Saul was dead, he likewise fell
+on his sword, and died*, 10:4–5), while omitting 1 Samuel 31:4's second *thrust me through*, 31:5's
+*with him*, and 31:6's mention of him in the summary verse (which reads instead *So Saul died with
+his three sons; and all his house died together*, 10:6). Source: stored WEB 1 Chronicles 10:4–6;
+1 Samuel 31:4–6.
+
 ## Timeline / key events
 - Ordered by Saul to kill him; refuses, *for he was terrified* — 1 Samuel 31:4.
 - Falls on his own sword and dies with Saul — 31:5–6.
+- Same terrified refusal and suicide retold without *with him* or a summary mention — 1 Chronicles
+  10:4–5, [[Saul Died for His Trespass]].
 
 ## Appears in
 - [[David Hears of Saul's Death]] — 2 Samuel 1:6–14; absent from the Amalekite's story; his fear recalled in David's
   question.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:4–6; refuses Saul's order and dies with him.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:4–5; refuses Saul's order *for he was terrified*
+  and falls on his sword (omitted from 10:6's summary).
 
 ## Related people
 - [[Saul]] — his master

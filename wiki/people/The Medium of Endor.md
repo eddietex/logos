@@ -28,8 +28,9 @@ servant* and take *a morsel of bread* (*paṯ-leḥem*, 28:22). When he refuses,
 until he sits on the bed, then hurries to slaughter a *fattened calf* (*ʿēḡel-marbēq*) in her house, knead flour, and
 bake *unleavened bread* (*maṣṣôṯ*), feeding Saul and his men before they walk back out into the night (28:23–25). The
 narrator neither condemns her hospitality nor excuses her craft; the Torah's condemnation stands in the background (28:3,
-9; Leviticus 20:27; Deuteronomy 18:11), and 1 Chronicles 10:13 cites Saul's consulting an *ʾôḇ* as a cause of his death
-without naming her.
+9; Leviticus 20:27; Deuteronomy 18:11), and [[Saul Died for His Trespass]] (1 Chronicles 10:13)
+cites Saul's consulting *one who had a familiar spirit, to inquire* as a direct cause of his
+death without naming her or narrating Endor.
 
 **Recorded, not resolved.** The text does not say whether Samuel appeared through her technique or by an unexpected
 divine act that caused her terrified scream (28:12), nor how Samuel's appearance revealed Saul's identity to her.
@@ -60,6 +61,8 @@ checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScript
 
 - [[Saul and the Medium at Endor]] — 1 Samuel 28:7–25; summons/sees Samuel for the disguised Saul and feeds the
   collapsed king his last meal.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:13; not named, but recalled in Saul's
+  indictment: *because he asked counsel of one who had a familiar spirit, to inquire*.
 
 ## Related people
 

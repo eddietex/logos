@@ -805,6 +805,16 @@ grounded it. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
 [[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
 5:18–22.
 
+### *And didn't inquire of Yahweh* — 1 Chronicles 10:13–14
+
+In [[Saul Died for His Trespass]], the crowning indictment of Saul's reign is failed inquiry:
+*because he asked counsel of one who had a familiar spirit, to inquire, and didn't inquire of
+Yahweh* (10:13–14). Standing in explicit, unresolved tension with 1 Samuel 28:6 (*When Saul
+inquired of Yahweh, Yahweh didn't answer him*), Chronicles sets Saul's non-inquiry as the foil
+against both Jabez and the eastern tribes (4:10; 5:20) and David's answered inquiries ahead (14:10,
+14). See [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored
+WEB 1 Chronicles 4:10; 5:20; 10:13–14; 14:10, 14; 1 Samuel 28:6.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1074,6 +1084,8 @@ grounded it. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
   and *God granted him that which he requested*, the first prayer in 1 Chronicles.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:20; *they cried to God in the battle, and he
   answered them, because they put their trust in him*.
+- [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; Saul condemned because he consulted a
+  familiar spirit *and didn't inquire of Yahweh* (tension with 1 Samuel 28:6 flagged).
 
 ## Related themes
 
