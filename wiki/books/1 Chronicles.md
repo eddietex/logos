@@ -717,6 +717,37 @@ closing the *Yahweh, the God of Israel* frame opened at 16:4). See
 [[A Prophet Who Prays - The First Nabi in Scripture]], and
 [[Amen to the Curse - Numbers 5 and Deuteronomy 27]].
 
+[[Ministers Before the Ark and at Gibeon]] (16:37–43) closes the ark celebration by organizing
+perpetual worship across Israel's two sanctuaries before sending everyone home. Before *the ark
+of Yahweh's covenant* in David's tent (16:37–38, fifth of nine uses in 1 Chronicles), David leaves
+[[Asaph (son of Berechiah)]] and his brothers *to minister before the ark continually, as every
+day's work required* (sole *every day's work* in the book), alongside *Obed-Edom with their
+brothers, sixty-eight; Obed-Edom also the son of Jeduthun* (double Obed-Edom, *sixty-eight* vs.
+26:8's *sixty-two*, and Merarite/Korahite/Gittite tensions flagged) and [[Hosah (person)]] (first
+canonical appearance; disambiguated against [[Hosah (place)]]) as doorkeepers. Before *Yahweh's
+tabernacle in the high place that was at Gibeon* (16:39–42 — first of two positive *high place*
+uses in 1 Chronicles, ahead of 21:29; Kings never locates Moses' tabernacle at Gibeon), David
+leaves [[Zadok (son of Ahitub)]] *the priest, and his brothers the priests* (with [[Abiathar]]
+absent despite 15:11) *to offer burnt offerings to Yahweh on the altar of burnt offering
+continually morning and evening, even according to all that is written in Yahweh's law, which he
+commanded to Israel* (first *law* and first *morning and evening* in 1 Chronicles), joined by
+[[Heman (son of Joel)]] and [[Jeduthun]] (replacing [[Ethan (son of Kishi)]] one chapter after
+15:17, 19; *and with them Heman and Jeduthun* repeated across 16:41–42) *to give thanks to Yahweh,
+because his loving kindness endures forever* (second of three *loving kindness* uses) with
+*trumpets and cymbals* (final *trumpets* in 1 Chronicles; Numbers 10:8 tension flagged),
+*instruments for the songs of God* (sole *songs of God*), and *the sons of Jeduthun* at the gate.
+Verse 43 rejoins 2 Samuel 6:19b–20a (*All the people departed, each man to his house; and David
+returned to bless his house*, sole *bless his house* in 1 Chronicles) and stops right before
+Michal's rebuke and childlessness (2 Samuel 6:20b–23). See
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]],
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+[[For He Is Good, For His Loving Kindness Endures Forever - 1 Chronicles 16, 2 Chronicles 5-7, Ezra 3, and the Psalms]],
+[[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]],
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]],
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]],
+[[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]], and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -786,7 +817,7 @@ merge, or reorder them freely.
 - [x] [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24
 - [x] [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6
 - [x] [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36
-- [ ] Ministers Before the Ark and at Gibeon — 1 Chronicles 16:37–43
+- [x] [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43
 - [ ] Nathan's Oracle to David — 1 Chronicles 17:1–15
 - [ ] David Sits Before Yahweh — 1 Chronicles 17:16–27
 - [ ] David's Victories over the Nations — 1 Chronicles 18:1–17
@@ -1030,6 +1061,17 @@ merge, or reorder them freely.
   second/final *idols* (16:26) and *feared* (16:25, redirecting 14:17 onto Yahweh); pre-temple
   *in his place* / *come before him* (16:27, 29); exilic gathering plea (16:35) flagged without
   harmonizing; narrative *All the people said, "Amen," and praised Yahweh* (16:36)
+- [[The Dwelling of God]], [[Priesthood]], [[Sacrifice and Offering]], [[Praise and Song]],
+  [[Law and Obedience]], [[Love]], [[Blessing]], [[Covenant]], [[The Names of God]],
+  [[Call and Election]], [[Work]], and [[Kingship and Empire]] (16:37–43) — two-site continual
+  worship dividing *the ark of Yahweh's covenant* (fifth of nine) in Jerusalem (*continually, as
+  every day's work required*, Asaph, double *Obed-Edom* with *sixty-eight*, [[Hosah (person)]])
+  from *Yahweh's tabernacle in the high place that was at Gibeon* (first of two positive *high
+  place* uses; Zadok's priests with [[Abiathar]] absent; *altar of burnt offering continually
+  morning and evening* per *Yahweh's law* — first *law* and *morning and evening*; Heman and
+  [[Jeduthun]] replacing Ethan with *loving kindness endures forever*, final *trumpets*, sole
+  *songs of God*, and Jeduthun's sons at the gate), closing on 2 Samuel 6:19b–20a's dismissal and
+  sole *bless his house* without Michal's confrontation
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1249,6 +1291,14 @@ merge, or reorder them freely.
   16:13, 17), and [[God]] (*Yahweh* 18x, *Yahweh our God*, *God of our salvation*, fourth *Yahweh,
   the God of Israel*, sole *Yahweh reigns!*, first *loving kindness*) — inaugural psalm of
   thanksgiving before the ark (16:7–36)
+- [[David]], [[Asaph (son of Berechiah)]] (continual daily ark ministry, 16:37),
+  [[Obed-Edom (the Gittite)]] (named twice in 16:38 — *sixty-eight*, *son of Jeduthun*, tensions
+  left open), [[Hosah (person)]] (first canonical appearance, ark doorkeeper; disambiguated
+  against [[Hosah (place)]], 16:38), [[Zadok (son of Ahitub)]] (at Gibeon's tabernacle altar;
+  [[Abiathar]] absent, 16:39–40), [[Heman (son of Joel)]] and [[Jeduthun]] (at Gibeon, replacing
+  [[Ethan (son of Kishi)]], repeated across 16:41–42, *sons of Jeduthun* at the gate), and
+  [[God]] (*Yahweh* 6x, *the songs of God*, 16:37–42) — two-site sanctuary staffing and David's
+  return *to bless his house* without Michal (16:37–43)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1354,3 +1404,7 @@ merge, or reorder them freely.
   and is set *in the middle of the tent that David had pitched for it*, 15:29; 16:1)
 - [[Canaan]] (*I will give you the land of Canaan, The lot of your inheritance*, 16:18 — sole
   occurrence of Canaan as a land/place in 1 Chronicles)
+- [[Gibeon]] (*before Yahweh's tabernacle in the high place that was at Gibeon*, 16:39 — first of
+  two positive *high place* uses in 1 Chronicles, hosting Moses' tabernacle, Zadok's continual
+  morning/evening burnt offerings, and Heman and Jeduthun's praise while the ark rests in
+  Jerusalem)

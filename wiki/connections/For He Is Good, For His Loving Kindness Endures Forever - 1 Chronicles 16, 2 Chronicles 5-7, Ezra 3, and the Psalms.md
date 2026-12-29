@@ -9,8 +9,9 @@ tags: [connection]
 
 - [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:34** *(stored WEB)* — *Oh give thanks to
   Yahweh, for he is good, for his loving kindness endures forever.*
-- **1 Chronicles 16:41** *(not yet ingested; stored WEB)* — at Gibeon, Heman, Jeduthun, and the
-  chosen singers appointed *to give thanks to Yahweh, because his loving kindness endures forever*.
+- [[Ministers Before the Ark and at Gibeon]] — **1 Chronicles 16:41** *(now ingested; stored
+  WEB)* — at Gibeon, [[Heman (son of Joel)]], [[Jeduthun]], and the chosen singers appointed *to
+  give thanks to Yahweh, because his loving kindness endures forever*.
 - **2 Chronicles 5:13** *(not yet ingested; WEB checked)* — when Solomon brings the ark into the
   temple, trumpeters and singers unite in one sound: *"For he is good; for his loving kindness
   endures forever!"* — and the cloud fills Yahweh's house. Compare
@@ -83,7 +84,7 @@ Psalm 106:47) can appeal to it even from dispersion among the nations.
 - **Asaph's enduring custody.** Entrusted to [[Asaph (son of Berechiah)]] and his brothers at 1
   Chronicles 16:7, 34, the same song is still on the lips of *the sons of Asaph* centuries later
   when the Second Temple's foundation is laid (Ezra 3:10–11).
-- See [[David's Psalm of Thanksgiving]],
+- See [[David's Psalm of Thanksgiving]], [[Ministers Before the Ark and at Gibeon]],
   [[David's Psalm of Thanksgiving - 1 Chronicles 16.8-36 and Psalms 105, 96, and 106]],
   [[Praise and Song]], [[Love]], [[Covenant]], and [[The Dwelling of God]].
 

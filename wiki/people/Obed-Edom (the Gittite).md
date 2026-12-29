@@ -75,6 +75,22 @@ Jerusalem (16:5). As in chapter 15, whether the Levitical musician of 16:5 (and 
 15:24; 16:38) is the same man as *Obed-Edom the Gittite* whose house held the ark remains open.
 Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21, 24–25; 16:5, 38.
 
+### Doorkeeper before the ark — 1 Chronicles 16:38
+
+In [[Ministers Before the Ark and at Gibeon]], directly after leaving [[Asaph (son of Berechiah)]]
+and his brothers before *the ark of Yahweh's covenant*, David leaves *Obed-Edom with their
+brothers, sixty-eight; Obed-Edom also the son of Jeduthun and Hosah to be doorkeepers* (16:38).
+**Four knots recorded without harmonizing:** (1) *Obed-Edom* is named twice inside one verse,
+leaving open whether two distinct men or one man restated with his affiliation is meant; (2) the
+count *sixty-eight* (sole occurrence in 1 Chronicles) stands against 26:8's *sixty-two of
+Obed-Edom* (with eight sons named in 26:4–5); (3) *Obed-Edom also the son of Jeduthun* connects
+him to Merarite-associated [[Jeduthun]] (whose six sons in 25:3 do not include Obed-Edom),
+whereas 26:1–8, 19 files Obed-Edom under the Korahite doorkeeper heading alongside Merarite
+[[Hosah (person)]] (26:10), and 13:13 calls the ark's host *Obed-Edom the Gittite*; and (4)
+*Jehiah*, paired with Obed-Edom as an ark doorkeeper in 15:24, disappears here while
+[[Hosah (person)]] stands beside him. Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21, 24;
+16:5, 38; 25:3; 26:1–19.
+
 ## Timeline / key events
 
 - Receives the ark into his house when David turns it aside — 2 Samuel 6:10; 1 Chronicles 13:13.
@@ -87,6 +103,10 @@ Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21, 24–25; 16:5, 38.
 - The ark is brought up *out of the house of Obed-Edom with joy* (15:25), and *Obed-Edom* is
   appointed among Asaph's musicians before the ark in Jerusalem (16:5; identity left open) —
   [[The Ark Brought Up with Joy]].
+- Left before the ark with *their brothers, sixty-eight; Obed-Edom also the son of Jeduthun* and
+  [[Hosah (person)]] *to be doorkeepers* (double naming, *sixty-eight* vs. 26:8's *sixty-two*,
+  and *son of Jeduthun* vs. Korahite/Gittite identity left open) — 1 Chronicles 16:38,
+  [[Ministers Before the Ark and at Gibeon]].
 
 ## Appears in
 
@@ -100,12 +120,20 @@ Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21, 24–25; 16:5, 38.
 - [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25; 16:5; the ark leaves *the house of
   Obed-Edom with joy* (15:25) and *Obed-Edom* stands among Asaph's Levitical musicians before the
   ark (16:5; identity left open).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:38; named twice (*Obed-Edom with
+  their brothers, sixty-eight; Obed-Edom also the son of Jeduthun*) alongside [[Hosah (person)]]
+  as doorkeepers before the ark (identity, *sixty-eight* vs. *sixty-two*, and *son of Jeduthun*
+  vs. Korahite/Gittite left open).
 
 ## Related people
 - [[Ittai (the Gittite)]] — the other *Gittite* of 2 Samuel, a foreigner from Gath (15:18–19)
 
 - [[David]] — who turned the ark aside to his house.
 - [[Uzzah (son of Abinadab)]] — whose death sent the ark there.
+- [[Hosah (person)]] — paired with *Obed-Edom also the son of Jeduthun* as ark doorkeepers (1
+  Chronicles 16:38) and fellow gatekeeper division head (26:4–16).
+- [[Jeduthun]] — named as father in *Obed-Edom also the son of Jeduthun* (1 Chronicles 16:38;
+  relation to Korahite Obed-Edom of 26:1–8 left open).
 
 ## Themes associated
 

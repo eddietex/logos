@@ -20,8 +20,12 @@ tags: [connection]
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:17, 19 *(now ingested; stored WEB)* —
   *Heman the son of Joel*, *Asaph the son of Berechiah*, and Merarite *Ethan the son of Kushaiah*
   (hapax shift from 6:44's *Kishi*) appointed to sound *cymbals of brass*.
-- **1 Chronicles 16:41–42; 25:1–6; 2 Chronicles 5:12; 35:15** *(1 Chronicles stored WEB, not yet
-  ingested; 2 Chronicles checked WEB)* — *Asaph, Heman, and Jeduthun*.
+- [[Ministers Before the Ark and at Gibeon]] — **1 Chronicles 16:41–42** *(now ingested; stored
+  WEB)* — *Heman and Jeduthun* (repeated across both verses) stationed at Gibeon with trumpets,
+  cymbals, and *instruments for the songs of God*, while *the sons of Jeduthun* keep the gate
+  (replacing Ethan one chapter after 15:17, 19).
+- **1 Chronicles 25:1–6; 2 Chronicles 5:12; 35:15** *(1 Chronicles stored WEB, not yet ingested;
+  2 Chronicles checked WEB)* — *Asaph, Heman, and Jeduthun*.
 - **Psalms 88 and 89** *(Hebrew headings cited from verified WLC notes on [[Heman (the Ezrahite)]]
   and [[Ethan (the Ezrahite)]]; Psalms not yet ingested)* — Psalm 88 credited to *the sons of Korah*
   and *Heman the Ezrahite*; Psalm 89 credited to *Ethan the Ezrahite*.
@@ -81,3 +85,15 @@ the son of Berechiah; and of the sons of Merari their brothers, Ethan the son of
 three given *cymbals of brass to sound aloud* (15:17, 19). Stored WEB confirms *Kushaiah* as a
 hapax shift from 6:44's *Kishi*, directly before [[Jeduthun]] takes the third slot in 16:41–42 and
 25:1–6. Source: stored WEB 1 Chronicles 6:44; 15:17, 19; 16:41–42; 25:1–6.
+
+### 1 Chronicles 16:41–42 now ingested
+
+In [[Ministers Before the Ark and at Gibeon]], [[Jeduthun]] enters the narrative triad for the
+first time in David's reign, standing directly beside [[Heman (son of Joel)]] at Gibeon (*and with
+them Heman and Jeduthun* repeated in both 16:41 and 16:42) while [[Asaph (son of Berechiah)]]
+remains before the ark in Jerusalem (16:37). Only one chapter after *Ethan the son of Kushaiah*
+sounded *cymbals of brass* alongside Heman and Asaph in the ark procession (15:17, 19), Ethan
+disappears without notice and Jeduthun occupies his slot — adding *Obed-Edom also the son of
+Jeduthun* as an ark doorkeeper (16:38) and *the sons of Jeduthun* at the gate in Gibeon (16:42).
+The identity or distinction between [[Ethan (son of Kishi)]] and [[Jeduthun]] remains explicitly
+unsettled. Source: stored WEB 1 Chronicles 15:17, 19; 16:37–42.

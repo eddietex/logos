@@ -954,6 +954,10 @@ WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 2
   (16:8), *his holy name* (16:10, 35), *Yahweh our God* (16:14, third of four), *glory due to his
   name* (16:29), *God of our salvation* (16:35, replacing Psalm 106:47's *Yahweh, our God*), and
   *Yahweh, the God of Israel* (16:36, fourth of nine, closing the frame opened at 16:4).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–42; *Yahweh* (6x across
+  16:37–41: *ark of Yahweh's covenant*, *Yahweh's tabernacle*, *to Yahweh*, *Yahweh's law*, *thanks
+  to Yahweh*) paired with *God* once in *the songs of God* (16:42, sole occurrence in 1
+  Chronicles).
 
 ## Related themes
 

@@ -2715,6 +2715,9 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   thanksgiving before the ark, celebrates Yahweh reproving human kings for his wandering servants'
   sake, and proclaims *"Yahweh reigns!"* among the nations (sole application of *reign* to Yahweh
   in 1 Chronicles).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43; David organizes perpetual
+  worship across both Jerusalem (ark) and Gibeon (tabernacle and altar), dismisses *all the
+  people*, and returns *to bless his house* without Michal's confrontation.
 
 ## Related themes
 

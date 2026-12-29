@@ -1381,6 +1381,9 @@ while leaving its terms and Hebron's sanctuary unstated. See
   Isaac* (sole *oath* in 1 Chronicles), confirmed to Jacob *for a statute* and to Israel *for an
   everlasting covenant* granting *the land of Canaan* (turning Psalm 105:8's indicative *He has
   remembered* into an imperative to Israel).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37; *before the ark of Yahweh's
+  covenant* (fifth of nine occurrences in 1 Chronicles), where [[Asaph (son of Berechiah)]] and
+  his brothers minister continually while Zadok's priests keep the daily burnt offering at Gibeon.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

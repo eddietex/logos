@@ -2361,6 +2361,10 @@ WEB Exodus 25:14–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5; 1 Chronicles 1
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2, 13, 15; first *ordinance* in 1
   Chronicles (*didn't seek him according to the ordinance*), answered by bearing the ark *on their
   shoulders with its poles, as Moses commanded according to Yahweh's word*.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:40; Zadok's daily burnt offerings
+  at Gibeon performed *even according to all that is written in Yahweh's law, which he commanded
+  to Israel* (first of only two *law* occurrences and sole written-Torah *written* use in 1
+  Chronicles).
 
 ## Related themes
 

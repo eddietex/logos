@@ -1214,6 +1214,10 @@ Chronicles 2:55; 4:14, 21, 23.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14, 16; the craftsmen and the smiths carried away.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:14, 21, 23; craftsmen of *Ge Harashim*, fine-linen
   workers of Ashbea, and royal potters of Netaim and Gederah living *with the king for his work*.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37; [[Asaph (son of Berechiah)]]
+  and his brothers left *to minister before the ark continually, as every day's work required*
+  (sole *every day's work* in 1 Chronicles, treating continual sanctuary praise as ordered daily
+  labor).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

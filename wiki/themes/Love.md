@@ -1018,6 +1018,10 @@ Source: stored WEB Ruth 1:14–16; 1 Kings 19:18–21. WEB Luke 9:61–62 checke
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:34; *Oh give thanks to Yahweh, for he is good,
   for his loving kindness endures forever* (first of only three occurrences of *loving kindness*
   in 1 Chronicles, launching Chronicles' signature sanctuary refrain).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:41; [[Heman (son of Joel)]],
+  [[Jeduthun]], and the chosen singers stationed at Gibeon *to give thanks to Yahweh, because his
+  loving kindness endures forever* (second of only three *loving kindness* occurrences in 1
+  Chronicles, echoing 16:34 across Israel's two sanctuaries).
 
 ## Related themes
 

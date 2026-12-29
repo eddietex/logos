@@ -1529,6 +1529,12 @@ Source: stored WEB 1 Chronicles 15:2–24; Numbers 4:15; 7:9; 10:8; Deuteronomy 
   [[Chenaniah]]; plural *they offered* stands beside David's finishing and blessing; and Levites
   under [[Asaph (son of Berechiah)]] plus two priestly trumpeters (*Benaiah* and *Jahaziel*) are
   stationed *continually* before the ark.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–42; two-site daily staffing:
+  [[Asaph (son of Berechiah)]], double-named *Obed-Edom* (*sixty-eight*; *son of Jeduthun*), and
+  [[Hosah (person)]] before the ark in Jerusalem, paired with [[Zadok (son of Ahitub)]] *the
+  priest, and his brothers the priests* ([[Abiathar]] absent) at Gibeon's tabernacle altar plus
+  [[Heman (son of Joel)]], [[Jeduthun]] (replacing [[Ethan (son of Kishi)]]), and *the sons of
+  Jeduthun* at the gate.
 
 ## Related themes
 

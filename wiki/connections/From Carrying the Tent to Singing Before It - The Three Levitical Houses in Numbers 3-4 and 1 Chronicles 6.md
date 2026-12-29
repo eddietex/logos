@@ -24,9 +24,16 @@ tags: [connection]
   having entered David's tent (16:1), David appoints Levites *to minister before Yahweh's ark, and
   to commemorate, to thank, and to praise Yahweh, the God of Israel* under [[Asaph (son of Berechiah)]]
   and two priestly trumpeters *continually*.
-- **1 Chronicles 16:7, 37–42; 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* — David's
-  explicit reorganization of the Levites once Yahweh gives Israel rest so they *no longer need to
-  carry the tabernacle and all its vessels*.
+- [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7 *(now ingested; stored WEB)* — David first
+  ordains thanksgiving *by the hand of Asaph and his brothers*.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–42 *(now ingested; stored WEB)*
+  — divides the three-house musical order between Jerusalem ([[Asaph (son of Berechiah)]] before
+  the ark) and Gibeon ([[Heman (son of Joel)]] and [[Jeduthun]] before the tabernacle, with
+  *the sons of Jeduthun* at the gate and [[Hosah (person)]] / *Obed-Edom* keeping doors at the
+  ark).
+- **1 Chronicles 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* — David's explicit
+  reorganization of the Levites once Yahweh gives Israel rest so they *no longer need to carry the
+  tabernacle and all its vessels*.
 
 ## Analysis
 
@@ -89,3 +96,16 @@ Israel* (16:4 — sole *commemorate*, first *thank* and *praise*, first *continu
 Only [[Asaph (son of Berechiah)]] is named as chief in Jerusalem here (with nine subordinate
 slots naming *Jeiel* twice, 16:5), anticipating 16:37–42's division that stations Heman and
 Jeduthun at Gibeon. Source: stored WEB 1 Chronicles 15:26–27; 16:1, 4–6, 37–42.
+
+### 1 Chronicles 16:37–42 now ingested
+
+[[Ministers Before the Ark and at Gibeon]] implements the two-site division of the Levitical
+houses: Gershonite [[Asaph (son of Berechiah)]] and his brothers stay before *the ark of Yahweh's
+covenant* in Jerusalem *continually, as every day's work required* alongside doorkeepers
+*Obed-Edom* (*sixty-eight*; *son of Jeduthun*) and Merarite [[Hosah (person)]] (16:37–38), while
+Kohathite [[Heman (son of Joel)]] and [[Jeduthun]] (now standing in Merarite
+[[Ethan (son of Kishi)]]'s place) serve before *Yahweh's tabernacle in the high place that was at
+Gibeon* with trumpets, cymbals, and *instruments for the songs of God* while *the sons of
+Jeduthun* guard the gate (16:39–42). While the wilderness tabernacle and the ark remain separated
+between Gibeon and Zion, Chronicles binds both sanctuaries in the same continual service of song.
+Source: stored WEB 1 Chronicles 16:37–42.

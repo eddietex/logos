@@ -16,6 +16,9 @@ tags: [connection]
 - [[The Ark Brought Up with Joy]] — 1 Chronicles 15:28; 16:6 *(now ingested; stored WEB)* —
   *trumpets* paired with *cornet* in the procession (15:28), then two priests (*Benaiah and
   Jahaziel*) stationed *with trumpets continually, before the ark of the covenant of God* (16:6)
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:42 *(now ingested; stored WEB)* —
+  fifth and final occurrence of *trumpets* in 1 Chronicles, set directly beside [[Heman (son of Joel)]]
+  and [[Jeduthun]] at Gibeon (*with trumpets and cymbals for those that should sound aloud*)
 - 2 Chronicles 5:12–13 — 120 priests, and the cloud fills the house *(WEB checked, not yet ingested)*
 - 2 Chronicles 13:12–15 — Abijah's priests in battle *(WEB checked, not yet ingested)*
 - 2 Chronicles 29:26–28 — Hezekiah's burnt offering *(WEB checked, not yet ingested)*
@@ -114,3 +117,14 @@ of God* (16:6 — first of four *continually* occurrences in 1 Chronicles). Noti
 without explanation: 15:24 names seven priestly trumpeters for the march, whereas 16:6 stations two
 permanently — keeping *Benaiah* and introducing *Jahaziel* (absent from 15:24). Source: stored WEB
 1 Chronicles 15:24, 28; 16:6.
+
+### 1 Chronicles 16:42 now ingested
+
+In [[Ministers Before the Ark and at Gibeon]], *trumpets* appears for the fifth and final time in
+1 Chronicles (13:8; 15:24, 28; 16:6, 42): *and with them Heman and Jeduthun with trumpets and
+cymbals for those that should sound aloud, and with instruments for the songs of God* (16:42).
+Where 15:24 and 16:6 assigned trumpets explicitly to named priests in line with Numbers 10:8,
+16:42 places them directly beside the Levitical chief singers [[Heman (son of Joel)]] and
+[[Jeduthun]] at Gibeon — whether indicating joint sanctuary custody alongside Zadok's priests
+(16:39) or non-priestly use remains open, matching the tension already flagged above. Source:
+stored WEB Numbers 10:8; 1 Chronicles 13:8; 15:24, 28; 16:6, 39, 42.

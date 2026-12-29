@@ -136,6 +136,24 @@ standing against 2 Samuel 5:25's *from Geba to Gezer* (*miggeḇaʿ*; compare Is
 [[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]] and [[Geba]].
 Source: stored WEB 2 Samuel 5:25; 1 Chronicles 14:16.
 
+### *Yahweh's tabernacle in the high place that was at Gibeon* — 1 Chronicles 16:39–42
+
+In [[Ministers Before the Ark and at Gibeon]], after installing *the ark of Yahweh's covenant* in
+his tent in Jerusalem with [[Asaph (son of Berechiah)]], [[David]] stations
+[[Zadok (son of Ahitub)]] *the priest, and his brothers the priests, before Yahweh's tabernacle in
+the high place that was at Gibeon, to offer burnt offerings to Yahweh on the altar of burnt
+offering continually morning and evening, even according to all that is written in Yahweh's law,
+which he commanded to Israel* (16:39–40 — first of only two occurrences of *high place* in 1
+Chronicles, ahead of 21:29, both positive and tied to Moses' tabernacle). Beside Zadok stand
+[[Heman (son of Joel)]], [[Jeduthun]], and the chosen singers *to give thanks to Yahweh, because
+his loving kindness endures forever* with *trumpets and cymbals* and *instruments for the songs of
+God*, while *the sons of Jeduthun* keep the gate (16:41–42). Unlike 1 Kings 3:2–4, which calls
+Gibeon *the great high place* without naming the tabernacle, Chronicles anchors Israel's split
+sanctuary here until Ornan's threshing floor (21:26–22:1) and Solomon's temple (1 Kings 8:4;
+2 Chronicles 5:5). See
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
+Source: stored WEB 1 Chronicles 16:37–42; 21:26–22:1; 1 Kings 3:2–4; 8:4.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
@@ -162,6 +180,10 @@ Source: stored WEB 2 Samuel 5:25; 1 Chronicles 14:16.
   among the thirty and a leader of the thirty* joins David at Ziklag.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:16; starting point of the second
   Philistine pursuit (*from Gibeon even to Gezer*, against 2 Samuel 5:25's *Geba*).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:39–42; site of *Yahweh's tabernacle
+  in the high place that was at Gibeon* (first of two *high place* uses in 1 Chronicles), where
+  [[Zadok (son of Ahitub)]] and his priestly brothers offer continual morning and evening burnt
+  offerings alongside [[Heman (son of Joel)]], [[Jeduthun]], and *the sons of Jeduthun*.
 
 ## Related places
 - [[Chephirah]]
@@ -185,3 +207,7 @@ Source: stored WEB 2 Samuel 5:25; 1 Chronicles 14:16.
   [[Saul's Line at Gibeon]]
 - Starting point of David's second pursuit of the Philistines *from Gibeon even to Gezer* (against
   2 Samuel 5:25's *Geba*) — 1 Chronicles 14:16, [[David's House and the Philistines Defeated]]
+- Site of *Yahweh's tabernacle in the high place that was at Gibeon*, where David stations Zadok's
+  priests for continual morning and evening burnt offerings and Heman, Jeduthun, and Jeduthun's
+  sons for thanksgiving, music, and gatekeeping while the ark rests in Jerusalem — 1 Chronicles
+  16:39–42, [[Ministers Before the Ark and at Gibeon]]

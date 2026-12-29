@@ -171,6 +171,21 @@ that they may bring up *the ark of Yahweh, the God of Israel* according to the o
 Perez Uzza, *the priests and the Levites sanctified themselves* (15:12–14). Source: stored WEB
 1 Chronicles 15:11–14.
 
+### *Zadok the priest, and his brothers the priests* at Gibeon — 1 Chronicles 16:39–40
+
+In [[Ministers Before the Ark and at Gibeon]], after installing the ark in David's tent with
+[[Asaph (son of Berechiah)]] (16:37–38), David stations *Zadok the priest, and his brothers the
+priests, before Yahweh's tabernacle in the high place that was at Gibeon, to offer burnt offerings
+to Yahweh on the altar of burnt offering continually morning and evening, even according to all
+that is written in Yahweh's law, which he commanded to Israel* (16:39–40), joined by
+[[Heman (son of Joel)]], [[Jeduthun]], and *the sons of Jeduthun* (16:41–42). **Notable omission:**
+although David summoned *Zadok and Abiathar the priests* together at 15:11, [[Abiathar]] is not
+named at either Jerusalem or Gibeon here, leaving Zadok alone as the named high-ranking priest
+over Moses' wilderness tabernacle and its daily burnt offerings (Exodus 29:38–42; Numbers 28:1–8).
+See [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]]
+and [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]]. Source: stored WEB
+1 Chronicles 15:11; 16:37–42; Exodus 29:38–42; Numbers 28:1–8.
+
 ## Timeline / key events
 - Arrives at Hebron as *a young man mighty of valor* with twenty-two captains of his father's
   house behind [[Jehoiada (leader of Aaron's house)]] to make David king — 1 Chronicles 12:28,
@@ -178,6 +193,9 @@ Perez Uzza, *the priests and the Levites sanctified themselves* (15:12–14). So
 - Called first beside [[Abiathar]] (*Zadok and Abiathar the priests*) with six Levitical chiefs;
   sanctifies himself to bring up *the ark of Yahweh, the God of Israel* — 1 Chronicles 15:11–14,
   [[The Levites Prepare to Carry the Ark]]
+- Stationed with *his brothers the priests* *before Yahweh's tabernacle in the high place that was
+  at Gibeon* to offer continual morning and evening burnt offerings according to *Yahweh's law*
+  ([[Abiathar]] unmentioned) — 1 Chronicles 16:39–40, [[Ministers Before the Ark and at Gibeon]]
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
   his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
@@ -220,6 +238,10 @@ Perez Uzza, *the priests and the Levites sanctified themselves* (15:12–14). So
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:11–14; called first beside
   [[Abiathar]] and six Levitical chiefs to sanctify themselves and bring up *the ark of Yahweh, the
   God of Israel*.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:39–40; *Zadok the priest, and his
+  brothers the priests*, left before *Yahweh's tabernacle in the high place that was at Gibeon*
+  to offer continual morning and evening burnt offerings according to *Yahweh's law* ([[Abiathar]]
+  absent).
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

@@ -1321,6 +1321,13 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
   place* (replacing Psalm 96:6's *in his sanctuary*) and *Bring an offering, and come before him*
   (replacing Psalm 96:8's *into his courts*), adapting the liturgy to David's tent before Solomon's
   temple exists.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–42; Israel's split sanctuary
+  held in deliberate balance: *the ark of Yahweh's covenant* in David's tent in Jerusalem
+  (continual daily ministry under [[Asaph (son of Berechiah)]], *Obed-Edom*, and [[Hosah (person)]])
+  alongside *Yahweh's tabernacle in the high place that was at Gibeon* (first of two positive
+  *high place* uses in 1 Chronicles, staffed by [[Zadok (son of Ahitub)]], [[Heman (son of Joel)]],
+  and [[Jeduthun]]). See
+  [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
 
 ## Related themes
 

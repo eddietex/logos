@@ -16,8 +16,9 @@ tags: [connection]
 - [[David's Psalm of Thanksgiving]] — **1 Chronicles 16:7–36** *(now ingested; stored WEB)* —
   David's inaugural hymn *by the hand of Asaph and his brothers* (composite parallel to Psalms
   105:1–15, 96:1–13, and 106:1, 47–48), closing on corporate *Amen* and praise
-- **1 Chronicles 16:37–43** *(not yet ingested; stored WEB)* — ministers left before the ark and
-  at Gibeon, and the deferred departure / household blessing (16:43)
+- [[Ministers Before the Ark and at Gibeon]] — **1 Chronicles 16:37–43** *(now ingested; stored
+  WEB)* — ministers left continually before the ark in Jerusalem and before Yahweh's tabernacle at
+  Gibeon, closing on the deferred departure and household blessing (16:43) without Michal's rebuke
 - [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] — the first attempt, compared the same way
 
 ## Analysis
@@ -151,3 +152,18 @@ for his loving kindness endures forever* refrain (16:34), retains the exilic-sou
 into narrative action: *All the people said, "Amen," and praised Yahweh* (16:36). Source: stored
 WEB 1 Chronicles 16:7–36; WEB Psalms 96:1–13; 105:1–15; 106:1, 47–48 checked at bible-api.com,
 2026-12-29.
+
+### 1 Chronicles 16:37–43 now ingested
+
+[[Ministers Before the Ark and at Gibeon]] completes the Chronicles side of the parallel. Before
+rejoining 2 Samuel 6:19b–20a at 16:43 (*All the people departed, each man to his house; and David
+returned to bless his house* — stopping right before Michal's rebuke and childlessness in 2 Samuel
+6:20b–23), Chronicles establishes continual two-site worship: [[Asaph (son of Berechiah)]],
+double-named *Obed-Edom* (*sixty-eight*; *son of Jeduthun*), and [[Hosah (person)]] remain
+continually before *the ark of Yahweh's covenant* in Jerusalem (16:37–38), while
+[[Zadok (son of Ahitub)]] and his priestly brothers (with [[Abiathar]] absent) offer continual
+morning and evening burnt offerings according to *Yahweh's law* at *Yahweh's tabernacle in the
+high place that was at Gibeon* alongside [[Heman (son of Joel)]], [[Jeduthun]] (replacing
+[[Ethan (son of Kishi)]]), and *the sons of Jeduthun* at the gate (16:39–42). See
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
+Source: stored WEB 1 Chronicles 16:37–43; 2 Samuel 6:19–23.

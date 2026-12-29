@@ -298,8 +298,11 @@ David's house.
 - [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]] — the Chronicles parallel, point by point
 - [[Yahweh's Covenant with David]] (2 Samuel 7:1–2) — *God's ark dwells within curtains*
 - [[The Gibeonites Avenged]] (2 Samuel 21:8) — *the five sons of Michal*
-- 1 Chronicles 15:1–16:3, 37–43 *(not yet ingested)* — the parallel; the tabernacle *in the high place that was at
-  Gibeon*
+- [[The Levites Prepare to Carry the Ark]] (1 Chronicles 15:1–24), [[The Ark Brought Up with Joy]]
+  (15:25–16:6), [[David's Psalm of Thanksgiving]] (16:7–36), and
+  [[Ministers Before the Ark and at Gibeon]] (16:37–43) — the Chronicles parallel, including the
+  tabernacle *in the high place that was at Gibeon* and the deferred dismissal/blessing without
+  Michal's rebuke
 - Psalm 47:5 *(not yet ingested)* — *God has gone up with a shout, Yahweh with the sound of a trumpet*
 - [[David's Song of Deliverance]] (2 Samuel 22:37) — *You have enlarged my steps under me*
 - [[The Ark Brought into the Temple]] (1 Kings 8:1–6, 14) — the ark's next move, out of David's city to *its place* in the temple; the king blesses

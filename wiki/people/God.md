@@ -5464,6 +5464,11 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   *reign* to Yahweh in 1 Chronicles, 16:31), coming judge of the earth (16:33), and good God whose
   *loving kindness endures forever* (first *loving kindness* in 1 Chronicles, 16:34), blessed *from
   everlasting even to everlasting* with corporate *Amen* (16:36).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–42; *Yahweh* (6x: *the ark of
+  Yahweh's covenant*, *Yahweh's tabernacle*, *to Yahweh*, *Yahweh's law, which he commanded to
+  Israel*, and *give thanks to Yahweh, because his loving kindness endures forever* — first *law*
+  and second of three *loving kindness* occurrences in 1 Chronicles) paired with *God* once in
+  *the songs of God* (16:42, sole occurrence in 1 Chronicles).
 
 ## Related people
 

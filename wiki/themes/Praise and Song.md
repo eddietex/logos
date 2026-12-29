@@ -445,6 +445,11 @@ Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
   and creation to sing, worship *in holy array*, and echo *for he is good, for his loving kindness
   endures forever* (16:34), closing in narrative assent: *All the people said, "Amen," and praised
   Yahweh* (16:36).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37, 41–42; [[Asaph (son of Berechiah)]]
+  left *to minister before the ark continually* while [[Heman (son of Joel)]] and [[Jeduthun]]
+  (replacing [[Ethan (son of Kishi)]]) lead chosen singers at Gibeon *to give thanks to Yahweh,
+  because his loving kindness endures forever*, with *trumpets and cymbals* (final *trumpets* in 1
+  Chronicles) and *instruments for the songs of God* (sole *songs of God* in 1 Chronicles).
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

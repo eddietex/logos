@@ -7,6 +7,9 @@ tags: [connection]
 
 ## Passages involved
 
+- [[Ministers Before the Ark and at Gibeon]] — **1 Chronicles 16:39–42** *(stored WEB)* — where
+  Chronicles first stations Zadok's priests, Heman, and Jeduthun *before Yahweh's tabernacle in the
+  high place that was at Gibeon* for continual morning and evening burnt offerings.
 - [[Solomon Asks for Wisdom]] — **1 Kings 3:4–15** — the thousand burnt offerings at *the great high place*, the dream,
   the request, the gift, and the return to the ark. Stored WEB.
 - **2 Chronicles 1:1–13** *(not yet ingested; WEB checked)* — *So Solomon, and all the assembly with him, went to the high
@@ -66,3 +69,15 @@ condition of 3:14 — *if you will walk in my ways … as your father David walk
 with the throne in place of the days (9:4–5). See [[Yahweh Appears to Solomon Again]] and
 [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 3:5, 14;
 9:2–5; 11:9. 2 Chronicles 7:12 checked at bible-api.com, 2026-12-11.
+
+### 1 Chronicles 16:39–42 now ingested — Gibeon's tabernacle introduced
+
+[[Ministers Before the Ark and at Gibeon]] supplies the narrative foundation behind 2 Chronicles
+1:3–6's explanation of Gibeon: already on the day David installs the ark in Jerusalem, Chronicles
+places *Yahweh's tabernacle in the high place that was at Gibeon* (16:39 — first of two positive
+*high place* uses in 1 Chronicles, ahead of 21:29), staffed by [[Zadok (son of Ahitub)]] and his
+priestly brothers for continual morning and evening burnt offerings according to *Yahweh's law*
+alongside [[Heman (son of Joel)]] and [[Jeduthun]] (16:39–42). When Solomon and *all the assembly*
+later go to Gibeon in 2 Chronicles 1:3–6, they are visiting the exact sanctuary David staffed here.
+See [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
+Source: stored WEB 1 Chronicles 16:39–42; 21:29.

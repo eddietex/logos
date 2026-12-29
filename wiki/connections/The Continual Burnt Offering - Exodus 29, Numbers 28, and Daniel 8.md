@@ -18,6 +18,10 @@ tags: [connection]
 
 - [[The Altar Fire and the Priests’ Meal Offerings]] — Leviticus 6:8–13; overnight burning, ash removal,
   and wood added every morning (stored WEB).
+- [[Ministers Before the Ark and at Gibeon]] — **1 Chronicles 16:39–40** *(stored WEB)* — Zadok
+  and his priestly brothers stationed at Gibeon's tabernacle *to offer burnt offerings to Yahweh on
+  the altar of burnt offering continually morning and evening, even according to all that is
+  written in Yahweh's law, which he commanded to Israel*.
 
 ## Analysis
 
@@ -68,3 +72,17 @@ quotations were rechecked against `raw/bible/Numbers.md` on 2026-11-05 when 28:1
 Daniel is not ingested and was not fetched into raw. The Hebrew of Numbers 28:3, 6 has *ʿōlâ tāmîd* /
 *ʿōlat tāmîd* (MAM via Sefaria, 2026-11-05), so Exodus 29:42 and Numbers 28 share the construction;
 Daniel's wording remains unchecked.
+
+### 1 Chronicles 16:39–40 now ingested
+
+In [[Ministers Before the Ark and at Gibeon]], Chronicles explicitly anchors David's Gibeon
+priesthood in the Sinai daily-offering statute: [[Zadok (son of Ahitub)]] and his priestly
+brothers stand *before Yahweh's tabernacle in the high place that was at Gibeon, to offer burnt
+offerings to Yahweh on the altar of burnt offering continually morning and evening, even according
+to all that is written in Yahweh's law, which he commanded to Israel* (16:39–40 — first *morning
+and evening* and first *Yahweh's law* in 1 Chronicles, directly echoing Exodus 29:38–42 and Numbers
+28:1–8). While the ark rests in David's tent in Jerusalem with continual song (16:37), the
+*continual burnt offering* keeps Mosaic worship running at Gibeon's tabernacle until the temple
+reunites both sites. See
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
+Source: stored WEB Exodus 29:38–42; Numbers 28:1–8; 1 Chronicles 16:37–40.

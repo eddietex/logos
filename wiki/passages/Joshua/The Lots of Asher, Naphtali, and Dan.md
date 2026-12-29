@@ -103,7 +103,7 @@ Asher:
 - [[Kanah]] — Named in the run of names leading *even to great Sidon* (28), in Asher’s register, whose stated total is twenty-two cities with their villages (30–31). Distinct from [[The Brook of Kanah]] on the Ephraim–Manasseh line (16:8; 17:9): the register gives no reason to identify them.
 - [[Ramah (Asher)]] — Asher’s border *turned to Ramah, to the fortified city of Tyre* (29). Distinct from [[Ramah]] in Benjamin (18:25), [[Ramah (Naphtali)]] (19:36), and Ramah of the South (19:8, on [[Baalath Beer]]).
 - [[Tyre]] — Asher’s border turns *to Ramah, to the fortified city of Tyre* (29). The verse treats Tyre as a boundary point and calls it fortified; it does not narrate a capture, and Joshua 13:4–6 still counts the Sidonians among those to be driven out. The later prophetic pairing of Tyre and Sidon lies outside the stored books and is not quoted here.
-- [[Hosah]] — Asher’s border turns to Hosah after Tyre, before it ends at the sea by the region of Achzib (29).
+- [[Hosah (place)]] — Asher’s border turns to Hosah after Tyre, before it ends at the sea by the region of Achzib (29).
 - [[Achzib (Asher)]] — Asher’s border *ended at the sea by the region of Achzib* (29). Distinct from the lowland Achzib of Judah (15:44), which the wiki covers at [[Chezib]].
 - [[Ummah]] — Named with Aphek and Rehob in the final group before Asher’s total (30). No individual capture or modern site is supplied.
 - [[Achshaph]] — In Asher’s border (25). The royal city whose king answered Jabin’s summons (11:1) and was counted (12:20) is here an allotment entry; no new capture is narrated.

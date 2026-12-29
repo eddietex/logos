@@ -1586,6 +1586,12 @@ stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19.
   paces; see [[Seven Bulls and Seven Rams - Numbers 23, Job 42, and 1 Chronicles 15.26]]),
   followed inside David's tent by the first narrative *burnt offerings and peace offerings* in 1
   Chronicles (plural *they offered* beside singular *When David had finished offering*).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:39–40; [[Zadok (son of Ahitub)]]
+  and his priestly brothers stationed *before Yahweh's tabernacle in the high place that was at
+  Gibeon, to offer burnt offerings to Yahweh on the altar of burnt offering continually morning
+  and evening, even according to all that is written in Yahweh's law* (second of five *altar of
+  burnt offering* uses and first *morning and evening* in 1 Chronicles; see
+  [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]]).
 
 ## Related themes
 

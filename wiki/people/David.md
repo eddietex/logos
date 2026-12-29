@@ -1777,9 +1777,19 @@ calls Israel to remember the patriarchal covenant, redirects 14:17's fear of Dav
 *feared above all gods* (16:25), proclaims *"Yahweh reigns!"* (16:31), launches Chronicles' *for he
 is good, for his loving kindness endures forever* refrain (16:34), retains an exilic-sounding plea
 for gathering from the nations (16:35, flagged without harmonizing), and closes as *All the people
-said, "Amen," and praised Yahweh* (16:36). Source: stored WEB 1
+said, "Amen," and praised Yahweh* (16:36). In [[Ministers Before the Ark and at Gibeon]]
+(16:37–43), David distributes continual worship across both Jerusalem — leaving
+[[Asaph (son of Berechiah)]] and his brothers *before the ark of Yahweh's covenant ... continually,
+as every day's work required*, with double-named *Obed-Edom* (*sixty-eight*; *son of Jeduthun*)
+and [[Hosah (person)]] as doorkeepers (16:37–38) — and [[Gibeon]], leaving
+[[Zadok (son of Ahitub)]] *the priest, and his brothers the priests* ([[Abiathar]] absent)
+*before Yahweh's tabernacle in the high place that was at Gibeon* for continual morning and
+evening burnt offerings according to *Yahweh's law* alongside [[Heman (son of Joel)]],
+[[Jeduthun]], and *the sons of Jeduthun* (16:39–42); then verse 43 rejoins 2 Samuel 6:19b–20a as
+*All the people departed, each man to his house; and David returned to bless his house* without
+Michal's rebuke. Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–29; 16:1–36, 43; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8;
+14:1–17; 15:1–29; 16:1–43; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8;
 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
@@ -2035,6 +2045,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
 - First ordains thanksgiving to Yahweh *by the hand of Asaph and his brothers* on the day the ark
   arrives, launching the thirty-verse inaugural hymn before the ark answered by *All the people
   said, "Amen," and praised Yahweh* — 1 Chronicles 16:7–36, [[David's Psalm of Thanksgiving]].
+- Stations continual Levitical ministry and doorkeepers before the ark in Jerusalem and Zadok's
+  priests with Heman and Jeduthun at Gibeon's tabernacle, dismisses the people, and *returned to
+  bless his house* (omitting Michal's quarrel) — 1 Chronicles 16:37–43,
+  [[Ministers Before the Ark and at Gibeon]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2287,6 +2301,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36; *on that day David first ordained to
   give thanks to Yahweh, by the hand of Asaph and his brothers* (16:7), inaugurating the
   thirty-verse ark liturgy (parallel to Psalms 105:1–15, 96:1–13, and 106:1, 47–48).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43; leaves Asaph, Obed-Edom,
+  and [[Hosah (person)]] continually before the ark in Jerusalem and Zadok's priests with Heman
+  and Jeduthun before Yahweh's tabernacle at Gibeon, then *returned to bless his house* without
+  Michal's rebuke.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

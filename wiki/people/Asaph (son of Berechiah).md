@@ -65,10 +65,19 @@ loving kindness endures forever* (16:34), which *the sons of Asaph* still sing c
 the laying of the Second Temple's foundation (Ezra 3:10–11; see
 [[For He Is Good, For His Loving Kindness Endures Forever - 1 Chronicles 16, 2 Chronicles 5-7, Ezra 3, and the Psalms]]).
 
+### Continual daily ministry before the ark — 1 Chronicles 16:37
+
+In [[Ministers Before the Ark and at Gibeon]], directly after the congregation answers David's
+inaugural psalm with *"Amen"* and praise (16:36), *he left Asaph and his brothers there before the
+ark of Yahweh's covenant, to minister before the ark continually, as every day's work required*
+(16:37 — sole *every day's work* in 1 Chronicles, second of four *continually* uses, and fifth of
+nine *ark of Yahweh's covenant* occurrences). Asaph's perpetual post in Jerusalem pairs with
+[[Heman (son of Joel)]] and [[Jeduthun]] stationed before Moses' tabernacle at [[Gibeon]]
+(16:39–42).
+
 ### Later roles in Chronicles, Ezra, and Nehemiah *(stored WEB and checked WEB; not yet ingested)*
 
-Directly afterward, David leaves Asaph and his brothers to minister before the ark continually
-(16:37). In 1 Chronicles
+In 1 Chronicles
 25:1–2, 6 his four sons prophesy *under the hand of Asaph, who prophesied at the order of the
 king*. Later Chronicles titles him *Asaph the seer*, whose words Hezekiah commands the Levites to
 sing alongside David's (2 Chronicles 29:30, WEB checked), and recalls him with David, Heman, and
@@ -78,10 +87,11 @@ Second Temple's foundation is laid (Ezra 3:10–11, WEB checked; compare Nehemia
 checked). Twelve psalms (Psalms 50 and 73–83) carry Asaph's name in their traditional headings.
 
 See [[The Levites and the Singers]], [[The Levites Prepare to Carry the Ark]],
-[[The Ark Brought Up with Joy]], and [[David's Psalm of Thanksgiving]]. Sources: stored WEB 1
-Chronicles 6:16–21, 31–32, 39–43; 15:17–23; 16:4–42; 25:1–2, 6. Un-ingested WEB checked at
-bible-api.com (`translation=web`), 2026-12-28 and 2026-12-29: 2 Chronicles 5:12–13; 7:3; 20:21;
-29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46.
+[[The Ark Brought Up with Joy]], [[David's Psalm of Thanksgiving]], and
+[[Ministers Before the Ark and at Gibeon]]. Sources: stored WEB 1 Chronicles 6:16–21, 31–32,
+39–43; 15:17–23; 16:4–42; 25:1–2, 6. Un-ingested WEB checked at bible-api.com (`translation=web`),
+2026-12-28 and 2026-12-29: 2 Chronicles 5:12–13; 7:3; 20:21; 29:25–30; 35:15; Ezra 3:10–11;
+Nehemiah 2:8; 12:45–46.
 
 ## Timeline / key events
 
@@ -96,8 +106,10 @@ bible-api.com (`translation=web`), 2026-12-28 and 2026-12-29: 2 Chronicles 5:12�
 - Entrusted with David's first ordained psalm of thanksgiving before the ark (*by the hand of
   Asaph and his brothers*, launching *for he is good, for his loving kindness endures forever*) —
   1 Chronicles 16:7–36, [[David's Psalm of Thanksgiving]]
-- *(Ahead in 1 Chronicles)*: remains continually before the ark (16:37); prophesies with his four
-  sons at the king's order (25:1–2, 6)
+- Left with his brothers *before the ark of Yahweh's covenant, to minister before the ark
+  continually, as every day's work required* while Heman and Jeduthun serve at Gibeon — 1
+  Chronicles 16:37, [[Ministers Before the Ark and at Gibeon]]
+- *(Ahead in 1 Chronicles)*: prophesies with his four sons at the king's order (25:1–2, 6)
 
 ## Appears in
 
@@ -111,6 +123,9 @@ bible-api.com (`translation=web`), 2026-12-28 and 2026-12-29: 2 Chronicles 5:12�
   Yahweh's ark in Jerusalem, heading nine subordinate musician slots (*Jeiel* listed twice).
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7; *by the hand of Asaph and his brothers*,
   entrusted with David's first ordained psalm of thanksgiving before the ark.
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37; left with his brothers *before
+  the ark of Yahweh's covenant, to minister before the ark continually, as every day's work
+  required*.
 
 ## Related people
 

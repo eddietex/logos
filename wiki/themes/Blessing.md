@@ -1154,6 +1154,9 @@ blessing even as the surrounding verses shift toward *God*. See
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:36; *Blessed be Yahweh, the God of Israel,
   from everlasting even to everlasting* (sole *Blessed be* in 1 Chronicles, the assembly blessing
   God and answering *"Amen"*).
+- [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:43; *All the people departed, each
+  man to his house; and David returned to bless his house* (sole *bless his house* in 1
+  Chronicles, rejoining 2 Samuel 6:19b–20a and closing peacefully without Michal's rebuke).
 
 ## Related themes
 

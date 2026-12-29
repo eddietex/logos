@@ -44427,3 +44427,96 @@ Sources: stored WEB 1 Chronicles 1:8, 13, 27–34, 43–50; 2:1, 3; 3:4, 17–24
 stored): Psalms 96:1–13; 105:1–15; 106:1, 47–48; 107:1; 118:1; 136:1; 2 Chronicles 5:13; 7:3;
 20:21; Ezra 3:11; Jeremiah 33:11. WLC was not newly consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 16.37-43 — Ministers Before the Ark and at Gibeon
+
+Ingested 1 Chronicles 16:37–43 (unattended `/ingest auto`) from stored WEB `raw/bible/1 Chronicles.md`
+(WEB and WLC verse numbering match across chapter 16). Seven-verse closing unit of the ark
+festival that distributes perpetual worship across Israel's two sanctuaries — before *the ark of
+Yahweh's covenant* in David's Jerusalem tent (16:37–38) and before *Yahweh's tabernacle in the
+high place that was at Gibeon* (16:39–42) — before rejoining 2 Samuel 6:19b–20a at 16:43 (*All the
+people departed, each man to his house; and David returned to bless his house*) and stopping right
+before Michal's rebuke and childlessness (2 Samuel 6:20b–23).
+
+Created:
+- Passage: [[Ministers Before the Ark and at Gibeon]]
+  (`wiki/passages/1 Chronicles/Ministers Before the Ark and at Gibeon.md`)
+- Person (1): [[Hosah (person)]] (`wiki/people/Hosah (person).md`) — first canonical appearance
+  (16:38), recurring as head of the Merarite western gatekeepers in 26:10–11, 16; disambiguated
+  against the Asher border site (Joshua 19:29)
+- Connection (1):
+  [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]]
+
+Renamed for person/place disambiguation (1):
+- Place: `wiki/places/Hosah.md` → [[Hosah (place)]] (`wiki/places/Hosah (place).md`), with all
+  inbound links fixed in [[The Lots of Asher, Naphtali, and Dan]] and `wiki/places/index.md`
+
+Revised:
+- Book: [[1 Chronicles]] (pericope 31 / 52 checked; overview, key themes, key people, and key
+  places updated)
+- Parallel passage: [[The Ark Brought to the City of David]] (2 Samuel 6:12–23; stale
+  `1 Chronicles 15:1–16:3, 37–43 *(not yet ingested)*` marker discharged)
+- Connections (7): [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+  [[For He Is Good, For His Loving Kindness Endures Forever - 1 Chronicles 16, 2 Chronicles 5-7, Ezra 3, and the Psalms]],
+  [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]],
+  [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]],
+  [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]],
+  [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]], and
+  [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]]
+- People (7): [[David]], [[Asaph (son of Berechiah)]], [[Obed-Edom (the Gittite)]],
+  [[Zadok (son of Ahitub)]], [[Heman (son of Joel)]], [[Jeduthun]], and [[God]]
+- Places (1): [[Gibeon]]
+- Themes (12): [[The Dwelling of God]], [[Priesthood]], [[Sacrifice and Offering]],
+  [[Praise and Song]], [[Law and Obedience]], [[Love]], [[Blessing]], [[Covenant]],
+  [[The Names of God]], [[Call and Election]], [[Work]], and [[Kingship and Empire]]
+- Indexes: `wiki/books/index.md` (31 / 52), `wiki/people/People Index A-E.md`,
+  `wiki/people/People Index F-M.md`, `wiki/people/People Index N-Z.md`, `wiki/places/index.md`,
+  `wiki/connections/Connections Index A-C.md`, `wiki/index.md` (715 passages · 722 people · 731
+  places · 88 themes · 1576 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Split sanctuary vs. Deuteronomy 12 and Samuel–Kings (16:39–40).** Chronicles stations
+  *Yahweh's tabernacle in the high place that was at Gibeon* (first of only two occurrences of
+  *high place* in 1 Chronicles, ahead of 21:29 — both positive) with continual morning and evening
+  burnt offerings *even according to all that is written in Yahweh's law* (first *law* and first
+  *morning and evening* in 1 Chronicles), while the ark remains in David's tent in Jerusalem.
+  Neither 1–2 Samuel nor 1 Kings locates Moses' tabernacle at Gibeon (1 Kings 3:2–4 calls Gibeon
+  *the great high place* under a pre-temple concession).
+- **[[Abiathar]]'s unexplained absence (16:39 vs. 15:11).** Called beside Zadok in 15:11, Abiathar
+  is unmentioned at either Jerusalem or Gibeon when Zadok and his priestly brothers take charge of
+  Gibeon's tabernacle.
+- **Four knots in 16:38 (*Obed-Edom* and [[Hosah (person)]]).** *Obed-Edom* is named twice in one
+  verse (*Obed-Edom with their brothers, sixty-eight; Obed-Edom also the son of Jeduthun*);
+  *sixty-eight* stands against 26:8's *sixty-two of Obed-Edom*; *son of Jeduthun* links him to
+  Merarite-associated [[Jeduthun]] against 26:1–8's Korahite placement and 13:13's *Gittite*; and
+  *Jehiah* (15:24) is replaced beside Obed-Edom by [[Hosah (person)]].
+- ***Jeduthun* replaces [[Ethan (son of Kishi)]] (16:41–42 vs. 6:44; 15:17, 19).** One chapter
+  after *Ethan the son of Kushaiah* sounded cymbals beside Heman and Asaph, Ethan disappears and
+  *Heman and Jeduthun* (repeated across 16:41–42) stand at Gibeon, with *the sons of Jeduthun* at
+  the gate (while 25:3 lists six sons of Jeduthun without naming *Obed-Edom*).
+- **Levites *with trumpets* (16:42 vs. Numbers 10:8; 1 Chronicles 15:24; 16:6).** 16:42 closes 1
+  Chronicles' five-verse trumpet sequence by setting *trumpets* directly beside Heman and
+  Jeduthun, leaving open whether this reflects shared sanctuary custody with Zadok's priests or
+  wider practice.
+- **Truncated rejoin with 2 Samuel 6:19b–23 (16:43).** Chronicles rejoins Samuel at *each man to
+  his house; and David returned to bless his house* (sole *bless his house* in 1 Chronicles) and
+  cuts off directly before Michal's rebuke and lifelong childlessness.
+
+Judgment calls: boundary 16:37–43 and title *Ministers Before the Ark and at Gibeon* kept as
+planned on [[1 Chronicles]] with no title collision. [[Hosah (person)]] was created now because he
+recurs as head of the Merarite western gatekeepers in 26:10–11, 16; creating it triggered the
+person/place disambiguation convention against Joshua 19:29's Asher border site, which was
+renamed to [[Hosah (place)]] with all inbound links updated. [[Abiathar]], [[Ethan (son of Kishi)]],
+and [[Zion]] were not given `Appears in` entries because they are not named in 16:37–43. One new
+connection page was created for the split-sanctuary arc between Jerusalem and Gibeon, while seven
+existing connection pages and [[The Ark Brought to the City of David]] were updated.
+
+Sources: stored WEB 1 Chronicles 2:4; 4:38, 41; 6:44, 49; 9:1, 16, 27; 12:31; 13:8, 13–14; 15:1,
+11, 17–29; 16:1–43; 17:1, 13; 21:26–30; 22:1, 12, 19; 23:30–31; 25:1–6; 26:1–19; 28:2, 18; 29:29;
+Exodus 29:38–42; Numbers 10:8; 28:1–8; Deuteronomy 12:5, 13–14; Joshua 19:29; 1 Samuel 2:22;
+21–22; 2 Samuel 6:12–23; 1 Kings 1:39; 2:28; 3:2–4; 8:4. Checked WEB citations for 2 Chronicles
+1:3–6; 5:5, 12; 35:15 rely on previously verified notes in
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]],
+[[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]], and [[Jeduthun]].
+WLC was not newly consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
