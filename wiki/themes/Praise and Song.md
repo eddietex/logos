@@ -355,6 +355,24 @@ cypress wood* and *castanets*, Chronicles reads *with all their might, even with
 threshing floor* because the ark rides on a cart rather than on Levitical shoulders (13:7–10;
 15:13–16). Source: stored WEB 1 Chronicles 13:7–10; 15:16, 24, 28; 16:6, 42; 2 Samuel 6:5.
 
+### Choirs, *cymbals of brass*, *Alamoth*, *eight-stringed lyre*, and priestly trumpets — 1 Chronicles 15:16–24
+
+In [[The Levites Prepare to Carry the Ark]], once the Levites bear the ark on poles (15:15), David
+orders *the chief of the Levites to appoint their brothers as singers with instruments of music,
+stringed instruments, harps, and cymbals, sounding aloud and lifting up their voices with joy*
+(15:16). The three houses of [[The Levites and the Singers]] step into action: [[Heman (son of Joel)]],
+[[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] (*son of Kushaiah*, hapax) sound
+*cymbals of brass* (15:17, 19 — sole *cymbals of brass* in stored WEB); fourteen second-rank
+brothers divide between eight on *stringed instruments set to Alamoth* (sole *Alamoth* in stored
+WEB, 15:20) and six on *harps tuned to the eight-stringed lyre, to lead* (sole *eight-stringed* in
+stored WEB, 15:21; internal discrepancies between 15:18 and 15:20–21 flagged on the passage page);
+[[Chenaniah]] *taught the singers, because he was skillful* (15:22); and seven named priests blow
+*the trumpets before God's ark* (15:24, aligning with Numbers 10:8 against 13:8's unspecified
+trumpets). See
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]]
+and [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]]. Source: stored WEB
+Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -411,6 +429,10 @@ threshing floor* because the ark rides on a cart rather than on Levitical should
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:8; *David and all Israel played before
   God with all their might, even with songs*, harps, stringed instruments, tambourines, cymbals,
   and *trumpets* (first *trumpets* in 1 Chronicles).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:16–24; three chief singers on *cymbals
+  of brass*, eight players on *stringed instruments set to Alamoth*, six on *harps tuned to the
+  eight-stringed lyre*, skillful teacher [[Chenaniah]], and seven priestly trumpeters *before God's
+  ark*.
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

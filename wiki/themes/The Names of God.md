@@ -627,6 +627,18 @@ him on all nations* (14:17). Meanwhile the same chapter retains *baʿal* freely 
 [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]].
 Source: stored WEB 2 Samuel 5:12, 19–25; 1 Chronicles 14:2, 7, 10–17.
 
+### First *Yahweh, the God of Israel* in 1 Chronicles — 1 Chronicles 15:1–24
+
+[[The Levites Prepare to Carry the Ark]] introduces the full covenant title **Yahweh, the God of
+Israel** for the **first two of nine** occurrences in stored WEB 1 Chronicles — right at the
+sanctification center of David's charge and the Levites' obedience (*the ark of Yahweh, the God of
+Israel*, 15:12, 14; ahead of 16:4, 36; 22:6; 23:25; 24:19; 28:4; 29:10, where 4:10 and 5:26 had
+*the God of Israel* without *Yahweh*). Between those two verses stands the book's second *Yahweh
+our God* (*Yahweh our God broke out in anger against us*, 15:13, after 13:2), while the ark itself
+is titled *God's ark* five times (15:1, 2×2, 15, 24) and *Yahweh's ark* once (15:3) before 15:25–29
+shifts to *the ark of Yahweh's covenant* four consecutive times for the procession. Source: stored
+WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 23:25; 24:19; 28:4; 29:10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -930,6 +942,9 @@ Source: stored WEB 2 Samuel 5:12, 19–25; 1 Chronicles 14:2, 7, 10–17.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:2, 7, 10–17; *God* six times in
   the Philistine battles against 2 Samuel 5's *Yahweh*, framed by three *Yahweh* notices (14:2, 10,
   17), beside *Beeliada* and *Baal Perazim*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–3, 12–15, 24; first two occurrences
+  of *Yahweh, the God of Israel* in 1 Chronicles (15:12, 14) framing the second *Yahweh our God*
+  (15:13), alongside *God's ark* (5x) and *Yahweh's ark* (15:3).
 
 ## Related themes
 

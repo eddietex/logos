@@ -838,6 +838,17 @@ sword) — making chapter 14 the book's sole scene of answered royal inquiry. Se
 [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB
 1 Chronicles 10:13–14; 13:3; 14:10, 14–16; 21:30; 2 Samuel 5:19, 23.
 
+### *We didn't seek him according to the ordinance* — 1 Chronicles 15:13
+
+In [[The Levites Prepare to Carry the Ark]], David completes the opening *seek* (*dāraš*) arc of
+1 Chronicles — from Saul's failure (*didn't inquire of Yahweh*, 10:14) and David's proposal (*we
+didn't seek it in the days of Saul*, 13:3) through his two answered inquiries (14:10, 14) to his
+confession over Perez Uzza: *Yahweh our God broke out in anger against us, because we didn't seek
+him according to the ordinance* (15:13). Seeking Yahweh in Chronicles is not merely good intent; it
+must conform to Yahweh's revealed ordinance. See
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Source: stored WEB
+1 Chronicles 10:14; 13:3; 14:10, 14; 15:13.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1115,6 +1126,8 @@ sword) — making chapter 14 the book's sole scene of answered royal inquiry. Se
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:10, 14; *David inquired of God*
   and *inquired again of God* — the only two answered royal inquiries in 1 Chronicles, receiving
   two opposite tactical directives.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:13; David confesses *because we didn't
+  seek him according to the ordinance*, joining *seek* (*dāraš*) directly to Mosaic obedience.
 
 ## Related themes
 

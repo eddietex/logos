@@ -690,6 +690,15 @@ from *Shammua* through *Beeliada* and *Eliphelet* (14:4–7). See
 [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
 Source: stored WEB 2 Samuel 5:11–16; 1 Chronicles 14:1–7.
 
+### *All Israel* assembled *at Jerusalem* for the ark — 1 Chronicles 15:1–3
+
+In [[The Levites Prepare to Carry the Ark]], David builds *houses in David's city*, prepares *a
+place for God's ark, and pitched a tent for it* (15:1), and then *assembled all Israel at
+Jerusalem, to bring up Yahweh's ark to its place, which he had prepared for it* (15:3). Where
+chapter 13 gathered all Israel to fetch the ark from Kiriath Jearim, chapter 15 gathers all Israel
+directly at Jerusalem — preparing the capital to receive the ark under a tent while Moses'
+tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1–3; 16:39.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -817,6 +826,8 @@ Source: stored WEB 2 Samuel 5:11–16; 1 Chronicles 14:1–7.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:3–7; David takes *more wives at
   Jerusalem* (no concubines) and fathers thirteen named sons *in Jerusalem* (*Shammua* through
   *Beeliada* and *Eliphelet*).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:3; David assembles *all Israel at
+  Jerusalem, to bring up Yahweh's ark to its place, which he had prepared for it*.
 
 ## Related places
 
@@ -922,3 +933,5 @@ Source: stored WEB 2 Samuel 5:11–16; 1 Chronicles 14:1–7.
   [[David Anointed at Hebron and Zion Taken]]
 - David takes *more wives at Jerusalem* and fathers thirteen named sons in Jerusalem (after
   Hiram's cedar embassy) — 1 Chronicles 14:1–7, [[David's House and the Philistines Defeated]]
+- David assembles *all Israel at Jerusalem* to bring up Yahweh's ark to the tent he prepared in
+  *David's city* — 1 Chronicles 15:1–3, [[The Levites Prepare to Carry the Ark]]

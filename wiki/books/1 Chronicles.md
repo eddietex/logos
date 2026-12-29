@@ -608,6 +608,47 @@ God* at 13:12, and linking *fame* and *fear* to 16:25 and 22:5). See
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
 [[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]].
 
+[[The Levites Prepare to Carry the Ark]] (15:1–24) inserts twenty-four verses with no parallel in
+2 Samuel between the Philistine campaigns and the ark's joyful departure from Obed-Edom's house
+(15:25). Building *houses* in *David's city*, [[David]] prepares *a place for God's ark, and
+pitched a tent for it* (15:1 — foregrounding the tent ahead of arrival while Moses' tabernacle
+stays at Gibeon, 16:39), rules that *No one ought to carry God's ark but the Levites. For Yahweh
+has chosen them to carry God's ark, and to minister to him forever* (15:2, fusing Deuteronomy 10:8
+and 18:5), and assembles *all Israel at Jerusalem* (15:3). He gathers *the sons of Aaron* and six
+Levitical divisions totaling 862 brothers — moving [[Kohath]] first (120 under *Uriel*), then
+[[Merari]] (220 under *Asaiah*) and [[Gershon]] (*Gershom*, 130 under *Joel*), plus three Kohathite
+sub-clans: [[Elzaphan (son of Uzziel)]] (*Elizaphan*, 200 under *Shemaiah*), *Hebron* (80 under
+*Eliel*), and [[Uzziel (son of Kohath)]] (112 under *Amminadab*) (15:4–10). Calling
+[[Zadok (son of Ahitub)]] and [[Abiathar]] (Abiathar's first mention in 1 Chronicles, after his
+absence from 6:1–15 and 12:27–28) with the six chiefs, David commands *Sanctify yourselves* (first
+two of three *sanctify* occurrences in 1 Chronicles, 15:12, 14) and names the cause of Uzza's death
+in chapter 13: *For because you didn't carry it at first, Yahweh our God broke out in anger against
+us, because we didn't seek him according to the ordinance* (15:13 — first *ordinance* in 1
+Chronicles, second *Yahweh our God*, beside the first two *Yahweh, the God of Israel* occurrences
+at 15:12, 14). The Levites bear the ark *on their shoulders with its poles, as Moses commanded
+according to Yahweh's word* (15:15 — sole *poles* and *shoulders* in 1 Chronicles, fourth and final
+*according to Yahweh's word*, ahead of the procession at 15:25). David then orders Levitical
+singers appointed *lifting up their voices with joy* (15:16): [[Heman (son of Joel)]],
+[[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] (here *Ethan the son of Kushaiah*,
+hapax, before [[Jeduthun]] replaces Ethan at 16:41–42) on *cymbals of brass* (15:17, 19); fourteen
+second-rank brothers divided between eight on *stringed instruments set to Alamoth* and six on
+*harps tuned to the eight-stringed lyre* (internal 15:18 vs. 15:20–21 discrepancies — *Ben*
+dropped, *Jaaziel*/*Aziel*, *Benaiah*/*Maaseiah* swapped, *Azaziah* added — flagged without
+harmonizing); [[Chenaniah]] *chief of the Levites* teaching the singers *because he was skillful*
+(15:22); ark doorkeepers *Berechiah and Elkanah* and *Obed-Edom and Jehiah* (double role and
+relation to [[Obed-Edom (the Gittite)]] left open, 15:18, 21, 23–24); and seven named priests
+blowing *the trumpets before God's ark* (15:24, aligning with Numbers 10:8 against 13:8). See
+[[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+[[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+[[Lest They Die - The Ark Carried and the Ark Looked Into]],
+[[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]],
+[[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]], and
+[[Cleansed, Not Anointed - The Levites of Numbers 8 and the Priests of Leviticus 8]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -674,7 +715,7 @@ merge, or reorder them freely.
 - [x] [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40
 - [x] [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14
 - [x] [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–17
-- [ ] The Levites Prepare to Carry the Ark — 1 Chronicles 15:1–24
+- [x] [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24
 - [ ] The Ark Brought Up with Joy — 1 Chronicles 15:25–16:6
 - [ ] David's Psalm of Thanksgiving — 1 Chronicles 16:7–36
 - [ ] Ministers Before the Ark and at Gibeon — 1 Chronicles 16:37–43
@@ -881,6 +922,19 @@ merge, or reorder them freely.
   mulberry trees, *David did as God commanded him* from *Gibeon* to *Gezer*, *God* 6x framed by
   *Yahweh* 3x, and unique closing verdict introducing *nations* into 1 Chronicles (*The fame of
   David went out into all lands; and Yahweh brought the fear of him on all nations*)
+- [[The Dwelling of God]], [[Priesthood]], [[Holiness]], [[Law and Obedience]], [[Praise and Song]],
+  [[Joy and Enjoyment]], [[Call and Election]], [[The Names of God]], [[Clean and Unclean]],
+  [[Prayer]], and [[Kingship and Empire]] (15:1–24) — 24 Chronicles-unique verses preparing the
+  ark's second journey: *houses* and *a tent* in *David's city* (15:1); Levitical decree fusing
+  Deuteronomy 10:8 and 18:5 (*chosen them to carry God's ark, and to minister to him forever*,
+  15:2); six Levitical divisions (862 brothers, Kohath first + Elizaphan, Hebron, Uzziel);
+  [[Abiathar]]'s first mention in 1 Chronicles beside Zadok (15:11); first two *sanctify* and
+  *Yahweh, the God of Israel* occurrences (15:12, 14); first *ordinance* naming Perez Uzza's fault
+  (15:13); sole *poles* and *shoulders* and fourth/final *according to Yahweh's word* (*as Moses
+  commanded*, 15:15); three-house singers (*cymbals of brass*, *Kushaiah*), 14 second-rank players
+  (*Alamoth*, *eight-stringed lyre*, 15:18 vs. 15:20–21 discrepancies flagged), skillful choir
+  teacher [[Chenaniah]], ark doorkeepers (including *Obed-Edom*), and seven priestly trumpeters
+  *before God's ark* (15:16–24)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1076,6 +1130,16 @@ merge, or reorder them freely.
   *God* 6x across the battles at 14:10–11, 14–16) — Hiram's cedar embassy, thirteen Jerusalem sons
   (*Beeliada*), two answered inquiries and Philistine defeats, gods burned with fire, and fame/fear
   on all nations (14:1–17)
+- [[David]], [[Levi]], [[Aaron]], [[Kohath]] (first of six divisions, 120), [[Merari]] (220),
+  [[Gershon]] (*Gershom*, 130), [[Elzaphan (son of Uzziel)]] (*Elizaphan*, 200),
+  [[Uzziel (son of Kohath)]] (112), [[Zadok (son of Ahitub)]], [[Abiathar]] (first mention in 1
+  Chronicles, 15:11), [[Moses]] (*as Moses commanded according to Yahweh's word*, 15:15),
+  [[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], [[Ethan (son of Kishi)]] (*son of
+  Kushaiah*, 15:17), [[Chenaniah]] (*chief of the Levites, over the singing … skillful*, 15:22),
+  [[Obed-Edom (the Gittite)]] (harpist and ark doorkeeper, relation to 13:13–14 left open), and
+  [[God]] (*Yahweh, the God of Israel* 2x, first in 1 Chronicles; *Yahweh our God*; *God's ark* 5x;
+  *Yahweh's ark*) — Levitical preparation, sanctification, carrying on poles, singers, doorkeepers,
+  and seven priestly trumpeters (15:1–24)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1174,3 +1238,6 @@ merge, or reorder them freely.
   mention in 1 Chronicles, 14:9, 13), [[Baal Perazim]] (named after *Perez Uzza*, Philistine gods
   burned with fire, 14:11–12), [[Gibeon]] (pursuit start against 2 Samuel 5:25's [[Geba]], 14:16),
   and [[Gezer]] (pursuit end, 14:16) — geography of David's house and Philistine campaigns (14:1–16)
+- [[Zion]] (*David's city*, where David builds *houses*, prepares a place, and pitches *a tent*
+  for God's ark, 15:1) and [[Jerusalem]] (where David assembles *all Israel* to bring up *Yahweh's
+  ark to its place*, 15:3) — preparation of the ark's resting place (15:1–3)

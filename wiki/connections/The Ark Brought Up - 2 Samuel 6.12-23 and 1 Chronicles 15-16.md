@@ -8,7 +8,9 @@ tags: [connection]
 ## Passages involved
 
 - [[The Ark Brought to the City of David]] — **2 Samuel 6:12–23**
-- **1 Chronicles 15:1–16:3, 37–43** *(not yet ingested; WEB checked)* — the preparation, the procession, the offerings,
+- [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:1–24** *(now ingested; stored WEB)* —
+  the 24-verse preparation unique to Chronicles before the procession begins at 15:25
+- **1 Chronicles 15:25–16:3, 37–43** *(not yet ingested; stored WEB)* — the procession, the offerings,
   and the Levites left before the ark
 - [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]] — the first attempt, compared the same way
 
@@ -81,3 +83,26 @@ not asserted above.
 into the temple (1 Kings 8:1–6; 2 Chronicles 5:2–7). Both moves end with the ark set *in its place* (*bimqômô*, 2
 Samuel 6:17; *ʾel-məqômô*, 1 Kings 8:6, WLC), both with sacrifice — every six paces under David, past counting under
 Solomon (8:5) — and both with the king blessing the people (2 Samuel 6:18; 1 Kings 8:14). See [[The Ark Brought into the Temple]] and [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]].
+
+### 1 Chronicles 15:1–24 now ingested
+
+[[The Levites Prepare to Carry the Ark]] confirms Chronicles' unique 24-verse preparation block
+against stored WEB and adds five structural observations ahead of 15:25's rejoin with 2 Samuel 6:12:
+(1) David's ruling in 15:2 (*chosen them to carry God's ark, and to minister to him forever*) fuses
+Deuteronomy 10:8 and 18:5 (see
+[[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]]); (2) six
+Levitical divisions totaling 862 brothers place [[Kohath]] first (reversing 6:1, 16) and elevate
+three Kohathite sub-clans ([[Elzaphan (son of Uzziel)]], *Hebron*, [[Uzziel (son of Kohath)]]),
+while 15:11 brings [[Abiathar]] into 1 Chronicles for the first time beside [[Zadok (son of Ahitub)]];
+(3) 15:12–15 introduces the book's first *sanctify*, *ordinance*, *Yahweh, the God of Israel*, and
+sole *poles* / *shoulders*, closing the four-part *according to Yahweh's word* sequence (*as Moses
+commanded*, 15:15; see [[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]])
+even before the procession departs Obed-Edom's house at 15:25; (4) the choir roster sets
+[[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] (*son of
+Kushaiah*, hapax) on *cymbals of brass*, divides fourteen second-rank players between *Alamoth* and
+*the eight-stringed lyre* (with *Ben* omitted, *Jaaziel*/*Aziel*, *Benaiah*/*Maaseiah* swapped, and
+*Azaziah* added between 15:18 and 15:20–21), and names skillful choir teacher [[Chenaniah]]; and (5)
+seven named priests blow trumpets *before God's ark* (15:24, aligning with Numbers 10:8) while
+*Obed-Edom* serves both as harpist (15:18, 21) and ark doorkeeper (15:24) right before 15:25 fetches
+the ark from *the house of Obed-Edom*. Source: stored WEB 1 Chronicles 15:1–25; Numbers 10:8;
+Deuteronomy 10:8; 18:5.

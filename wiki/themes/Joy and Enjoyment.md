@@ -421,6 +421,17 @@ that day with great gladness*). See
 [[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]]. Source:
 stored WEB 1 Kings 4:20; 1 Chronicles 12:39–40; 15:16, 25; 16:33; 29:9, 17, 22.
 
+### *Lifting up their voices with joy* — 1 Chronicles 15:16
+
+In [[The Levites Prepare to Carry the Ark]], *joy* returns for the second of six occurrences in
+stored WEB 1 Chronicles (after Hebron's coronation feast at 12:40 and directly ahead of the ark
+procession itself at 15:25): David instructs *the chief of the Levites to appoint their brothers as
+singers with instruments of music, stringed instruments, harps, and cymbals, sounding aloud and
+lifting up their voices with joy* (15:16). Here joy is neither a banquet nor a spontaneous outburst
+but an ordered liturgical sound commissioned directly after sanctification and obedience to the
+Mosaic carrying rule (15:12–15). Source: stored WEB 1 Chronicles 12:40; 15:12–16, 25; 16:33; 29:9,
+17.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:35; *Can your servant taste what I eat or what I drink? Can
   I hear the voice of singing men and singing women any more?*
@@ -497,6 +508,9 @@ stored WEB 1 Kings 4:20; 1 Chronicles 12:39–40; 15:16, 25; 16:33; 29:9, 17, 22
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:39–40; three days *eating and drinking* on
   abundant provisions from across the north, closing on Chronicles' first *joy*: *for there was joy
   in Israel*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:16; Levitical singers commissioned
+  *sounding aloud and lifting up their voices with joy* (second of six *joy* occurrences in 1
+  Chronicles), immediately after sanctification and Mosaic obedience.
 
 ## Related themes
 

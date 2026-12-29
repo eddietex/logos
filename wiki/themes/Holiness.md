@@ -934,6 +934,20 @@ the ark *according to the ordinance* (15:2, 13–15). See
 [[Lest They Die - The Ark Carried and the Ark Looked Into]]. Source: stored WEB 1 Chronicles
 13:4, 9–10; 15:2, 13–15; Numbers 4:15.
 
+### *Sanctify yourselves* before the ark — 1 Chronicles 15:12–15
+
+In [[The Levites Prepare to Carry the Ark]], David turns chapter 13's breach into concrete
+sanctification: *Sanctify yourselves, both you and your brothers, that you may bring the ark of
+Yahweh, the God of Israel, up to the place that I have prepared for it. For because you didn't
+carry it at first, Yahweh our God broke out in anger against us, because we didn't seek him
+according to the ordinance* (15:12–13). Verse 14 records immediate obedience (*So the priests and
+the Levites sanctified themselves*), supplying the first two of only three *sanctify* occurrences
+in stored WEB 1 Chronicles (with 23:13) and echoing Sinai's *sanctify themselves, lest Yahweh break
+out on them* (Exodus 19:22), before the Levites bear God's ark *on their shoulders with its poles*
+(15:15). See [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]] and
+[[Cleansed, Not Anointed - The Levites of Numbers 8 and the Priests of Leviticus 8]]. Source:
+stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1149,6 +1163,9 @@ the ark *according to the ordinance* (15:2, 13–15). See
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; *the devoted thing*, *ḥērem*.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:9–10; Uzza struck dead *before God*
   *because he put his hand on the ark* when the oxen stumble.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:12–15; *Sanctify yourselves* (first
+  two of three *sanctify* uses in 1 Chronicles) directly answering Yahweh's breaking out against
+  unsanctified cart-carrying, echoing Exodus 19:22.
 
 ## Related themes
 

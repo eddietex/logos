@@ -2241,6 +2241,19 @@ of David went out into all lands; and Yahweh brought the fear of him on all nati
 [[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
 stored WEB 2 Samuel 5:11–25; 1 Chronicles 14:1–17; 29:11.
 
+### Royal preparation, confession, and liturgical ordering — 1 Chronicles 15:1–24
+
+In [[The Levites Prepare to Carry the Ark]], David's kingship takes direct responsibility for right
+worship. Building royal *houses in David's city* alongside *a place for God's ark* and *a tent for
+it* (15:1), he decrees exclusive Levitical carrying from Torah (15:2), assembles *all Israel at
+Jerusalem* (15:3), gathers Aaron's sons and six Levitical divisions (862 brothers), confesses
+corporate guilt for chapter 13 (*Yahweh our God broke out in anger against us, because we didn't
+seek him according to the ordinance*, 15:13), and directs *the chief of the Levites* to appoint the
+singing choirs (15:16) — uniting the king crowned *according to Yahweh's word by Samuel* (11:3)
+with worship ordered *as Moses commanded according to Yahweh's word* (15:15). See
+[[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]]. Source: stored WEB
+1 Chronicles 11:3; 15:1–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2690,6 +2703,9 @@ stored WEB 2 Samuel 5:11–25; 1 Chronicles 14:1–17; 29:11.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–2, 8, 17; Hiram's cedar house,
   David perceiving Yahweh established him *for his people Israel's sake* (passive *exalted on
   high*), Philistine response to his all-Israel anointing, and fame/fear across all nations.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–16; David builds royal *houses* and
+  pitches the ark's tent, rules by Torah on Levitical carrying, confesses corporate fault (*against
+  us … we didn't seek him*), and directs the appointment of Levitical singers.
 
 ## Related themes
 

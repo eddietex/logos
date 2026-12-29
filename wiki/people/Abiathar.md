@@ -168,6 +168,17 @@ office. The text gives the list no date and no comment, and this is the last tim
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 20:25; 1 Kings 2:26–27, 35; 4:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### First mention in 1 Chronicles — 1 Chronicles 15:11–14
+
+After being completely absent from Levi's high-priestly chain (1 Chronicles 6:1–15) and the Hebron
+muster (12:27–28, where young [[Zadok (son of Ahitub)]] arrives behind Jehoiada without him),
+Abiathar enters 1 Chronicles for the first of only four mentions in the book (15:11; 18:16; 24:6;
+27:34) in [[The Levites Prepare to Carry the Ark]]: *David called for Zadok and Abiathar the
+priests* alongside the six Levitical chiefs to *Sanctify yourselves* and bring up *the ark of
+Yahweh, the God of Israel* according to the ordinance after Uzza's death (15:11–14). As in 2 Samuel
+and 1 Kings, Zadok is named first and Abiathar second. Source: stored WEB 1 Chronicles 6:1–15;
+12:27–28; 15:11–14; 18:16; 24:6; 27:34.
+
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
   [[Saul Kills the Priests of Nob]]
@@ -189,6 +200,9 @@ office. The text gives the list no date and no comment, and this is the last tim
   priesthood *that he might fulfill Yahweh's word … concerning the house of Eli*; Zadok put in his place — 1 Kings
   2:26–27, 35, [[Abiathar Banished and Joab Killed]]
 - Still listed as priest with Zadok in Solomon's roll of princes — 1 Kings 4:4, [[Solomon's Officials and Provisions]]
+- Called beside Zadok (*Zadok and Abiathar the priests*) with six Levitical chiefs to sanctify
+  themselves and bring up *the ark of Yahweh, the God of Israel* (first mention in 1 Chronicles) —
+  1 Chronicles 15:11–14, [[The Levites Prepare to Carry the Ark]]
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; *Abiathar the priest*; *they followed Adonijah and helped him*.
@@ -207,6 +221,9 @@ office. The text gives the list no date and no comment, and this is the last tim
   of death*; *thrust … out from being priest to Yahweh*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:4; *Zadok and Abiathar were priests*; the tension with 2:26–35
   recorded.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:11–14; first mention in 1 Chronicles
+  (*Zadok and Abiathar the priests*), called with six Levitical chiefs to sanctify themselves for
+  bringing up the ark.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

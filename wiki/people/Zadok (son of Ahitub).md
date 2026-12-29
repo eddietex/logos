@@ -162,10 +162,22 @@ before David even takes Jerusalem, while completely omitting [[Abiathar]] — Da
 priest in 1 Samuel 22–30 — until 15:11. Source: stored WEB 1 Chronicles 12:26–28; 15:11; 18:16;
 24:3; 29:22; 1 Samuel 22:20; 2 Samuel 8:17.
 
+### *Zadok and Abiathar the priests* — 1 Chronicles 15:11–14
+
+In [[The Levites Prepare to Carry the Ark]], David calls *for Zadok and Abiathar the priests*
+alongside the six Levitical chiefs, placing Zadok first (matching Samuel and Kings' order) as
+[[Abiathar]] enters 1 Chronicles for the first time (15:11). Charged to *Sanctify yourselves* so
+that they may bring up *the ark of Yahweh, the God of Israel* according to the ordinance after
+Perez Uzza, *the priests and the Levites sanctified themselves* (15:12–14). Source: stored WEB
+1 Chronicles 15:11–14.
+
 ## Timeline / key events
 - Arrives at Hebron as *a young man mighty of valor* with twenty-two captains of his father's
   house behind [[Jehoiada (leader of Aaron's house)]] to make David king — 1 Chronicles 12:28,
   [[The Armies That Came to Hebron]]
+- Called first beside [[Abiathar]] (*Zadok and Abiathar the priests*) with six Levitical chiefs;
+  sanctifies himself to bring up *the ark of Yahweh, the God of Israel* — 1 Chronicles 15:11–14,
+  [[The Levites Prepare to Carry the Ark]]
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
   his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
@@ -205,6 +217,9 @@ priest in 1 Samuel 22–30 — until 15:11. Source: stored WEB 1 Chronicles 12:2
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:28; *Zadok, a young man mighty of valor,
   and of his father's house twenty-two captains*, arriving inside Aaron's household at Hebron
   (patronymic unstated; [[Abiathar]] absent).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:11–14; called first beside
+  [[Abiathar]] and six Levitical chiefs to sanctify themselves and bring up *the ark of Yahweh, the
+  God of Israel*.
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

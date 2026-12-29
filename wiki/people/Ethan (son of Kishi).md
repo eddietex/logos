@@ -26,8 +26,11 @@ Shemer → Mahli → Mushi → Merari → Levi* (6:44–47).
    6:47 instead makes *Mahli* a son of *Mushi* (compare 1 Chronicles 23:21, 23, which gives Merari
    a son Mahli and also gives Mushi a son named Mahli). Ethan's line through Mushi is also wholly
    separate from the descending Mahli register of 6:29–30.
-2. ***Kishi* (6:44) vs. *Kushaiah* (15:17).** In the ark procession, 1 Chronicles 15:17 names him
-   *Ethan the son of Kushaiah*, sounding bronze cymbals alongside Heman and Asaph (15:19).
+2. ***Kishi* (6:44) vs. *Kushaiah* (15:17).** In [[The Levites Prepare to Carry the Ark]], 1
+   Chronicles 15:17 names him *of the sons of Merari their brothers, Ethan the son of Kushaiah*
+   (sole occurrence of *Kushaiah* in stored WEB), given *cymbals of brass to sound aloud* alongside
+   Heman and Asaph (15:19) — Ethan's final appearance in 1 Chronicles before [[Jeduthun]] stands in
+   the third slot.
 3. ***Ethan* vs. [[Jeduthun]] across Chronicles.** After 6:44 and 15:17, 19, Chronicles names the
    third chief musician [[Jeduthun]] alongside Asaph and Heman — starting in the post-exilic
    Jerusalem list of [[Those Who Dwelt in Jerusalem]] (1 Chronicles 9:16), then in 1 Chronicles
@@ -47,13 +50,17 @@ Un-ingested WEB checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chro
 
 - Set by David over *the service of song in Yahweh's house*, standing *on the left hand* as the
   Merarite chief singer — 1 Chronicles 6:31–32, 44–47, [[The Levites and the Singers]]
-- *(Ahead in 1 Chronicles)*: appointed as *Ethan the son of Kushaiah* and given bronze cymbals to
-  sound aloud beside Heman and Asaph at the ark procession (15:17, 19)
+- Appointed third of the three chief singers (*of the sons of Merari their brothers, Ethan the son
+  of Kushaiah*) and given *cymbals of brass to sound aloud* for the ark procession (last appearance
+  before [[Jeduthun]] takes the third slot) — 1 Chronicles 15:17, 19,
+  [[The Levites Prepare to Carry the Ark]]
 
 ## Appears in
 
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 44–47; Merarite chief singer on the left
   hand, traced fourteen names back through *Mahli, the son of Mushi*, to Merari and Levi.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:17, 19; appointed third of the three
+  chief singers (*Ethan the son of Kushaiah*, hapax) and given *cymbals of brass to sound aloud*.
 
 ## Related people
 

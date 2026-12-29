@@ -16,6 +16,9 @@ tags: [connection]
   cart* despite summoning *the priests and Levites* (13:2); Uzza struck *because he put his hand on
   the ark; and he died there before God*; *How can I bring God's ark home to me?*; three months in
   Obed-Edom's house.
+- [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:1–15** — Chronicles' explicit
+  resolution: *No one ought to carry God's ark but the Levites*, *we didn't seek him according to
+  the ordinance*, and the Levites bear the ark *on their shoulders with its poles*.
 
 ## Analysis
 
@@ -78,3 +81,12 @@ summoned *the priests and Levites* in 13:2 before setting the ark on *a new cart
 13:10 names the fatal act explicitly (*because he put his hand on the ark; and he died there before
 God*), setting up David's later ordinance confession in 15:2, 13–15. Source: stored WEB 1
 Chronicles 13:2, 7–14; 15:2, 13–15.
+
+### 1 Chronicles 15:1–15 now ingested
+
+[[The Levites Prepare to Carry the Ark]] resolves Chronicles' *new cart* sequence explicitly:
+David prepares *a place for God's ark, and pitched a tent for it* in *David's city* (15:1), bars
+any non-Levite bearer (15:2), names the cart failure (*because you didn't carry it at first …
+because we didn't seek him according to the ordinance*, 15:13), and replaces the cart with Levites
+carrying God's ark *on their shoulders with its poles, as Moses commanded according to Yahweh's
+word* (15:15). Source: stored WEB 1 Chronicles 15:1–15.

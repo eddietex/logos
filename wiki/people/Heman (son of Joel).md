@@ -37,10 +37,20 @@ father of Israel's chief temple singer without a word of blame.
   author named alongside *the sons of Korah* in the Hebrew heading of Psalm 88 is not settled. See
   [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]].
 
+### Ark procession — 1 Chronicles 15:17, 19
+
+In [[The Levites Prepare to Carry the Ark]], when David orders *the chief of the Levites* to
+appoint singers *lifting up their voices with joy*, Heman is named first of the three chief
+musicians: *So the Levites appointed Heman the son of Joel; and of his brothers, Asaph the son of
+Berechiah; and of the sons of Merari their brothers, Ethan the son of Kushaiah* (15:17), and *the
+singers, Heman, Asaph, and Ethan, were given cymbals of brass to sound aloud* (15:19 — sole
+occurrence of *cymbals of brass* in stored WEB), standing alongside fourteen second-rank players
+and choir teacher [[Chenaniah]] (15:18–22). Note that Gershomite division chief *Joel* in 15:7 is
+distinct from Heman's Kohathite father [[Joel (son of Samuel)]] in 15:17.
+
 ### Later roles in Chronicles *(stored WEB; not yet ingested)*
 
-In the ark procession, *the singers, Heman, Asaph, and Ethan, were given cymbals of brass to sound
-aloud* (1 Chronicles 15:17, 19). After the ark is installed in Jerusalem, David stations Heman with
+After the ark is installed in Jerusalem, David stations Heman with
 *Jeduthun* before the tabernacle at [[Gibeon]] *with trumpets and cymbals … and with instruments
 for the songs of God* (16:39–42). In 1 Chronicles 25:1, 4–6, Heman is titled *the king's seer in the
 words of God, to lift up the horn*, and *God gave to Heman fourteen sons and three daughters* — all
@@ -48,24 +58,29 @@ prophesying in song under their father's hand. His guild later sings at Solomon'
 (2 Chronicles 5:12, WEB checked) and is recalled at Josiah's Passover (2 Chronicles 35:15, WEB
 checked).
 
-See [[The Levites and the Singers]]. Sources: stored WEB 1 Chronicles 6:22–38; 15:17, 19;
-16:39–42; 25:1, 4–6; Exodus 6:24; Numbers 26:11; 1 Samuel 1:1; 8:1–5; 1 Kings 4:31; 1 Chronicles
-2:6. Un-ingested WEB checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 5:12;
-35:15.
+See [[The Levites and the Singers]] and [[The Levites Prepare to Carry the Ark]]. Sources: stored
+WEB 1 Chronicles 6:22–38; 15:7, 16–22; 16:39–42; 25:1, 4–6; Exodus 6:24; Numbers 26:11; 1 Samuel
+1:1; 8:1–5; 1 Kings 4:31; 1 Chronicles 2:6. Un-ingested WEB checked at bible-api.com
+(`translation=web`), 2026-12-28: 2 Chronicles 5:12; 35:15.
 
 ## Timeline / key events
 
 - Set by David at the center of *the service of song in Yahweh's house*, between Asaph and Ethan,
   serving before the tabernacle until Solomon builds the temple — 1 Chronicles 6:31–38,
   [[The Levites and the Singers]]
-- *(Ahead in 1 Chronicles)*: sounds bronze cymbals at the ark procession (15:17, 19); stationed with
-  Jeduthun at the tabernacle at Gibeon (16:41–42); *the king's seer in the words of God*, father of
-  fourteen sons and three daughters who prophesy with instruments (25:1, 4–6)
+- Appointed first of the three chief singers (*Heman the son of Joel*) and given *cymbals of brass
+  to sound aloud* for the ark procession — 1 Chronicles 15:17, 19,
+  [[The Levites Prepare to Carry the Ark]]
+- *(Ahead in 1 Chronicles)*: stationed with Jeduthun at the tabernacle at Gibeon (16:41–42); *the
+  king's seer in the words of God*, father of fourteen sons and three daughters who prophesy with
+  instruments (25:1, 4–6)
 
 ## Appears in
 
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–38; Kohathite chief singer at the center, son
   of Joel, son of Samuel, traced twenty-two names back to Levi and *Israel*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:17, 19; appointed first of the three
+  chief singers (*Heman the son of Joel*) and given *cymbals of brass to sound aloud*.
 
 ## Related people
 

@@ -624,7 +624,7 @@ Aaron appears only in *the sons of Aaron, the priests*. The statute goes past hi
 
 See [[The Two Silver Trumpets]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6 and 12
+### In 1 Chronicles 6, 12, and 15
 
 Named first of *The children of Amram: Aaron, Moses, and Miriam*, ahead of Moses, and father of
 *Nadab, Abihu, Eleazar, and Ithamar* (6:3). Through Eleazar alone, Chronicles traces twenty-two
@@ -641,7 +641,12 @@ In [[The Armies That Came to Hebron]] (12:27–28), Aaron's house enters the arm
 at Hebron right after Levi's 4,600: [[Jehoiada (leader of Aaron's house)]] brings 3,700 of *the
 household of Aaron*, alongside *Zadok, a young man mighty of valor* and twenty-two captains of his
 father's house (contrast Numbers 1:47–53; whether Aaron's 3,700 sit inside or alongside Levi's
-4,600 is unstated). Source: stored WEB 1 Chronicles 6:1–15, 49–60; 12:26–28.
+4,600 is unstated). In [[The Levites Prepare to Carry the Ark]] (15:4, 11, 14, 24), David gathers
+*the sons of Aaron and the Levites* to bring up the ark to Jerusalem: [[Zadok (son of Ahitub)]] and
+[[Abiathar]] (first mention of Abiathar in 1 Chronicles) sanctify themselves with the Levites, and
+seven named priests (*Shebaniah, Joshaphat, Nethanel, Amasai, Zechariah, Benaiah, and Eliezer*)
+blow *the trumpets before God's ark* (aligning with Numbers 10:8 against 13:8). Source: stored WEB
+1 Chronicles 6:1–15, 49–60; 12:26–28; 15:4, 11, 14, 24; Numbers 10:8.
 
 ## Timeline / key events
 
@@ -994,6 +999,9 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
   (6:50–53); first lot of Levitical cities (6:54–60).
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:27; *the household of Aaron* musters 3,700
   armed men under [[Jehoiada (leader of Aaron's house)]] at Hebron to make David king.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:4, 11, 14, 24; *the sons of Aaron*
+  gathered with the Levites to bring up the ark (represented by Zadok, Abiathar, and seven priestly
+  trumpeters *before God's ark*).
 
 ## Related people
 

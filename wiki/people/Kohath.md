@@ -81,7 +81,7 @@ See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–81 and 9:32
+### In 1 Chronicles 6:1–81, 9:32, and 15:5–10
 
 Named second of Levi's three sons (6:1, 16) and father of *Amram, Izhar, Hebron, and Uzziel*
 (6:2, 18, omitting Exodus 6:18's 133-year lifespan), heading both the high-priestly branch through
@@ -102,6 +102,17 @@ Kohathites, were over the show bread, to prepare it every Sabbath* — assigning
 weekly Sabbath showbread preparation explicitly to non-priestly Kohathite Levites (compare 1
 Chronicles 23:29). See [[The Bread of the Presence - David's Hunger and Matthew 12]]. Source:
 stored WEB 1 Chronicles 6:1–81; 9:32; 23:29; Leviticus 24:5–9.
+
+In [[The Levites Prepare to Carry the Ark]] (15:5–10), David moves Kohath to **first place** ahead
+of Merari and Gershom (reversing 6:1, 16's birth order to match Numbers 4:2–20's ark-carrying
+priority): *of the sons of Kohath, Uriel the chief, and his brothers one hundred twenty* (15:5).
+Three Kohathite sub-clans also stand as separate divisions directly beside the three primary
+Levitical houses: *the sons of Elizaphan* (200 under *Shemaiah*, 15:8), *the sons of Hebron* (80
+under *Eliel*, 15:9), and *the sons of Uzziel* (112 under *Amminadab*, 15:10) — 512 Kohathite
+brothers in all, while Amram's line is already separated as *the sons of Aaron* (15:4) and Izhar is
+absent from the six divisions (though Kohathite/Korahite [[Heman (son of Joel)]] heads the singers
+at 15:17). Source: stored WEB 1 Chronicles 6:1–81; 9:32; 15:4–10, 17; 23:29; Leviticus 24:5–9;
+Numbers 4:2–20.
 
 ## Timeline / key events
 
@@ -140,6 +151,9 @@ stored WEB 1 Chronicles 6:1–81; 9:32; 23:29; Leviticus 24:5–9.
   stated, 11 named) and the rest of Kohath's cities (10 stated, 8 named; Dan omitted).
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:32; *the sons of the Kohathites* prepare *the
   show bread … every Sabbath*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:5, 8–10; placed first of six Levitical
+  divisions (*Uriel the chief, and his brothers one hundred twenty*), plus three Kohathite
+  sub-clans (*Elizaphan* 200, *Hebron* 80, *Uzziel* 112).
 
 ## Related people
 

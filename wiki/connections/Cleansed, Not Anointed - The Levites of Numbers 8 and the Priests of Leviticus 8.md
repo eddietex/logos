@@ -10,6 +10,8 @@ tags: [connection]
 - [[Aaron and His Sons Consecrated]] — Leviticus 8:1–36; the priests' rite carried out
 - [[The Ordination of the Priests]] — Exodus 29; the priests' rite commanded
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:5–22; the Levites' rite
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:12, 14 *(now ingested; stored WEB)* —
+  *Sanctify yourselves … So the priests and the Levites sanctified themselves*
 - Ezra 6:20; Nehemiah 12:30; 13:22 — priests and Levites purifying themselves *(not yet ingested; WEB
   verified)*
 - 2 Chronicles 29:34 — *the Levites were more upright in heart to sanctify themselves than the priests*
@@ -65,3 +67,13 @@ and water and a razor on the other. See [[Priesthood]], [[Clean and Unclean]], [
 Source: WEB of Leviticus and Numbers from `raw/bible/`; the others checked at bible-api.com, 2026-11-01.
 Hebrew from the WLC (morphhb), by its Strong's tags, the same day. The table is the wiki's arrangement. No
 commentary was consulted.
+
+### 1 Chronicles 15:12, 14 now ingested
+
+In [[The Levites Prepare to Carry the Ark]], David tells the priests and six Levitical chiefs,
+*Sanctify yourselves, both you and your brothers*, and *the priests and the Levites sanctified
+themselves to bring up the ark of Yahweh, the God of Israel* (15:12, 14). These are the first two
+of only three occurrences of *sanctify*/*sanctified* in stored WEB 1 Chronicles (with 23:13),
+confirming Chronicles' use of *sanctify* (*qādaš*) across priests and Levites together where
+Numbers 8 reserved *cleanse* for Levites. Source: stored WEB Numbers 8:6–21; 1 Chronicles 15:11–14;
+23:13.

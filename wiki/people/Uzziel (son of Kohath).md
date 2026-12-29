@@ -17,12 +17,19 @@ Last of Kohath's sons (19), head of the Uzzielites (27), and father of the Kohat
 
 See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 
-### In 1 Chronicles 6:2, 18
+### In 1 Chronicles 6:2, 18 and 15:10
 
 Listed fourth of *The sons of Kohath: Amram, Izhar, Hebron, and Uzziel* at the opening of Levi's
 high-priestly register (6:2) and again in the Levitical clan list (6:18). See
 [[The High Priests from Levi to the Exile]] and [[The Levites and the Singers]]. Source: stored WEB
 1 Chronicles 6:2, 18.
+
+In [[The Levites Prepare to Carry the Ark]] (15:10), *the sons of Uzziel* stand sixth among the six
+Levitical divisions gathered to carry God's ark — right after his son [[Elzaphan (son of Uzziel)]]
+(*Elizaphan*, 15:8) and brother *Hebron* (15:9): *of the sons of Uzziel, Amminadab the chief, and
+his brothers one hundred twelve* (15:10–11; this Uzzielite *Amminadab* is distinct from Judah's
+[[Amminadab]] at 2:10 and from 6:22's *Amminadab* in Izhar's slot). Source: stored WEB 1 Chronicles
+6:2, 18; 15:8–11.
 
 ## Timeline / key events
 
@@ -37,6 +44,9 @@ high-priestly register (6:2) and again in the Levitical clan list (6:18). See
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:2; fourth of Kohath's four sons.
 - [[The Levites and the Singers]] — 1 Chronicles 6:18; fourth of Kohath's four sons in the Levitical
   clan register.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:10; sixth of six Levitical divisions
+  (*Amminadab the chief, and his brothers one hundred twelve*, alongside his son *Elizaphan* at
+  15:8).
 
 ## Related people
 - [[Mishael (son of Uzziel)]]; [[Elzaphan (son of Uzziel)]]; [[Aaron]]

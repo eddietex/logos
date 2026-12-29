@@ -17,9 +17,11 @@ tags: [connection]
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:15–16; first canonical appearance of
   [[Jeduthun]] beside [[Asaph (son of Berechiah)]] in Jerusalem's Levitical register, with no
   mention of Ethan.
-- **1 Chronicles 15:17, 19; 16:41–42; 25:1–6; 2 Chronicles 5:12; 35:15** *(1 Chronicles stored WEB,
-  not yet ingested; 2 Chronicles checked WEB)* — *Heman, Asaph, and Ethan* (*son of Kushaiah*,
-  15:17), then *Asaph, Heman, and Jeduthun*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:17, 19 *(now ingested; stored WEB)* —
+  *Heman the son of Joel*, *Asaph the son of Berechiah*, and Merarite *Ethan the son of Kushaiah*
+  (hapax shift from 6:44's *Kishi*) appointed to sound *cymbals of brass*.
+- **1 Chronicles 16:41–42; 25:1–6; 2 Chronicles 5:12; 35:15** *(1 Chronicles stored WEB, not yet
+  ingested; 2 Chronicles checked WEB)* — *Asaph, Heman, and Jeduthun*.
 - **Psalms 88 and 89** *(Hebrew headings cited from verified WLC notes on [[Heman (the Ezrahite)]]
   and [[Ethan (the Ezrahite)]]; Psalms not yet ingested)* — Psalm 88 credited to *the sons of Korah*
   and *Heman the Ezrahite*; Psalm 89 credited to *Ethan the Ezrahite*.
@@ -70,3 +72,12 @@ The same two names stand at the crossroads of Israel's wisdom tradition (1 Kings
 temple liturgy (1 Chronicles 6; Psalms 88–89). Holding the Judahite sages, the Levitical singers,
 and the *Ethan*/*Jeduthun* shift side by side without smoothing them preserves the full witness of
 Kings, Chronicles, and the Psalter. See [[Wisdom]] and [[Praise and Song]].
+
+### 1 Chronicles 15:17, 19 now ingested
+
+[[The Levites Prepare to Carry the Ark]] is the final place in 1 Chronicles where *Ethan* stands in
+the chief-singer triad beside Heman and Asaph: *Heman the son of Joel; and of his brothers, Asaph
+the son of Berechiah; and of the sons of Merari their brothers, Ethan the son of Kushaiah*, all
+three given *cymbals of brass to sound aloud* (15:17, 19). Stored WEB confirms *Kushaiah* as a
+hapax shift from 6:44's *Kishi*, directly before [[Jeduthun]] takes the third slot in 16:41–42 and
+25:1–6. Source: stored WEB 1 Chronicles 6:44; 15:17, 19; 16:41–42; 25:1–6.

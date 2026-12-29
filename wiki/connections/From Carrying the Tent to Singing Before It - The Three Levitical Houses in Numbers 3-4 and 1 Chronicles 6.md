@@ -16,9 +16,13 @@ tags: [connection]
 - [[The Levites and the Singers]] — 1 Chronicles 6:16–48; *after the ark came to rest there*, David
   sets the same three houses over *the service of song in Yahweh's house* — Kohath at center,
   Gershom on the right, Merari on the left.
-- **1 Chronicles 15:16–22; 16:4–7, 37–42; 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* —
-  David's explicit reorganization of the Levites once Yahweh gives Israel rest so they *no longer
-  need to carry the tabernacle and all its vessels*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:5–22 *(now ingested; stored WEB)* — the
+  exact narrative bridge where Levi's three houses (with Kohath moved first and three Kohathite
+  sub-clans added) bear the ark on poles (15:15) and immediately appoint their three-house choir
+  (Heman, Asaph, Ethan on *cymbals of brass*, 15:16–22).
+- **1 Chronicles 16:4–7, 37–42; 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* — David's
+  explicit reorganization of the Levites once Yahweh gives Israel rest so they *no longer need to
+  carry the tabernacle and all its vessels*.
 
 ## Analysis
 
@@ -58,3 +62,15 @@ Chronicles does not discard the Mosaic tribal order when the tabernacle gives wa
 temple; it translates that order into music. The house that once carried the ark on its shoulders
 now leads Israel's praise at the center, flanked by the houses that carried the curtains and the
 frames. See [[Praise and Song]], [[Priesthood]], and [[The Dwelling of God]].
+
+### 1 Chronicles 15:5–22 now ingested
+
+[[The Levites Prepare to Carry the Ark]] captures the exact transition in narrative time. In
+15:5–10, David moves [[Kohath]] ahead of [[Merari]] and [[Gershon]] (*Gershom*) — echoing Numbers
+4's ark-carrying priority — and adds three Kohathite sub-clans ([[Elzaphan (son of Uzziel)]],
+*Hebron*, [[Uzziel (son of Kohath)]]) so the Levites can bear God's ark *on their shoulders with its
+poles* (15:15). In the very next verse (15:16–19), David orders singers appointed *with joy*, and
+the same three houses step forward under [[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], and
+[[Ethan (son of Kishi)]] (*son of Kushaiah*) with *cymbals of brass*, fourteen second-rank string
+and harp players, and choir teacher [[Chenaniah]] (15:20–22). Carrying and singing meet in one
+procession before the ark settles in Jerusalem. Source: stored WEB 1 Chronicles 15:5–22.

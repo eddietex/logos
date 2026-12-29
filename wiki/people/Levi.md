@@ -301,7 +301,7 @@ Numbers now gives the tribe a rite of its own. The Levites are sprinkled, shaved
 
 See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 
-## In 1 Chronicles 2, 6, 9, and 12–13
+## In 1 Chronicles 2, 6, 9, and 12–15
 
 Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve; see
 [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -343,8 +343,19 @@ house (whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated). 
 who are left in all the land of Israel, with whom the priests and Levites are in their cities that
 have suburbs* (recalling 6:54–81) to gather for bringing back the ark — yet in 13:7 the ark still
 rides on *a new cart* driven by Uzza and Ahio rather than on Levitical shoulders, an omission
-David names only at 15:2, 13–15. Source: stored WEB 1 Chronicles
-2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:2, 13–15.
+David names only at 15:2, 13–15. In [[The Levites Prepare to Carry the Ark]] (15:1–24), David
+redresses that failure by ruling *No one ought to carry God's ark but the Levites. For Yahweh has
+chosen them to carry God's ark, and to minister to him forever* (15:2, fusing Deuteronomy 10:8 and
+18:5), gathering six Levitical divisions totaling 862 brothers (Kohath first at 120, Merari 220,
+Gershom 130, plus Kohathite branches Elizaphan 200, Hebron 80, Uzziel 112, 15:4–10), commanding
+them to *sanctify yourselves* after confessing *because you didn't carry it at first, Yahweh our
+God broke out in anger against us, because we didn't seek him according to the ordinance*
+(15:12–14), seeing *the children of the Levites* bear God's ark *on their shoulders with its poles,
+as Moses commanded according to Yahweh's word* (15:15), and ordering them to appoint three-house
+singers ([[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], [[Ethan (son of Kishi)]] on
+*cymbals of brass*), fourteen second-rank musicians, skillful choir teacher [[Chenaniah]], and
+ark doorkeepers (15:16–24). Source: stored WEB 1 Chronicles
+2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:1–24; Deuteronomy 10:8; 18:5.
 
 ## Timeline / key events
 
@@ -384,6 +395,11 @@ David names only at 15:2, 13–15. Source: stored WEB 1 Chronicles
 - *The priests and Levites … in their cities that have suburbs* summoned by David to gather for
   bringing up the ark, yet absent from carrying it on poles in 13:7 — 1 Chronicles 13:2,
   [[The Ark Brought from Kiriath Jearim]]
+- Decreed by David as sole ark-bearers (*chosen … to carry God's ark, and to minister to him
+  forever*), gathered in six divisions (862 brothers), sanctified, bearing the ark *on their
+  shoulders with its poles, as Moses commanded according to Yahweh's word*, and organized into
+  singers, musicians, choir master, and ark doorkeepers — 1 Chronicles 15:2–24,
+  [[The Levites Prepare to Carry the Ark]]
 
 ## Appears in
 
@@ -514,6 +530,10 @@ David names only at 15:2, 13–15. Source: stored WEB 1 Chronicles
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2; *the priests and Levites … in their
   cities that have suburbs* summoned in David's ark assembly, yet the ark rides on *a new cart*
   (13:7; redressed at 15:2, 13–15).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2–24; chosen *to carry God's ark, and
+  to minister to him forever* (15:2), gathered in six divisions (862), sanctified, carrying the ark
+  *on their shoulders with its poles* (15:15), and appointed as singers, choir master
+  ([[Chenaniah]]), and ark doorkeepers (15:16–24).
 
 ## Related people
 

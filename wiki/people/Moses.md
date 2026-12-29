@@ -1770,7 +1770,7 @@ him who arose after him* (23:25). The triple is Moses' Shema (Deuteronomy 6:5), 
 [[Josiah's Passover and Death]] and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored WEB Deuteronomy 6:5;
 34:10; 2 Kings 23:21, 25.
 
-### In 1 Chronicles 6:3 and 6:49
+### In 1 Chronicles 6:3, 6:49, and 15:15
 
 Named second of *The children of Amram: Aaron, Moses, and Miriam* (6:3), after [[Aaron]] as in
 Exodus 6:20 and Numbers 26:59, with no title or narrative in the opening priestly genealogy. At
@@ -1782,6 +1782,15 @@ that Yahweh commanded the Levitical cities through Moses. See
 [[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]], and
 [[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
 Source: stored WEB 1 Chronicles 6:3, 49.
+
+In [[The Levites Prepare to Carry the Ark]] (15:15), Moses returns as the lawgiver whose command
+reverses the *new cart* catastrophe of chapter 13: *The children of the Levites bore God's ark on
+their shoulders with its poles, as Moses commanded according to Yahweh's word* — 1 Chronicles' sole
+use of *poles* and *shoulders* (echoing Exodus 25:14–15 and Numbers 4:15; 7:9) and the fourth and
+final *according to Yahweh's word* clause in the book, pairing Moses' liturgical authority with
+[[Samuel]]'s prophetic word at 11:3. See
+[[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]]. Source: stored WEB
+1 Chronicles 6:3, 49; 11:3; 15:15; Exodus 25:14–15; Numbers 4:15; 7:9.
 
 ## Timeline / key events
 
@@ -2060,6 +2069,8 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
   Moses, and Miriam*.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *according to all that Moses the
   servant of God had commanded* (first canonical occurrence of *Moses the servant of God*).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:15; *the children of the Levites bore
+  God's ark on their shoulders with its poles, as Moses commanded according to Yahweh's word*.
 - [[The Danite Migration]] — Judges 18:30; named as grandfather of Jonathan, the Danites' priest (WEB; the Masoretic suspended *nun* reads *Manasseh*).
 - [[The Nations Left to Test Israel]] — Judges 3:4; the commandments Yahweh *commanded their fathers by Moses*.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:16, 20; his *ḥōtēn* and his word about Hebron.

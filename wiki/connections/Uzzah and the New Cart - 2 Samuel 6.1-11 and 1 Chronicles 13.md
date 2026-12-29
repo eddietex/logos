@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[Uzzah and the Ark]] — **2 Samuel 6:1–11**
 - [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:1–14** *(now ingested; stored WEB)*
-- **1 Chronicles 15:2, 13–15** *(not yet ingested; WEB checked)* — the Chronicler's explanation, given at the second
-  attempt
+- [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:2, 13–15** *(now ingested; stored
+  WEB)* — the Chronicler's explanation, given at the second attempt
 
 ## Analysis
 
@@ -78,3 +78,14 @@ keeps *Yahweh* for anger, breach, and blessing (13:8–14); and (4) David's clai
 in the days of Saul* (13:3) connects 10:14's *dāraš* indictment to 15:13 while standing in open
 tension with 1 Samuel 14:18's *Bring God's ark here* (see [[Jonathan's Attack at Michmash]]).
 Source: stored WEB 1 Chronicles 6:54–81; 10:14; 13:1–14; 14:11; 15:2, 13; 1 Samuel 14:18–19.
+
+### 1 Chronicles 15:2, 13–15 now ingested
+
+[[The Levites Prepare to Carry the Ark]] now supplies the Chronicler's explanation in place: David
+bars any non-Levite carrier on the ground of Yahweh's choice (15:2, echoing Deuteronomy 10:8 and
+18:5), summons Zadok, Abiathar, and six Levitical chiefs to *sanctify yourselves*, confesses *For
+because you didn't carry it at first, Yahweh our God broke out in anger against us, because we
+didn't seek him according to the ordinance* (15:12–13 — introducing *ordinance* into 1 Chronicles),
+and has the Levites carry God's ark *on their shoulders with its poles, as Moses commanded according
+to Yahweh's word* (15:15, the fourth and final *according to Yahweh's word* clause in 1 Chronicles).
+Source: stored WEB 1 Chronicles 13:2, 7–14; 15:1–15; Deuteronomy 10:8; 18:5.

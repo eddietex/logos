@@ -214,9 +214,13 @@ taunt and watercourse, and uses Zion's capture to make [[Joab]] *chief* (11:6). 
 returns in 1 Chronicles only in the ark chapters (13:13; 15:1, 29): in
 [[The Ark Brought from Kiriath Jearim]], after Uzza is struck at *Chidon's threshing floor*,
 *David didn't move the ark with him into David's city, but carried it aside into Obed-Edom the
-Gittite's house* (13:13). See
+Gittite's house* (13:13). In [[The Levites Prepare to Carry the Ark]] (15:1), *David made himself
+houses in David's city; and he prepared a place for God's ark, and pitched a tent for it* —
+foregrounding the ark's prepared tent inside *David's city* before the procession even departs
+Obed-Edom's house (contrast 2 Samuel 6:17, where the tent appears only upon arrival, and 1
+Chronicles 16:39 / 21:29, where Moses' tabernacle remains at [[Gibeon]]). See
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
-1 Chronicles 11:4–8; 13:13; 15:1, 29; 2 Samuel 5:6–9.
+1 Chronicles 11:4–8; 13:13; 15:1, 29; 16:39; 21:29; 2 Samuel 5:6–9; 6:17.
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
@@ -251,6 +255,8 @@ Gittite's house* (13:13). See
   David's city*).
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:13; *David didn't move the ark with
   him into David's city*, turning it aside to Obed-Edom's house.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1; *David made himself houses in
+  David's city; and he prepared a place for God's ark, and pitched a tent for it*.
 
 ## Related places
 
@@ -290,3 +296,5 @@ Gittite's house* (13:13). See
   [[David Anointed at Hebron and Zion Taken]]
 - After Uzza's death, David refuses to move the ark into *David's city* — 1 Chronicles 13:13,
   [[The Ark Brought from Kiriath Jearim]]
+- David builds *houses* in *David's city*, prepares a place for God's ark, and pitches a tent for
+  it — 1 Chronicles 15:1, [[The Levites Prepare to Carry the Ark]]

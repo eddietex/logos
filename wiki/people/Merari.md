@@ -62,7 +62,7 @@ His sons take the tabernacle after Judah's camp has gone, alongside Gershon's so
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–81 and 9:14
+### In 1 Chronicles 6:1–81, 9:14, and 15:6, 17
 
 Named third of *The sons of Levi* (6:1, 16) and father of *Mahli and Mushi* (6:19). Verses 29–30
 give a seven-name descending line through *Mahli* (*Libni, Shimei, Uzzah, Shimea, Haggiah, Asaiah*),
@@ -80,6 +80,13 @@ In [[Those Who Dwelt in Jerusalem]] (9:14), Merari heads Jerusalem's returning L
 *Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, of the sons of Merari*
 (parallel Nehemiah 11:15 adds *the son of Bunni* and drops *of the sons of Merari*). Source:
 stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 9:14; 23:21, 23.
+
+In [[The Levites Prepare to Carry the Ark]] (15:6, 17), Merari stands second of six Levitical
+divisions behind Kohath (*of the sons of Merari, Asaiah the chief, and his brothers two hundred
+twenty* — the largest single division of the six), and supplies the third chief cymbalist,
+*of the sons of Merari their brothers, Ethan the son of Kushaiah* ([[Ethan (son of Kishi)]],
+15:17, 19). Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 9:14; 15:6, 17,
+19; 23:21, 23.
 
 ## Timeline / key events
 
@@ -116,6 +123,9 @@ stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 9:14; 23:21,
   Reuben, Gad, and Zebulun, ten named (only *Rimmono* and *Tabor* from Zebulun).
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:14; heads the Jerusalem Levitical register
   through *Shemaiah* (*of the sons of Merari*).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:6, 17; second of six divisions
+  (*Asaiah the chief, and his brothers two hundred twenty*) and house of chief singer *Ethan the
+  son of Kushaiah*.
 
 ## Related people
 

@@ -22,6 +22,9 @@ tags: [connection]
 - [[David's House and the Philistines Defeated]] — **1 Chronicles 14:10, 14** — *David inquired of
   God* … *David inquired again of God* — the only two answered royal inquiries in 1 Chronicles,
   contrasting Saul's indictment at 10:13–14.
+- [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:13** — *because we didn't seek him
+  according to the ordinance* — extending *dāraš* (*seek*) from Saul's failure (10:14) and David's
+  proposal (13:3) to obeying the Mosaic ordinance for the ark.
 
 ## Analysis
 
@@ -109,3 +112,11 @@ him* (14:16). Across stored WEB 1 Chronicles, *inquire* / *inquired* appears onl
 (Saul's failure), 14:10 and 14:14 (David's two answered battle inquiries), and 21:30 (David
 prevented by fear of the angel's sword at Gibeon). Source: stored WEB 1 Chronicles 10:13–14; 13:3;
 14:10, 14–16; 21:30.
+
+### 1 Chronicles 15:13 — *we didn't seek him according to the ordinance*
+
+In [[The Levites Prepare to Carry the Ark]], David completes the book's *seek* (*dāraš*) arc from
+Saul's death (10:14) and the ark's first journey (13:3) by confessing that good intent without
+obedience still fails to seek Yahweh: *Yahweh our God broke out in anger against us, because we
+didn't seek him according to the ordinance* (15:13). Source: stored WEB 1 Chronicles 10:14; 13:3;
+15:13.

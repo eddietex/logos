@@ -5442,6 +5442,12 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   *Yahweh* throughout (receiving both inquiries, breaking David's enemies by his hand, giving the
   mulberry-tree ambush order, going out before David, and commanding David's obedience, 14:10–11,
   14–16).
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–3, 12–15, 24; *God's ark* (5x) and
+  *Yahweh's ark* (15:3); *Yahweh* chooses the Levites to carry the ark and minister forever (15:2)
+  and speaks the Mosaic carrying word (*as Moses commanded according to Yahweh's word*, 15:15);
+  first two occurrences of *Yahweh, the God of Israel* in 1 Chronicles (15:12, 14) frame the second
+  *Yahweh our God* (*broke out in anger against us, because we didn't seek him according to the
+  ordinance*, 15:13).
 
 ## Related people
 

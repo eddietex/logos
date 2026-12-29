@@ -35,10 +35,17 @@ son of Asaph* (parallel Nehemiah 11:17 reads *Zabdi* for *Zichri* and designates
 chief to begin the thanksgiving in prayer*; see
 [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]).
 
+### Ark procession — 1 Chronicles 15:17, 19
+
+In [[The Levites Prepare to Carry the Ark]], Asaph is appointed second of the three chief singers
+(*and of his brothers, Asaph the son of Berechiah*, 15:17) beside [[Heman (son of Joel)]] and
+[[Ethan (son of Kishi)]] (*son of Kushaiah*), and given *cymbals of brass to sound aloud* (15:19 —
+sole occurrence of *cymbals of brass* in stored WEB; ark doorkeeper *Berechiah* at 15:23 is not
+identified with Asaph's father *Berechiah*).
+
 ### Later roles in Chronicles, Ezra, and Nehemiah *(stored WEB and checked WEB; not yet ingested)*
 
-In the ark procession Asaph sounds bronze cymbals beside Heman and Ethan (1 Chronicles 15:17, 19),
-and when the ark enters Jerusalem David appoints *Asaph the chief* to minister continually before
+When the ark enters Jerusalem David appoints *Asaph the chief* to minister continually before
 the ark and first ordains thanksgiving *by the hand of Asaph and his brothers* (16:4–7, 37). In 1
 Chronicles 25:1–2, 6 his four sons prophesy *under the hand of Asaph, who prophesied at the order
 of the king*. Later Chronicles titles him *Asaph the seer*, whose words Hezekiah commands the
@@ -48,17 +55,20 @@ WEB checked). After the exile, *the Levites the sons of Asaph with cymbals* lead
 the Second Temple's foundation is laid (Ezra 3:10–11, WEB checked; compare Nehemiah 12:45–46, WEB
 checked). Twelve psalms (Psalms 50 and 73–83) carry Asaph's name in their traditional headings.
 
-See [[The Levites and the Singers]]. Sources: stored WEB 1 Chronicles 6:16–21, 31–32, 39–43;
-15:17, 19; 16:4–7, 37; 25:1–2, 6. Un-ingested WEB checked at bible-api.com (`translation=web`),
-2026-12-28: 2 Chronicles 5:12; 29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46.
+See [[The Levites and the Singers]] and [[The Levites Prepare to Carry the Ark]]. Sources: stored
+WEB 1 Chronicles 6:16–21, 31–32, 39–43; 15:17, 19, 23; 16:4–7, 37; 25:1–2, 6. Un-ingested WEB
+checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 5:12; 29:25–30; 35:15; Ezra
+3:10–11; Nehemiah 2:8; 12:45–46.
 
 ## Timeline / key events
 
 - Set by David over *the service of song in Yahweh's house*, standing *on his right hand* beside
   Heman as the Gershonite chief singer — 1 Chronicles 6:31–32, 39–43, [[The Levites and the Singers]]
-- *(Ahead in 1 Chronicles)*: sounds bronze cymbals at the ark procession (15:17, 19); left as chief
-  minister of thanksgiving before the ark in Jerusalem (16:4–7, 37); prophesies with his four sons
-  at the king's order (25:1–2, 6)
+- Appointed second of the three chief singers (*Asaph the son of Berechiah*) and given *cymbals of
+  brass to sound aloud* for the ark procession — 1 Chronicles 15:17, 19,
+  [[The Levites Prepare to Carry the Ark]]
+- *(Ahead in 1 Chronicles)*: left as chief minister of thanksgiving before the ark in Jerusalem
+  (16:4–7, 37); prophesies with his four sons at the king's order (25:1–2, 6)
 
 ## Appears in
 
@@ -66,6 +76,8 @@ See [[The Levites and the Singers]]. Sources: stored WEB 1 Chronicles 6:16–21,
   right hand, traced fifteen names back through *Gershom* to Levi.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:15; *Mattaniah the son of Mica, the son of
   Zichri, the son of Asaph* among Jerusalem's Levites.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:17, 19; appointed second of the three
+  chief singers (*Asaph the son of Berechiah*) and given *cymbals of brass to sound aloud*.
 
 ## Related people
 

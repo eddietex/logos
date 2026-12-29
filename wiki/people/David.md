@@ -1646,7 +1646,7 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 4, 6, 7, 9, and 10–14
+## In 1 Chronicles 4, 6, 7, 9, and 10–15
 
 In chapter 4 David appears once as the chronological limit of Simeon's southern cities: *These were
 their cities until David's reign* (4:31; compare 1 Samuel 27:6; 30:26–31). In chapter 6 he appears
@@ -1743,10 +1743,25 @@ occurrences in 1 Chronicles, obeying Deuteronomy 7:5, 25), obeys God's mulberry-
 *as God commanded him* from [[Gibeon]] to [[Gezer]] (14:14–16), and closes the chapter with a
 verdict unique to Chronicles: *The fame of David went out into all lands; and Yahweh brought the
 fear of him on all nations* (14:17 — first *nations*, first of two *fame* before 22:5, and first
-of two *fear*/*feared* before 16:25). Source: stored WEB 1
+of two *fear*/*feared* before 16:25). In [[The Levites Prepare to Carry the Ark]] (15:1–24),
+Chronicles inserts twenty-four unique verses before 2 Samuel 6:12 rejoins at 15:25: David builds
+*houses* in *David's city*, prepares *a place for God's ark*, and pitches *a tent for it* (15:1);
+issues the Levitical decree fusing Deuteronomy 10:8 and 18:5 (*No one ought to carry God's ark but
+the Levites. For Yahweh has chosen them to carry God's ark, and to minister to him forever*, 15:2);
+assembles *all Israel at Jerusalem* and gathers *the sons of Aaron* and six Levitical divisions
+totaling 862 brothers (15:3–10); calls [[Zadok (son of Ahitub)]] and [[Abiathar]] (Abiathar's first
+mention in 1 Chronicles) with the six chiefs to *sanctify yourselves* and confesses corporate fault
+for chapter 13 (*For because you didn't carry it at first, Yahweh our God broke out in anger
+against us, because we didn't seek him according to the ordinance*, 15:11–14 — first *sanctify*,
+*ordinance*, and *Yahweh, the God of Israel* in 1 Chronicles); sees the Levites bear the ark *on
+their shoulders with its poles, as Moses commanded according to Yahweh's word* (15:15 — fourth and
+final *according to Yahweh's word* in the book); and orders the Levites to appoint singers *lifting
+up their voices with joy* (Heman, Asaph, Ethan on *cymbals of brass*, fourteen second-rank players,
+skillful choir teacher [[Chenaniah]], ark doorkeepers, and seven priestly trumpeters, 15:16–24).
+Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 16:25; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 1 Samuel 14:18; 25:1; 27:6;
-30:26–31.
+14:1–17; 15:1–24; 16:25; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8; 18:5;
+1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -1988,6 +2003,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   *their gods* burned with fire, obeys God's mulberry-tree signal from Gibeon to Gezer, and gains
   fame into all lands with Yahweh's fear on all nations — 1 Chronicles 14:1–17,
   [[David's House and the Philistines Defeated]].
+- Builds *houses* and pitches *a tent* for God's ark in *David's city*, rules that only Levites
+  carry the ark, gathers *all Israel*, six Levitical divisions (862), Zadok, and Abiathar, names
+  the ordinance breach behind Perez Uzza (*because we didn't seek him according to the ordinance*),
+  has the Levites bear the ark on poles, and orders the Levitical singers appointed *with joy* —
+  1 Chronicles 15:1–24, [[The Levites Prepare to Carry the Ark]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2227,6 +2247,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   inquires of God twice (only answered royal inquiries in 1 Chronicles), *God has broken my enemies
   by my hand*, commands *their gods* burned with fire, obeys from Gibeon to Gezer, and fame/fear
   over all nations.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24; builds *houses* and pitches *a
+  tent* in *David's city*, decrees exclusive Levitical carrying (15:2), gathers all Israel, six
+  Levitical divisions, Zadok, and Abiathar, confesses the chapter 13 ordinance breach (*Sanctify
+  yourselves … because we didn't seek him according to the ordinance*, 15:12–13), and directs the
+  appointment of Levitical singers *with joy* (15:16).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

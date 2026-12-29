@@ -1092,6 +1092,19 @@ to [[Obed-Edom (the Gittite)]]'s house, where *God's ark remained with the famil
 his house three months; and Yahweh blessed Obed-Edom's house and all that he had* (13:13–14).
 Source: stored WEB 1 Chronicles 13:2–14.
 
+### Preparing a place and a tent for God's ark — 1 Chronicles 15:1–24
+
+In [[The Levites Prepare to Carry the Ark]], David builds *houses in David's city*, prepares *a
+place for God's ark, and pitched a tent for it* (15:1 — foregrounding the tent before the
+procession even begins, whereas 2 Samuel 6:17 mentions it only on arrival), and assembles *all
+Israel at Jerusalem, to bring up Yahweh's ark to its place, which he had prepared for it* (15:3).
+After the priests and Levites sanctify themselves and bear the ark *on their shoulders with its
+poles, as Moses commanded according to Yahweh's word* (15:12–15), David organizes Levitical choirs
+(Heman, Asaph, Ethan, fourteen second-rank players, and [[Chenaniah]]), *doorkeepers for the ark*
+(*Berechiah and Elkanah*; *Obed-Edom and Jehiah*), and seven priestly trumpeters *before God's ark*
+(15:16–24) — establishing the tent in *David's city* while Moses' tabernacle remains at [[Gibeon]]
+(16:39). Source: stored WEB 1 Chronicles 15:1–24; 16:39; 2 Samuel 6:17.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1297,6 +1310,9 @@ Source: stored WEB 1 Chronicles 13:2–14.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:3–14; *God Yahweh's ark that sits above
   the cherubim* fetched as David's first royal act, halted outside *David's city* after Uzza's
   death, and lodged three months in Obed-Edom's house.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:1–24; David prepares *a place for God's
+  ark, and pitched a tent for it* in *David's city*, the Levites bear it *on their shoulders with
+  its poles*, and singers, ark doorkeepers, and seven priestly trumpeters are stationed before it.
 
 ## Related themes
 

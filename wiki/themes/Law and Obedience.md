@@ -1927,6 +1927,21 @@ formula of 2 Samuel 5:25 without *kēn*, and shifting *Yahweh* to *God*). Contra
 *because of Yahweh's word, which he didn't keep* (10:13). Source: stored WEB Deuteronomy 7:5, 25;
 2 Samuel 5:21, 25; 1 Chronicles 10:13; 14:12–16.
 
+### *According to the ordinance* and *as Moses commanded* — 1 Chronicles 15:2, 13, 15
+
+[[The Levites Prepare to Carry the Ark]] grounds the ark's second journey explicitly in Mosaic
+command. David bars any non-Levite carrier on the basis of Torah (15:2, echoing Deuteronomy 10:8
+and 18:5), confesses *because we didn't seek him according to the ordinance* (15:13 — the **first
+of five** *ordinance* occurrences in stored WEB 1 Chronicles, ahead of 22:13; 23:31; 24:19; 28:7),
+and sees the Levites bear God's ark *on their shoulders with its poles, as Moses commanded
+according to Yahweh's word* (15:15 — sole *poles* and *shoulders* in 1 Chronicles and the fourth
+and final *according to Yahweh's word* fulfillment in chapters 11–15, crowning three royal
+accession clauses with Mosaic sanctuary obedience). See
+[[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]] and
+[[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]]. Source: stored
+WEB Exodus 25:14–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5; 1 Chronicles 11:3, 10; 12:23;
+15:2, 13–15; 22:13; 23:31; 24:19; 28:7.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2343,6 +2358,9 @@ formula of 2 Samuel 5:25 without *kēn*, and shifting *Yahweh* to *God*). Contra
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:12, 16; David commands the
   abandoned Philistine gods *burned with fire* (Deuteronomy 7:5, 25) and *did as God commanded
   him* at the mulberry trees.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2, 13, 15; first *ordinance* in 1
+  Chronicles (*didn't seek him according to the ordinance*), answered by bearing the ark *on their
+  shoulders with its poles, as Moses commanded according to Yahweh's word*.
 
 ## Related themes
 

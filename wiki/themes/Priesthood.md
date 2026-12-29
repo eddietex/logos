@@ -1217,6 +1217,24 @@ chapter leaves the irony unstated until David himself names it in chapter 15: *N
 carry God's ark but the Levites … because you didn't carry it at first, Yahweh our God broke out
 in anger against us* (15:2, 13). Source: stored WEB 1 Chronicles 6:54–81; 13:2, 7; 15:2, 13–15.
 
+### Chosen to carry, sanctify, sing, guard, and blow trumpets — 1 Chronicles 15:2–24
+
+[[The Levites Prepare to Carry the Ark]] answers chapter 13's omission directly. David rules *No
+one ought to carry God's ark but the Levites. For Yahweh has chosen them to carry God's ark, and to
+minister to him forever* (15:2, fusing Deuteronomy 10:8 and 18:5), gathers *the sons of Aaron* and
+six Levitical divisions totaling 862 brothers (moving [[Kohath]] first ahead of Merari and Gershom
+and adding Kohathite branches [[Elzaphan (son of Uzziel)]], *Hebron*, and [[Uzziel (son of Kohath)]],
+15:4–10), calls [[Zadok (son of Ahitub)]] and [[Abiathar]] (Abiathar's first appearance in 1
+Chronicles) with the six chiefs to *sanctify yourselves* (15:11–14), and sees the Levites carry
+God's ark *on their shoulders with its poles, as Moses commanded according to Yahweh's word*
+(15:15). The same chapter bridges portage into perpetual liturgy: three-house chief singers (Heman,
+Asaph, Ethan on *cymbals of brass*), fourteen second-rank musicians, choir teacher [[Chenaniah]],
+four *doorkeepers for the ark* (including *Obed-Edom*), and seven named priests blowing *the
+trumpets before God's ark* (15:16–24, aligning with Numbers 10:8). See
+[[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]] and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 15:2–24; Numbers 4:15; 7:9; 10:8; Deuteronomy 10:8; 18:5.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1502,6 +1520,10 @@ in anger against us* (15:2, 13). Source: stored WEB 1 Chronicles 6:54–81; 13:2
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2, 7; *the priests and Levites … in
   their cities that have suburbs* summoned to gather for the ark, yet the ark rides on *a new cart*
   until David's correction in 15:2, 13–15.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2–24; Levites declared sole bearers
+  (*chosen … to carry God's ark, and to minister to him forever*), six divisions (862), Zadok and
+  Abiathar (first Abiathar in 1 Chronicles), sanctification, carrying on poles, three-house choir,
+  ark doorkeepers, and seven priestly trumpeters.
 
 ## Related themes
 

@@ -63,7 +63,7 @@ His sons take the tabernacle after Judah's camp has gone, alongside Merari's son
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–76
+### In 1 Chronicles 6:1–76 and 15:7
 
 Named first of *The sons of Levi: Gershon, Kohath, and Merari* (6:1) at the opening of the
 high-priestly genealogy, keeping the Pentateuch spelling *Gershon* before 6:16, 20, 43, 62, and 71
@@ -81,6 +81,13 @@ Naphtali), with eight city-name shifts against Joshua 21:27–32. See
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
 and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43, 62, 71–76; 23:7.
+
+In [[The Levites Prepare to Carry the Ark]] (15:7), spelled *Gershom*, his house stands third of
+the six Levitical divisions behind Kohath and Merari (*of the sons of Gershom, Joel the chief, and
+his brothers one hundred thirty* — distinct from Heman's Kohathite father [[Joel (son of Samuel)]]
+at 15:17), while Gershonite [[Asaph (son of Berechiah)]] is appointed second of the three chief
+cymbalists (15:17, 19). Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43, 62, 71–76; 15:7, 17,
+19; 23:7.
 
 ## Timeline / key events
 
@@ -115,6 +122,8 @@ Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43, 62, 71–76; 23:7.
   *Libni and Shimei*; ancestor of [[Asaph (son of Berechiah)]] on Heman's right hand.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 71–76; spelled *Gershom*; thirteen
   cities stated and all thirteen named from Manasseh in Bashan, Issachar, Asher, and Naphtali.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:7; spelled *Gershom*, third of six
+  Levitical divisions (*Joel the chief, and his brothers one hundred thirty*).
 
 ## Related people
 

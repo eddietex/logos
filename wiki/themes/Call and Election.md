@@ -551,6 +551,18 @@ attaching that unnarrated election explicitly to a prophet — *according to Yah
 [[Prince over My People - Nagid from Saul to Hezekiah]]. Source: stored WEB 1 Chronicles 5:2;
 11:1–3; 2 Samuel 5:2–3.
 
+### *Yahweh has chosen them to carry God's ark, and to minister to him forever* — 1 Chronicles 15:2
+
+In [[The Levites Prepare to Carry the Ark]], David's first explicit use of divine election for
+sanctuary office appears at 15:2 (second of nine *chosen* occurrences in stored WEB 1 Chronicles,
+after 9:22's chosen gatekeepers): *No one ought to carry God's ark but the Levites. For Yahweh has
+chosen them to carry God's ark, and to minister to him forever.* The decree fuses Deuteronomy 10:8
+(*set apart the tribe of Levi, to bear the ark*) and Deuteronomy 18:5 (*chosen him out of all your
+tribes, to stand to minister … forever*), grounding both the physical boundary around the ark and
+the Levites' enduring liturgical service in Yahweh's choice. See
+[[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]]. Source: stored
+WEB Deuteronomy 10:8; 18:5; 21:5; 1 Chronicles 9:22; 15:2; 23:13.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -749,6 +761,9 @@ attaching that unnarrated election explicitly to a prophet — *according to Yah
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; Solomon fourth of four, unmarked.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2–3; *shepherd* and *prince over my
   people Israel* (answering 5:2), anchored explicitly to *Yahweh's word by Samuel*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2; *Yahweh has chosen them to carry
+  God's ark, and to minister to him forever*, fusing Deuteronomy 10:8 and 18:5 to bar non-Levite
+  bearers.
 
 ## Related themes
 

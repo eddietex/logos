@@ -18,7 +18,9 @@ tags: [connection]
 - [[Uzzah and the Ark]] — 2 Samuel 6:3–7; the new cart, and Uzzah struck for touching the ark
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2, 7–10; priests and Levites summoned,
   yet the ark rides on *a new cart* and Uzza is struck *because he put his hand on the ark*
-- 1 Chronicles 15:2, 13–15 — David's correction *(not yet ingested; WEB verified)*
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:2, 13–15 *(now ingested; stored WEB)* —
+  David's correction: Levites chosen to carry God's ark *on their shoulders with its poles, as
+  Moses commanded according to Yahweh's word*
 - [[The Ark Brought into the Temple]] — 1 Kings 8:3–4, the ark brought into the temple (stored WEB)
 
 ## Analysis
@@ -127,3 +129,15 @@ their cities that have suburbs* (13:2), yet 13:7 still puts the ark on *a new ca
 and Ahio, and 13:10 replaces Samuel's *for his error* with the explicit prohibition-act *because he
 put his hand on the ark; and he died there before God* — preparing David's admission in 15:2,
 13–15. Source: stored WEB 1 Chronicles 13:2, 7–10; 15:2, 13–15.
+
+### 1 Chronicles 15:1–24 now ingested
+
+[[The Levites Prepare to Carry the Ark]] places David's Mosaic correction in full view: 15:2 grounds
+exclusive Levitical carrying in Deuteronomy 10:8 and 18:5 (*chosen them to carry God's ark, and to
+minister to him forever*), 15:5–10 puts [[Kohath]] first and adds three Kohathite sub-clans
+([[Elzaphan (son of Uzziel)]], *Hebron*, [[Uzziel (son of Kohath)]]), 15:12–14 has priests and
+Levites *sanctify themselves* before *the ark of Yahweh, the God of Israel* because *we didn't seek
+him according to the ordinance*, and 15:15 supplies 1 Chronicles' sole *on their shoulders with its
+poles, as Moses commanded according to Yahweh's word*. The broader bearer tension across Numbers
+(Kohathites), Deuteronomy and Chronicles (Levites), and 1 Kings 8:3 (priests) stands recorded in
+the table above. Source: stored WEB 1 Chronicles 15:1–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5.

@@ -51,12 +51,28 @@ Whether *the Gittite* indicates Philistine [[Gath]] or Levitical [[Gath Rimmon]]
 man is the Levite doorkeeper of 1 Chronicles 15–16, 26 remain open. Source: stored WEB 1 Chronicles
 13:13–14; 15:18, 21, 24; 16:38; 26:4–5.
 
+### Musician and doorkeeper for the ark — 1 Chronicles 15:18, 21, 24
+
+In [[The Levites Prepare to Carry the Ark]], *Obed-Edom* is named three times inside the Levitical
+liturgical roster — holding two overlapping assignments right before 15:25 fetches the ark *out of
+the house of Obed-Edom*: he stands among the fourteen *brothers of the second rank* assigned to
+*harps tuned to the eight-stringed lyre, to lead* (15:18, 21), and six verses later *Obed-Edom and
+Jehiah were doorkeepers for the ark* (15:24, pairing with *Berechiah and Elkanah* in 15:23).
+**Recorded, not resolved:** whether this Levite harpist and ark doorkeeper is the same man as
+*Obed-Edom the Gittite* who housed the ark in 13:13–14 (and whether 16:38 distinguishes two
+Obed-Edoms — *Obed-Edom with their brothers, sixty-eight; Obed-Edom also the son of Jeduthun*) is
+not settled by the text and remains open. Source: stored WEB 1 Chronicles 13:13–14; 15:18, 21,
+23–25; 16:38.
+
 ## Timeline / key events
 
 - Receives the ark into his house when David turns it aside — 2 Samuel 6:10; 1 Chronicles 13:13.
 - Blessed by Yahweh, with his family, his house, and *all that he had*, while it stays three
   months — 2 Samuel 6:11; 1 Chronicles 13:14.
 - The blessing reported to David, who brings the ark up from his house — 2 Samuel 6:12.
+- An *Obed-Edom* is appointed among the Levitical second-rank harpists (*eight-stringed lyre*) and
+  as one of the *doorkeepers for the ark* (identification with *Obed-Edom the Gittite* left open) —
+  1 Chronicles 15:18, 21, 24, [[The Levites Prepare to Carry the Ark]].
 
 ## Appears in
 
@@ -64,6 +80,9 @@ man is the Levite doorkeeper of 1 Chronicles 15–16, 26 remain open. Source: st
 - [[Uzzah and the Ark]] — 2 Samuel 6:10–11.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:13–14; *with the family of Obed-Edom
   in his house three months; and Yahweh blessed Obed-Edom's house and all that he had*.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:18, 21, 24; named both as a Levitical
+  second-rank harpist (*eight-stringed lyre*) and as one of the *doorkeepers for the ark*
+  (identification with the Gittite host of 13:13–14 left open).
 
 ## Related people
 - [[Ittai (the Gittite)]] — the other *Gittite* of 2 Samuel, a foreigner from Gath (15:18–19)

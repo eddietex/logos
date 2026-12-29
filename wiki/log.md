@@ -44193,3 +44193,84 @@ Sources: stored WEB 1 Chronicles 1:5–23; 3:5–9; 5:25; 8:30–34; 9:36–40; 
 2 Samuel 5:11–25; 6:1–11; 1 Kings 9:10–14; 10:1. WLC was not newly consulted in this pass; Hebrew
 forms cited strictly from verified notes on linked pages.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 15.1-24 — The Levites Prepare to Carry the Ark
+
+Unattended ingest of [[The Levites Prepare to Carry the Ark]] (1 Chronicles 15:1–24; WEB and WLC
+verse numbering match across chapter 15) — the twenty-four verses unique to Chronicles that prepare
+for the ark's second journey before 2 Samuel 6:12 rejoins at 15:25.
+
+Created:
+- [[The Levites Prepare to Carry the Ark]] (`wiki/passages/1 Chronicles/The Levites Prepare to Carry the Ark.md`)
+- [[Chenaniah]] (`wiki/people/Chenaniah.md`) — *chief of the Levites, over the singing*, who
+  *taught the singers, because he was skillful* (15:22; *the choir master* in 15:27; relation to
+  Izharite officer and judge *Chenaniah* at 26:29 left open)
+- [[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]] — completes all four
+  occurrences of *according to Yahweh's word* in stored WEB 1 Chronicles (three royal accession
+  fulfillments in chapters 11–12 crowned by Mosaic sanctuary obedience at 15:15)
+- [[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]] — David's
+  Levitical carrying decree fusing Deuteronomy 10:8 and 18:5 (with 21:5 and 1 Chronicles 23:13)
+
+Revised:
+- Book page: [[1 Chronicles]] (28 / 52 pericopes checked; overview, key themes, key people, key
+  places updated)
+- Connections (10): [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]],
+  [[Uzzah and the New Cart - 2 Samuel 6.1-11 and 1 Chronicles 13]],
+  [[Lest They Die - The Ark Carried and the Ark Looked Into]],
+  [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+  [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]],
+  [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+  [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]],
+  [[Cleansed, Not Anointed - The Levites of Numbers 8 and the Priests of Leviticus 8]],
+  [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
+  [[A New Cart and a House to Keep It - The Ark at Beth Shemesh and at Perez Uzzah]]
+- People (16): [[David]], [[Aaron]], [[Levi]], [[Kohath]], [[Merari]], [[Gershon]],
+  [[Elzaphan (son of Uzziel)]], [[Uzziel (son of Kohath)]], [[Zadok (son of Ahitub)]],
+  [[Abiathar]] (first mention in 1 Chronicles, 15:11), [[Moses]], [[Heman (son of Joel)]],
+  [[Asaph (son of Berechiah)]], [[Ethan (son of Kishi)]], [[Obed-Edom (the Gittite)]], and [[God]]
+- Places (2): [[Zion]] (*David's city*, 15:1) and [[Jerusalem]] (15:3)
+- Themes (11): [[The Dwelling of God]], [[Priesthood]], [[Holiness]], [[Law and Obedience]],
+  [[Praise and Song]], [[Joy and Enjoyment]], [[Call and Election]], [[The Names of God]],
+  [[Clean and Unclean]], [[Prayer]], and [[Kingship and Empire]]
+- Indexes: `wiki/books/index.md` (28 / 52), `wiki/people/People Index A-E.md`,
+  `wiki/connections/Connections Index A-C.md`, `wiki/index.md` (712 passages · 721 people · 731
+  places · 88 themes · 1572 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Narrative order of 15:15 vs. 15:25–26.** 15:15 states in past tense that the Levites *bore
+  God's ark on their shoulders with its poles* before the musical roster (15:16–24) and before the
+  procession departs Obed-Edom's house at 15:25.
+- **Internal discrepancies in the second-rank roster (15:18 vs. 15:20–21).** Between 15:18 (14
+  names ending *the doorkeepers*) and 15:20–21 (8 on *Alamoth* + 6 on *the eight-stringed lyre* =
+  14), *Ben* drops out, *Jaaziel* shifts to *Aziel*, *Benaiah* and *Maaseiah* swap order, and
+  *Azaziah* is added in 15:21.
+- ***Ethan the son of Kushaiah* (15:17) vs. *Ethan the son of Kishi* (6:44) and [[Jeduthun]].**
+  *Kushaiah* is a hapax in stored WEB, and 15:17, 19 is Ethan's final appearance before [[Jeduthun]]
+  occupies the third chief-singer slot in 16:41–42 and 25:1–6.
+- **Obed-Edom's dual role and identity (15:18, 21, 24 vs. 13:13–14; 15:25).** *Obed-Edom* serves
+  both as a second-rank harpist and as an ark doorkeeper right before 15:25 fetches the ark from
+  *the house of Obed-Edom*; whether this Levite is *Obed-Edom the Gittite* remains open.
+- **Ark-bearers across Torah, Kings, and Chronicles (15:2, 15).** *The Levites* here and in
+  Deuteronomy 10:8 / 2 Chronicles 5:4 stand beside Kohathites (Numbers 4:15; 7:9) and *the priests*
+  (1 Kings 8:3).
+- **Homonyms kept distinct:** Gershomite chief *Joel* (15:7) vs. [[Joel (son of Samuel)]] (15:17);
+  Uzzielite chief *Amminadab* (15:10) vs. Judah's [[Amminadab]] (2:10) and 6:22; ark doorkeepers
+  *Berechiah* and *Elkanah* (15:23) vs. Asaph's father and Samuel's father; priestly trumpeters
+  *Amasai* and *Benaiah* (15:24) vs. [[Amasai (chief of the thirty)]] and [[Benaiah (son of Jehoiada)]];
+  and choir master [[Chenaniah]] (15:22, 27) vs. Izharite officer *Chenaniah* (26:29).
+
+Judgment calls: boundary 15:1–24 and title *The Levites Prepare to Carry the Ark* kept as planned
+on [[1 Chronicles]] with no title collision. [[Chenaniah]] receives a new person page as the titled
+*chief of the Levites* over the singing recurring in 15:27 and (open) 26:29; Kohath's son *Hebron*
+receives no person page (following [[Kohath]], avoiding collision with [[Hebron]]), and minor
+roster-only chiefs, musicians, doorkeepers, and trumpeters remain on the passage page. Two new
+connection pages were created for Chronicles' completed *according to Yahweh's word* sequence and
+David's Deuteronomic carrying decree, while ten existing connection pages were updated.
+
+Sources: stored WEB 1 Chronicles 2:10; 4:10; 5:18, 26; 6:1–48; 9:16, 22; 10:13–14; 11:3, 10, 22;
+12:18, 23, 27–28, 40; 13:1–14; 14:1–17; 15:1–29; 16:4, 36, 38–42; 21:29; 22:6, 13, 15; 23:13,
+25–26, 31; 24:6, 19; 25:1–7; 26:4–5, 29; 27:34; 28:4, 7; 29:9–10, 16–17; Exodus 6:16–22; 19:22;
+25:14–15; 39:35; Leviticus 8; 10:4; Numbers 3:30–31; 4:2–20; 7:9; 8:5–22; 10:8; Deuteronomy 10:8;
+18:5; 21:5; 2 Samuel 6:1–23; 15:29; 20:25; 1 Kings 4:4; 8:3. WLC was not newly consulted in this
+pass; Hebrew forms cited strictly from verified notes on linked pages.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

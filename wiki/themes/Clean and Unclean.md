@@ -650,6 +650,17 @@ the places of worship, so that they cannot be used. See [[Josiah's Reform]] and 
 Numbers 19:16; 2 Kings 23:6–20. WEB Ezekiel 43:7 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-14.
 
+### *Sanctify yourselves* — priests and Levites together — 1 Chronicles 15:12, 14
+
+In [[The Levites Prepare to Carry the Ark]], David charges [[Zadok (son of Ahitub)]], [[Abiathar]],
+and the six Levitical chiefs, *Sanctify yourselves, both you and your brothers*, and *the priests
+and the Levites sanctified themselves to bring up the ark of Yahweh, the God of Israel* (15:12, 14
+— first two of only three *sanctify* occurrences in stored WEB 1 Chronicles, with 23:13). Where the
+Torah distinguished *sanctify* for priests (Leviticus 8) from *cleanse* for Levites (Numbers 8),
+Chronicles applies *sanctify* (*qādaš*) to both ranks together ahead of approaching the ark. See
+[[Cleansed, Not Anointed - The Levites of Numbers 8 and the Priests of Leviticus 8]]. Source:
+stored WEB Leviticus 8; Numbers 8:6–21; 1 Chronicles 15:11–14; 23:13.
+
 ## Key passages
 
 - [[David and Bathsheba]] — 2 Samuel 11:4; *she was purified from her uncleanness*.
@@ -805,6 +816,9 @@ morphhb), 2026-12-14.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:3–10; four lepers outside the gate bring the city its news.
 - [[Azariah King of Judah]] — 2 Kings 15:5; *a leper to the day of his death, and lived in a separate house*.
 - [[Josiah's Reform]] — 2 Kings 23:8–20; the high places, Topheth, and Bethel's altar *defiled*; men's bones in their places.
+- [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:12, 14; *the priests and the Levites
+  sanctified themselves* together before bearing *the ark of Yahweh, the God of Israel* (broadening
+  Numbers 8's *cleanse* / Leviticus 8's *sanctify* distinction).
 
 ## Related themes
 

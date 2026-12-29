@@ -21,8 +21,9 @@ tags: [connection]
 - [[David's House and the Philistines Defeated]] — **1 Chronicles 14:11** *(now ingested; stored
   WEB)* — *God has broken my enemies by my hand, like waters breaking out. Therefore they called
   the name of that place Baal Perazim.*
-- **1 Chronicles 15:13** *(not yet ingested; stored WEB)* — *Yahweh our God broke out in anger
-  against us, because we didn't seek him according to the ordinance*.
+- [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:13** *(now ingested; stored WEB)* —
+  *Yahweh our God broke out in anger against us, because we didn't seek him according to the
+  ordinance*, spoken right after *Sanctify yourselves* (15:12, 14), echoing Exodus 19:22.
 - **Isaiah 28:21** *(not yet ingested; WEB checked)* — *Yahweh will rise up as on Mount Perazim. He will be angry as in
   the valley of Gibeon; that he may do his work, his unusual work.*
 
@@ -108,3 +109,12 @@ that place Baal Perazim* — shifting *Yahweh* to *God*, *before me* to *by my h
 against Uzza does not end David's reign; in the next chapter God breaks out *by David's hand*
 against the Philistines before David names the cause of the first breach at 15:13. Source: stored
 WEB 2 Samuel 5:20; 1 Chronicles 13:11; 14:11; 15:13.
+
+### 1 Chronicles 15:13 now ingested
+
+In [[The Levites Prepare to Carry the Ark]], David binds *Perez Uzza* directly to Sinai's warning
+in Exodus 19:22 (*sanctify themselves, lest Yahweh break out on them*): commanding the priests and
+Levites *Sanctify yourselves* (15:12, 14), he explains the chapter 13 breach as corporate neglect
+of the Mosaic rule: *For because you didn't carry it at first, Yahweh our God broke out in anger
+against us, because we didn't seek him according to the ordinance* (15:13). Source: stored WEB
+Exodus 19:22; 1 Chronicles 13:11; 14:11; 15:12–15.
