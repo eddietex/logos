@@ -18,8 +18,11 @@ tags: [connection]
 - [[The Ark Brought from Kiriath Jearim]] — **1 Chronicles 13:11** *(now ingested; stored WEB)* —
   *David was displeased, because Yahweh had broken out against Uzza. He called that place Perez
   Uzza, to this day.*
-- **1 Chronicles 14:11; 15:13** *(not yet ingested; WEB checked)* — Baal Perazim, and *Yahweh our
-  God broke out in anger against us, because we didn't seek him according to the ordinance*.
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:11** *(now ingested; stored
+  WEB)* — *God has broken my enemies by my hand, like waters breaking out. Therefore they called
+  the name of that place Baal Perazim.*
+- **1 Chronicles 15:13** *(not yet ingested; stored WEB)* — *Yahweh our God broke out in anger
+  against us, because we didn't seek him according to the ordinance*.
 - **Isaiah 28:21** *(not yet ingested; WEB checked)* — *Yahweh will rise up as on Mount Perazim. He will be angry as in
   the valley of Gibeon; that he may do his work, his unusual work.*
 
@@ -93,3 +96,15 @@ reign falls against David's own man at the ark (*David was displeased, because Y
 out against Uzza*), and only in the next chapter does God break out against the Philistines
 (*God has broken my enemies by my hand*, 14:11) before David names the breach's cause at 15:13.
 Source: stored WEB 1 Chronicles 13:11; 14:11; 15:13; 2 Samuel 5:20; 6:8.
+
+### 1 Chronicles 14:11 now ingested
+
+[[David's House and the Philistines Defeated]] completes Chronicles' reversed pair: *Perez Uzza*
+(13:11) first, then *Baal Perazim* (14:11). Against 2 Samuel 5:20 (*David came … Yahweh has broken
+my enemies before me, like the breach of waters … he called*), Chronicles writes *they came up …
+God has broken my enemies by my hand, like waters breaking out. Therefore they called the name of
+that place Baal Perazim* — shifting *Yahweh* to *God*, *before me* to *by my hand*, and singular
+*David came* / *he called* to plural *they came up* / *they called*. Inside Chronicles, the breach
+against Uzza does not end David's reign; in the next chapter God breaks out *by David's hand*
+against the Philistines before David names the cause of the first breach at 15:13. Source: stored
+WEB 2 Samuel 5:20; 1 Chronicles 13:11; 14:11; 15:13.

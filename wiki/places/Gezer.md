@@ -73,6 +73,15 @@ Canaanites whom Ephraim *didn't drive out* (Joshua 16:10; Judges 1:29), the forc
 and [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: stored WEB
 1 Chronicles 7:28–29; Joshua 16:10; Judges 1:29; 1 Kings 9:16.
 
+### *From Gibeon even to Gezer* — 1 Chronicles 14:16
+
+In [[David's House and the Philistines Defeated]], Gezer again marks the western limit of David's
+second Philistine pursuit: *David did as God commanded him; and they attacked the army of the
+Philistines from Gibeon even to Gezer* (14:16, shifting 2 Samuel 5:25's *Geba* to *Gibeon* while
+keeping Gezer unchanged). See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]]. Source: stored
+WEB 2 Samuel 5:25; 1 Chronicles 14:16.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:29; Ephraim does not drive out its Canaanites.
@@ -87,6 +96,8 @@ and [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: 
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–17; taken and burned by Pharaoh, given as a wedding gift, built by Solomon.
 - [[Ephraim and Asher]] — 1 Chronicles 7:28–29; *westward Gezer, with its towns*, listed among
   Joseph's settlements without non-expulsion or forced-labor notices.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:16; western limit of the second
+  Philistine pursuit (*from Gibeon even to Gezer*).
 
 ## Related places
 - [[Lachish]]
@@ -96,5 +107,7 @@ and [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: 
 ## Events here
 - [[The Southern Cities Taken]] — Horam’s royal city (33). Its king and relief force are defeated while helping Lachish; this is not an explicit report of Gezer’s capture. Joshua 16:10 later records Canaanites continuing to live there.
 - Its king counted (12:12).
-- The Philistines struck *all the way from Geba to Gezer* — 2 Samuel 5:25
+- The Philistines struck *all the way from Geba to Gezer* — 2 Samuel 5:25,
+  [[David Defeats the Philistines in the Valley of Rephaim]]; *from Gibeon even to Gezer* — 1
+  Chronicles 14:16, [[David's House and the Philistines Defeated]]
 - Taken and burned by Pharaoh, its Canaanites killed; given to Pharaoh's daughter; built by Solomon — 1 Kings 9:15–17, [[Solomon's Cities, Forced Labor, and Fleet]].

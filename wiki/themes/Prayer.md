@@ -826,6 +826,18 @@ ordinance*), while standing in open tension with 1 Samuel 14:18's *Bring God's a
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]). Source: stored WEB 1
 Chronicles 10:14; 13:3; 15:13; 1 Samuel 14:18–19.
 
+### The only two answered royal inquiries in 1 Chronicles — 1 Chronicles 14:10, 14
+
+In [[David's House and the Philistines Defeated]], David supplies the positive counterpart to
+Saul's indictment (10:13–14) and 13:3's diagnosis: *David inquired of God* before Baal Perazim
+(14:10) and *David inquired again of God* before the mulberry trees (14:14), receiving two
+distinct answers (*Go up* vs. *You shall not go up after them*). Across stored WEB 1 Chronicles,
+*inquire* / *inquired* appears in only four verses — 10:13–14 (Saul), 14:10 and 14:14 (David
+answered twice), and 21:30 (David unable to inquire at Gibeon because of fear of the angel's
+sword) — making chapter 14 the book's sole scene of answered royal inquiry. See
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]]. Source: stored WEB
+1 Chronicles 10:13–14; 13:3; 14:10, 14–16; 21:30; 2 Samuel 5:19, 23.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1100,6 +1112,9 @@ Chronicles 10:14; 13:3; 15:13; 1 Samuel 14:18–19.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:3; David proposes bringing back the ark
   *for we didn't seek it in the days of Saul* (extending 10:14's *dāraš* thread; tension with
   1 Samuel 14:18 flagged).
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:10, 14; *David inquired of God*
+  and *inquired again of God* — the only two answered royal inquiries in 1 Chronicles, receiving
+  two opposite tactical directives.
 
 ## Related themes
 

@@ -5435,6 +5435,13 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   (*God's ark*, *before God*, *afraid of God*, 13:5, 7, 8, 10, 12, 14), and *Yahweh* in burning
   anger against Uzza, breaking out against Uzza, and blessing Obed-Edom's house and *all that he
   had* (13:10, 11, 14).
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:2, 10–11, 14–17; *Yahweh* frames
+  the chapter three times (establishing David's kingdom *for his people Israel's sake*, 14:2;
+  answering the first battle inquiry, 14:10; and bringing *the fear of him on all nations*, 14:17),
+  while *God* appears six times across the two Philistine battles where 2 Samuel 5:19–25 has
+  *Yahweh* throughout (receiving both inquiries, breaking David's enemies by his hand, giving the
+  mulberry-tree ambush order, going out before David, and commanding David's obedience, 14:10–11,
+  14–16).
 
 ## Related people
 

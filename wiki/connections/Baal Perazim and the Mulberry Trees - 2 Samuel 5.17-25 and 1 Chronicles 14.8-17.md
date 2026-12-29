@@ -9,9 +9,9 @@ tags: [connection]
 
 - [[David Defeats the Philistines in the Valley of Rephaim]] — **2 Samuel 5:17–25** — *David inquired of Yahweh …
   "Go up; for I will certainly deliver the Philistines into your hand."* Stored WEB.
-- **1 Chronicles 14:8–17** *(not yet ingested; WEB checked)* — *They left their gods there; and David gave a command,
-  and they were burned with fire … The fame of David went out into all lands; and Yahweh brought the fear of him on all
-  nations.*
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:8–17** *(now ingested; stored
+  WEB)* — *They left their gods there; and David gave a command, and they were burned with fire …
+  The fame of David went out into all lands; and Yahweh brought the fear of him on all nations.*
 
 ## Analysis
 
@@ -69,6 +69,22 @@ against Uzza is next seen breaking out for David. Samuel puts Perazim first and 
 [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]], and [[Baal Perazim]].
 
-**Sources.** Stored WEB Deuteronomy 7:5, 25; 1 Samuel 31:9; 2 Samuel 5:6–25. WEB 1 Chronicles 13:11–14; 14:1–17; Isaiah
-28:21 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and
-`1Chr`, 2026-12-01.
+**Sources.** Stored WEB Deuteronomy 7:5, 25; 1 Samuel 31:9; 2 Samuel 5:6–25; 1 Chronicles
+13:11–14; 14:1–17. WEB Isaiah 28:21 checked at bible-api.com (`translation=web`), 2026-12-01.
+Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `1Chr`, 2026-12-01.
+
+### 1 Chronicles 14:1–17 now ingested
+
+[[David's House and the Philistines Defeated]] confirms every parallel shift above against the
+stored WEB and highlights five intra-Chronicles patterns: (1) 14:10 and 14:14 are the **only two
+answered royal inquiries** in 1 Chronicles (between Saul's failure at 10:13–14 and David's blocked
+inquiry at Gibeon at 21:30); (2) *God* appears six times across the battles (14:10–11, 14–16) while
+*Yahweh* frames the chapter three times (14:2, 10, 17); (3) burning *their gods* with *fire*
+(14:12) is the first of only two *fire* occurrences in 1 Chronicles (before 21:26) and reverses
+10:10's *house of their gods*; (4) 14:17 introduces *nations* into 1 Chronicles for the very first
+time, pairs *fame* with 22:5 (*of fame and of glory throughout all countries*), and sets *the fear
+of him on all nations* five verses after *David was afraid of God* (13:12; see
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]); and (5)
+14:1–7 precedes the battles inside the same chapter with *masons, and carpenters* reversed,
+passive *exalted on high*, *concubines* omitted, and thirteen sons including *Beeliada*. Source:
+stored WEB 1 Chronicles 10:10, 13–14; 13:12; 14:1–17; 16:25; 21:26, 30; 22:5.

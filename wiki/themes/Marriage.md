@@ -853,6 +853,17 @@ name was Maacah* in [[Saul's Line at Gibeon]], 9:35) names the matriarch of Saul
 See [[The Sons of Benjamin and the House of Saul]] and [[Saul's Line at Gibeon]]. Source: stored
 WEB 1 Chronicles 8:8–11, 29; 9:35.
 
+### *More wives at Jerusalem* (no concubines) — 1 Chronicles 14:3–7
+
+Where 2 Samuel 5:13 states *David took more concubines and wives for himself out of Jerusalem,
+after he had come from Hebron*, [[David's House and the Philistines Defeated]] writes *David took
+more wives at Jerusalem, and David became the father of more sons and daughters* (14:3) — omitting
+*concubines* (compare 1 Chronicles 3:9's *besides the sons of the concubines*), shifting *out of*
+to *at*, and naming thirteen sons without naming *Bathshua* or any mother (contrast 3:5). As in
+2 Samuel 5:13, Deuteronomy 17:17's limit on multiplying wives is neither cited nor enforced. See
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+Source: stored WEB Deuteronomy 17:17; 2 Samuel 5:13–16; 1 Chronicles 3:5–9; 14:3–7.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1137,6 +1148,9 @@ WEB 1 Chronicles 8:8–11, 29; 9:35.
   father.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35; *Jeiel the father of Gibeon, whose wife's name
   was Maacah*, repeating the matriarch of Saul's Gibeonite house.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:3–7; *David took more wives at
+  Jerusalem* (omitting 2 Samuel 5:13's *concubines* and 1 Chronicles 3:5's *Bathshua*) and fathers
+  thirteen named sons and unnamed daughters.
 
 ## Related themes
 

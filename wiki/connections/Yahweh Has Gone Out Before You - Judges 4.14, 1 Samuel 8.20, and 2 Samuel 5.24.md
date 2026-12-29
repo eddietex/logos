@@ -16,8 +16,10 @@ tags: [connection]
 - [[David Defeats the Philistines in the Valley of Rephaim]] — **2 Samuel 5:24** — *When you hear the sound of
   marching in the tops of the mulberry trees, then stir yourself up; for then Yahweh has gone out before you to strike
   the army of the Philistines.*
-- **1 Chronicles 14:8, 15** *(not yet ingested; WEB checked)* — David *went out against them*; *God has gone out before
-  you*.
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:8, 15** *(now ingested; stored
+  WEB)* — David *went out against them* (*wayyēṣēʾ lip̄nêhem*, literally *before them*, 14:8);
+  *then go out to battle; for God has gone out before you to strike the army of the Philistines*
+  (14:15).
 - **Psalm 68:7** *(not yet ingested; WEB checked)* — *God, when you went out before your people, when you marched
   through the wilderness.*
 
@@ -50,7 +52,18 @@ What the people asked of a king in 1 Samuel 8:20 is given in 2 Samuel 5:24, with
 that Judges ascribed to Yahweh at Tabor and in the Song of Deborah is now promised to Israel's king. See [[War]],
 [[Kingship and Empire]], and [[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]].
 
-**Sources.** Stored WEB Numbers 27:17; Judges 4:14; 5:4; 1 Samuel 8:20; 2 Samuel 5:17, 24–25. WEB 1 Chronicles 14:8, 15;
-Psalm 68:7 checked at bible-api.com (`translation=web`), 2026-12-01. Hebrew WLC (OpenScriptures morphhb), files `Gen`
-through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, 2026-12-01;
-occurrence claims cover those files only.
+**Sources.** Stored WEB Numbers 27:17; Judges 4:14; 5:4; 1 Samuel 8:20; 2 Samuel 5:17, 24–25;
+1 Chronicles 14:8, 15–16. WEB Psalm 68:7 checked at bible-api.com (`translation=web`), 2026-12-01.
+Hebrew WLC (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`, `1Sam`,
+`2Sam`, `1Kgs`, `2Kgs`, `1Chr`, `2Chr`, `Ps`, and `Isa`, 2026-12-01; occurrence claims cover those
+files only.
+
+### 1 Chronicles 14:8, 15–16 now ingested
+
+[[David's House and the Philistines Defeated]] doubles the verb *go out* across the campaign:
+instead of going *down to the stronghold* (2 Samuel 5:17), David *went out against them* (14:8),
+and at the mulberry trees God replaces Samuel's *stir yourself up* (*teḥĕrāṣ*, 2 Samuel 5:24) with
+*then go out to battle; for God has gone out before you to strike the army of the Philistines*
+(14:15 — shifting *Yahweh* to *God*). *David did as God commanded him* (14:16), and the pursuit
+runs *from Gibeon even to Gezer*. Source: stored WEB 2 Samuel 5:17, 24–25; 1 Chronicles 14:8,
+15–16.

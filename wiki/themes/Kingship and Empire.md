@@ -2226,6 +2226,21 @@ to the entrance of Hamath* (13:5). Yet unanimous royal and popular approval (*ri
 all the people*, 13:4) cannot substitute for Yahweh's ordinance (13:10; 15:13). Source: stored WEB
 1 Chronicles 13:1–14; 15:13; 2 Samuel 5:11–6:11.
 
+### *Exalted on high, for his people Israel's sake* — 1 Chronicles 14:1–17
+
+In [[David's House and the Philistines Defeated]] — placed *after* the ark's halt at Obed-Edom's
+house rather than directly after Zion — David's kingship is confirmed in three strokes: [[Hiram (king of Tyre)]]
+sends cedar, masons, and carpenters *to build him a house* (14:1); *David perceived that Yahweh
+had established him king over Israel; for his kingdom was exalted on high, for his people Israel's
+sake* (14:2 — passive *was exalted on high* against 2 Samuel 5:12's active *he had exalted*, first
+of two *exalted* in 1 Chronicles before David returns both nouns to Yahweh at 29:11); and after
+two divinely directed Philistine victories, Chronicles adds its unique closing verdict: *The fame
+of David went out into all lands; and Yahweh brought the fear of him on all nations* (14:17). See
+[[Established King over Israel - Saul, David, and Solomon]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
+stored WEB 2 Samuel 5:11–25; 1 Chronicles 14:1–17; 29:11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2672,6 +2687,9 @@ all the people*, 13:4) cannot substitute for Yahweh's ordinance (13:10; 15:13). 
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14; David makes fetching the ark his
   first royal act, consulting captains and *all the assembly of Israel* (first *assembly* in 1
   Chronicles) and gathering all Israel from Shihor to Hamath to reverse Saul's neglect.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–2, 8, 17; Hiram's cedar house,
+  David perceiving Yahweh established him *for his people Israel's sake* (passive *exalted on
+  high*), Philistine response to his all-Israel anointing, and fame/fear across all nations.
 
 ## Related themes
 

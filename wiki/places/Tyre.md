@@ -47,6 +47,15 @@ man of Tyre, a worker in brass*, and whose mother was *a widow of the tribe of N
 temple's cedar through its king (5:8–10) and its bronze through this man, who cast the pillars, the sea, and the bases
 (7:15–45). See [[Hiram (bronze worker)]] and [[Hiram's Bronze Work]]. Source: stored WEB 1 Kings 5:8–10; 7:13–45.
 
+### First mention in 1 Chronicles — 1 Chronicles 14:1
+
+In [[David's House and the Philistines Defeated]], *Hiram king of Tyre sent messengers to David
+with cedar trees, masons, and carpenters, to build him a house* (14:1 — first of two occurrences of
+Tyre in 1 Chronicles, ahead of 22:4 where *the Sidonians and the people of Tyre* bring abundant
+cedar without naming Hiram). Chronicles places the embassy *after* the ark's first journey
+(chapter 13) rather than straight after Zion. See [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]].
+Source: stored WEB 2 Samuel 5:11; 1 Chronicles 14:1; 22:4.
+
 ## Appears in
 - [[Solomon's Treaty with Hiram]] — 1 Kings 5:1–12; Hiram king of Tyre sends to Solomon, supplies the temple's timber,
   and makes a treaty.
@@ -55,13 +64,17 @@ temple's cedar through its king (5:8–10) and its bronze through this man, who 
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
 - [[Hiram's Bronze Work]] — 1 Kings 7:13–14; the bronze worker brought out of Tyre, the son of a Tyrian father.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:12; Hiram comes out of Tyre to see the cities.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1; first of two mentions in 1
+  Chronicles; Hiram king of Tyre sends cedar trees, masons, and carpenters to build David's house.
 
 ## Related places
 - [[Sidon (city)]] — named in the same register or as a related landmark.
 - [[Lebanon]] — the source of the timber its king supplies (1 Kings 5:6–9)
 
 ## Events here
-- Hiram, its king, sends messengers, cedar, and craftsmen to build David's house — 2 Samuel 5:11.
+- Hiram, its king, sends messengers, cedar, and craftsmen to build David's house — 2 Samuel 5:11,
+  [[David Takes Jerusalem]]; Chronicles parallel at 1 Chronicles 14:1,
+  [[David's House and the Philistines Defeated]].
 - Named in the allotment; no separate event is narrated.
 - Hiram, its king, makes a treaty with Solomon and supplies cedar and cypress for wheat and oil — 1 Kings 5:1–12.
 - Solomon brings Hiram the bronze worker out of Tyre to cast the temple's bronze — 1 Kings 7:13–14,

@@ -679,6 +679,17 @@ the rest of the city* (11:8 — sole *Millo* in 1 Chronicles). See
 [[The City of a Foreigner - Jebus Passed By for Gibeah]]. Source: stored WEB Judges 19:10–11;
 2 Samuel 5:6–9; 1 Chronicles 1:27; 11:4–8.
 
+### David's house and thirteen sons *at Jerusalem* — 1 Chronicles 14:1–7
+
+In [[David's House and the Philistines Defeated]], after the ark's first journey (chapter 13),
+[[Hiram (king of Tyre)]] sends cedar, masons, and carpenters to build David a house (14:1), and
+*David took more wives at Jerusalem, and David became the father of more sons and daughters* (14:3
+— shifting 2 Samuel 5:13's *more concubines and wives … out of Jerusalem, after he had come from
+Hebron* to *at Jerusalem* with no concubines), listing thirteen sons born to him *in Jerusalem*
+from *Shammua* through *Beeliada* and *Eliphelet* (14:4–7). See
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+Source: stored WEB 2 Samuel 5:11–16; 1 Chronicles 14:1–7.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -803,6 +814,9 @@ the rest of the city* (11:8 — sole *Millo* in 1 Chronicles). See
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–8; *Jerusalem (also called
   Jebus)* taken by *David and all Israel*, *the stronghold of Zion* called *David's city*, built
   all around from Millo by David and repaired by Joab.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:3–7; David takes *more wives at
+  Jerusalem* (no concubines) and fathers thirteen named sons *in Jerusalem* (*Shammua* through
+  *Beeliada* and *Eliphelet*).
 
 ## Related places
 
@@ -906,3 +920,5 @@ the rest of the city* (11:8 — sole *Millo* in 1 Chronicles). See
   stronghold of Zion* (*David's city*), make Joab *chief*, build *from Millo even around*, and
   Joab repairs (*revives*) the rest of the city — 1 Chronicles 11:4–8,
   [[David Anointed at Hebron and Zion Taken]]
+- David takes *more wives at Jerusalem* and fathers thirteen named sons in Jerusalem (after
+  Hiram's cedar embassy) — 1 Chronicles 14:1–7, [[David's House and the Philistines Defeated]]

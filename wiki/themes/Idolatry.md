@@ -1148,6 +1148,19 @@ who had a familiar spirit, to inquire, and didn't inquire of Yahweh*. See
 [[Diviners, Mediums, and the Dead - Deuteronomy 18.10-11 and the Torah's Forbidden Arts]]. Source:
 stored WEB 1 Chronicles 10:9–10, 13–14; 1 Samuel 31:9–10.
 
+### *They left their gods there … burned with fire* — 1 Chronicles 14:12
+
+Where 2 Samuel 5:21 says the Philistines left *their images* (*ʿăṣabbêhem*) and *David and his men
+took them away*, [[David's House and the Philistines Defeated]] writes *They left their gods there;
+and David gave a command, and they were burned with fire* (14:12 — *ʾĕlōhêhem*, obeying
+Deuteronomy 7:5, 25). Inside 1 Chronicles, that fire directly reverses 10:10 (Saul's armor placed
+in *the house of their gods*), supplies the first of only two occurrences of *fire* in the book
+(before 21:26's altar fire), and anticipates David's psalm two chapters later (*He also is to be
+feared above all gods. For all the gods of the peoples are idols*, 16:25–26). The divergence
+between carrying off and burning stands recorded without harmonizing. See
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]]. Source: stored WEB
+Deuteronomy 7:5, 25; 2 Samuel 5:21; 1 Chronicles 10:10; 14:12; 16:25–26; 21:26.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1361,6 +1374,9 @@ stored WEB 1 Chronicles 10:9–10, 13–14; 1 Samuel 31:9–10.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:9–10, 13; Saul's armor in *the house of their
   gods*, his head in *the house of Dagon*, and his own trespass in consulting *one who had a
   familiar spirit*.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:12; Philistines abandon *their
+  gods* at Baal Perazim and *David gave a command, and they were burned with fire* (first of two
+  *fire* uses in 1 Chronicles, obeying Deuteronomy 7:5, 25, against 2 Samuel 5:21's carrying off).
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

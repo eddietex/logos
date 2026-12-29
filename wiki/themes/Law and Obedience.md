@@ -1916,6 +1916,17 @@ whether Gilgal in 1 Samuel 13, Amalek in 1 Samuel 15, or both are in view), join
 the Torah's ban on consulting *one who had a familiar spirit* (Leviticus 19:31; 20:6, 27;
 Deuteronomy 18:10–11). Source: stored WEB 1 Chronicles 10:13; 1 Samuel 13:13–14; 15:22–26.
 
+### Burning the gods and doing *as God commanded him* — 1 Chronicles 14:12, 16
+
+[[David's House and the Philistines Defeated]] pairs two acts of royal obedience in Chronicles:
+when the Philistines abandon *their gods* at Baal Perazim, *David gave a command, and they were
+burned with fire* (14:12 — executing Deuteronomy 7:5, 25, where 2 Samuel 5:21 says only that David
+and his men *took them away*); and after God's second, negative tactical order (*You shall not go
+up after them*), *David did as God commanded him* (14:16 — carrying over the Torah obedience
+formula of 2 Samuel 5:25 without *kēn*, and shifting *Yahweh* to *God*). Contrast Saul's death
+*because of Yahweh's word, which he didn't keep* (10:13). Source: stored WEB Deuteronomy 7:5, 25;
+2 Samuel 5:21, 25; 1 Chronicles 10:13; 14:12–16.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2329,6 +2340,9 @@ Deuteronomy 18:10–11). Source: stored WEB 1 Chronicles 10:13; 1 Samuel 13:13�
   servant of God had commanded*.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:13; Saul dies *because of Yahweh's word, which
   he didn't keep* and for consulting *one who had a familiar spirit*.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:12, 16; David commands the
+  abandoned Philistine gods *burned with fire* (Deuteronomy 7:5, 25) and *did as God commanded
+  him* at the mulberry trees.
 
 ## Related themes
 

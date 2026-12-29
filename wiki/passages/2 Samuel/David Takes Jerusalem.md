@@ -282,7 +282,7 @@ the lists of David's sons (5:14–16; 1 Chronicles 3:5–8; 14:4–7); see
 - [[David Flees Jerusalem]] (2 Samuel 15:16), [[The Counsel of Ahithophel and Hushai]] (16:21–22), and
   [[Sheba's Revolt]] (20:3) — the ten concubines
 - [[David Anointed at Hebron and Zion Taken]] (1 Chronicles 11:4–9) — the parallel: *all Israel*, *Jebus*, Joab first and made chief, Millo and Joab repairing the city, *Yahweh of Armies*
-- 1 Chronicles 14:1–7 *(not yet ingested)* — the parallel to 5:11–16: Hiram, thirteen sons
+- [[David's House and the Philistines Defeated]] (1 Chronicles 14:1–7) — the parallel to 5:11–16: Hiram (*masons, and carpenters*), passive *exalted on high*, *more wives at Jerusalem* (no concubines), thirteen sons (*Elpelet*, *Nogah*, *Beeliada*)
 - [[David's Sons in Hebron and Jerusalem]] (1 Chronicles 3:5–9) — the Jerusalem sons, thirteen, four *of Bathshua*
 - [[Solomon's Treaty with Hiram]] (1 Kings 5:1–12) and [[Solomon's Cities, Forced Labor, and Fleet]] (9:10–15) — Hiram and Solomon; Millo
 

@@ -43,9 +43,22 @@ Philistines were encamped in the valley of Rephaim*. See [[David's Mighty Men]] 
 [[The Mighty Men Who Strengthened David]]. Source: stored WEB 2 Samuel 23:13–16; 1 Chronicles
 11:15–18; 14:9.
 
+### Two Philistine raids in Chronicles — 1 Chronicles 14:9, 13
+
+In [[David's House and the Philistines Defeated]] (second and final mention in 1 Chronicles after
+11:15), the Philistines *made a raid in the valley of Rephaim* (14:9) and then *made a another raid
+in the valley* (14:13, stored WEB — shifting 2 Samuel 5:18, 22's *spread themselves*, *wayyinnāṭəšû*,
+to *wayyip̄šəṭû*, and placing both raids *after* the ark's halt at Obed-Edom's house in chapter 13).
+Both end in defeat: first at [[Baal Perazim]] where their gods are burned with fire, then by the
+mulberry trees from [[Gibeon]] to [[Gezer]]. See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]]. Source: stored
+WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
+
 ## Appears in
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:15; *the army of the Philistines were
   encamped in the valley of Rephaim*.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:9, 13; the Philistines make two
+  raids here (*the valley of Rephaim*, then *the valley*) and are routed twice.
 - [[David's Mighty Men]] — 2 Samuel 23:13; *the troop of the Philistines was encamped in the valley of Rephaim*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:18, 22; the Philistines spread out
   here twice.
@@ -60,4 +73,5 @@ Philistines were encamped in the valley of Rephaim*. See [[David's Mighty Men]] 
 ## Events here
 - Named in Judah’s boundary.
 - The Philistines spread out here twice and are defeated by David — 2 Samuel 5:17–25,
-  [[David Defeats the Philistines in the Valley of Rephaim]]
+  [[David Defeats the Philistines in the Valley of Rephaim]]; Chronicles parallel has two *raids*
+  placed after chapter 13 — 1 Chronicles 14:9, 13, [[David's House and the Philistines Defeated]]

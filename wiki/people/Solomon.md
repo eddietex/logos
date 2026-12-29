@@ -856,6 +856,15 @@ Jerusalem*, 6:10; the chronological tension with 1 Kings 4:2 is flagged on
 interim ministry before the tabernacle (*until Solomon had built Yahweh's house in Jerusalem*,
 6:32). See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:8–10, 31–32.
 
+### Fourth of thirteen in Jerusalem — 1 Chronicles 14:4
+
+In [[David's House and the Philistines Defeated]], Solomon appears fourth in Chronicles' second
+list of David's Jerusalem sons (*Shammua, Shobab, Nathan, Solomon*, 14:4 — thirteen names in all,
+omitting *Bathshua* and all mothers, contrast 1 Chronicles 3:5). As in 2 Samuel 5:14, his name is
+listed ahead of sequence in the narrative of David's reign. See
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
+Source: stored WEB 2 Samuel 5:14; 1 Chronicles 3:5; 14:4–7.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -1123,6 +1132,8 @@ interim ministry before the tabernacle (*until Solomon had built Yahweh's house 
   in Jerusalem*.
 - [[The Levites and the Singers]] — 1 Chronicles 6:32; *until Solomon had built Yahweh's house in
   Jerusalem*.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:4; fourth of David's thirteen
+  Jerusalem sons, with no mothers named.
 
 ## Related people
 

@@ -935,6 +935,20 @@ the driver *Uzza* (WEB, vs. *Uzzah*), and records David's naming *Perez Uzza, to
 [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB 1 Chronicles 1:27;
 11:4; 13:6–11; 14:11; 2 Samuel 6:2–8.
 
+### *Beeliada* and *Baal Perazim* — 1 Chronicles 14:4–7, 11
+
+In [[David's House and the Philistines Defeated]], Chronicles' second list of David's thirteen
+Jerusalem sons diverges from both 2 Samuel 5:14–16 and 1 Chronicles 3:5–8: it reads *Shammua* and
+*Elishua* (with 2 Samuel against 3:5–6's *Shimea* and duplicate *Elishama*), distinguishes
+*Elpelet* from *Eliphelet*, and uniquely preserves the *-baal* compound *Beeliada* against
+*Eliada* (14:7 — alongside *Eshbaal* and *Merib Baal* in chapters 8–9). Four verses later, *they
+called* (plural, against 2 Samuel 5:20's *he called*) the first battle site *Baal Perazim* (*lord
+of breaches*, 14:11) — arriving *after* *Perez Uzza* (13:11) in Chronicles' reversed sequence,
+right before David burns the Philistines' *gods* with fire (14:12). See
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]]
+and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB 2 Samuel
+5:14–16, 20; 1 Chronicles 3:5–8; 13:11; 14:4–7, 11–12.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1217,6 +1231,9 @@ the driver *Uzza* (WEB, vs. *Uzzah*), and records David's naming *Perez Uzza, to
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:6–11; gloss *Baalah, that is, to
   Kiriath Jearim*, *Chidon's threshing floor* (vs. *Nacon*), *Uzza*, and *Perez Uzza, to this day*
   placed ahead of *Baal Perazim*.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:4–7, 11; *Beeliada* preserving
+  *-baal* against *Eliada*, *Elpelet*/*Nogah*, and plural *they called* naming *Baal Perazim*
+  *after* *Perez Uzza*.
 
 ## Related themes
 

@@ -44101,3 +44101,95 @@ Sources: stored WEB 1 Chronicles 1:27; 6:54–81; 10:13–14; 11:4; 12:23–40; 
 newly consulted in this pass; Hebrew forms cited strictly from verified notes on linked pages, and
 the Septuagint *ephod* reading at 1 Samuel 14:18 remains marked recalled, not checked.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 14.1-17 — David's House and the Philistines Defeated
+
+Ingested 1 Chronicles 14:1–17 from stored WEB (`raw/bible/1 Chronicles.md`; WEB and WLC verse
+numbering match across all seventeen verses) in unattended mode (`/ingest auto`). Created
+[[David's House and the Philistines Defeated]], paralleling 2 Samuel 5:11–25 inside Chronicles'
+reversed order — placed *after* Uzza's death during the ark's three-month pause at Obed-Edom's
+house (reversing *Perez Uzza* and *Baal Perazim*): [[Hiram (king of Tyre)]] (sole mention by name
+in 1 Chronicles) sends *cedar trees, masons, and carpenters, to build him a house* (14:1, trades
+reversed); *David perceived that Yahweh had established him king over Israel; for his kingdom was
+exalted on high, for his people Israel's sake* (14:2 — sole *perceived* and first of two *exalted*
+in 1 Chronicles before 29:11); *David took more wives at Jerusalem* (omitting *concubines* and
+*Bathshua*) and fathers thirteen named sons (*Shammua* through *Elpelet*, *Nogah*, *Beeliada*, and
+*Eliphelet*, 14:3–7); when [[The Philistines]] hear he was anointed king *over all Israel* and
+make two *raids* in [[The Valley of Rephaim]], David *went out against them* (no retreat *down to
+the stronghold*) and *inquired of God* twice (14:8–10, 14 — the only two answered royal inquiries
+in 1 Chronicles, between 10:13–14 and 21:30); defeats them at [[Baal Perazim]] (*God has broken my
+enemies by my hand*, plural *they called*) and commands *their gods* *burned with fire* (14:11–12
+— first of two *fire* uses in 1 Chronicles before 21:26, reversing 10:10 and obeying Deuteronomy
+7:5, 25); obeys God's second, negative tactical command opposite *the mulberry trees* (*for God has
+gone out before you*) *as God commanded him*, striking them *from Gibeon even to Gezer* (14:13–16);
+and closes with Chronicles' unique verdict introducing *nations* into 1 Chronicles for the first
+time: *The fame of David went out into all lands; and Yahweh brought the fear of him on all
+nations* (14:17 — *God* 6x across the battles framed by *Yahweh* 3x at 14:2, 10, 17, linking *fame*
+and *fear* to 13:12, 16:25, and 22:5).
+
+Created one new connection page:
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Updated two
+parallel passage pages: [[David Takes Jerusalem]] and
+[[David Defeats the Philistines in the Valley of Rephaim]] (linked 1 Chronicles 14:1–7 and
+14:8–17). Updated ten existing connection pages:
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]],
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+[[Established King over Israel - Saul, David, and Solomon]],
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
+and [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]. Updated six existing
+person pages: [[David]], [[Hiram (king of Tyre)]], [[Nathan (son of David)]], [[Solomon]],
+[[The Philistines]], and [[God]]. Updated seven existing place pages: [[Tyre]], [[Jerusalem]],
+[[The Valley of Rephaim]], [[Baal Perazim]], [[Gibeon]], [[Geba]] (comparison note), and [[Gezer]].
+Updated eleven existing theme pages: [[Kingship and Empire]], [[War]], [[Prayer]], [[Idolatry]],
+[[Law and Obedience]], [[Names and Naming]], [[The Names of God]], [[The Nations]],
+[[The Fear of God]], [[Marriage]], and [[Providence]]. Updated book page [[1 Chronicles]] (box
+checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]] (27 /
+52); people (1 extended in A–E, 2 extended in F–M, 3 extended in N–Z); places (7 extended); themes
+(11 extended); connections (1 extended in A–C, 5 extended and 1 added in D–H, 1 extended in O–S, 3
+extended in T–Z); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 711 passages, 720
+people, 731 places, 88 themes, 1570 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Chronological order (1 Chronicles 13–14 vs. 2 Samuel 5–6).** Chronicles sets Hiram, the
+  Jerusalem sons, and both Philistine campaigns *after* Uzza's death and *before* chapter 15,
+  reversing *Perez Uzza* (13:11) and *Baal Perazim* (14:11), while 14:8 still hooks back to
+  Hebron's anointing and 14:1–7 bundles multi-year notices (including Solomon's birth and Hiram's
+  embassy) without dating them. Both sequences stand without harmonization.
+- **Eleven vs. thirteen sons and internal Chronicles divergences (14:3–7 vs. 2 Samuel 5:13–16 and
+  1 Chronicles 3:5–9).** Against Samuel's eleven sons, both Chronicles lists give thirteen
+  (*Elpelet*/*Eliphelet* and *Nogah* added), while 14:4–7 diverges from 3:5–8 on *Shammua* (vs.
+  *Shimea*), *Elishua* (vs. duplicate *Elishama*), *Elpelet* (vs. duplicate *Eliphelet*), and
+  *Beeliada* (preserving *-baal* against *Eliada* in 2 Samuel 5:16 and 1 Chronicles 3:8), while
+  omitting *concubines* (vs. 2 Samuel 5:13; 1 Chronicles 3:9) and *Bathshua* / all mothers (vs.
+  3:5).
+- **Carried off vs. burned with fire (14:12 vs. 2 Samuel 5:21).** Samuel reports that David and his
+  men *took them away* (*images*, *ʿăṣabbêhem*); Chronicles reports that David commanded *their
+  gods* (*ʾĕlōhêhem*) *burned with fire* (Deuteronomy 7:5, 25). Neither text states both acts; both
+  stand recorded.
+- **Gibeon vs. Geba (14:16 vs. 2 Samuel 5:25).** Chronicles reads *from Gibeon even to Gezer*
+  (*miggiḇʿôn*; compare Isaiah 28:21) where Samuel reads *from Geba to Gezer* (*miggeḇaʿ*). Left
+  open.
+- **Tactical and agency shifts (14:8–16 vs. 2 Samuel 5:17–25).** *Went out against them* (14:8) vs.
+  *went down to the stronghold* (5:17); *made a raid* (14:9, 13) vs. *spread themselves* (5:18,
+  22); *God has broken my enemies by my hand* / *they called* (14:11) vs. *Yahweh … before me* /
+  *he called* (5:20); *God* 6x vs. *Yahweh* throughout 5:19–25; and stored WEB's unquoted speech
+  in 14:11 and *a another* in 14:13 quoted verbatim.
+
+Judgment calls: boundary 14:1–17 and title *David's House and the Philistines Defeated* kept as
+planned on [[1 Chronicles]] with no title collision. Following [[David Takes Jerusalem]] and
+[[David's Sons in Hebron and Jerusalem]], the eleven Jerusalem sons who appear only in the royal
+son lists receive no individual person pages, and *the mulberry trees* receive no place page. One
+new connection page was created for Chronicles' unique closing verse (14:17), while ten existing
+connection pages were updated rather than duplicated.
+
+Sources: stored WEB 1 Chronicles 1:5–23; 3:5–9; 5:25; 8:30–34; 9:36–40; 10:10, 13–14; 11:1–18;
+12:1–40; 13:1–14; 14:1–17; 15:1–3; 16:24–26, 31, 35; 17:1, 6, 21; 18:11; 21:26, 30; 22:2, 4–5;
+29:11; Genesis 9:2; Deuteronomy 2:25; 7:5, 25; 11:25; Joshua 2:9–10; 1 Samuel 11:7; 14:37; 28:6;
+2 Samuel 5:11–25; 6:1–11; 1 Kings 9:10–14; 10:1. WLC was not newly consulted in this pass; Hebrew
+forms cited strictly from verified notes on linked pages.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

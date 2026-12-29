@@ -12,7 +12,9 @@ tags: [connection]
 - [[Ishbosheth Made King over Israel]] — **2 Samuel 2:8** — *Now Abner the son of Ner, captain of Saul's army, had taken Ishbosheth the son of Saul, and brought him over to Mahanaim* (stored WEB)
 - [[The Murder of Ishbosheth]] and [[David's Kindness to Mephibosheth]] — **2 Samuel 4:4; 9:6** — *His name was Mephibosheth* … *Mephibosheth, the son of Jonathan, the son of Saul* (stored WEB)
 - [[The Sons of Benjamin and the House of Saul]] and [[Saul's Line at Gibeon]] — **1 Chronicles 8:30, 33–34; 9:36, 39–40** — *with his firstborn son Abdon, Zur, Kish, Baal, Nadab* (*Baal, Ner, Nadab* in 9:36) … *Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal. The son of Jonathan was Merib Baal.* (stored WEB)
-- [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:8** and **2 Samuel 5:16** (*Eliada*) vs. **1 Chronicles 14:7** *(not yet ingested; stored WEB)* — *Elishama, Beeliada, and Eliphelet.*
+- [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:8** and **2 Samuel 5:16** (*Eliada*)
+  vs. [[David's House and the Philistines Defeated]] — **1 Chronicles 14:7** *(now ingested; stored
+  WEB)* — *Elishama, Beeliada, and Eliphelet.*
 
 ## Analysis
 
@@ -68,5 +70,13 @@ Canaanite deity [[Baal (deity)]]), and another replacing *-baal* with ***-boshet
   [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 
 Sources: stored WEB Judges 6:32; 7:1; 8:29, 35; 9:1–57; 1 Samuel 12:11; 2 Samuel 2:8; 4:4; 5:16;
-9:6; 11:21; 16:1–4; 19:24–30; 21:7–8; 1 Chronicles 3:8; 5:5; 8:30, 33–34; 9:36, 39–40; 12:5; 14:7.
-Hosea 2:16–17; 9:10 and Jeremiah 3:24; 11:13 cited by reference only.
+9:6; 11:21; 16:1–4; 19:24–30; 21:7–8; 1 Chronicles 3:8; 5:5; 8:30, 33–34; 9:36, 39–40; 12:5; 14:7,
+11. Hosea 2:16–17; 9:10 and Jeremiah 3:24; 11:13 cited by reference only.
+
+### 1 Chronicles 14:7 now ingested
+
+[[David's House and the Philistines Defeated]] brings *Beeliada* (*bəʿelyāḏāʿ*, 14:7) into the
+ingested corpus inside the very chapter where David names a victory site *Baal Perazim* (*lord of
+breaches*, 14:11) and burns the Philistines' *gods* with fire (14:12). The same chapter that
+destroys foreign gods uses *baʿal* freely both in a royal son's personal name and in a place-name
+honoring God's breakthrough. Source: stored WEB 1 Chronicles 3:8; 14:7, 11–12; 2 Samuel 5:16.

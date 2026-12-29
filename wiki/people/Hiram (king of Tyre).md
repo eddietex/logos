@@ -105,8 +105,21 @@ Whether *a fleet of Tarshish* names a destination or a kind of ship is flagged o
 last appearance in Solomon's story. See [[Solomon's Gold and Horses]]. Source: stored WEB 1 Kings 9:26–28; 10:22. WEB 2
 Chronicles 9:21 checked at bible-api.com (`translation=web`), 2026-12-11.
 
+### Sole mention in 1 Chronicles — 1 Chronicles 14:1
+
+In [[David's House and the Philistines Defeated]], Chronicles places Hiram's embassy *after* the
+ark's first journey and Uzza's death (chapter 13) rather than directly after Zion: *Hiram king of
+Tyre sent messengers to David with cedar trees, masons, and carpenters, to build him a house*
+(14:1 — reversing 2 Samuel 5:11's *carpenters, and masons* and shifting *and they built David a
+house* to the purpose clause *to build him a house*). This is Hiram's **only appearance by name**
+in 1 Chronicles (at 22:4 *the Sidonians and the people of Tyre* bring abundant cedar without naming
+Hiram). See [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]. Source: stored WEB 2 Samuel
+5:11; 1 Chronicles 14:1; 22:4.
+
 ## Timeline / key events
-- Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]].
+- Sends messengers, cedar, and craftsmen to David; they build David a house — 2 Samuel 5:11, [[David Takes Jerusalem]];
+  parallel in 1 Chronicles 14:1 (sole mention of Hiram in 1 Chronicles, placed after the ark's first journey),
+  [[David's House and the Philistines Defeated]].
 - Sends to Solomon at his accession; blesses Yahweh for *a wise son*; cedar and cypress for wheat and oil; a treaty —
   1 Kings 5:1–12, [[Solomon's Treaty with Hiram]]. His builders cut stone for the foundations — 5:18.
 - Rejects the twenty cities in Galilee, *the land of Cabul*; sends a hundred and twenty talents of gold — 1 Kings
@@ -122,6 +135,8 @@ Chronicles 9:21 checked at bible-api.com (`translation=web`), 2026-12-11.
 - [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]]
 - [[The Queen of Sheba]] — 1 Kings 10:11; *the fleet of Hiram*, with almug wood and precious stones from Ophir.
 - [[Solomon's Gold and Horses]] — 1 Kings 10:22; *a fleet of Tarshish at sea with Hiram's fleet*.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1; sole mention in 1 Chronicles;
+  sends *cedar trees, masons, and carpenters, to build him a house*.
 
 ## Related people
 - [[David]] — whom he *had always loved* (1 Kings 5:1); his men build David's house

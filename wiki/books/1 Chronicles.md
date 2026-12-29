@@ -571,6 +571,43 @@ Levitical Gath Rimmon left open). See
 [[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]], and
 [[Right in His Own Eyes - Deuteronomy 12.8 and Judges 17.6 and 21.25]].
 
+[[David's House and the Philistines Defeated]] (14:1–17) fills the pause while the ark rests at
+Obed-Edom's house — placing 2 Samuel 5:11–25 *after* Uzza's death (reversing *Perez Uzza* and
+*Baal Perazim*) and confirming David's reign in three strokes. [[Hiram (king of Tyre)]] (his sole
+mention by name in 1 Chronicles) sends *cedar trees, masons, and carpenters, to build him a house*
+(14:1, trades reversed), and *David perceived that Yahweh had established him king over Israel; for
+his kingdom was exalted on high, for his people Israel's sake* (14:2 — sole *perceived* and first
+of two *exalted* in 1 Chronicles before 29:11). Taking *more wives at Jerusalem* (dropping Samuel's
+*concubines* and 3:5's *Bathshua*), David fathers thirteen named sons (*Shammua*, *Shobab*,
+*Nathan*, *Solomon*, *Ibhar*, *Elishua*, *Elpelet*, *Nogah*, *Nepheg*, *Japhia*, *Elishama*,
+*Beeliada*, and *Eliphelet*, 14:3–7 — resolving 3:6's duplicate *Elishama* and preserving *-baal*
+in *Beeliada*). When [[The Philistines]] hear he was anointed king *over all Israel* and make two
+*raids* (vs. *spread themselves*) in [[The Valley of Rephaim]], David *went out against them*
+(dropping Samuel's retreat *down to the stronghold*) and *inquired of God* twice (14:8–10, 14 —
+the only two answered royal inquiries in 1 Chronicles, between Saul's indictment at 10:13–14 and
+David's blocked inquiry at 21:30). Defeating them at [[Baal Perazim]] (*God has broken my enemies
+by my hand*, plural *they called*), he commands *their gods* *burned with fire* (14:11–12 — first
+of two *fire* uses in 1 Chronicles before 21:26, reversing 10:10 and obeying Deuteronomy 7:5, 25,
+against 2 Samuel 5:21's carrying off). After a second, negative answer (*You shall not go up after
+them*) and *the sound of marching in the tops of the mulberry trees* (*for God has gone out before
+you*), *David did as God commanded him* and strikes them *from Gibeon even to Gezer* (14:13–16 —
+*Gibeon* against 2 Samuel 5:25's *Geba*). Chronicles seals the chapter with a unique verdict
+introducing *nations* into 1 Chronicles for the first time: *The fame of David went out into all
+lands; and Yahweh brought the fear of him on all nations* (14:17 — *God* six times across the
+battles framed by three *Yahweh* notices at 14:2, 10, 17, five verses after *David was afraid of
+God* at 13:12, and linking *fame* and *fear* to 16:25 and 22:5). See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]],
+[[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+[[Established King over Israel - Saul, David, and Solomon]],
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]],
+[[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]],
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]],
+[[Shall I Go Down After the Philistines - Saul Unanswered and David Answered]],
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -636,7 +673,7 @@ merge, or reorder them freely.
 - [x] [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22
 - [x] [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40
 - [x] [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:1–14
-- [ ] David's House and the Philistines Defeated — 1 Chronicles 14:1–17
+- [x] [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–17
 - [ ] The Levites Prepare to Carry the Ark — 1 Chronicles 15:1–24
 - [ ] The Ark Brought Up with Joy — 1 Chronicles 15:25–16:6
 - [ ] David's Psalm of Thanksgiving — 1 Chronicles 16:7–36
@@ -831,6 +868,19 @@ merge, or reorder them freely.
   *songs* and first *trumpets* in 1 Chronicles; Uzza struck *because he put his hand on the ark* at
   *Chidon's threshing floor* and dying *before God*; David *displeased* (first of two) and *afraid
   of God* (first of four); and three months' blessing on Obed-Edom's house and *all that he had*
+- [[Kingship and Empire]], [[War]], [[Prayer]], [[Idolatry]], [[Law and Obedience]],
+  [[Names and Naming]], [[The Names of God]], [[The Nations]], [[The Fear of God]], [[Marriage]],
+  and [[Providence]] (14:1–17) — placed during the ark's halt at Obed-Edom's house (reversing 2
+  Samuel 5–6); Hiram's cedar, masons, and carpenters (sole Hiram in 1 Chronicles); David perceives
+  Yahweh established him (*kingdom was exalted on high, for his people Israel's sake*, sole
+  *perceived*, first of two *exalted*); *more wives at Jerusalem* (no concubines, no Bathshua) and
+  thirteen sons (*Elpelet*, *Nogah*, *Beeliada*); two Philistine raids in Rephaim, *went out
+  against them*, the only two answered royal inquiries in 1 Chronicles (14:10, 14), *God has broken
+  my enemies by my hand* at *Baal Perazim* (after *Perez Uzza*), *their gods* *burned with fire*
+  (first of two *fire* uses, obeying Deuteronomy 7:5, 25), *God has gone out before you* at the
+  mulberry trees, *David did as God commanded him* from *Gibeon* to *Gezer*, *God* 6x framed by
+  *Yahweh* 3x, and unique closing verdict introducing *nations* into 1 Chronicles (*The fame of
+  David went out into all lands; and Yahweh brought the fear of him on all nations*)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1021,6 +1071,11 @@ merge, or reorder them freely.
   months' blessing on his house and *all that he had*), and [[God]] (*Yahweh our God*, sole *God
   Yahweh* in stored WEB, *God* in prose, *Yahweh* in anger, breach, and blessing) — the ark's first
   journey from Kiriath Jearim (13:1–14)
+- [[David]], [[Hiram (king of Tyre)]] (sole mention in 1 Chronicles), [[Nathan (son of David)]],
+  [[Solomon]], [[The Philistines]], and [[God]] (*Yahweh* 3x framing the chapter at 14:2, 10, 17;
+  *God* 6x across the battles at 14:10–11, 14–16) — Hiram's cedar embassy, thirteen Jerusalem sons
+  (*Beeliada*), two answered inquiries and Philistine defeats, gods burned with fire, and fame/fear
+  on all nations (14:1–17)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1114,3 +1169,8 @@ merge, or reorder them freely.
   [[Perez Uzzah]] (*Chidon's threshing floor*, renamed *Perez Uzza, to this day*, 13:9, 11),
   [[Zion]] (*David's city*, 13:13), and [[Gath]] (*Obed-Edom the Gittite*, 13:13) — geography of
   the ark's first journey (13:5–14)
+- [[Tyre]] (first of two mentions in 1 Chronicles, 14:1), [[Jerusalem]] (*more wives at Jerusalem*
+  and thirteen sons, 14:3–7), [[The Valley of Rephaim]] (two Philistine raids, second and final
+  mention in 1 Chronicles, 14:9, 13), [[Baal Perazim]] (named after *Perez Uzza*, Philistine gods
+  burned with fire, 14:11–12), [[Gibeon]] (pursuit start against 2 Samuel 5:25's [[Geba]], 14:16),
+  and [[Gezer]] (pursuit end, 14:16) — geography of David's house and Philistine campaigns (14:1–16)

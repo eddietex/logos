@@ -15,8 +15,8 @@ tags: [connection]
   people.*
 - [[David Defeats the Philistines in the Valley of Rephaim]] — **2 Samuel 5:21** — *They left their images there; and
   David and his men took them away.*
-- **1 Chronicles 14:12** *(not yet ingested; WEB checked)* — *They left their gods there; and David gave a command, and
-  they were burned with fire.*
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:12** *(now ingested; stored
+  WEB)* — *They left their gods there; and David gave a command, and they were burned with fire.*
 - **Deuteronomy 7:5, 25** — *burn their engraved images with fire* (stored WEB).
 
 ## Analysis
@@ -62,3 +62,17 @@ us, and save us* (1 Samuel 4:3), and lost it; the Philistines at Baal Perazim ca
 them (5:21). David refuses to treat the ark as either: it stays in its place, and his return is left to Yahweh. See
 [[David Flees Jerusalem]] and [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]]. Source: stored WEB
 1 Samuel 4:3; 2 Samuel 5:21; 15:24–29.
+
+### 1 Chronicles 14:12 now ingested
+
+[[David's House and the Philistines Defeated]] sharpens the reversal inside 1 Chronicles itself: in
+[[Saul Died for His Trespass]] (10:10), the Philistines placed Saul's armor *in the house of their
+gods* and his head in Dagon's house; here they abandon *their gods* (*ʾĕlōhêhem*, replacing
+Samuel's *ʿăṣabbêhem*, *images*) on the field at Baal Perazim, and *David gave a command, and they
+were burned with fire* (14:12 — obeying Deuteronomy 7:5, 25). That burning is the first of only two
+occurrences of *fire* in stored WEB 1 Chronicles (ahead of Yahweh answering by fire at Ornan's altar,
+21:26) and leads straight into David's psalm before the ark two chapters later: *He also is to be
+feared above all gods. For all the gods of the peoples are idols* (16:25–26). The difference
+between Samuel's *took them away* and Chronicles' *burned with fire* remains recorded without
+harmonizing. Source: stored WEB Deuteronomy 7:5, 25; 2 Samuel 5:21; 1 Chronicles 10:10; 14:12;
+16:25–26; 21:26.

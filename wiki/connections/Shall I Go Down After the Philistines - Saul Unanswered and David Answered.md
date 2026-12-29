@@ -23,6 +23,9 @@ tags: [connection]
 - [[David Defeats the Philistines in the Valley of Rephaim]] — **2 Samuel 5:19, 23** — *Shall I go up against the Philistines?
   Will you deliver them into my hand?* … *Go up; for I will certainly deliver the Philistines into your hand*; and
   later *You shall not go up*.
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:10, 14** — *David inquired of
+  God … Yahweh said to him, "Go up; for I will deliver them into your hand."* … *David inquired
+  again of God; and God said to him, "You shall not go up after them."* (stored WEB)
 
 ## Analysis
 
@@ -88,3 +91,16 @@ commanded him* (5:25). Again no priest or ephod is named. The two answers show t
 does not merely approve it. See [[David Defeats the Philistines in the Valley of Rephaim]] and
 [[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored WEB 1 Samuel 14:37;
 2 Samuel 2:1; 5:19–25. Hebrew WLC (OpenScriptures morphhb), file `2Sam`, 2026-12-01.
+
+### 1 Chronicles 14:10, 14 now ingested
+
+In [[David's House and the Philistines Defeated]], David's two inquiries in the valley of Rephaim
+become the **only two answered royal inquiries** in 1 Chronicles — standing directly between Saul's
+fatal verdict (*asked counsel of one who had a familiar spirit, to inquire, and didn't inquire of
+Yahweh*, 10:13–14) and David's later blocked inquiry at Gibeon (*David couldn't go before it to
+inquire of God; for he was afraid because of the sword of Yahweh's angel*, 21:30). Both times
+Chronicles writes *inquired of God* where 2 Samuel 5:19, 23 writes *inquired of Yahweh*, yet keeps
+*Yahweh* for the first answer (14:10, dropping Samuel's emphatic *certainly*) and shifts to *God*
+for the second (14:14, *You shall not go up after them. Turn away from them*). As in Samuel, no
+priest or ephod is named. Source: stored WEB 2 Samuel 5:19, 23; 1 Chronicles 10:13–14; 14:10,
+14–16; 21:30.

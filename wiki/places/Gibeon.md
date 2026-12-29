@@ -127,6 +127,15 @@ fugitive [[David]] at [[Ziklag]] — notable because neither 2 Samuel 23:8–39 
 11:10–47 lists him in [[The Thirty]]. See [[Those Who Came to David at Ziklag]] and [[The Thirty]].
 Source: stored WEB 1 Chronicles 12:1–4.
 
+### *From Gibeon even to Gezer* — 1 Chronicles 14:16
+
+In [[David's House and the Philistines Defeated]], David obeys God's mulberry-tree command and
+*they attacked the army of the Philistines from Gibeon even to Gezer* (14:16, *miggiḇʿôn*),
+standing against 2 Samuel 5:25's *from Geba to Gezer* (*miggeḇaʿ*; compare Isaiah 28:21 pairing
+*Mount Perazim* with *the valley of Gibeon*). Both readings remain recorded without choosing. See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]] and [[Geba]].
+Source: stored WEB 2 Samuel 5:25; 1 Chronicles 14:16.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
@@ -151,6 +160,8 @@ Source: stored WEB 1 Chronicles 12:1–4.
   [[Gibeah (Benjamin)]]).
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:4; *Ishmaiah the Gibeonite, a mighty man
   among the thirty and a leader of the thirty* joins David at Ziklag.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:16; starting point of the second
+  Philistine pursuit (*from Gibeon even to Gezer*, against 2 Samuel 5:25's *Geba*).
 
 ## Related places
 - [[Chephirah]]
@@ -172,3 +183,5 @@ Source: stored WEB 1 Chronicles 12:1–4.
 - Ancestral seat of [[Jeiel (father of Gibeon)]] and the clan of [[Saul]] in Chronicles'
   genealogy — 1 Chronicles 8:29–33, [[The Sons of Benjamin and the House of Saul]], and 9:35–39,
   [[Saul's Line at Gibeon]]
+- Starting point of David's second pursuit of the Philistines *from Gibeon even to Gezer* (against
+  2 Samuel 5:25's *Geba*) — 1 Chronicles 14:16, [[David's House and the Philistines Defeated]]

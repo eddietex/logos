@@ -11,12 +11,13 @@ tags: [place]
 
 The start of David's second pursuit of the Philistines from the valley of Rephaim: *David … struck the Philistines all
 the way from Geba to Gezer*, *miggeḇaʿ ʿaḏ-bōʾăḵā gāzer* (5:25, WLC). The place where Jonathan struck the Philistine
-garrison and Saul's war began (1 Samuel 13:3) marks one end of the pursuit in David's first war as king. 1 Chronicles
-14:16 reads *from Gibeon* (*miggiḇʿôn*, WLC; WEB checked), and Isaiah 28:21 pairs *Mount Perazim* with *the valley of
+garrison and Saul's war began (1 Samuel 13:3) marks one end of the pursuit in David's first war as king.
+[[David's House and the Philistines Defeated]] (1 Chronicles 14:16, now ingested) reads *from
+Gibeon even to Gezer* (*miggiḇʿôn*), and Isaiah 28:21 pairs *Mount Perazim* with *the valley of
 Gibeon*. Which reading is older is not settled by the texts. See
 [[David Defeats the Philistines in the Valley of Rephaim]] and
 [[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]]. Source: stored WEB 1 Samuel 13:3;
-2 Samuel 5:25. WEB 1 Chronicles 14:16; Isaiah 28:21 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
+2 Samuel 5:25; 1 Chronicles 14:16. WEB Isaiah 28:21 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-01.
 
 ### The Philistine garrison struck — 1 Samuel 13:3
@@ -110,6 +111,8 @@ anywhere else in Scripture. See [[Manahath]]. Source: stored WEB 1 Chronicles 8:
 - [[Josiah's Reform]] — 2 Kings 23:8; *from Geba to Beersheba*
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:6; home of *the sons of Ehud*,
   carried captive to [[Manahath]].
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:16 (comparison); absent here,
+  where Chronicles reads *from Gibeon even to Gezer* against 2 Samuel 5:25's *Geba*.
 
 ## Related places
 - [[Seneh]] — the crag *in front of Geba* (1 Samuel 14:5)

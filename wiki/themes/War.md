@@ -1798,6 +1798,21 @@ vast war muster fights no battle at all: armed to the teeth, the tribes converge
 perfect heart* to make David king and spend *three days, eating and drinking* in peace and *joy in
 Israel* (12:38–40). Source: stored WEB Numbers 1:47–53; 1 Chronicles 12:23–40.
 
+### Two Philistine raids and God going out before David — 1 Chronicles 14:8–16
+
+In [[David's House and the Philistines Defeated]], Chronicles places David's two Philistine
+campaigns *after* the ark's halt in chapter 13 and revises the tactical picture: hearing David was
+anointed *over all Israel*, the Philistines *made a raid* twice in [[The Valley of Rephaim]]
+(14:9, 13, against 2 Samuel 5:18, 22's *spread themselves*); David *went out against them* rather
+than retreating *down to the stronghold* (14:8); he inquires of God twice and receives opposite
+tactical orders — frontal assault at [[Baal Perazim]] (*God has broken my enemies by my hand*,
+14:10–11) and then a flank ambush opposite *the mulberry trees* waiting for *the sound of marching
+in the tops of the mulberry trees* (*then go out to battle; for God has gone out before you*,
+14:14–15) — pursuing *from Gibeon even to Gezer* (14:16, against 2 Samuel 5:25's *Geba*). See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]] and
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]]. Source: stored
+WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2139,6 +2154,9 @@ Israel* (12:38–40). Source: stored WEB Numbers 1:47–53; 1 Chronicles 12:23�
   twelve tribes plus Levi and Aaron's house (~340,822 explicit count, weighted in the north and
   Transjordan's 120,000), equipped to *order the battle array* yet gathering not for civil war but
   for a peaceful three-day coronation feast.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:8–16; two Philistine raids in
+  the valley of Rephaim, David going *out against them*, frontal breach at Baal Perazim, tactical
+  mulberry-tree ambush when *God has gone out before you*, and pursuit *from Gibeon even to Gezer*.
 
 ## Related themes
 

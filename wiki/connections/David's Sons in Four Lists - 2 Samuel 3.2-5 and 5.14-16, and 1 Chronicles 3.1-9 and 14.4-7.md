@@ -12,7 +12,9 @@ tags: [connection]
   Jerusalem … These are the names of those who were born to him in Jerusalem* — eleven names.
 - [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:1–9** — both groups together: six in Hebron, *four, of Bathshua the
   daughter of Ammiel*, then nine more; *besides the sons of the concubines; and Tamar was their sister*.
-- **1 Chronicles 14:3–7** *(not yet ingested; WEB checked)* — the Jerusalem sons again, thirteen names.
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:3–7** *(now ingested; stored
+  WEB)* — *David took more wives at Jerusalem* (no concubines, no mothers), and thirteen named
+  Jerusalem sons (*Shammua*, *Elishua*, *Elpelet*, *Nogah*, *Beeliada*, *Eliphelet*).
 
 ## Analysis
 
@@ -92,6 +94,19 @@ none of which changes them:
 Amnon, Absalom, Adonijah, Tamar, and Bathshua appear in 1 Chronicles only in this list; see
 [[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]]. Source: stored WEB
 1 Chronicles 3:1–9; 14:3–7. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 14:3–7 now ingested
+
+[[David's House and the Philistines Defeated]] completes all four lists in the wiki. Read beside
+3:5–9, chapter 14 keeps Chronicles' thirteen-son total (*Elpelet* and *Nogah* added against 2
+Samuel's eleven) while agreeing with 2 Samuel 5:14–15 against 1 Chronicles 3:5–6 on *Shammua* (for
+3:5's *Shimea*) and *Elishua* (for 3:6's duplicate *Elishama*), spelling the first duplicate son
+*Elpelet* (distinguishing him from 14:7's *Eliphelet*), and uniquely preserving the *-baal*
+compound *Beeliada* against 2 Samuel 5:16 and 1 Chronicles 3:8's *Eliada* (see
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]]).
+Unlike 2 Samuel 5:13 it drops *concubines* and *after he had come from Hebron*, and unlike 1
+Chronicles 3:5, 9 it omits *Bathshua*, *Tamar*, and all subtotals. Source: stored WEB 2 Samuel
+5:13–16; 1 Chronicles 3:5–9; 14:3–7.
 
 ## Significance
 

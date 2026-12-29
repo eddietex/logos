@@ -1254,6 +1254,18 @@ the Moabite* (11:46). See [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicl
 [[The Thirty]]. Source: stored WEB 2 Samuel 23:9–39; 1 Chronicles 5:10, 19–20; 11:13–23, 38–46;
 27:30.
 
+### Hiram's embassy, Philistia's defeat, and *all nations* — 1 Chronicles 14:1, 8–17
+
+[[David's House and the Philistines Defeated]] frames David's consolidated kingdom between two
+international notices: [[Hiram (king of Tyre)]] sends cedar, masons, and carpenters *to build him
+a house* (14:1 — sole mention of Hiram in 1 Chronicles), and after two victories over
+[[The Philistines]], Chronicles appends a closing verdict absent from 2 Samuel that introduces the
+word *nations* into 1 Chronicles for the very first time (having dropped Genesis 10's *nations* in
+1:5–23): *The fame of David went out into all lands; and Yahweh brought the fear of him on all
+nations* (14:17 — ahead of 16:24, 31, 35; 17:21; 18:11). See
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
+stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:5.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1681,6 +1693,9 @@ the Moabite* (11:46). See [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicl
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:13–23, 38–46; Philistine, Moabite,
   and Egyptian foes alongside *Mibhar the son of Hagri*, *Zelek the Ammonite*, *Uriah the Hittite*,
   and *Ithmah the Moabite* inside David's mighty men.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1, 8–17; Hiram of Tyre's cedar
+  embassy, two Philistine defeats, and the book's first occurrence of *nations* (*The fame of David
+  went out into all lands; and Yahweh brought the fear of him on all nations*).
 
 ## Related themes
 

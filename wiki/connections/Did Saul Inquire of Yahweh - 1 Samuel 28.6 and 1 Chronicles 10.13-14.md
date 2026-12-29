@@ -19,6 +19,9 @@ tags: [connection]
   ark of our God back to us; for we didn't seek it in the days of Saul* — beside
   [[Jonathan's Attack at Michmash]] (**1 Samuel 14:18–19**, *Bring God's ark here*; Septuagint
   *ephod* variant noted).
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:10, 14** — *David inquired of
+  God* … *David inquired again of God* — the only two answered royal inquiries in 1 Chronicles,
+  contrasting Saul's indictment at 10:13–14.
 
 ## Analysis
 
@@ -96,3 +99,13 @@ cutting the priest off (*"Withdraw your hand!"*, 14:19; the Septuagint's reporte
 is noted on [[Jonathan's Attack at Michmash]] without resolving it). Whether 13:3 generalizes across
 Saul's reign or reflects a tradition in which Saul never sought the ark at Kiriath Jearim is left
 open. Source: stored WEB 1 Chronicles 10:14; 13:3; 15:13; 1 Samuel 14:18–19.
+
+### 1 Chronicles 14:10, 14 — David's answered inquiries
+
+One chapter after 13:3's diagnosis, [[David's House and the Philistines Defeated]] supplies the
+positive counterpart inside 1 Chronicles: *David inquired of God* (14:10) and *David inquired again
+of God* (14:14), receiving two distinct, explicit tactical answers and obeying *as God commanded
+him* (14:16). Across stored WEB 1 Chronicles, *inquire* / *inquired* appears only in 10:13–14
+(Saul's failure), 14:10 and 14:14 (David's two answered battle inquiries), and 21:30 (David
+prevented by fear of the angel's sword at Gibeon). Source: stored WEB 1 Chronicles 10:13–14; 13:3;
+14:10, 14–16; 21:30.

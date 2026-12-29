@@ -716,6 +716,18 @@ occurrences of *afraid* in stored WEB 1 Chronicles, answered later by David's fe
 angel's sword at Gibeon (21:30) and his twin *Don't be afraid* charges to Solomon (22:13; 28:20).
 Source: stored WEB 1 Chronicles 13:10–13; 21:30; 22:13; 28:20; 2 Samuel 6:9.
 
+### *Yahweh brought the fear of him on all nations* — 1 Chronicles 14:17
+
+Five verses after *David was afraid of God that day* (13:12), [[David's House and the Philistines Defeated]]
+closes with a sentence absent from 2 Samuel: *The fame of David went out into all lands; and Yahweh
+brought the fear of him on all nations* (14:17). Applying Deuteronomy 2:25 and 11:25's promise of
+covenant dread over the peoples onto Israel's obedient king, this is the first of only two
+occurrences of *fear* / *feared* in stored WEB 1 Chronicles — followed two chapters later by David
+redirecting that fear from himself to God in the ark psalm: *He also is to be feared above all
+gods* (16:25). See
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
+stored WEB Deuteronomy 2:25; 11:25; 1 Chronicles 13:12; 14:17; 16:25.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -1025,6 +1037,9 @@ Source: stored WEB 1 Chronicles 13:10–13; 21:30; 22:13; 28:20; 2 Samuel 6:9.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:12; *David was afraid of God that day,
   saying, "How can I bring God's ark home to me?"* (first of four *afraid* occurrences in 1
   Chronicles).
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:17; *The fame of David went out
+  into all lands; and Yahweh brought the fear of him on all nations* (first of two *fear*/*feared*
+  uses in 1 Chronicles, echoing Deuteronomy 2:25; 11:25).
 
 ## Related themes
 

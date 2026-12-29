@@ -9,6 +9,8 @@ tags: [connection]
 
 - [[David Takes Jerusalem]] — **2 Samuel 5:11** — *Hiram king of Tyre sent messengers to David, with cedar trees,
   carpenters, and masons; and they built David a house.* Stored WEB.
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:1** — *Hiram king of Tyre sent
+  messengers to David with cedar trees, masons, and carpenters, to build him a house.* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:2, 7** (stored WEB) — *See now, I dwell in a house of cedar, but God's ark dwells
   within curtains.* … *Why have you not built me a house of cedar?*
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:1–12** (stored WEB; WLC 5:15–26) — *Hiram had always loved David* …
@@ -103,3 +105,15 @@ houses against each other; Solomon builds both, Yahweh's first. The cedar verb *
 king *with a cedar ceiling* (Jeremiah 22:14); see
 [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]] and [[Solomon's Palace]]. Source: stored WEB
 2 Samuel 7:2; 1 Kings 6:38; 7:1–12. WEB Jeremiah 22:14 checked at bible-api.com, 2026-12-10.
+
+### 1 Chronicles 14:1 now ingested
+
+[[David's House and the Philistines Defeated]] opens with the **sole mention of Hiram** in 1
+Chronicles (*Hiram king of Tyre sent messengers to David with cedar trees, masons, and carpenters,
+to build him a house*, 14:1), reversing 2 Samuel 5:11's *carpenters, and masons* and shifting *and
+they built David a house* to the purpose clause *to build him a house*. Inside 1 Chronicles, *cedar*
+occurs four times: here (14:1), in David's house-of-cedar reflection and Yahweh's reply (17:1, 6),
+and in David's temple preparations (*cedar trees without number, for the Sidonians and the people
+of Tyre brought cedar trees in abundance to David*, 22:4 — naming Tyre without Hiram), while
+*masons* recurs once at 22:2 (*set masons to cut dressed stones to build God's house*). Source:
+stored WEB 2 Samuel 5:11; 1 Chronicles 14:1; 17:1, 6; 22:2, 4.

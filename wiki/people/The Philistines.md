@@ -435,6 +435,21 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 [[Gaza]]. Source: stored WEB Judges 16:21; 1 Samuel 6:17; 2 Kings 18:8. WEB 2 Chronicles 28:18 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### Two raids in the valley of Rephaim and their gods burned — 1 Chronicles 14:8–16
+
+In [[David's House and the Philistines Defeated]] — set *after* the ark's first journey (chapter
+13) rather than before it — *all the Philistines went up to seek David* on hearing he was anointed
+king *over all Israel* (14:8). Instead of *spread themselves* (2 Samuel 5:18, 22), Chronicles says
+they *made a raid* twice in [[The Valley of Rephaim]] (14:9, 13). Defeated at [[Baal Perazim]],
+they abandon *their gods* (*ʾĕlōhêhem*, replacing Samuel's *images*) on the field — directly
+reversing 10:10 (*the house of their gods*) — and *David gave a command, and they were burned with
+fire* (14:12; Deuteronomy 7:5, 25). After their second raid, David obeys God's mulberry-tree flank
+signal (*God has gone out before you to strike the army of the Philistines*) and they are struck
+*from Gibeon even to Gezer* (14:13–16, against 2 Samuel 5:25's *Geba*). See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]] and
+[[Their Gods Carried Off - The Ark at Aphek and the Idols at Baal Perazim]]. Source: stored WEB
+Deuteronomy 7:5, 25; 2 Samuel 5:17–25; 1 Chronicles 10:10; 14:8–16.
+
 ## Timeline / key events
 
 - Descended from the Casluhim — [[The Table of Nations]].
@@ -472,6 +487,7 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - Named in David's lament: the news to be kept from Gath and Ashkelon, *lest the daughters of the Philistines rejoice* — 2 Samuel 1:20.
 - Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
+- Chronicles parallel (placed after chapter 13): hearing David is anointed *over all Israel*, make two raids in the valley of Rephaim; defeated at Baal Perazim, where David commands *their gods* burned with fire; struck a second time *from Gibeon even to Gezer* — 1 Chronicles 14:8–16, [[David's House and the Philistines Defeated]]
 - War *again*: four champions *born to the giant* killed by David's servants at Gob and Gath — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
 - Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]; Chronicles parallel sets the barley-plot defeat at Pasdammim (*They stood … Yahweh saved them by a great victory*) and has *the army of the Philistines* in the valley of Rephaim and a garrison in Bethlehem — 1 Chronicles 11:13–18, [[The Mighty Men Who Strengthened David]]
 - *The lords of the Philistines* send David away *after consultation* before the battle against Saul (*He will desert to his master Saul to the jeopardy of our heads*), omitting Achish and David's protest — 1 Chronicles 12:19, [[Those Who Came to David at Ziklag]]
@@ -550,6 +566,9 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:19; *the lords of the Philistines* send
   David away *after consultation* (*He will desert to his master Saul to the jeopardy of our
   heads*; [[Achish (son of Maoch)]] omitted; *lords* vs. 1 Samuel 29's *princes*/*lords*).
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:8–16; hearing David is anointed
+  *over all Israel*, make two raids in the valley of Rephaim, lose *their gods* to the fire at Baal
+  Perazim, and are struck *from Gibeon even to Gezer*.
 
 ## Related people
 

@@ -613,6 +613,20 @@ Obed-Edom's house (13:14). See
 [[Who Sits Above the Cherubim - 1 Samuel 4.4, 2 Samuel 6.2, and 2 Kings 19.15]]. Source: stored WEB
 1 Chronicles 13:2–14; 15:13; 16:14; 29:16; 2 Samuel 6:2–11.
 
+### *God* in battle prose, *Yahweh* at the frame — 1 Chronicles 14:2, 10–11, 14–17
+
+Where 2 Samuel 5:12, 19–25 uses *Yahweh* eight times and *God* zero times,
+[[David's House and the Philistines Defeated]] divides the names systematically: *God* occurs six
+times across the two Philistine battles (*inquired of God*, *God has broken my enemies by my hand*,
+*inquired again of God; and God said*, *God has gone out before you*, *as God commanded him*,
+14:10–11, 14–16), while *Yahweh* frames the chapter three times — establishing David's kingdom
+(14:2), speaking the first battle promise (*Yahweh said to him*, 14:10), and bringing *the fear of
+him on all nations* (14:17). Meanwhile the same chapter retains *baʿal* freely in both *Beeliada*
+(14:7) and *Baal Perazim* (14:11) right beside burning the Philistines' *gods* (14:12). See
+[[Baal Perazim and the Mulberry Trees - 2 Samuel 5.17-25 and 1 Chronicles 14.8-17]] and
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]].
+Source: stored WEB 2 Samuel 5:12, 19–25; 1 Chronicles 14:2, 7, 10–17.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -913,6 +927,9 @@ Obed-Edom's house (13:14). See
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2–14; first *Yahweh our God* in 1
   Chronicles (13:2), sole *God Yahweh* in stored WEB (13:6, *that sits above the cherubim, that is
   called by the Name*), *God* across narrative prose, and *Yahweh* for anger, breach, and blessing.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:2, 7, 10–17; *God* six times in
+  the Philistine battles against 2 Samuel 5's *Yahweh*, framed by three *Yahweh* notices (14:2, 10,
+  17), beside *Beeliada* and *Baal Perazim*.
 
 ## Related themes
 

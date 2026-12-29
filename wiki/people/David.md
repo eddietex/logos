@@ -1646,7 +1646,7 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 4, 6, 7, 9, and 10–13
+## In 1 Chronicles 4, 6, 7, 9, and 10–14
 
 In chapter 4 David appears once as the chronological limit of Simeon's southern cities: *These were
 their cities until David's reign* (4:31; compare 1 Samuel 27:6; 30:26–31). In chapter 6 he appears
@@ -1728,9 +1728,25 @@ when Uzza is struck at *Chidon's threshing floor* *because he put his hand on th
 (preceding *Baal Perazim* in 14:11), is *afraid of God* (*How can I bring God's ark home to me?*,
 first of four *afraid* in 1 Chronicles), and turns the ark aside for three months to
 [[Obed-Edom (the Gittite)]]'s house, where Yahweh blesses Obed-Edom's house and *all that he had*
-(13:6–14). Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14; 14:11;
-21:7, 30; 27:24; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+(13:6–14). In [[David's House and the Philistines Defeated]] (14:1–17) — placed during the ark's
+pause rather than before chapter 13 — [[Hiram (king of Tyre)]] sends cedar, masons, and
+carpenters *to build him a house* (14:1), and *David perceived that Yahweh had established him
+king over Israel; for his kingdom was exalted on high, for his people Israel's sake* (14:2; sole
+*perceived* and first of two *exalted* in 1 Chronicles before 29:11). Taking *more wives at
+Jerusalem* (dropping Samuel's *concubines*), he fathers thirteen named sons (*Shammua* through
+*Beeliada* and *Eliphelet*, 14:3–7). When the Philistines hear he was anointed *over all Israel*
+and raid [[The Valley of Rephaim]] twice, David *went out against them* (no stronghold retreat),
+*inquired of God* twice (14:10, 14 — the only two answered royal inquiries in 1 Chronicles),
+defeats them at [[Baal Perazim]] (*God has broken my enemies by my hand*, reversing 2 Samuel's
+order with *Perez Uzza*), commands *their gods* *burned with fire* (14:12 — first of two *fire*
+occurrences in 1 Chronicles, obeying Deuteronomy 7:5, 25), obeys God's mulberry-tree flank order
+*as God commanded him* from [[Gibeon]] to [[Gezer]] (14:14–16), and closes the chapter with a
+verdict unique to Chronicles: *The fame of David went out into all lands; and Yahweh brought the
+fear of him on all nations* (14:17 — first *nations*, first of two *fame* before 22:5, and first
+of two *fear*/*feared* before 16:25). Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
+14:1–17; 16:25; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 1 Samuel 14:18; 25:1; 27:6;
+30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -1966,6 +1982,12 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   act (before chapter 14), gathers all Israel from Shihor to Hamath, plays *before God*, is
   *displeased* at Yahweh's breach against Uzza, names *Perez Uzza*, fears God, and turns the ark
   aside to Obed-Edom's house — 1 Chronicles 13:1–14, [[The Ark Brought from Kiriath Jearim]].
+- Receives Hiram's cedar, masons, and carpenters; perceives Yahweh established him *for his people
+  Israel's sake*; takes more wives at Jerusalem and fathers thirteen named sons; inquires of God
+  twice against the Philistines in the valley of Rephaim, defeats them at Baal Perazim, commands
+  *their gods* burned with fire, obeys God's mulberry-tree signal from Gibeon to Gezer, and gains
+  fame into all lands with Yahweh's fear on all nations — 1 Chronicles 14:1–17,
+  [[David's House and the Philistines Defeated]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2199,6 +2221,12 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   assembly of Israel* to bring up *God Yahweh's ark* as his first royal act; plays before God with
   songs and trumpets; displeased and afraid after Uzza's death; names *Perez Uzza* and turns the
   ark aside to Obed-Edom's house.
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:1–17; Hiram's cedar and
+  craftsmen, *perceived* Yahweh established him *for his people Israel's sake*, *more wives at
+  Jerusalem* (no concubines) and thirteen sons (*Beeliada*), *went out against* the Philistines,
+  inquires of God twice (only answered royal inquiries in 1 Chronicles), *God has broken my enemies
+  by my hand*, commands *their gods* burned with fire, obeys from Gibeon to Gezer, and fame/fear
+  over all nations.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

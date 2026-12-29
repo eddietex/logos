@@ -13,6 +13,9 @@ tags: [connection]
   established, nor will your kingdom.* Stored WEB.
 - [[David Takes Jerusalem]] — **2 Samuel 5:12** — *David perceived that Yahweh had established him king over Israel,
   and that he had exalted his kingdom for his people Israel's sake.* Stored WEB.
+- [[David's House and the Philistines Defeated]] — **1 Chronicles 14:2** — *David perceived that
+  Yahweh had established him king over Israel; for his kingdom was exalted on high, for his people
+  Israel's sake.* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16** (stored WEB) — *I will establish his kingdom … I will establish the throne of
   his kingdom forever … Your throne will be established forever.*
 - [[David's Charge to Solomon]] — **1 Kings 2:12** (stored WEB); **2:24** ([[The Death of Adonijah]]); **2:45–46** ([[The Death of Shimei]]) — *his kingdom was firmly established* … *Yahweh lives,
@@ -89,3 +92,15 @@ nāḵônâ bəyaḏ-šəlōmōh*, 2:46). With 2:12, *his kingdom was firmly est
 2:13–46: established before them, established after. Only 2:46 says *in the hand of* (*bəyaḏ*). See
 [[Kingship and Empire]]. Source: stored WEB 2 Samuel 7:16; 1 Kings 2:12, 45–46. Hebrew WLC (OpenScriptures morphhb),
 2026-12-10.
+
+### 1 Chronicles 14:2 now ingested
+
+[[David's House and the Philistines Defeated]] carries 2 Samuel 5:12 into Chronicles after the
+ark's first journey (13:1–14): *David perceived that Yahweh had established him king over Israel;
+for his kingdom was exalted on high, for his people Israel's sake* (14:2). Chronicles keeps
+*Yahweh* (one of only three *Yahweh* occurrences in chapter 14, framing the chapter with 14:10 and
+14:17), makes *perceived* a hapax in the book, and shifts 2 Samuel's active *he had exalted his
+kingdom* to passive *for his kingdom was exalted on high* — the first of only two occurrences of
+*exalted* in stored WEB 1 Chronicles, answered at the book's close when David returns both nouns to
+God: *Yours is the kingdom, Yahweh, and you are exalted as head above all* (29:11). Source: stored
+WEB 2 Samuel 5:12; 1 Chronicles 14:2, 10, 17; 29:11.

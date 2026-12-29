@@ -887,6 +887,19 @@ third of four *according to Yahweh's word* clauses in 1 Chronicles (11:3, 10; 12
 [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB
 1 Chronicles 10:14; 11:3, 10; 12:23; 15:15.
 
+### Established for Israel's sake and God going out before David — 1 Chronicles 14:2, 15, 17
+
+[[David's House and the Philistines Defeated]] traces every rise in David's standing directly to
+God's initiative: after Hiram's embassy, *David perceived that Yahweh had established him king
+over Israel; for his kingdom was exalted on high, for his people Israel's sake* (14:2 — passive
+*was exalted on high*, naming the people as the purpose of the throne); before the second victory,
+*God has gone out before you to strike the army of the Philistines* (14:15); and at the chapter's
+close, *Yahweh brought the fear of him on all nations* (14:17). See
+[[Established King over Israel - Saul, David, and Solomon]],
+[[Yahweh Has Gone Out Before You - Judges 4.14, 1 Samuel 8.20, and 2 Samuel 5.24]], and
+[[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
+stored WEB 2 Samuel 5:12, 24; 1 Chronicles 14:2, 15, 17.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1139,6 +1152,9 @@ third of four *according to Yahweh's word* clauses in 1 Chronicles (11:3, 10; 12
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:23; Israel's armed tribes come to Hebron *to
   turn the kingdom of Saul to him, according to Yahweh's word* (third of four *according to
   Yahweh's word* clauses in 1 Chronicles, carrying out Yahweh's turn of 10:14).
+- [[David's House and the Philistines Defeated]] — 1 Chronicles 14:2, 15, 17; David perceives
+  Yahweh established him and exalted his kingdom *for his people Israel's sake*, *God has gone out
+  before you* at the mulberry trees, and *Yahweh brought the fear of him on all nations*.
 
 ## Related themes
 
