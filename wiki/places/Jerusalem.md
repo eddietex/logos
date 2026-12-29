@@ -641,11 +641,13 @@ Closing the five clan blocks of Beriah, Elpaal, Shimei, Shashak, and Jeroham in
 [[The Sons of Benjamin and the House of Saul]], Chronicles states: *These were heads of fathers'
 households throughout their generations, chief men. These lived in Jerusalem* (1 Chronicles 8:28).
 Four verses later, after introducing *the father of Gibeon*, the text adds of Mikloth and Shimeah:
-*They also lived with their brothers in Jerusalem, near their brothers* (8:32; repeated at 9:38).
-Where Joshua 18:28 places Jerusalem in Benjamin's lot and Judges 1:21 notes Benjamin's failure to
-drive out the Jebusites, Chronicles records substantial Benjamite settlement inside Jerusalem
-before chapter 9's post-exilic Jerusalem register (9:3, 7–9). Source: stored WEB Joshua 18:28;
-Judges 1:21; 1 Chronicles 8:28, 32; 9:3, 7–9, 38.
+*They also lived with their brothers in Jerusalem, near their brothers* (8:32; repeated with
+*Shimeam* in [[Saul's Line at Gibeon]], 9:38, linking Saul's Gibeonite clan back to Jerusalem
+right after 9:1–34's resettlement register). Where Joshua 18:28 places Jerusalem in Benjamin's lot
+and Judges 1:21 notes Benjamin's failure to drive out the Jebusites, Chronicles records
+substantial Benjamite settlement inside Jerusalem before chapter 9's post-exilic Jerusalem
+register (9:3, 7–9). Source: stored WEB Joshua 18:28; Judges 1:21; 1 Chronicles 8:28, 32; 9:3,
+7–9, 38.
 
 ### Post-exilic resettlement and continuous sanctuary watch — 1 Chronicles 9:1–34
 
@@ -781,6 +783,8 @@ These lived at Jerusalem* (9:34). See [[Those Who Dwelt in Jerusalem]] and
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:3, 34; post-exilic resettlement heading naming
   Judah, Benjamin, Ephraim, and Manasseh (only Judah and Benjamin listed), 1,760 priests, Levites,
   212 Korahite gatekeepers, and day-and-night singers; closing colophon *These lived at Jerusalem*.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:38; Mikloth and Shimeam's Gibeonite branch *also lived
+  with their brothers in Jerusalem, near their brothers*.
 
 ## Related places
 

@@ -266,9 +266,10 @@ credits *Shemed* son of Elpaal with building two neighboring western towns: *who
 with its towns* (8:12; both [[Ono]] and [[Lod]] recur as post-exilic Benjamite centers in
 Ezra–Nehemiah beside [[Ge Harashim]]). The chapter then locates forty-eight Benjamite clan heads
 inside [[Jerusalem]] (*These lived in Jerusalem*, 8:28), names *the father of Gibeon* living in
-[[Gibeon]] (8:29), and adds that Mikloth's branch *also lived with their brothers in Jerusalem,
-near their brothers* (8:32). See [[The Sons of Benjamin and the House of Saul]]. Source: stored WEB
-1 Chronicles 7:24; 8:12, 28–32.
+[[Gibeon]] (8:29; named [[Jeiel (father of Gibeon)]] in [[Saul's Line at Gibeon]], 9:35), and adds
+that Mikloth's branch *also lived with their brothers in Jerusalem, near their brothers* (8:32;
+repeated at 9:38). See [[The Sons of Benjamin and the House of Saul]] and
+[[Saul's Line at Gibeon]]. Source: stored WEB 1 Chronicles 7:24; 8:12, 28–32; 9:35, 38.
 
 ### Cities, villages, and Jerusalem resettled around God's house — 1 Chronicles 9:2–3, 16, 22, 25, 34
 
@@ -350,6 +351,8 @@ city. Source: stored WEB 1 Chronicles 8:28; 9:1–34.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:2–3, 16, 22, 25, 34; *first inhabitants* in
   their cities and [[Jerusalem]], Netophathite villages, seven-day village-to-temple rotations,
   and resident singers.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35, 38; [[Jeiel (father of Gibeon)]] lives in [[Gibeon]]
+  while Mikloth's branch lives *with their brothers in Jerusalem, near their brothers*.
 
 ## Related themes
 

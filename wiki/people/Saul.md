@@ -808,24 +808,27 @@ with the Hagrites, who fell by their hand; and they lived in their tents through
 and Chronicles does not say whether Saul led it or merely reigned when Reuben fought it. See
 [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:10; 1 Samuel 14:47–48.
 
-### Saul's Gibeonite pedigree and ten-generation posterity — 1 Chronicles 8:29–40
+### Saul's Gibeonite pedigree and ten-generation posterity — 1 Chronicles 8:29–40; 9:35–44
 
-At the climax of Benjamin's second genealogy ([[The Sons of Benjamin and the House of Saul]]),
+At the climax of Benjamin's second genealogy ([[The Sons of Benjamin and the House of Saul]]) and
+again at the close of chapters 1–9 directly ahead of Mount Gilboa ([[Saul's Line at Gibeon]]),
 Chronicles introduces Saul's royal house before narrating his death in chapter 10. Four explicit
 divergences from 1–2 Samuel stand out: (1) *Ner became the father of Kish. Kish became the father
-of Saul* (8:33), making [[Ner]] Saul's grandfather rather than his uncle (against 1 Samuel 9:1;
-14:50–51, where Kish and Ner are brothers, both sons of [[Abiel (father of Kish)]]); (2) Saul's
-ancestral seat is [[Gibeon]] (*The father of Gibeon, whose wife's name was Maacah, lived in
-Gibeon*, 8:29 — named *Jeiel* in 9:35) rather than [[Gibeah (Benjamin)]] (*Gibeah of Saul*); (3)
-Saul's four sons are listed as *Jonathan, Malchishua, Abinadab, and Eshbaal* (8:33 — *Malchishua*
-second, preserving *-baal* for [[Ishbosheth]], omitting [[Ishvi (son of Saul)]], daughters
-[[Merab]] and [[Michal]], and Rizpah's sons); and (4) through Jonathan's son *Merib Baal*
+of Saul* (8:33; 9:39), making [[Ner]] Saul's grandfather rather than his uncle (against 1 Samuel
+9:1; 14:50–51, where Kish and Ner are brothers, both sons of [[Abiel (father of Kish)]]; 9:36 also
+lists *Kish* and *Ner* as brothers under [[Jeiel (father of Gibeon)]]); (2) Saul's ancestral seat
+is [[Gibeon]] (*The father of Gibeon* unnamed at 8:29, named *Jeiel the father of Gibeon* at 9:35)
+rather than [[Gibeah (Benjamin)]] (*Gibeah of Saul*); (3) Saul's four sons are listed as
+*Jonathan, Malchishua, Abinadab, and Eshbaal* (8:33; 9:39 — *Malchishua* second, preserving
+*-baal* for [[Ishbosheth]], omitting [[Ishvi (son of Saul)]], daughters [[Merab]] and [[Michal]],
+and Rizpah's sons); and (4) through Jonathan's son *Merib Baal*
 ([[Mephibosheth (son of Jonathan)]]) and *Micah* ([[Mica (son of Mephibosheth)]]), Chronicles
-traces Saul's line ten further generations to *Azel*'s six sons and *Eshek* / *Ulam*'s 150 mighty
-archers (8:34–40). See
+traces Saul's line ten further generations to *Azel*'s six sons (8:34–38; 9:40–44 — set just six
+verses ahead of 10:6's *all his house died together*) and, in chapter 8, *Eshek* / *Ulam*'s 150
+mighty archers (8:39–40). See
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]]
 and [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]].
-Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 1 Samuel 9:1; 14:49–51; 2 Samuel 9:12; 21:1–14.
+Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 10:6; 1 Samuel 9:1; 14:49–51; 2 Samuel 9:12; 21:1–14.
 
 ## Timeline / key events
 
@@ -943,7 +946,9 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 1 Samuel 9:1; 14:49–51; 
 - Genealogical climax of Benjamin: *Ner became the father of Kish. Kish became the father of Saul*;
   four sons (*Jonathan, Malchishua, Abinadab, and Eshbaal*); line traced ten generations through
   *Merib Baal* and *Micah* to 150 archers — 1 Chronicles 8:29–40,
-  [[The Sons of Benjamin and the House of Saul]].
+  [[The Sons of Benjamin and the House of Saul]]; repeated from [[Jeiel (father of Gibeon)]]
+  through Azel's six sons directly before Mount Gilboa — 1 Chronicles 9:35–44,
+  [[Saul's Line at Gibeon]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -1018,6 +1023,9 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 1 Samuel 9:1; 14:49–51; 
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33–40; Gibeon pedigree
   (*Ner→Kish→Saul*), four sons including *Eshbaal*, and ten generations through *Merib Baal* and
   *Micah* to Ulam's 150 archers.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; second copy of the Gibeon pedigree under
+  [[Jeiel (father of Gibeon)]], closing chapters 1–9 on Azel's six sons six verses before 10:6's
+  *all his house died together*.
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)
@@ -1048,6 +1056,7 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44; 1 Samuel 9:1; 14:49–51; 
 - [[Ahinoam (wife of Saul)]] — his wife, daughter of [[Ahimaaz (father of Ahinoam)]] (14:50)
 - [[Abner]] — captain of his army, son of [[Ner]] (14:50–51)
 - [[Abiel (father of Kish)]] — his grandfather (9:1; 14:51)
+- [[Jeiel (father of Gibeon)]] — heads Saul's Gibeonite house in 1 Chronicles 8:29; 9:35
 - [[Amalek]] — whom he struck (14:48)
 - [[Agag]] — the Amalekite king he takes alive and spares (15:8–9, 20)
 - [[Kenites]] — whom he warns away from Amalek for their kindness (15:6)

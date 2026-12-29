@@ -848,9 +848,10 @@ the father of children in the field of Moab, after he had sent them away. Hushim
 wives* (using *šālaḥ*, *send away*, the vocabulary of divorce), yet verse 9 lists seven sons *By
 Hodesh his wife* (without stating whether *Hodesh* is a new wife in Moab or another name for
 *Baara*) and verse 11 still lists two sons *By Hushim*. Later in the chapter, *The father of
-Gibeon, whose wife's name was Maacah* (8:29; repeated at 9:35) names the matriarch of Saul's
-Gibeonite clan. See [[The Sons of Benjamin and the House of Saul]]. Source: stored WEB 1 Chronicles
-8:8–11, 29; 9:35.
+Gibeon, whose wife's name was Maacah* (8:29; repeated as *Jeiel the father of Gibeon, whose wife's
+name was Maacah* in [[Saul's Line at Gibeon]], 9:35) names the matriarch of Saul's Gibeonite clan.
+See [[The Sons of Benjamin and the House of Saul]] and [[Saul's Line at Gibeon]]. Source: stored
+WEB 1 Chronicles 8:8–11, 29; 9:35.
 
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
@@ -1134,6 +1135,8 @@ Gibeonite clan. See [[The Sons of Benjamin and the House of Saul]]. Source: stor
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:8–11, 29; Shaharaim sends away
   *Hushim and Baara* yet fathers sons by *Hodesh* and *Hushim*; *Maacah* named as wife of Gibeon's
   father.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35; *Jeiel the father of Gibeon, whose wife's name
+  was Maacah*, repeating the matriarch of Saul's Gibeonite house.
 
 ## Related themes
 

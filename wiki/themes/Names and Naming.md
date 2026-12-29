@@ -872,10 +872,12 @@ internal irregularities and cross-gender/cross-nation homonyms: *Gera* appears t
 nine sons (8:3, 5), *Hushim* is a woman's name (8:8, 11, against Dan's son in Genesis 46:23),
 Shaharaim's Moab-born sons include *Mesha* and *Malcam* (8:9), Benjamite *Beriah* routing Gath
 (8:13) echoes [[Beriah (son of Ephraim)]] in 7:23, and Jerusalem heads include a male *Athaliah*
-and an *Elijah* (8:26–27). Third, verses 29–38 reappear one chapter later (9:35–44) with nine
-name/omission shifts (unnamed *father of Gibeon* vs. *Jeiel*; *Ner* and *Mikloth* absent at
-8:30–31; *Zecher*/*Zechariah*; *Shimeah*/*Shimeam*; *Tarea*/*Tahrea*; *Jehoaddah*/*Jarah*;
-*Raphah*/*Rephaiah*). See
+and an *Elijah* (8:26–27). Third, verses 29–38 reappear one chapter later ([[Saul's Line at Gibeon]], 9:35–44) with nine
+exact name/omission shifts: unnamed *father of Gibeon* vs. [[Jeiel (father of Gibeon)]]; *Ner* and
+*Mikloth* absent at 8:30–31 and restored at 9:36–37 (creating an internal *Kish*/*Ner*
+brother-vs.-father wrinkle between 9:36 and 9:39); *Zecher*/*Zechariah*; *Shimeah*/*Shimeam*;
+*Tarea*/*Tahrea*; *Jehoaddah*/*Jarah*; *Raphah*/*Rephaiah*; *All these*/*These*; and 8:39–40
+omitted. See
 [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]]
 and [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 Source: stored WEB 1 Chronicles 8:1–40; 9:35–44; 2 Samuel 2:8; 4:4; 11:21.
@@ -1147,6 +1149,9 @@ Source: stored WEB 1 Chronicles 8:1–40; 9:35–44; 2 Samuel 2:8; 4:4; 11:21.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40; *-baal* forms (*Baal*,
   *Eshbaal*, *Merib Baal*) kept against 2 Samuel's *-bosheth*, *Gera* twice, female *Hushim*,
   *Mesha*/*Malcam*, male *Athaliah* and *Elijah*, and nine shifts against 9:35–44.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; [[Jeiel (father of Gibeon)]] named, *Ner* and
+  *Mikloth* restored, *Zechariah*/*Shimeam*/*Tahrea*/*Jarah*/*Rephaiah* shifts, and *-baal* forms
+  preserved again directly before chapter 10.
 
 ## Related themes
 

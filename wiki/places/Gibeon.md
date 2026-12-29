@@ -103,17 +103,18 @@ names no place and no dream; Gibeon is where the first was. Chronicles' parallel
 [[Yahweh Appears to Solomon Again - 1 Kings 9.1-9 and 2 Chronicles 7.11-22]]. Source: stored WEB 1 Kings 3:5; 9:2.
 2 Chronicles 7:12 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
-### *The father of Gibeon* and the roots of Saul's house — 1 Chronicles 8:29–33
+### *Jeiel the father of Gibeon* and the roots of Saul's house — 1 Chronicles 8:29–33; 9:35–39
 
-In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:29–33, repeated at 9:35–39),
-*The father of Gibeon, whose wife's name was Maacah, lived in Gibeon* (unnamed in 8:29; named
-*Jeiel the father of Gibeon* in 9:35), heading the Benjamite clan that introduces [[Ner]],
-[[Kish (father of Saul)]], and [[Saul]]. **Geographical tension with Samuel flagged:** 1–2 Samuel
-consistently roots Saul in [[Gibeah (Benjamin)]] (*Gibeah of Saul*, 1 Samuel 10:26; 11:4; 15:34;
-22:6; 2 Samuel 21:6) and portrays [[The Gibeonites]] as the Hivite community whom Saul bloodily
-attacked (2 Samuel 21:1–2), whereas Chronicles anchors Saul's ancestral house in Gibeon without
-mentioning Gibeah. (Compare also 1 Chronicles 6:60, which omits Gibeon from Benjamin's priestly
-cities against Joshua 21:17.) See
+In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:29–33) and
+[[Saul's Line at Gibeon]] (9:35–39), [[Jeiel (father of Gibeon)]] (*The father of Gibeon*, unnamed
+in 8:29; named *Jeiel the father of Gibeon* in 9:35) and his wife *Maacah* live in Gibeon,
+heading the Benjamite clan that introduces [[Ner]], [[Kish (father of Saul)]], and [[Saul]] —
+repeated directly ahead of Mount Gilboa at the close of chapters 1–9. **Geographical tension with
+Samuel flagged:** 1–2 Samuel consistently roots Saul in [[Gibeah (Benjamin)]] (*Gibeah of Saul*,
+1 Samuel 10:26; 11:4; 15:34; 22:6; 2 Samuel 21:6) and portrays [[The Gibeonites]] as the Hivite
+community whom Saul bloodily attacked (2 Samuel 21:1–2), whereas Chronicles anchors Saul's
+ancestral house in Gibeon without mentioning Gibeah. (Compare also 1 Chronicles 6:60, which omits
+Gibeon from Benjamin's priestly cities against Joshua 21:17.) See
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 Source: stored WEB 1 Chronicles 6:60; 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Samuel 21:1–6; Joshua
 21:17.
@@ -137,6 +138,9 @@ Source: stored WEB 1 Chronicles 6:60; 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Sa
 - [[Yahweh Appears to Solomon Again]] — 1 Kings 9:2; recalled as the place of the first appearance.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:29–33; seat of *The father of
   Gibeon* and his wife *Maacah*, anchoring Saul's lineage (against Samuel's [[Gibeah (Benjamin)]]).
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–39; seat of [[Jeiel (father of Gibeon)]] and
+  *Maacah*, repeating Saul's lineage directly ahead of Mount Gilboa (against Samuel's
+  [[Gibeah (Benjamin)]]).
 
 ## Related places
 - [[Chephirah]]
@@ -155,5 +159,6 @@ Source: stored WEB 1 Chronicles 6:60; 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Sa
 - Solomon offers a thousand burnt offerings; Yahweh appears to him in a dream — 1 Kings 3:4–15,
   [[Solomon Asks for Wisdom]]
 - Recalled when Yahweh appears to Solomon *the second time* — 1 Kings 9:2, [[Yahweh Appears to Solomon Again]]
-- Ancestral seat of *The father of Gibeon* and the clan of [[Saul]] in Benjamin's genealogy —
-  1 Chronicles 8:29–33, [[The Sons of Benjamin and the House of Saul]]
+- Ancestral seat of [[Jeiel (father of Gibeon)]] and the clan of [[Saul]] in Chronicles'
+  genealogy — 1 Chronicles 8:29–33, [[The Sons of Benjamin and the House of Saul]], and 9:35–39,
+  [[Saul's Line at Gibeon]]

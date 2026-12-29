@@ -612,14 +612,17 @@ follows, Chronicles preserves two named sisters (*Serah was their sister*, 7:30;
 sister*, 7:32) and links *Helem his brother* (7:35). See [[Ephraim and Asher]]. Source: stored WEB
 1 Chronicles 7:22, 30, 32, 35; Job 42:11.
 
-### Living *with their brothers in Jerusalem, near their brothers* — 1 Chronicles 8:32, 39
+### Living *with their brothers in Jerusalem, near their brothers* — 1 Chronicles 8:32, 39; 9:36, 38
 
-In Benjamin's Gibeonite register ([[The Sons of Benjamin and the House of Saul]]), Mikloth and
-Shimeah's branch of Saul's clan *also lived with their brothers in Jerusalem, near their brothers*
-(8:32, repeated verbatim at 9:38) — doubling *brothers* to underscore kinship dwelling together in
-the shared capital. At the end of the chapter, Saul's surviving line splits across two brothers:
-*Azel* (six sons, 8:38) and *Eshek his brother* (father of *Ulam*, whose descendants number 150
-archers, 8:39–40). Source: stored WEB 1 Chronicles 8:32, 38–40; 9:38.
+In Benjamin's Gibeonite register ([[The Sons of Benjamin and the House of Saul]]) and its second
+copy at the close of chapter 9 ([[Saul's Line at Gibeon]]), Mikloth and Shimeah/Shimeam's branch
+of Saul's clan *also lived with their brothers in Jerusalem, near their brothers* (8:32; 9:38) —
+doubling *brothers* to underscore kinship dwelling together in the shared capital. In 9:36, *Kish*
+and *Ner* also stand side by side as brothers among [[Jeiel (father of Gibeon)]]'s ten sons right
+before 9:39 makes *Ner* Kish's father; while chapter 8 ends by splitting Saul's surviving line
+across two brothers, *Azel* (six sons, 8:38) and *Eshek his brother* (father of *Ulam*, 150
+archers, 8:39–40), chapter 9 stops at Azel without naming Eshek. Source: stored WEB 1 Chronicles
+8:32, 38–40; 9:36, 38–44.
 
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
@@ -787,6 +790,9 @@ archers, 8:39–40). Source: stored WEB 1 Chronicles 8:32, 38–40; 9:38.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:32, 39; Mikloth's house lives
   *with their brothers in Jerusalem, near their brothers*; *Eshek his brother* extends Saul's line
   alongside Azel.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:36, 38; Mikloth and Shimeam live *with their brothers
+  in Jerusalem, near their brothers* (repeating 8:32 without 8:39's *Eshek*), while *Kish* and
+  *Ner* stand as brothers under [[Jeiel (father of Gibeon)]] three verses before 9:39.
 
 ## Related themes
 

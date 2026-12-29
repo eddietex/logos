@@ -22,9 +22,9 @@ gone, the one male of Saul's line through Jonathan that the narrative names is a
 [[The Murder of Ishbosheth]].
 
 **The name.** *Məp̄îḇōšeṯ* in 2 Samuel; in [[The Sons of Benjamin and the House of Saul]] (1
-Chronicles 8:34; repeated at 9:40), Chronicles names Jonathan's son ***Merib Baal*** (stored WEB;
-*mərîḇ baʿal*, WLC 8:34). The same exchange of *bōšeṯ*, *shame*, for *baʿal* is recorded on
-[[Ishbosheth]]'s page (*Eshbaal*) and in
+Chronicles 8:34) and [[Saul's Line at Gibeon]] (9:40), Chronicles names Jonathan's son ***Merib
+Baal*** (stored WEB; *mərîḇ baʿal*, WLC 8:34). The same exchange of *bōšeṯ*, *shame*, for *baʿal*
+is recorded on [[Ishbosheth]]'s page (*Eshbaal*) and in
 [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]];
 the wiki records both forms and does not decide which he bore.
 
@@ -119,16 +119,17 @@ and the chapter does not say where it falls in his story; its last mention of hi
 Source: stored WEB 1 Samuel 15:9; 20:15, 42; 24:21–22; 2 Samuel 12:4; 19:30; 21:6–8. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
-### *Merib Baal became the father of Micah* — 1 Chronicles 8:34–40
+### *Merib Baal became the father of Micah* — 1 Chronicles 8:34–40; 9:40–44
 
-In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:34–40; repeated through Azel in
-9:40–44), *Merib Baal* is named as Jonathan's sole son and the link through whom Saul's entire
-subsequent house survives: *Merib Baal became the father of Micah* ([[Mica (son of Mephibosheth)]]),
-whose descendants run ten generations to *Azel*'s six sons and *Eshek* / *Ulam*'s 150 mighty
-archers. Chronicles mentions neither his lameness nor David's table, preserving instead the long
-vitality of the covenant-spared line. See
+In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:34–40) and
+[[Saul's Line at Gibeon]] (9:40–44), *Merib Baal* is named as Jonathan's sole son and the link
+through whom Saul's entire subsequent house survives: *Merib Baal became the father of Micah*
+([[Mica (son of Mephibosheth)]]), whose descendants run ten generations to *Azel*'s six sons
+(8:35–38; 9:41–44 — placed six verses before 10:6's *all his house died together*) and, in chapter
+8, *Eshek* / *Ulam*'s 150 mighty archers (8:39–40). Chronicles mentions neither his lameness nor
+David's table, preserving instead the long vitality of the covenant-spared line. See
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
-Source: stored WEB 1 Chronicles 8:34–40; 9:40–44.
+Source: stored WEB 1 Chronicles 8:34–40; 9:40–44; 10:6.
 
 ## Timeline / key events
 - Five years old when the news of Saul's and Jonathan's deaths comes from Jezreel; dropped by his nurse in flight and
@@ -142,7 +143,8 @@ Source: stored WEB 1 Chronicles 8:34–40; 9:40–44.
 - Spared when seven of Saul's descendants are handed to the Gibeonites, *because of Yahweh's oath* — 2 Samuel 21:7.
   [[The Gibeonites Avenged]]
 - Named *Merib Baal*, sole son of Jonathan and father of *Micah*, heading a ten-generation Saulide
-  lineage — 1 Chronicles 8:34–40, [[The Sons of Benjamin and the House of Saul]].
+  lineage — 1 Chronicles 8:34–40, [[The Sons of Benjamin and the House of Saul]], and 9:40–44,
+  [[Saul's Line at Gibeon]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24–30; unwashed *from the day the king departed*; *my servant deceived me*; *you and Ziba
@@ -154,6 +156,8 @@ Source: stored WEB 1 Chronicles 8:34–40; 9:40–44.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:7; *the king spared Mephibosheth … because of Yahweh's oath*.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:34; named *Merib Baal*, father of
   *Micah*, linking Jonathan to ten further generations of Saul's house.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:40–44; named *Merib Baal*, father of *Micah*, tracing
+  Jonathan's spared line to Azel's six sons directly before chapter 10.
 
 ## Related people
 - [[Jonathan (son of Saul)]] — his father

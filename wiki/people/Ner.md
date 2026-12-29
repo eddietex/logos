@@ -15,13 +15,15 @@ is Saul's father's brother, his *dôḏ* (WLC). The WEB's *Saul's uncle* in 14:5
 [[Saul's Wars and Household]].
 
 **Recorded, not resolved — Chronicles.** In [[The Sons of Benjamin and the House of Saul]] (1
-Chronicles 8:33, repeated at 9:39), Chronicles reads *Ner became the father of Kish. Kish became
-the father of Saul* (stored WEB). On that reading Ner is Saul's grandfather rather than his uncle,
-and neither [[Abiel (father of Kish)]] nor [[Abner]] is named. Adding an internal wrinkle, 8:30
-omits Ner from the sons of *the father of Gibeon* (who include a *Kish*), whereas 9:36 lists *Ner*
-between *Baal* and *Nadab* beside *Kish* as a son of *Jeiel the father of Gibeon*. The wiki records
-the contradiction with 1 Samuel 9:1 and 14:50–51 without harmonizing it. See
-[[Kish (father of Saul)]] and
+Chronicles 8:33) and [[Saul's Line at Gibeon]] (9:39), Chronicles reads *Ner became the father of
+Kish. Kish became the father of Saul* (stored WEB). On that reading Ner is Saul's grandfather
+rather than his uncle, and neither [[Abiel (father of Kish)]] nor [[Abner]] is named. Adding an
+internal wrinkle, 8:30 omits Ner from the sons of *the father of Gibeon* (who include a *Kish*),
+whereas 9:36 restores *Ner* between *Baal* and *Nadab* beside *Kish* as a son of
+[[Jeiel (father of Gibeon)]] — making *Kish* and *Ner* brothers three verses before 9:39 makes
+*Ner* the father of *Kish*. The wiki records both the internal 9:36 vs. 9:39 wrinkle and the
+contradiction with 1 Samuel 9:1 and 14:50–51 without harmonizing. See [[Kish (father of Saul)]]
+and
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 Whether Ner is the unnamed uncle of 10:14–16 is not said; see [[Saul's Uncle]].
 
@@ -46,7 +48,9 @@ stored WEB 2 Samuel 3:23–37.
 - Named in his son's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
 - Named in his son's patronymic in Joab's sentence — 1 Kings 2:32, [[Abiathar Banished and Joab Killed]].
 - Listed as father of Kish and grandfather of Saul (against 1 Samuel 9:1; 14:50–51) — 1 Chronicles
-  8:33, [[The Sons of Benjamin and the House of Saul]].
+  8:33, [[The Sons of Benjamin and the House of Saul]]; restored as fifth son of
+  [[Jeiel (father of Gibeon)]] beside *Kish* (9:36) and again named father of Kish (9:39) —
+  [[Saul's Line at Gibeon]].
 
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Abner the son of Ner*.
@@ -59,10 +63,14 @@ stored WEB 2 Samuel 3:23–37.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Abner the son of Ner*.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33; *Ner became the father of
   Kish* (omitted from Gibeon's son-list at 8:30, present in 9:36).
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:36, 39; restored as fifth son of
+  [[Jeiel (father of Gibeon)]] beside *Kish* (9:36) and again named *Ner became the father of Kish*
+  (9:39).
 
 ## Related people
 - [[Abner]] — his son
-- [[Abiel (father of Kish)]] — his father
+- [[Abiel (father of Kish)]] — his father (1 Samuel 14:51)
+- [[Jeiel (father of Gibeon)]] — his father in 1 Chronicles 9:36 (tension with 1 Samuel 14:51 left open)
 - [[Kish (father of Saul)]] — his brother by 14:51 with 9:1; his son by 1 Chronicles 8:33
 - [[Saul]] — his nephew, or by Chronicles his grandson
 - [[Saul's Uncle]] — perhaps he; the text does not say

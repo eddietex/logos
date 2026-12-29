@@ -386,6 +386,7 @@ Jerusalem* (8:28). Three internal details stand out:
 - [[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]]
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] (1 Chronicles 7:6–12, Benjamin's first genealogy)
 - [[Ephraim and Asher]] (1 Chronicles 7:21–24, Gath slaughter, Ephraim's Beriah, and Sheerah building Beth Horon)
+- [[Saul's Line at Gibeon]] (1 Chronicles 9:35–44, duplicate Gibeonite pedigree under [[Jeiel (father of Gibeon)]] with nine divergences)
 - [[Saul Comes to the Seer]] (1 Samuel 9:1, Kish son of Abiel)
 - [[Saul's Wars and Household]] (1 Samuel 14:49–51, Saul's sons and Ner as Abiel's son)
 - [[Ishbosheth Made King over Israel]] (2 Samuel 2:8, Ishbosheth)

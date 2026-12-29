@@ -237,13 +237,15 @@ lineage behind Haggai's word making Zerubbabel *as a signet* (Haggai 2:23). See
 Mirrored across the tribal genealogies beside David's post-exilic house (1 Chronicles 3:17–24),
 Chronicles refuses to let [[Saul]]'s lineage end in ruin. 2 Samuel leaves Jonathan's crippled son
 [[Mephibosheth (son of Jonathan)]] with a single *young son, whose name was Mica* (2 Samuel 9:12;
-spared at 21:7 when seven Saulides are hanged). In [[The Sons of Benjamin and the House of Saul]]
-(8:34–40), Chronicles carries *Merib Baal* and *Micah* across ten generations down to *Azel*'s six
-sons and *Ulam*'s 150 *mighty men of valor, archers* — showing that the covenant-spared line of
-Jonathan (1 Samuel 20:42) endured and multiplied long after the kingdom passed to David. See
+spared at 21:7 when seven Saulides are hanged). In [[The Sons of Benjamin and the House of Saul]] (8:34–40) and again at the close of chapters
+1–9 in [[Saul's Line at Gibeon]] (9:40–44 — placed just six verses ahead of 10:6's *all his house
+died together*), Chronicles carries *Merib Baal* and *Micah* across ten generations down to
+*Azel*'s six sons and (in chapter 8) *Ulam*'s 150 *mighty men of valor, archers* — showing that
+the covenant-spared line of Jonathan (1 Samuel 20:42) endured and multiplied long after the
+kingdom passed to David. See
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]]
 and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB
-1 Chronicles 3:17–24; 8:34–40; 1 Samuel 20:42; 2 Samuel 9:12; 21:7.
+1 Chronicles 3:17–24; 8:34–40; 9:40–44; 10:6; 1 Samuel 20:42; 2 Samuel 9:12; 21:7.
 
 ### Resettling Jerusalem immediately after exile — 1 Chronicles 9:1–34
 
@@ -400,6 +402,8 @@ day-and-night singers — standing unbroken across the exile. See
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1–34; immediately after Judah's Babylonian
   captivity (9:1), *the first inhabitants* settle their cities and Jerusalem (naming Judah,
   Benjamin, Ephraim, and Manasseh) with unbroken sanctuary worship day and night.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:40–44; Jonathan's covenant-spared line traced ten
+  generations to Azel's six sons directly on the threshold of 10:6's *all his house died together*.
 
 ## Related themes
 

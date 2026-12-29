@@ -43547,3 +43547,66 @@ bible-api.com (`translation=web`), 2026-12-28: Nehemiah 3:26; 11:1–24; Ezra 8:
 and *nəṯînîm* previously verified in WLC notes on [[Sin]] and
 [[Wholly Given - Netunim in Numbers and the Temple Servants]]). `scripts/link-check.sh` clean
 (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 9.35-44 — Saul's Line at Gibeon
+
+Unattended ingest (`/ingest auto`). Created passage page [[Saul's Line at Gibeon]] (1 Chronicles
+9:35–44), closing the nine-chapter genealogical prologue on the threshold of Mount Gilboa. Created
+one person page: [[Jeiel (father of Gibeon)]] (fulfilling the deferral from 8:1–40's ingest;
+unnamed at 8:29, named at 9:35, qualified against the multiple other *Jeiel*s in Chronicles and
+Ezra). Updated three existing connection pages:
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]],
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
+and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Updated eleven
+existing person pages: [[Ner]], [[Kish (father of Saul)]], [[Abiel (father of Kish)]], [[Saul]],
+[[Jonathan (son of Saul)]], [[Malchishua]], [[Abinadab (son of Saul)]], [[Ishbosheth]],
+[[Mephibosheth (son of Jonathan)]], [[Mica (son of Mephibosheth)]], and [[Benjamin]]. Updated
+three existing place pages: [[Gibeon]], [[Jerusalem]], and [[Gibeah (Benjamin)]]. Updated eight
+existing theme pages: [[Names and Naming]], [[Kingship and Empire]], [[Hope]], [[Remembrance]],
+[[Brotherhood]], [[The Names of God]], [[City and Civilization]], and [[Marriage]]. Added
+cross-reference to [[The Sons of Benjamin and the House of Saul]]. Updated book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (20 / 52); people (3 extended in A–E, 1 new row and 6 extended in F–M, 2
+extended in N–Z); places (3 extended); themes (8 extended); connections (2 extended in D–H, 1
+extended in I–N); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 704 passages,
+718 people, 731 places, 88 themes, 1566 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Nine exact divergences from 1 Chronicles 8:29–40.** Recorded side by side without smoothing:
+  (1) [[Jeiel (father of Gibeon)]] named at 9:35 vs. unnamed *The father of Gibeon* at 8:29;
+  (2) *Ner* restored at 9:36 vs. omitted at 8:30; (3) *Zechariah* and *Mikloth* at 9:37 vs.
+  *Zecher* (with *Mikloth* omitted) at 8:31; (4) *Shimeam* vs. *Shimeah* (9:38/8:32); (5) *Tahrea*
+  vs. *Tarea* (9:41/8:35); (6) *Jarah* vs. *Jehoaddah* (9:42/8:36); (7) *Rephaiah* vs. *Raphah*
+  (9:43/8:37); (8) *These* vs. *All these* (9:44/8:38); and (9) 8:39–40 (*Eshek*, *Ulam*'s 150
+  archers, and *All these were of the sons of Benjamin*) omitted from chapter 9.
+- **Internal *Kish*/*Ner* brother-vs.-father tension (9:36 vs. 9:39).** Restoring *Ner* to Jeiel's
+  ten sons in 9:36 places *Kish* and *Ner* side by side as brothers three verses before 9:39 states
+  *Ner became the father of Kish. Kish became the father of Saul*; flagged without harmonizing.
+- **Samuel vs. Chronicles divergences (9:35–40 vs. 1–2 Samuel).** [[Ner]] as Kish's father against
+  [[Abiel (father of Kish)]] as father of both Kish and Ner (1 Samuel 9:1; 14:50–51, with Abiel and
+  Abner absent; proposed Abiel/Jeiel identification reported, not adopted); [[Gibeon]] against
+  [[Gibeah (Benjamin)]] (*Gibeah of Saul*, 1 Samuel 10:26; 2 Samuel 21:6) and [[The Gibeonites]]'
+  grievance (2 Samuel 21:1–2); four sons putting [[Malchishua]] ahead of [[Abinadab (son of Saul)]]
+  (against 1 Samuel 31:2 and 1 Chronicles 10:2) while omitting [[Ishvi (son of Saul)]], daughters,
+  and Rizpah's sons; and *-baal* forms (*Baal*, *Eshbaal*, *Merib Baal*) kept against 2 Samuel's
+  *-bosheth*.
+- **Ten generations of survival six verses before *all his house died together* (9:40–44 vs.
+  10:6).** Jonathan's covenant-spared line through *Merib Baal* and *Micah* runs to *Azel*'s six
+  sons directly ahead of 10:6's Gilboa verdict (*all his house died together*, expanding 1 Samuel
+  31:6's *all his men*).
+- **Return to divine-name and tribal silence (9:35–44).** After 9:11–27 broke 122 verses of
+  divine-name silence, 9:35–44 names neither *Yahweh* nor *God* — nor *Israel* nor *Benjamin* —
+  while carrying dense *-el*, *-yah*, and *-baal* theophoric personal names.
+
+Judgment calls: boundary 9:35–44 kept as planned (opens after 9:34's Levitical Jerusalem colophon
+and ends on 9:44's sons of Azel directly ahead of 10:1's battle at Mount Gilboa). Title kept from
+plan; checked against all passage titles, no collision. Created [[Jeiel (father of Gibeon)]]
+(qualified against five other *Jeiel*s in 1 Chronicles and later books) and updated the three
+existing Saul-house / *-baal* / Jonathan-covenant connection pages rather than duplicating them.
+Left list-only genealogical figures without separate pages while distinguishing all homonyms on
+the passage page.
+
+Sources: stored WEB 1 Chronicles 2:39; 3:21, 23; 4:42; 5:5, 7; 6:60; 7:2, 8, 15–16; 8:14, 29–40;
+9:1–44; 10:1–14; 11:44; 15:18, 21; 16:5; 1 Samuel 9:1; 10:26; 11:4; 14:49–51; 15:34; 20:15, 42;
+22:6; 31:2, 6; 2 Samuel 2:8; 4:4; 9:6, 12; 21:1–14. WLC and Septuagint were not consulted directly
+in this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

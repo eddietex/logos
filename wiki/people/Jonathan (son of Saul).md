@@ -253,19 +253,20 @@ taken them from Beth Shan, and buries them *in the country of Benjamin in Zela, 
 [[The Gibeonites Avenged]] and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored
 WEB 1 Samuel 20:42; 31:10–13; 2 Samuel 1:23; 21:7, 12–14.
 
-### Ten generations through *Merib Baal* and *Micah* — 1 Chronicles 8:33–40
+### Ten generations through *Merib Baal* and *Micah* — 1 Chronicles 8:33–40; 9:39–44
 
-In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33–40; repeated through Azel in
-9:39–44), Jonathan stands first of Saul's four sons (*Jonathan, Malchishua, Abinadab, and
-Eshbaal*) and is the sole son whose posterity is traced: *The son of Jonathan was Merib Baal.
-Merib Baal became the father of Micah* (8:34), followed by ten generations down to *Azel*'s six
-sons and *Eshek* / *Ulam*'s 150 *mighty men of valor, archers* (8:35–40). Chronicles thereby supplies
-the genealogical sequel to Jonathan's covenant with David (*between my offspring and your
-offspring, forever*, 1 Samuel 20:42; kept in 2 Samuel 21:7) — closing on archers, echoing the bow
-of Jonathan (2 Samuel 1:22). See
+In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33–40) and
+[[Saul's Line at Gibeon]] (9:39–44), Jonathan stands first of Saul's four sons (*Jonathan,
+Malchishua, Abinadab, and Eshbaal*) and is the sole son whose posterity is traced: *The son of
+Jonathan was Merib Baal. Merib Baal became the father of Micah* (8:34; 9:40), followed by ten
+generations down to *Azel*'s six sons (8:35–38; 9:41–44 — placed just six verses before 10:6's
+*all his house died together*) and, in chapter 8, *Eshek* / *Ulam*'s 150 *mighty men of valor,
+archers* (8:39–40). Chronicles thereby supplies the genealogical sequel to Jonathan's covenant with
+David (*between my offspring and your offspring, forever*, 1 Samuel 20:42; kept in 2 Samuel 21:7) —
+closing chapter 8 on archers, echoing the bow of Jonathan (2 Samuel 1:22). See
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]]
 and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB
-1 Chronicles 8:33–40; 9:39–44; 1 Samuel 20:42; 2 Samuel 1:22; 21:7.
+1 Chronicles 8:33–40; 9:39–44; 10:6; 1 Samuel 20:42; 2 Samuel 1:22; 21:7.
 
 ## Timeline / key events
 
@@ -289,8 +290,8 @@ and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Sou
 - His oath spares his son; his bones moved from Jabesh to the tomb of Kish in Zela — 2 Samuel 21:7, 12–14.
   [[The Gibeonites Avenged]]
 - First of Saul's four sons in Chronicles; father of *Merib Baal*, whose line continues ten
-  generations to Azel's six sons and Ulam's 150 archers — 1 Chronicles 8:33–40,
-  [[The Sons of Benjamin and the House of Saul]].
+  generations to Azel's six sons and (in chapter 8) Ulam's 150 archers — 1 Chronicles 8:33–40,
+  [[The Sons of Benjamin and the House of Saul]], and 9:39–44, [[Saul's Line at Gibeon]].
 
 ## Appears in
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 6–7; the kindness shown *for Jonathan's sake*.
@@ -312,6 +313,8 @@ and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Sou
   the tomb of Kish.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33–34; first of Saul's four sons;
   father of *Merib Baal* (*Mephibosheth*), anchoring a ten-generation Saulide lineage.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:39–44; first of Saul's four sons; father of *Merib
+  Baal*, whose line runs to Azel's six sons six verses before Mount Gilboa.
 
 ## Related people
 - [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4), seated at David's table (9:13)

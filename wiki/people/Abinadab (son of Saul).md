@@ -18,11 +18,12 @@ son and of the man of Kiriath Jearim who kept the ark, hence the qualifier.
 
 **Recorded, not resolved — the lists of Saul's sons.** The summary of Saul's reign names *Jonathan,
 Ishvi, and Malchishua* (14:49) and has no Abinadab. In
-[[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33; repeated at 9:39), Chronicles
-names *Jonathan, Malchishua, Abinadab, and Eshbaal* (placing Abinadab third, after Malchishua), and
-1 Chronicles 10:2 repeats 1 Samuel 31:2's three slain sons. Whether Abinadab is the Ishvi of 14:49
-under another name, or a son that list leaves out, the text does not say. See
-[[Ishvi (son of Saul)]], [[The Death of Saul and His Sons]], and
+[[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33) and [[Saul's Line at Gibeon]]
+(9:39), Chronicles names *Jonathan, Malchishua, Abinadab, and Eshbaal* (placing Abinadab third,
+after Malchishua), while 1 Chronicles 10:2 repeats 1 Samuel 31:2's three slain sons (*Jonathan,
+Abinadab, and Malchishua*). Whether Abinadab is the Ishvi of 14:49 under another name, or a son
+that list leaves out, the text does not say. See [[Ishvi (son of Saul)]],
+[[The Death of Saul and His Sons]], and
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 
 Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 checked at bible-api.com
@@ -33,12 +34,14 @@ Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 
 - Found among Saul's three sons the next day; body fastened to the wall of Beth Shan with his father's, recovered,
   burned, and buried at Jabesh — 31:8, 10–13.
 - Listed third of Saul's four sons in Benjamin's genealogy — 1 Chronicles 8:33,
-  [[The Sons of Benjamin and the House of Saul]].
+  [[The Sons of Benjamin and the House of Saul]], and 9:39, [[Saul's Line at Gibeon]].
 
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 6, 8, 12–13; killed on Gilboa and buried at Jabesh.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33; third of Saul's four sons
   (*Jonathan, Malchishua, Abinadab, and Eshbaal*).
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:39; third of Saul's four sons directly ahead of Mount
+  Gilboa.
 
 ## Related people
 - [[Saul]] — his father

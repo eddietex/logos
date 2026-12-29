@@ -549,8 +549,12 @@ the covenant name (6:33–9:18), *Yahweh* returns three times in five verses ins
 gatekeeper section: *Yahweh's camp* (9:19), *Phinehas the son of Eleazar was ruler over them in
 time past, and Yahweh was with him* (9:20), and *the gates of Yahweh's house* (9:23). *Yahweh was
 with him* is the **first statement in 1 Chronicles of Yahweh's personal presence with an
-individual**, spoken of [[Phinehas (son of Eleazar)]] before it is spoken of David (11:9). Source:
-stored WEB 1 Chronicles 6:31–49; 7:1–9:27; 11:9.
+individual**, spoken of [[Phinehas (son of Eleazar)]] before it is spoken of David (11:9).
+Immediately afterward, [[Saul's Line at Gibeon]] (9:35–44) returns to silence on standalone divine
+names — naming neither *Yahweh* nor *God* (nor *Israel* nor *Benjamin*) across its ten verses —
+even as theophoric elements fill its personal names (*Jeiel*, *Zechariah*, *Jonathan*, *Rephaiah*,
+*Eleasah*, *Ishmael*, *Sheariah*, *Obadiah*; *Baal*, *Eshbaal*, *Merib Baal*). Source: stored WEB
+1 Chronicles 6:31–49; 7:1–9:44; 11:9.
 
 ## Key passages
 
@@ -831,6 +835,9 @@ stored WEB 1 Chronicles 6:31–49; 7:1–9:27; 11:9.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11, 13, 19–20, 23, 26–27; breaks 122 verses
   of divine-name silence (6:50–9:10) with *God's house* and 147 verses without *Yahweh* (6:33–9:18)
   with *Yahweh's camp*, *Yahweh was with him* (Phinehas — first in Chronicles), and *Yahweh's house*.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; neither *Yahweh* nor *God* named across the
+  ten-verse hinge into chapter 10, while *-el*, *-yah*, and *-baal* elements saturate the personal
+  names.
 
 ## Related themes
 

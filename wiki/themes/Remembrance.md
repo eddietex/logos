@@ -1017,6 +1017,16 @@ in 9:4–9, Chronicles keeps the full twelve-tribe horizon alive on the far side
 [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
 1 Chronicles 8:28; 9:1–34.
 
+### Two non-identical copies of Saul's house thirty-five verses apart — 1 Chronicles 9:35–44
+
+Immediately after 9:34's Jerusalem colophon, [[Saul's Line at Gibeon]] reproduces 8:29–38's
+Gibeonite pedigree of [[Saul]] as the closing hinge of chapters 1–9 before Mount Gilboa (10:1–14)
+— preserving all nine archival divergences (*Jeiel* named, *Ner* and *Mikloth* restored, five
+spelling shifts, *All* dropped, and 8:39–40 omitted) without smoothing either copy against the
+other. See
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Source: stored WEB 1 Chronicles 8:29–40; 9:35–44.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1364,6 +1374,9 @@ in 9:4–9, Chronicles keeps the full twelve-tribe horizon alive on the far side
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1, 22, 34; Chronicles' first royal-source
   citation (*written in the book of the kings of Israel*), village genealogies, and the closing
   seal of chapters 1–9.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; second archival copy of Saul's Gibeonite
+  pedigree preserved thirty-five verses after 8:29–40 with nine unsmoothed divergences, launching
+  into chapter 10.
 
 ## Related themes
 

@@ -2124,19 +2124,21 @@ chronicles of king David*. See [[Issachar, Benjamin, Naphtali, and Manasseh]] an
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 1 Chronicles 4:31;
 6:31; 7:2; 27:24.
 
-### Saul's royal house in Benjamin's register — 1 Chronicles 8:29–40
+### Saul's royal house in Benjamin's register and on the brink of Gilboa — 1 Chronicles 8:29–40; 9:35–44
 
 Just as Judah's genealogy crowns itself with David's royal house and carries it past the exile
 (1 Chronicles 3:1–24), Benjamin's expanded chapter culminates in the royal house of [[Saul]]
-(8:29–40, repeated through Azel in 9:35–44 right before Saul's death in chapter 10). Without
-narrating Saul's anointing, reign, or wars, Chronicles roots his line in [[Gibeon]], lists
-*Ner became the father of Kish. Kish became the father of Saul* and his four sons ending in
-*Eshbaal* (8:33), and traces ten generations through Jonathan's son *Merib Baal* and *Micah* down
-to Azel's six sons and Ulam's 150 archers (8:34–40) — recording that Israel's first royal house
-endured as a flourishing Benjamite clan long after it lost the throne. See
-[[The Sons of Benjamin and the House of Saul]] and
-[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
-Source: stored WEB 1 Chronicles 3:10–24; 8:29–40; 9:35–44.
+(8:29–40), and Chronicles repeats that pedigree through Azel at the close of chapters 1–9
+([[Saul's Line at Gibeon]], 9:35–44) directly on the threshold of Saul's death on Mount Gilboa
+(10:1–14). Without narrating Saul's anointing, reign, or wars, Chronicles roots his line in
+[[Gibeon]] under [[Jeiel (father of Gibeon)]], lists *Ner became the father of Kish. Kish became
+the father of Saul* and his four sons ending in *Eshbaal* (8:33; 9:39), and traces ten generations
+through Jonathan's son *Merib Baal* and *Micah* down to Azel's six sons (placed just six verses
+ahead of 10:6's *all his house died together*) and, in chapter 8, Ulam's 150 archers (8:34–40) —
+recording that Israel's first royal house endured as a flourishing Benjamite clan long after it
+lost the throne. See [[The Sons of Benjamin and the House of Saul]], [[Saul's Line at Gibeon]],
+and [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Source: stored WEB 1 Chronicles 3:10–24; 8:29–40; 9:35–44; 10:6.
 
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
@@ -2562,6 +2564,9 @@ Source: stored WEB 1 Chronicles 3:10–24; 8:29–40; 9:35–44.
   David* anchoring Issachar's military muster (beside 27:24).
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:29–40; Saul's Gibeonite pedigree,
   four sons (*Eshbaal*), and ten-generation survival past the monarchy.
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; Saul's Gibeonite line repeated from
+  [[Jeiel (father of Gibeon)]] through Azel's six sons directly ahead of Gilboa and 10:6's *all
+  his house died together*.
 
 ## Related themes
 

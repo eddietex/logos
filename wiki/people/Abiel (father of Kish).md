@@ -14,10 +14,10 @@ Abiel heads Kish's pedigree, *Kish, the son of Abiel, the son of Zeror, the son 
 therefore Saul's grandfather and Abner's, and the ancestor through whom the king and his commander are cousins.
 *ʾĂḇîʾēl* (WLC, both verses). Qualified because an Abiel appears among David's mighty men (recalled, not checked).
 
-In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:29–33, repeated at 9:35–39),
-Chronicles names no Abiel; there *Ner became the father of Kish*, and *the father of Gibeon*
-(unnamed in 8:29; named *Jeiel* in 9:35) heads the household. The two genealogies are compared on
-[[Ner]], [[Kish (father of Saul)]], and
+In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:29–33) and
+[[Saul's Line at Gibeon]] (9:35–39), Chronicles names no Abiel; there *Ner became the father of
+Kish*, and [[Jeiel (father of Gibeon)]] (unnamed in 8:29; named *Jeiel* in 9:35) heads the
+household. The two genealogies are compared on [[Ner]], [[Kish (father of Saul)]], and
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]];
 whether Abiel and Jeiel are the same man is proposed and not decided here. See
 [[Saul Comes to the Seer]] and [[Saul's Wars and Household]].
@@ -34,11 +34,15 @@ Source: stored WEB 1 Samuel 9:1; 14:51. 1 Chronicles 8:29–34; 9:35–40 checke
 - [[Saul's Wars and Household]] — 1 Samuel 14:51; *Ner … was the son of Abiel*.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:29–33 (absent; *Ner* stands as
   Kish's father and *the father of Gibeon* heads the house).
+- [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–39 (absent; [[Jeiel (father of Gibeon)]] heads the
+  house and *Ner* stands as Kish's father).
 
 ## Related people
 - [[Kish (father of Saul)]] — his son
 - [[Ner]] — his son
 - [[Saul]] and [[Abner]] — his grandsons
+- [[Jeiel (father of Gibeon)]] — heads Saul's Gibeonite house in Chronicles where Abiel is absent;
+  proposed identification left open
 
 ## Themes associated
 - [[Names and Naming]]

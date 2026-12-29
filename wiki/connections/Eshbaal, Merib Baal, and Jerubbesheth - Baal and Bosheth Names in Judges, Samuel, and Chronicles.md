@@ -11,7 +11,7 @@ tags: [connection]
 - [[David and Bathsheba]] — **2 Samuel 11:21** — *Who struck Abimelech the son of Jerubbesheth?* (stored WEB)
 - [[Ishbosheth Made King over Israel]] — **2 Samuel 2:8** — *Now Abner the son of Ner, captain of Saul's army, had taken Ishbosheth the son of Saul, and brought him over to Mahanaim* (stored WEB)
 - [[The Murder of Ishbosheth]] and [[David's Kindness to Mephibosheth]] — **2 Samuel 4:4; 9:6** — *His name was Mephibosheth* … *Mephibosheth, the son of Jonathan, the son of Saul* (stored WEB)
-- [[The Sons of Benjamin and the House of Saul]] — **1 Chronicles 8:30, 33–34** — *with his firstborn son Abdon, Zur, Kish, Baal, Nadab* … *Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal. The son of Jonathan was Merib Baal.* (stored WEB; repeated verbatim at 1 Chronicles 9:36, 39–40, not yet ingested)
+- [[The Sons of Benjamin and the House of Saul]] and [[Saul's Line at Gibeon]] — **1 Chronicles 8:30, 33–34; 9:36, 39–40** — *with his firstborn son Abdon, Zur, Kish, Baal, Nadab* (*Baal, Ner, Nadab* in 9:36) … *Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal. The son of Jonathan was Merib Baal.* (stored WEB)
 - [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:8** and **2 Samuel 5:16** (*Eliada*) vs. **1 Chronicles 14:7** *(not yet ingested; stored WEB)* — *Elishama, Beeliada, and Eliphelet.*
 
 ## Analysis

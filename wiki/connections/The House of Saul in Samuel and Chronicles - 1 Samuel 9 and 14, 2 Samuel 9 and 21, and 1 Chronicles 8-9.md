@@ -12,7 +12,7 @@ tags: [connection]
 - [[The Death of Saul and His Sons]] — **1 Samuel 31:2** — *The Philistines killed Jonathan, Abinadab, and Malchishua, the sons of Saul.* (stored WEB)
 - [[Ishbosheth Made King over Israel]], [[The Murder of Ishbosheth]], [[David's Kindness to Mephibosheth]], and [[The Gibeonites Avenged]] — **2 Samuel 2:8; 4:4; 9:1–13; 21:1–14** — *Ishbosheth the son of Saul*; *Mephibosheth* and his *young son, whose name was Mica*; seven descendants (*Armoni*, *Mephibosheth* by Rizpah, and five sons of Merab/Michal) hanged at *Gibeah of Saul*; bones of Saul and Jonathan buried *in the tomb of Kish his father* at *Zela* (stored WEB)
 - [[The Sons of Benjamin and the House of Saul]] — **1 Chronicles 8:29–40** — *The father of Gibeon, whose wife's name was Maacah, lived in Gibeon … Ner became the father of Kish. Kish became the father of Saul. Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal. The son of Jonathan was Merib Baal. Merib Baal became the father of Micah …* down to *Azel*'s six sons and *Ulam*'s 150 archers (stored WEB)
-- **1 Chronicles 9:35–44** *(not yet ingested; stored WEB)* — near-verbatim repetition headed *Jeiel the father of Gibeon*, ending on Azel's six sons directly before Saul's death in 10:1
+- [[Saul's Line at Gibeon]] — **1 Chronicles 9:35–44** — near-verbatim repetition headed *Jeiel the father of Gibeon*, restoring *Ner*, *Zechariah*, and *Mikloth*, ending on Azel's six sons directly before Saul's death in 10:1 (stored WEB)
 
 ## Analysis
 
@@ -27,7 +27,7 @@ out plainly without harmonizing.
 
 | Feature | 1–2 Samuel | 1 Chronicles 8:29–40 (and 9:35–44) |
 |---|---|---|
-| **Kish's father / Saul's grandfather** | [[Abiel (father of Kish)]] (*Kish, the son of Abiel …*, 1 Sam 9:1; *Ner the father of Abner was the son of Abiel*, 14:51 — making Kish and Ner **brothers** and Abner Saul's cousin) | [[Ner]] (*Ner became the father of Kish. Kish became the father of Saul*, 8:33; 9:39 — making Ner Saul's **grandfather**; Abiel and Abner absent; 8:30 / 9:36 also list *Kish* and *Ner* as brothers under Gibeon's father) |
+| **Kish's father / Saul's grandfather** | [[Abiel (father of Kish)]] (*Kish, the son of Abiel …*, 1 Sam 9:1; *Ner the father of Abner was the son of Abiel*, 14:51 — making Kish and Ner **brothers** and Abner Saul's cousin) | [[Ner]] (*Ner became the father of Kish. Kish became the father of Saul*, 8:33; 9:39 — making Ner Saul's **grandfather**; Abiel and Abner absent; 9:36 also lists *Kish* and *Ner* as **brothers** under [[Jeiel (father of Gibeon)]], creating an internal 9:36 vs. 9:39 brother/father tension) |
 | **Ancestral town** | [[Gibeah (Benjamin)]] (*Gibeah of Saul*, 1 Sam 10:26; 11:4; 15:34; 22:6; 2 Sam 21:6) and Kish's tomb at [[Zelah]] (2 Sam 21:14); [[The Gibeonites]] are Hivites Saul sought to destroy (2 Sam 21:1–2) | [[Gibeon]] (*The father of Gibeon … lived in Gibeon*, 8:29; *Jeiel the father of Gibeon*, 9:35), with Mikloth's branch living in [[Jerusalem]] (8:32; 9:38); Gibeah not named |
 | **Saul's sons** | 1 Sam 14:49: *Jonathan, Ishvi, Malchishua* (+ *Merab, Michal*); 1 Sam 31:2: *Jonathan, Abinadab, Malchishua*; 2 Sam 2:8: *Ishbosheth*; 2 Sam 21:8: *Armoni* and *Mephibosheth* (by Rizpah) | *Jonathan, Malchishua, Abinadab, and Eshbaal* (8:33; 9:39) — *Malchishua* second, *Ishvi*, daughters, and Rizpah's sons omitted |
 | **Baal vs. Bosheth names** | *Ishbosheth* (2 Sam 2–4); *Mephibosheth* (2 Sam 4, 9, 16, 19, 21) | *Eshbaal* (8:33; 9:39); *Merib Baal* (8:34; 9:40) |
@@ -35,7 +35,7 @@ out plainly without harmonizing.
 
 ### 2. 1 Chronicles 8:29–40 vs. 1 Chronicles 9:35–44 (nine exact divergences)
 
-| Verses | 1 Chronicles 8:29–40 | 1 Chronicles 9:35–44 *(stored WEB)* |
+| Verses | 1 Chronicles 8:29–40 | 1 Chronicles 9:35–44 |
 |---|---|---|
 | 8:29 / 9:35 | *The father of Gibeon* (unnamed) | *Jeiel the father of Gibeon* |
 | 8:30 / 9:36 | *Abdon, Zur, Kish, Baal, Nadab* (**Ner omitted**) | *Abdon, Zur, Kish, Baal, **Ner**, Nadab* |
@@ -62,7 +62,8 @@ out plainly without harmonizing.
   Chronicles preserved distinct archival lists without ironing out every seam.
 - See [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
   [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]],
-  [[Saul]], [[Kish (father of Saul)]], [[Ner]], and [[Abiel (father of Kish)]].
+  [[Jeiel (father of Gibeon)]], [[Saul]], [[Kish (father of Saul)]], [[Ner]], and
+  [[Abiel (father of Kish)]].
 
 Sources: stored WEB 1 Samuel 9:1–2; 10:26; 11:4; 14:49–51; 15:34; 20:15, 42; 22:6; 31:2; 2 Samuel
 2:8; 4:4; 9:1–13; 21:1–14; 1 Chronicles 3:10–24; 8:29–40; 9:35–44; 10:1–6.

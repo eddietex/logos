@@ -369,6 +369,22 @@ day-and-night singers (9:24–33), and sealing chapters 1–9 on 9:34's colophon
 [[Wholly Given - Netunim in Numbers and the Temple Servants]], and
 [[The Bread of the Presence - David's Hunger and Matthew 12]].
 
+[[Saul's Line at Gibeon]] (9:35–44) seals chapters 1–9 by repeating [[Saul]]'s Gibeonite pedigree
+from 8:29–38 directly on the threshold of Mount Gilboa (10:1–14), with all nine exact divergences
+from chapter 8 recorded without smoothing: it supplies the patriarch's name
+([[Jeiel (father of Gibeon)]], 9:35, unnamed at 8:29), restores [[Ner]] (9:36) and *Mikloth*
+(9:37), spells *Zechariah*, *Shimeam*, *Tahrea*, *Jarah*, and *Rephaiah* (against *Zecher*,
+*Shimeah*, *Tarea*, *Jehoaddah*, and *Raphah*), drops *All* at 9:44, and omits 8:39–40 (*Eshek*,
+*Ulam*'s 150 archers, and the Benjamin colophon — so neither *Benjamin* nor *Israel* nor any divine
+name appears in the ten verses). Restoring *Ner* alongside *Kish* as Jeiel's sons in 9:36 sharpens
+an internal tension three verses before *Ner became the father of Kish* (9:39, alongside Samuel's
+[[Abiel (father of Kish)]] and [[Gibeah (Benjamin)]] tensions), while tracing Jonathan's line ten
+generations through *Merib Baal* and *Micah* to *Azel*'s six sons stands just six verses ahead of
+10:6's *all his house died together*. See
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]],
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
+and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -421,7 +437,7 @@ merge, or reorder them freely.
 - [x] [[Ephraim and Asher]] — 1 Chronicles 7:20–40
 - [x] [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40
 - [x] [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1–34
-- [ ] Saul's Line at Gibeon — 1 Chronicles 9:35–44
+- [x] [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44
 
 ### Saul's death (10)
 
@@ -569,6 +585,12 @@ merge, or reorder them freely.
   gatekeepers fusing *Tent of Meeting* with *Yahweh's house*, *God's house* ending 122-verse
   divine-name silence and *Yahweh was with him* (Phinehas) ending 147-verse *Yahweh* silence,
   *David and Samuel the seer* ordaining gatekeepers, Sabbath showbread, and day-and-night singers
+- [[Names and Naming]], [[Kingship and Empire]], [[Hope]], [[Remembrance]], [[Brotherhood]],
+  [[City and Civilization]], [[Marriage]], and [[The Names of God]] (9:35–44) — second copy of
+  Saul's Gibeonite pedigree closing chapters 1–9 on the brink of Gilboa: [[Jeiel (father of Gibeon)]]
+  named, *Ner* and *Mikloth* restored, nine exact shifts against 8:29–40, internal 9:36 vs. 9:39
+  *Kish*/*Ner* tension, *-baal* names kept, ten-generation survival set six verses before 10:6's
+  *all his house died together*, and neither *Yahweh* nor *God* named
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -710,6 +732,12 @@ merge, or reorder them freely.
   absent), [[Korah (son of Izhar)]], [[Kohath]], [[Eleazar (son of Aaron)]],
   [[Phinehas (son of Eleazar)]], [[David]], and [[Samuel]] (*the seer*) — Jerusalem's post-exilic
   inhabitants, priests, Levites, Korahite gatekeepers, and day-and-night singers (9:1–34)
+- [[Jeiel (father of Gibeon)]], [[Ner]], [[Kish (father of Saul)]], [[Saul]],
+  [[Jonathan (son of Saul)]], [[Malchishua]], [[Abinadab (son of Saul)]], [[Ishbosheth]]
+  (*Eshbaal*), [[Mephibosheth (son of Jonathan)]] (*Merib Baal*), and
+  [[Mica (son of Mephibosheth)]] (*Micah*) — Saul's Gibeonite house repeated from *Jeiel* and
+  *Maacah* through ten generations to *Azel*'s six sons directly ahead of chapter 10 (9:35–44;
+  [[Abiel (father of Kish)]] absent)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -773,3 +801,6 @@ merge, or reorder them freely.
 - [[Babel]] (*Babylon*, first mention in 1 Chronicles), [[Jerusalem]] (post-exilic settlement
   heading and closing colophon *These lived at Jerusalem*), and [[Netophah]] (*the villages of the
   Netophathites*) (9:1, 3, 16, 34)
+- [[Gibeon]] and [[Jerusalem]] — [[Jeiel (father of Gibeon)]] living in Gibeon and Mikloth's branch
+  living *with their brothers in Jerusalem, near their brothers* (9:35, 38; [[Gibeah (Benjamin)]]
+  absent)
