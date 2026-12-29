@@ -137,6 +137,13 @@ The Merarites receive four wagons and eight oxen *under the direction of Ithamar
 
 See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
+### In 1 Chronicles 6:3
+
+Listed fourth of *The sons of Aaron: Nadab, Abihu, Eleazar, and Ithamar* (6:3). Chronicles then
+follows Eleazar alone to the exile (6:4–15), passing over Ithamar's line — including [[Eli]] and
+[[Abiathar]] — without comment here (Ithamar's priestly courses appear later in 1 Chronicles 24:3).
+See [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:3; 24:3.
+
 ## Timeline / key events
 
 - Exodus 35:1–29 — Included collectively among the sons whose garments are commissioned (35:19). See [[The Freewill Offering]].
@@ -277,6 +284,8 @@ See [[The Service of Kohath, Gershon, and Merari]]. Source: stored WEB Numbers 4
 - [[The Offerings of the Twelve Princes]] — Numbers 7:8; directs Merari's service.
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:13, 19, 22; not named, among the sons before whom the Levites serve.
 - [[The Two Silver Trumpets]] — Numbers 10:8; not named, among Aaron's living sons (3:4), who hold the trumpets.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; fourth son of Aaron, whose line is
+  not traced in the high-priestly register of 6:4–15.
 
 ## Related people
 

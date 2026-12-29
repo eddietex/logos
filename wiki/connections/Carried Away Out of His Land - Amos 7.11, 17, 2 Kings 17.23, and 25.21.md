@@ -43,7 +43,9 @@ before Kings ends (24:3; 25:21). See [[This House Cast Out of My Sight - 1 Kings
 
 Kings ends each kingdom with the same sentence, the first time with a destination and a duration, the second time with
 neither. Amos had said it of Israel at Bethel, in the reign of Jeroboam the son of Joash, decades before Samaria
-fell; Kings repeats it of Judah over the ruins of Jerusalem. See
+fell; Kings repeats it of Judah over the ruins of Jerusalem. Compare 1 Chronicles 6:15
+([[The High Priests from Levi to the Exile]]), which turns Kings' passive sentence into an explicit divine act:
+*when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*. See
 [[A Man of Judah at Bethel - 1 Kings 13 and Amos 7.10-17]], [[Land and Sojourning]], [[Judgment]], and
 [[Prophecy and Vision]].
 

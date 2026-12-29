@@ -1129,10 +1129,24 @@ The last priests of the first temple are named as they are taken: *Seraiah the c
 priest, and the three keepers of the threshold* (25:18), the three ranks of Josiah's command, *Hilkiah the high priest,
 and the priests of the second order, and the keepers of the threshold* (23:4). *Kōhēn hārōʾš*, *the chief priest*, is in
 Kings only here. They are put to death at Riblah (25:21). Chronicles' line of the high priests continues through
-Seraiah's son: *Jehozadak went into captivity* (1 Chronicles 6:15), and his son Jeshua builds the altar of the return
+Seraiah's son: *Jehozadak went into captivity* (1 Chronicles 6:15, now ingested), and his son Jeshua builds the altar of the return
 (Ezra 3:2). The vessels *with which they ministered* (*yəšārəṯû*) go to Babylon (25:14). See [[The Temple Burned]],
-[[Seraiah (chief priest)]], and [[Zephaniah (second priest)]]. Source: stored WEB 2 Kings 23:4; 25:14, 18–21. WEB 1
-Chronicles 6:13–15; Ezra 3:2 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+[[Seraiah (chief priest)]], and [[Zephaniah (second priest)]]. Source: stored WEB 2 Kings 23:4; 25:14, 18–21; 1 Chronicles
+6:13–15. WEB Ezra 3:2 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### The high-priestly chain from Levi to exile — 1 Chronicles 6:1–15
+
+At the center of 1 Chronicles 2–9, Chronicles places an unbroken twenty-two-step father-to-son
+chain from [[Eleazar (son of Aaron)]] through [[Phinehas (son of Eleazar)]],
+[[Zadok (son of Ahitub)]], [[Hilkiah (high priest)]], and [[Seraiah (chief priest)]] to
+[[Jehozadak]], who went into Babylonian captivity (6:1–15). Only two historical notices interrupt
+the list: *Azariah, who executed the priest's office in the house that Solomon built in Jerusalem*
+(6:10, flagged against 1 Kings 4:2) and Jehozadak's deportation *when Yahweh carried Judah and
+Jerusalem away by the hand of Nebuchadnezzar* (6:15). Eli, Ahimelech, and Abiathar (Ithamar's
+line), along with First Temple priests Jehoiada and Urijah, are omitted; Ezra 7:1–5 telescopes six
+generations out of the middle of the same chain. See [[The High Priests from Levi to the Exile]]
+and [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:1–15.
 
 ## Key passages
 
@@ -1399,6 +1413,9 @@ Chronicles 6:13–15; Ezra 3:2 checked at bible-api.com (`translation=web`), 202
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:2; *the elders of the priests, covered with sackcloth*, sent to Isaiah.
 - [[Josiah's Reform]] — 2 Kings 23:4–9, 20; the high priest and the priests of the second order; the idolatrous priests; the priests of the high places kept from the altar, and in Samaria killed.
 - [[The Temple Burned]] — 2 Kings 25:14, 18–21; the vessels *with which they ministered*; the chief priest, the second priest, and the keepers of the threshold put to death.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15; unbroken Eleazarite chain from
+  Aaron and Phinehas through Zadok, Hilkiah, and Seraiah to Jehozadak's captivity, anchored in
+  Solomon's house (6:10).
 
 ## Related themes
 

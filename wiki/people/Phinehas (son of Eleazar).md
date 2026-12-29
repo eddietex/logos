@@ -89,6 +89,17 @@ The wiki qualifies the page because a later Phinehas is a son of Eli (1 Samuel 1
 [[Phinehas (son of Eli)]]. The WLC spells both names *Pînəḥās*; 1 Samuel does not say whether Eli's line
 descends from this Phinehas. See [[Hannah Asks Yahweh for a Son]].
 
+### In 1 Chronicles 6:4
+
+*Eleazar became the father of Phinehas, Phinehas became the father of Abishua* (6:4). Exodus 6:25
+ended on Phinehas; Chronicles picks up at his name and carries his line twenty-one further
+generations through *Abishua*, [[Zadok (son of Ahitub)]], [[Hilkiah (high priest)]], and
+[[Seraiah (chief priest)]] to [[Jehozadak]]'s captivity (6:4–15) — giving genealogical flesh to
+Numbers 25:13's covenant of an everlasting priesthood without citing Peor. See
+[[The High Priests from Levi to the Exile]] and
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:4–15.
+
 ## Timeline / key events
 
 - Born to [[Eleazar (son of Aaron)]] and a daughter of Putiel — Exodus 6:25,
@@ -110,6 +121,9 @@ descends from this Phinehas. See [[Hannah Asks Yahweh for a Son]].
 - [[The Heads of the Fathers' Houses]] — Exodus 6:25; **the last name in the list**
 - [[Zeal for Yahweh - Numbers 25.11-13, 1 Kings 19.10-14, and 2 Kings 10.16]] — *jealous for his God* (Numbers 25:13),
   the phrase Elijah and Jehu use of themselves
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:4; *Eleazar became the father of
+  Phinehas, Phinehas became the father of Abishua*, bridging Exodus 6:25 to Chronicles'
+  high-priestly line.
 
 ## Related people
 

@@ -17,6 +17,12 @@ Last of Kohath's sons (19), head of the Uzzielites (27), and father of the Kohat
 
 See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 
+### In 1 Chronicles 6:2
+
+Listed fourth of *The sons of Kohath: Amram, Izhar, and Hebron, and Uzziel* (6:2) at the opening of
+Levi's high-priestly register. See [[The High Priests from Levi to the Exile]]. Source: stored WEB
+1 Chronicles 6:2.
+
 ## Timeline / key events
 
 - Exodus 6:18–22 — family identification.
@@ -27,6 +33,7 @@ See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 - [[Nadab and Abihu and the Strange Fire]]
 - [[The Heads of the Fathers' Houses]]
 - [[The Levites and the Firstborn Counted]]
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:2; fourth of Kohath's four sons.
 
 ## Related people
 - [[Mishael (son of Uzziel)]]; [[Elzaphan (son of Uzziel)]]; [[Aaron]]

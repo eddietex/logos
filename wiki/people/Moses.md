@@ -1770,6 +1770,13 @@ him who arose after him* (23:25). The triple is Moses' Shema (Deuteronomy 6:5), 
 [[Josiah's Passover and Death]] and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored WEB Deuteronomy 6:5;
 34:10; 2 Kings 23:21, 25.
 
+### In 1 Chronicles 6:3
+
+Named second of *The children of Amram: Aaron, Moses, and Miriam* (6:3), after [[Aaron]] as in
+Exodus 6:20 and Numbers 26:59, with no title or narrative in this opening priestly genealogy (his
+office as *the servant of God* enters later in the chapter at 6:49). See
+[[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:3, 49.
+
 ## Timeline / key events
 
 - [[The Death of Moses]] — Deuteronomy 34:1–12; shown the land from Nebo, dies at 120 by Yahweh's word, buried in an unknown grave, mourned thirty days.
@@ -2043,6 +2050,8 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 
 ## Appears in
 
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; *The children of Amram: Aaron,
+  Moses, and Miriam*.
 - [[The Danite Migration]] — Judges 18:30; named as grandfather of Jonathan, the Danites' priest (WEB; the Masoretic suspended *nun* reads *Manasseh*).
 - [[The Nations Left to Test Israel]] — Judges 3:4; the commandments Yahweh *commanded their fathers by Moses*.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:16, 20; his *ḥōtēn* and his word about Hebron.

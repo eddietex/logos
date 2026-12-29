@@ -1731,6 +1731,17 @@ going a refusal of Yahweh's word, *Don't go into Egypt!* (Jeremiah 42:19). See [
 [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]. Source: stored WEB Deuteronomy 28:68; 2 Kings
 25:26. WEB Jeremiah 42:19 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *When Yahweh carried Judah and Jerusalem away* — 1 Chronicles 6:15
+
+At the end of Levi's high-priestly chain, *Yahweh* returns for the second time in 1 Chronicles
+(after 2:3's execution of Er) — and again in direct judicial action: *Jehozadak went into captivity,
+when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar* (6:15). Where 2 Kings
+25:21 put the fall of Judah in the passive (*So Judah was carried away captive out of his land*),
+Chronicles makes Yahweh the active subject of the deportation and Nebuchadnezzar his instrument.
+See [[The High Priests from Levi to the Exile]] and
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB
+1 Chronicles 2:3; 6:15; 2 Kings 25:21.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2241,6 +2252,8 @@ going a refusal of Yahweh's word, *Don't go into Egypt!* (Jeremiah 42:19). See [
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:20; 25:6; *until he had cast them out from his presence*; judgment at Riblah.
 - [[The Temple Burned]] — 2 Kings 25:9–10, 21; the house, the city, and the walls destroyed; *So Judah was carried away captive out of his land*.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:26; the remnant goes to Egypt, *for they were afraid of the Chaldeans*.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
+  Jerusalem away by the hand of Nebuchadnezzar* (second *Yahweh* in 1 Chronicles, both in judgment).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

@@ -155,6 +155,7 @@ out on [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3
   sons
 - [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 - [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]
+- [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]
 
 ## Related people
 - [[Jehoiakim]] — his father (24:6)
@@ -165,6 +166,7 @@ out on [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3
 - [[Evilmerodach]] — king of Babylon, who releases him in the thirty-seventh year of his captivity (25:27–30)
 - [[Shealtiel]] and [[Pedaiah (son of Jeconiah)]] — his sons in 1 Chronicles 3:17–18
 - [[Zerubbabel]] — his grandson through Pedaiah (1 Chronicles 3:19) or Shealtiel (Ezra, Haggai, Matthew, Luke)
+- [[Jehozadak]] — the captive high-priestly heir of 1 Chronicles 6:15, his counterpart in exile
 
 ## Themes associated
 - [[Kingship and Empire]] — the succession in the house of David (24:6)

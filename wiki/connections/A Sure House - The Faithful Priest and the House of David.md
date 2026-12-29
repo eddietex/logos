@@ -93,3 +93,12 @@ The condition of 11:38 returns in [[Ahijah's Word Against Jeroboam]] as a verdic
 the kingdom away from David's house, and gave it you; and yet you have not been as my servant David, who kept my
 commandments* (14:7–8). The *sure house* offered *if you will listen* is not built; it is to be swept away *as a man
 sweeps away dung, until it is all gone* (14:10). Source: stored WEB 1 Kings 11:38; 14:7–10.
+
+### 1 Chronicles 6:1–15 now ingested
+
+[[The High Priests from Levi to the Exile]] traces an unbroken Eleazarite chain through
+[[Zadok (son of Ahitub)]] (6:8) and Solomon's temple (6:10) all the way to [[Jehozadak]]'s
+Babylonian captivity (6:15) without naming Eli, Abiathar, or Ithamar's branch after 6:3 — showing
+genealogically the permanence of the Eleazarite/Zadokite line that many readers link with the
+*faithful priest* of 1 Samuel 2:35, while never citing 1 Samuel 2:35 itself. Source: stored WEB
+1 Chronicles 6:1–15.

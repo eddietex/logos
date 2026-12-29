@@ -244,6 +244,14 @@ See [[The Tabernacle Raised and the Glory]]. Source: Exodus 40 checked in `raw/b
 
 Aaron’s sons present the offering and receive its most holy remainder (2:2–3, 10). Inclusion here is collective, from the family appointment in Exodus 28:1; the chapter neither names him individually nor narrates his performance of the rite. See [[The Meal Offering]].
 
+### In 1 Chronicles 6:3–4
+
+Named third of Aaron's four sons (6:3) and the sole branch Chronicles follows from Sinai to the
+Babylonian exile: *Eleazar became the father of Phinehas* (6:4), heading twenty-two father-to-son
+generations down to [[Jehozadak]] (6:4–15). See [[The High Priests from Levi to the Exile]] and
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:3–15.
+
 ## Timeline / key events
 
 - Exodus 35:1–29 — Included collectively among the sons whose garments are commissioned (35:19). See [[The Freewill Offering]].
@@ -417,6 +425,8 @@ See [[The Service of Kohath, Gershon, and Merari]]. Source: stored WEB Numbers 4
 - [[Yahweh Bless You and Keep You]] — Numbers 6:23; not named, among Aaron's living sons (3:4).
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:13, 19, 22; not named, among the sons before whom the Levites serve.
 - [[The Two Silver Trumpets]] — Numbers 10:8; not named, among Aaron's living sons (3:4), who hold the trumpets.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3–4; third son of Aaron, heading the
+  unbroken Eleazarite high-priestly chain through Phinehas and Zadok to Jehozadak.
 
 ## Related people
 

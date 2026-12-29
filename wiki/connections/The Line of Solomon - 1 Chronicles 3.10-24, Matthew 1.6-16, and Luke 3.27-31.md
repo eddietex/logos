@@ -69,7 +69,9 @@ sharply before, at, and after it.
   them as if the others agreed with it at every link: Chronicles gives the fullest pre-exilic and immediate post-exilic
   roster, while Matthew and Luke diverge both from Chronicles and from each other around the exile.
 - See [[David]], [[Solomon]], [[Nathan (son of David)]], [[Jehoiachin]], [[Shealtiel]], [[Pedaiah (son of Jeconiah)]],
-  [[Zerubbabel]], and [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]].
+  [[Zerubbabel]], [[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]],
+  [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]], and
+  [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]].
 
 Sources: stored WEB 1 Chronicles 3:1–24; Deuteronomy 25:5–6. WEB Ezra 3:2, 8; 5:2; Nehemiah 12:1; Haggai 1:1, 12, 14;
 2:2, 23; Matthew 1:6–17; Luke 3:23, 27–31 checked at bible-api.com (`translation=web`), 2026-12-28.

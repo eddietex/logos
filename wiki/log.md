@@ -42969,3 +42969,84 @@ Sources: stored WEB 1 Chronicles 1:29–31; 2:7; 4:1, 10, 24; 5:1–26; 7:14–1
 bible-api.com (`translation=web`), 2026-12-28: Psalm 83:6; 2 Chronicles 20:15; 21:16; 27:5; 36:22;
 Ezra 1:1. WLC and Septuagint were not consulted directly in this pass. `scripts/link-check.sh`
 clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 6.1-15 — The High Priests from Levi to the Exile
+
+Unattended ingest (`/ingest auto`). Created passage page
+[[The High Priests from Levi to the Exile]] (1 Chronicles 6:1–15; WLC 5:27–41); new person page
+[[Jehozadak]] (closing link of Chronicles' pre-exilic high-priestly chain, carried into Babylonian
+captivity and father of the post-exilic high priest Joshua/Jeshua); and two new connection pages:
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]] and
+[[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Revised twenty-four
+existing person pages: [[Levi]], [[Gershon]], [[Kohath]], [[Merari]], [[Amram]], [[Izhar]],
+[[Uzziel (son of Kohath)]], [[Aaron]], [[Moses]], [[Miriam]], [[Nadab (son of Aaron)]], [[Abihu]],
+[[Eleazar (son of Aaron)]], [[Ithamar]], [[Phinehas (son of Eleazar)]], [[Zadok (son of Ahitub)]],
+[[Ahimaaz (son of Zadok)]], [[Azariah (son of Zadok)]], [[Solomon]], [[Hilkiah (high priest)]],
+[[Seraiah (chief priest)]], [[Nebuchadnezzar]], [[Judah]], and [[Jehoiachin]]; one place page:
+[[Jerusalem]]; eight theme pages: [[Priesthood]], [[The Dwelling of God]], [[Judgment]],
+[[Providence]], [[The Names of God]], [[Remembrance]], [[Kingship and Empire]], and
+[[Land and Sojourning]]; five connection pages:
+[[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]],
+[[A Sure House - The Faithful Priest and the House of David]],
+[[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]],
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]], and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]; and book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (13 / 52); people (six rows extended in A–E, one new row [[Jehozadak]] plus
+eleven rows extended in F–M, and seven rows extended in N–Z); places ([[Jerusalem]] row extended);
+themes (eight rows extended); connections (two rows extended in A–C, one new row in D–H, one row
+extended in I–N, two rows extended in O–S, and one new row in T–Z); and [[index|Wiki Index]] counts
+(17 / 66 started, 16 complete; 697 passages, 709 people, 727 places, 88 themes, 1550 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **WEB vs. WLC chapter numbering.** WEB 6:1–15 corresponds to WLC 5:27–41 (WLC begins chapter 6 at
+  WEB 6:16).
+- ***Gershon* (6:1) vs. *Gershom* (6:16, 20, 43, 62, 71).** Verse 1 preserves the Torah spelling
+  *Gershon* before the very next pericope switches to *Gershom* for Levi's firstborn (distinct from
+  Moses' son Gershom).
+- **Solomon-temple gloss on the second *Azariah* (6:10) against 1 Kings 4:2.** 1 Chronicles 6:8–10
+  attaches *who executed the priest's office in the house that Solomon built in Jerusalem* to
+  *Azariah* son of *Johanan* — four generations below David's priest [[Zadok (son of Ahitub)]] —
+  standing in chronological tension with Solomon's temple (1 Kings 6:1, 38) and with 1 Kings 4:2
+  (*Azariah the son of Zadok, the priest*). Proposals that the gloss shifted from the first
+  *Azariah* (6:9) to the second (6:10) are reported, not adopted.
+- **Repeated triplet *Amariah → Ahitub → Zadok* (6:7–8 and 6:11–12).** Both papponymy (compare
+  2 Chronicles 19:11; 26:17–20; 31:10) and scribal duplication (dittography) are reported, neither
+  adopted.
+- **Zadok's father *Ahitub* in Eleazar's line (6:7–8) vs. Eli's grandson *Ahitub* (1 Samuel 14:3;
+  22:9, 20).** Kept as two distinct men, matching Chronicles' division of Eleazar and Ithamar in
+  1 Chronicles 24:3.
+- **Omitted priests from Samuel, Kings, and 2 Chronicles.** Ithamarite priests ([[Eli]],
+  [[Ahimelech (son of Ahitub)]], [[Abiathar]]) and First Temple priests ([[Jehoiada (priest)]],
+  [[Urijah the priest]]) do not appear in 6:4–15. Recorded without harmonizing.
+- **Ezra 7:1–5 telescoping and 1 Chronicles 9:11 / Nehemiah 11:11 divergences.** Ezra 7:3 skips six
+  consecutive names between *Meraioth* and *Azariah* (*Amariah → Ahitub → Zadok → Ahimaaz → Azariah
+  → Johanan*) and skips generations after *Seraiah*; 1 Chronicles 9:11 and Nehemiah 11:11 read
+  *Meshullam* for *Shallum*, place *Meraioth* between *Ahitub* and *Zadok*, and diverge between
+  *Azariah* and *Seraiah* as Hilkiah's son and *ruler of God's house*.
+- **Return of *Yahweh* (6:15).** Breaks a 159-verse silence on the covenant name (2:4–6:14) — the
+  book's second occurrence of *Yahweh* after 2:3, both in divine judgment — and turns 2 Kings
+  25:21's passive exile formula into an active divine deed (*when Yahweh carried Judah and
+  Jerusalem away by the hand of Nebuchadnezzar*).
+
+Judgment calls: boundary 6:1–15 kept as planned (6:1 opens *The sons of Levi: Gershon, Kohath, and
+Merari*; 6:15 closes the Eleazarite high-priestly chain at the Babylonian captivity; 6:16 restarts
+with Levi's three sons using *Gershom*). Title kept from the plan; checked against all passage
+titles, no collision. Person page created for [[Jehozadak]] (closing captive heir of the priestly
+line, counterpart to [[Jehoiachin]] and father of the post-exilic high priest Joshua/Jeshua across
+Ezra, Nehemiah, Haggai, and Zechariah); intermediate list-only priests (*Abishua*, *Bukki*, *Uzzi*,
+*Zerahiah*, *Meraioth*, *Amariah*, *Ahitub*, *Johanan*, second *Azariah*, second *Amariah*, second
+*Ahitub*, second *Zadok*, *Shallum*, third *Azariah*) and Kohath's third son *Hebron* left without
+separate pages, with all homonyms (including [[Bukki]] son of Jogli of Dan,
+[[Ahitub (son of Phinehas)]], [[Johanan (son of Kareah)]], [[Shallum (son of Jabesh)]],
+[[Azariah (son of Amaziah)]], [[Azariah (son of Nathan)]], and the city [[Hebron]]) explicitly
+distinguished on the passage page.
+
+Sources: stored WEB 1 Chronicles 2:3, 42–43; 3:10–24; 4:10, 18; 5:20–26; 6:1–16, 20, 43, 50–53, 62,
+71; 9:11; 24:2–3; Genesis 46:11; Exodus 2:22; 6:16–26; Leviticus 10:1–2; Numbers 3:2–4, 17–19;
+25:10–13; 26:57–61; 34:22; 1 Samuel 14:3; 22:9, 20; 2 Samuel 8:17; 1 Kings 2:26–27, 35; 4:2, 4;
+6:1, 38; 2 Kings 11–12; 16:10–16; 22:4–14; 23:4; 25:18–23, 27–30. Un-ingested WEB passages checked
+at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 19:11; 24:20–22; 26:17–20; 31:10;
+Ezra 3:2; 5:2; 7:1–5; 10:18; Nehemiah 11:11; 12:26; Haggai 1:1; Zechariah 3:1; 6:11. WLC chapter
+offset noted from [[1 Chronicles]]; WLC and Septuagint were not consulted directly in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

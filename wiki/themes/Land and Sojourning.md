@@ -1514,6 +1514,16 @@ possession: Pul and Tilgath Pilneser carry all three groups away to [[Halah]], [
 Gozan*, *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB 1 Chronicles 5:8–26.
 
+### Judah and Jerusalem carried away — 1 Chronicles 6:15
+
+Immediately after the Transjordanian tribes are deported to Assyria (5:26), Levi's high-priestly
+genealogy closes on the southern deportation: *Jehozadak went into captivity, when Yahweh carried
+Judah and Jerusalem away by the hand of Nebuchadnezzar* (6:15). Where 2 Kings 25:21 put the exile
+in the passive (*Judah was carried away captive out of his land*), Chronicles names Yahweh as the
+direct agent removing Judah and Jerusalem. See [[The High Priests from Levi to the Exile]] and
+[[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB
+1 Chronicles 5:26; 6:15.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2043,6 +2053,8 @@ Gozan*, *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]
   entrance of Gedor*, and five hundred settling at Mount Seir *to this day*.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:8–26; eastern pasturelands to the Euphrates, Bashan,
   Sharon, and Hermon held *until the captivity*, then exile to Halah, Habor, Hara, and Gozan *to this day*.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *Jehozadak went into captivity,
+  when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*.
 
 ## Related themes
 

@@ -485,6 +485,16 @@ God of their fathers* (5:25 — the first appearance in Chronicles of a signatur
 and *the God of Israel* (5:26, matching Jabez's invocation at 4:10). *Yahweh* remains absent from 2:4 through chapter 5.
 See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:20, 22, 25–26.
 
+### *Yahweh* returns at 1 Chronicles 6:15
+
+After 159 verses without the covenant name (2:4–6:14), *Yahweh* appears for the second time in
+1 Chronicles at 6:15: *Jehozadak went into captivity, when Yahweh carried Judah and Jerusalem away
+by the hand of Nebuchadnezzar*. Both of the book's first two uses of *Yahweh* (2:3, killing Er;
+6:15, carrying Judah and Jerusalem into exile) mark decisive acts of divine judgment — and break
+the pattern of chapters 4–5, which used only *God*, *the God of their fathers*, and *the God of
+Israel*. See [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 2:3;
+4:10; 5:20–26; 6:15.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -748,6 +758,8 @@ See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chroni
   *ʾĕlōhîm* in 1 Chronicles and the first divine name since 2:3.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:20, 22, 25–26; *God*, *the God of their fathers*
   (first in Chronicles), and *the God of Israel*, while *Yahweh* remains absent.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *Yahweh* returns after 159
+  verses (second time in 1 Chronicles after 2:3), both times in divine judgment.
 
 ## Related themes
 

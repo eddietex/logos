@@ -624,6 +624,15 @@ book is set at Riblah, Mizpah, and Babylon (25:20–30, the last two pericopes s
 [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 1 Kings 3:1; 2 Kings
 25:8–25. WEB Jeremiah 1:15; 52:13–14 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The house that Solomon built in Jerusalem* and the exile — 1 Chronicles 6:10, 15
+
+Jerusalem is the sole place named in Levi's high-priestly genealogy, and it supplies both of the
+passage's historical anchors: first as the site of First Temple worship (*who executed the priest's
+office in the house that Solomon built in Jerusalem*, 6:10), and then paired with Judah as the
+object of Yahweh's exile judgment (*when Yahweh carried Judah and Jerusalem away by the hand of
+Nebuchadnezzar*, 6:15). See [[The High Priests from Levi to the Exile]]. Source: stored WEB
+1 Chronicles 6:10, 15.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -733,6 +742,8 @@ book is set at Riblah, Mizpah, and Babylon (25:20–30, the last two pericopes s
 - [[The Temple Burned]] — 2 Kings 25:8–21; *came to Jerusalem*; *all the houses of Jerusalem*; *the walls around Jerusalem*
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:4–5; first named in the book; David's thirty-three years
   and thirteen sons.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10, 15; *the house that Solomon built
+  in Jerusalem*, and *when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*.
 
 ## Related places
 

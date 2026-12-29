@@ -15,10 +15,12 @@ priesthood were *hakkōhēn haggāḏôl*, *the high priest* — unnamed in Joas
 
 **Chronicles' line.** *Hilkiah became the father of Azariah. Azariah became the father of Seraiah. Seraiah became the
 father of Jehozadak. Jehozadak went into captivity, when Yahweh carried Judah and Jerusalem away by the hand of
-Nebuchadnezzar* (1 Chronicles 6:13–15). Ezra is *the son of Seraiah, the son of Azariah, the son of Hilkiah* (Ezra 7:1),
-and the priest of the return is *Jeshua the son of Jozadak* (Ezra 3:2). That the chief priest of 2 Kings 25:18 is this
-Seraiah — Hilkiah's grandson, Jehozadak's father, and Ezra's ancestor — is the usual identification (reported, not
-adopted; Kings gives no father, and *son of* in Ezra 7:1 spans generations).
+Nebuchadnezzar* (1 Chronicles 6:13–15, now ingested in [[The High Priests from Levi to the Exile]]). Ezra is *the son of
+Seraiah, the son of Azariah, the son of Hilkiah* (Ezra 7:1), and the priest of the return is *Jeshua the son of Jozadak*
+(Ezra 3:2). That the chief priest of 2 Kings 25:18 is this Seraiah — Hilkiah's grandson, [[Jehozadak]]'s father, and
+Ezra's ancestor — is the usual identification (reported, not adopted; Kings gives no father, and *son of* in Ezra 7:1
+spans generations). Chronicles does not report Seraiah's execution at Riblah, passing instead to his son [[Jehozadak]]
+going into captivity. See [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
 
 **Disambiguation.** Qualified by Kings' title for him. [[Seraiah (scribe of David)]] is David's scribe (2 Samuel 8:17).
 *Seraiah the son of Tanhumeth the Netophathite*, one of the captains who come to Gedaliah four verses later (25:23), is
@@ -43,10 +45,14 @@ all 39 files, 2026-12-14: lemma 8304 in eighteen verses; 3548 with 7218 in Kings
 ## Appears in
 - [[The Temple Burned]] — 2 Kings 25:18; *Seraiah the chief priest*
 - [[The Burning of the Temple - 2 Kings 25.8-21, 2 Chronicles 36.18-20, and Jeremiah 39.8-10, 52.12-27]]
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:14; *Azariah became the father of
+  Seraiah. Seraiah became the father of Jehozadak.*
+- [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people
 - [[Zephaniah (second priest)]] — taken and killed with him (25:18–21)
 - [[Hilkiah (high priest)]] — his grandfather in Chronicles' line (1 Chronicles 6:13–14); the high priest of the same three ranks (23:4)
+- [[Jehozadak]] — his son in Chronicles' line, who went into captivity (1 Chronicles 6:14–15)
 - [[Nebuzaradan]] — who took him (25:18)
 - [[Nebuchadnezzar]] — who put him to death (25:21)
 - [[Seraiah (scribe of David)]] — the same name; not the same man

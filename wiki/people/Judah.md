@@ -554,9 +554,11 @@ Jephunneh's, and Mered's clans around the two-verse prayer of [[Jabez (person)]]
 its linen-workers and royal potters working *with the king for his work* (4:21–23). At 4:24–43 Judah serves as the demographic benchmark for Simeon (*all their family did not multiply
 like the children of Judah*, 4:27) and as the kingdom naming the date of Simeon's pastoral expansion
 (*in the days of Hezekiah king of Judah*, 4:41). At 5:2, 17 Judah is both the tribe that *prevailed above his brothers*
-and supplied *the prince* and the kingdom of *Jotham king of Judah* dating Gad's enrollment. See
-[[The Sons of Simeon]] and [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 2:1–17;
-4:1–43; 5:1–2, 17.
+and supplied *the prince* and the kingdom of *Jotham king of Judah* dating Gad's enrollment. At 6:15 *Judah* is paired
+with *Jerusalem* as the exiled southern kingdom at the close of Levi's high-priestly genealogy: *when Yahweh carried
+Judah and Jerusalem away by the hand of Nebuchadnezzar*. See [[The Sons of Simeon]],
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], and [[The High Priests from Levi to the Exile]]. Source: stored WEB
+1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15.
 
 ## Timeline / key events
 
@@ -737,6 +739,8 @@ and supplied *the prince* and the kingdom of *Jotham king of Judah* dating Gad's
   multiply like the children of Judah*) and *Hezekiah king of Judah*.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:2, 17; *Judah prevailed above his brothers, and from
   him came the prince*; *Jotham king of Judah*.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
+  Jerusalem away by the hand of Nebuchadnezzar*.
 
 ## Related people
 

@@ -832,6 +832,17 @@ eastern tribes and the restoration under Persia move by the same sovereign hand.
 [[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]. Source: stored WEB 1 Chronicles 5:26; WEB 2 Chronicles
 21:16; 36:22; Ezra 1:1 checked at bible-api.com (`translation=web`), 2026-12-28.
 
+### *Carried Judah and Jerusalem away by the hand of Nebuchadnezzar* — 1 Chronicles 6:15
+
+Fifteen verses after *the God of Israel stirred up the spirit of Pul … and Tilgath Pilneser*
+(5:26), Chronicles applies the same theology of sovereign providence to Babylon: *Jehozadak went
+into captivity, when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar* (6:15).
+Nebuchadnezzar is Yahweh's *hand* — his instrument in exile — yet the priestly line survives
+through [[Jehozadak]], whose son Joshua later returns beside [[Zerubbabel]]. See
+[[The High Priests from Levi to the Exile]] and
+[[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Source: stored WEB
+1 Chronicles 5:26; 6:15.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1071,6 +1082,8 @@ eastern tribes and the restoration under Persia move by the same sovereign hand.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:25–28; *I have done it long ago, and formed it of ancient times*.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:26; *the God of Israel stirred up the spirit of Pul
   king of Assyria, and the spirit of Tilgath Pilneser king of Assyria* to deport the eastern tribes.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
+  Jerusalem away by the hand of Nebuchadnezzar*, preserving the priestly heir Jehozadak in exile.
 
 ## Related themes
 

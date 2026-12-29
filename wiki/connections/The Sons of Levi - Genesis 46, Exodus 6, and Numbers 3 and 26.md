@@ -17,7 +17,10 @@ tags: [connection]
   tabernacle charge — [[The Levites and the Firstborn Counted]]
 - **Numbers 26:57–61** — the second census's Levite clans, with Jochebed *"born to Levi in Egypt"*
   and the death of Nadab and Abihu (by reference; Hebrew checked, not yet ingested)
-- **1 Chronicles 6** — the Levite and high-priestly lines restated (by reference; not checked)
+- **1 Chronicles 6:1–15** — [[The High Priests from Levi to the Exile]]; Levi's three sons
+  (*Gershon, Kohath, and Merari*), Kohath's four, Amram's three (*Aaron, Moses, and Miriam*,
+  matching Numbers 26:59), Aaron's four, and Eleazar's unbroken twenty-two-generation chain through
+  Phinehas and Zadok to Jehozadak's captivity (stored WEB)
 
 ## Analysis
 
@@ -85,3 +88,14 @@ to him and his offspring in Numbers 25:12–13. The family relationship anchors 
 within Aaron’s line; no new Levite census or family list is supplied here.
 
 See [[Baal Peor and the Zeal of Phinehas]].
+
+### 1 Chronicles 6:1–15 now ingested
+
+[[The High Priests from Levi to the Exile]] opens Levi's central genealogy in Chronicles by
+distilling Exodus 6:16–25 and Numbers 26:57–60 to bare names — keeping the Torah spelling *Gershon*
+at 6:1 (before 6:16 shifts to *Gershom*) and including *Miriam* with Numbers 26:59 while dropping
+all lifespans, wives, and Nadab and Abihu's death — and then picks up on the exact name where
+Exodus 6:25 stopped (*Phinehas*) to carry Eleazar's high-priestly line straight down to
+[[Jehozadak]]'s Babylonian captivity (6:4–15). See
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:1–16.

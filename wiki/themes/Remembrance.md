@@ -943,6 +943,16 @@ shall not forget*, Deuteronomy 25:19): five hundred Simeonites strike *the remna
 Mount Seir (4:43). See [[The Sons of Simeon]] and [[Amalek - From a Concubine's Son to Israel's First Enemy]].
 Source: stored WEB 1 Chronicles 4:33, 38–43; Deuteronomy 25:19.
 
+### The high-priestly register kept through exile — 1 Chronicles 6:1–15
+
+Matching David's royal register in chapter 3, 1 Chronicles 6:1–15 preserves twenty-six unbroken
+names from [[Levi]] through [[Aaron]], [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]],
+[[Zadok (son of Ahitub)]], [[Hilkiah (high priest)]], and [[Seraiah (chief priest)]] to
+[[Jehozadak]]'s deportation — remembering the institutional spine of the priesthood even when
+Solomon's temple and Jerusalem fall. See [[The High Priests from Levi to the Exile]] and
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:1–15.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1273,6 +1283,8 @@ Source: stored WEB 1 Chronicles 4:33, 38–43; Deuteronomy 25:19.
   house of David preserved as bare names without verdicts or events.
 - [[The Sons of Simeon]] — 1 Chronicles 4:33, 38–43; written registers (*they have their genealogy*, *written by
   name*, *to this day*) and the final historical strike against *the remnant of the Amalekites*.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15; twenty-six names from Levi to
+  Jehozadak kept in unbroken succession across the First Temple era to the exile.
 
 ## Related themes
 

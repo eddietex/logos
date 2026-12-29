@@ -1038,6 +1038,14 @@ sanctuary to the ground. They have profaned the dwelling place of your Name* (74
 9:7; 2 Kings 23:6, 11; 25:9–21. WEB 2 Chronicles 36:19; Psalm 74:7 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *The house that Solomon built in Jerusalem* — 1 Chronicles 6:10
+
+In Levi's opening genealogy, the single architectural anchor across twenty-six generations from
+Levi to the exile is *the house that Solomon built in Jerusalem*, where Azariah *executed the
+priest's office* (6:10). Chronicles joins the permanent Eleazarite priesthood directly to Solomon's
+house before closing five verses later on Yahweh's deportation of Judah and Jerusalem (6:15). See
+[[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:10, 15.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1230,6 +1238,8 @@ sanctuary to the ground. They have profaned the dwelling place of your Name* (74
 - [[Josiah's Passover and Death]] — 2 Kings 23:27; *the house of which I said, "My name shall be there"*, to be cast off.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; the treasures and Solomon's vessels of gold taken from the temple.
 - [[The Temple Burned]] — 2 Kings 25:9, 13–17; *He burned Yahweh's house*; the bronze broken up and the vessels taken.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10; *in the house that Solomon built
+  in Jerusalem*, the sole structural anchor of the pre-exilic high-priestly chain.
 
 ## Related themes
 

@@ -81,6 +81,13 @@ See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### In 1 Chronicles 6:1–2
+
+Named second of Levi's three sons (6:1) and father of *Amram, Izhar, and Hebron, and Uzziel* (6:2,
+omitting Exodus 6:18's 133-year lifespan), heading the branch through which the entire high-priestly
+line runs to Jehozadak's captivity. See [[The High Priests from Levi to the Exile]]. Source: stored
+WEB 1 Chronicles 6:1–15.
+
 ## Timeline / key events
 
 - Listed among the seventy who go down into Egypt — Genesis 46:11,
@@ -108,6 +115,8 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Service of Kohath, Gershon, and Merari]] — Numbers 4:1–20, 34–37; carries what it may not touch or see.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:9; given none, because they carry on the shoulder.
 - [[The March from Sinai]] — Numbers 10:21; the Kohathites carry the sanctuary.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–2; second son of Levi, father of
+  *Amram, Izhar, and Hebron, and Uzziel*.
 
 ## Related people
 

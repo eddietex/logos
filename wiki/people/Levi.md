@@ -301,9 +301,19 @@ Numbers now gives the tribe a rite of its own. The Levites are sprinkled, shaved
 
 See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 6
 
-Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line, the high priests and the singers, fills chapter 6 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve; see
+[[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
+At the center of the tribal genealogies, chapter 6 opens *The sons of Levi: Gershon, Kohath, and
+Merari* (6:1) and traces the unbroken Eleazarite high-priestly line through [[Kohath]], [[Amram]],
+[[Aaron]], [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]], [[Zadok (son of Ahitub)]],
+[[Hilkiah (high priest)]], and [[Seraiah (chief priest)]] to [[Jehozadak]], who went into captivity
+when Yahweh carried Judah and Jerusalem away by the hand of [[Nebuchadnezzar]] (6:1–15). See
+[[The High Priests from Levi to the Exile]],
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]], and
+[[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]]. Source: stored WEB 1 Chronicles
+2:1–17; 6:1–15.
 
 ## Timeline / key events
 
@@ -334,6 +344,8 @@ Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - Numbers 7:5–9 — The Levites receive the wagons and oxen. [[The Offerings of the Twelve Princes]]
 - Numbers 8:5–26 — The tribe cleansed, waved, and given service from twenty-five to fifty. [[The Lamps and the Levites Cleansed]]
 - Named third of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- Heads the central tribal genealogy of chapters 2–9; his line traced through Kohath, Amram, Aaron,
+  and Eleazar to Jehozadak's captivity — 1 Chronicles 6:1–15, [[The High Priests from Levi to the Exile]]
 
 ## Appears in
 
@@ -446,6 +458,9 @@ Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
   the Levites left the north for Judah (2 Chronicles 11:13–14).
 - [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; third of the twelve.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1; heads Levi's eighty-one-verse
+  register at the center of chapters 2–9, beginning with the Eleazarite high-priestly chain to
+  Jehozadak.
 
 ## Related people
 

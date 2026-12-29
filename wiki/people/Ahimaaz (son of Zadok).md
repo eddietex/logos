@@ -54,9 +54,19 @@ morphhb), 2026-12-09.
 The eighth of [[Solomon's Twelve Officers]] is *Ahimaaz, in Naphtali (he also took Basemath the daughter of Solomon as
 wife)*. The text gives him no father, and does not say he is Zadok's son; the name is the same, and the runner who
 carried news to David would be of an age to hold office under Solomon. **Not identified.** If he is, Chronicles' line
-*Zadok … Ahimaaz … Azariah* (1 Chronicles 6:8–9, WEB checked) would make [[Azariah (son of Zadok)]] of 4:2 his son. See
-[[Solomon's Officials and Provisions]] and [[Basemath (daughter of Solomon)]]. Source: stored WEB 1 Kings 4:2, 15.
+*Zadok … Ahimaaz … Azariah* (1 Chronicles 6:8–9, now ingested) would make [[Azariah (son of Zadok)]] of 4:2 his son. See
+[[Solomon's Officials and Provisions]], [[Basemath (daughter of Solomon)]], and
+[[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Kings 4:2, 15; 1 Chronicles 6:8–9.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### In 1 Chronicles 6:8–9
+
+*Zadok became the father of Ahimaaz. Ahimaaz became the father of Azariah* (6:8–9). Chronicles sets
+Ahimaaz in the single-file Eleazarite high-priestly chain between [[Zadok (son of Ahitub)]] and the
+first *Azariah* (compare 1 Chronicles 6:53, where the shorter Aaronite list stops on Ahimaaz;
+Ezra 7:3 skips him along with five neighboring links). See [[The High Priests from Levi to the Exile]]
+and [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:8–9, 53.
 
 ## Timeline / key events
 - Sent back to Jerusalem with Zadok, to carry word to David — 2 Samuel 15:27, 36, [[David Flees Jerusalem]].
@@ -70,6 +80,9 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 - [[David Flees Jerusalem]] — 2 Samuel 15:27, 36; *Ahimaaz your son*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:15; *Ahimaaz, in Naphtali*; not identified with him.
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:8–9; *Zadok became the father of
+  Ahimaaz. Ahimaaz became the father of Azariah.*
+- [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people
 - [[Zadok (son of Ahitub)]] — his father (15:27)

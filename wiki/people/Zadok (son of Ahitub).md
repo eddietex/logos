@@ -122,10 +122,25 @@ In Solomon's list of princes Zadok appears twice: as father of the first name, *
 (4:2), and beside Abiathar, *Zadok and Abiathar were priests* (4:4) — the words of David's second list (2 Samuel 20:25),
 two chapters after *the king put Zadok the priest in the place of Abiathar* (2:35). **Recorded, not resolved:** the list
 may cover the reign's whole course, may be an older roll uncorrected, or may keep Abiathar's title without the office.
-Chronicles' high-priestly line, *Zadok … Ahimaaz … Azariah* (1 Chronicles 6:8–9, WEB checked), would make the Azariah of
+Chronicles' high-priestly line, *Zadok … Ahimaaz … Azariah* (1 Chronicles 6:8–9, now ingested), would make the Azariah of
 4:2 his grandson. See [[Solomon's Officials and Provisions]], [[Azariah (son of Zadok)]], and
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
-2 Samuel 20:25; 1 Kings 2:35; 4:2, 4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+2 Samuel 20:25; 1 Kings 2:35; 4:2, 4; 1 Chronicles 6:8–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### Eleazar's line to Zadok — 1 Chronicles 6:4–12
+
+1 Chronicles 6:4–8 is now ingested and sets Zadok explicitly inside [[Eleazar (son of Aaron)]]'s
+line through [[Phinehas (son of Eleazar)]]: *Eleazar → Phinehas → Abishua → Bukki → Uzzi →
+Zerahiah → Meraioth → Amariah → Ahitub → Zadok → Ahimaaz* (6:4–8), keeping his father *Ahitub*
+distinct from Eli's grandson [[Ahitub (son of Phinehas)]] (1 Samuel 14:3). Two tensions in the same
+register are flagged without harmonizing: the gloss *who executed the priest's office in the house
+that Solomon built in Jerusalem* falls not on Zadok's grandson *Azariah* (6:9) but on a second
+*Azariah* two generations further down (6:10, against 1 Kings 4:2); and verses 11–12 repeat the
+exact three-name triplet *Amariah → Ahitub → Zadok* (6:7–8 and 6:11–12), while Ezra 7:3 omits the
+entire 6:7–10a segment (including this Zadok). See [[The High Priests from Levi to the Exile]] and
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:4–15; WEB Ezra 7:1–5 checked at bible-api.com
+(`translation=web`), 2026-12-28.
 
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
@@ -157,6 +172,10 @@ Chronicles' high-priestly line, *Zadok … Ahimaaz … Azariah* (1 Chronicles 6:
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:35; *the king put Zadok the priest in the place of Abiathar*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:2, 4; *Azariah the son of Zadok, the priest*; *Zadok and Abiathar
   were priests*.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:8; placed in Eleazar's line (*Ahitub
+  became the father of Zadok. Zadok became the father of Ahimaaz*), with a second *Ahitub → Zadok*
+  pair at 6:11–12.
+- [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people
 - [[Ahimaaz (son of Zadok)]] — his son (15:27, 36)

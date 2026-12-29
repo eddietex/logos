@@ -118,6 +118,18 @@ prison and fed at the king's table *all the days of his life* (25:27–30). King
 his son; the identification with Amel-Marduk, his son and successor in Babylonian sources, is reported, not adopted.
 Nebuchadnezzar is not named in the pericope. See [[Jehoiachin Released from Prison]]. Source: stored WEB 2 Kings 24:15; 25:27–30.
 
+### *By the hand of Nebuchadnezzar* — 1 Chronicles 6:15
+
+Nebuchadnezzar's first appearance in 1 Chronicles closes Levi's high-priestly genealogy: *Jehozadak
+went into captivity, when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*
+(6:15). Neither king nor conqueror was named in David's royal genealogy (3:17 had only *Jeconiah,
+the captive*); here Chronicles names Nebuchadnezzar explicitly — without even the title *king of
+Babylon* — as the instrument (*by the hand of*) through whom *Yahweh* himself carried Judah and
+Jerusalem away, paralleling 5:26 where *the God of Israel stirred up the spirit of Pul … and
+Tilgath Pilneser*. See [[The High Priests from Levi to the Exile]] and
+[[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Source: stored WEB
+1 Chronicles 5:26; 6:15.
+
 ## Timeline / key events
 - Comes up; Jehoiakim his servant three years, then rebels — 2 Kings 24:1, [[Jehoahaz and Jehoiakim]]
 - Takes everything of the king of Egypt's from the brook of Egypt to the Euphrates — 2 Kings 24:7, [[Jehoahaz and Jehoiakim]]
@@ -147,6 +159,9 @@ Nebuchadnezzar is not named in the pericope. See [[Jehoiachin Released from Pris
 - [[Serve the King of Babylon - Jeremiah 27.11-17, 40.9, and 2 Kings 25.24]]
 - [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]]
 - [[Jehoiachin Released from Prison]] — related: not named; his successor releases the king he carried away (25:27–30)
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
+  Jerusalem away by the hand of Nebuchadnezzar* (first mention in 1 Chronicles).
+- [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]
 
 ## Related people
 - [[Jehoiakim]] — his servant three years, then rebel (24:1)
@@ -157,6 +172,7 @@ Nebuchadnezzar is not named in the pericope. See [[Jehoiachin Released from Pris
 - [[Berodach Baladan]] — the earlier king of Babylon whose envoys came to Hezekiah (20:12)
 - [[Nebuzaradan]] — *a servant of the king of Babylon*, his captain of the guard (25:8)
 - [[Seraiah (chief priest)]] and [[Zephaniah (second priest)]] — put to death by him at Riblah (25:18–21)
+- [[Jehozadak]] — Seraiah's son, carried into captivity *by the hand of Nebuchadnezzar* (1 Chronicles 6:15)
 - [[Gedaliah (son of Ahikam)]] — appointed by him over the people left (25:22)
 - [[Evilmerodach]] — the next king of Babylon in Kings; kinship not stated (25:27)
 

@@ -847,6 +847,15 @@ Solomon alone and follows his descendants in single file to Josiah (3:10–14) a
 [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
 3:10–24.
 
+### *The house that Solomon built in Jerusalem* — 1 Chronicles 6:10
+
+Solomon appears once in Levi's high-priestly genealogy as the builder who anchors the First Temple
+priesthood: *Johanan became the father of Azariah, who executed the priest's office in the house
+that Solomon built in Jerusalem* (6:10). The chronological tension between that gloss on the second
+*Azariah* (four generations after David's priest Zadok) and 1 Kings 4:2 (*Azariah the son of Zadok,
+the priest*) is flagged on [[The High Priests from Levi to the Exile]]. Source: stored WEB
+1 Chronicles 6:8–10.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -1110,6 +1119,8 @@ Solomon alone and follows his descendants in single file to Josiah (3:10–14) a
   Bathshua*.
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10; *Solomon’s son was Rehoboam*.
 - [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10; *in the house that Solomon built
+  in Jerusalem*.
 
 ## Related people
 

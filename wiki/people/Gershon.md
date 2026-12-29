@@ -63,6 +63,13 @@ His sons take the tabernacle after Judah's camp has gone, alongside Merari's son
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
+### In 1 Chronicles 6:1
+
+Named first of *The sons of Levi: Gershon, Kohath, and Merari* (6:1) at the opening of the
+high-priestly genealogy, keeping the Pentateuch spelling *Gershon* before 6:16 switches to *Gershom*
+for the Levitical clans and Asaph's line. See [[The High Priests from Levi to the Exile]]. Source:
+stored WEB 1 Chronicles 6:1, 16.
+
 ## Timeline / key events
 
 - Listed among the seventy who go down into Egypt — Genesis 46:11,
@@ -89,6 +96,8 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 - [[The Service of Kohath, Gershon, and Merari]] — Numbers 4:21–28, 38–41; 2,630 men, with the fabric.
 - [[The Offerings of the Twelve Princes]] — Numbers 7:7; two wagons and four oxen.
 - [[The March from Sinai]] — Numbers 10:17; his sons carry the structure, second in the column.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1; named first of Levi's three sons
+  with the Torah spelling *Gershon* (shifted to *Gershom* at 6:16).
 
 ## Related people
 

@@ -2096,6 +2096,16 @@ kingship arrives as divine instrument: *the God of Israel stirred up the spirit 
 of Tilgath Pilneser king of Assyria* to deport the eastern tribes. See [[Reuben, Gad, and the Half-Tribe of Manasseh]]
 and [[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]. Source: stored WEB 1 Chronicles 5:2, 6, 10, 17, 26.
 
+### Solomon and Nebuchadnezzar framing the priesthood — 1 Chronicles 6:10, 15
+
+Two kings bracket the First Temple span of Levi's high-priestly genealogy: [[Solomon]], who built
+the house in [[Jerusalem]] where Azariah executed the priest's office (6:10), and
+[[Nebuchadnezzar]], by whose hand *Yahweh carried Judah and Jerusalem away* (6:15). Neither king
+acts independently of Yahweh's covenant order — the native king builds the sanctuary, and the
+foreign conqueror serves as Yahweh's hand in exile. See [[The High Priests from Levi to the Exile]]
+and [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Source: stored WEB
+1 Chronicles 6:10, 15.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2512,6 +2522,8 @@ and [[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]. Source: stored 
   framing Simeon's territorial history.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:2, 6, 10, 17, 26; *from him [Judah] came the prince*;
   Saul, Jotham, and Jeroboam as anchors; Pul and Tilgath Pilneser stirred up by God.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10, 15; Solomon (builder of the
+  house) and Nebuchadnezzar (Yahweh's hand in exile) framing the First Temple priesthood.
 
 ## Related themes
 

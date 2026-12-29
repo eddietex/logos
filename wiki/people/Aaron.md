@@ -624,6 +624,15 @@ Aaron appears only in *the sons of Aaron, the priests*. The statute goes past hi
 
 See [[The Two Silver Trumpets]]. Source: stored WEB Numbers 10.
 
+### In 1 Chronicles 6:3–15
+
+Named first of *The children of Amram: Aaron, Moses, and Miriam*, ahead of Moses, and father of
+*Nadab, Abihu, Eleazar, and Ithamar* (6:3). Through Eleazar alone, Chronicles traces twenty-two
+father-to-son links from Aaron's house down to [[Jehozadak]]'s Babylonian captivity (6:4–15). See
+[[The High Priests from Levi to the Exile]] and
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:1–15.
+
 ## Timeline / key events
 
 - Exodus 35:1–29 — Still named as priest in the public garment commission after the calf. See [[The Freewill Offering]].
@@ -968,6 +977,8 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
   gods, Israel, which brought you up out of the land of Egypt*.
 - [[Behold Your Gods - Exodus 32.4, 1 Kings 12.28, and Nehemiah 9.18]]
 - [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; first of Amram's children, father
+  of Nadab, Abihu, Eleazar, and Ithamar, heading the high-priestly chain to Jehozadak.
 
 ## Related people
 

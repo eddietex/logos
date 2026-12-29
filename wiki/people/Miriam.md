@@ -87,6 +87,13 @@ Moses, Aaron, and Miriam"* (Micah 6:4). These sections are written as their peri
 Moses"* (6:20); it is Numbers 26:59 that adds *"and Miriam their sister"* (the wiki's rendering,
 checked in the WLC). The list names three wives and no daughters. See [[The Heads of the Fathers' Houses]].
 
+### In 1 Chronicles 6:3
+
+*The children of Amram: Aaron, Moses, and Miriam* (6:3). Following Numbers 26:59 rather than Exodus
+6:20, Chronicles includes Miriam in Amram's household — making her the only woman named in
+1 Chronicles 6:1–15, while [[Jochebed]] is omitted. See [[The High Priests from Levi to the Exile]].
+Source: stored WEB 1 Chronicles 6:3.
+
 ## Timeline / key events
 
 - Stands far off to watch the basket in the reeds — Exodus 2:4, [[The Birth of Moses]]
@@ -109,6 +116,8 @@ checked in the WLC). The list names three wives and no daughters. See [[The Head
   sister of Aaron"*; the tambourine; *"all the women went out after her"*; *"Sing to Yahweh"*
 - [[Miriam and Aaron Against Moses]] — Numbers 12:1–16; speaks against Moses, is struck, and is shut out seven days
 - [[Pledges, Wages, Justice, and Gleaning]] — Deuteronomy 24:9; *"Remember what Yahweh your God did to Miriam, by the way as you came out of Egypt"*
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; *The children of Amram: Aaron,
+  Moses, and Miriam*, the only woman named in 6:1–15.
 
 ## Related people
 

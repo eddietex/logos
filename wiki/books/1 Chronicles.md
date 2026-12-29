@@ -198,6 +198,23 @@ resettlement differences against 2 Kings 15:29 and 17:6 / 18:11 flagged). See
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]], and
 [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]].
 
+[[The High Priests from Levi to the Exile]] (6:1–15; WLC 5:27–41) places [[Levi]] at the structural center of
+chapters 2–9 and opens the eighty-one-verse Levitical register with the high-priestly counterpart to David's royal line
+in chapter 3. Distilling Genesis 46:11, Exodus 6:16–25, and Numbers 26:57–60 to bare names — keeping *Gershon* (before
+6:16 shifts to *Gershom*) and naming [[Miriam]] (the only woman in 6:1–15) while dropping lifespans, wives, and Nadab
+and Abihu's death — Chronicles traces twenty-two unbroken father-to-son links from [[Eleazar (son of Aaron)]] through
+[[Phinehas (son of Eleazar)]], [[Zadok (son of Ahitub)]], [[Hilkiah (high priest)]], and [[Seraiah (chief priest)]] to
+[[Jehozadak]]'s deportation. Only two historical anchors interrupt the list: *Azariah, who executed the priest's office
+in the house that Solomon built in Jerusalem* (6:10, flagged against 1 Kings 4:2 and two generations below Zadok's
+grandson Azariah, beside the repeated triplet *Amariah → Ahitub → Zadok* at 6:7–8 and 6:11–12) and *Jehozadak went into
+captivity, when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar* (6:15) — where *Yahweh* returns
+after 159 verses (second occurrence in 1 Chronicles after 2:3, both in judgment). Omissions of Eli, Ahimelech,
+Abiathar, Jehoiada, and Urijah, Ezra 7:3's six-generation telescoping, and the divergences of 1 Chronicles 9:11 and
+Nehemiah 11:11 (*Meshullam*, *Meraioth*, *Azariah* vs. *Seraiah*) are explicitly flagged. See
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+[[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]], and
+[[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -243,7 +260,7 @@ merge, or reorder them freely.
 - [x] [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23
 - [x] [[The Sons of Simeon]] — 1 Chronicles 4:24–43
 - [x] [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–26
-- [ ] The High Priests from Levi to the Exile — 1 Chronicles 6:1–15
+- [x] [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15
 - [ ] The Levites and the Singers — 1 Chronicles 6:16–48
 - [ ] The Sons of Aaron and Their Cities — 1 Chronicles 6:49–81
 - [ ] Issachar, Benjamin, Naphtali, and Manasseh — 1 Chronicles 7:1–19
@@ -354,6 +371,12 @@ merge, or reorder them freely.
   *to this day*
 - [[The Names of God]] (5:20, 22, 25–26) — *God*, *the God of their fathers* (first use in Chronicles), and *the God of
   Israel*, while *Yahweh* remains absent between 2:3 and chapter 6
+- [[Priesthood]] and [[The Dwelling of God]] (6:1–15) — Eleazar's unbroken twenty-two-step high-priestly chain from
+  Aaron and Phinehas through Zadok, Hilkiah, and Seraiah to Jehozadak, anchored in *the house that Solomon built in
+  Jerusalem* (6:10)
+- [[Judgment]], [[Providence]], and [[The Names of God]] (6:15) — *Yahweh* returns after 159 verses (second occurrence
+  in 1 Chronicles after 2:3, both in judgment) as the direct agent of exile (*when Yahweh carried Judah and Jerusalem
+  away by the hand of Nebuchadnezzar*)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -451,6 +474,16 @@ merge, or reorder them freely.
   the eastern coalition (5:19–22)
 - [[Pul (king of Assyria)]] and [[Tiglath Pileser]] (*Tilgath Pilneser*) — Assyrian kings whose spirits *the God of
   Israel stirred up* to carry Beerah and the eastern tribes into captivity (5:6, 26)
+- [[Levi]], [[Gershon]], [[Kohath]], [[Merari]], [[Amram]], [[Izhar]], and [[Uzziel (son of Kohath)]] — head Levi's
+  register at the center of chapters 2–9 (*Gershon* at 6:1 before 6:16's *Gershom*)
+- [[Aaron]], [[Moses]], [[Miriam]], [[Nadab (son of Aaron)]], [[Abihu]], [[Eleazar (son of Aaron)]], [[Ithamar]], and
+  [[Phinehas (son of Eleazar)]] — Amram's children (including Miriam, the only woman in 6:1–15) and Aaron's four sons,
+  narrowing to Eleazar and Phinehas (6:3–4)
+- [[Zadok (son of Ahitub)]], [[Ahimaaz (son of Zadok)]], [[Azariah (son of Zadok)]], [[Hilkiah (high priest)]],
+  [[Seraiah (chief priest)]], and [[Jehozadak]] — the pre-exilic high-priestly chain through Solomon's temple (6:10,
+  gloss on the second *Azariah* flagged) to Jehozadak's captivity (6:8–15)
+- [[Solomon]] and [[Nebuchadnezzar]] — the builder of the house in Jerusalem (6:10) and Yahweh's hand in carrying Judah
+  and Jerusalem into captivity (6:15)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -489,3 +522,5 @@ merge, or reorder them freely.
 - [[Aroer]], [[Nebo (city)]], [[Baal Meon]], [[The Euphrates]], [[Gilead]], [[Bashan]], [[Salecah]], [[Sharon]] (its
   Transjordanian suburbs), [[Hermon]] (*Baal Hermon, Senir, and Mount Hermon*), [[Assyria]], [[Halah]], [[Habor]],
   *Hara* (hapax), and [[Gozan]] (*the river of Gozan*) — the eastern tribes' pasturelands and Assyrian exile (5:6–26)
+- [[Jerusalem]] — the sole place named in 6:1–15, anchoring both *the house that Solomon built in Jerusalem* (6:10) and
+  *when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar* (6:15)

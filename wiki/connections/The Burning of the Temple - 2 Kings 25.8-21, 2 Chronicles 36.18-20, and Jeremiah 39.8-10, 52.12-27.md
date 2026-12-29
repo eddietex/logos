@@ -55,7 +55,10 @@ sentence (17:23) said of Judah; Chronicles with the land's Sabbath rest. See
 
 The burning of the first temple is told four times, twice nearly identically. The two inventories agree in almost every
 word and differ in their numbers; the two short tellings each choose one thing to keep — the prophet's release, the
-seventy years. See [[Nebuzaradan]], [[Seraiah (chief priest)]], [[The Dwelling of God]], and [[Judgment]].
+seventy years. 1 Chronicles 6:14–15 ([[The High Priests from Levi to the Exile]]) adds the priestly sequel without
+narrating Riblah: [[Seraiah (chief priest)]] fathers [[Jehozadak]], who *went into captivity, when Yahweh carried Judah
+and Jerusalem away by the hand of Nebuchadnezzar*. See [[Nebuzaradan]], [[Seraiah (chief priest)]], [[Jehozadak]],
+[[The Dwelling of God]], and [[Judgment]].
 
 Sources: stored WEB 1 Kings 7:16, 25; 2 Kings 17:23; 24:12; 25:8–21. WEB 2 Chronicles 36:17–21; Jeremiah 39:8–14;
 40:1–6; 52:12–30 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39

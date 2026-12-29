@@ -60,9 +60,20 @@ keepers of the threshold* (23:4) — are the three ranks Nebuzaradan takes out o
 priest, Zephaniah the second priest, and the three keepers of the threshold* (25:18). As a priestly rank, *mišneh* with
 *kōhēn* is in the WLC only in 23:4, 25:18, and Jeremiah 52:24. Chronicles' line of the high priests makes
 the chief priest his grandson: *Hilkiah became the father of Azariah. Azariah became the father of Seraiah*
-(1 Chronicles 6:13–14); that Kings' Seraiah is this one is the usual identification (reported, not adopted). See
-[[The Temple Burned]] and [[Seraiah (chief priest)]]. Source: stored WEB 2 Kings 23:4; 25:18–21. WEB 1 Chronicles
-6:13–15 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+(1 Chronicles 6:13–14, now ingested in [[The High Priests from Levi to the Exile]]); that Kings' Seraiah is this one is
+the usual identification (reported, not adopted). See [[The Temple Burned]] and [[Seraiah (chief priest)]]. Source:
+stored WEB 2 Kings 23:4; 25:18–21; 1 Chronicles 6:13–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### In 1 Chronicles 6:13
+
+*Shallum became the father of Hilkiah. Hilkiah became the father of Azariah* (6:13). Chronicles
+places Hilkiah twentieth from Aaron in Eleazar's high-priestly chain, without narrating the
+discovery of the book of the law; 1 Chronicles 9:11 and Nehemiah 11:11 call his father *Meshullam*
+rather than *Shallum*, and Nehemiah 11:11 names *Seraiah* directly as Hilkiah's son (omitting
+*Azariah*). See [[The High Priests from Levi to the Exile]] and
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:12–14; 9:11; WEB Ezra 7:1; Nehemiah 11:11 checked at
+bible-api.com (`translation=web`), 2026-12-28.
 
 ## Timeline / key events
 - Counts the money for the temple repair — 2 Kings 22:4, [[The Book of the Law Found]]
@@ -78,6 +89,9 @@ the chief priest his grandson: *Hilkiah became the father of Azariah. Azariah be
 - [[Josiah's Reform]] — 2 Kings 23:4; *Hilkiah the high priest*, commanded to bring out the vessels
 - [[Josiah's Passover and Death]] — 2 Kings 23:24; *the book that Hilkiah the priest found in Yahweh's house*
 - [[The Temple Burned]] — 2 Kings 25:18; related: his three ranks taken to Riblah; Seraiah his grandson in Chronicles' line
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:13; *Shallum became the father of
+  Hilkiah. Hilkiah became the father of Azariah.*
+- [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people
 - [[Josiah (son of Amon)]] — the king (22:3)

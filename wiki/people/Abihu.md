@@ -105,6 +105,12 @@ See [[The Tabernacle Raised and the Glory]]. Source: Exodus 40 checked in `raw/b
 
 Aaron’s sons present the offering and receive its most holy remainder (2:2–3, 10). Inclusion here is collective, from the family appointment in Exodus 28:1; the chapter neither names him individually nor narrates his performance of the rite. See [[The Meal Offering]].
 
+### In 1 Chronicles 6:3
+
+Listed second of *The sons of Aaron: Nadab, Abihu, Eleazar, and Ithamar* (6:3), again paired with
+Nadab and without mention of their childless death (reserved in Chronicles for 1 Chronicles 24:2).
+See [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:3; 24:2.
+
 ## Timeline / key events
 
 - Exodus 35:1–29 — Included collectively among the sons whose garments are commissioned (35:19). See [[The Freewill Offering]].
@@ -238,6 +244,8 @@ See [[The Generations of Aaron and the Levites Given]]. Source: stored WEB Numbe
 - [[The Work Completed]] — Exodus 39:32–43; Included among Aaron’s sons whose garments are delivered; not individually named.
 
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:1–38; Included collectively among Aaron’s sons commanded to be consecrated and reported washing.
+- [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; second of Aaron's four sons, with
+  no mention of his death.
 
 ## Related people
 
