@@ -127,6 +127,15 @@ before (10:28) keeps the calves, and the two towns are named together as at thei
 [[Jehu Destroys the Worship of Baal]] and [[The Sins of Jeroboam - 1 Kings 12.30 to 2 Kings 23.15]]. Source: stored WEB
 1 Kings 12:29; 2 Kings 10:28–29.
 
+### *From Beersheba even to Dan* — 1 Chronicles 21:2
+
+In [[Satan Moves David to Take a Census]], David orders Joab to *count Israel from Beersheba even
+to Dan* (21:2) — reversing Samuel's *from Dan even to Beersheba* (2 Samuel 24:2), omitting *Dan
+Jaan* and the nine-station route, and dropping the span from the pestilence notice (21:14). This
+is the sole mention of Dan as a city in 1 Chronicles (2:2 and 27:22 refer to the tribe/son). See
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]] and [[Beersheba]].
+Source: stored WEB 1 Chronicles 2:2; 21:2, 14; 27:22.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 15; *from Dan even to Beersheba*, the count and the dead.
 
@@ -142,6 +151,8 @@ before (10:28) keeps the calves, and the two towns are named together as at thei
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:29–30; the second calf; *the people went even as far as Dan*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:20; struck by Ben Hadad's captains.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29; *the golden calves that were in Bethel and that were in Dan*, kept by Jehu.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:2; *from Beersheba even to Dan*, sole
+  mention of Dan as a city in 1 Chronicles.
 
 ## Related places
 

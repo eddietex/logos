@@ -932,6 +932,49 @@ Gath flagged). See
 [[The Reproach of Israel - Joshua 5.9, 1 Samuel 11.2, and 17.26]], and
 [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]].
 
+[[Satan Moves David to Take a Census]] (21:1–17) opens Chronicles' census-and-temple-site account
+by replacing 2 Samuel 24:1's *Yahweh's anger* with anarthrous *Satan* (sole occurrence in 1
+Chronicles): *Satan stood up against Israel, and moved David to take a census of Israel* (21:1 —
+unreconciled contradiction with 2 Samuel 24:1 flagged). David orders [[Joab]] and *the princes of
+the people* to count *from Beersheba even to Dan* (reversed from Samuel's north-to-south order,
+21:2); Joab protests — restoring *Yahweh* after a 16-verse gap (19:14–20:8) and asking *Why will he
+be a cause of guilt to Israel?* (sole *guilt*, 21:3) — is overruled, skips Samuel's nine-month
+route, reports 1,100,000 in Israel and 470,000 in Judah (against Samuel's 800,000 and 500,000,
+flagged), and leaves *Levi and Benjamin* uncounted *for the king's word was abominable to Joab*
+(21:4–6, sole *abominable*; internal tension with 7:2, 7–11 and 27:24 flagged). Replacing *David's
+heart struck him* with *God was displeased with this thing; therefore he struck Israel* (21:7 —
+second and final *displeased* after Uzza at 13:11), Chronicles records David's confession to *God*
+(*I have sinned greatly … put away … the iniquity of your servant; for I have done very foolishly*,
+21:8 — first of only two *sinned*, sole *iniquity* and *foolishly*, final *your servant*).
+[[Gad (prophet)]] (*David's seer*, first narrative appearance, *the prophet* dropped) brings a
+symmetrical three-three-three triad (*three years of famine* against Samuel's *seven*, *three
+months* before *the sword of your enemies*, *three days the sword of Yahweh, even pestilence … and
+Yahweh's angel destroying*, 21:9–12 — uniting famine, sword, and pestilence in one verse). David
+chooses *Yahweh's hand; for his mercies are very great* (21:13), 70,000 fall (21:14), and *God sent
+an angel to Jerusalem to destroy it* before *Yahweh saw, and he relented of the disaster* (*It is
+enough. Now withdraw your hand*) beside *the threshing floor of Ornan the Jebusite* (21:15).
+Expanding Samuel's hand into a cosmic theophany, David lifts up his eyes and sees
+[[The Angel of Yahweh]] *standing between earth and the sky, having a drawn sword in his hand
+stretched out over Jerusalem*; David and the elders, *clothed in sackcloth, fell on their faces*,
+and David pleads to *O Yahweh my God* (first of two in 1 Chronicles, with 22:7) to turn his hand
+against himself and his father's house rather than *these sheep* (21:16–17 — unresolved tension
+with 21:1, 7 flagged). See
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]],
+[[David's Count and Moses' Count - Numbers 1, 2 Samuel 24, and 1 Chronicles 21]],
+[[The Half Shekel - Census, Ransom, and the Temple Tax]],
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]],
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]],
+[[You Have Done Foolishly - Saul at Gilgal and David at the Census]],
+[[I Have Sinned - Saul to Samuel and David to Nathan]],
+[[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]],
+[[The Drawn Sword Before Balaam and Joshua]],
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]],
+[[The Door and the Destroyer - Lot's House and the Passover Night]],
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]],
+[[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]], and
+[[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -1007,7 +1050,7 @@ merge, or reorder them freely.
 - [x] [[David's Victories over the Nations]] — 1 Chronicles 18:1–17
 - [x] [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19
 - [x] [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–8
-- [ ] Satan Moves David to Take a Census — 1 Chronicles 21:1–17
+- [x] [[Satan Moves David to Take a Census]] — 1 Chronicles 21:1–17
 - [ ] The Threshing Floor of Ornan — 1 Chronicles 21:18–22:1
 
 ### The preparations for the house (22:2–29)
@@ -1315,6 +1358,16 @@ merge, or reorder them freely.
   Goliath*, sole Goliath mention), and at Gath (*man of great stature*, twenty-four digits, sole
   *defied*), credited *by the hand of David, and by the hand of his servants* (omitting
   Ishbibenob and David's fainting)
+- [[Sin]], [[Guilt and Conscience]], [[Folly]], [[Judgment]], [[Compassion and Mercy]],
+  [[Divine Grief and Relenting]], [[Mediation and Advocacy]], [[Prophecy and Vision]],
+  [[Famine and Plenty]], [[Kingship and Empire]], [[Forgiveness]], [[Mourning and Lament]],
+  [[War]], and [[Prayer]] (21:1–17) — *Satan* (sole occurrence) moving David against Israel;
+  Joab's protest (*cause of guilt*, *abominable*, Levi and Benjamin omitted); *God was displeased*
+  (second/final after 13:11) replacing *David's heart struck him*; sole *iniquity*, *foolishly*,
+  *famine*, *distress*, *mercies*, *relented*, *disaster*, *sackcloth*, *fell on their faces*, and
+  *wickedly*, and the book's only two *sinned* occurrences (21:8, 17); *the sword of Yahweh* and
+  *Yahweh's angel* with a *drawn sword* over Jerusalem; and David's face-down plea for *these
+  sheep*
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1582,6 +1635,17 @@ merge, or reorder them freely.
   20:7), [[The Rephaim]] (*the giant*, WLC *hārəp̄āʾîm* at 20:4), [[The Philistines]] (final two
   mentions in 1 Chronicles, 20:4–5), and [[David's Men]] (*his servants*, 20:8) — Rabbah's fall
   and three Gath champions (20:1–8; [[Ishbibenob]] omitted)
+- [[Satan]] (sole occurrence in 1 Chronicles, WLC anarthrous *śāṭān*, 21:1), [[David]] (census,
+  confession to *God*, choice of *Yahweh's hand*, face-down plea in sackcloth for *these sheep*,
+  21:1–17), [[Joab]] (protests *cause of guilt*, counts 1,100,000 + 470,000, omits Levi and
+  Benjamin as *abominable*, 21:2–6), [[Levi]] and [[Benjamin]] (omitted from the census, 21:6),
+  [[God]] (*Yahweh* 12x, *God* 5x, first of two *Yahweh my God* at 21:17; displeased, strikes
+  Israel, sends pestilence and angel, sees and relents, 21:3, 7–17), [[Gad (prophet)]] (*Gad,
+  David's seer*, first narrative appearance, *the prophet* dropped, 21:9–13),
+  [[The Angel of Yahweh]] (*destroying angel* with a *drawn sword* between earth and sky over
+  Jerusalem, 21:12, 15–16 — all 9 *angel* occurrences in 1 Chronicles fall in chapter 21),
+  [[Araunah]] (*Ornan the Jebusite*, first of 11 mentions, 21:15), and [[The Jebusites]] (21:15) —
+  the census, three choices, pestilence, and drawn sword over Jerusalem (21:1–17)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1717,3 +1781,9 @@ merge, or reorder them freely.
   Chronicles, 20:1), [[Jerusalem]] (20:1, 3), [[Gezer]] (fourth and final mention, against 2
   Samuel 21:18's [[Gob]], 20:4), and [[Gath]] (fifth and sixth/final mentions, in tension with
   18:1's capture of Gath, 20:6, 8) — closing geography of David's foreign wars (20:1–8).
+- [[Beersheba]] (second and final mention after 4:28, 21:2), [[Dan (city)]] (sole mention of Dan
+  as a city in 1 Chronicles, 21:2 — reversed *from Beersheba even to Dan*), [[Jerusalem]] (Joab's
+  return and target of the destroying angel's drawn sword, 21:4, 15–16), and
+  [[The Threshing Floor of Araunah]] (*the threshing floor of Ornan the Jebusite*, where the angel
+  stands when told *It is enough*, 21:15) — geography of the census and plague (21:1–17; Samuel's
+  nine-station route omitted).

@@ -943,6 +943,11 @@ Chronicles 32:20 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[The Death of Adonijah]] — 1 Kings 2:16–22; Bathsheba speaks to the king *for Adonijah*; *I will not deny you*;
   refused.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; the king asks the prophet, *lift up your prayer for the remnant that is left*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:16–17; David and the elders fall on
+  their faces in sackcloth and David pleads for *these sheep* (*Please let your hand, O Yahweh my
+  God, be against me, and against my father's house; but not against your people, that they should
+  be plagued*). See
+  [[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]].
 
 ## Related themes
 

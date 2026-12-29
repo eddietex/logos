@@ -835,6 +835,10 @@ tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1�
 - [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1, 3; *But David stayed at Jerusalem*
   while Joab overthrows Rabbah (with no Bathsheba episode and no journey out narrated), and *Then
   David and all the people returned to Jerusalem*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:4, 15–16; Joab returns here with the
+  census totals; *God sent an angel to Jerusalem to destroy it*; Yahweh relents and halts the
+  destroying angel standing *between earth and the sky, having a drawn sword in his hand stretched
+  out over Jerusalem*.
 
 ## Related places
 
@@ -942,3 +946,6 @@ tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1�
   Hiram's cedar embassy) — 1 Chronicles 14:1–7, [[David's House and the Philistines Defeated]]
 - David assembles *all Israel at Jerusalem* to bring up Yahweh's ark to the tent he prepared in
   *David's city* — 1 Chronicles 15:1–3, [[The Levites Prepare to Carry the Ark]]
+- Threatened by God's destroying angel with a *drawn sword in his hand stretched out over
+  Jerusalem* after David's census; spared when Yahweh relents by Ornan's threshing floor — 1
+  Chronicles 21:15–16, [[Satan Moves David to Take a Census]]

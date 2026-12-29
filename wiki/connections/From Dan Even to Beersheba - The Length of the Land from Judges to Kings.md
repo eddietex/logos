@@ -19,7 +19,8 @@ tags: [connection]
   thousand men died of the people from Dan even to Beersheba* (stored WEB)
 - [[Solomon's Officials and Provisions]] — **1 Kings 4:25** (WLC 5:5) — *Judah and Israel lived safely, every man under his vine and under his fig tree, from Dan
   even to Beersheba, all the days of Solomon* (WEB checked)
-- **1 Chronicles 21:2; 2 Chronicles 30:5** — reversed: *from Beersheba even to Dan* (WEB checked)
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:2** — reversed: *from Beersheba even
+  to Dan* (stored WEB; **2 Chronicles 30:5** also reverses it, WEB checked)
 
 ## Analysis
 
@@ -91,3 +92,12 @@ fig tree*, which recurs word for word only in Micah 4:4. The same verse that mea
 the time by a reign, *all the days of Solomon*. See
 [[Under His Vine and Under His Fig Tree - 1 Kings 4.25, 2 Kings 18.31, Micah 4.4, and Zechariah 3.10]]. Source: stored
 WEB Leviticus 25:18–19; 26:5; 1 Kings 4:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 21:2 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. Chronicles reverses the census order to *from
+Beersheba even to Dan* (21:2 — the second and final mention of [[Beersheba]] in 1 Chronicles and
+the sole mention of [[Dan (city)]] as a city in the book), omits 2 Samuel 24:5–8's nine-station
+route, and drops the formula entirely from the death notice (*seventy thousand men of Israel fell*,
+21:14, against 2 Samuel 24:15's *from Dan even to Beersheba*). Source: stored WEB 1 Chronicles
+21:2, 14.

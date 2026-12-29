@@ -19,6 +19,10 @@ tags: [connection]
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:10, 17** — *I have sinned greatly in that which I have done. But now,
   Yahweh, put away, I beg you, the iniquity of your servant*; *Behold, I have sinned, and I have done perversely; but
   these sheep, what have they done?*
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:8, 17** — *I have sinned greatly, in
+  that I have done this thing. But now put away, I beg you, the iniquity of your servant*; *Isn't
+  it I who commanded the people to be counted? It is even I who have sinned and done very wickedly;
+  but these sheep, what have they done?* (stored WEB)
 - **Elsewhere** — Pharaoh, *I have sinned this time* (Exodus 9:27) and *I have sinned against Yahweh your God, and
   against you* (10:16); Balaam, *I have sinned; for I didn't know that you stood in the way* (Numbers 22:34); Achan, *I
   have truly sinned against Yahweh, the God of Israel* (Joshua 7:20); Shimei, *your servant knows that I have sinned*
@@ -89,3 +93,13 @@ In context, the census confession differs from the Bathsheba one in who starts i
 comes first; at 24:10 no one has accused David, and *David's heart struck him* before any prophet arrives. No word of
 pardon answers 24:10 as Nathan's did 12:13; Gad comes with three punishments instead (24:11–13). The second *I have
 sinned* (24:17) is spoken on seeing the angel, after Yahweh has already said *It is enough* (24:16). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 21:8, 17 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. Because Chronicles omits 1 Samuel 15, 26, and 2
+Samuel 12, these two verses are the **only two occurrences of *sinned*** in stored WEB 1 Chronicles
+(21:8, 17). David addresses *God* in both verses (with *O Yahweh my God* inside 21:17), confesses
+only after *God was displeased with this thing; therefore he struck Israel* (21:7, replacing
+*David's heart struck him*), and intensifies the second confession to *Isn't it I who commanded the
+people to be counted? It is even I who have sinned and done very wickedly* (21:17). Source: stored
+WEB 1 Chronicles 21:7–8, 17.

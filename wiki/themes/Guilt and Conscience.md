@@ -424,6 +424,10 @@ taking. See [[The Lepers and the Lifting of the Siege]], [[Do You Stand Still - 
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *David's heart struck him after he had counted the people*.
 - [[The Widow of Zarephath]] — 1 Kings 17:18; *You have come to me to bring my sin to memory*.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:9; *We aren't doing right … punishment will overtake us*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:3, 6–8; Joab warns *Why will he be a
+  cause of guilt to Israel?* (sole *guilt* in 1 Chronicles) and omits Levi and Benjamin because
+  *the king's word was abominable to Joab* (sole *abominable*), while *God was displeased …
+  therefore he struck Israel* replaces 2 Samuel 24:10's *David's heart struck him*.
 
 ## Related themes
 

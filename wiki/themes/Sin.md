@@ -1428,6 +1428,10 @@ Chronicles 2:7; 5:25; 9:1; 10:13–14.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:13–14; *his trespass which he committed against
   Yahweh* — the fourth and climactic *maʿal* of 1 Chronicles 1–10 (unkept word, familiar spirit,
   not inquiring of Yahweh).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:8, 17; the **only two occurrences of
+  *sinned*** in stored WEB 1 Chronicles (*I have sinned greatly … put away … the iniquity of your
+  servant*, sole *iniquity*; *It is even I who have sinned and done very wickedly*, sole
+  *wickedly*), alongside Joab's *cause of guilt* (21:3) and *abominable* (21:6).
 
 ## Related themes
 

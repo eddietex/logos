@@ -9,6 +9,10 @@ tags: [connection]
 
 - [[The Door and the Destroyer - Lot's House and the Passover Night]] — **Exodus 12:23** — *Yahweh will pass over the door, and will not allow the destroyer to come in to your houses to strike you* (stored WEB)
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:15–17, 25** — *When the angel stretched out his hand toward Jerusalem to destroy it, Yahweh relented of the disaster, and said to the angel who destroyed the people, "It is enough. Now withdraw your hand." … David … saw the angel who struck the people* (stored WEB)
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:12, 14–17** — *the sword of Yahweh,
+  even pestilence in the land, and Yahweh's angel destroying throughout all the borders of Israel*;
+  *God sent an angel to Jerusalem to destroy it*; *Yahweh's angel standing between earth and the
+  sky, having a drawn sword in his hand stretched out over Jerusalem* (stored WEB)
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:34–35** — *For I will defend this city to save it … That night, Yahweh's angel went out, and struck one hundred eighty-five thousand in the camp of the Assyrians* (stored WEB; Isaiah 37:35–36, without *That night*)
 - **2 Chronicles 3:1; 32:21** *(not yet ingested; WEB checked)* — the temple built *on the threshing floor of Ornan the Jebusite*; *Yahweh sent an angel, who cut off all the mighty men of valor*
 
@@ -39,8 +43,14 @@ angel goes out against the army around the city, which is spared *for my own sak
 the Passover *destroyer* who is kept from Israel's doors (Exodus 12:23). 2 Kings 19:35 has no *mašḥîṯ*, and Kings does
 not compare the night of the Assyrian camp with the Passover night. The comparison of the three is the wiki's.
 
-**Chronicles.** *Yahweh sent an angel, who cut off*, *wayyaḵḥēḏ*, *all the mighty men of valor, and the leaders and
-captains* (2 Chronicles 32:21): a different verb, and no number.
+**Chronicles.** In [[Satan Moves David to Take a Census]] (1 Chronicles 21:12, 15–16, stored WEB),
+Chronicles names the plague *the sword of Yahweh*, introduces *the destroying angel* by *God sent
+an angel to Jerusalem to destroy it*, and expands Samuel's outstretched hand into *Yahweh's angel
+standing between earth and the sky, having a drawn sword in his hand stretched out over Jerusalem*
+before David and the elders fall on their faces in sackcloth (chapter 21 holds all nine *angel*
+occurrences in 1 Chronicles). For Sennacherib's army, *Yahweh sent an angel, who cut off*,
+*wayyaḵḥēḏ*, *all the mighty men of valor, and the leaders and captains* (2 Chronicles 32:21): a
+different verb, and no number.
 
 ## Significance
 

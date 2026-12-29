@@ -20,6 +20,8 @@ tags: [connection]
 - [[Nathan's Parable]] — **2 Samuel 12:13** — Nathan to David: *"Yahweh also has put away your sin"* — *heʿĕbîr*
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:10** — David: *"please put away the iniquity of your servant"* — *haʿăber-nāʾ
   ʾet-ʿăwōn ʿabdəkā*
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:8** — David to God: *"put away, I beg
+  you, the iniquity of your servant"* (sole occurrence of *iniquity* in stored WEB 1 Chronicles)
 - **Zechariah 3:4** — to the high priest Joshua, with the accuser at his right hand: *"Behold, I
   have caused your iniquity to pass from you"* — *heʿĕbartî mēʿāleykā ʿăwōnekā*
 - **Psalm 32:1, 5** — *"Blessed is he whose disobedience is forgiven (nəśûy-pešaʿ)"*; *"you forgave
@@ -105,6 +107,13 @@ Saul used for his sin, *I have transgressed* (*ʿāḇartî*) *the commandment o
 transgression was answered with rejection; David's sin is made to pass over. See
 [[I Have Sinned - Saul to Samuel and David to Nathan]]. Source: stored WEB 1 Samuel 15:24; 2 Samuel 12:13. Hebrew WLC,
 2026-12-09.
+
+### 1 Chronicles 21:8 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. Addressing *God* after *God was displeased …
+therefore he struck Israel* (21:7), David repeats *put away, I beg you, the iniquity of your
+servant* verbatim (21:8) — the sole occurrence of *iniquity* in stored WEB 1 Chronicles, where
+2 Samuel 12:13 is omitted. Source: stored WEB 1 Chronicles 21:7–8.
 
 ## Significance
 

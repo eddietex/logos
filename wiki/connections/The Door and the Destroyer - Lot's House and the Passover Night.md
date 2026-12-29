@@ -112,3 +112,12 @@ Sources: Genesis and Exodus quoted from `raw/bible/`; Hebrew from the Westminste
 added: in Exodus 12:23 Yahweh *will not allow the destroyer* into the marked houses; in 2 Samuel 24:16 Yahweh says to the
 destroying angel *It is enough. Now withdraw your hand*. In both, the one who strikes and the one who restrains are
 Yahweh and his agent. See [[David's Census and the Threshing Floor]] and [[The Angel of Yahweh]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 21:12, 15 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. Chronicles adds *Yahweh's angel destroying
+throughout all the borders of Israel* inside Gad's third choice (21:12) and writes *God sent an
+angel to Jerusalem to destroy it. As he was about to destroy, Yahweh saw, and he relented of the
+disaster, and said to the destroying angel, "It is enough. Now withdraw your hand"* (21:15) — the
+only two verses in stored WEB 1 Chronicles with *destroy*/*destroying*. Source: stored WEB 1
+Chronicles 21:12, 15.

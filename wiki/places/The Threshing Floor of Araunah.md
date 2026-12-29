@@ -23,13 +23,18 @@ threshing instruments* (*hammōriggîm*, threshing sledges) *and the yokes of th
 2 Samuel has already set one ark story at a floor, *the threshing floor of Nacon*, where Uzzah died (6:6); see
 [[Perez Uzzah]]. The book's last scene is another floor, where a plague is stopped rather than begun.
 
-### The temple site — 1 Chronicles 22:1 and 2 Chronicles 3:1
+### The temple site — 1 Chronicles 21:15–22:1 and 2 Chronicles 3:1
 
-2 Samuel does not say what the floor will become. Chronicles calls it *the threshing floor of Ornan the Jebusite*, has
-fire answer David's offering *from the sky* (1 Chronicles 21:26), and has David say *This is the house of Yahweh God, and
-this is the altar of burnt offering for Israel* (22:1). *Solomon began to build Yahweh's house at Jerusalem on Mount
-Moriah, where Yahweh appeared to David his father, which he prepared in the place that David had appointed, on the
-threshing floor of Ornan the Jebusite* (2 Chronicles 3:1; all WEB checked at bible-api.com, 2026-12-10; not yet ingested).
+2 Samuel does not say what the floor will become. Chronicles names it *the threshing floor of Ornan
+the Jebusite* first when Yahweh stops the destroying angel over Jerusalem (*Yahweh's angel was
+standing by the threshing floor of Ornan the Jebusite*, 1 Chronicles 21:15,
+[[Satan Moves David to Take a Census]], stored WEB — joining *the threshing floor of Chidon* at
+13:9 as the only two threshing floors in 1 Chronicles), then has fire answer David's offering *from
+the sky* (1 Chronicles 21:26, stored WEB) and David declare *This is the house of Yahweh God, and
+this is the altar of burnt offering for Israel* (22:1, stored WEB; 21:18–22:1 not yet ingested).
+*Solomon began to build Yahweh's house at Jerusalem on Mount Moriah, where Yahweh appeared to David
+his father, which he prepared in the place that David had appointed, on the threshing floor of
+Ornan the Jebusite* (2 Chronicles 3:1; WEB checked at bible-api.com, 2026-12-10; not yet ingested).
 That verse is the only one outside Genesis 22:2 to use the name *Moriah*. See [[Moriah]],
 [[Yahweh Will Provide - Moriah and the Temple Mount]], and
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
@@ -40,6 +45,9 @@ morphhb), 2026-12-10.
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–25; the angel stopped beside it; bought for fifty shekels;
   the altar.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:15; *the threshing floor of Ornan the
+  Jebusite*, beside which *Yahweh's angel* stands when Yahweh relents (*It is enough. Now withdraw
+  your hand*).
 
 ## Related places
 - [[Jerusalem]] — the city it belongs to

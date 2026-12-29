@@ -2750,6 +2750,11 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   by the hand of his servants* (omitting David's fainting and the *lamp of Israel* oath). See
   [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] and
   [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]].
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:1–6, 16–17; *the king's word prevailed
+  against Joab* (*aren't they all my lord's servants?*) to count 1,570,000 swordsmen across Israel
+  and Judah (without Levi and Benjamin), ending with David and the elders in sackcloth claiming
+  sole royal responsibility (*Isn't it I who commanded the people to be counted?* … *these sheep,
+  what have they done?*). See [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
 
 ## Related themes
 

@@ -542,6 +542,9 @@ In 9:3, 7–9 ([[Those Who Dwelt in Jerusalem]]), Benjamin stands beside Judah i
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:29; 3,000 of *Saul's relatives* come to
   Hebron, *for until then, the greatest part of them had kept their allegiance to Saul's house*
   (flagged against 10:6).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:6; *he didn't count Levi and Benjamin
+  among them; for the king's word was abominable to Joab* (absent from 2 Samuel 24; stands in
+  tension with 7:7, 9, 11's Benjamite warrior totals summing to 59,434).
 
 ## Related people
 

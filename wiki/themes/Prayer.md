@@ -1140,6 +1140,11 @@ must conform to Yahweh's revealed ordinance. See
   Yahweh, have blessed, and it is blessed forever*, 17:27). See
   [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] and
   [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]].
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:8, 13, 17; David's confession to *God*
+  (*put away, I beg you, the iniquity of your servant*, eleventh and final *your servant*), appeal
+  to *Yahweh's hand; for his mercies are very great*, and face-down intercession to *O Yahweh my
+  God* (first of two in 1 Chronicles, with 22:7) asking that the hand fall on himself rather than
+  plaguing *these sheep*.
 
 ## Related themes
 

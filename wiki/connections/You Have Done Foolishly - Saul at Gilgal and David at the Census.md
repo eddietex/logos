@@ -13,6 +13,10 @@ tags: [connection]
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:10** — *David's heart struck him after he had counted the people. David said to
   Yahweh, "I have sinned greatly in that which I have done. But now, Yahweh, put away, I beg you, the iniquity of
   your servant; for I have done very foolishly."* WEB checked at bible-api.com, 2026-11-18.
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:7–8, 17** — *God was displeased with
+  this thing; therefore he struck Israel. David said to God, "I have sinned greatly, in that I have
+  done this thing. But now put away, I beg you, the iniquity of your servant; for I have done very
+  foolishly."* (stored WEB)
 - [[David Spares Saul at En Gedi]] — **1 Samuel 24:5** — *Afterward, David's heart struck him, because he had cut off Saul's skirt.*
 - **Genesis 31:28** — Laban to Jacob: *Now have you done foolishly.* Stored WEB. See
   [[Jacob's Flight from Laban]].
@@ -80,3 +84,11 @@ Israel* before the count (24:1), and the punishment falls on the people, *sevent
 third verb to *sinned* and *done foolishly* when he sees the angel: *I have done perversely* (*heʿĕwêṯî*, 24:17), and asks
 that the hand be on himself and his father's house. Saul's *I have played the fool* at Hachilah (1 Samuel 26:21) was
 followed by no request; David's is followed by a prophet, a choice, and an altar. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 21:7–8, 17 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. Chronicles drops *David's heart struck him*
+(2 Samuel 24:10) and replaces it with *God was displeased with this thing; therefore he struck
+Israel* (21:7), yet retains David's *I have done very foolishly* verbatim (21:8 — sole *foolishly*
+in stored WEB 1 Chronicles) before shifting his second confession from *done perversely* to *done
+very wickedly* (21:17). Source: stored WEB 1 Chronicles 21:7–8, 17.

@@ -299,6 +299,10 @@ Exodus 32:12, 14; Numbers 25:4; Joshua 7:26; 2 Kings 22:19–20; 23:25–26. WEB
 - [[Hezekiah's Illness]] — 2 Kings 20:1–6; *you will die, and not live*, reversed: *I will add to your days fifteen years*.
 - [[The Book of the Law Found]] — 2 Kings 22:19–20; *because your heart was tender, and you humbled yourself*; *I also have heard you*; the evil deferred.
 - [[Josiah's Passover and Death]] — 2 Kings 23:25–26; the king turned; *Yahweh didn't turn from the fierceness of his great wrath*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:15; *As he was about to destroy, Yahweh
+  saw, and he relented of the disaster, and said to the destroying angel, "It is enough. Now
+  withdraw your hand"* (sole *relented* and *disaster* in stored WEB 1 Chronicles, occurring before
+  David's plea in 21:17).
 
 ## Related themes
 

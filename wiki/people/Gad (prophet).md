@@ -36,6 +36,18 @@ Araunah the Jebusite*, and *David went up according to the saying of Gad, as Yah
 22:5, he speaks a short command and David obeys it at once; between the forest of Hereth and the census he is not
 mentioned. See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Gad, David's seer* — 1 Chronicles 21:9–13
+
+In [[Satan Moves David to Take a Census]], Gad makes his first narrative appearance in 1
+Chronicles: *Yahweh spoke to Gad, David's seer* (21:9 — dropping 2 Samuel 24:11's *the prophet*
+and *When David rose up in the morning*, and giving the second of six *seer* occurrences in 1
+Chronicles after Samuel at 9:22). He lays a symmetrical three-three-three choice before David —
+*three years of famine* (against 2 Samuel 24:13's *seven*), *three months* before *the sword of
+your enemies*, or *three days the sword of Yahweh, even pestilence in the land, and Yahweh's angel
+destroying throughout all the borders of Israel* (21:11–12) — and receives David's plea to fall
+into *Yahweh's hand; for his mercies are very great* (21:13). Source: stored WEB 1 Chronicles
+21:9–13.
+
 ### What is still ahead
 
 1 Chronicles 29:29 names *the history of Gad the seer* among the records of David's acts (WEB
@@ -47,11 +59,16 @@ arrangement of the Levite musicians (recalled, not checked).
 - Tells David to leave the stronghold and go into the land of Judah — 1 Samuel 22:5
 - *David's seer*, sent with three choices after the census, and with the command to build an altar on Araunah's
   threshing floor — 2 Samuel 24:11–19, [[David's Census and the Threshing Floor]]
+- *Gad, David's seer* (*the prophet* omitted), delivers Yahweh's three-three-three judgment choices
+  to David — 1 Chronicles 21:9–13, [[Satan Moves David to Take a Census]]
 - Cited as a written source for David's reign — 1 Chronicles 29:29 *(not yet ingested)*
 
 ## Appears in
 - [[The Cave of Adullam]] — 1 Samuel 22:5; *the prophet Gad*; sends David from the stronghold into Judah.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:11–19; *the prophet Gad, David's seer*; *I offer you three things*; *Go up, build an altar*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:9–13; *Gad, David's seer* (first
+  narrative appearance in 1 Chronicles); delivers the three-years / three-months / three-days
+  choices including *the sword of Yahweh*.
 
 ## Related people
 - [[David]] — the king he advises, from the fugitive years to the census

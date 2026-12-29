@@ -568,6 +568,9 @@ bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphh
 - [[The Shunammite's Land Restored]] — 2 Kings 8:1–2, 6; *Yahweh has called for a famine … seven years*; *all the fruits of the field* restored.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:29; two years of what grows of itself, then sowing and reaping.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:3; *the famine was severe in the city … no bread for the people of the land*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:12; *three years of famine* offered as
+  the first of Gad's three choices (sole *famine* in stored WEB 1 Chronicles; against 2 Samuel
+  24:13's *seven years*).
 
 ## Related themes
 

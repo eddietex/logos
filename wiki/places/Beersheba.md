@@ -160,6 +160,15 @@ until David's reign* (4:28, 31). That boundary connects Joshua 19:2's Simeonite 
 [[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:28, 31; Joshua
 19:2; 1 Kings 19:3.
 
+### *From Beersheba even to Dan* — 1 Chronicles 21:2
+
+In [[Satan Moves David to Take a Census]], David reverses Samuel's north-to-south formula and
+orders Joab to *count Israel from Beersheba even to Dan* (21:2 — Beersheba's second and final
+mention in 1 Chronicles after 4:28, matching 2 Chronicles 30:5's reversed order), while dropping
+both the nine-station route and the geographic span from the pestilence notice (21:14). See
+[[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]] and [[Dan (city)]].
+Source: stored WEB 1 Chronicles 4:28; 21:2, 14.
+
 ## Appears in
 - [[Elijah at Horeb]] — 1 Kings 19:3–4; *Beersheba, which belongs to Judah*; Elijah leaves his servant and goes on into the wilderness.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
@@ -207,6 +216,8 @@ until David's reign* (4:28, 31). That boundary connects Joshua 19:2's Simeonite 
 - [[Josiah's Reform]] — 2 Kings 23:8; *from Geba to Beersheba*
 - [[The Sons of Simeon]] — 1 Chronicles 4:28, 31; first of Simeon's thirteen cities *until David's
   reign*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:2; *from Beersheba even to Dan*,
+  reversing Samuel's order (second and final mention in 1 Chronicles).
 
 ## Related places
 

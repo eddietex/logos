@@ -18,7 +18,8 @@ tags: [connection]
   Satan!'"* — and 3:4, *"I have caused your iniquity to pass from you"*, the verb Job asked God for
   at Job 7:21; see
   [[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]]
-- **1 Chronicles 21:1** — *"Satan stood up against Israel, and moved David to number Israel."*
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:1** — *"Satan stood up against Israel,
+  and moved David to take a census of Israel."* (stored WEB)
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:1** — the same census: *"Again Yahweh's anger burned against Israel, and he moved
   David against them, saying, 'Go, count Israel and Judah.'"*
 - **Numbers 22:22, 32** — *"God's angel placed himself in the way for an adversary against him"*
@@ -148,3 +149,13 @@ Numbers 22, Yahweh is the one who sets the adversary up. See [[No Adversary - 1 
 [[Solomon's Treaty with Hiram]], and [[Solomon's Adversaries]]. Source: stored WEB 1 Kings 5:4; 11:14, 23, 25. Hebrew
 WLC (OpenScriptures morphhb),
 2026-12-10.
+
+### 1 Chronicles 21:1 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. *Satan* occurs here and nowhere else in stored
+WEB 1 Chronicles: *Satan stood up against Israel, and moved David to take a census of Israel*
+(21:1). Alongside the anarthrous *śāṭān* / *wayyāseṯ* shift from 2 Samuel 24:1, Chronicles drops
+Samuel's *go back and forth* (*šûṭ*, 24:2, 8) while adding the angel's *drawn sword in his hand*
+(21:16) — the exact weapon held by *Yahweh's angel* when he placed himself *as an adversary*
+(*ləśāṭān*) in Balaam's road (Numbers 22:22–23, 31–32). Both accounts stand unharmonized. Source:
+stored WEB Numbers 22:22–32; 2 Samuel 24:1–8; 1 Chronicles 21:1–17.

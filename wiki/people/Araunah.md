@@ -35,10 +35,14 @@ not checked, and not adopted here.
 else in 2 Samuel calls him a king or names a Jebusite king of Jerusalem after 5:6–8. Both readings are recorded; the wiki
 does not choose.
 
-**In Chronicles.** *Ornan turned back, and saw the angel; and his four sons who were with him hid themselves. Now Ornan
-was threshing wheat* (1 Chronicles 21:20). He offers *the wheat for the meal offering* as well (21:23), and the price
-there is *six hundred shekels of gold by weight for the place* (21:25). 2 Chronicles 3:1 sets Solomon's temple *on the
-threshing floor of Ornan the Jebusite* (all WEB checked at bible-api.com, 2026-12-10; not yet ingested). See
+**In Chronicles.** Named first as a place-marker in [[Satan Moves David to Take a Census]] —
+*Yahweh's angel was standing by the threshing floor of Ornan the Jebusite* (1 Chronicles 21:15,
+stored WEB — first of eleven *Ornan* mentions across 21:15–28). Ahead in 21:18–28 (not yet
+ingested; stored WEB), *Ornan turned back, and saw the angel; and his four sons who were with him
+hid themselves. Now Ornan was threshing wheat* (21:20); he offers *the wheat for the meal
+offering* as well (21:23), and the price there is *six hundred shekels of gold by weight for the
+place* (21:25). 2 Chronicles 3:1 sets Solomon's temple *on the threshing floor of Ornan the
+Jebusite* (WEB checked at bible-api.com, 2026-12-10; not yet ingested). See
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
 
 See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel
@@ -49,13 +53,17 @@ See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Arau
 - His threshing floor is where Yahweh's angel stands when the plague is stopped — 2 Samuel 24:16
 - Bows to David, offers the floor, oxen, and wood, and blesses him; sells them for fifty shekels of silver — 2 Samuel
   24:20–24, [[David's Census and the Threshing Floor]]
-- As *Ornan*, threshing wheat with four sons, sees the angel; sells *the place* for six hundred shekels of gold —
-  1 Chronicles 21:15–28 *(not yet ingested)*
+- As *Ornan the Jebusite*, his threshing floor is where *Yahweh's angel* stands when Yahweh halts
+  the plague — 1 Chronicles 21:15, [[Satan Moves David to Take a Census]]
+- Threshing wheat with four sons, sees the angel; sells *the place* for six hundred shekels of gold
+  — 1 Chronicles 21:18–28 *(not yet ingested)*
 - His floor named as the site of Solomon's temple — 2 Chronicles 3:1 *(not yet ingested)*
 
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–24; *Araunah the Jebusite*; *All this … does Araunah give
   to the king*; *May Yahweh your God accept you*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:15; *Ornan the Jebusite*, owner of the
+  threshing floor beside which Yahweh's angel stands when told *It is enough*.
 
 ## Related people
 - [[David]] — the king who buys his floor and builds the altar on it

@@ -5493,6 +5493,13 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   cities of our God*, sole occurrence in 1 Chronicles) and once as *Yahweh* (*May Yahweh do that
   which seems good to him*, second and final *seems good* after 13:2) — both inside Joab's
   battlefield charge and nowhere else in chapter 19.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:3, 7–17; *Yahweh* (12x, breaking a
+  16-verse gap from 19:14 to 21:2) and *God* (5x, including *O Yahweh my God* at 21:17, first of
+  two in 1 Chronicles with 22:7, and third of nine *my God*); displeased with the census (*God was
+  displeased*, second and final *displeased* after 13:11), strikes Israel, speaks to Gad with
+  three choices (including *the sword of Yahweh*), sends pestilence (70,000 dead) and an angel
+  against Jerusalem, then sees and *relented of the disaster*, halting the destroying angel beside
+  Ornan's threshing floor (*It is enough. Now withdraw your hand*).
 
 ## Related people
 

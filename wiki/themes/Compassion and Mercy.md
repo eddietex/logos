@@ -819,6 +819,9 @@ Source: stored WEB Joshua 21:13–38; 1 Chronicles 6:57, 67, 71, 76, 78, 80.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; a captive king treated well by his captor; 1 Kings 8:50 not cited.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:57, 67; *the cities of refuge* retained
   only for Hebron and Shechem (omitted on the other four refuge cities).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:13; *Let me fall, I pray, into Yahweh's
+  hand; for his mercies are very great. Don't let me fall into man's hand* (sole occurrence of
+  *mercies* in stored WEB 1 Chronicles).
 
 ## Related themes
 

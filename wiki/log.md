@@ -44976,3 +44976,95 @@ on previously verified notes in [[The Capture of Rabbah]], [[The Philistine Gian
 [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]]; WLC was not newly consulted in this
 pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 21.1-17 — Satan Moves David to Take a Census
+
+Ingested 1 Chronicles 21:1–17 as [[Satan Moves David to Take a Census]] (pericope 37 of 52 on
+[[1 Chronicles]]).
+
+Pages created (2):
+- Passage (1): [[Satan Moves David to Take a Census]] (`wiki/passages/1 Chronicles/Satan Moves David to Take a Census.md`)
+- Connection (1): [[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]]
+
+Pages revised (56):
+- Book (1): [[1 Chronicles]] (pericope 37 checked, overview paragraph, key themes/people/places)
+- Passage (1): [[David's Census and the Threshing Floor]] (cross-reference and not-yet-ingested note)
+- Connections (14): [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+  [[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]],
+  [[David's Count and Moses' Count - Numbers 1, 2 Samuel 24, and 1 Chronicles 21]],
+  [[The Half Shekel - Census, Ransom, and the Temple Tax]],
+  [[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]],
+  [[From Dan Even to Beersheba - The Length of the Land from Judges to Kings]],
+  [[You Have Done Foolishly - Saul at Gilgal and David at the Census]],
+  [[I Have Sinned - Saul to Samuel and David to Nathan]],
+  [[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]],
+  [[The Drawn Sword Before Balaam and Joshua]] (expanded with 1 Chronicles 21:16 as the third
+  drawn-sword-in-hand scene in stored WEB),
+  [[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]],
+  [[The Door and the Destroyer - Lot's House and the Passover Night]],
+  [[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]], and
+  [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]]
+- People (10): [[Satan]], [[David]], [[Joab]], [[God]], [[Levi]], [[Benjamin]], [[Gad (prophet)]],
+  [[The Angel of Yahweh]], [[Araunah]], and [[The Jebusites]]
+- Places (4): [[Beersheba]], [[Dan (city)]], [[Jerusalem]], and [[The Threshing Floor of Araunah]]
+- Themes (14): [[Sin]], [[Guilt and Conscience]], [[Folly]], [[Judgment]],
+  [[Compassion and Mercy]], [[Divine Grief and Relenting]], [[Mediation and Advocacy]],
+  [[Prophecy and Vision]], [[Famine and Plenty]], [[Kingship and Empire]], [[Forgiveness]],
+  [[Mourning and Lament]], [[War]], and [[Prayer]]
+- Indexes (12): `wiki/books/index.md` (37 / 52), `wiki/connections/Connections Index A-C.md`,
+  `D-H.md`, `I-N.md`, `O-S.md`, `T-Z.md`, `wiki/people/People Index A-E.md`, `F-M.md`, `N-Z.md`,
+  `wiki/places/index.md`, `wiki/themes/index.md`, `wiki/index.md` (721 passages · 723 people ·
+  731 places · 88 themes · 1582 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Who moved David (21:1 vs. 2 Samuel 24:1).** 1 Chronicles 21:1 attributes the incitement
+  (*wayyāseṯ*) to anarthrous *Satan* (*śāṭān*, sole occurrence in 1 Chronicles, readable as proper
+  name or *an adversary*) standing up *against Israel*, where 2 Samuel 24:1 attributes the same
+  verb to *Yahweh's anger* burning *against Israel* (with Job 2:3 putting both in one sentence).
+  Both accounts stand side by side without harmonizing.
+- **Divergent totals and omitted tribes (21:5–6 vs. 2 Samuel 24:9 and 1 Chronicles 7:2, 7–11;
+  27:24).** Chronicles omits Samuel's nine-station route and nine months and twenty days, reverses
+  the span to *from Beersheba even to Dan* (21:2; dropped at 21:14), reports 1,100,000 in Israel
+  and 470,000 in Judah (1,570,000 total vs. Samuel's 800,000 + 500,000 = 1,300,000) while stating
+  that Joab *didn't count Levi and Benjamin among them; for the king's word was abominable to Joab*
+  (21:6), and stands beside 1 Chronicles 7:2 (*in the days of David*, 22,600), 7:7–11 (59,434
+  Benjamite warriors), and 27:24 (Joab *didn't finish* and the number was not entered in David's
+  chronicles).
+- **Three years vs. seven years of famine and doubled *sword* (21:12 vs. 2 Samuel 24:13).**
+  Chronicles' *three years of famine* against Samuel's *seven* produces a symmetrical 3-years /
+  3-months / 3-days triad and supplies *the sword of your enemies* and *the sword of Yahweh*,
+  uniting *famine*, *sword*, and *pestilence* in one verse (21:12).
+- **Corporate affliction vs. David's *these sheep, what have they done?* (21:1, 7, 17).**
+  Chronicles opens with *Satan stood up against Israel* and replaces *David's heart struck him*
+  with *God was displeased with this thing; therefore he struck Israel* (21:7 — second/final
+  *displeased* after Uzza at 13:11) before David confesses to *God* (*I have sinned greatly …
+  done very foolishly*, 21:8) and pleads face-down in sackcloth with the elders (*Isn't it I who
+  commanded the people to be counted? … these sheep, what have they done?*, 21:16–17) one verse
+  after Yahweh has already relented by *the threshing floor of Ornan the Jebusite* (21:15).
+- **The drawn sword and lexical landmarks.** 21:16 (*standing between earth and the sky, having a
+  drawn sword in his hand stretched out over Jerusalem*) is the third and final *drawn sword in his
+  hand* scene in stored WEB (joining Numbers 22:23, 31 and Joshua 5:13); chapter 21 holds all 9
+  *angel* occurrences in 1 Chronicles, 21:1–17 breaks a 16-verse divine-name silence (19:14–20:8)
+  with 12 *Yahweh* and 5 *God* (including the first of two *Yahweh my God* at 21:17), and holds
+  both *sinned* occurrences (21:8, 17) plus sole *Satan*, *princes of the people*, *guilt*,
+  *abominable*, *iniquity*, *foolishly*, *famine*, *distress*, *mercies*, *relented*, *disaster*,
+  *withdraw*, *drawn sword*, *sackcloth*, *fell on their faces*, and *wickedly*.
+
+Judgment calls: boundary 21:1–17 and title *Satan Moves David to Take a Census* kept as planned on
+[[1 Chronicles]] with no title collision; unnamed collectives (*the princes of the people*, 21:2;
+*the elders*, 21:16) receive no separate person pages.
+[[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]]
+created as a new thematic-parallel connection page, and [[The Drawn Sword Before Balaam and Joshua]]
+expanded with 1 Chronicles 21:16 while keeping its filename stable.
+
+Sources: stored WEB Numbers 14:5; 16:20–26, 41–49; 20:6; 22:22–35; Leviticus 9:24; Joshua 5:13–15;
+22:19–20; Judges 7:20; 13:20; 2 Samuel 24:1–25; 1 Kings 18:39; 1 Chronicles 1:14; 2:1–2; 4:28;
+5:11, 21; 6:63, 80; 7:2, 7, 9, 11; 9:22; 11:2, 4–6, 19; 12:14, 40; 13:9–11; 17:6–7, 17–27; 19:13;
+20:1–8; 21:1–30; 22:1, 7; 25:5; 26:28; 27:21–24; 28:11, 20; 29:2–3, 17, 29. Verified Hebrew WLC
+readings rely on previously verified notes in [[David's Census and the Threshing Floor]],
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+[[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]],
+[[Famine, Foes, and Pestilence - 2 Samuel 24.13, 1 Kings 8.37, and 2 Chronicles 20.9]], and
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]]; WLC was not newly consulted in
+this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

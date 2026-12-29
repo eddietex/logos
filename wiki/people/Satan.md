@@ -84,6 +84,9 @@ figure with a will of his own, a kingdom, and an end.
   [[I Repent in Dust and Ashes]]
 - **Job 42:7–17** — absent from the epilogue — [[The Restoration of Job]]. The friends are rebuked, Job is vindicated and
   restored, and 42:11 sums the whole thing up as *"all the evil that Yahweh had brought on him"*
+- **1 Chronicles 21:1** — *Satan stood up against Israel, and moved David to take a census of
+  Israel* (anarthrous *śāṭān*, sole occurrence in 1 Chronicles; parallel 2 Samuel 24:1 attributes
+  the identical verb *wayyāseṯ* to Yahweh's anger) — [[Satan Moves David to Take a Census]]
 
 ## Appears in
 
@@ -126,11 +129,16 @@ figure with a will of his own, a kingdom, and an end.
   doubted it. The accuser's prediction that Job's *blessing* would become a curse (1:11) ends with *"Yahweh blessed
   the latter end of Job"* (42:12).
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:1; not named — the parallel to 1 Chronicles 21:1, where Yahweh's anger moves David.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:1; *Satan stood up against Israel, and
+  moved David to take a census of Israel* (sole occurrence in 1 Chronicles; anarthrous *śāṭān*,
+  parallel to Yahweh's anger in 2 Samuel 24:1, recorded unharmonized).
 - [[Solomon's Adversaries]] — 1 Kings 11:14, 23, 25; *śāṭān* of two human adversaries, Hadad and Rezon, raised up by
   God; not a proper name.
 
 ## Related people
 
+- [[David]] — moved by *Satan* (anarthrous *śāṭān*) to take a census in 1 Chronicles 21:1 (against
+  Yahweh's anger in 2 Samuel 24:1)
 - [[God]] — who raises Job's name before the accuser has mentioned it, grants both permissions, sets
   both limits, and at 2:3 says *"you incited me against him, to ruin him without cause"* — conceding
   the incitement and not the responsibility.

@@ -402,6 +402,9 @@ on the man who hears the covenant's curses and blesses himself in his heart. Sol
 - [[Solomon's Prayer of Dedication]] — 1 Kings 8:30, 34, 36, 39, 50; *when you hear, forgive*.
 - [[Naaman Healed]] — 2 Kings 5:18; *In this thing may Yahweh pardon your servant*, twice.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:4; *Yahweh would not pardon*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:8; *put away, I beg you, the iniquity of
+  your servant* (sole *iniquity* in stored WEB 1 Chronicles, addressed to *God* without a recorded
+  spoken pardon).
 
 ## Related themes
 

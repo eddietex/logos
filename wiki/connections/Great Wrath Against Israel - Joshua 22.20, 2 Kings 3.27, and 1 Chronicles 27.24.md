@@ -11,7 +11,10 @@ tags: [connection]
 - [[The Altar of Witness by the Jordan]] — **Joshua 22:20** — *Didn't Achan the son of Zerah commit a trespass in the devoted thing, and wrath fell on all the congregation of Israel?* Stored WEB.
 - [[The Gibeonite Deception]] — **Joshua 9:20** — *lest wrath be on us, because of the oath which we swore to them.* Stored WEB.
 - **Numbers 1:53; 18:5** — *that there may be no wrath on the congregation of the children of Israel*; *that there be no more wrath on the children of Israel*. Stored WEB.
-- **1 Chronicles 27:24** *(not yet ingested; WEB checked)* — *Joab the son of Zeruiah began to take a census, but didn't finish; and wrath came on Israel for this.*
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:3, 6–7, 14–17** — Joab warns *Why will
+  he be a cause of guilt to Israel?* and omits Levi and Benjamin (*the king's word was abominable
+  to Joab*); God strikes Israel, 70,000 fall, and David pleads for *these sheep* (stored WEB)
+- **1 Chronicles 27:24** *(not yet ingested; stored WEB)* — *Joab the son of Zeruiah began to take a census, but didn't finish; and wrath came on Israel for this.*
 - **2 Chronicles 19:2** *(not yet ingested; WEB checked)* — Jehu son of Hanani to Jehoshaphat, back from Ramoth Gilead: *Should you help the wicked, and love those who hate Yahweh? Because of this, wrath is on you from before Yahweh.*
 - **Esther 1:18; Ecclesiastes 5:17** *(not yet ingested; WEB checked or stored)* — *much contempt and wrath*; *sickness and wrath*: the noun of human anger.
 
@@ -31,6 +34,7 @@ The wiki records the verse's silence as a real one and does not choose. It is a 
 
 ## Significance
 
-The phrase sets the end of the Moab campaign beside the two other places where wrath came *on Israel* — Achan's devoted thing and David's census — each a case of the whole people bearing the consequence of one man's act. In 2 Kings 3 the one man whose act is named is the king of Moab. Whatever the wrath was, it was enough to turn back an army that Elisha had told *He will also deliver the Moabites into your hand* (3:18); see the flag on [[The Campaign Against Moab]]. See also [[Child Sacrifice and the Redemption of the Firstborn]], [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]], [[Mesha (king of Moab)]], [[Chemosh]], [[Judgment]], and [[Sacrifice and Offering]].
+The phrase sets the end of the Moab campaign beside the two other places where wrath came *on Israel* — Achan's devoted thing and David's census — each a case of the whole people bearing the consequence of one man's act. In 2 Kings 3 the one man whose act is named is the king of Moab. Whatever the wrath was, it was enough to turn back an army that Elisha had told *He will also deliver the Moabites into your hand* (3:18); see the flag on [[The Campaign Against Moab]]. See also [[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]],
+[[Child Sacrifice and the Redemption of the Firstborn]], [[Lest Wrath Be on Us - The Oath to Gibeon in Joshua 9 and 2 Samuel 21]], [[Mesha (king of Moab)]], [[Chemosh]], [[Judgment]], and [[Sacrifice and Offering]].
 
 Sources: stored WEB Numbers 1:53; 18:5; Joshua 9:20; 22:20; 2 Kings 3:14, 18, 27; Ecclesiastes 5:17; Deuteronomy 20:19. WEB 1 Chronicles 27:24; 2 Chronicles 19:2; Esther 1:18 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12: 7110 (sense a) in 28 verses; 7110 with 3478 at Numbers 1:53; 18:5; Joshua 22:20; 2 Kings 3:27; 1 Chronicles 27:24; 7110 with 1419 at Deuteronomy 29:27; 2 Kings 3:27; Jeremiah 21:5; 32:37; Zechariah 1:15; 7:12. Hosea 10:7 (7110 sense b, *foam* or *twig*) is a different word and is not counted.

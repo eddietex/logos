@@ -10,9 +10,14 @@ tags: [connection]
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:1–25** — *Again Yahweh's anger burned against Israel, and he
   moved David against them, saying, "Go, count Israel and Judah."* … *So Yahweh was entreated for the land, and the
   plague was removed from Israel.* (stored WEB)
-- **1 Chronicles 21:1–22:1** *(not yet ingested; WEB checked)* — *Satan stood up against Israel, and moved David to take
-  a census of Israel* (21:1) … *Then David said, "This is the house of Yahweh God, and this is the altar of burnt offering
-  for Israel."* (22:1)
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:1–17** — *Satan stood up against
+  Israel, and moved David to take a census of Israel* (21:1) … *Please let your hand, O Yahweh my
+  God, be against me, and against my father's house; but not against your people, that they should
+  be plagued* (21:17). (stored WEB)
+- **1 Chronicles 21:18–22:1** *(not yet ingested; stored WEB)* — *Then Yahweh's angel commanded Gad
+  to tell David that David should go up and raise an altar to Yahweh on the threshing floor of
+  Ornan the Jebusite* (21:18) … *Then David said, "This is the house of Yahweh God, and this is the
+  altar of burnt offering for Israel."* (22:1)
 - **2 Chronicles 3:1** *(not yet ingested; WEB checked)* — *on Mount Moriah … on the threshing floor of Ornan the
   Jebusite*
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — **1 Chronicles 7:2, 6–11** — Tola's muster in
@@ -80,5 +85,19 @@ the price, the site — and shows that the second account reads the event toward
 [[Yahweh Will Provide - Moriah and the Temple Mount]], [[The Threshing Floor of Araunah]], [[Araunah]], and
 [[Kingship and Empire]].
 
-Sources: stored WEB 2 Samuel 24:1–25; Genesis 23:9. 1 Chronicles 21:1–22:1; 27:23–24; 2 Chronicles 3:1 checked at
-bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+Sources: stored WEB 2 Samuel 24:1–25; Genesis 23:9; 1 Chronicles 21:1–22:1; 27:23–24. 2 Chronicles
+3:1 checked at bible-api.com (`translation=web`), 2026-12-10; not stored. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 21:1–17 now ingested
+
+Ingested as [[Satan Moves David to Take a Census]]. Every divergence in the first half of the table
+above is now verified in stored WEB, along with two further book-wide details in Chronicles: *God
+was displeased* (21:7) is the second and final *displeased* in 1 Chronicles (after David over Uzza
+at *the threshing floor of Chidon*, 13:11), and *David lifted up his eyes, and saw Yahweh's angel
+standing between earth and the sky, having a drawn sword in his hand stretched out over Jerusalem.
+Then David and the elders, clothed in sackcloth, fell on their faces* (21:16) joins Numbers 22:23,
+31 and Joshua 5:13–14 as the third drawn-sword-in-hand appearance in stored WEB (see
+[[The Drawn Sword Before Balaam and Joshua]] and
+[[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]]).
+Source: stored WEB 1 Chronicles 13:9–11; 21:1–17.

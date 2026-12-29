@@ -871,6 +871,10 @@ wife, and names the newborn [[Beriah (son of Ephraim)]] *because there was troub
   Hanun concerning his dead father Nahash (*comforters* sole occurrence, and the only *comfort*
   uses in 1 Chronicles outside Ephraim's brothers comforting him at 7:22), only for Ammon's
   princes to read condolence as espionage.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:16; *Then David and the elders, clothed
+  in sackcloth, fell on their faces* before Yahweh's angel with a drawn sword over Jerusalem (sole
+  occurrences of *sackcloth* and *fell on their faces* in stored WEB 1 Chronicles, absent from 2
+  Samuel 24).
 
 ## Related themes
 

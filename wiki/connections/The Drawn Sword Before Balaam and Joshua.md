@@ -7,8 +7,13 @@ tags: [connection]
 
 ## Passages involved
 
-- [[Balaam's Donkey]] — Numbers 22:22–35.
-- [[The Commander of Yahweh's Army]] — Joshua 5:13–15.
+- [[Balaam's Donkey]] — Numbers 22:22–35 (*Yahweh's angel standing in the way, with his sword drawn
+  in his hand*, 22:23, 31; *as an adversary*, *ləśāṭān*, 22:22, 32).
+- [[The Commander of Yahweh's Army]] — Joshua 5:13–15 (*lifted up his eyes and looked, and behold,
+  a man stood in front of him with his sword drawn in his hand*, 5:13; *fell on his face*, 5:14).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:16 (*David lifted up his eyes, and saw
+  Yahweh's angel standing between earth and the sky, having a drawn sword in his hand stretched out
+  over Jerusalem. Then David and the elders, clothed in sackcloth, fell on their faces*).
 
 ## Analysis
 
@@ -25,8 +30,23 @@ These parallels do not prove their identity or transfer Balaam's guilt to Joshua
 
 Sources: stored WEB Numbers 22:22–35 and Joshua 5:13–15; comparisons in paraphrase.
 
+### The third drawn sword — 1 Chronicles 21:16
+
+In [[Satan Moves David to Take a Census]], Chronicles expands 2 Samuel 24:16–17's outstretched hand
+into the third and final *drawn sword in his hand* appearance in the stored WEB corpus (Numbers
+22:23, 31; Joshua 5:13; 1 Chronicles 21:16): *David lifted up his eyes, and saw Yahweh's angel
+standing between earth and the sky, having a drawn sword in his hand stretched out over Jerusalem.
+Then David and the elders, clothed in sackcloth, fell on their faces* (21:16). The verse joins both
+earlier scenes at once: like Joshua, David *lifted up his eyes* and falls on his face before a
+drawn sword; like Balaam (who met *Yahweh's angel* standing *as an adversary*, *ləśāṭān*, and
+answered *I have sinned*, Numbers 22:22, 31–34), David sees *Yahweh's angel* after *Satan stood up
+against Israel* (21:1) and confesses *It is even I who have sinned* (21:17). Unlike both earlier
+scenes, the sword here is already poised over Jerusalem after seventy thousand have fallen, and is
+sheathed only after David builds an altar and sacrifices (21:26–27). Source: stored WEB Numbers
+22:22–35; Joshua 5:13–15; 2 Samuel 24:16–17; 1 Chronicles 21:1, 16–17, 27.
+
 ## Significance
 
-A drawn sword need not signify a weapon at the human observer's disposal. Both scenes
-place the observer under a word he must receive, while preserving the contrast between
-Balaam's rebuke and Joshua's obedient approach.
+A drawn sword need not signify a weapon at the human observer's disposal. All three scenes
+place the observer under a word he must receive, spanning Balaam's rebuke, Joshua's obedient
+approach, and David's penitent intercession over Jerusalem.

@@ -548,6 +548,8 @@ commemorate, to thank, and to praise Yahweh, the God of Israel* under [[Asaph (s
   the ark of Yahweh's covenant* (seven bulls and seven rams sacrificed), dressed in *fine linen*
   like David, and appointed under [[Asaph (son of Berechiah)]] *to minister before Yahweh's ark,
   and to commemorate, to thank, and to praise Yahweh, the God of Israel*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:6; *he didn't count Levi and Benjamin
+  among them; for the king's word was abominable to Joab* (absent from 2 Samuel 24).
 
 ## Related people
 

@@ -1336,6 +1336,10 @@ WEB 2 Samuel 23:8; 1 Chronicles 11:3, 10; 12:23; 15:15.
   *Do all that is in your heart; for God is with you* (17:2) is reversed *that same night* by
   *the word of God* (sole occurrence in 1 Chronicles, 17:3) and delivered in full *according to
   all this vision* (sole *vision* in 1 Chronicles, 17:15).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:9–12, 16; *Yahweh spoke to Gad, David's
+  seer* (first narrative appearance of [[Gad (prophet)]], *the prophet* dropped, second of six
+  *seer* uses in 1 Chronicles); David lifts up his eyes and sees *Yahweh's angel standing between
+  earth and the sky, having a drawn sword in his hand stretched out over Jerusalem*.
 
 ## Related themes
 

@@ -2182,6 +2182,10 @@ WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
   Gath (omitting Ishbibenob and David's fainting). See
   [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]] and
   [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]].
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:5, 12, 16; military muster of 1,100,000
+  Israelite and 470,000 Judahite *men who drew a sword* (without Levi and Benjamin), answered by
+  *the sword of your enemies*, *the sword of Yahweh*, and the angel's *drawn sword* over Jerusalem
+  (7 of 1 Chronicles' 11 *sword* occurrences cluster in chapter 21).
 
 ## Related themes
 

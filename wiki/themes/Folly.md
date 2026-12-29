@@ -642,6 +642,8 @@ Stored WEB Deuteronomy 32:15.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:13; *You have done foolishly*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:10; *I have done very foolishly*.
 - [[The Kingdom Divided]] — 1 Kings 12:8–14; the young men's counsel; *I will add to your yoke*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:8; *for I have done very foolishly*
+  (sole occurrence of *foolishly* in stored WEB 1 Chronicles).
 
 ## Related themes
 - [[Wisdom]] — its opposite, and the other path of the book of Proverbs

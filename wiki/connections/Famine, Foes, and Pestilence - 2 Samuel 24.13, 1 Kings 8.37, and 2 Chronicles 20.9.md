@@ -10,9 +10,10 @@ tags: [connection]
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:13** — *Shall seven years of famine come to you in your land?
   Or will you flee three months before your foes while they pursue you? Or shall there be three days' pestilence in your
   land?*
-- **1 Chronicles 21:12** *(not yet ingested; WEB checked)* — *either three years of famine; or three months to be consumed
-  before your foes, while the sword of your enemies overtakes you; or else three days the sword of Yahweh, even
-  pestilence in the land*
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:12** — *either three years of famine;
+  or three months to be consumed before your foes, while the sword of your enemies overtakes you;
+  or else three days the sword of Yahweh, even pestilence in the land, and Yahweh's angel
+  destroying throughout all the borders of Israel* (stored WEB)
 - [[Solomon's Prayer of Dedication]] — **1 Kings 8:37** — *If there is famine in the land, if there is pestilence … if their
   enemy besieges them in the land of their cities; whatever plague, whatever sickness there is*
 - **2 Chronicles 20:9** *(not yet ingested; WEB checked)* — *If evil comes on us—the sword, judgment, pestilence, or
@@ -54,7 +55,10 @@ files `Gen` through `2Kgs`, `1Chr`, `2Chr`, `Ezra`, `Neh`, `Job`, `Ps`, `Prov`, 
 
 Gad's *seven years of famine* (2 Samuel 24:13) has one other match outside Joseph's Egypt: Elisha's word to the
 Shunammite, *Yahweh has called for a famine. It will also come on the land for seven years* (2 Kings 8:1). *Seven years*
-with *famine* is in six verses of the WLC — Genesis 41:27, 30, 36, 54; 2 Samuel 24:13; 2 Kings 8:1. The Chronicler's
-*three years* (1 Chronicles 21:12) is not affected. See [[The Shunammite's Land Restored]] and
-[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]. Source: stored WEB Genesis 41; 2 Samuel
-24:13; 2 Kings 8:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+with *famine* is in six verses of the WLC — Genesis 41:27, 30, 36, 54; 2 Samuel 24:13; 2 Kings 8:1. The Chronicler's *three years* (1 Chronicles 21:12, now ingested in
+[[Satan Moves David to Take a Census]]) is not affected, and supplies both *the sword of your
+enemies* and *the sword of Yahweh* so that 1 Chronicles 21:12 joins the 24 Old Testament verses
+combining famine, sword, and pestilence in one verse. See [[The Shunammite's Land Restored]] and
+[[Yahweh Called for a Famine - Genesis 41, Psalm 105.16, and 2 Kings 8.1]]. Source: stored WEB
+Genesis 41; 2 Samuel 24:13; 2 Kings 8:1; 1 Chronicles 21:12. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-12.

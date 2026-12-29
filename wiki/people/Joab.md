@@ -496,6 +496,12 @@ Samuel 23:37's Qere) — yet never listed among the mighty men himself. Source: 
   children of Ammon, and came and besieged Rabbah. But David stayed at Jerusalem. Joab struck
   Rabbah, and overthrew it* (answering 19:3's *to overthrow*; omitting 2 Samuel 12:27–28's *city
   of waters* and *lest … it be called by my name*).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:2–6; ordered with *the princes of the
+  people* to count Israel *from Beersheba even to Dan*; breaks chapter 20's divine-name silence
+  (*May Yahweh make his people a hundred times as many*) and protests *Why will he be a cause of
+  guilt to Israel?*; overruled, counts 1,100,000 in Israel and 470,000 in Judah (no nine-month
+  route), and omits *Levi and Benjamin* because *the king's word was abominable to Joab* (sole
+  *guilt* and *abominable* in 1 Chronicles).
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

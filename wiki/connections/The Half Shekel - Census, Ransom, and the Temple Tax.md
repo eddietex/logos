@@ -19,6 +19,10 @@ tags: [connection]
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:1–2, 10, 15** — David orders Joab to *"count the people, that I may know the sum of
   the people"*; afterwards *"David's heart struck him"*, and *"Yahweh sent a pestilence on
   Israel"*
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:1–17** — Joab objects *"Why will he be
+  a cause of guilt to Israel?"* (21:3); God strikes Israel, 70,000 fall, and David pleads *"not
+  against your people, that they should be plagued"* (21:17), still without naming a ransom or half
+  shekel (stored WEB)
 - **Matthew 17:24–27** — *"Doesn't your teacher pay the didrachma?"*; *"Therefore the children are
   exempt. But, lest we cause them to stumble …"*; a stater from a fish's mouth, *"for me and you"*
 - [[The War Against Midian]] — Numbers 31:48–54; after counting their men, *there lacks not one man of
@@ -124,3 +128,10 @@ each man is evaluated* includes the half-shekel is reported, not adopted; the ph
 person by valuation (Leviticus 27:2). See
 [[Joash and the Temple Repair - 2 Kings 12.1-16 and 2 Chronicles 24.1-14]]. Source: stored WEB Exodus 30:13–16;
 Leviticus 27:2; 2 Kings 12:4. WEB 2 Chronicles 24:5–9 checked at bible-api.com (`translation=web`), 2026-12-13.
+
+### 1 Chronicles 21:1–17 now ingested
+
+Ingested in [[Satan Moves David to Take a Census]]. Like 2 Samuel 24, Chronicles never mentions a
+half shekel, atonement money, or Exodus 30:12, though Joab explicitly warns *Why will he be a cause
+of guilt to Israel?* (21:3) and David pleads *not against your people, that they should be plagued*
+(21:17). The ransom reading remains a reader's inference. Source: stored WEB 1 Chronicles 21:1–17.

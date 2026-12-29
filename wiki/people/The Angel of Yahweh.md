@@ -382,8 +382,14 @@ Araunah the Jebusite* (24:16). The verse calls him first *the angel*, then *the 
 hammašḥîṯ*, the participle of the Passover *destroyer*, Exodus 12:23), then *Yahweh's angel*. Unlike most appearances
 collected on this page, he does not speak and is not spoken of as God; he is addressed by Yahweh and obeys. David *saw
 the angel who struck the people* (24:17), and that sight is what prompts his plea. 2 Samuel gives him a *hand*;
-Chronicles gives him *a drawn sword in his hand stretched out over Jerusalem*, has David and the elders fall on their
-faces in sackcloth, and ends with *he put his sword back into its sheath* (1 Chronicles 21:16, 27, WEB checked). As with
+Chronicles ([[Satan Moves David to Take a Census]], 1 Chronicles 21:12, 15–16, stored WEB) names
+him in Gad's third choice (*Yahweh's angel destroying throughout all the borders of Israel*), has
+*God sent an angel to Jerusalem to destroy it* before Yahweh halts *the destroying angel* by
+Ornan's threshing floor, gives him *a drawn sword in his hand stretched out over Jerusalem*
+standing *between earth and the sky* (joining Numbers 22:23, 31 and Joshua 5:13 as the third
+*drawn sword in his hand* appearance in stored WEB), has David and the elders fall on their faces
+in sackcloth, and ends with *he put his sword back into its sheath* (1 Chronicles 21:27, stored
+WEB; all nine *angel* occurrences in 1 Chronicles stand in chapter 21). As with
 the other notices here, inclusion is a grouping by the phrase *Yahweh's angel*, not a settled identification. See [[David's Census and the Threshing Floor]]
 and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
@@ -459,7 +465,9 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - Sits under the oak at Ophrah and commissions Gideon — Judges 6:11–24
 - Announces Samson's birth to a woman who is barren, and refuses to give his name — Judges 13:3–22
 - Stretches out his hand toward Jerusalem to destroy it, and is stopped by the threshing floor of Araunah — 2 Samuel
-  24:16–17, [[David's Census and the Threshing Floor]]; in Chronicles, *between earth and the sky, having a drawn sword* — 1 Chronicles 21:15–16
+  24:16–17, [[David's Census and the Threshing Floor]]; in Chronicles, stands *between earth and the
+  sky, having a drawn sword in his hand stretched out over Jerusalem* before David and the elders
+  fall on their faces in sackcloth — 1 Chronicles 21:12, 15–16, [[Satan Moves David to Take a Census]]
 - Feeds Elijah under the broom tree — 1 Kings 19:5–7, [[Elijah at Horeb]]
 - Stands in the heavenly court beside Joshua the high priest and rebukes the accuser — Zechariah
   3:1–5
@@ -544,6 +552,10 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Ahaziah Inquires of Baal Zebub]] — 2 Kings 1:3, 15; *Arise, go up to meet the messengers*; *Go down with him. Don't
   be afraid of him*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:35; *went out, and struck … the camp of the Assyrians*.
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:12, 15–16; *Yahweh's angel destroying
+  throughout all the borders of Israel*, *the destroying angel* halted by Ornan's threshing floor,
+  and *standing between earth and the sky, having a drawn sword in his hand stretched out over
+  Jerusalem* (chapter 21 holds all nine *angel* occurrences in 1 Chronicles).
 
 ## Related people
 

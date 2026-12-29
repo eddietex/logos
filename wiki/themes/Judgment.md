@@ -2281,6 +2281,11 @@ Source: stored WEB 1 Chronicles 2:3; 10:13–14; 1 Samuel 31:1–13.
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:12, 14, 33; *the judgments of his mouth*,
   *His judgments are in all the earth*, and *for he comes to judge the earth* (omitting Psalm
   96:10c, 13b's equity, righteousness, and truth clauses).
+- [[Satan Moves David to Take a Census]] — 1 Chronicles 21:7, 10–16; *God was displeased with this
+  thing; therefore he struck Israel* (second/final *displeased* after 13:11); three symmetrical
+  judgments (*three years of famine*, *three months* before *the sword of your enemies*, *three
+  days the sword of Yahweh, even pestilence … and Yahweh's angel destroying*); 70,000 fall; and
+  the destroying angel stands over Jerusalem with a *drawn sword*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

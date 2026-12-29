@@ -16,6 +16,10 @@ tags: [connection]
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
 - [[Nathan's Oracle to David]] — **1 Chronicles 17:6–7** — *any of the judges of Israel, whom I commanded to be shepherd of my people … I took you from the sheep pen, from following the sheep, to be prince over my people Israel.* (stored WEB)
+- [[Satan Moves David to Take a Census]] — **1 Chronicles 21:17** — *It is even I who have sinned and
+  done very wickedly; but these sheep, what have they done? Please let your hand, O Yahweh my God,
+  be against me, and against my father's house; but not against your people, that they should be
+  plagued.* (stored WEB)
 - **Psalm 78:70–72** (not yet stored) — *He also chose David his servant, and took him from the sheepfolds; from
   following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his
   inheritance. So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness
@@ -97,3 +101,11 @@ whom I commanded to be shepherd of my people*), immediately followed by the book
 (*I took you from the sheep pen, from following the sheep, to be prince over my people Israel*,
 17:7) — grounding 11:2's shepherd-prince title in Yahweh's own voice even without a narrated
 Bethlehem pasture scene. Source: stored WEB 1 Chronicles 11:2–3; 17:6–7.
+
+### 1 Chronicles 21:17 now ingested
+
+In [[Satan Moves David to Take a Census]], *these sheep, what have they done?* (21:17) is the
+fourth and final occurrence of *sheep* in stored WEB 1 Chronicles (after 5:21; 12:40; and 17:7's
+*from following the sheep*), closing Chronicles' shepherd thread in David's own mouth as he falls on
+his face in sackcloth and asks that Yahweh's hand fall on himself and his father's house rather than
+plaguing the people. Source: stored WEB 1 Chronicles 5:21; 12:40; 17:7; 21:16–17.
