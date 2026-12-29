@@ -564,9 +564,12 @@ See [[The Law for the King]]. Source: stored WEB Deuteronomy 17:16.
 
 Benaiah *killed a huge Egyptian* (*ʾîš miṣrî … ʾîš marʾeh*), *and the Egyptian had a spear in his hand; but he went down
 to him with a staff, and plucked the spear out of the Egyptian's hand, and killed him with his own spear* (23:21).
-Chronicles makes him *five cubits high* with *a spear like a weaver's beam* (1 Chronicles 11:23, WEB checked). See
-[[David's Mighty Men]] and [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB
-2 Samuel 23:21.
+[[The Mighty Men Who Strengthened David]] (1 Chronicles 11:23, stored WEB) makes him *a man of
+great stature, five cubits high* (sole occurrence of *cubits* in 1 Chronicles) with *a spear like a
+weaver's beam* (echoing Goliath in 1 Samuel 17:7 and Lahmi in 1 Chronicles 20:5). See
+[[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]]. Source: stored WEB
+2 Samuel 23:21; 1 Chronicles 11:23; 20:5.
 
 ### *Pharaoh king of Egypt* — 1 Kings 3:1
 
@@ -1101,6 +1104,8 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
 - [[Into Egypt Again - Deuteronomy 17.16, 28.68, and 2 Kings 25.26]]
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8, 11–12; *Mizraim*, Ham's second son, and father of seven peoples
 - [[The Clans of Hezron]] — 1 Chronicles 2:34; Jarha *an Egyptian*, Sheshan's slave and son-in-law.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:23; an Egyptian *five cubits high*
+  with *a spear like a weaver's beam*, killed by Benaiah with his own spear.
 
 ## Related places
 

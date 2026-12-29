@@ -5415,6 +5415,11 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   and is anointed *according to Yahweh's word by Samuel* (11:3); and *Yahweh of Armies was with
   him* (11:9 — first *Yahweh of Armies* in 1 Chronicles, shortening 2 Samuel 5:10's *Yahweh, the
   God of Armies*, and second personal *was with him* after Phinehas at 9:20).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10, 14, 18–19; *according to Yahweh's
+  word concerning Israel* (11:10 — second of four *according to Yahweh's word* clauses in 1
+  Chronicles); *Yahweh saved them by a great victory* (11:14); Bethlehem's water *poured it out to
+  Yahweh* (11:18); and *My God forbid me* (11:19 — first of eight *My God* occurrences in 1
+  Chronicles, replacing 2 Samuel 23:17's *Yahweh*).
 
 ## Related people
 

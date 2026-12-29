@@ -42,11 +42,14 @@ mention (11:3, 6, 17, 21, 24), and the man so called is the one who swears not t
 Judah* are in the field (11:11). His name carries *Yah*. See [[David and Bathsheba]]. Source: stored WEB 2 Samuel 11;
 23:39.
 
-### *Uriah the Hittite: thirty-seven in all* — 2 Samuel 23:39
+### *Uriah the Hittite: thirty-seven in all* — 2 Samuel 23:39 and 1 Chronicles 11:41
 
 The roll of David's mighty men ends on a Hittite, one of four men in it named as foreigners or from foreign lands
-(Zobah, Ammon, perhaps Maacah). See [[David's Mighty Men]] and [[Uriah the Hittite]]. Source: stored WEB 2 Samuel
-23:34–39.
+(Zobah, Ammon, perhaps Maacah). In [[The Mighty Men Who Strengthened David]] (1 Chronicles 11:41),
+*Uriah the Hittite* stands mid-list in his sole mention in 1 Chronicles, ahead of sixteen further
+names (including *Ithmah the Moabite*, 11:46) and with no closing total. See [[David's Mighty Men]],
+[[The Mighty Men Who Strengthened David]], and [[Uriah the Hittite]]. Source: stored WEB 2 Samuel
+23:34–39; 1 Chronicles 11:38–46.
 
 ### *A levy of bondservants to this day* — 1 Kings 9:20–21
 
@@ -95,6 +98,8 @@ kings of the Hittites* bought his horses (10:29). Esau's Hittite wives *grieved 
 
 ## Appears in
 
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:41; [[Uriah the Hittite]] mid-list
+  (sole mention in 1 Chronicles).
 - [[David's Mighty Men]] — 2 Samuel 23:39; [[Uriah the Hittite]], the last of the Thirty.
 - [[David and Bathsheba]] — 2 Samuel 11:3, 6, 17, 21, 24; [[Uriah the Hittite]].
 - [[David Spares Saul at the Hill of Hachilah]] — 1 Samuel 26:6; [[Ahimelech the Hittite]] among David's companions.

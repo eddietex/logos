@@ -37,10 +37,15 @@ The mountain reached west of the valley of Hinnom lies at the northern extremity
 Source: stored WEB Joshua 15:1–12. No precise modern location or unstated biography is asserted.
 
 *The troop of the Philistines was encamped in the valley of Rephaim* (2 Samuel 23:13), while David was *in the
-stronghold* and three of his men broke through for water from Bethlehem. See [[David's Mighty Men]]. Source: stored WEB
-2 Samuel 23:13–16.
+stronghold* and three of his men broke through for water from Bethlehem. [[The Mighty Men Who Strengthened David]]
+(1 Chronicles 11:15, first of two occurrences in 1 Chronicles ahead of 14:9) reads *the army of the
+Philistines were encamped in the valley of Rephaim*. See [[David's Mighty Men]] and
+[[The Mighty Men Who Strengthened David]]. Source: stored WEB 2 Samuel 23:13–16; 1 Chronicles
+11:15–18; 14:9.
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:15; *the army of the Philistines were
+  encamped in the valley of Rephaim*.
 - [[David's Mighty Men]] — 2 Samuel 23:13; *the troop of the Philistines was encamped in the valley of Rephaim*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:18, 22; the Philistines spread out
   here twice.

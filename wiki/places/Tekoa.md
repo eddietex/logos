@@ -39,8 +39,11 @@ in*, is the root of the name as it sounds (the etymology recalled, not checked).
 Source: stored WEB 2 Samuel 14:2, 4, 9; 23:26. WEB 2 Chronicles 11:5–6; 20:20; 1 Chronicles 2:24; Amos 1:1; Jeremiah
 6:1 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
-*Ira the son of Ikkesh the Tekoite* is among the Thirty (2 Samuel 23:26), and captain of the sixth month in Chronicles
-(1 Chronicles 27:9, WEB checked). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 23:26.
+*Ira the son of Ikkesh the Tekoite* is among the Thirty (2 Samuel 23:26;
+[[The Mighty Men Who Strengthened David]], 1 Chronicles 11:28), and captain of the sixth month in
+Chronicles (1 Chronicles 27:9, stored WEB, not yet ingested). See [[David's Mighty Men]],
+[[The Mighty Men Who Strengthened David]], and [[The Thirty]]. Source: stored WEB 2 Samuel 23:26;
+1 Chronicles 11:28; 27:9.
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:26; *Ira the son of Ikkesh the Tekoite*.
@@ -48,6 +51,8 @@ Source: stored WEB 2 Samuel 14:2, 4, 9; 23:26. WEB 2 Chronicles 11:5–6; 20:20;
 - [[The Clans of Hezron]] — 1 Chronicles 2:24; *Ashhur the father of Tekoa*, born after Hezron's death.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:5–7; *Ashhur the father of Tekoa had two wives, Helah
   and Naarah*, and seven sons.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:28; *Ira the son of Ikkesh the
+  Tekoite*.
 
 ## Related places
 - [[Bethlehem]] — named with it among Rehoboam's cities (2 Chronicles 11:6)

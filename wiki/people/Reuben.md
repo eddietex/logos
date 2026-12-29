@@ -375,6 +375,9 @@ Mephaath*, matching Joshua 21:36–37 with *Jahzah* for *Jahaz* and echoing Josh
 - Birthright explicitly transferred to Joseph's sons for defiling his father's couch; tribe expands east to the
   Euphrates, defeats the Hagrites under Saul and in the eastern coalition, then trespasses and is exiled by Assyria
   *to this day* — 1 Chronicles 5:1–10, 18–26, [[Reuben, Gad, and the Half-Tribe of Manasseh]]
+- *Adina the son of Shiza the Reubenite, a chief of the Reubenites, and thirty with him* stands in
+  Chronicles' sixteen-name extension of David's mighty men — 1 Chronicles 11:42,
+  [[The Mighty Men Who Strengthened David]]
 
 ## Appears in
 
@@ -496,6 +499,9 @@ Mephaath*, matching Joshua 21:36–37 with *Jahzah* for *Jahaz* and echoing Josh
   Assyrian captivity.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 78–79; supplies *Bezer in the
   wilderness, Jahzah, Kedemoth, and Mephaath* to Merari.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:42; *Adina the son of Shiza the
+  Reubenite, a chief of the Reubenites, and thirty with him*, in Chronicles' unique continuation
+  after Uriah.
 
 ## Related people
 

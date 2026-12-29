@@ -578,6 +578,17 @@ Assyria to *save me* (16:7); his son is saved from him. See [[Isaiah's Answer an
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Yahweh saved them by a great victory* — 1 Chronicles 11:14
+
+In [[The Mighty Men Who Strengthened David]], Chronicles gives the field stand at *Pasdammim*
+(in a barley plot, omitting Shammah) to Eleazar with a plural subject and closes on the book's sole
+occurrence of *great victory*: *They stood in the middle of the plot, defended it, and killed the
+Philistines; and Yahweh saved them by a great victory* (11:14, shifting 2 Samuel 23:10, 12's
+*Yahweh worked a great victory* to *Yahweh saved them*). See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] and
+[[One Man Against the Philistines - Shamgar's Ox Goad and Samson's Jawbone]]. Source: stored WEB
+2 Samuel 23:10, 12; 1 Chronicles 11:12–14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:10, 12; *Yahweh worked a great victory*, twice.
 - [[The Wise Woman of Tekoa]] — 2 Samuel 14:11; *the avenger of blood* held back by the king's oath.
@@ -674,6 +685,8 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[The Resettlement of Samaria]] — 2 Kings 17:36, 39; *with great power and with an outstretched arm*; *he will deliver you*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:29–35; *deliver* nine times, and always denied.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *I will defend this city to save it*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:14; *Yahweh saved them by a great
+  victory* (sole occurrence of *great victory* in 1 Chronicles, at Pasdammim's barley plot).
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

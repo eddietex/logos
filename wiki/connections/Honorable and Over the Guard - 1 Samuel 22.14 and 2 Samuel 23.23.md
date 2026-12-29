@@ -12,7 +12,9 @@ tags: [connection]
   in your house?"* (stored WEB)
 - [[David's Mighty Men]] — **2 Samuel 23:23** — *He was more honorable than the thirty, but he didn't attain to the
   three. David set him over his guard.* (stored WEB)
-- **1 Chronicles 11:25** *(not yet ingested; WEB checked)* — the same of Benaiah.
+- [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:25** — *Behold, he was more
+  honorable than the thirty, but he didn't attain to the three; and David set him over his guard.*
+  (stored WEB)
 - **Isaiah 11:14** *(not yet ingested)* — *mišmaʿtām*, of Ammon (WLC).
 
 ## Analysis
@@ -38,6 +40,6 @@ that the noun is the same. *Niḵbāḏ*, *honored*, stands in both verses besid
   records that the Hebrew noun is the same and does not choose between the English senses.
 - **Not a claim of allusion.** The shared words are two; the parallel is recorded as verbal.
 
-Sources: stored WEB 1 Samuel 22:14, 16–18; 2 Samuel 23:23. 1 Chronicles 11:25; 1 Kings 2:25, 34 checked at
-bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover the
-files listed on [[David's Mighty Men]].
+Sources: stored WEB 1 Samuel 22:14, 16–18; 2 Samuel 23:23; 1 Chronicles 11:25; 1 Kings 2:25, 34.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09; occurrence claims cover the files listed on
+[[David's Mighty Men]].

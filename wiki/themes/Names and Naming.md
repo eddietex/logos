@@ -895,6 +895,20 @@ sole occurrence in 1 Chronicles) is immediately glossed *The same is David's cit
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB Judges
 19:10–11; 2 Samuel 5:7, 9; 1 Chronicles 1:27; 11:4–7.
 
+### *Had a name among the three* and the extended roll — 1 Chronicles 11:11, 20–24, 26–47
+
+[[The Mighty Men Who Strengthened David]] opens its register with *This is the number of the mighty
+men* (*mispar*, 11:11, against 2 Samuel 23:8's *These are the names*), yet keeps the honor formula
+*had a name among the three* for both [[Abishai]] (11:20) and [[Benaiah (son of Jehoiada)]] (11:24)
+even though neither is counted in the Three. Throughout 11:11–41a Chronicles records persistent
+personal-name and gentilic variants against 2 Samuel 23 (*Jashobeam* / *Josheb Basshebeth*, *Dodo*
+/ *Dodai*, *Sibbecai* / *Mebunnai*, *Ilai* / *Zalmon*, *Heled* / *Heleb*, *Hashem* / *Jashen*,
+*Shagee* / *Shammah*, *Sacar* / *Sharar*, *Eliphal / Hepher / Ahijah* for *Eliphelet / Eliam*,
+*Naarai* / *Paarai*, *Joel* / *Igal*, *Mibhar son of Hagri* / *Bani the Gadite*) and continues past
+Uriah with sixteen further names (including two *Eliel*s in 11:46–47) without a closing total. See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] and [[The Thirty]]. Source:
+stored WEB 2 Samuel 23:8–39; 1 Chronicles 11:11–47.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1168,6 +1182,9 @@ sole occurrence in 1 Chronicles) is immediately glossed *The same is David's cit
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–5, 7; *Jerusalem (also called
   Jebus)* (matching 1:27's gloss), sole *Zion* in the book, and plural *therefore they called it
   David's city* (vs. 2 Samuel 5:9's singular).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:11, 20, 24, 26–47; *This is the
+  number of the mighty men*; *had a name among the three* (Abishai and Benaiah); extensive name
+  variants against 2 Samuel 23 and sixteen added names after Uriah with no total.
 
 ## Related themes
 

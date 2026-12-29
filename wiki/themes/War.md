@@ -1753,6 +1753,21 @@ up first to strike the Jebusites (11:4–6 — omitting 2 Samuel 5:6, 8's blind-
 watercourse). See [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source:
 stored WEB 2 Samuel 5:2, 6–8; 1 Chronicles 11:2, 4–6.
 
+### The mighty men who strengthened David — 1 Chronicles 11:10–47
+
+In [[The Mighty Men Who Strengthened David]], Chronicles transplants 2 Samuel 23:8–39's warrior
+roll to the opening of David's reign as the company who *showed themselves strong with him in his
+kingdom, together with all Israel, to make him king, according to Yahweh's word concerning Israel*
+(11:10). It recounts *Jashobeam* lifting his spear against *three hundred* (11:11), *Eleazar* at
+*Pasdammim* defending a barley plot where *Yahweh saved them by a great victory* (11:12–14), three
+of the thirty breaking through the Philistine army to Bethlehem's gate-well (11:15–19), *Abishai*
+against three hundred (11:20–21), and *Benaiah* killing *the two sons of Ariel of Moab*, a pit-lion
+*on a snowy day*, and a five-cubit Egyptian carrying *a spear like a weaver's beam* with his own
+spear (11:22–25), followed by *the mighty men of the armies* extended sixteen names past Uriah
+(including Reubenite chief Adina *and thirty with him*, 11:26–47). See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB 2 Samuel
+23:8–39; 1 Chronicles 11:10–47.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2082,6 +2097,10 @@ stored WEB 2 Samuel 5:2, 6–8; 1 Chronicles 11:2, 4–6.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2, 4–6; David recalled as the one
   who *led out and brought in Israel*, then *David and all Israel* take Zion and Joab strikes the
   Jebusites first to become *chief*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47; the warriors who *showed
+  themselves strong with him in his kingdom* (Jashobeam, Eleazar at Pasdammim, the three at
+  Bethlehem, Abishai, Benaiah's five-cubit Egyptian with a weaver's-beam spear, and *the mighty men
+  of the armies* extended sixteen names past Uriah).
 
 ## Related themes
 

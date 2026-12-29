@@ -473,7 +473,7 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - Named in Abner's word of Yahweh: David will save Israel *out of the hand of the Philistines* — 2 Samuel 3:18.
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
 - War *again*: four champions *born to the giant* killed by David's servants at Gob and Gath — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
-- Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]
+- Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]; Chronicles parallel sets the barley-plot defeat at Pasdammim (*They stood … Yahweh saved them by a great victory*) and has *the army of the Philistines* in the valley of Rephaim and a garrison in Bethlehem — 1 Chronicles 11:13–18, [[The Mighty Men Who Strengthened David]]
 - Hold Gibbethon against Israel's siege — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
 - Gibbethon still held when the army there makes Omri king and leaves — 1 Kings 16:15–17, [[Elah, Zimri, and Omri]]
 - Struck by Hezekiah *to Gaza and its borders* — 2 Kings 18:8, [[Hezekiah King of Judah]]
@@ -542,6 +542,10 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:1–10; rout Israel on Gilboa, kill Saul's three
   sons, occupy the valley cities, place his armor in *the house of their gods*, and fasten his head
   *in the house of Dagon*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:13–18; gathered to battle at Pasdammim
+  by the barley plot and struck (*Yahweh saved them by a great victory*); *the army of the
+  Philistines* encamped in the valley of Rephaim with a garrison in Bethlehem broken through by the
+  three.
 
 ## Related people
 

@@ -1241,6 +1241,19 @@ the land into a national act of *all Israel* under David and [[Joab]]. See
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB Judges
 19:10–12; 2 Samuel 5:6–8; 1 Chronicles 11:4–6.
 
+### Foreign foes and foreign mighty men — 1 Chronicles 11:13–23, 38–46
+
+In [[The Mighty Men Who Strengthened David]], neighboring nations appear on both sides of David's
+founding roll. [[The Philistines]] gather at *Pasdammim*, encamp in *the valley of Rephaim*, and
+hold a garrison in [[Bethlehem]] (11:13–18), while [[Benaiah (son of Jehoiada)]] strikes *the two
+sons of Ariel of Moab* and a five-cubit Egyptian carrying *a spear like a weaver's beam* (11:22–23).
+Yet inside *the mighty men of the armies* who strengthened David's kingdom stand *Mibhar the son of
+Hagri* (11:38, recalling [[The Hagrites]] of chapter 5 and 27:30), *Zelek the Ammonite* (11:39),
+[[Uriah the Hittite]] (11:41 — sole mention in 1 Chronicles), and Chronicles' own addition, *Ithmah
+the Moabite* (11:46). See [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] and
+[[The Thirty]]. Source: stored WEB 2 Samuel 23:9–39; 1 Chronicles 5:10, 19–20; 11:13–23, 38–46;
+27:30.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1665,6 +1678,9 @@ the land into a national act of *all Israel* under David and [[Joab]]. See
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–6; *the Jebusites, the
   inhabitants of the land*, holding *Jerusalem (also called Jebus)* until David, all Israel, and
   Joab take Zion.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:13–23, 38–46; Philistine, Moabite,
+  and Egyptian foes alongside *Mibhar the son of Hagri*, *Zelek the Ammonite*, *Uriah the Hittite*,
+  and *Ithmah the Moabite* inside David's mighty men.
 
 ## Related themes
 

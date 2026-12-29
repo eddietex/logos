@@ -149,10 +149,18 @@ two* (1 Chronicles 11:21, WEB checked), and gives Jashobeam the same spear-lifti
 [[David's Mighty Men]]. Source: stored WEB 1 Samuel 26:8; 2 Samuel 23:18–19. 1 Chronicles 11:11, 20–21 checked at
 bible-api.com, 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 11
 
 *The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Named first, ahead of Joab, against *Joab, and Abishai, and Asahel* in 2 Samuel 2:18. Chronicles makes Zeruiah
-the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]] and [[The Sons of Israel and the Line to David]].
+
+In [[The Mighty Men Who Strengthened David]] (11:20–21), *Abishai, the brother of Joab* (dropping
+2 Samuel 23:18's *the son of Zeruiah*), *was chief of the three; for he lifted up his spear against
+three hundred and killed them, and had a name among the three. Of the three, he was more honorable
+than the two, and was made their captain; however he wasn't included in the three.* Chronicles adds
+*for*, turns Samuel's rhetorical question into the declarative *more honorable than the two*, and
+gives the same spear-lifting feat and number (300) to Jashobeam at 11:11. Source: stored WEB
+1 Chronicles 2:1–17; 11:11, 20–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 - Volunteers to go down with David into Saul's camp at Hachilah by night — 1 Samuel 26:6–7.
@@ -171,8 +179,12 @@ the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of 
 - Sent by David after Sheba; pursues with Joab — 2 Samuel 20:6–10, [[Sheba's Revolt]].
 - Kills Ishbibenob, who had nearly killed the faint king — 2 Samuel 21:16–17, [[The Philistine Giants Fall]].
 - Chief of the three, three hundred slain with the spear; *he wasn't included as one of the three* — 2 Samuel 23:18–19, [[David's Mighty Men]]
+- Chief of the three, *more honorable than the two*, *not included in the three* — 1 Chronicles 11:20–21, [[The Mighty Men Who Strengthened David]]
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:20–21; *chief of the three; for he
+  lifted up his spear against three hundred*; *more honorable than the two*; *wasn't included in
+  the three*.
 - [[David's Mighty Men]] — 2 Samuel 23:18–19; *chief of the three*; *lifted up his spear against three hundred*; *he
   wasn't included as one of the three*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *helped him, and struck the Philistine, and killed him*.

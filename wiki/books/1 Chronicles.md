@@ -438,6 +438,41 @@ second personal *was with him* statement after Phinehas at 9:20). See
 [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]], and
 [[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
 
+[[The Mighty Men Who Strengthened David]] (11:10–47) transplants 2 Samuel 23:8–39's closing roll
+of warriors straight to the threshold of David's reign as the founding company *who showed
+themselves strong with him in his kingdom, together with all Israel, to make him king, according to
+Yahweh's word concerning Israel* (11:10 — sole *showed themselves strong* and second of four
+*according to Yahweh's word* clauses in the book). Opening with *This is the number*, it names only
+two of the Three — *Jashobeam, the son of a Hachmonite, the chief of the thirty*, lifting his spear
+against *three hundred* (against 2 Samuel's *Josheb Basshebeth* / *Adino* and *eight hundred*,
+flagged), and *Eleazar the son of Dodo, the Ahohite*, still called *one of the three mighty men*
+while absorbing Shammah's field stand *at Pasdammim* in a plot of *barley* with plural *They stood*
+and *Yahweh saved them by a great victory* ([[Shammah (son of Agee)]] omitted, flagged). Three of
+the thirty go down *to the rock* into *the cave of Adullam* (sole *Adullam* in 1 Chronicles, vs.
+*in the harvest time*), break through *the army of the Philistines* to *the well of Bethlehem,
+which is by the gate*, and bring water David pours out to Yahweh: *My God forbid me, that I should
+do this! Shall I drink the blood of these men who have put their lives in jeopardy?* (11:15–19 —
+first of eight *My God* occurrences and first of three *blood* occurrences in 1 Chronicles, ahead
+of 22:8 and 28:3). [[Abishai]] (*son of Zeruiah* dropped) is *more honorable than the two* yet not
+in the three (11:20–21, declarative knot flagged); [[Benaiah (son of Jehoiada)]] of [[Kabzeel]]
+kills *the two sons of Ariel of Moab*, a pit-lion *on a snowy day*, and a five-cubit Egyptian with
+*a spear like a weaver's beam* (sole *cubits* and first of two *weaver's beam* spears in 1
+Chronicles), and is set over David's guard (11:22–25). *The mighty men of the armies* (11:26–41a)
+run from [[Asahel]] through [[Sibbecai]] (*Mebunnai* in Samuel) and *Ithai … of Gibeah* (Gibeah's
+first explicit mention in 1 Chronicles) to [[Uriah the Hittite]] (sole mention in 1 Chronicles,
+with Bathsheba and *Eliam the son of Ahithophel* absent), then continue without a total for sixteen
+further names (11:41b–47) — notably *Adina the son of Shiza the Reubenite, a chief of the
+Reubenites, and thirty with him*, *Uzzia the Ashterathite*, *Shama and Jeiel the sons of Hotham the
+Aroerite*, and *Ithmah the Moabite*. See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]],
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]],
+[[Who Will Give Me to Drink - Numbers 11.4 and 2 Samuel 23.15]],
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]],
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]],
+[[One Man Against the Philistines - Shamgar's Ox Goad and Samson's Jawbone]],
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], and
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -499,7 +534,7 @@ merge, or reorder them freely.
 ### David's reign (11–22:1)
 
 - [x] [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9
-- [ ] The Mighty Men Who Strengthened David — 1 Chronicles 11:10–47
+- [x] [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47
 - [ ] Those Who Came to David at Ziklag — 1 Chronicles 12:1–22
 - [ ] The Armies That Came to Hebron — 1 Chronicles 12:23–40
 - [ ] The Ark Brought from Kiriath Jearim — 1 Chronicles 13:1–14
@@ -660,6 +695,15 @@ merge, or reorder them freely.
   (also called Jebus)* / *the stronghold of Zion* (sole *Zion* and *Millo* in the book), making
   [[Joab]] *chief* and co-builder while omitting 2 Samuel 5's blind/lame and *ṣinnôr*; *Yahweh of
   Armies* (first in the book) *was with him* (second personal presence notice after 9:20)
+- [[War]], [[Kingship and Empire]], [[Prophecy and Vision]], [[Redemption]], [[Blood]],
+  [[Sacrifice and Offering]], [[Life and Death]], [[Names and Naming]], [[The Nations]], and
+  [[The Names of God]] (11:10–47) — mighty men *who showed themselves strong with him in his
+  kingdom … according to Yahweh's word concerning Israel* (second of four *according to Yahweh's
+  word* clauses); Jashobeam (300) and Eleazar at Pasdammim (*Yahweh saved them by a great victory*);
+  Bethlehem's gate-well water poured out to Yahweh (*My God forbid me … Shall I drink the blood*,
+  first *My God* and first of three *blood* occurrences in 1 Chronicles); Abishai and Benaiah
+  (five-cubit Egyptian, *spear like a weaver's beam*, set over guard); and *the mighty men of the
+  armies* extended sixteen names past Uriah into Transjordan and Moab with no total
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -818,6 +862,13 @@ merge, or reorder them freely.
   Israel* taking Jebus/Zion, *Joab the son of Zeruiah* going up first to be made *chief* and
   repairing the rest of the city, and *Yahweh of Armies* with David (11:4–9; [[Ishbosheth]] and
   [[Abner]] absent)
+- [[David]], [[Josheb Basshebeth]] (*Jashobeam*), [[Eleazar (son of Dodai)]] (*son of Dodo*),
+  [[Abishai]], [[Benaiah (son of Jehoiada)]], [[The Thirty]] (*the mighty men of the armies*,
+  including Chronicles' 16-name continuation), [[Asahel]], [[Joab]], [[Zeruiah]], [[Sibbecai]],
+  [[Uriah the Hittite]], [[The Philistines]], [[The Hittites]], [[Reuben]] (*Adina … and thirty with
+  him*), [[The Hagrites]] (*Mibhar the son of Hagri*), and [[God]] (*Yahweh*, *My God*) — the
+  mighty men who strengthened David's kingdom (11:10–47; [[Shammah (son of Agee)]],
+  [[Eliam (father of Bathsheba)]], and [[Ahithophel]] absent)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -891,3 +942,11 @@ merge, or reorder them freely.
   *David's city*, sole occurrence of *Zion* in 1 Chronicles), and [[Millo (Jerusalem)]] (sole
   occurrence of *Millo* in 1 Chronicles) — David's covenant and anointing, capture of the Jebusite
   stronghold, and building of the capital (11:1–8)
+- [[Ephes Dammim]] (*Pasdammim*, sole occurrence in Scripture), [[Adullam]] (*the cave of Adullam*,
+  *the stronghold*, sole *Adullam* in 1 Chronicles), [[The Valley of Rephaim]], [[Bethlehem]]
+  (Philistine garrison, *well of Bethlehem*, Elhanan), [[Kabzeel]] (sole in 1 Chronicles),
+  [[Moab (place)]] (*Ariel of Moab*, *Ithmah the Moabite*), [[Egypt]], [[Tekoa]], [[Anathoth]],
+  [[Netophah]], [[Gibeah (Benjamin)]] (first explicit mention in 1 Chronicles), [[Pirathon]],
+  [[Mount Gaash]], [[Carmel (Judah)]], [[Ammon]], [[Beeroth]], [[Ashtaroth]], and [[Aroer]] —
+  battlefields and home towns of David's mighty men and Chronicles' Transjordanian extension
+  (11:13–47; [[Giloh]], [[Maacath]], [[Arab]], and [[The Spring of Harod]] absent)

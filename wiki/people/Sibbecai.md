@@ -30,24 +30,29 @@ Only one man in Scripture bears the name, so no qualifier is needed. See [[The P
 1 Chronicles 4:4; 11:29; 20:4; 27:11 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
-### *Mebunnai the Hushathite* — 2 Samuel 23:27
+### *Mebunnai* (2 Samuel 23:27) and *Sibbecai* (1 Chronicles 11:29)
 
-Revisited at the list itself. Samuel's roll has *Abiezer the Anathothite, Mebunnai the Hushathite* (23:27); Chronicles'
-has *Sibbecai the Hushathite, Ilai the Ahohite* (1 Chronicles 11:29), in the same position after Abiezer (11:28). Both
-are *Hushathite*, and Chronicles' Sibbecai is also the eighth-month captain (27:11). The wiki does not decide whether
+Revisited in both rolls. Samuel's roll has *Abiezer the Anathothite, Mebunnai the Hushathite* (23:27);
+[[The Mighty Men Who Strengthened David]] explicitly reads *Sibbecai the Hushathite, Ilai the
+Ahohite* (1 Chronicles 11:29, stored WEB), in the same position after Abiezer (11:28). Both
+are *Hushathite*, and Chronicles' Sibbecai also kills Sippai at Gezer (20:4) and commands the
+eighth-month division (27:11). The wiki does not decide whether
 *Mebunnai* is a copying variant of *Sibbecai*; it records that the two lists put the names in the same slot and that no
-other Hushathite appears in either list. See [[David's Mighty Men]] and
-[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB 2 Samuel 23:27. 1 Chronicles
-11:28–29; 27:11 checked at bible-api.com, 2026-12-09.
+other Hushathite appears in either list. See [[David's Mighty Men]],
+[[The Mighty Men Who Strengthened David]], and
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB 2 Samuel
+23:27; 1 Chronicles 11:28–29; 20:4; 27:11.
 
 ## Timeline / key events
 
 - Kills Saph at Gob — 2 Samuel 21:18, [[The Philistine Giants Fall]]
-- Possibly *Mebunnai the Hushathite* among the Thirty — 2 Samuel 23:27, [[David's Mighty Men]]; *Sibbecai* in
-  1 Chronicles 11:29 *(not yet ingested)*
+- Possibly *Mebunnai the Hushathite* among the Thirty — 2 Samuel 23:27, [[David's Mighty Men]];
+  explicitly *Sibbecai the Hushathite* — 1 Chronicles 11:29, [[The Mighty Men Who Strengthened David]]
 - Captain of the eighth month (1 Chronicles 27:11) — *not yet ingested*
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:29; *Sibbecai the Hushathite*,
+  standing in *Mebunnai*'s slot of 2 Samuel 23:27.
 - [[David's Mighty Men]] — 2 Samuel 23:27; *Mebunnai the Hushathite*, if the same man.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:18; *Sibbecai the Hushathite killed Saph*.
 

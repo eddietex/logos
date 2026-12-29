@@ -15,6 +15,9 @@ tags: [connection]
   his hand, took it, and struck a thousand men with it. Samson said, "With the jawbone of a donkey, heaps
   on heaps; with the jawbone of a donkey I have struck a thousand men."* (stored WEB)
 - [[David's Mighty Men]] — **2 Samuel 23:11–12** — Shammah son of Agee in the lentil field (stored WEB)
+- [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:12–14** — Eleazar son of Dodo at
+  Pasdammim in a plot of barley, plural *They stood*, *Yahweh saved them by a great victory* (stored
+  WEB; Shammah omitted)
 
 ## Analysis
 
@@ -85,6 +88,7 @@ Shammah *killed the Philistines* in the same three words Shamgar *struck … the
 (23:12; Judges 3:31). The saving word differs: Shamgar *also saved Israel* (*wayyōšaʿ*); of Shammah, *Yahweh worked a
 great victory* (*təšûʿâ*), the noun of Samson's prayer (Judges 15:18). In Samuel the act is the man's and the saving is
 Yahweh's; in Judges 3:31 both are Shamgar's. Chronicles tells the field fight of Eleazar, not Shammah, and puts it at
-Pasdammim in a field of barley (1 Chronicles 11:13–14, WEB checked). The earlier sentence above, that the 2 Samuel WLC
-file was not read, is kept for its date. See [[David's Mighty Men]] and [[Shammah (son of Agee)]]. Sources: stored WEB
-Judges 3:31; 15:18; 2 Samuel 23:11–12. Hebrew WLC (`Judg.xml`, `2Sam.xml`), 2026-12-09.
+Pasdammim in a field of barley with a plural verb (*They stood … Yahweh saved them by a great
+victory*, 1 Chronicles 11:13–14, now ingested in [[The Mighty Men Who Strengthened David]]). The earlier sentence above, that the 2 Samuel WLC
+file was not read, is kept for its date. See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and [[Shammah (son of Agee)]]. Sources: stored WEB
+Judges 3:31; 15:18; 2 Samuel 23:11–12; 1 Chronicles 11:12–14. Hebrew WLC (`Judg.xml`, `2Sam.xml`), 2026-12-09.

@@ -565,6 +565,17 @@ first time in 1 Chronicles (*for Yahweh of Armies was with him*, 11:9 — shorte
 *Yahweh, the God of Armies*, and recurring in 1 Chronicles only at 17:7, 24). Source: stored WEB
 1 Chronicles 6:31–49; 7:1–11:9; 17:7, 24; 2 Samuel 5:2–3, 10.
 
+### *My God forbid me* — 1 Chronicles 11:10, 14, 18–19
+
+In [[The Mighty Men Who Strengthened David]], *Yahweh* appears three times (*according to Yahweh's
+word concerning Israel*, 11:10; *Yahweh saved them by a great victory*, 11:14; *poured it out to
+Yahweh*, 11:18), and then verse 19 replaces 2 Samuel 23:17's *Be it far from me, Yahweh* with
+***My God forbid me*** (*mēʾĕlōhay*, per verified WLC note on
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]). This is the **first of eight
+occurrences of *my God*** in stored WEB 1 Chronicles — every one of them in David's mouth (11:19;
+17:25; 21:17; 22:7; 28:20; 29:2, 3, 17). Source: stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:10,
+14, 18–19; 17:25; 21:17; 22:7; 28:20; 29:2–3, 17.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -853,6 +864,9 @@ first time in 1 Chronicles (*for Yahweh of Armies was with him*, 11:9 — shorte
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2–3, 9; *Yahweh your God* (adding
   *your God*), *before Yahweh*, *Yahweh's word*, and the first *Yahweh of Armies* in 1 Chronicles
   (shortening 2 Samuel 5:10's *Yahweh, the God of Armies*).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10, 14, 18–19; *Yahweh* three times
+  and the first of eight occurrences of *My God* in 1 Chronicles (*My God forbid me*, replacing
+  2 Samuel 23:17's *Yahweh*).
 
 ## Related themes
 

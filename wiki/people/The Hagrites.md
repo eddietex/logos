@@ -36,10 +36,11 @@ it as an established genealogy.
 
 ### Elsewhere in Chronicles and Psalms
 
-The gentilic recurs twice later in 1 Chronicles (stored WEB, not yet ingested): *Mibhar the son of
-Hagri* stands among David's mighty men (1 Chronicles 11:38), and *Jaziz the Hagrite* is appointed
-over King David's flocks directly beside *Obil the Ishmaelite* over the camels (1 Chronicles
-27:30) — showing individual Hagrites integrated into David's military and royal administration
+The gentilic/patronymic recurs twice later in 1 Chronicles: *Mibhar the son of Hagri* stands among
+David's mighty men in [[The Mighty Men Who Strengthened David]] (1 Chronicles 11:38, where 2 Samuel
+23:36 reads *Bani the Gadite*), and *Jaziz the Hagrite* is appointed over King David's flocks
+directly beside *Obil the Ishmaelite* over the camels (1 Chronicles 27:30, stored WEB, not yet
+ingested) — showing individual Hagrites integrated into David's military and royal administration
 after the Transjordanian wars. In Psalm 83:6 (WEB checked, not yet ingested), *the Hagrites* stand
 in the coalition of ten enemies arrayed against Israel.
 
@@ -53,14 +54,17 @@ checked at bible-api.com (`translation=web`), 2026-12-28.
 - Defeated with *Jetur, and Naphish, and Nodab* by 44,760 men of Reuben, Gad, and half-Manasseh;
   massive plunder of camels, sheep, donkeys, and captives taken — 1 Chronicles 5:18–22,
   [[Reuben, Gad, and the Half-Tribe of Manasseh]]
-- *(Not yet ingested)* *Mibhar the son of Hagri* among David's mighty men (1 Chronicles 11:38);
-  *Jaziz the Hagrite* oversees David's flocks beside *Obil the Ishmaelite* (1 Chronicles 27:30)
+- *Mibhar the son of Hagri* listed among David's mighty men (in *Bani the Gadite*'s slot of
+  2 Samuel 23:36) — 1 Chronicles 11:38, [[The Mighty Men Who Strengthened David]]
+- *(Not yet ingested)* *Jaziz the Hagrite* oversees David's flocks beside *Obil the Ishmaelite* (1 Chronicles 27:30)
 - *(Not yet ingested)* Listed beside Edom, the Ishmaelites, and Moab in Psalm 83:6
 
 ## Appears in
 
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:10, 19–22; defeated by Reuben
   in Saul's days and by the Transjordanian coalition when Israel cries to God in battle.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:38; *Mibhar the son of Hagri* among
+  David's mighty men (2 Samuel 23:36 reads *Bani the Gadite*).
 - [[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]
 
 ## Related people

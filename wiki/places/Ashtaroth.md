@@ -7,13 +7,16 @@ tags: [place]
 
 ## Overview
 
-### Levitical city in Bashan — 1 Chronicles 6:71
+### Levitical city in Bashan and *Uzzia the Ashterathite* — 1 Chronicles 6:71; 11:44
 
 Allocated with its suburbs from half-Manasseh to the sons of Gershom alongside [[Golan]] (1
 Chronicles 6:71), standing in the parallel slot where Joshua 21:27 reads [[Be Eshterah]] (recorded
-without asserting an equation). See [[The Sons of Aaron and Their Cities]] and
+without asserting an equation). In Chronicles' sixteen-name continuation of David's mighty men
+([[The Mighty Men Who Strengthened David]], 1 Chronicles 11:44), *Uzzia the Ashterathite* stands
+beside Reubenite and Aroerite warriors from Transjordan. See [[The Sons of Aaron and Their Cities]],
+[[The Mighty Men Who Strengthened David]], [[The Thirty]], and
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
-Source: stored WEB Joshua 21:27; 1 Chronicles 6:71.
+Source: stored WEB Joshua 21:27; 1 Chronicles 6:71; 11:44.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -49,6 +52,8 @@ not said in the text.
 - [[The Kings Struck Down]] — Joshua 12:1–24; Og's residence.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:71; allotted with its suburbs from
   half-Manasseh to Gershom (in [[Be Eshterah]]'s slot of Joshua 21:27).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:44; *Uzzia the Ashterathite*, in
+  Chronicles' added Transjordanian names after Uriah.
 
 ## Related places
 - [[Moab (place)]] — setting of the address.

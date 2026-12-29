@@ -110,11 +110,15 @@ proposed emendation reads *on the mountain of Yahweh* for *the chosen of Yahweh*
 read *the chosen*. See [[The Gibeonites Avenged]]. Source: stored WEB 2 Samuel 21:6–10. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
-### *Ittai the son of Ribai of Gibeah* — 2 Samuel 23:29
+### *Ittai* / *Ithai the son of Ribai of Gibeah* — 2 Samuel 23:29 and 1 Chronicles 11:31
 
 *Ittai the son of Ribai of Gibeah of the children of Benjamin* (23:29) is among David's Thirty: a man of Saul's town in
-the roll of David's warriors, two chapters after Saul's sons were hanged there (21:6, 9). See [[David's Mighty Men]] and
-[[The Thirty]]. Source: stored WEB 2 Samuel 21:6, 9; 23:29.
+the roll of David's warriors, two chapters after Saul's sons were hanged there (21:6, 9). In
+[[The Mighty Men Who Strengthened David]] (1 Chronicles 11:31), *Ithai the son of Ribai of Gibeah
+of the children of Benjamin* gives Gibeah its first explicit appearance in 1 Chronicles, directly
+after Saul's genealogies in chapters 8–9 anchored Saul's ancestral house at [[Gibeon]] instead. See
+[[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and [[The Thirty]]. Source:
+stored WEB 2 Samuel 21:6, 9; 23:29; 1 Chronicles 8:29–33; 9:35–39; 11:31.
 
 ### Absent from Chronicles' genealogy of Saul — 1 Chronicles 8:29–33; 9:35–39
 
@@ -144,6 +148,8 @@ Source: stored WEB 1 Chronicles 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Samuel 2
   Chronicles roots Saul's ancestry at [[Gibeon]] rather than Gibeah).
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–39 (comparison: absent again; Chronicles repeats
   Saul's ancestry at [[Gibeon]] under [[Jeiel (father of Gibeon)]] directly ahead of Mount Gilboa).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:31; *Ithai the son of Ribai of Gibeah
+  of the children of Benjamin* (Gibeah's first explicit appearance in 1 Chronicles).
 
 ## Related places
 - [[Nob]] — the priests' town, whose priests are summoned to Gibeah and condemned (22:11–19)

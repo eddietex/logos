@@ -312,8 +312,11 @@ divisions.
 - [[The Spirit Rushed on Him - Samson, Saul, and David]] — *təšûʿâ ḡəḏôlâ*
 - [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]] — the second Elhanan of Bethlehem
 - [[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]] — Uriah, one of David's own
-- 1 Chronicles 11:10–47; 27:2–15; 1 Kings 1:8, 10, 38; 2:25, 34–35; Isaiah 29:1–2 *(not yet ingested; WEB checked)* —
-  the parallel list; the monthly captains; *the mighty men who belonged to David*; Benaiah under Solomon; Ariel
+- [[The Mighty Men Who Strengthened David]] (1 Chronicles 11:10–47) — the Chronicles parallel,
+  reframed at the start of David's reign with sixteen additional names after Uriah
+- 1 Chronicles 27:2–15; 1 Kings 1:8, 10, 38; 2:25, 34–35; Isaiah 29:1–2 *(1 Chronicles 27 and
+  Isaiah not yet ingested; WEB checked)* — the monthly captains; *the mighty men who belonged to
+  David*; Benaiah under Solomon; Ariel
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:23; *Seraiah the son of Tanhumeth the Netophathite*; *Jaazaniah the son of the Maacathite*
 
 ## Notes

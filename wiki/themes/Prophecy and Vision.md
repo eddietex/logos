@@ -972,6 +972,16 @@ Israel*'s coronation of David directly in Yahweh's word spoken through Samuel. S
 [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]. Source: stored WEB 2 Samuel
 5:2–3; 1 Chronicles 9:22; 11:2–3, 10; 12:23; 15:15; 26:28; 29:29.
 
+### *According to Yahweh's word concerning Israel* — 1 Chronicles 11:10
+
+Seven verses later, [[The Mighty Men Who Strengthened David]] adds the second of stored WEB 1
+Chronicles' four *according to Yahweh's word* clauses (11:3, 10; 12:23; 15:15): the mighty men
+*showed themselves strong with him in his kingdom, together with all Israel, to make him king,
+according to Yahweh's word concerning Israel* (11:10). Where 2 Samuel 23:8 gives the roster no
+prophetic frame, Chronicles presents the warriors' loyalty as carrying out Yahweh's declared word
+for Israel. See [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored
+WEB 2 Samuel 23:8; 1 Chronicles 11:3, 10; 12:23; 15:15.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1314,6 +1324,9 @@ Israel*'s coronation of David directly in Yahweh's word spoken through Samuel. S
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3; *according to Yahweh's word by
   Samuel* (Chronicles' unique addition to 2 Samuel 5:3; first of four *according to Yahweh's word*
   clauses in 1 Chronicles).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10; *according to Yahweh's word
+  concerning Israel* (second of four *according to Yahweh's word* clauses in 1 Chronicles, framing
+  the mighty men's support of David's kingship).
 
 ## Related themes
 

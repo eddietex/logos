@@ -9,9 +9,10 @@ tags: [connection]
 
 - [[David's Mighty Men]] — **2 Samuel 23:8–39** — *These are the names of the mighty men whom David had … and Uriah the
   Hittite: thirty-seven in all.* (stored WEB)
-- **1 Chronicles 11:10–47** *(not yet ingested; WEB checked)* — *Now these are the chief of the mighty men whom David
-  had, who showed themselves strong with him in his kingdom, together with all Israel, to make him king, according to
-  Yahweh's word concerning Israel* (11:10), through *Eliel, and Obed, and Jaasiel the Mezobaite* (11:47).
+- [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:10–47** (stored WEB) — *Now these
+  are the chief of the mighty men whom David had, who showed themselves strong with him in his
+  kingdom, together with all Israel, to make him king, according to Yahweh's word concerning Israel*
+  (11:10), through *Eliel, and Obed, and Jaasiel the Mezobaite* (11:47).
 - **1 Chronicles 27:2–15** *(not yet ingested; WEB checked)* — the twelve monthly captains, most bearing names from the
   list.
 
@@ -66,11 +67,41 @@ the Moabite* (11:42, 46), and gives no total. Chronicles' list therefore has no 
   each book is different, and so is what it is said to be for.
 - **Uriah's place.** In Samuel the list ends on Uriah and a number, after an account of David's reign that has already
   told Uriah's death (11). Chronicles does not tell the Bathsheba story, and in its list Uriah is one name among
-  forty-seven, followed by *Zabad the son of Ahlai*.
+  forty-seven entries of the extended roster (thirty-first in 11:26–47, fifty named individuals plus *the sons of
+  Hashem the Gizonite* across 11:11–47), followed by *Zabad the son of Ahlai*.
 - **Variants, not narrative contradictions.** The name differences are recorded, and none is reconciled. The one
   difference in what is narrated, whose feat the field is, is recorded on [[Shammah (son of Agee)]] and
   [[Eleazar (son of Dodai)]].
 
-Sources: stored WEB 2 Samuel 23:8–39. 1 Chronicles 11:1–47; 27:1–15 checked at bible-api.com (`translation=web`),
-2026-12-09; not stored. Hebrew WLC (OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09. The account of *ʿal-haṣṣur*
+### 1 Chronicles 11:10–47 ingested
+
+Now ingested as [[The Mighty Men Who Strengthened David]], the Chronicles parallel adds five
+book-wide observations to the comparison above:
+
+1. ***According to Yahweh's word* and founding solidarity (11:10).** Verse 10 holds the sole
+   occurrence of *showed themselves strong* in stored WEB 1 Chronicles and the second of its four
+   *according to Yahweh's word* clauses (11:3, 10; 12:23; 15:15), welding the mighty men directly
+   to [[David Anointed at Hebron and Zion Taken]] (11:1–9).
+2. **First *My God* and first of three *blood* occurrences in 1 Chronicles (11:19).** Replacing
+   2 Samuel 23:17's *Yahweh* with *My God forbid me* introduces *my God* for the first time in 1
+   Chronicles (recurring seven more times in David's prayers and temple speeches: 17:25; 21:17;
+   22:7; 28:20; 29:2, 3, 17), while *Shall I drink the blood of these men* is the first of only
+   three *blood* occurrences in stored WEB 1 Chronicles (ahead of 22:8 and 28:3 forbidding David to
+   build the temple).
+3. **Abishai's declarative knot (11:20–21).** Chronicles drops *the son of Zeruiah* from Abishai's
+   notice, adds *for* (*for he lifted up his spear*), and replaces Samuel's rhetorical question
+   (*Wasn't he most honorable of the three?*) with *Of the three, he was more honorable than the
+   two … however he wasn't included in the three*.
+4. **Absence of Eliam/Ahithophel and sole mention of Uriah (11:36, 41).** *Eliam the son of
+   Ahithophel the Gilonite* (2 Samuel 23:34) is absent where 11:36 reads *Ahijah the Pelonite*, and
+   11:41 is the sole occurrence of *Uriah* in stored WEB 1 Chronicles.
+5. **Transjordanian and international expansion (11:38–47).** The sixteen added names after Uriah
+   bring in *Adina the son of Shiza the Reubenite, a chief of the Reubenites, and thirty with him*
+   (11:42), *Uzzia the Ashterathite* ([[Ashtaroth]], 11:44), *Shama and Jeiel the sons of Hotham
+   the Aroerite* ([[Aroer]], 11:44), and *Ithmah the Moabite* (11:46), alongside *Mibhar the son of
+   Hagri* (11:38, recalling [[The Hagrites]] of chapter 5) and *Ithai … of Gibeah* (11:31, Gibeah's
+   first explicit mention in 1 Chronicles).
+
+Sources: stored WEB 2 Samuel 23:8–39; stored WEB 1 Chronicles 11:1–47; 27:2–15 (verified 2026-12-28).
+Hebrew WLC (OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09. The account of *ʿal-haṣṣur*
 and *ʾel-qāṣîr* is from the WLC letters; that one arose from the other is not claimed.

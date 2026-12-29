@@ -12,6 +12,10 @@ tags: [connection]
 - [[David's Mighty Men]] — **2 Samuel 23:16–17** — *The three mighty men … drew water out of the well of Bethlehem …
   but he would not drink of it, but poured it out to Yahweh. He said, "Be it far from me, Yahweh, that I should do this!
   Isn't this the blood of the men who risked their lives to go?"* (stored WEB)
+- [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:18–19** — *The three broke through
+  the army of the Philistines, and drew water out of the well of Bethlehem … poured it out to
+  Yahweh, and said, "My God forbid me, that I should do this! Shall I drink the blood of these men
+  who have put their lives in jeopardy?"* (stored WEB)
 - **Deuteronomy 12:16, 23–24** — *Only you shall not eat the blood. You shall pour it out on the earth like water* (16);
   *for the blood is the life* (23). (stored WEB) — [[The Place Yahweh Will Choose]]
 - **Genesis 35:14** — *He poured out a drink offering on it, and poured oil on it.* (stored WEB) —
@@ -43,9 +47,12 @@ law tells Israel to pour blood out like water; David pours water out as blood.
   and neither explains it.
 - **Water named as blood.** David's reason, *Isn't this the blood of the men* (23:17), uses the law's equation of blood
   and life (*for the blood is the life*, Deuteronomy 12:23; *the life of the flesh is in the blood*, Leviticus 17:11)
-  without citing it. Chronicles makes the drinking explicit: *Shall I drink the blood of these men?* (1 Chronicles 11:19,
-  WEB checked). That David's libation applies the blood law is a reading; the shared vocabulary is *blood* and *life*
-  (*dām*, *nep̄eš*), not *šāp̄aḵ*.
+  without citing it. [[The Mighty Men Who Strengthened David]] (1 Chronicles 11:18–19) makes the
+  drinking explicit — *Shall I drink the blood of these men who have put their lives in jeopardy?*
+  — shifts *Yahweh* to *My God* (the first *My God* in 1 Chronicles), and supplies the first of
+  only three occurrences of *blood* in 1 Chronicles (ahead of 22:8 and 28:3). That David's libation
+  applies the blood law is a reading; the shared vocabulary is *blood* and *life* (*dām*, *nep̄eš*),
+  not *šāp̄aḵ*.
 - **Not a claim of dependence.** Two shared words, *drew water*, are a verbal parallel; the text does not say the later
   scene recalls the earlier.
 

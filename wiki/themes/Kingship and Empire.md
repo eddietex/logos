@@ -2168,6 +2168,20 @@ and greater *for Yahweh of Armies was with him* (11:4–9). See
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
 1 Chronicles 3:4; 5:2; 10:14; 11:1–9; 2 Samuel 2:13; 5:1–10.
 
+### The mighty men who *showed themselves strong with him in his kingdom* — 1 Chronicles 11:10–47
+
+Immediately after Zion is taken, [[The Mighty Men Who Strengthened David]] reframes 2 Samuel
+23:8–39's closing appendix as the founding military coalition *who showed themselves strong with
+him in his kingdom, together with all Israel, to make him king, according to Yahweh's word
+concerning Israel* (11:10). David sets [[Benaiah (son of Jehoiada)]] *over his guard* (11:25),
+refuses to drink water bought at the risk of his men's lives (11:17–19), and is surrounded by fifty
+named individuals plus *the sons of Hashem the Gizonite* — extending the roster sixteen names past
+Uriah to include Transjordanian chief *Adina the son of Shiza the Reubenite … and thirty with him*
+(11:42) and *Ithmah the Moabite* (11:46). See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] and
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. Source: stored WEB 2 Samuel
+23:8–39; 1 Chronicles 11:10–47.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2600,6 +2614,10 @@ and greater *for Yahweh of Armies was with him* (11:4–9). See
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9; *all Israel* anoints David at
   Hebron (*shepherd* and *prince*, *according to Yahweh's word by Samuel*) and captures Zion with
   him, making [[Joab]] *chief* as David grows greater with *Yahweh of Armies*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47; the mighty men *showed
+  themselves strong with him in his kingdom, together with all Israel, to make him king, according
+  to Yahweh's word*; Benaiah set over David's guard; Transjordanian chief Adina with *thirty with
+  him*.
 
 ## Related themes
 

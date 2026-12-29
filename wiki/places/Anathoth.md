@@ -26,13 +26,16 @@ march, *You poor Anathoth!* (Isaiah 10:30, WEB checked). See [[Abiathar Banished
 2:26. WEB 1 Chronicles 6:60; Isaiah 10:30; Jeremiah 1:1; 32:7–9 checked at bible-api.com (`translation=web`),
 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-*Abiezer the Anathothite* is among the Thirty (2 Samuel 23:27), and captain of the ninth month, *of the Benjamites*, in
-Chronicles (1 Chronicles 27:12, WEB checked). Anathoth is a Levite city of Benjamin (Joshua 21:18). Twenty-nine verses
+*Abiezer the Anathothite* is among the Thirty (2 Samuel 23:27;
+[[The Mighty Men Who Strengthened David]], 1 Chronicles 11:28), and captain of the ninth month,
+*of the Benjamites*, in Chronicles (1 Chronicles 27:12, stored WEB, not yet ingested). Anathoth is
+a Levite city of Benjamin (Joshua 21:18). Twenty-nine verses
 after naming *Allemeth* and *Anathoth* as Benjamin's Aaronite cities (1 Chronicles 6:60), Chronicles lists *Anathoth,
 and Alemeth* as the last two *sons of Becher* in Benjamin's genealogy (1 Chronicles 7:8,
 [[Issachar, Benjamin, Naphtali, and Manasseh]]) — town names appearing as personal/clan names, recorded without
-collapsing the Benjamite ancestor and the city. See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB
-Joshua 21:18; 2 Samuel 23:27; 1 Chronicles 6:60; 7:8.
+collapsing the Benjamite ancestor and the city. See [[David's Mighty Men]],
+[[The Mighty Men Who Strengthened David]], and [[The Thirty]]. Source: stored WEB
+Joshua 21:18; 2 Samuel 23:27; 1 Chronicles 6:60; 7:8; 11:28; 27:12.
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:27; *Abiezer the Anathothite*.
@@ -42,6 +45,7 @@ Joshua 21:18; 2 Samuel 23:27; 1 Chronicles 6:60; 7:8.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *Go to Anathoth, to your own fields*.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:8 (homonym/clan notice: *Anathoth*
   listed beside *Alemeth* among *the sons of Becher* in Benjamin).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:28; *Abiezer the Anathothite*.
 
 ## Related places
 - [[Shiloh]] — where the request is made; and where the word against Eli's house was spoken, fulfilled when Abiathar

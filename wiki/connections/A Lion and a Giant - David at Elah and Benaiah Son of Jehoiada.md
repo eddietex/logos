@@ -15,8 +15,9 @@ tags: [connection]
 - [[David's Mighty Men]] — **2 Samuel 23:20–21** — *He also went down and killed a lion in the middle of a pit in a time
   of snow. He killed a huge Egyptian, and the Egyptian had a spear in his hand; but he went down to him with a staff,
   and plucked the spear out of the Egyptian's hand, and killed him with his own spear.* (stored WEB)
-- **1 Chronicles 11:22–23** *(not yet ingested; WEB checked)* — *a man of great stature, five cubits high. In the
-  Egyptian's hand was a spear like a weaver's beam.*
+- [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:22–23** — *a man of great stature,
+  five cubits high. In the Egyptian's hand was a spear like a weaver's beam* (stored WEB — sole
+  occurrence of *cubits* in 1 Chronicles, and first of two *weaver's beam* spears alongside 20:5).
 - [[Samson's Riddle]] — **Judges 14:5–6** — *a young lion roared against him … and he tore him … and he had nothing in
   his hand* (stored WEB)
 
@@ -50,6 +51,5 @@ lion* (1 Samuel 17:37). See [[The Spirit Rushed on Him - Samson, Saul, and David
 - **A literary parallel, not a claim of dependence.** The shared elements are a sequence and some of its nouns. The text
   does not say Benaiah's feats are modelled on David's.
 
-Sources: stored WEB Judges 14:5–6; 1 Samuel 17:4, 7, 34–37, 40, 43, 51; 2 Samuel 21:22; 23:20–21. 1 Chronicles 11:22–23
-and 1 Kings 2:25, 34 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb),
-2026-12-09.
+Sources: stored WEB Judges 14:5–6; 1 Samuel 17:4, 7, 34–37, 40, 43, 51; 2 Samuel 21:22; 23:20–21;
+1 Chronicles 11:22–23; 20:5; 1 Kings 2:25, 34. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.

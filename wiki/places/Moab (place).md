@@ -351,12 +351,17 @@ The prophets then write at length against it: Isaiah 15–16, Jeremiah 48 at for
 (15:15) — *ʾêlê môʾāb*, literally *the rams of Moab* (WLC), the WEB taking it as *leaders*. **It is the
 first time Moab appears in Exodus.** See [[The Song of the Sea]].
 
-### *The two … of Moab* — 2 Samuel 23:20
+### *The two … of Moab* and *Ithmah the Moabite* — 2 Samuel 23:20 and 1 Chronicles 11:22, 46
 
-Benaiah *killed the two sons of Ariel of Moab* (23:20). The Hebrew is *šənê ʾărîʾēl môʾāḇ*, *the two ʾărîʾēl of
-Moab*, with no *sons* (WLC); the WEB supplies it here and at 1 Chronicles 11:22. Whether *Ariel* is a man, a title, or a
-word for a kind of warrior is not decided. The feat is undated; David's war with Moab is told at 8:2. See
-[[David's Mighty Men]]. Source: stored WEB 2 Samuel 8:2; 23:20. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+Benaiah *killed the two sons of Ariel of Moab* (23:20; repeated in
+[[The Mighty Men Who Strengthened David]], 1 Chronicles 11:22). The Hebrew is *šənê ʾărîʾēl
+môʾāḇ*, *the two ʾărîʾēl of Moab*, with no *sons* (WLC); the WEB supplies it in both verses.
+Whether *Ariel* is a man, a title, or a word for a kind of warrior is not decided. The feat is
+undated; David's war with Moab is told at 8:2. In Chronicles' sixteen-name continuation past Uriah,
+*Ithmah the Moabite* (1 Chronicles 11:46) stands inside David's own mighty men alongside *Zelek the
+Ammonite* and *Uriah the Hittite*. See [[David's Mighty Men]],
+[[The Mighty Men Who Strengthened David]], and [[The Thirty]]. Source: stored WEB 2 Samuel 8:2;
+23:20; 1 Chronicles 11:22, 46. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ### Moabite wives and *Chemosh the abomination of Moab* — 1 Kings 11:1, 7
 
@@ -519,6 +524,9 @@ of the seven sons born there carry Transjordanian names (*Mesha*, shared with th
   Shelah's ancient records.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:8; *the field of Moab*, where
   Shaharaim fathers seven sons by Hodesh after sending away Hushim and Baara.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:22, 46; *the two sons of Ariel of
+  Moab* killed by Benaiah, and *Ithmah the Moabite* in Chronicles' sixteen-name continuation of
+  David's mighty men.
 
 ## Related places
 

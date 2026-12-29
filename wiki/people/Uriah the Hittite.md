@@ -59,15 +59,18 @@ name stands in Jesus' genealogy for Bathsheba's (recalled, not checked).
 Sources: stored WEB 2 Samuel 11:1–27; 12:9–10, 15, 24; 23:34, 39; 1 Samuel 26:6; Deuteronomy 23:9–14. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-09.
 
-### *And Uriah the Hittite: thirty-seven in all* — 2 Samuel 23:39
+### *And Uriah the Hittite: thirty-seven in all* — 2 Samuel 23:39 and 1 Chronicles 11:41
 
 The last name in the roll of David's mighty men, followed by the total. He is one of *the thirty* (23:24), the company
 of David's own warriors, and the list puts him there after the book has told his death on David's written order
-(11:14–17). Chronicles has him too, but not last: *Uriah the Hittite, Zabad the son of Ahlai* (1 Chronicles 11:41, WEB
-checked). The roll may also include his father-in-law, *Eliam the son of Ahithophel* (23:34), if the Eliams are one man.
-See [[David's Mighty Men]], [[The Thirty]], and
-[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]. Source: stored WEB 2 Samuel 11:3,
-14–17; 23:24, 34, 39. 1 Chronicles 11:41 checked at bible-api.com, 2026-12-09.
+(11:14–17). In [[The Mighty Men Who Strengthened David]] (1 Chronicles 11:41, stored WEB), *Uriah
+the Hittite* makes his sole appearance in 1 Chronicles — standing mid-list before *Zabad the son of
+Ahlai* and fifteen further names, with no closing total, no Bathsheba narrative, and no *Eliam the
+son of Ahithophel* (replaced by *Ahijah the Pelonite* at 11:36). In Samuel, the roll may also
+include his father-in-law, *Eliam the son of Ahithophel* (23:34), if the Eliams are one man.
+See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], [[The Thirty]], and
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]. Source: stored
+WEB 2 Samuel 11:3, 14–17; 23:24, 34, 39; 1 Chronicles 11:36, 41.
 
 ### *Except only in the matter of Uriah* — 1 Kings 15:5
 
@@ -88,9 +91,13 @@ verified). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 15:5. Heb
 - Mourned by his wife — 11:26
 - Named in Nathan's charge: *You have struck Uriah the Hittite with the sword* — 12:9–10
 - His name still on Bathsheba in the verse of the child's sickness: *Uriah's wife* — 12:15
-- The last name in the roll of the mighty men — 2 Samuel 23:39, [[David's Mighty Men]]
+- The last name in the roll of the mighty men — 2 Samuel 23:39, [[David's Mighty Men]]; listed
+  mid-roll in his sole 1 Chronicles mention — 1 Chronicles 11:41,
+  [[The Mighty Men Who Strengthened David]]
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:41; sole appearance in 1 Chronicles,
+  mid-list before *Zabad the son of Ahlai* with no total and no Bathsheba account.
 - [[David's Mighty Men]] — 2 Samuel 23:39; dead; *and Uriah the Hittite: thirty-seven in all*.
 - [[David and Bathsheba]] — 2 Samuel 11:3, 6–17, 21, 24, 26; refuses to go down; carries his own death warrant; killed
   at Rabbah.

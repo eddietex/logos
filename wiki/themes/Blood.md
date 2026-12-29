@@ -599,6 +599,17 @@ blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh woul
 (Jeremiah 22:17). See [[Jehoahaz and Jehoiakim]] and [[From One End to Another - 2 Kings 10.21 and 21.16]]. Source:
 stored WEB 2 Kings 21:16; 24:4. WEB Jeremiah 22:17 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Shall I drink the blood of these men?* — 1 Chronicles 11:19
+
+In [[The Mighty Men Who Strengthened David]], David pours out Bethlehem's well-water to Yahweh
+and refuses to drink it: *My God forbid me, that I should do this! Shall I drink the blood of these
+men who have put their lives in jeopardy? For they risked their lives to bring it* (11:19).
+Chronicles adds the explicit verb *Shall I drink* against 2 Samuel 23:17 (*Isn't this the blood*)
+and introduces **the first of only three occurrences of *blood*** in stored WEB 1 Chronicles — the
+other two being Yahweh's word barring David from building the temple because he shed blood
+abundantly (22:8; 28:3). See [[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]].
+Source: stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19; 22:8; 28:3.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
 - [[Sheba's Revolt]] — 2 Samuel 20:10–12; *Amasa lay wallowing in his blood in the middle of the highway*.
@@ -728,6 +739,9 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:26; *the blood of Naboth, and the blood of his sons*.
 - [[Manasseh King of Judah]] — 2 Kings 21:16; innocent blood filling Jerusalem.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:4; *he filled Jerusalem with innocent blood*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:19; *Shall I drink the blood of these
+  men who have put their lives in jeopardy?* (first of three *blood* occurrences in 1 Chronicles,
+  ahead of 22:8 and 28:3).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

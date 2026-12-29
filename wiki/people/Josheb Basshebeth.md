@@ -17,24 +17,31 @@ Adino the Eznite, against eight hundred slain at one time* (2 Samuel 23:8). *Yō
 *Yōšēḇ baššeḇeṯ* reads as *one who sits in the seat*. It stands in the verse after the last line of David's oracle, *They
 will be utterly burned with fire in their place* (*bašāḇeṯ*, 23:7), a sequence recorded on [[David's Last Words]].
 
-**In Chronicles.** *Jashobeam, the son of a Hachmonite, the chief of the thirty; he lifted up his spear against three
-hundred and killed them at one time* (1 Chronicles 11:11, WEB checked). The name, the number, and the title all differ:
+**In Chronicles ([[The Mighty Men Who Strengthened David]]).** *Jashobeam, the son of a Hachmonite, the chief of the thirty; he lifted up his spear against three
+hundred and killed them at one time* (1 Chronicles 11:11, stored WEB). The name, the number, and the title all differ:
 *Jashobeam* for *Josheb Basshebeth*; *three hundred* for *eight hundred*; *chief of the thirty* (the kethiv; the qere is
 *of the officers*, *haššālîšîm*, WLC) for *chief of the captains*. Chronicles' clause *he lifted up his spear*
-(*hûʾ ʿôrēr ʾeṯ-ḥănîṯô*) is the clause Samuel uses of [[Abishai]] (23:18). That *Adino the Eznite* is a damaged form of
+(*hûʾ ʿôrēr ʾeṯ-ḥănîṯô*) is the clause Samuel uses of [[Abishai]] (23:18) and Chronicles uses of both Jashobeam (11:11)
+and Abishai (11:20). That *Adino the Eznite* is a damaged form of
 that clause, and that *Josheb Basshebeth* replaces a name formed with *-baal*, are recalled as views, not checked. The
 wiki records both texts. A *Jashobeam the son of Zabdiel*, *of the children of Perez*, commands the first month's
-division in 1 Chronicles 27:2–3 (WEB checked); whether he is this man is not stated.
+division in 1 Chronicles 27:2–3 (stored WEB, not yet ingested; compare also Korahite *Jashobeam* at 12:6); whether he
+is this man is not stated.
 
-See [[David's Mighty Men]] and [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB
-2 Samuel 23:7–8. 1 Chronicles 11:11; 27:2–3 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
+See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB
+2 Samuel 23:7–8; 1 Chronicles 11:11; 12:6; 27:2–3. Hebrew WLC
 (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - First of the Three; eight hundred slain at one time — 2 Samuel 23:8, [[David's Mighty Men]]
+- Named *Jashobeam, the son of a Hachmonite, the chief of the thirty*; lifts his spear against
+  *three hundred* at one time — 1 Chronicles 11:11, [[The Mighty Men Who Strengthened David]]
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:8; *a Tahchemonite, chief of the captains*; *Adino the Eznite*; eight hundred.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:11; *Jashobeam, the son of a
+  Hachmonite, the chief of the thirty*; lifts his spear against *three hundred*.
 
 ## Related people
 - [[David]] — *the mighty men whom David had* (23:8)

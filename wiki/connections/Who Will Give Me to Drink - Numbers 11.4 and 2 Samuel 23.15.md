@@ -12,6 +12,10 @@ tags: [connection]
   place was called Kibroth Hattaavah, because there they buried the people who lusted.* (stored WEB)
 - [[David's Mighty Men]] — **2 Samuel 23:15** — *David longed, and said, "Oh that someone would give me water to drink
   from the well of Bethlehem, which is by the gate!"* (stored WEB)
+- [[The Mighty Men Who Strengthened David]] — **1 Chronicles 11:17–19** — *David longed, and said,
+  "Oh that one would give me water to drink from the well of Bethlehem, which is by the gate!"* …
+  *My God forbid me, that I should do this! Shall I drink the blood of these men who have put their
+  lives in jeopardy?* (stored WEB)
 - **Deuteronomy 5:21** — *Neither shall you desire your neighbor's house …* (stored WEB) —
   [[The Ten Commandments Recounted]]
 
@@ -42,5 +46,6 @@ who break through the Philistine camp, and he refuses what they bring and pours 
   read as a warning about a king's wishes the text does not say.
 - **Not a claim of dependence.** The parallel is grammatical and lexical. No allusion is asserted.
 
-Sources: stored WEB Numbers 11:4, 20, 33–34; Deuteronomy 5:21; 2 Samuel 23:15–17; 24:4. Hebrew WLC (OpenScriptures
-morphhb), 2026-12-09; the hithpael count covers the files listed on [[David's Mighty Men]].
+Sources: stored WEB Numbers 11:4, 20, 33–34; Deuteronomy 5:21; 2 Samuel 23:15–17; 24:4; 1 Chronicles
+11:17–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-09; the hithpael count covers the files
+listed on [[David's Mighty Men]].

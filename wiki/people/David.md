@@ -1687,8 +1687,19 @@ from Millo even around* while Joab repairs the rest, and *grew greater and great
 Armies was with him* (11:4–9 — first *Yahweh of Armies* in 1 Chronicles and second personal *was
 with him* after Phinehas at 9:20). See
 [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
-[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–9; 27:24; 1 Samuel 25:1;
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Immediately following Zion,
+[[The Mighty Men Who Strengthened David]] (11:10–47) reframes 2 Samuel 23:8–39's roll as the
+founding warriors *who showed themselves strong with him in his kingdom, together with all Israel,
+to make him king, according to Yahweh's word concerning Israel* (11:10 — second of four *according
+to Yahweh's word* notices in 1 Chronicles). David stands with Eleazar at Pasdammim (11:13), longs
+from the cave of Adullam and stronghold for water from Bethlehem's gate-well, and pours it out to
+Yahweh with *My God forbid me, that I should do this! Shall I drink the blood of these men who have
+put their lives in jeopardy?* (11:15–19 — first *My God* and first of three *blood* occurrences in
+1 Chronicles, adding the explicit verb *Shall I drink*), sets Benaiah over his guard (11:25), and
+is surrounded by fifty named individuals plus *the sons of Hashem the Gizonite* (including sixteen
+added names past Uriah, among them Reubenite chief Adina with *thirty with him* and *Ithmah the
+Moabite*, 11:26–47). Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 27:24; 1 Samuel 25:1;
 27:6; 30:26–31.
 
 ## Timeline / key events
@@ -1908,6 +1919,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–9; 
   Zion* (*David's city*), makes Joab *chief*, builds from Millo around, and grows greater and
   greater with *Yahweh of Armies* — 1 Chronicles 11:1–9,
   [[David Anointed at Hebron and Zion Taken]].
+- Strengthened in his kingdom by the mighty men *together with all Israel … according to Yahweh's
+  word*; pours out the Bethlehem water to Yahweh (*My God forbid me … Shall I drink the blood of
+  these men*); sets Benaiah over his guard — 1 Chronicles 11:10–47,
+  [[The Mighty Men Who Strengthened David]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2124,6 +2139,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–9; 
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9; anointed king over Israel at
   Hebron by *all Israel* *according to Yahweh's word by Samuel*, takes Zion/Jebus with *all
   Israel*, makes Joab *chief*, builds from Millo around, and grows greater with *Yahweh of Armies*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47; strengthened in his kingdom by
+  the mighty men *according to Yahweh's word*; pours out Bethlehem's well-water to Yahweh (*My God
+  forbid me … Shall I drink the blood of these men*); sets Benaiah over his guard; roll extended
+  sixteen names past Uriah.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

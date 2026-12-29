@@ -82,11 +82,17 @@ Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
 
 Here: the southern edge of the loss; *Aroer* with *the Arnon* is in the WLC in eight verses, the other seven the conquest of Sihon's land and Jephthah's answer to Ammon (Deuteronomy 2:36; 3:12; 4:48; Joshua 12:2; 13:9, 16; Judges 11:26).
 
-### *Who lived in Aroer, even to Nebo and Baal Meon* — 1 Chronicles 5:8
+### *Who lived in Aroer* and *Hotham the Aroerite* — 1 Chronicles 5:8; 11:44
 
 In Reuben's genealogy, *Bela the son of Azaz … lived in Aroer, even to Nebo and Baal Meon* (5:8), pairing Aroer with
 the Reubenite towns of Numbers 32:38 and Joshua 13:16–17 and confirming the Arnon-valley Aroer as Reuben's southern
-anchor. See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:8.
+anchor. In Chronicles' sixteen-name continuation of David's mighty men
+([[The Mighty Men Who Strengthened David]], 11:44), *Shama and Jeiel the sons of Hotham the
+Aroerite* appear right after *Adina the son of Shiza the Reubenite* (11:42) and *Uzzia the
+Ashterathite* (11:44); while that Transjordanian cluster points toward eastern Aroer, whether the
+gentilic denotes this Aroer or [[Aroer (Negev)]] is left open. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Mighty Men Who Strengthened David]], and
+[[The Thirty]]. Source: stored WEB 1 Chronicles 5:8; 11:42, 44.
 
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; the first camp of the census, *in the middle of the valley of Gad*.
@@ -102,6 +108,8 @@ anchor. See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:8; Reubenite dwelling *in Aroer, even to Nebo and
   Baal Meon*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:44; *Shama and Jeiel the sons of
+  Hotham the Aroerite* (eastern Aroer vs. [[Aroer (Negev)]] left open).
 
 ## Related places
 - [[The Arnon]] — the valley by which Deuteronomy 3:12 and Joshua 13:16 place one Aroer.

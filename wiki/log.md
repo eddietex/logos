@@ -43767,3 +43767,93 @@ from prior verified WLC notes on [[Abram, Also Called Abraham]],
 [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]], and
 [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. `scripts/link-check.sh` clean
 (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 11.10-47 — The Mighty Men Who Strengthened David
+
+Unattended ingest (`/ingest auto`). Created passage page
+[[The Mighty Men Who Strengthened David]] (1 Chronicles 11:10–47), transplanting 2 Samuel 23:8–39's
+closing roll straight to the opening of [[David]]'s reign as the founding warriors *who showed
+themselves strong with him in his kingdom, together with all Israel, to make him king, according to
+Yahweh's word concerning Israel* (11:10). Updated eight existing connection pages:
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]],
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]],
+[[Who Will Give Me to Drink - Numbers 11.4 and 2 Samuel 23.15]],
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]],
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]],
+[[One Man Against the Philistines - Shamgar's Ox Goad and Samson's Jawbone]],
+[[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], and
+[[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]]. Updated
+cross-references on earlier passage page [[David's Mighty Men]]. Updated seventeen existing person
+pages: [[David]], [[Josheb Basshebeth]], [[Eleazar (son of Dodai)]], [[Shammah (son of Agee)]],
+[[Abishai]], [[Benaiah (son of Jehoiada)]], [[The Thirty]] (adding the full table for Chronicles'
+16-name continuation, 11:41b–47), [[Asahel]], [[Joab]], [[Zeruiah]], [[Sibbecai]],
+[[Uriah the Hittite]], [[The Philistines]], [[The Hittites]], [[Reuben]], [[The Hagrites]], and
+[[God]]. Updated eighteen existing place pages: [[Ephes Dammim]] (*Pasdammim*), [[Adullam]],
+[[The Valley of Rephaim]], [[Bethlehem]], [[Kabzeel]], [[Moab (place)]], [[Egypt]], [[Tekoa]],
+[[Anathoth]], [[Netophah]], [[Gibeah (Benjamin)]], [[Pirathon]], [[Mount Gaash]],
+[[Carmel (Judah)]], [[Ammon]], [[Beeroth]], [[Ashtaroth]], and [[Aroer]]. Updated ten existing
+theme pages: [[War]], [[Kingship and Empire]], [[Prophecy and Vision]], [[Redemption]], [[Blood]],
+[[Sacrifice and Offering]], [[Life and Death]], [[Names and Naming]], [[The Nations]], and
+[[The Names of God]]. Updated book page [[1 Chronicles]] (box checked, overview paragraph, key
+themes, people, and places). Indexes: [[books/index|Books]] (23 / 52); people (5 extended in A–E,
+5 extended in F–M, 7 extended in N–Z); places (18 extended); themes (10 extended); connections (1
+extended in A–C, 4 extended in D–H, 1 extended in I–N, 1 extended in O–S, 1 extended in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 707 passages, 718 people, 731 places,
+88 themes, 1567 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Jashobeam (300) vs. Josheb Basshebeth / Adino the Eznite (800) (11:11 vs. 2 Samuel 23:8).**
+  Name, title (*chief of the thirty* vs. *chief of the captains*), spear-lifting clause (shared with
+  Abishai at 11:20 and 2 Samuel 23:18), and kill count (*three hundred* vs. *eight hundred*) all
+  diverge; recorded without reconstructing a single original.
+- **Eleazar at Pasdammim, Shammah omitted, and *one of the three* (11:12–14 vs. 2 Samuel 23:9–12).**
+  Chronicles names only two of the Three yet still calls Eleazar *one of the three mighty men*
+  (11:12), omits [[Shammah (son of Agee)]] and Eleazar's sword-clinging feat, gives Shammah's field
+  stand to Eleazar *at Pasdammim* (sole occurrence in Scripture; relation to *Ephesdammim* left
+  open) in a plot of *barley* (vs. *lentils*), and shifts from singular *He was with David* (11:13)
+  to plural *They stood* (11:14) and *Yahweh saved them by a great victory* (sole *great victory*
+  in 1 Chronicles).
+- **Bethlehem water: *to the rock*, *My God*, and *Shall I drink the blood* (11:15–19 vs. 2 Samuel
+  23:13–17).** Chronicles reads *to the rock* (vs. *in the harvest time*), *the army of the
+  Philistines* (vs. *the troop*), *My God forbid me* (first of eight *My God* occurrences in 1
+  Chronicles, replacing *Yahweh*), and adds *Shall I drink* (*Shall I drink the blood of these men
+  who have put their lives in jeopardy?* — first of only three *blood* occurrences in 1 Chronicles,
+  ahead of 22:8 and 28:3). The Adullam/stronghold/Rephaim setting remains undated against 1 Samuel
+  22:1–5 and 2 Samuel 5:17–18.
+- **Abishai's declarative knot (11:20–21 vs. 2 Samuel 23:18–19).** Chronicles drops *the son of
+  Zeruiah*, adds *for* (*for he lifted up his spear*), and replaces Samuel's rhetorical question
+  with *Of the three, he was more honorable than the two … however he wasn't included in the three*;
+  kept as written without emending *three* to *thirty*.
+- **Benaiah's expanded giant (11:22–25 vs. 2 Samuel 23:20–23).** Retains *two sons of Ariel of
+  Moab* (WEB supplying *sons*) and *on a snowy day*, adds *five cubits high* (sole *cubits* in 1
+  Chronicles), *a spear like a weaver's beam* (first of two in 1 Chronicles, ahead of 20:5), and
+  *Behold* (11:25).
+- **Roster variants, omission of Eliam/Ahithophel, and the sixteen-name extension (11:26–47 vs.
+  2 Samuel 23:24–39).** Introduces the roster as *The mighty men of the armies* (11:26), reads
+  *Sibbecai* for *Mebunnai* (11:29), *Ithai … of Gibeah* (Gibeah's first explicit mention in 1
+  Chronicles after chapters 8–9 anchored Saul at Gibeon), omits *Elika* and *Eliam the son of
+  Ahithophel the Gilonite* (replaced by *Ahijah the Pelonite* at 11:36), leaves [[Uriah the Hittite]]
+  mid-list in his sole 1 Chronicles mention (11:41), and adds sixteen further names (11:41b–47) with
+  no closing total — notably *Adina the son of Shiza the Reubenite … and thirty with him*, *Uzzia
+  the Ashterathite*, *Shama and Jeiel the sons of Hotham the Aroerite* (eastern Aroer vs.
+  [[Aroer (Negev)]] left open), and *Ithmah the Moabite*. Homonyms (*Zabad the son of Ahlai*,
+  *Hotham*, *Jediael*, two *Eliel*s, *Elhanan the son of Dodo*) and uncertain gentilics (*Arbathite*,
+  *Baharumite*, *Mezobaite*) are recorded without deciding.
+
+Judgment calls: boundary 11:10–47 and title *The Mighty Men Who Strengthened David* kept as planned
+on [[1 Chronicles]]; checked against all passage pages with no collision against
+[[David's Mighty Men]] (2 Samuel 23:8–39). All minor names in 11:26–47 (including Chronicles'
+sixteen added names such as *Adina the son of Shiza*, *Zabad the son of Ahlai*, and *Ithmah the
+Moabite*) are kept in the full roster table on [[The Thirty]] rather than given individual person
+pages, matching [[David's Mighty Men]] and [[The Thirty]]. Eight existing connection pages already
+cover the Samuel–Chronicles parallel and its threads and were updated rather than creating
+redundant connection pages.
+
+Sources: stored WEB 1 Chronicles 2:16, 31, 36–37, 51, 54; 4:4; 5:8, 10, 19–20; 6:71; 7:6, 32;
+8:29–33; 9:16, 35–39; 11:1–47; 12:6, 20, 23; 14:9; 15:15; 17:25; 18:12, 17; 19:11, 15; 20:4–5;
+21:17; 22:7–8; 26:2; 27:2–15, 30; 28:3, 20; 29:2–3, 17; 2 Samuel 23:8–39. WLC and Septuagint were
+not newly consulted in this pass; Hebrew forms cited strictly from prior verified WLC notes on
+[[David's Mighty Men]], [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]],
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]], and
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. `scripts/link-check.sh` clean
+(baseline 49 not-yet-started book pages).

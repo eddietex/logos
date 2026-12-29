@@ -135,10 +135,26 @@ Cherethites and Pelethites are not named. See [[Solomon's Officials and Provisio
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 8:16–18; 20:23; 1 Kings 2:35; 4:4. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *A man of great stature, five cubits high* — 1 Chronicles 11:22–25
+
+In [[The Mighty Men Who Strengthened David]] (11:22–25), Chronicles repeats Benaiah's three feats
+and appointment *over his guard* directly at the start of David's reign, adding three concrete
+details against 2 Samuel 23:20–23: the lion is killed *on a snowy day* (11:22), the Egyptian is *a
+man of great stature, five cubits high* (the sole occurrence of *cubits* in stored WEB 1
+Chronicles), and his spear is *like a weaver's beam* (11:23 — the first of only two occurrences in
+1 Chronicles, ahead of Lahmi at 20:5, echoing Goliath in 1 Samuel 17:7). Verse 25 adds *Behold*:
+*Behold, he was more honorable than the thirty, but he didn't attain to the three; and David set
+him over his guard.* *Benaiah the Pirathonite* appears six verses later (11:31) as another man.
+See [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]] and
+[[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. Source: stored WEB 1
+Chronicles 11:22–25, 31; 20:5.
+
 ## Timeline / key events
 - Over the Cherethites and the Pelethites — 2 Samuel 8:18, [[David's Victories and Officials]]
 - The same, after Absalom's and Sheba's revolts — 2 Samuel 20:23, [[Sheba's Revolt]]
-- His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23, [[David's Mighty Men]]
+- His deeds among the mighty men; set over David's guard — 2 Samuel 23:20–23, [[David's Mighty Men]];
+  parallel with *five cubits high* and *a spear like a weaver's beam* — 1 Chronicles 11:22–25,
+  [[The Mighty Men Who Strengthened David]]
 - *Not with Adonijah*, and not called to his feast — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 - Named by Nathan among those not called — 1 Kings 1:26, [[Nathan and Bathsheba Before David]].
 - Answers the king's orders with *Amen*; escorts Solomon to Gihon with the Cherethites and the Pelethites — 1 Kings
@@ -152,6 +168,9 @@ Cherethites and Pelethites are not named. See [[Solomon's Officials and Provisio
 - Listed over the army among Solomon's princes — 1 Kings 4:4, [[Solomon's Officials and Provisions]]
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:22–25; *the two sons of Ariel of
+  Moab*, lion in a pit *on a snowy day*, Egyptian *five cubits high* with *a spear like a weaver's
+  beam*; *Behold, he was more honorable than the thirty*; set over David's guard.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *Benaiah the son of Jehoiada*; not with Adonijah, and not called.
 - [[David's Mighty Men]] — 2 Samuel 23:20–23; the two of Moab, the lion in the pit, the Egyptian killed with his own
   spear; *David set him over his guard*.

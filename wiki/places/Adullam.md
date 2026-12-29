@@ -68,16 +68,22 @@ David *in the stronghold* by *the cave of Adullam* while the Philistines are *in
 5:18, and *went down* suits a move from the hills to the lowland. The wiki records Adullam as one of two candidates. See
 [[David Defeats the Philistines in the Valley of Rephaim]]. Source: stored WEB 2 Samuel 5:7–9, 17–18; 23:13–14.
 
-### *The cave of Adullam* and *the stronghold* — 2 Samuel 23:13–14
+### *The cave of Adullam* and *the stronghold* — 2 Samuel 23:13–14 and 1 Chronicles 11:15–16
 
 *Three of the thirty chief men went down, and came to David in the harvest time to the cave of Adullam; and the troop of
 the Philistines was encamped in the valley of Rephaim. David was then in the stronghold* (23:13–14). The cave and *the
 stronghold* stand in consecutive verses, as in 1 Samuel 22:1–5, but the Philistines in the valley of Rephaim match
-2 Samuel 5:17–18 (*went down to the stronghold*). Which period the episode belongs to is not said. Chronicles has the
-men go down *to the rock* (1 Chronicles 11:15, WEB checked). See [[David's Mighty Men]]. Source: stored WEB 1 Samuel
-22:1–5; 2 Samuel 5:17–18; 23:13–14.
+2 Samuel 5:17–18 (*went down to the stronghold*). Which period the episode belongs to is not said.
+[[The Mighty Men Who Strengthened David]] (1 Chronicles 11:15–16, stored WEB) is the sole
+occurrence of *Adullam* in 1 Chronicles and reads *went down to the rock to David, into the cave of
+Adullam* (*ʿal-haṣṣur* against Samuel's *ʾel-qāṣîr*, *in the harvest time*). See
+[[David's Mighty Men]] and [[The Mighty Men Who Strengthened David]]. Source: stored WEB 1 Samuel
+22:1–5; 2 Samuel 5:17–18; 23:13–14; 1 Chronicles 11:15–16.
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:15–16; *to the rock to David, into
+  the cave of Adullam*; *David was then in the stronghold* (sole occurrence of *Adullam* in 1
+  Chronicles).
 - [[David's Mighty Men]] — 2 Samuel 23:13–14; *the cave of Adullam*; *David was then in the stronghold*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:17; possibly *the stronghold* David goes down
   to (compare 23:13–14).

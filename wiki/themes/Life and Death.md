@@ -1412,6 +1412,19 @@ he killed him*. In 1 Chronicles 1–10 only two named men are explicitly killed 
 wicked firstborn [[Er]] (2:3) and Israel's first king [[Saul]] (10:14). Source: stored WEB 1
 Chronicles 2:3; 10:4–6, 13–14.
 
+### Men who *put their lives in jeopardy* — 1 Chronicles 11:19, 26, 41
+
+In [[The Mighty Men Who Strengthened David]], David pours out the water of Bethlehem to Yahweh
+rather than drink what three men risked their lives to fetch: *Shall I drink the blood of these men
+who have put their lives in jeopardy? For they risked their lives to bring it* (11:19, expanding
+2 Samuel 23:17 with the explicit verb *Shall I drink* and the explanatory sentence). By relocating
+the roll from 2 Samuel's closing appendix to the start of David's reign, Chronicles places
+[[Asahel]] (11:26) and [[Uriah the Hittite]] (11:41) among the living vanguard who strengthened
+David's kingdom without narrating either man's death. See
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] and
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB 2 Samuel
+23:17, 24, 39; 1 Chronicles 11:17–19, 26, 41.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17, 24, 39; *the men who risked their lives*; the dead Asahel and Uriah in the
   roll.
@@ -1964,6 +1977,9 @@ Chronicles 2:3; 10:4–6, 13–14.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:4–6, 13–14; Saul and his armor bearer fall on
   their swords, *all his house died together*, and Yahweh is credited directly: *Therefore he
   killed him* (echoing Er at 2:3).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:19, 26, 41; David refuses to drink
+  *the blood of these men who have put their lives in jeopardy*; Asahel and Uriah stand in the
+  founding roster with neither death narrated in Chronicles.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

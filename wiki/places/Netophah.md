@@ -21,7 +21,8 @@ itself. That the town lay near Bethlehem is drawn from this pairing and from the
 ### Netophathites in the books read
 
 - *Maharai the Netophathite* and *Heleb the son of Baanah the Netophathite*, two of David's thirty (2 Samuel 23:28–29;
-  *Heled* at 1 Chronicles 11:30). See [[David's Mighty Men]] and [[The Thirty]].
+  *Heled* in [[The Mighty Men Who Strengthened David]], 1 Chronicles 11:30). See [[David's Mighty Men]],
+  [[The Mighty Men Who Strengthened David]], and [[The Thirty]].
 - *Seraiah the son of Tanhumeth the Netophathite*, among the captains who came to Gedaliah at Mizpah (2 Kings 25:23).
   See [[Gedaliah Governor of Judah]] and [[Seraiah (son of Tanhumeth)]].
 - Levites who *lived in the villages of the Netophathites* (1 Chronicles 9:16, now ingested in
@@ -37,6 +38,8 @@ Source: stored WEB 1 Chronicles 2:51, 54; 9:16; 11:30; 27:13, 15; 2 Samuel 23:28
 
 - [[The Clans of Hezron]] — 1 Chronicles 2:54; *the Netophathites*, sons of Salma.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:16; *Berechiah the son of Asa, the son of Elkanah, who lived in the villages of the Netophathites* (absent from the parallel Nehemiah 11:15–18).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:30; *Maharai the Netophathite, Heled
+  the son of Baanah the Netophathite*.
 
 ## Related places
 

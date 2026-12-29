@@ -381,9 +381,13 @@ went up first, and was made chief* (*wayhî ləroʾš*, 11:6), and after David b
 [[Millo (Jerusalem)]], *Joab repaired* (Hebrew *yəḥayyeh*, *revived*) *the rest of the city*
 (11:8). His appointment here stands in tension with 2 Samuel 2:13, where he already commands
 David's servants at Gibeon years earlier; both accounts are kept side by side without reconciling.
-See [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
-1 Chronicles 2:1–17; 11:4–8; 2 Samuel 2:13; 5:6–10. Hebrew WLC (OpenScriptures morphhb), all 39
-files, 2026-12-14.
+See [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. In the immediately
+following roll ([[The Mighty Men Who Strengthened David]], 11:20, 26, 39), Joab is named three
+times — as the brother of [[Abishai]] (11:20) and [[Asahel]] (11:26), and as master of *Naharai the
+Berothite, the armor bearer of Joab the son of Zeruiah* (11:39, singular *armor bearer*, matching 2
+Samuel 23:37's Qere) — yet never listed among the mighty men himself. Source: stored WEB
+1 Chronicles 2:1–17; 11:4–8, 20, 26, 39; 2 Samuel 2:13; 5:6–10; 23:18, 24, 37. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
@@ -476,6 +480,9 @@ files, 2026-12-14.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:6, 8; *Joab the son of Zeruiah
   went up first, and was made chief*; *Joab repaired the rest of the city* (absent from 2 Samuel
   5:6–10; tension with 2 Samuel 2:13 flagged).
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:20, 26, 39; named three times as
+  brother of Abishai and Asahel and master of *Naharai the Berothite, the armor bearer of Joab the
+  son of Zeruiah*; not listed himself.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

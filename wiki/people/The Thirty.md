@@ -20,7 +20,7 @@ neither *attained to the three* (23:19, 23). The Three are [[Josheb Basshebeth]]
 **The roster (2 Samuel 23:24–39, stored WEB).** Minor names are kept on this page rather than given pages of their own,
 as [[The Ten Spies]] are; a man who appears elsewhere in the narrative is linked.
 
-| | Samuel (23:24–39) | Chronicles (1 Chronicles 11:26–41a, WEB checked) |
+| | Samuel (23:24–39) | Chronicles ([[The Mighty Men Who Strengthened David]], 1 Chronicles 11:26–41a) |
 |---|---|---|
 | 24 | [[Asahel]] the brother of Joab | Asahel the brother of Joab |
 | 24 | Elhanan the son of Dodo of [[Bethlehem]] | Elhanan the son of Dodo of Bethlehem |
@@ -56,8 +56,25 @@ as [[The Ten Spies]] are; a man who appears elsewhere in the narrative is linked
 
 The table is a reading aid; Chronicles' order is followed only where it runs with Samuel's, and its pairing of
 *Eliphal*, *Hepher*, and *Ahijah* against Samuel's two names at 23:34 is not a claim that they are the same men.
-Chronicles continues after Uriah with sixteen more names, from *Zabad the son of Ahlai* to *Jaasiel the Mezobaite*
-(1 Chronicles 11:41b–47), and gives no total.
+Chronicles introduces the roster as *The mighty men of the armies* rather than *one of the thirty* (11:26), drops
+*Elika the Harodite* and *Eliam the son of Ahithophel the Gilonite*, reads *Sibbecai* for *Mebunnai* (11:29), and
+continues after Uriah with sixteen more named individuals (11:41b–47) with no closing total — fifty named
+individuals plus *the sons of Hashem the Gizonite* across 11:11–47 (forty-six individuals plus Hashem's sons in
+11:26–47), alongside Adina's unnamed *thirty with him*:
+
+| Verse | Chronicles' added names (1 Chronicles 11:41b–47, stored WEB) | Notes |
+|---|---|---|
+| 41b | Zabad the son of Ahlai | Homonyms *Ahlai* (2:31) and *Zabad* (2:36–37) in Jerahmeel's line; not identified |
+| 42 | Adina the son of Shiza the Reubenite, a chief of the Reubenites, and thirty with him | Transjordanian [[Reuben]] chief bringing a company of thirty |
+| 43 | Hanan the son of Maacah | — |
+| 43 | Joshaphat the Mithnite | — |
+| 44 | Uzzia the Ashterathite | From [[Ashtaroth]] in Bashan |
+| 44 | Shama and Jeiel the sons of Hotham the Aroerite | From [[Aroer]] (or [[Aroer (Negev)]]; left open); *Hotham* homonym of 7:32 |
+| 45 | Jediael the son of Shimri, and Joha his brother, the Tizite | *Jediael* homonym of 7:6; 12:20; 26:2 |
+| 46 | Eliel the Mahavite | First of two men named *Eliel* in consecutive verses |
+| 46 | Jeribai, and Joshaviah, the sons of Elnaam | — |
+| 46 | Ithmah the Moabite | From [[Moab (place)]], adding a Moabite to David's foreign warriors |
+| 47 | Eliel, and Obed, and Jaasiel the Mezobaite | Second *Eliel*; *Mezobaite* possibly [[Zobah]] (left open) |
 
 **Who is and is not whom.** *Elhanan the son of Dodo* is a Bethlehemite like [[Elhanan (son of Jaare-Oregim)]] (21:19),
 with a different father; not identified. *Mebunnai* stands where Chronicles has Sibbecai; recorded on [[Sibbecai]]. *Ira
@@ -70,8 +87,10 @@ Bathsheba's father; recorded on [[Eliam (father of Bathsheba)]], not decided.
 **The dead in the roll.** [[Asahel]] heads it, killed at Gibeon before David reigned over Israel (2:23).
 [[Uriah the Hittite]] ends it, killed at Rabbah on David's order (11:17). The list is not a muster of the living at one moment.
 
-**Foreigners.** *Igal the son of Nathan of Zobah*, *Zelek the Ammonite*, *Uriah the Hittite*, and perhaps *the son of the
-Maacathite*: men of Zobah, Ammon, and Maacah, the three powers of 2 Samuel 10, and a Hittite.
+**Foreigners.** *Igal the son of Nathan of Zobah* (Samuel), *Zelek the Ammonite*, *Uriah the Hittite*, and perhaps *the son of the
+Maacathite* (Samuel): men of Zobah, Ammon, and Maacah, the three powers of 2 Samuel 10, and a Hittite. Chronicles
+adds *Ithmah the Moabite* (11:46) and reads *Mibhar the son of Hagri* (11:38, recalling [[The Hagrites]] of chapter 5
+and 27:30) where Samuel has *Bani the Gadite*.
 
 **In Chronicles 27.** Of the twelve monthly captains in 1 Chronicles 27:2–15 (WEB checked), most bear names from this
 list: Jashobeam, Dodai the Ahohite, Benaiah son of Jehoiada, Asahel, Shamhuth the Izrahite, Ira son of Ikkesh, Helez the
@@ -84,16 +103,21 @@ with Adonijah* (1:8), and Adonijah *didn't call* them to his feast (1:10). The p
 verses, is one of them (23:20–23); [[Joab]], who followed Adonijah (1:7), is named in the list three times and never
 listed. See [[Adonijah Exalts Himself]].
 
-See [[David's Mighty Men]], [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and [[David's Men]].
-Source: stored WEB 2 Samuel 2:23; 11:17; 20:26; 21:18–19; 23:8–39. Stored WEB 1 Kings 1:7–10 (2026-12-10). 1 Chronicles 11:10–47; 27:1–15
-checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]],
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and [[David's Men]].
+Source: stored WEB 2 Samuel 2:23; 11:17; 20:26; 21:18–19; 23:8–39; 1 Kings 1:7–10; 1 Chronicles
+11:10–47; 27:1–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - The roll of the Thirty, from Asahel to Uriah — 2 Samuel 23:24–39, [[David's Mighty Men]]
-- The same list, extended, at the start of David's reign — 1 Chronicles 11:26–47 *(not yet ingested)*
+- *The mighty men of the armies*, extended by sixteen names past Uriah at the start of David's
+  reign — 1 Chronicles 11:26–47, [[The Mighty Men Who Strengthened David]]
 - *The mighty men who belonged to David* stand apart from Adonijah — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47; *chief of the thirty* (11:11);
+  *three of the thirty chief men* (11:15); *more honorable than the thirty* (11:25); *the mighty men
+  of the armies* (11:26–47), extended sixteen names past Uriah with no total.
 - [[David's Mighty Men]] — 2 Samuel 23:24–39; *Asahel the brother of Joab was one of the thirty*; *thirty-seven in all*.
 - [[Adonijah Exalts Himself]] — 1 Kings 1:8, 10; *the mighty men who belonged to David*; not with Adonijah, and not called.
 

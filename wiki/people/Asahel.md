@@ -65,10 +65,16 @@ Rabbah (11:17). The roll is therefore not a muster of the living at one moment. 
 men of the armies* with him too (1 Chronicles 11:26, WEB checked), and gives him the fourth month's division (27:7,
 recorded above). See [[David's Mighty Men]] and [[The Thirty]]. Source: stored WEB 2 Samuel 2:23; 11:17; 23:24, 39.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 11
 
 *The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Named third, as in 2 Samuel 2:18. Chronicles makes Zeruiah
-the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]] and [[The Sons of Israel and the Line to David]].
+
+In [[The Mighty Men Who Strengthened David]] (11:26), *The mighty men of the armies also include
+Asahel the brother of Joab*, placing him at the head of the roster at the opening of David's reign
+without narrating his death at Gibeon (unlike 2 Samuel 23:24, where he stands in the roll long
+after 2:23). Source: stored WEB 1 Chronicles 2:1–17; 11:26. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-14.
 
 ## Timeline / key events
 - Present with Joab and Abishai at the battle by the pool of Gibeon; described as *light of foot as a wild gazelle* —
@@ -78,9 +84,12 @@ the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of 
 - Counted apart from the nineteen other dead of David's men; buried in his father's tomb in Bethlehem — 2 Samuel 2:30,
   32.
 - His blood avenged on Abner by Joab and Abishai in the gate of Hebron — 2 Samuel 3:27, 30.
-- Heads the roll of the Thirty — 2 Samuel 23:24, [[David's Mighty Men]]
+- Heads the roll of the Thirty — 2 Samuel 23:24, [[David's Mighty Men]]; heads *the mighty men of
+  the armies* — 1 Chronicles 11:26, [[The Mighty Men Who Strengthened David]]
 
 ## Appears in
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:26; first of *the mighty men of the
+  armies*, *Asahel the brother of Joab*.
 - [[David's Mighty Men]] — 2 Samuel 23:24; dead; *Asahel the brother of Joab was one of the thirty*.
 - [[Joab Murders Abner]] — 2 Samuel 3:27, 30; dead; *for the blood of Asahel his brother*, the stated motive for
   Abner's murder.

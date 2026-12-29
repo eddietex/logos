@@ -99,7 +99,10 @@ makes her the sister of Jesse's sons, and so David's sister; Samuel never says w
 given a number, *three*, as at 2 Samuel 2:18, and a different order, Abishai first. Her husband is not named here or
 anywhere. See [[The Sons of Israel and the Line to David]]. In [[David Anointed at Hebron and Zion Taken]]
 (11:6), she is named again in her son's matronymic when *Joab the son of Zeruiah went up first,
-and was made chief* at the capture of Zion. Source: stored WEB 1 Chronicles 2:1–17; 11:6. Hebrew
+and was made chief* at the capture of Zion. In [[The Mighty Men Who Strengthened David]] (11:39),
+she is named once in *Naharai the Berothite, the armor bearer of Joab the son of Zeruiah* (dropped
+from Abishai's notice at 11:20, against 2 Samuel 23:18). Source: stored WEB 1 Chronicles 2:1–17;
+11:6, 20, 39. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
@@ -119,6 +122,7 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - Named as Joab's mother in Solomon's answer to Bathsheba — 1 Kings 2:22, [[The Death of Adonijah]].
 - Named David's sister, with three sons, Abishai first — 1 Chronicles 2:16, — [[The Sons of Israel and the Line to David]]
 - Named in Joab's matronymic when he goes up first against the Jebusites and is made *chief* — 1 Chronicles 11:6, [[David Anointed at Hebron and Zion Taken]].
+- Named in *the armor bearer of Joab the son of Zeruiah* (dropped from Abishai's notice at 11:20) — 1 Chronicles 11:39, [[The Mighty Men Who Strengthened David]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; not present; *Joab the son of Zeruiah*.
@@ -140,6 +144,8 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; sister of Jesse's sons; *Abishai, Joab, and Asahel, three*.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:6; not present; *Joab the son of
   Zeruiah went up first, and was made chief*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:39; not present; *the armor bearer of
+  Joab the son of Zeruiah* (dropped at 11:20).
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)

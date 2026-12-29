@@ -21,23 +21,31 @@ the verb of Genesis 2:24 and Ruth 1:14. *Yahweh worked a great victory* (*təš�
 and Shammah's (23:10, 12). *To take plunder* is *ləp̄aššēṭ*, *to strip*, the verb of the Philistines on Gilboa *when
 [they] came to strip the slain* (1 Samuel 31:8).
 
-**In Chronicles.** *He was with David at Pasdammim, and there the Philistines were gathered together to battle, where
+**In Chronicles ([[The Mighty Men Who Strengthened David]]).** *He was with David at Pasdammim, and there the Philistines were gathered together to battle, where
 there was a plot of ground full of barley; and the people fled from before the Philistines. They stood in the middle of
-the plot, defended it, and killed the Philistines; and Yahweh saved them by a great victory* (1 Chronicles 11:13–14, WEB
-checked). That is Samuel's account of [[Shammah (son of Agee)]] (23:11–12), with *barley* for *lentils*, set at
-*Pasdammim*, and told of Eleazar; Chronicles has no Shammah son of Agee. A *Dodai the Ahohite* commands the second
-month's division (1 Chronicles 27:4, WEB checked): the father's name, or the son under it, is not said.
+the plot, defended it, and killed the Philistines; and Yahweh saved them by a great victory* (1 Chronicles 11:13–14,
+stored WEB). That is Samuel's account of [[Shammah (son of Agee)]] (23:11–12), with *barley* for *lentils*, set at
+*Pasdammim*, shifting from singular *He was with David* to plural *They stood* without naming a second defender, and
+told of Eleazar; Chronicles still calls him *one of the three mighty men* (11:12) though it names no Shammah son of
+Agee. A *Dodai the Ahohite* commands the second
+month's division (1 Chronicles 27:4, stored WEB, not yet ingested): the father's name, or the son under it, is not said.
 
 Qualified by his father, because the wiki already has [[Eleazar (son of Aaron)]] and [[Eleazar (son of Abinadab)]].
-*Ahohite* is shared with *Zalmon the Ahohite* of the Thirty (23:28); see [[The Thirty]]. See [[David's Mighty Men]].
-Source: stored WEB 2 Samuel 23:9–12; Genesis 2:24; Ruth 1:14; 1 Samuel 17:10, 25; 31:8. 1 Chronicles 11:12–14; 27:4
-checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+*Ahohite* is shared with *Zalmon the Ahohite* / *Ilai the Ahohite* of the Thirty (23:28; 1 Chronicles 11:29); see
+[[The Thirty]]. See [[David's Mighty Men]] and [[The Mighty Men Who Strengthened David]].
+Source: stored WEB 2 Samuel 23:9–12; Genesis 2:24; Ruth 1:14; 1 Samuel 17:10, 25; 31:8; 1 Chronicles 11:12–14, 29; 27:4.
+Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - Second of the Three; fights alone after Israel withdraws — 2 Samuel 23:9–10, [[David's Mighty Men]]
+- With David at Pasdammim in a barley plot; *They stood in the middle of the plot … and Yahweh saved
+  them by a great victory* — 1 Chronicles 11:12–14, [[The Mighty Men Who Strengthened David]]
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:9–10; *his hand froze to the sword*; *Yahweh worked a great victory that day*.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:12–14; *Eleazar the son of Dodo, the
+  Ahohite, who was one of the three mighty men*; at Pasdammim in a barley plot (*They stood*;
+  *Yahweh saved them by a great victory*).
 
 ## Related people
 - [[David]] — *one of the three mighty men with David* (23:9)

@@ -1251,6 +1251,16 @@ while Korahite *Mattithiah* holds *the office of trust over the things that were
 Source: stored WEB 1 Chronicles 9:28–32; 23:29; Exodus 25:30; 30:22–38; Leviticus 2:5; 6:21; 7:9;
 24:5–9.
 
+### Bethlehem's water *poured it out to Yahweh* — 1 Chronicles 11:18–19
+
+In [[The Mighty Men Who Strengthened David]], David refuses the water three of the thirty drew from
+Bethlehem's gate-well through the Philistine army and *poured it out to Yahweh* (*nāsaḵ*, the verb
+of the drink offering, per verified WLC note on
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]): *My God forbid me, that I
+should do this! Shall I drink the blood of these men who have put their lives in jeopardy?*
+(11:18–19). Water bought at the risk of life is treated as blood and given to Yahweh alone. Source:
+stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1569,6 +1579,8 @@ Source: stored WEB 1 Chronicles 9:28–32; 23:29; Exodus 25:30; 30:22–38; Levi
 - [[Josiah's Reform]] — 2 Kings 23:10, 20; Topheth defiled; the priests of the high places *sacrificed* on their altars.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:28–32; counted service vessels, flour/wine/oil/frankincense/spices,
   priestly spice-mixing, Korahite pan-baked offerings, and Kohathite Sabbath showbread.
+- [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:18–19; Bethlehem's gate-well water
+  *poured it out to Yahweh* as a drink offering rather than drunk as *the blood of these men*.
 
 ## Related themes
 

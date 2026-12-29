@@ -74,11 +74,15 @@ kill *Goliath the Gittite*. See [[Elhanan (son of Jaare-Oregim)]] and
 21:16, 19, 22; 23:24; 1 Chronicles 20:5 checked at bible-api.com (`translation=web`), 2026-12-09. Hebrew WLC
 (OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09.
 
-### 2 Samuel 23:24 ingested
+### 2 Samuel 23:24 and 1 Chronicles 11:23, 26 ingested
 
-*Elhanan the son of Dodo of Bethlehem* stands second in the roll of the Thirty (23:24; 1 Chronicles 11:26, WEB checked).
-He shares the name and the town with the Elhanan of 21:19, not the father. The wiki keeps him on [[The Thirty]] and does
-not identify him with [[Elhanan (son of Jaare-Oregim)]]; the contradiction recorded above is unchanged. The same list
-gives Benaiah a fight with a giant foreigner whose spear, in Chronicles, was *like a weaver's beam* (1 Chronicles 11:23);
-see [[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]] and [[David's Mighty Men]]. Source: stored WEB
-2 Samuel 21:19; 23:21, 24.
+*Elhanan the son of Dodo of Bethlehem* stands second in the roll of the Thirty (23:24; 1 Chronicles
+11:26, now ingested in [[The Mighty Men Who Strengthened David]]). He shares the name and the town
+with the Elhanan of 21:19, not the father. The wiki keeps him on [[The Thirty]] and does not
+identify him with [[Elhanan (son of Jaare-Oregim)]]; the contradiction recorded above is unchanged.
+The same list gives Benaiah a fight with a giant foreigner whose spear, in Chronicles, was *like a
+weaver's beam* (1 Chronicles 11:23 — the first of only two *weaver's beam* occurrences in stored WEB
+1 Chronicles, ahead of Lahmi at 20:5); see
+[[A Lion and a Giant - David at Elah and Benaiah Son of Jehoiada]], [[David's Mighty Men]], and
+[[The Mighty Men Who Strengthened David]]. Source: stored WEB 2 Samuel 21:19; 23:21, 24; 1 Chronicles
+11:23, 26; 20:5.
