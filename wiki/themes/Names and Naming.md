@@ -882,6 +882,19 @@ omitted. See
 and [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 Source: stored WEB 1 Chronicles 8:1–40; 9:35–44; 2 Samuel 2:8; 4:4; 11:21.
 
+### *Jerusalem (also called Jebus)* and *therefore they called it David's city* — 1 Chronicles 11:4–7
+
+[[David Anointed at Hebron and Zion Taken]] clusters three naming acts around Israel's new capital.
+*Jerusalem (also called Jebus)* (*yərûšālaim hîʾ yəḇûs*, 11:4) uses the exact *hîʾ*/*hûʾ*
+identification gloss Chronicles added to *Abram (also called Abraham)* at 1:27, and revives
+*Jebus* (otherwise in the Hebrew Bible only at Judges 19:10–11). *The stronghold of Zion* (Zion's
+sole occurrence in 1 Chronicles) is immediately glossed *The same is David's city* (11:5), and in
+11:7 Chronicles shifts 2 Samuel 5:9's singular (*David … called it*) to a collective consequence:
+*David lived in the stronghold; therefore they called it David's city* (plural *qārəʾû*). See
+[[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB Judges
+19:10–11; 2 Samuel 5:7, 9; 1 Chronicles 1:27; 11:4–7.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1152,6 +1165,9 @@ Source: stored WEB 1 Chronicles 8:1–40; 9:35–44; 2 Samuel 2:8; 4:4; 11:21.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–44; [[Jeiel (father of Gibeon)]] named, *Ner* and
   *Mikloth* restored, *Zechariah*/*Shimeam*/*Tahrea*/*Jarah*/*Rephaiah* shifts, and *-baal* forms
   preserved again directly before chapter 10.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–5, 7; *Jerusalem (also called
+  Jebus)* (matching 1:27's gloss), sole *Zion* in the book, and plural *therefore they called it
+  David's city* (vs. 2 Samuel 5:9's singular).
 
 ## Related themes
 

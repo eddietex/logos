@@ -12,6 +12,7 @@ tags: [connection]
   Bethlehem*; *Your servant was keeping his father's sheep*. Stored WEB.
 - [[David King over All Israel]] — **2 Samuel 5:2** — *Yahweh said to you, 'You will be shepherd of my people Israel, and you will be
   prince over Israel.'* Stored WEB.
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:2** — *Yahweh your God said to you, 'You shall be shepherd of my people Israel, and you shall be prince over my people Israel.'* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
 - **Psalm 78:70–72** (not yet stored) — *He also chose David his servant, and took him from the sheepfolds; from
@@ -83,3 +84,12 @@ taken from following the sheep to lead; Elisha leaves the oxen to follow. See [[
 [[Cut Limb by Limb - The Burnt Offering, the Concubine, and Saul's Oxen]]. Source: stored WEB 1 Samuel 11:5; 2 Samuel
 7:8; 1 Kings 19:19–21. WEB Amos 7:14–15 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-11.
+
+### 1 Chronicles 11:2 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]], *all Israel* quotes *Yahweh your God said to you,
+"You shall be shepherd of my people Israel, and you shall be prince over my people Israel"* (11:2)
+and ties it to *Yahweh's word by Samuel* (11:3), even though Chronicles never narrates David
+keeping Jesse's sheep in 1 Samuel 16–17. In stored WEB 1 Chronicles, *shepherd* occurs only here
+(11:2) and in Nathan's oracle (17:6, beside *from the sheep pen, from following the sheep*, 17:7).
+Source: stored WEB 1 Chronicles 11:2–3; 17:6–7.

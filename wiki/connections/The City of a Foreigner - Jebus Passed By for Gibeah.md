@@ -17,6 +17,7 @@ tags: [connection]
   Israel; but we will pass over to Gibeah"* (stored WEB). See [[The Levite's Concubine at Gibeah]].
 - [[David Takes Jerusalem]] — **2 Samuel 5:6–7** — *"The king and his men went to Jerusalem against the Jebusites, the
   inhabitants of the land"* … *"Nevertheless David took the stronghold of Zion. This is David's city"* (stored WEB).
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:4–5** — *"David and all Israel went to Jerusalem (also called Jebus); and the Jebusites, the inhabitants of the land, were there. The inhabitants of Jebus said to David, 'You will not come in here.' Nevertheless David took the stronghold of Zion."* (stored WEB).
 
 ## Analysis
 
@@ -38,9 +39,11 @@ dangerous, the brother proved so — is the wiki's reading, and a common one; th
 
 **Afterward.** Jebus stays Jebusite until David takes it (2 Samuel 5:6–9, [[David Takes Jerusalem]]),
 and Gibeah becomes the town of Saul (1 Samuel 10:26, WEB checked). The two places the Levite chose between
-become the seats of Israel's first two kings. The Chronicles parallel uses the Levite's name for the city, *Jerusalem
-(also called Jebus)* (1 Chronicles 11:4, WEB checked 2026-12-01); in the WLC files checked, *Jebus* occurs only at Judges
-19:10–11 and 1 Chronicles 11:4–5. The text of Judges does not look ahead to either.
+become the seats of Israel's first two kings. The Chronicles parallel ([[David Anointed at Hebron and Zion Taken]],
+1 Chronicles 11:4–5) revives the Levite's name for the city — *Jerusalem (also called Jebus)* and *the inhabitants of
+Jebus* — while bringing *all Israel* to take it; in the WLC files checked, *Jebus* occurs only at Judges 19:10–11 and
+1 Chronicles 11:4–5 (and in 1 Chronicles 8–9 Saul's own house is anchored at [[Gibeon]] rather than [[Gibeah (Benjamin)]]).
+The text of Judges does not look ahead to either.
 
 ## Significance
 

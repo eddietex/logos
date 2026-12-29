@@ -13,6 +13,7 @@ tags: [connection]
   king, that they may make a covenant with you.* (stored WEB)
 - [[David King over All Israel]] — **2 Samuel 5:3** — *king David made a covenant with them in Hebron before Yahweh; and
   they anointed David king over Israel.* (stored WEB)
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:3** — *David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel, according to Yahweh's word by Samuel.* (stored WEB)
 - [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:17** — *Jehoiada made a covenant between Yahweh and the king and the people, that they
   should be Yahweh's people; also between the king and the people.* (WEB checked)
 - [[Josiah's Reform]] — **2 Kings 23:3** — *The king stood by the pillar, and made a covenant before Yahweh, to walk after
@@ -82,3 +83,11 @@ Jonathan and David made theirs in the wilderness of Ziph, and David the elders' 
 the people together to Yahweh's commandments, *with all his heart, and all his soul*, and *all the people agreed to the
 covenant*. The phrase that began as a pact between two men ends as the last covenant Kings records. Source: stored WEB
 1 Samuel 23:18; 2 Samuel 5:3; 2 Kings 23:2–3.
+
+### 1 Chronicles 11:3 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]], Chronicles copies the fourth WLC occurrence of
+*cut a covenant before Yahweh* verbatim except for shortening *king David* to *David* (keeping *to
+the king* earlier in the verse) and closing on *according to Yahweh's word by Samuel* (11:3) —
+linking the elders' covenant directly to Yahweh's prophetic word while leaving its terms and
+Hebron's sanctuary unstated. Source: stored WEB 2 Samuel 5:3; 1 Chronicles 11:3.

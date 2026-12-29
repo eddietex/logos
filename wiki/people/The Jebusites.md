@@ -14,8 +14,12 @@ collective singular, *hayəḇusî yôšēḇ hāʾāreṣ*, the phrase the conq
 *the Amorite* (Joshua 24:18; Judges 11:21) (WLC). They speak to David first: *You will not come in here*, with the boast that *the blind and the lame* would be enough to turn him away. The
 narrator adds what they were thinking, *David can't come in here* (5:6). *Nevertheless David took the stronghold of
 Zion* (5:7). David's order, *Whoever strikes the Jebusites, let him go up to the watercourse and strike those lame and
-blind* (5:8), turns their own words on them. 1 Chronicles 11:4–6 calls the city *Jebus* and its people *the inhabitants of
-Jebus*, and makes the first man to strike them, Joab, *chief* (WEB checked).
+blind* (5:8), turns their own words on them. The Chronicles parallel ([[David Anointed at Hebron and Zion Taken]], 1 Chronicles 11:4–6) brings
+*David and all Israel* against *Jerusalem (also called Jebus)*, calls them *the Jebusites, the
+inhabitants of the land* and *the inhabitants of Jebus*, drops 2 Samuel 5:6, 8's blind-and-lame
+taunt, watercourse, and proverb (keeping only *You will not come in here*), and makes [[Joab]]
+*chief* for striking them first. In 1 Chronicles they return only in *Ornan the Jebusite* (21:15,
+18, 28).
 
 This is where the Jebusites stop being said to hold Jerusalem. Judah captured and burned the city (Judges 1:8), but it
 was still theirs *to this day* (Joshua 15:63; Judges 1:21), and the Levite would not lodge in it (Judges 19:12). The text
@@ -89,6 +93,7 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - Not driven out by Benjamin — [[Judah's Conquests and Achsah's Springs]]
 - Among the peoples Israel lives among and marries — [[The Nations Left to Test Israel]]
 - Taunt David from Jerusalem with *the blind and the lame*; the stronghold of Zion taken from them — [[David Takes Jerusalem]]
+- Defy *David and all Israel* at *Jerusalem (also called Jebus)* (*You will not come in here*, without the blind-and-lame taunt); struck first by Joab as David takes Zion — 1 Chronicles 11:4–6, [[David Anointed at Hebron and Zion Taken]]
 - 1 Kings 9:20–21 — those left in the land made *a levy of bondservants* by Solomon. [[Solomon's Cities, Forced Labor, and Fleet]]
 
 ## Appears in
@@ -106,6 +111,9 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:16–24; *Araunah the Jebusite* sells David his threshing floor.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:20–21; *a levy of bondservants to this day*.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:14; *the Jebusite*, among Canaan's sons
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–6; *the Jebusites, the
+  inhabitants of the land*, and *the inhabitants of Jebus* defy David (*You will not come in
+  here*) and are struck first by Joab when David and all Israel take Zion.
 
 ## Related people
 

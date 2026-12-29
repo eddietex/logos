@@ -92,12 +92,15 @@ with Abiathar the priest* (1:7). She does not appear. See [[Adonijah Exalts Hims
 Solomon names Joab by her, *and for Joab the son of Zeruiah* (2:22), as David had in his charge (2:5). See
 [[The Death of Adonijah]]. Source: stored WEB 1 Kings 2:13–25; 2:5.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 11
 
 *and their sisters were Zeruiah and Abigail. The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Chronicles
 makes her the sister of Jesse's sons, and so David's sister; Samuel never says whose daughter she is. Her three sons are
 given a number, *three*, as at 2 Samuel 2:18, and a different order, Abishai first. Her husband is not named here or
-anywhere. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+anywhere. See [[The Sons of Israel and the Line to David]]. In [[David Anointed at Hebron and Zion Taken]]
+(11:6), she is named again in her son's matronymic when *Joab the son of Zeruiah went up first,
+and was made chief* at the capture of Zion. Source: stored WEB 1 Chronicles 2:1–17; 11:6. Hebrew
+WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
@@ -115,6 +118,7 @@ anywhere. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1
 - Named in Joab's patronymic in David's charge — 1 Kings 2:5, [[David's Charge to Solomon]].
 - Named as Joab's mother in Solomon's answer to Bathsheba — 1 Kings 2:22, [[The Death of Adonijah]].
 - Named David's sister, with three sons, Abishai first — 1 Chronicles 2:16, — [[The Sons of Israel and the Line to David]]
+- Named in Joab's matronymic when he goes up first against the Jebusites and is made *chief* — 1 Chronicles 11:6, [[David Anointed at Hebron and Zion Taken]].
 
 ## Appears in
 - [[Adonijah Exalts Himself]] — 1 Kings 1:7; not present; *Joab the son of Zeruiah*.
@@ -134,6 +138,8 @@ anywhere. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1
 - [[David's Charge to Solomon]] — 1 Kings 2:5; not present; *Joab the son of Zeruiah*.
 - [[The Death of Adonijah]] — 1 Kings 2:22; not present; *Joab the son of Zeruiah*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; sister of Jesse's sons; *Abishai, Joab, and Asahel, three*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:6; not present; *Joab the son of
+  Zeruiah went up first, and was made chief*.
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)

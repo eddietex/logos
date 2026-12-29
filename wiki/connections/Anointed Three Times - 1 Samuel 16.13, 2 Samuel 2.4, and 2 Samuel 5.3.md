@@ -13,6 +13,7 @@ tags: [connection]
   over the house of Judah.*
 - [[David King over All Israel]] — **2 Samuel 5:3** — *So all the elders of Israel came to the king to Hebron, and king
   David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel.*
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:3** — *and they anointed David king over Israel, according to Yahweh's word by Samuel* (the sole narrated anointing of David in 1 Chronicles).
 - Compare [[Samuel Anoints Saul]] — **1 Samuel 10:1** — *Samuel took the vial of oil, and poured it on his head* — and
   Saul's later public making at Mizpah and Gilgal (10:24; 11:15).
 - Compare [[Solomon Anointed at Gihon]] — **1 Kings 1:39** — *Zadok the priest took the horn of oil from the Tent, and
@@ -74,3 +75,12 @@ the whole time between the first and the second, David is the anointed who refus
 Sources: stored WEB 1 Samuel 10:1, 20–24; 11:15; 15:1, 17; 16:1–13; 24:6; 26:9–11; 2 Samuel 2:1–4, 11; 5:3, 5. Hebrew
 from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`, `Ruth`,
 `1Sam`, and `2Sam`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 1 Chronicles 11:3 now ingested — one anointing in Chronicles
+
+In [[David Anointed at Hebron and Zion Taken]], 1 Chronicles narrates neither Bethlehem (1 Samuel
+16:13) nor Judah's separate anointing at Hebron (2 Samuel 2:4); this Hebron anointing by *all the
+elders of Israel* is David's sole narrated anointing in the book, immediately following 10:14's
+transfer of the kingdom. Yet Chronicles' addition *according to Yahweh's word by Samuel* (11:3)
+reaches back to Samuel's unnarrated election so that public recognition by *all Israel* rests
+explicitly on prophetic word. Source: stored WEB 1 Chronicles 10:14; 11:1–3.

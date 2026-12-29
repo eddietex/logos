@@ -960,6 +960,18 @@ seer*, 2 Chronicles 29:30). See
 [[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]. Source: stored
 WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 9:22; 26:28; 29:29.
 
+### *According to Yahweh's word by Samuel* — 1 Chronicles 11:3
+
+Closing David's Hebron anointing in [[David Anointed at Hebron and Zion Taken]], Chronicles adds a
+prophetic-fulfillment clause absent from 2 Samuel 5:3: *and they anointed David king over Israel,
+according to Yahweh's word by Samuel* (11:3). This is the first of four *according to Yahweh's
+word* notices in stored WEB 1 Chronicles (11:3, 10; 12:23; 15:15 — three of them framing David's
+accession) and the sole narrative mention of [[Samuel]] in the book without the title *the seer*
+(contrast 9:22; 26:28; 29:29). Though Chronicles never narrates 1 Samuel 16, it grounds *all
+Israel*'s coronation of David directly in Yahweh's word spoken through Samuel. See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]. Source: stored WEB 2 Samuel
+5:2–3; 1 Chronicles 9:22; 11:2–3, 10; 12:23; 15:15; 26:28; 29:29.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1299,6 +1311,9 @@ WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 9:22; 26:28; 29:29.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:22; *whom David and Samuel the seer ordained
   in their office of trust* (first *Samuel the seer* in Chronicles; tension with 1 Samuel 25:1
   flagged).
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3; *according to Yahweh's word by
+  Samuel* (Chronicles' unique addition to 2 Samuel 5:3; first of four *according to Yahweh's word*
+  clauses in 1 Chronicles).
 
 ## Related themes
 

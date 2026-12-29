@@ -9,8 +9,8 @@ tags: [connection]
 
 - [[David Takes Jerusalem]] — **2 Samuel 5:6–10** — *The king and his men went to Jerusalem against the Jebusites …
   Nevertheless David took the stronghold of Zion. This is David's city.* Stored WEB.
-- **1 Chronicles 11:4–9** *(not yet ingested; WEB checked)* — *David and all Israel went to Jerusalem (also called
-  Jebus) … Joab the son of Zeruiah went up first, and was made chief.*
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:4–9** — *David and all Israel went to Jerusalem (also called
+  Jebus) … Joab the son of Zeruiah went up first, and was made chief.* Stored WEB.
 
 ## Analysis
 
@@ -58,6 +58,17 @@ proverb, names the city *Jebus*, involves *all Israel*, and uses the scene to ma
 sentence: David grew greater and greater, because Yahweh of Armies was with him. See [[Zion]], [[Jerusalem]],
 [[Millo (Jerusalem)]], [[Joab]], and [[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
 
-Sources: stored WEB 2 Samuel 2:13; 5:6–10; Judges 19:10–11. WEB 1 Chronicles 11:1–9 checked at bible-api.com
-(`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb),
-files `2Sam`, `1Kgs`, and `1Chr`, checked 2026-12-01, with `Gen` through `2Chr` for the occurrence claim.
+Sources: stored WEB 2 Samuel 2:13; 5:6–10; Judges 19:10–11; 1 Chronicles 11:1–9. Hebrew from the
+Westminster Leningrad Codex (OpenScriptures morphhb), files `2Sam`, `1Kgs`, and `1Chr`, checked
+2026-12-01, with `Gen` through `2Chr` for the occurrence claim.
+
+### 1 Chronicles 11:4–9 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]] the capture of Zion follows immediately on Hebron
+(11:1–3) without 2 Samuel 5:4–5's regnal summary. Stored WEB 1 Chronicles confirms that **11:5 is
+the book's sole occurrence of *Zion***, **11:8 is its sole occurrence of *Millo***, and **11:9 is
+the book's first occurrence of *Yahweh of Armies*** (recurring only at 17:7, 24) as well as its
+second personal *was with him* statement after [[Phinehas (son of Eleazar)]] (9:20). *David's city*
+enters the book here (11:5, 7) and returns three times in the ark narratives (13:13; 15:1, 29),
+while [[Joab]]'s appointment as *chief* at 11:6 remains flagged in tension with 2 Samuel 2:13.
+Source: stored WEB 1 Chronicles 9:20; 11:1–9; 13:13; 15:1, 29; 17:7, 24.

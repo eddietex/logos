@@ -19,6 +19,7 @@ tags: [connection]
   flesh."* … *for they said, "He is our brother."* (stored WEB)
 - [[David King over All Israel]] — **2 Samuel 5:1–3** — *Then all the tribes of Israel came to David at Hebron, and spoke, saying,
   "Behold, we are your bone and your flesh."* … *and they anointed David king over Israel.* (stored WEB)
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:1** — *Then all Israel gathered themselves to David to Hebron, saying, "Behold, we are your bone and your flesh."* (stored WEB)
 - [[Shimei and Mephibosheth Meet the King]] — **2 Samuel 19:12–13** — *You are my brothers. You are my bone and my flesh. Why then are you
   the last to bring back the king?* … *Say to Amasa, 'Aren't you my bone and my flesh?'* (stored WEB)
 
@@ -91,3 +92,10 @@ As at Shechem (Judges 9:2), the kinship claim is made by the one who wants the s
 the men of Israel will answer *We have ten parts in the king* (19:43; see
 [[Barzillai and the Quarrel over the King]]). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB
 Judges 9:2; 2 Samuel 5:1; 19:12–13, 43.
+
+### 1 Chronicles 11:1 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]], *Behold, we are your bone and your flesh* is the
+opening speech of David's reign, spoken by *all Israel* together (replacing 2 Samuel 5:1's *all the
+tribes of Israel*) without a preceding civil war, and it is the only occurrence of the *bone and
+flesh* formula in stored WEB 1 Chronicles. Source: stored WEB 1 Chronicles 11:1.

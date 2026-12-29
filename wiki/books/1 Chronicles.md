@@ -412,6 +412,32 @@ half years in Hebron). See
 [[Dagon Fallen - Samson's Pillars and the Ark in Ashdod]], and
 [[Under the Tamarisk - Beersheba, Gibeah, and Jabesh]].
 
+[[David Anointed at Hebron and Zion Taken]] (11:1–9) opens [[David]]'s reign immediately after
+10:14 by fusing 2 Samuel 5:1–3 and 5:6–10 into one continuous nine-verse accession carried out by
+*all Israel*, omitting Ishbosheth's reign, the civil war, and 2 Samuel 5:4–5's regnal summary
+(recorded earlier at 3:4 without *over Judah*, flagged). At [[Hebron]], *all Israel* claims
+kinship (*we are your bone and your flesh*), recalls David leading Israel out and in *even when
+Saul was king* (dropping *over us*), and quotes *Yahweh your God*'s promise (*shepherd of my
+people Israel*, *prince over my people Israel* — answering 5:2's Judahite *prince*); *all the
+elders of Israel* covenant with David *before Yahweh* and anoint him king *according to Yahweh's
+word by Samuel* (11:1–3 — Chronicles' unique prophetic anchor, first of four *according to
+Yahweh's word* clauses in the book, and Samuel's sole narrative mention in 1 Chronicles without
+*the seer*). Marching at once with *all Israel* against *Jerusalem (also called Jebus)* (11:4,
+using 1:27's *hîʾ* gloss and Judges 19's archaic *Jebus*), David drops 2 Samuel 5:6, 8's *blind
+and lame*, *ṣinnôr* (watercourse), and proverb, takes *the stronghold of Zion* (the book's sole
+occurrence of *Zion*, 11:5), and makes [[Joab]] *the son of Zeruiah* *chief* for going up first
+against [[The Jebusites]] (11:6, flagged against 2 Samuel 2:13). Living in the stronghold, *they*
+(plural) call it *David's city* (11:7); David builds *from Millo even around* (the book's sole
+occurrence of [[Millo (Jerusalem)]]) while Joab *repaired* (*revived*) *the rest of the city*
+(11:8); and David grows greater and greater *for Yahweh of Armies was with him* (11:9 — first
+*Yahweh of Armies* in 1 Chronicles, shortening 2 Samuel 5:10's *Yahweh, the God of Armies*, and
+second personal *was with him* statement after Phinehas at 9:20). See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]],
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]],
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]], and
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -472,7 +498,7 @@ merge, or reorder them freely.
 
 ### David's reign (11–22:1)
 
-- [ ] David Anointed at Hebron and Zion Taken — 1 Chronicles 11:1–9
+- [x] [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9
 - [ ] The Mighty Men Who Strengthened David — 1 Chronicles 11:10–47
 - [ ] Those Who Came to David at Ziklag — 1 Chronicles 12:1–22
 - [ ] The Armies That Came to Hebron — 1 Chronicles 12:23–40
@@ -626,6 +652,14 @@ merge, or reorder them freely.
   in Jabesh* without burning (10:12), *didn't inquire of Yahweh* (tension with 1 Samuel 28:6),
   Yahweh directly killing Saul (*Therefore he killed him*, echoing Er at 2:3) and turning the
   kingdom to *David the son of Jesse* (10:14)
+- [[Kingship and Empire]], [[Covenant]], [[Brotherhood]], [[Call and Election]],
+  [[Prophecy and Vision]], [[City and Civilization]], [[War]], [[The Nations]],
+  [[Names and Naming]], [[The Names of God]], and [[Providence]] (11:1–9) — *all Israel* gathers at
+  Hebron (*bone and flesh*, *shepherd* and *prince* answering 5:2), covenants *before Yahweh*, and
+  anoints David *according to Yahweh's word by Samuel*; *David and all Israel* take *Jerusalem
+  (also called Jebus)* / *the stronghold of Zion* (sole *Zion* and *Millo* in the book), making
+  [[Joab]] *chief* and co-builder while omitting 2 Samuel 5's blind/lame and *ṣinnôr*; *Yahweh of
+  Armies* (first in the book) *was with him* (second personal presence notice after 9:20)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -779,6 +813,11 @@ merge, or reorder them freely.
   Saul's head in Dagon's house, Jabesh's burial under the oak, and Yahweh's verdict turning the
   kingdom to *David the son of Jesse* (10:1–14; [[Ashtoreth (deity)]], [[The Medium of Endor]]
   unnamed, and [[Ishbosheth]] absent)
+- [[David]], [[Saul]], [[Samuel]], [[The Jebusites]], [[Joab]], [[Zeruiah]], and [[God]] — *all
+  Israel* anointing David at Hebron *according to Yahweh's word by Samuel* (11:1–3), *David and all
+  Israel* taking Jebus/Zion, *Joab the son of Zeruiah* going up first to be made *chief* and
+  repairing the rest of the city, and *Yahweh of Armies* with David (11:4–9; [[Ishbosheth]] and
+  [[Abner]] absent)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -848,3 +887,7 @@ merge, or reorder them freely.
 - [[Gilboa]], [[The Valley of Jezreel]] (unnamed *the valley*), [[The Land of the Philistines]],
   and [[Jabesh Gilead]] — Saul's last battlefield, abandoned valley cities, news carried round
   Philistia, and burial *under the oak in Jabesh* (10:1–12; [[Beth Shean]] omitted)
+- [[Hebron]], [[Jerusalem]] (*Jerusalem (also called Jebus)*), [[Zion]] (*the stronghold of Zion*,
+  *David's city*, sole occurrence of *Zion* in 1 Chronicles), and [[Millo (Jerusalem)]] (sole
+  occurrence of *Millo* in 1 Chronicles) — David's covenant and anointing, capture of the Jebusite
+  stronghold, and building of the capital (11:1–8)

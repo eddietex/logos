@@ -343,10 +343,16 @@ trust.* **Major chronological and narrative tension flagged:** 1–2 Samuel neve
 organizing temple gatekeepers with [[David]], and Samuel dies in 1 Samuel 25:1 while David is
 still a hunted fugitive — years before David becomes king or takes Jerusalem (compare 1 Chronicles
 26:28 and 29:29, where *Samuel the seer* again dedicates temple spoil and heads David's chroniclers).
-See [[The Levites and the Singers]], [[Those Who Dwelt in Jerusalem]],
+In [[David Anointed at Hebron and Zion Taken]] (11:3), Chronicles adds *according to Yahweh's word
+by Samuel* to 2 Samuel 5:3's Hebron anointing — anchoring David's kingship (*shepherd* and *prince
+over my people Israel*) in Samuel's prophetic word even though Chronicles never narrates 1 Samuel
+16, and naming him simply *Samuel* (outside Levi's genealogy at 6:28, 33, the sole narrative
+mention of Samuel in 1 Chronicles without *the seer*). See [[The Levites and the Singers]],
+[[Those Who Dwelt in Jerusalem]], [[David Anointed at Hebron and Zion Taken]],
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
 [[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]], and
 [[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]. Source: stored
-WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 6:22–28, 33–38; 9:22; 26:28; 29:29.
+WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 6:22–28, 33–38; 9:22; 11:1–3; 26:28; 29:29.
 
 ## Timeline / key events
 
@@ -380,6 +386,9 @@ WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 6:22–28, 33–38; 9:22; 26:28; 29:29
 - Credited as *Samuel the seer* alongside [[David]] with ordaining the 212 Levitical gatekeepers
   *in their office of trust* (chronological tension with 1 Samuel 25:1 flagged) — 1 Chronicles
   9:22, [[Those Who Dwelt in Jerusalem]].
+- Named as the prophetic channel of David's coronation at Hebron (*according to Yahweh's word by
+  Samuel*, added to 2 Samuel 5:3; sole narrative mention in 1 Chronicles without *the seer*) —
+  1 Chronicles 11:3, [[David Anointed at Hebron and Zion Taken]].
 
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; not present; his sentence on Saul and his sons fulfilled.
@@ -409,6 +418,9 @@ WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 6:22–28, 33–38; 9:22; 26:28; 29:29
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:22; *whom David and Samuel the seer ordained
   in their office of trust* (first *Samuel the seer* in Chronicles; tension with 1 Samuel 25:1
   flagged).
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3; not present; *according to
+  Yahweh's word by Samuel* (added to 2 Samuel 5:3; sole narrative mention in 1 Chronicles without
+  *the seer*).
 
 ## Related people
 

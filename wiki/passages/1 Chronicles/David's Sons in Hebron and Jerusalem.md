@@ -252,7 +252,7 @@ laid out by its kings, which begins at 3:10. God is not named in the passage.
 - **1 Chronicles 2:18** — another Shobab — [[The Clans of Hezron]]
 - **1 Chronicles 3:10–24** — Solomon's line to the exile and after —
   [[The Kings of Judah and the Line After the Exile]]
-- **1 Chronicles 11:1–3** — all Israel at Hebron — [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]
+- **1 Chronicles 11:1–3** — all Israel at Hebron — [[David Anointed at Hebron and Zion Taken]] and [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]
 - **1 Chronicles 22:5; 28:5; 29:1** — Solomon *young and tender*, *chosen* *(not yet ingested)*
 - **Proverbs 4:3** — *tender and an only child in the sight of my mother* — [[Get Wisdom]]
 - **Luke 3:31** — *the son of Nathan, the son of David* (not yet ingested)

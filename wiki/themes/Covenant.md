@@ -1014,6 +1014,18 @@ Chronicles' copy; the book Moses read at Sinai before the blood of the covenant 
 kept. Four verses later the covenant's keeping does not avert the sentence (23:26–27). See [[Josiah's Passover and Death]]. Source:
 stored WEB Exodus 24:7; 2 Kings 23:2–3, 21–27.
 
+### *David made a covenant with them in Hebron before Yahweh* — 1 Chronicles 11:3
+
+[[David Anointed at Hebron and Zion Taken]] brings the Hebron coronation covenant into Chronicles
+directly after Saul's fall (10:14): *all the elders of Israel came to the king to Hebron; and
+David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel,
+according to Yahweh's word by Samuel* (11:3). Chronicles shortens 2 Samuel 5:3's *king David* to
+*David* (while keeping *to the king* earlier in the verse) and closes on *according to Yahweh's
+word by Samuel*, linking the human-royal covenant *before Yahweh* explicitly to prophetic word
+while leaving its terms and Hebron's sanctuary unstated. See
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]]. Source: stored WEB
+2 Samuel 5:3; 1 Chronicles 11:3.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *he has made with me an everlasting covenant, ordered in all things, and sure*; the first time the promise is called a covenant.
@@ -1359,6 +1371,8 @@ stored WEB Exodus 24:7; 2 Kings 23:2–3, 21–27.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:34; *for my own sake, and for my servant David's sake*.
 - [[Josiah's Reform]] — 2 Kings 23:2–3; *the book of the covenant*; *made a covenant before Yahweh*; *all the people agreed to the covenant*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:21; *as it is written in this book of the covenant*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3; *David made a covenant with them
+  in Hebron before Yahweh* ahead of his anointing *according to Yahweh's word by Samuel*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

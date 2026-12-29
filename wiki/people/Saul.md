@@ -850,8 +850,11 @@ be killed directly by Yahweh). See
 [[Trespass in 1 Chronicles - Achar, the Eastern Tribes, Judah, and Saul]],
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]],
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
-[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1
-Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 1 Samuel 28:6; 31:1–13.
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Immediately after, in
+[[David Anointed at Hebron and Zion Taken]] (11:2), *all Israel* recalls Saul only to highlight
+David's past leadership (*In times past, even when Saul was king, it was you who led out and
+brought in Israel* — adding *even* and dropping 2 Samuel 5:2's *over us*). Source: stored WEB 1
+Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 1 Samuel 28:6; 31:1–13; 2 Samuel 5:2.
 
 ## Timeline / key events
 
@@ -1058,6 +1061,9 @@ Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 1 Samuel 28:6; 31:1–13
   together*, head in Dagon's house, buried under the oak) with Chronicles' explicit verdict
   (*trespass*, familiar spirit, *didn't inquire of Yahweh*, *he killed him*, kingdom turned to
   David).
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2; not present; recalled by *all
+  Israel* (*even when Saul was king, it was you who led out and brought in Israel*, dropping 2
+  Samuel 5:2's *over us*).
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

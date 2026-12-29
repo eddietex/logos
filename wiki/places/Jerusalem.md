@@ -664,6 +664,21 @@ These lived at Jerusalem* (9:34). See [[Those Who Dwelt in Jerusalem]] and
 [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
 1 Chronicles 8:28; 9:1–34.
 
+### *Jerusalem (also called Jebus)* taken by David and all Israel — 1 Chronicles 11:4–8
+
+In [[David Anointed at Hebron and Zion Taken]], Chronicles moves straight from Hebron (11:1–3) to
+the capture of the capital: *David and all Israel went to Jerusalem (also called Jebus); and the
+Jebusites, the inhabitants of the land, were there* (11:4 — using the same *hîʾ* gloss as *Abram
+(also called Abraham)* at 1:27, and reviving the archaic name *Jebus* found elsewhere in the Hebrew
+Bible only in Judges 19:10–11). Dropping 2 Samuel 5:6, 8's blind-and-lame taunt, watercourse, and
+proverb, David takes *the stronghold of Zion* (sole *Zion* in 1 Chronicles, 11:5), makes [[Joab]]
+*chief* for going up first against the Jebusites (11:6), dwells in the stronghold so *they called
+it David's city* (11:7), and *built the city all around, from Millo even around; and Joab repaired
+the rest of the city* (11:8 — sole *Millo* in 1 Chronicles). See
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]] and
+[[The City of a Foreigner - Jebus Passed By for Gibeah]]. Source: stored WEB Judges 19:10–11;
+2 Samuel 5:6–9; 1 Chronicles 1:27; 11:4–8.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -785,6 +800,9 @@ These lived at Jerusalem* (9:34). See [[Those Who Dwelt in Jerusalem]] and
   212 Korahite gatekeepers, and day-and-night singers; closing colophon *These lived at Jerusalem*.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:38; Mikloth and Shimeam's Gibeonite branch *also lived
   with their brothers in Jerusalem, near their brothers*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–8; *Jerusalem (also called
+  Jebus)* taken by *David and all Israel*, *the stronghold of Zion* called *David's city*, built
+  all around from Millo by David and repaired by Joab.
 
 ## Related places
 
@@ -884,3 +902,7 @@ These lived at Jerusalem* (9:34). See [[Those Who Dwelt in Jerusalem]] and
 - Besieged by Nebuchadnezzar from the tenth month of Zedekiah's ninth year; famine; breached in his eleventh; the king flees by night by the gate between the two walls — 2 Kings 25:1–4, [[Jerusalem Besieged and Zedekiah Captured]]
 - Nebuzaradan burns Yahweh's house, the king's house, and every great house; the walls are broken down; the residue carried away — 2 Kings 25:8–11, [[The Temple Burned]]
 - Resettled after exile by Judah, Benjamin (heading also names Ephraim and Manasseh), 1,760 priests, Levites, 212 Korahite gatekeepers, and resident day-and-night singers around *God's house* — 1 Chronicles 9:3–34, [[Those Who Dwelt in Jerusalem]]
+- In Chronicles, *David and all Israel* march on *Jerusalem (also called Jebus)*, take *the
+  stronghold of Zion* (*David's city*), make Joab *chief*, build *from Millo even around*, and
+  Joab repairs (*revives*) the rest of the city — 1 Chronicles 11:4–8,
+  [[David Anointed at Hebron and Zion Taken]]

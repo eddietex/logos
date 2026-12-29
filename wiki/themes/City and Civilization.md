@@ -282,6 +282,18 @@ singers live inside its rooms (9:22, 25–27, 33–34). The closing colophon (*T
 Jerusalem*, 9:34) echoes Benjamin's colophon at 8:28, sealing chapters 1–9 on the resettled holy
 city. Source: stored WEB 1 Chronicles 8:28; 9:1–34.
 
+### Taking Zion and building from Millo even around — 1 Chronicles 11:4–8
+
+In [[David Anointed at Hebron and Zion Taken]], *David and all Israel* march on *Jerusalem (also
+called Jebus)*, take *the stronghold of Zion* (sole *Zion* in 1 Chronicles), and collectively call
+it *David's city* (*therefore they called it David's city*, 11:7, shifting 2 Samuel 5:9's singular
+*David* to plural *they*). David then *built the city all around, from Millo even around* (sole
+*Millo* in 1 Chronicles, shifting 2 Samuel 5:9's *from Millo and inward*), while [[Joab]] *repaired*
+(Hebrew *yəḥayyeh*, *revived*) *the rest of the city* (11:8) — making the founding of Israel's
+capital a joint civic restoration by king, commander, and all Israel. See
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB 2 Samuel
+5:6–9; 1 Chronicles 11:4–8.
+
 ## Key passages
 
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–11; the stronghold of Zion taken and named *David's city*; built from the Millo inward.
@@ -353,6 +365,9 @@ city. Source: stored WEB 1 Chronicles 8:28; 9:1–34.
   and resident singers.
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35, 38; [[Jeiel (father of Gibeon)]] lives in [[Gibeon]]
   while Mikloth's branch lives *with their brothers in Jerusalem, near their brothers*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–8; *David and all Israel* take
+  *Jerusalem (also called Jebus)* / *the stronghold of Zion*, *they* call it *David's city*, David
+  builds *from Millo even around*, and Joab repairs (*revives*) the rest of the city.
 
 ## Related themes
 

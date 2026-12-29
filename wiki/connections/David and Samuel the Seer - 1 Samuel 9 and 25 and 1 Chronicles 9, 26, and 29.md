@@ -72,8 +72,11 @@ side by side without harmonizing them.
 - **Chronicles' distinctive vocabulary of seers.** Chronicles preserves 1 Samuel 9:9's archaic
   *rōʾeh* for Samuel (9:22; 26:28; 29:29) and Hanani (2 Chronicles 16:7, 10), while giving the
   companion title *ḥōzeh* (*seer*) to Gad (21:9; 29:29) and to all three chief temple musicians —
-  Heman (25:5), Asaph (2 Chronicles 29:30), and [[Jeduthun]] (2 Chronicles 35:15). See
-  [[Prophecy and Vision]], [[Priesthood]], [[Samuel]], and [[David]].
+  Heman (25:5), Asaph (2 Chronicles 29:30), and [[Jeduthun]] (2 Chronicles 35:15). Outside Levi's
+  genealogy (6:28, 33), [[David Anointed at Hebron and Zion Taken]] (1 Chronicles 11:3, *according
+  to Yahweh's word by Samuel*) is the sole verse in 1 Chronicles that names [[Samuel]] without *the
+  seer*, anchoring David's Hebron anointing to Samuel's unnarrated word even though Chronicles
+  never tells 1 Samuel 16. See [[Prophecy and Vision]], [[Priesthood]], [[Samuel]], and [[David]].
 
 Sources: stored WEB 1 Samuel 9:9, 11, 18–19; 19:18–24; 25:1; 31; 2 Samuel 2:4; 5:6–9; 6;
 1 Chronicles 6:33–38; 9:20, 22; 21:9; 25:5; 26:28; 29:29. Un-ingested WEB checked at bible-api.com

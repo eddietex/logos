@@ -558,7 +558,12 @@ twelve verses further through Mount Gilboa (10:1–12, twenty-two consecutive ve
 divine name while Philistine *idols*, *their gods*, and *Dagon* appear in 10:9–10) before
 [[Saul Died for His Trespass]] breaks it decisively with ***Yahweh*** three times in two verses
 (10:13–14: *against Yahweh*, *Yahweh's word*, *didn't inquire of Yahweh*) — replacing 1 Samuel
-31's total silence on Yahweh. Source: stored WEB 1 Chronicles 6:31–49; 7:1–10:14; 11:9.
+31's total silence on Yahweh. Directly after, [[David Anointed at Hebron and Zion Taken]]
+(11:2–3, 9) adds *your God* to 2 Samuel 5:2 (*Yahweh your God said to you*), retains *before
+Yahweh* and adds *Yahweh's word by Samuel* (11:3), and introduces ***Yahweh of Armies*** for the
+first time in 1 Chronicles (*for Yahweh of Armies was with him*, 11:9 — shortening 2 Samuel 5:10's
+*Yahweh, the God of Armies*, and recurring in 1 Chronicles only at 17:7, 24). Source: stored WEB
+1 Chronicles 6:31–49; 7:1–11:9; 17:7, 24; 2 Samuel 5:2–3, 10.
 
 ## Key passages
 
@@ -845,6 +850,9 @@ divine name while Philistine *idols*, *their gods*, and *Dagon* appear in 10:9�
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:1–14; extends 9:35–44's silence across 10:1–12
   (twenty-two verses, naming only Philistine *idols*, *gods*, and *Dagon*), then breaks in with
   *Yahweh* three times in 10:13–14 (against 1 Samuel 31's total silence).
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2–3, 9; *Yahweh your God* (adding
+  *your God*), *before Yahweh*, *Yahweh's word*, and the first *Yahweh of Armies* in 1 Chronicles
+  (shortening 2 Samuel 5:10's *Yahweh, the God of Armies*).
 
 ## Related themes
 

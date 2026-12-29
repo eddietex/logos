@@ -213,7 +213,7 @@ The elders of Israel and the tribes have no page. Abner, who canvassed the elder
 - [[David Takes Jerusalem]] (2 Samuel 5:6–16) — the verses after; Jerusalem taken
 - [[Yahweh's Covenant with David]] (2 Samuel 7:7–8) — *shepherd of my people Israel*; *prince over my people*
 - 2 Samuel 19:12–13 *(not yet ingested)* — *You are my bone and my flesh*
-- 1 Chronicles 11:1–3 *(not yet ingested)* — the parallel, with *according to Yahweh's word by Samuel*
+- [[David Anointed at Hebron and Zion Taken]] (1 Chronicles 11:1–3) — the parallel, with *all Israel* and *according to Yahweh's word by Samuel*
 - [[David's Charge to Solomon]] (1 Kings 2:11) — *he reigned seven years in Hebron*
 - [[Absalom's Conspiracy]] (2 Samuel 15:10) — *Absalom is king in Hebron!*
 

@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *All Israel gathered themselves to David to Hebron* — 1 Chronicles 11:1–3
+
+In [[David Anointed at Hebron and Zion Taken]], Hebron is the scene of David's sole narrated
+anointing in Chronicles, following immediately after Saul's death (10:14) without Judah's separate
+reign or Ishbosheth's civil war: *all Israel* gathers to David at Hebron (*we are your bone and
+your flesh*), and *all the elders of Israel* come *to the king to Hebron*, where David makes a
+covenant with them *in Hebron before Yahweh* and they anoint him king over Israel *according to
+Yahweh's word by Samuel* (11:1–3). Dropping 2 Samuel 5:4–5's regnal summary here (kept earlier at
+3:4 without *over Judah* and later at 29:27), Chronicles moves straight from Hebron to Jerusalem
+(11:4). See [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]. Source: stored WEB
+1 Chronicles 3:4; 10:14; 11:1–4; 29:27; 2 Samuel 5:1–5.
+
 ### *Hebron in the land of Judah* — 1 Chronicles 6:55–57
 
 Heading Aaron's first lot in Chronicles' reorganized Levitical city register (6:54–57), *Hebron in
@@ -333,6 +345,9 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:55–57; *Hebron in the land of Judah*
   given with its suburbs to Aaron's sons as *the cities of refuge*, while its fields and villages
   go to [[Caleb (son of Jephunneh)]].
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1, 3; *all Israel* and *all the
+  elders* gather to David here, cut a covenant *before Yahweh*, and anoint him king over Israel
+  *according to Yahweh's word by Samuel*.
 
 ## Related places
 
@@ -383,3 +398,6 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - All the tribes of Israel come; David makes a covenant with the elders before Yahweh and is anointed king over Israel —
   2 Samuel 5:1–3, [[David King over All Israel]]
 - Absalom proclaimed king there by his spies' signal — 2 Samuel 15:9–12, [[Absalom's Conspiracy]]
+- In Chronicles, *all Israel* gathers to David here directly after Saul's death, cuts a covenant
+  *before Yahweh*, and anoints him king *according to Yahweh's word by Samuel* — 1 Chronicles
+  11:1–3, [[David Anointed at Hebron and Zion Taken]]

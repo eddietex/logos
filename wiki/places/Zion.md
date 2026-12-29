@@ -203,6 +203,18 @@ the remnant goes out from the hill David took. See [[Isaiah's Answer and the Fal
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The stronghold of Zion* in Chronicles — 1 Chronicles 11:5, 7
+
+[[David Anointed at Hebron and Zion Taken]] supplies the sole occurrence of *Zion* in stored WEB
+1 Chronicles: *Nevertheless David took the stronghold of Zion. The same is David's city* (11:5),
+and *David lived in the stronghold; therefore they called it David's city* (11:7 — plural *they*
+with *therefore*, against 2 Samuel 5:9's singular *David … called it*). Chronicles brings *David
+and all Israel* rather than *the king and his men* (11:4), omits 2 Samuel 5:6, 8's blind-and-lame
+taunt and watercourse, and uses Zion's capture to make [[Joab]] *chief* (11:6). *David's city*
+returns in 1 Chronicles only in the ark chapters (13:13; 15:1, 29). See
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
+1 Chronicles 11:4–8; 13:13; 15:1, 29; 2 Samuel 5:6–9.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:10; *buried in David's city*.
 
@@ -231,6 +243,9 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Jotham King of Judah]] — 2 Kings 15:38; *buried with his fathers in his father David's city*.
 - [[Ahaz King of Judah]] — 2 Kings 16:20; *buried with his fathers in David's city*, the last.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:21, 31; *the virgin daughter of Zion*; *out of Mount Zion those who shall escape*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:5, 7; *the stronghold of Zion. The
+  same is David's city* (sole occurrence of *Zion* in 1 Chronicles; *therefore they called it
+  David's city*).
 
 ## Related places
 
@@ -265,3 +280,6 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - Jotham buried *with his fathers in his father David's city* — 2 Kings 15:38, [[Jotham King of Judah]]
 - Ahaz buried *with his fathers in David's city*, the last king of Kings buried there — 2 Kings 16:20, [[Ahaz King of Judah]]
 - The virgin daughter of Zion shakes her head at the king of Assyria; the remnant goes out of Mount Zion — 2 Kings 19:21, 31, [[Isaiah's Answer and the Fall of Sennacherib]]
+- In Chronicles, *David and all Israel* take *the stronghold of Zion*, Joab goes up first to become
+  *chief*, and *they called it David's city* — 1 Chronicles 11:4–8,
+  [[David Anointed at Hebron and Zion Taken]]

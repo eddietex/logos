@@ -1673,8 +1673,23 @@ the son of Jesse* (10:14) — bypassing Ishbosheth's two-year reign and the seve
 civil war of 2 Samuel 2–4 (even though 1 Chronicles 3:4 already recorded David's *seven years and
 six months* in Hebron) and turning Saul's hostile patronymic (*the son of Jesse*) into the
 narrator's title of Yahweh's chosen heir. See
-[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 6:31–47; 7:2; 9:22; 10:13–14; 27:24; 1 Samuel 25:1; 27:6; 30:26–31.
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. In chapter 11
+([[David Anointed at Hebron and Zion Taken]], 11:1–9), David's reign begins without rival or civil
+war: *all Israel* gathers to him at [[Hebron]] (*we are your bone and your flesh*), recalls him
+leading Israel out and in *even when Saul was king*, and quotes *Yahweh your God*'s promise
+(*shepherd of my people Israel*, *prince over my people Israel* — answering 5:2's Judahite
+*prince*); *all the elders* cut a covenant with him *before Yahweh* and anoint him king *according
+to Yahweh's word by Samuel* (11:1–3, his sole narrated anointing in Chronicles). Marching at once
+with *all Israel* to *Jerusalem (also called Jebus)*, he takes *the stronghold of Zion* (sole
+*Zion* in 1 Chronicles), offers *chief and captain* for striking the Jebusites first (won by
+[[Joab]]), lives in the stronghold (so *they* call it *David's city*), builds *the city all around,
+from Millo even around* while Joab repairs the rest, and *grew greater and greater; for Yahweh of
+Armies was with him* (11:4–9 — first *Yahweh of Armies* in 1 Chronicles and second personal *was
+with him* after Phinehas at 9:20). See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–9; 27:24; 1 Samuel 25:1;
+27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -1888,6 +1903,11 @@ Chronicles 3:4; 4:28–31; 6:31–47; 7:2; 9:22; 10:13–14; 27:24; 1 Samuel 25:
 - Enters Chronicles' narrative as the heir to whom Yahweh directly turns the kingdom after
   killing Saul: *turned the kingdom over to David the son of Jesse* — 1 Chronicles 10:14,
   [[Saul Died for His Trespass]].
+- Gathered to by *all Israel* at Hebron, covenants *before Yahweh* with the elders, and anointed
+  king *according to Yahweh's word by Samuel*; marches with *all Israel* to take *the stronghold of
+  Zion* (*David's city*), makes Joab *chief*, builds from Millo around, and grows greater and
+  greater with *Yahweh of Armies* — 1 Chronicles 11:1–9,
+  [[David Anointed at Hebron and Zion Taken]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2101,6 +2121,9 @@ Chronicles 3:4; 4:28–31; 6:31–47; 7:2; 9:22; 10:13–14; 27:24; 1 Samuel 25:
   in their office of trust* (the 212 Levitical gatekeepers; tension with 1 Samuel 25:1 flagged).
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:14; *turned the kingdom over to David the son
   of Jesse*, closing Saul's death and opening David's reign.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9; anointed king over Israel at
+  Hebron by *all Israel* *according to Yahweh's word by Samuel*, takes Zion/Jebus with *all
+  Israel*, makes Joab *chief*, builds from Millo around, and grows greater with *Yahweh of Armies*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

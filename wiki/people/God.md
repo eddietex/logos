@@ -5410,6 +5410,11 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   three times in two verses as the one transgressed against, not inquired of, who directly killed
   Saul (*Therefore he killed him*, echoing Er at 2:3) and turned the kingdom over to David the son
   of Jesse.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2–3, 9; *Yahweh your God* promises
+  David to be *shepherd* and *prince over my people Israel* (11:2); David covenants *before Yahweh*
+  and is anointed *according to Yahweh's word by Samuel* (11:3); and *Yahweh of Armies was with
+  him* (11:9 — first *Yahweh of Armies* in 1 Chronicles, shortening 2 Samuel 5:10's *Yahweh, the
+  God of Armies*, and second personal *was with him* after Phinehas at 9:20).
 
 ## Related people
 

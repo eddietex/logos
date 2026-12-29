@@ -539,6 +539,18 @@ first names him. The election is told, not registered.
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### *Shepherd* and *prince*, *according to Yahweh's word by Samuel* — 1 Chronicles 11:2–3
+
+In [[David Anointed at Hebron and Zion Taken]], *all Israel* cites Yahweh's choice directly:
+*Yahweh your God said to you, "You shall be shepherd of my people Israel, and you shall be prince
+over my people Israel"* (11:2, adding *your God* and *my people* against 2 Samuel 5:2, and
+answering 1 Chronicles 5:2's *from him [Judah] came the prince*). Chronicles then closes 11:3 by
+attaching that unnarrated election explicitly to a prophet — *according to Yahweh's word by Samuel*
+— even though Chronicles never narrates 1 Samuel 16. See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[Prince over My People - Nagid from Saul to Hezekiah]]. Source: stored WEB 1 Chronicles 5:2;
+11:1–3; 2 Samuel 5:2–3.
+
 ## Key passages
 - [[The Death of Bathsheba's Child]] — 2 Samuel 12:24–25; Solomon loved at birth and named through Nathan.
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever*.
@@ -735,6 +747,8 @@ morphhb), all 39 files, 2026-12-14.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–34; Isaac named first and taken last, after Ishmael's and Keturah's lines are closed.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–15; the chosen line first; David *the seventh*.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; Solomon fourth of four, unmarked.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2–3; *shepherd* and *prince over my
+  people Israel* (answering 5:2), anchored explicitly to *Yahweh's word by Samuel*.
 
 ## Related themes
 

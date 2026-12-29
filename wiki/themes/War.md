@@ -1742,6 +1742,17 @@ sons' sons, one hundred fifty* — echoing Benjamin's famed martial skill (Judge
 [[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. Source: stored
 WEB 1 Chronicles 7:21; 8:13, 40; 12:2; Judges 20:16; 2 Samuel 1:22.
 
+### *David and all Israel* take Zion — 1 Chronicles 11:2, 4–6
+
+In [[David Anointed at Hebron and Zion Taken]], *all Israel* remembers David's past military
+command (*even when Saul was king, it was you who led out and brought in Israel*, 11:2) and
+immediately marches with him (*David and all Israel*, replacing 2 Samuel 5:6's *the king and his
+men*) against *Jerusalem (also called Jebus)*. Defied by the Jebusites (*You will not come in
+here*), David captures *the stronghold of Zion*, and [[Joab]] wins the office of *chief* by going
+up first to strike the Jebusites (11:4–6 — omitting 2 Samuel 5:6, 8's blind-and-lame taunt and
+watercourse). See [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source:
+stored WEB 2 Samuel 5:2, 6–8; 1 Chronicles 11:2, 4–6.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2068,6 +2079,9 @@ WEB 1 Chronicles 7:21; 8:13, 40; 12:2; Judges 20:16; 2 Samuel 1:22.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:1–10; Philistine archers overtake Saul on
   Mount Gilboa, his three sons fall, Israel abandons the valley cities, and Philistines take his
   armor and head as temple trophies.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2, 4–6; David recalled as the one
+  who *led out and brought in Israel*, then *David and all Israel* take Zion and Joab strikes the
+  Jebusites first to become *chief*.
 
 ## Related themes
 

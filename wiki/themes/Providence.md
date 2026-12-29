@@ -852,6 +852,17 @@ turning the crown (*sāḇaḇ*) from one house to another. See
 [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB 1
 Chronicles 10:4, 13–14.
 
+### *According to Yahweh's word* and *Yahweh of Armies was with him* — 1 Chronicles 11:3, 9
+
+[[David Anointed at Hebron and Zion Taken]] frames David's entire rise under Yahweh's directing
+word and abiding presence: his anointing at Hebron happens *according to Yahweh's word by Samuel*
+(11:3 — Chronicles' unique addition, and the first of four *according to Yahweh's word* notices in
+1 Chronicles, 11:3, 10; 12:23; 15:15), and his capture and rebuilding of Zion conclude with *David
+grew greater and greater; for Yahweh of Armies was with him* (11:9 — only the second personal *was
+with him* statement in stored WEB 1 Chronicles, after [[Phinehas (son of Eleazar)]] at 9:20). See
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
+Source: stored WEB 1 Chronicles 9:20; 11:3, 9–10; 12:23; 15:15.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1095,6 +1106,9 @@ Chronicles 10:4, 13–14.
   Jerusalem away by the hand of Nebuchadnezzar*, preserving the priestly heir Jehozadak in exile.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:14; *Therefore he killed him, and turned the
   kingdom over to David the son of Jesse* behind Saul's own sword at 10:4.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3, 9; David anointed *according to
+  Yahweh's word by Samuel* and growing continually *for Yahweh of Armies was with him* (second
+  personal presence statement in 1 Chronicles after 9:20).
 
 ## Related themes
 

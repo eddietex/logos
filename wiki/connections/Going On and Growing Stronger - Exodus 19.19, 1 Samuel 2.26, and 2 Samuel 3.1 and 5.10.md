@@ -17,7 +17,8 @@ tags: [connection]
 - [[Sons Born to David in Hebron]] — **2 Samuel 3:1** — *David grew stronger and stronger, but Saul's house grew weaker
   and weaker.*
 - [[David Takes Jerusalem]] — **2 Samuel 5:10** — *David grew greater and greater; for Yahweh, the God of Armies, was
-  with him.* Repeated at 1 Chronicles 11:9 (WEB checked).
+  with him.*
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:9** — *David grew greater and greater; for Yahweh of Armies was with him.* (stored WEB)
 - [[Absalom's Conspiracy]] — **2 Samuel 15:12** — *The conspiracy was strong; for the people increased continually with
   Absalom.*
 
@@ -72,6 +73,15 @@ Samuel, Saul's house to David — and again when David's own son turns the peopl
 rather than an event: no battle decides the war of 3:1, and no single act makes David great in 5:10.
 
 Sources: stored WEB Genesis 8:3, 5; 12:9; 26:13; Exodus 19:19; 1 Samuel 2:8, 26; 6:12; 14:19; 17:41; 2 Samuel 3:1; 5:10;
-15:12. WEB 1 Chronicles 11:9; 2 Chronicles 17:12 checked at bible-api.com (`translation=web`), 2026-11-30; not stored.
+15:12; 1 Chronicles 11:9. WEB 2 Chronicles 17:12 checked at bible-api.com (`translation=web`), 2026-11-30; not stored.
 Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Gen` through `Deut`, `Josh`, `Judg`,
 `Ruth`, `1Sam`, `2Sam`, `1Kgs`, `2Kgs`, `1Chr`, and `2Chr`, checked 2026-11-30; occurrence claims cover those files only.
+
+### 1 Chronicles 11:9 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]], 11:9 closes Chronicles' nine-verse accession with
+the exact idiom of 2 Samuel 5:10 while shortening the divine title to *Yahweh of Armies* (the first
+of three occurrences of that title in 1 Chronicles, alongside 17:7, 24) and supplying only the
+second personal *was with him* notice in the book (after Phinehas at 9:20). Because Chronicles
+omits 2 Samuel 3:1 (*stronger and stronger* vs. Saul's house growing weaker), 11:9 stands alone as
+the book's summary of David's continual rise. Source: stored WEB 1 Chronicles 9:20; 11:9; 17:7, 24.

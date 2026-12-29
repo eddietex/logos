@@ -369,10 +369,21 @@ See [[Solomon's Adversaries]] and
 [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
 8:13–14; 1 Kings 2:34; 11:15–21. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 11
 
 *The sons of Zeruiah: Abishai, Joab, and Asahel, three* (2:16). Named second, after Abishai, where 2 Samuel 2:18 names him first. Chronicles makes Zeruiah
-the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of Zeruiah - 2 Samuel 3.39, 16.10, and 19.22]]. See [[The Sons of Israel and the Line to David]].
+
+In [[David Anointed at Hebron and Zion Taken]] (11:6, 8), Joab enters Chronicles' narrative at the
+capture of [[Zion]] — an episode that omits him entirely in 2 Samuel 5:6–10. Answering David's
+offer (*Whoever strikes the Jebusites first shall be chief and captain*), *Joab the son of Zeruiah
+went up first, and was made chief* (*wayhî ləroʾš*, 11:6), and after David builds around from
+[[Millo (Jerusalem)]], *Joab repaired* (Hebrew *yəḥayyeh*, *revived*) *the rest of the city*
+(11:8). His appointment here stands in tension with 2 Samuel 2:13, where he already commands
+David's servants at Gibeon years earlier; both accounts are kept side by side without reconciling.
+See [[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
+1 Chronicles 2:1–17; 11:4–8; 2 Samuel 2:13; 5:6–10. Hebrew WLC (OpenScriptures morphhb), all 39
+files, 2026-12-14.
 
 ## Timeline / key events
 - Named as Abishai's brother in David's fugitive camp — 1 Samuel 26:6.
@@ -382,8 +393,8 @@ the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of 
 - Returns from a raid; accuses Abner of coming to deceive David; has him brought back from the well of Sirah and kills
   him in the gate of Hebron *for the blood of Asahel his brother*; cursed by David and ordered to mourn — 2 Samuel
   3:22–39.
-- Not named in the capture of Jerusalem; in the Chronicles parallel, first up against the Jebusites and made *chief* —
-  2 Samuel 5:6–10; 1 Chronicles 11:6–8.
+- Not named in the capture of Jerusalem; in the Chronicles parallel, first up against the Jebusites, made *chief*, and repairs (*revives*) the rest of the city —
+  2 Samuel 5:6–10; 1 Chronicles 11:6, 8, [[David Anointed at Hebron and Zion Taken]].
 - *Over the army* in David's list of officers; credited in Psalm 60's title with the Valley of Salt — 2 Samuel 8:16.
 - Commands against Ammon and Aram; divides the army with Abishai; *may Yahweh do what seems good to him*; the
   Arameans flee before him — 2 Samuel 10:7–14.
@@ -462,6 +473,9 @@ the sister of Jesse's sons, so the three are David's nephews. See [[The Sons of 
 - [[Solomon's Adversaries]] — 1 Kings 11:15–16, 21; *until he had cut off every male in Edom*; *Joab the captain of
   the army was dead*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:16; among *the sons of Zeruiah … three*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:6, 8; *Joab the son of Zeruiah
+  went up first, and was made chief*; *Joab repaired the rest of the city* (absent from 2 Samuel
+  5:6–10; tension with 2 Samuel 2:13 flagged).
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

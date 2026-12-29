@@ -32,7 +32,7 @@ return from exile, and both times only to say that it became *Abraham*.
 
 Genesis narrates the renaming as a word of God with its reason attached. Chronicles gives it as an identification, in
 the construction Hebrew uses for old and new place-names — *Bela (also called Zoar)* (Genesis 14:2), *Jerusalem (also
-called Jebus)* (1 Chronicles 11:4) — with no speaker and no reason. Nehemiah gives it back to God as an act, set in a
+called Jebus)* (1 Chronicles 11:4, now ingested in [[David Anointed at Hebron and Zion Taken]]) — with no speaker and no reason. Nehemiah gives it back to God as an act, set in a
 sequence: the choosing, the bringing out of Ur, the naming, and in the next verse the covenant and the land (9:8).
 
 **What each keeps of Genesis.** Chronicles keeps the fact of the change and nothing around it: no Ur, no call, no

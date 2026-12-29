@@ -1230,6 +1230,17 @@ into the founding line of Gilead without polemic. See
 [[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
 stored WEB 1 Chronicles 2:34; 4:18; 7:14.
 
+### *The Jebusites, the inhabitants of the land* — 1 Chronicles 11:4–6
+
+In [[David Anointed at Hebron and Zion Taken]], *David and all Israel* march on *Jerusalem (also
+called Jebus)*, where [[The Jebusites]], *the inhabitants of the land*, still hold the stronghold
+of Zion (11:4–5). Reviving Judges 19's archaic name *Jebus* while omitting 2 Samuel 5's
+blind-and-lame taunt, Chronicles turns the capture of the last Canaanite enclave in the heart of
+the land into a national act of *all Israel* under David and [[Joab]]. See
+[[The City of a Foreigner - Jebus Passed By for Gibeah]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB Judges
+19:10–12; 2 Samuel 5:6–8; 1 Chronicles 11:4–6.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1651,6 +1662,9 @@ stored WEB 1 Chronicles 2:34; 4:18; 7:14.
   and *Nodab*; *the gods of the peoples of the land*; Assyrian deportation under Pul and Tilgath Pilneser.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14; Manasseh's *concubine the
   Aramitess* bearing *Asriel* and *Machir the father of Gilead*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:4–6; *the Jebusites, the
+  inhabitants of the land*, holding *Jerusalem (also called Jebus)* until David, all Israel, and
+  Joab take Zion.
 
 ## Related themes
 

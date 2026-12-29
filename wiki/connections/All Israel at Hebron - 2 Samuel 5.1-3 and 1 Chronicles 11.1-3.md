@@ -9,14 +9,13 @@ tags: [connection]
 
 - [[David King over All Israel]] — **2 Samuel 5:1–3** — *Then all the tribes of Israel came to David at Hebron … and
   king David made a covenant with them in Hebron before Yahweh; and they anointed David king over Israel.* (stored WEB)
-- **1 Chronicles 11:1–3** *(not yet ingested)* — *Then all Israel gathered themselves to David to Hebron, saying, "Behold,
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:1–3** — *Then all Israel gathered themselves to David to Hebron, saying, "Behold,
   we are your bone and your flesh. In times past, even when Saul was king, it was you who led out and brought in
   Israel. Yahweh your God said to you, 'You shall be shepherd of my people Israel, and you shall be prince over my people
   Israel.'" So all the elders of Israel came to the king to Hebron; and David made a covenant with them in Hebron before
-  Yahweh; and they anointed David king over Israel, according to Yahweh's word by Samuel.* (WEB checked at
-  bible-api.com, 2026-12-01)
-- Compare **1 Chronicles 10:14** *(not yet ingested)* — *he turned the kingdom over to David the son of Jesse*, and
-  **1 Chronicles 12:38** — *all the rest also of Israel were of one heart to make David king* (WEB checked).
+  Yahweh; and they anointed David king over Israel, according to Yahweh's word by Samuel.* (stored WEB)
+- Compare [[Saul Died for His Trespass]] — **1 Chronicles 10:14** — *he turned the kingdom over to David the son of Jesse* (stored WEB), and
+  **1 Chronicles 12:38** — *all the rest also of Israel were of one heart to make David king* (stored WEB).
 - [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:4** — *he reigned there seven years and six months*: one of
   the two places in Chronicles (with 29:27) that give David years in Hebron before Jerusalem, and it drops 2 Samuel
   5:5's *over Judah* (ingested 2026-12-14).
@@ -62,7 +61,18 @@ Samuel. The two pages to read together are [[David King over All Israel]] and
 [[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]] and
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]].
 
-Sources: stored WEB 1 Samuel 16:13; 2 Samuel 5:1–5. WEB 1 Chronicles 3:4; 10:14; 11:1–3; 12:38; 29:27 checked at
-bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures
-morphhb), files `2Sam` and `1Chr`, checked 2026-12-01. Whether Chronicles narrates Samuel's anointing of David is
-recalled, not checked.
+Sources: stored WEB 1 Samuel 16:13; 2 Samuel 5:1–5; 1 Chronicles 3:4; 10:14; 11:1–3; 12:38; 29:27.
+Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `2Sam` and `1Chr`,
+checked 2026-12-01.
+
+### 1 Chronicles 11:1–3 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]] the Hebron coronation enters Chronicles' narrative
+directly after [[Saul Died for His Trespass]] (10:14) and fuses straight into the capture of Zion
+(11:4–9) with no regnal formula between them. Stored WEB confirms that 1 Chronicles never narrates
+Samuel's anointing of David (1 Samuel 16:13), that 11:3 is the first of four *according to
+Yahweh's word* clauses in 1 Chronicles (11:3, 10; 12:23; 15:15) and the sole narrative mention of
+[[Samuel]] in the book without *the seer* (contrast 9:22; 26:28; 29:29), and that *prince over my
+people Israel* (11:2) directly answers Chronicles' own genealogical anticipation in
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] (*from him [Judah] came the prince*, 5:2). Source:
+stored WEB 1 Chronicles 5:2; 9:22; 10:14; 11:1–10; 12:23, 38; 15:15; 26:28; 29:27, 29.

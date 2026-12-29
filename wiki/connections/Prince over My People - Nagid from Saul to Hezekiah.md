@@ -17,6 +17,7 @@ tags: [connection]
   he has spoken concerning you, and has appointed you prince over Israel* (stored WEB)
 - [[David King over All Israel]] — **2 Samuel 5:2** — *You will be shepherd of my people Israel, and you will be prince
   over Israel.* (stored WEB)
+- [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:2** — *You shall be shepherd of my people Israel, and you shall be prince over my people Israel* (adding *my people* and answering 1 Chronicles 5:2's *from him [Judah] came the prince*, stored WEB).
 - [[The Ark Brought to the City of David]] — **2 Samuel 6:21** — *before Yahweh, who chose me above your father, and
   above all his house, to appoint me prince over the people of Yahweh, over Israel.* (stored WEB)
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
@@ -114,3 +115,11 @@ your father*, and with the city defended *for my servant David's sake* (20:6). T
 anointed to *save my people out of the hand of the Philistines* (1 Samuel 9:16); the last is told *I will deliver you
 and this city out of the hand of the king of Assyria* (20:6). Isaiah 38:5 lacks the title. See [[Hezekiah's Illness]].
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 11:2 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]], *all Israel* expands 2 Samuel 5:2's *prince over
+Israel* to *prince over my people Israel* (11:2) and ties it explicitly to *Yahweh's word by
+Samuel* (11:3) — directly answering Chronicles' own genealogical anticipation in
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], *For Judah prevailed above his brothers, and from
+him came the prince* (5:2). Source: stored WEB 1 Chronicles 5:2; 11:2–3.

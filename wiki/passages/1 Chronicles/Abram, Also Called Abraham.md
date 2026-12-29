@@ -151,7 +151,7 @@ story begins. See [[Ten Before and Ten After - The Registers of Genesis 5 and Ge
 - **1 Chronicles 1:1–4** — the first run of bare names — [[Adam, Seth, Enosh]]
 - **1 Chronicles 1:17–19** — Shem to Peleg the first time — [[The Sons of Japheth, Ham, and Shem]]
 - **1 Chronicles 1:28–34** — *The sons of Abraham* — [[The Sons of Abraham]]
-- **1 Chronicles 11:4** — *Jerusalem (also called Jebus)* *(not yet ingested)*
+- **1 Chronicles 11:4** — *Jerusalem (also called Jebus)* — [[David Anointed at Hebron and Zion Taken]]
 - **1 Chronicles 16:16; 29:18** — the covenant with Abraham; *the God of Abraham* *(not yet ingested)*
 - **Nehemiah 9:7** — *chose Abram … and gave him the name Abraham* *(not yet ingested)*
 - **Luke 3:34–36** — the same ten in reverse, with a second Cainan *(not yet ingested)*

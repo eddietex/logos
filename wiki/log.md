@@ -43687,3 +43687,83 @@ cited strictly from prior verified WLC notes on [[The Sons of Israel and the Lin
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]], and
 [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. `scripts/link-check.sh` clean
 (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 11.1-9 — David Anointed at Hebron and Zion Taken
+
+Unattended ingest (`/ingest auto`). Created passage page
+[[David Anointed at Hebron and Zion Taken]] (1 Chronicles 11:1–9), opening [[David]]'s reign
+immediately after 10:14 by fusing Hebron (11:1–3) and [[Zion]] (11:4–9) into one continuous
+accession of *all Israel*. Updated thirteen existing connection pages:
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]],
+[[A Covenant Before Yahweh - 1 Samuel 23.18, 2 Samuel 5.3, and 2 Kings 23.3]],
+[[Anointed Three Times - 1 Samuel 16.13, 2 Samuel 2.4, and 2 Samuel 5.3]],
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]],
+[[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]],
+[[The City of a Foreigner - Jebus Passed By for Gibeah]],
+[[Abram Is Abraham - Genesis 17.5, 1 Chronicles 1.27, and Nehemiah 9.7]],
+[[Sheep Without a Shepherd - Numbers 27.17, 1 Kings 22.17, and the Gospels]],
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]],
+[[Prince over My People - Nagid from Saul to Hezekiah]],
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]], and
+[[The Lame in David's House - 2 Samuel 4.4, 5.8, 9.13, and 19.26]].
+Updated cross-references on four earlier passage pages: [[David King over All Israel]],
+[[David Takes Jerusalem]], [[Abram, Also Called Abraham]], and
+[[David's Sons in Hebron and Jerusalem]]. Updated seven existing person pages: [[David]], [[Saul]],
+[[Samuel]], [[The Jebusites]], [[Joab]], [[Zeruiah]], and [[God]]. Updated four existing place
+pages: [[Hebron]], [[Jerusalem]], [[Zion]], and [[Millo (Jerusalem)]]. Updated eleven existing
+theme pages: [[Kingship and Empire]], [[Covenant]], [[Brotherhood]], [[Call and Election]],
+[[Prophecy and Vision]], [[City and Civilization]], [[War]], [[The Nations]], [[Names and Naming]],
+[[The Names of God]], and [[Providence]]. Updated book page [[1 Chronicles]] (box checked, overview
+paragraph, key themes, people, and places). Indexes: [[books/index|Books]] (22 / 52); people (1
+extended in A–E, 3 extended in F–M, 3 extended in N–Z); places (4 extended); themes (11 extended);
+connections (5 extended in A–C, 2 extended in D–H, 1 extended in I–N, 3 extended in O–S, 2
+extended in T–Z); and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 706 passages, 718
+people, 731 places, 88 themes, 1567 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Immediate *all Israel* accession (11:1) vs. 1 Chronicles 3:4, 29:27, and 2 Samuel 2–5.** Moving
+  straight from 10:14 (*turned the kingdom over to David*) to 11:1 (*all Israel gathered themselves
+  to David to Hebron*) omits Ishbosheth's two-year reign, the civil war, and 2 Samuel 5:4–5's
+  regnal summary (*seven years and six months* in Hebron over Judah, *thirty-three years* in
+  Jerusalem), even though 1 Chronicles 3:4 already recorded *seven years and six months* in Hebron
+  (dropping *over Judah*) and 29:27 will give *seven years*.
+- **When Joab became commander (11:6 vs. 2 Samuel 2:13).** Chronicles makes the capture of Zion the
+  occasion on which [[Joab]] wins command (*went up first, and was made chief*, 11:6, then
+  *repaired* / *revived* *the rest of the city*, 11:8), whereas 2 Samuel 5:6–10 never names him and
+  2 Samuel 2:13 already shows him commanding David's servants at Gibeon.
+- **Omission of the blind and the lame, watercourse, and proverb (11:5–6 vs. 2 Samuel 5:6, 8).**
+  Chronicles keeps only *You will not come in here* and drops the Jebusites' taunt about *the blind
+  and the lame*, David's order on the *ṣinnôr* (*watercourse*), the Ketiv/Qere on *hated by David's
+  soul*, and the proverb (*The blind and the lame can't come into the house*).
+- **Unnarrated promise tied to Samuel (11:2–3 vs. 2 Samuel 5:2–3).** 11:3 adds *according to
+  Yahweh's word by Samuel* (first of four *according to Yahweh's word* clauses in 1 Chronicles:
+  11:3, 10; 12:23; 15:15) without narrating 1 Samuel 16, and names [[Samuel]] without *the seer*
+  (unique outside Levi's genealogy at 6:28, 33; contrast 9:22; 26:28; 29:29), while *prince over my
+  people Israel* (11:2) directly answers Chronicles' own genealogical notice at 5:2.
+- **City naming, Millo, and divine titles (11:2–9 vs. 2 Samuel 5:2–10).** *Jerusalem (also called
+  Jebus)* matches 1:27's *hûʾ*/*hîʾ* gloss and revives *Jebus* (otherwise only Judges 19:10–11);
+  11:5 and 11:8 are the sole occurrences of *Zion* and *Millo* in stored WEB 1 Chronicles; plural
+  *therefore they called it David's city* (11:7) replaces 2 Samuel 5:9's singular *David … called
+  it*; *from Millo even around* + Joab repairing replaces *from Millo and inward*; *Yahweh your
+  God* (11:2) adds *your God*; and *Yahweh of Armies* (11:9, first of three in 1 Chronicles,
+  alongside 17:7, 24) shortens 2 Samuel 5:10's *Yahweh, the God of Armies* in only the second
+  personal *was with him* notice in 1 Chronicles (after Phinehas at 9:20).
+
+Judgment calls: boundary 11:1–9 and title *David Anointed at Hebron and Zion Taken* kept as planned
+on [[1 Chronicles]]; checked against all passage pages with no collision. Every person (7) and
+place (4) touched already had a wiki page, and both halves of the pericope already had dedicated
+parallel connection pages ([[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]), alongside eleven existing
+thread/thematic/tension connection pages; all thirteen were updated rather than creating redundant
+connection pages. Collective *all Israel* and *all the elders of Israel* remain without individual
+person pages.
+
+Sources: stored WEB 1 Chronicles 1:14, 27; 2:16; 3:4; 5:2; 6:28, 33; 9:20, 22; 10:14; 11:1–10;
+12:23, 38; 13:13; 15:1, 15, 29; 17:6–7, 24; 21:15, 18, 28; 26:28; 29:27, 29; 1 Samuel 16:1–13;
+18:13, 16; 25:1; 2 Samuel 2:1–13; 3:1; 5:1–16; 7:7–8; 8:16; 9:13; Joshua 15:63; 18:28; Judges 1:8,
+21; 19:10–12. WLC and Septuagint were not newly consulted in this pass; Hebrew forms cited strictly
+from prior verified WLC notes on [[Abram, Also Called Abraham]],
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]], and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. `scripts/link-check.sh` clean
+(baseline 49 not-yet-started book pages).

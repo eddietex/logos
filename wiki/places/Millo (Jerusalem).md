@@ -64,11 +64,23 @@ built from and Solomon built is the place of a king's murder; what the *house* w
 it — the text does not say. *Silla* is a hapax; see [[Silla]]. Source: stored WEB Judges 9:6, 20; 2 Kings 12:20.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *From Millo even around* — 1 Chronicles 11:8
+
+Now ingested in [[David Anointed at Hebron and Zion Taken]], supplying the sole occurrence of
+*Millo* in stored WEB 1 Chronicles: *He built the city all around, from Millo even around; and Joab
+repaired the rest of the city* (11:8). Where 2 Samuel 5:9 says David built *from Millo and inward*,
+Chronicles writes *from Millo even around* and adds [[Joab]] *repairing* (Hebrew *yəḥayyeh*,
+*revived*) *the rest of the city*. See
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB 2 Samuel
+5:9; 1 Chronicles 11:8.
+
 ## Appears in
 - [[David Takes Jerusalem]] — 2 Samuel 5:9; *David built around from Millo and inward*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15, 24; built by the levy; *Then he built Millo*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:27; *Solomon built Millo, and repaired the breach of his father David's city*.
 - [[The End of Joash's Reign]] — 2 Kings 12:20; *struck Joash at the house of Millo*.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:8; *He built the city all around,
+  from Millo even around; and Joab repaired the rest of the city* (sole *Millo* in 1 Chronicles).
 
 ## Related places
 - [[Zion]] — *the stronghold of Zion*, *David's city*, which David builds around from the Millo (5:7, 9)
@@ -83,3 +95,5 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 - Strengthened by Hezekiah (2 Chronicles 32:5) — not yet ingested.
 - Solomon builds Millo and closes the breach of David's city, the occasion of Jeroboam's revolt — 1 Kings 11:27,
   [[Ahijah's Torn Garment]]
+- In Chronicles, David builds *the city all around, from Millo even around*, while Joab repairs
+  (*revives*) the rest of the city — 1 Chronicles 11:8, [[David Anointed at Hebron and Zion Taken]]

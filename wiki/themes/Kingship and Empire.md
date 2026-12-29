@@ -2151,6 +2151,23 @@ war). See [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]] a
 [[Three Accounts of Saul's Death - 1 Samuel 31, 2 Samuel 1, and 1 Chronicles 10]]. Source: stored
 WEB 1 Chronicles 9:40–44; 10:1–14; 1 Samuel 31:6; 2 Samuel 2:8–10.
 
+### *All Israel* crowns David and takes Zion — 1 Chronicles 11:1–9
+
+Directly after 10:14 turns the kingdom to David, [[David Anointed at Hebron and Zion Taken]]
+fuses Hebron and Jerusalem into one nine-verse accession of *all Israel* — omitting Ishbosheth's
+reign, the civil war, and 2 Samuel 5:4–5's regnal summary (already given at 3:4 without *over
+Judah*). *All Israel* invokes kinship (*bone and flesh*), past military leadership (*even when
+Saul was king*), and *Yahweh your God*'s promise (*shepherd of my people Israel*, *prince over my
+people Israel* — directly answering 5:2's Judahite *prince*), before *all the elders* covenant
+*before Yahweh* and anoint David *according to Yahweh's word by Samuel* (11:1–3, David's sole
+narrated anointing in Chronicles). Then *David and all Israel* (not *the king and his men*) take
+*the stronghold of Zion*, [[Joab]] wins *chief* by striking the Jebusites first (11:6, tension
+with 2 Samuel 2:13 flagged), *they* call the stronghold *David's city*, and David grows greater
+and greater *for Yahweh of Armies was with him* (11:4–9). See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[The Stronghold of Zion - 2 Samuel 5.6-10 and 1 Chronicles 11.4-9]]. Source: stored WEB
+1 Chronicles 3:4; 5:2; 10:14; 11:1–9; 2 Samuel 2:13; 5:1–10.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2580,6 +2597,9 @@ WEB 1 Chronicles 9:40–44; 10:1–14; 1 Samuel 31:6; 2 Samuel 2:8–10.
   his house died together*.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:1–14; Saul's kingship ends (*all his house died
   together*, 10:6) and Yahweh turns the kingdom over to *David the son of Jesse* (10:14).
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9; *all Israel* anoints David at
+  Hebron (*shepherd* and *prince*, *according to Yahweh's word by Samuel*) and captures Zion with
+  him, making [[Joab]] *chief* as David grows greater with *Yahweh of Armies*.
 
 ## Related themes
 

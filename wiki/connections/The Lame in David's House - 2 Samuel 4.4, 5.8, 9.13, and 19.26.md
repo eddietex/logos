@@ -84,3 +84,11 @@ done his feet*) … *from the day the king departed* (19:24). His charge against
 (19:27), the piel of *rāgal*, a verb formed from *regel*, *foot*; elsewhere in Samuel it is *to spy* (10:3; 15:10).
 The lame man *footed* against, as WEB's *slandered* cannot show. The ruling (19:29) is now ingested: David divides the
 land between them, and Mephibosheth answers *let him take all* (19:30). See [[Shimei and Mephibosheth Meet the King]]. Source: stored WEB 2 Samuel 19:9–30. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+
+### 1 Chronicles 11:4–9 now ingested — the blind and lame omitted
+
+In [[David Anointed at Hebron and Zion Taken]], Chronicles retells the capture of Zion without
+*the blind and the lame*, without the *ṣinnôr* (*watercourse*), and without the proverb *The blind
+and the lame can't come into the house* (11:5–6) — keeping only *You will not come in here* and
+putting [[Joab]]'s rise as *chief* in place of 2 Samuel 5:8. Source: stored WEB 2 Samuel 5:6, 8;
+1 Chronicles 11:4–6.

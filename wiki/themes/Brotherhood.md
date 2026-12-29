@@ -624,6 +624,16 @@ across two brothers, *Azel* (six sons, 8:38) and *Eshek his brother* (father of 
 archers, 8:39–40), chapter 9 stops at Azel without naming Eshek. Source: stored WEB 1 Chronicles
 8:32, 38–40; 9:36, 38–44.
 
+### *Behold, we are your bone and your flesh* — 1 Chronicles 11:1
+
+Opening David's reign in [[David Anointed at Hebron and Zion Taken]], *all Israel* gathers to David
+at Hebron with the kinship formula: *Behold, we are your bone and your flesh* (11:1). Where 2
+Samuel 5:1 puts those words in the mouth of the northern *tribes of Israel* reconciling after civil
+war, Chronicles places them on the lips of *all Israel* together — the sole occurrence of the *bone
+and flesh* formula in stored WEB 1 Chronicles. See
+[[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB
+2 Samuel 5:1; 1 Chronicles 11:1.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -793,6 +803,8 @@ archers, 8:39–40), chapter 9 stops at Azel without naming Eshek. Source: store
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:36, 38; Mikloth and Shimeam live *with their brothers
   in Jerusalem, near their brothers* (repeating 8:32 without 8:39's *Eshek*), while *Kish* and
   *Ner* stand as brothers under [[Jeiel (father of Gibeon)]] three verses before 9:39.
+- [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1; *all Israel* gathers to David at
+  Hebron declaring *Behold, we are your bone and your flesh* (sole occurrence in 1 Chronicles).
 
 ## Related themes
 

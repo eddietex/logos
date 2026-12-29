@@ -117,3 +117,11 @@ saw *these have no master … return … in peace* (22:17); the army goes home, 
 (22:37). The king had been held up in his chariot until evening, *facing the Syrians* (22:35), so that the flock did not
 scatter while he lived. Source: stored WEB 1 Kings 22:17, 35–37. WEB Isaiah 13:14 checked at bible-api.com
 (`translation=web`), 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 11:2 now ingested
+
+In [[David Anointed at Hebron and Zion Taken]], *all Israel* repeats the causative pair (*it was
+you who led out and brought in Israel*) directly before *Yahweh your God said to you, "You shall be
+shepherd of my people Israel, and you shall be prince over my people Israel"* (11:2, adding *your
+God* and *my people* against 2 Samuel 5:2). In stored WEB 1 Chronicles, *shepherd* occurs only here
+(11:2) and in Nathan's oracle (17:6). Source: stored WEB 1 Chronicles 11:2; 17:6.
