@@ -5519,6 +5519,10 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   in his name*, gives rest to his people and *dwells in Jerusalem forever* (sole exact phrase in
   stored WEB), and receives morning-and-evening praise and continual Sabbath, new-moon, and feast
   offerings.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:5, 19; *princes of God* (sole
+  phrase in stored WEB, 24:5), *Yahweh's house*, and *Yahweh, the God of Israel* (7th of 9 in 1
+  Chronicles, 24:19) — holding *Yahweh* until the closing rubric that grounds David's twenty-four
+  courses in the ordinance commanded to Aaron.
 
 ## Related people
 

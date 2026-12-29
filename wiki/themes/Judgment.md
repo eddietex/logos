@@ -2286,6 +2286,10 @@ Source: stored WEB 1 Chronicles 2:3; 10:13–14; 1 Samuel 31:1–13.
   judgments (*three years of famine*, *three months* before *the sword of your enemies*, *three
   days the sword of Yahweh, even pestilence … and Yahweh's angel destroying*); 70,000 fall; and
   the destroying angel stands over Jerusalem with a *drawn sword*.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:5; sixteen Eleazarite and eight
+  Ithamarite priestly houses *divided impartially by drawing lots* (sole *impartially* and
+  *drawing lots* in stored WEB) so that equally titled *princes of the sanctuary, and princes of
+  God* are ordered without favoritism.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

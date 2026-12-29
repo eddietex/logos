@@ -900,6 +900,23 @@ close, *Yahweh brought the fear of him on all nations* (14:17). See
 [[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
 stored WEB 2 Samuel 5:12, 24; 1 Chronicles 14:2, 15, 17.
 
+### Impartial lots ordering the twenty-four priestly courses (1 Chronicles 24:5–18)
+
+In [[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:5–18), Chronicles uses the sacred
+lot not to detect hidden guilt (Joshua 7; 1 Samuel 14) or divide territory (Joshua 14–19), but to
+settle permanent temple scheduling without factional privilege. Because *there were princes of the
+sanctuary, and princes of God, both of the sons of Eleazar, and of the sons of Ithamar*, David,
+Zadok, and Ahimelech divide the sixteen Eleazarite and eight Ithamarite houses *impartially by
+drawing lots* (24:5 — sole *impartially* and *drawing lots* in stored WEB), launching Chronicles'
+sevenfold cluster of temple-organization lots (24:5, 7, 31; 25:8–9; 26:13–14). Putting the order
+of the twenty-four shifts into the lot — Proverbs 16:33 and 18:18 made liturgical — lets Yahweh's
+decision stand behind a calendar still running in Luke 1:5–9, where Zechariah of the eighth course
+(*Abijah*) receives the incense duty by lot. See
+[[The Lot Is Cast into the Lap - Proverbs 16.33 and the Casting of Lots]] and
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]]. Source:
+stored WEB Proverbs 16:33; 18:18; 1 Chronicles 24:1–19; Luke 1:5–9 checked at bible-api.com
+(`translation=web`), 2026-12-29.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1160,6 +1177,10 @@ stored WEB 2 Samuel 5:12, 24; 1 Chronicles 14:2, 15, 17.
   that which seems good to him*) is chapter 19's sole verse naming *God* or *Yahweh*, the first of
   three *courageous* uses in 1 Chronicles (ahead of 22:13; 28:20), and the second and final *seems
   good* (after 13:2). See [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]].
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:5–18; Eleazar's sixteen and
+  Ithamar's eight priestly houses *divided impartially by drawing lots* (sole *impartially* and
+  *drawing lots* in stored WEB), inaugurating Chronicles' seven temple-organization lots and the
+  twenty-four-course rotation still standing in Luke 1:5–9.
 
 ## Related themes
 

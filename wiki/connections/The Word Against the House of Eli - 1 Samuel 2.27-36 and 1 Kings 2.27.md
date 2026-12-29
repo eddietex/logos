@@ -53,11 +53,15 @@ Abiathar.
 **Shiloh named in Kings.** 1 Kings 2:27 locates the original word *concerning the house of Eli in Shiloh*,
 though 1 Samuel 2 does not name the place of the oracle; it is implied by Eli's seat at Shiloh (1:9).
 
-**Ithamar and Eleazar.** 1 Chronicles 24:3 sets *Zadok of the sons of Eleazar* beside *Ahimelech of the
-sons of Ithamar* (WEB checked). If Eli's house is Ithamar's, Abiathar's removal moves the priesthood from
-Ithamar's line to Eleazar's, the line of Phinehas's *covenant of an everlasting priesthood* (Numbers
-25:13). Neither Samuel nor Kings draws that conclusion; it is assembled from Chronicles and reported as an
-inference.
+**Ithamar and Eleazar.** [[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:3, stored
+WEB) sets *Zadok of the sons of Eleazar* beside *Ahimelech of the sons of Ithamar* (titled
+*Ahimelech the son of Abiathar* at 24:6) — the sole verse in Scripture explicitly tying Ahimelech
+to Ithamar. If Eli's house is Ithamar's, Abiathar's removal moves the priesthood from Ithamar's
+line to Eleazar's, the line of Phinehas's *covenant of an everlasting priesthood* (Numbers 25:13).
+Neither Samuel nor Kings draws that conclusion; Chronicles itself never narrates either the oracle
+against Eli or Solomon's banishment of Abiathar, instead giving Ithamar's eight courses equal
+honor as *princes of the sanctuary, and princes of God* (24:5). The link is assembled across books
+and reported as an inference.
 
 **The sign, as narrated.** At 4:11 the sign falls word for word: both sons die, and on one day. The chapter
 adds two details the oracle implied but did not state. Eli dies *for he was an old man, and heavy* (4:18):

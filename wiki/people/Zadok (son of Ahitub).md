@@ -186,6 +186,15 @@ See [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42,
 and [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]]. Source: stored WEB
 1 Chronicles 15:11; 16:37–42; Exodus 29:38–42; Numbers 28:1–8.
 
+In [[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:3–6), Chronicles explicitly places
+*Zadok of the sons of Eleazar* beside *Ahimelech of the sons of Ithamar* (24:3) and titles him
+*Zadok the priest* beside *Ahimelech the son of Abiathar* (24:6) as they join [[David]] in
+dividing the twenty-four priestly courses (16 Eleazar, 8 Ithamar) *impartially by drawing lots*
+before *the king, the princes*, and the priestly and Levitical household heads. See
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]] and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]]. Source: stored WEB 1
+Chronicles 24:1–19.
+
 ## Timeline / key events
 - Arrives at Hebron as *a young man mighty of valor* with twenty-two captains of his father's
   house behind [[Jehoiada (leader of Aaron's house)]] to make David king — 1 Chronicles 12:28,
@@ -244,6 +253,9 @@ and [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]]. Sour
   absent).
 - [[David's Victories over the Nations]] — 1 Chronicles 18:16; *Zadok the son of Ahitub, and
   Abimelech the son of Abiathar, were priests* in David's court roster.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:3, 6; *Zadok of the sons of
+  Eleazar* and *Zadok the priest*, presiding with David and *Ahimelech of the sons of Ithamar*
+  over the impartial lot division of the twenty-four priestly courses.
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

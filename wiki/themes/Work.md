@@ -1228,6 +1228,10 @@ Chronicles 2:55; 4:14, 21, 23.
   carrying the *tabernacle* to *the work of the service of Yahweh's house* — courts, rooms, baking
   *unleavened wafers* and *that which is baked in the pan*, and keeping *all measurements of
   quantity and size* (sole *measurements* and *quantity* in 1 Chronicles, 23:29).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:3, 6, 19; twenty-four rotating
+  shifts framed by *their ordering in their service* (sole two *ordering* uses in stored WEB),
+  recorded by *Shemaiah the son of Nethanel the scribe, who was of the Levites* (sole Levite
+  *scribe* in stored WEB, 24:6).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

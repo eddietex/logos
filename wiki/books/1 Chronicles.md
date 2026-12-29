@@ -1109,6 +1109,27 @@ praise, Sabbath/new-moon/feast burnt offerings (tension with 6:49 flagged), and 
 [[The Bread of the Presence - David's Hunger and Matthew 12]], and
 [[Inheritance Kept Within the Tribe - Zelophehad's Daughters and the Jubilee]].
 
+In [[The Twenty-Four Courses of the Priests]] (24:1–19), Chronicles moves from the Levites to
+*the divisions of the sons of Aaron*, framed by the sole two occurrences of *ordering* in stored
+WEB (*their ordering in their service*, 24:3, 19). Because *Nadab and Abihu died before their
+father, and had no children* (24:2 — echoing Numbers 3:4 while omitting *strange fire*),
+[[Eleazar (son of Aaron)]] and [[Ithamar]] *executed the priest's office* (2nd/final use of the
+phrase in stored WEB, with 6:10). Acting with *Zadok of the sons of Eleazar* and *Ahimelech of
+the sons of Ithamar* (24:3 — the sole verse linking Ahimelech's house to Ithamar; 24:6 writes
+*Ahimelech the son of Abiathar*, matching 2 Samuel 8:17 against 18:16's *Abimelech* and 1 Samuel
+22:20), [[David]] divides Eleazar's *sixteen* fathers' houses and Ithamar's *eight* *impartially
+by drawing lots* (24:4–5 — both branches titled *princes of the sanctuary, and princes of God*,
+sole phrases in stored WEB; the arithmetic tension between 16:8 and 24:6's *one … and one* draw
+is flagged without harmonizing). The sole Levite *scribe* in stored WEB (*Shemaiah the son of
+Nethanel*, 24:6) records the twenty-four lots from *Jehoiarib* (1st) and *Abijah* (8th — still
+serving in Luke 1:5–9) to *Maaziah* (24th), and *Yahweh, the God of Israel* (7th of 9, withheld
+until 24:19) seals the royal lottery as *the ordinance given to them by Aaron their father*
+(3rd/final *ordinance* in 1 Chronicles). See
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]],
+[[The Lot Is Cast into the Lap - Proverbs 16.33 and the Casting of Lots]],
+[[Nadab, Abihu, and the Guarded Entry - Leviticus 10 and 16]], and
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -1191,7 +1212,7 @@ merge, or reorder them freely.
 
 - [x] [[David Prepares for the House]] — 1 Chronicles 22:2–19
 - [x] [[The Divisions of the Levites]] — 1 Chronicles 23:1–32
-- [ ] The Twenty-Four Courses of the Priests — 1 Chronicles 24:1–19
+- [x] [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:1–19
 - [ ] The Rest of the Sons of Levi — 1 Chronicles 24:20–31
 - [ ] The Singers Who Prophesied — 1 Chronicles 25:1–31
 - [ ] The Divisions of the Gatekeepers — 1 Chronicles 26:1–19
@@ -1553,6 +1574,14 @@ merge, or reorder them freely.
   measurements, morning/evening *thank and praise*, Sabbath/new-moon/set-feast burnt offerings
   (tension with 6:49 flagged), and the threefold *duty* of *the Tent of Meeting* (3rd/final) and
   *the holy place* (2nd/final)
+- [[Priesthood]], [[Providence]], [[Holiness]], [[Law and Obedience]], and [[Work]] — twenty-four
+  rotating priestly courses (*ordering* inclusio, 24:3, 19 — sole two uses in stored WEB), split
+  16:8 between [[Eleazar (son of Aaron)]] and [[Ithamar]] after Nadab and Abihu *died before their
+  father, and had no children* (24:2, omitting *strange fire*), *divided impartially by drawing
+  lots* (24:5 — sole *impartially*, *drawing lots*, *princes of the sanctuary*, and *princes of
+  God* in stored WEB), recorded by the sole Levite *scribe* in stored WEB (24:6), and sealed by
+  *Yahweh, the God of Israel* (7th of 9, 24:19) as *the ordinance given to them by Aaron their
+  father* (3rd/final *ordinance* in 1 Chronicles)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1867,6 +1896,14 @@ merge, or reorder them freely.
   Levites, 23:13–17), and [[Merari]] (*Mahli*, *Mushi*, double *Mahli*, and sonless *Eleazar*'s
   daughters marrying their cousins *the sons of Kish*, 23:21–23) — Levitical reorganization
   (23:1–32)
+- [[Aaron]] (*the divisions of the sons of Aaron* and *the ordinance given to them by Aaron their
+  father*, 24:1, 19), [[Nadab (son of Aaron)]] and [[Abihu]] (*died before their father, and had
+  no children*, 24:1–2), [[Eleazar (son of Aaron)]] (16 houses) and [[Ithamar]] (8 houses, 24:1–6),
+  [[David]], [[Zadok (son of Ahitub)]] (*of the sons of Eleazar*, 24:3, 6),
+  [[Ahimelech (son of Abiathar)]] (*of the sons of Ithamar* and *son of Abiathar*, 24:3, 6),
+  [[Abiathar]] (patronymic, 24:6), Levite scribe *Shemaiah the son of Nethanel* (sole Levite
+  *scribe* in stored WEB, 24:6), and the twenty-four lot-drawn priestly course heads (*Jehoiarib*
+  through *Abijah* [8th] to *Maaziah* [24th], 24:7–18) — priestly courses (24:1–19)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],

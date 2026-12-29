@@ -658,6 +658,15 @@ brothers* (23:28, 32; tension with 23:31's *burnt offerings* vs. 6:49 flagged). 
 Chronicles 6:1–15, 49–60; 12:26–28; 15:4, 11, 14, 24; 23:13–14, 28, 31–32; Numbers 10:8;
 Deuteronomy 10:8.
 
+In [[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:1–19), *the divisions of the sons
+of Aaron* frame the entire temple priesthood: after Nadab and Abihu die childless before him,
+[[Eleazar (son of Aaron)]] (16 houses) and [[Ithamar]] (8 houses) are divided *impartially by
+drawing lots* into twenty-four courses, and the closing rubric credits the whole royal lottery to
+*the ordinance given to them by Aaron their father, as Yahweh, the God of Israel, had commanded
+him* (24:19 — 3rd/final *ordinance* in 1 Chronicles). See
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]]. Source:
+stored WEB 1 Chronicles 24:1–19.
+
 ## Timeline / key events
 
 - Exodus 35:1–29 — Still named as priest in the public garment commission after the calf. See [[The Freewill Offering]].
@@ -1016,6 +1025,9 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
   forever* to sanctify the most holy things, burn incense, minister, and *bless in his name,
   forever* (narrowing Deuteronomy 10:8 while Moses' sons remain ordinary Levites), and waited upon
   by the reorganized Levites.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:1, 19; *the divisions of the sons
+  of Aaron* organized by lot into twenty-four courses *according to the ordinance given to them by
+  Aaron their father, as Yahweh, the God of Israel, had commanded him*.
 
 ## Related people
 

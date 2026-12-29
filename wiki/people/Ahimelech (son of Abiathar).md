@@ -39,12 +39,17 @@ bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Timeline / key events
 - Priest with Zadok in David's court — 2 Samuel 8:17, [[David's Victories and Officials]]
-- Named with Zadok before David at the division of the priests — 1 Chronicles 24:6 *(not yet ingested)*
+- Named as *Ahimelech of the sons of Ithamar* and *Ahimelech the son of Abiathar* beside *Zadok
+  the priest* before David at the impartial lot division of the twenty-four priestly courses — 1
+  Chronicles 24:3, 6, [[The Twenty-Four Courses of the Priests]]
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Ahimelech the son of Abiathar*, priest.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:16; *Abimelech the son of Abiathar*,
   priest beside Zadok (diverging from 24:3, 6, 31's *Ahimelech*).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:3, 6; *Ahimelech of the sons of
+  Ithamar* (sole canonical verse linking Ahimelech to Ithamar) and *Ahimelech the son of
+  Abiathar* overseeing the 16:8 lottery with David and Zadok.
 
 ## Related people
 - [[Abiathar]] — his father by this verse; or the same pair with the names inverted

@@ -2395,6 +2395,10 @@ Joshua 1:7–8; 1 Kings 2:3; 1 Chronicles 16:40; 22:10, 12–13, 19; 28:7–8.
   tabernacle portage has ended (23:24–27), and burnt offerings are offered *in number according to
   the ordinance concerning them* as Levites *keep the duty* of the Tent, the holy place, and the
   sons of Aaron (23:31–32 — closing out all three final *duty* uses in 1 Chronicles).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:19; the twenty-four-course lottery
+  is sealed *according to the ordinance given to them by Aaron their father, as Yahweh, the God
+  of Israel, had commanded him* (3rd and final *ordinance* in 1 Chronicles, holding Davidic
+  reorganization and Aaronic divine command together without reconciling them).
 
 ## Related themes
 

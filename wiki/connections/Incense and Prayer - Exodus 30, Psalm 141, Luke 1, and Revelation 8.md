@@ -70,8 +70,13 @@ See [[The Furnishings Made]]. Source: the cited Exodus verses checked in local r
   not answer in the verse.
 - The exclusiveness of the Exodus incense is the other side of the thread. See
   [[Strange Incense - Exodus 30.9, Leviticus 10, Numbers 16, and Uzziah]].
+- Zechariah's incense lot in Luke 1:5, 8–9 sits directly inside the eighth priestly course
+  (*Abijah*) established by lot in [[The Twenty-Four Courses of the Priests]] (1 Chronicles
+  24:5–10). See
+  [[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]].
 - See also [[A Pleasing Aroma]] and [[Prayer]].
 
 All WEB quotations from Psalms, Malachi, Luke, and Revelation were fetched from bible-api.com,
-`translation=web`, on 2026-10-23; Exodus is quoted from `raw/bible/Exodus.md`. The Hebrew of Exodus
-30:8 was read in MAM through Sefaria. The Greek of Luke and Revelation was not checked.
+`translation=web`, on 2026-10-23 (Luke 1:5–9 re-verified 2026-12-29); Exodus and 1 Chronicles are
+quoted from `raw/bible/Exodus.md` and `raw/bible/1 Chronicles.md`. The Hebrew of Exodus 30:8 was
+read in MAM through Sefaria. The Greek of Luke and Revelation was not checked.

@@ -45337,3 +45337,79 @@ Sources: stored WEB Genesis 35:29; Exodus 6:16–25; 29:38–42; Leviticus 24:5�
 1 Kings 1–2; Job 42:17; 1 Chronicles 6:1–81; 9:14–34; 15:1–24; 16:4–42; 22:1–19; 23:1–32; 24:20–30;
 26:21–29; 29:8, 22, 28–29.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 24.1-19 — The Twenty-Four Courses of the Priests
+
+Unattended `/ingest auto` pass.
+
+Created (2):
+- Passage: [[The Twenty-Four Courses of the Priests]]
+  (`wiki/passages/1 Chronicles/The Twenty-Four Courses of the Priests.md`)
+- Connection:
+  [[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]]
+
+Revised (37):
+- Book (1): [[1 Chronicles]] (41 / 52 pericopes)
+- People (10): [[Aaron]], [[Nadab (son of Aaron)]], [[Abihu]], [[Eleazar (son of Aaron)]],
+  [[Ithamar]], [[David]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]], [[Abiathar]],
+  [[God]]
+- Themes (10): [[Priesthood]], [[Providence]], [[Holiness]], [[The Dwelling of God]],
+  [[Law and Obedience]], [[Kingship and Empire]], [[Judgment]], [[Life and Death]],
+  [[The Names of God]], [[Work]]
+- Connections (7): [[The Lot Is Cast into the Lap - Proverbs 16.33 and the Casting of Lots]],
+  [[Nadab, Abihu, and the Guarded Entry - Leviticus 10 and 16]],
+  [[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]],
+  [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+  [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]],
+  [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+  [[Incense and Prayer - Exodus 30, Psalm 141, Luke 1, and Revelation 8]]
+- Indexes & dashboard (9): `wiki/index.md` (`725 passages · 723 people · 731 places · 88 themes ·
+  1586 connections`), `wiki/books/index.md`, `wiki/people/People Index A-E.md`,
+  `wiki/people/People Index F-M.md`, `wiki/people/People Index N-Z.md`, `wiki/themes/index.md`,
+  `wiki/connections/Connections Index D-H.md`, `wiki/connections/Connections Index I-N.md`,
+  `wiki/connections/Connections Index T-Z.md`
+
+Key observations and recorded tensions (kept without harmonizing):
+- **Nadab and Abihu's childless death without *strange fire* (24:2 vs. Leviticus 10:1–2; Numbers
+  3:4; 26:61).** *But Nadab and Abihu died before their father, and had no children: therefore
+  Eleazar and Ithamar executed the priest's office* (sole *died before their father* in stored
+  WEB; joining Numbers 3:4 and 1 Samuel 1:2 for *had no children*; 2nd/final *executed the
+  priest's office* with 6:10), omitting *strange fire* to focus purely on why the priesthood
+  descends through Eleazar and Ithamar.
+- **Sixteen vs. eight houses and the 1:1 draw wording (24:4–6).** Framed by the sole two
+  occurrences of *ordering* in stored WEB (24:3, 19), Eleazar yields *sixteen* houses and Ithamar
+  *eight*, both titled *princes of the sanctuary, and princes of God* (sole exact phrases in
+  stored WEB; 3rd of 4 *sanctuary* uses in 1 Chronicles) and *divided impartially by drawing lots*
+  (sole *impartially* and *drawing lots* in stored WEB). WEB verse 6's *one fathers' house being
+  taken for Eleazar, and one taken for Ithamar* stands in arithmetic tension with the 16:8 ratio
+  (against Septuagint witnesses reading 2:1) and is recorded without emending.
+- ***Ahimelech the son of Abiathar* and the house of Ithamar (24:3, 6 vs. 1 Samuel 22:20; 2 Samuel
+  8:17; 20:25; 1 Kings 2:26–27; 1 Chronicles 18:16).** 24:3 is the sole canonical verse explicitly
+  identifying *Ahimelech* as *of the sons of Ithamar* beside *Zadok of the sons of Eleazar*; 24:6
+  reads *Ahimelech the son of Abiathar* (matching 2 Samuel 8:17 against 18:16's *Abimelech* and 1
+  Samuel 22:20's inverted patronymic), and Chronicles grants Ithamar's eight courses equal rank
+  without narrating Eli's oracle or Abiathar's banishment.
+- **First Levite *scribe*, royal lottery under Aaron's ordinance, and post-exilic/Luke 1
+  continuity (24:6–19).** *Shemaiah the son of Nethanel the scribe, who was of the Levites* (24:6)
+  is the sole Levite *scribe* in stored WEB (shifting *scribe* from court secretaries toward 2
+  Chronicles 34:13 and Ezra 7:6). *Yahweh* is withheld until 24:19 (*Yahweh's house*; *Yahweh, the
+  God of Israel*, 7th of 9), which credits the Davidic lottery to *the ordinance given to them by
+  Aaron their father* (3rd/final *ordinance* in 1 Chronicles; compare 2 Chronicles 8:14's
+  *ordinance of David*). Twenty-four courses (*twenty-fourth* matching only 25:31 in stored WEB)
+  stand beside 1 Chronicles 9:10–12 (five shared names), Ezra 2:36–39 (four returning families),
+  Nehemiah 12:1–7 (twenty-two chiefs), and Luke 1:5–9 (Zacharias *of the priestly division of
+  Abijah*, the 8th lot, burning incense by lot).
+
+Judgment calls: boundary 24:1–19 and title *The Twenty-Four Courses of the Priests* kept as
+planned on [[1 Chronicles]] with no title collision; no geographical place is named in 24:1–19;
+single-verse Levite scribe *Shemaiah the son of Nethanel* and the twenty-four roster-only course
+heads (*Jehoiarib*–*Maaziah*) receive no separate person pages (matching chapters 6, 9, 15, and
+23). [[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]]
+created as a new connection page tracing the twenty-four divisions into the New Testament.
+
+Sources: stored WEB Numbers 3:1–4; 26:60–61; 1 Samuel 1:2; 22:20; 2 Samuel 8:17; 20:25; 1 Kings
+2:26–27, 35; 4:4; 2 Kings 11:5–9; 1 Chronicles 6:1–10; 9:10–13; 15:13; 18:16; 23:1–32; 24:1–19,
+31; 25:9–31; 27:32; 29:22. Un-ingested WEB verses checked at bible-api.com (`translation=web`),
+2026-12-29: 2 Chronicles 8:14; 23:8; 31:2; 34:13; Ezra 2:36–39; Nehemiah 12:1–7; Luke 1:5–9;
+Revelation 4:4.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

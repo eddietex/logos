@@ -176,8 +176,12 @@ Abiathar enters 1 Chronicles for the first of only four mentions in the book (15
 27:34) in [[The Levites Prepare to Carry the Ark]]: *David called for Zadok and Abiathar the
 priests* alongside the six Levitical chiefs to *Sanctify yourselves* and bring up *the ark of
 Yahweh, the God of Israel* according to the ordinance after Uzza's death (15:11–14). As in 2 Samuel
-and 1 Kings, Zadok is named first and Abiathar second. Source: stored WEB 1 Chronicles 6:1–15;
-12:27–28; 15:11–14; 18:16; 24:6; 27:34.
+and 1 Kings, Zadok is named first and Abiathar second. In
+[[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:3, 6), Abiathar appears only in his
+son's patronymic (*Ahimelech the son of Abiathar*, 24:6 — matching 2 Samuel 8:17 against 1 Samuel
+22:20 and 1 Chronicles 18:16's *Abimelech*), while 24:3 explicitly anchors Ahimelech — and by
+inference Abiathar and [[Eli]]'s house — in *the sons of Ithamar* beside *Zadok of the sons of
+Eleazar*. Source: stored WEB 1 Chronicles 6:1–15; 12:27–28; 15:11–14; 18:16; 24:3, 6; 27:34.
 
 ## Timeline / key events
 - Escapes the slaughter of the priests at Nob, flees to David, and is taken under his protection — 1 Samuel 22:20–23,
@@ -227,6 +231,9 @@ and 1 Kings, Zadok is named first and Abiathar second. Source: stored WEB 1 Chro
 - [[David's Victories over the Nations]] — 1 Chronicles 18:16; named only as the father of
   *Abimelech the son of Abiathar*, priest beside Zadok (second of four mentions in 1 Chronicles;
   name tension with 1 Samuel 22:20 and 1 Chronicles 24:6 recorded).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:6; named in his son's patronymic
+  (*Ahimelech the son of Abiathar*, 3rd of 4 mentions in 1 Chronicles), with 24:3 explicitly
+  placing Ahimelech *of the sons of Ithamar*.
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

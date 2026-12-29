@@ -1992,6 +1992,10 @@ David's kingdom without narrating either man's death. See
   only*, 23:22), his line preserved through cousin marriage. See
   [[Old and Advanced in Years - Abraham, Joshua, and David]] and
   [[Buried in a Good Old Age - The Promise at Genesis 15.15 and Its Fulfilment]].
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:2; *But Nadab and Abihu died
+  before their father, and had no children: therefore Eleazar and Ithamar executed the priest's
+  office* (sole *died before their father* in stored WEB; echoing Numbers 3:4 while omitting
+  *strange fire*).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

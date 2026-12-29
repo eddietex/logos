@@ -2203,6 +2203,10 @@ Joshua 1:6–9; 18:1; 1 Samuel 14:18; 25:1; 27:6; 30:26–31; 2 Samuel 7:5–7; 
   Merari, declares Yahweh *dwells in Jerusalem forever* so the tabernacle need not be carried, and
   *by the last words of David* lowers Levitical service to age twenty — 1 Chronicles 23:1–32,
   [[The Divisions of the Levites]].
+- With [[Zadok (son of Ahitub)]] *of the sons of Eleazar* and [[Ahimelech (son of Abiathar)]] *of
+  the sons of Ithamar*, divides Aaron's house (16 Eleazar, 8 Ithamar) *impartially by drawing
+  lots* into twenty-four rotating priestly courses recorded by the Levite scribe Shemaiah — 1
+  Chronicles 24:1–19, [[The Twenty-Four Courses of the Priests]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2504,6 +2508,10 @@ Joshua 1:6–9; 18:1; 1 Samuel 14:18; 25:1; 27:6; 30:26–31; 2 Samuel 7:5–7; 
   Levites from age thirty into four corps (including 4,000 with *the instruments which I made*),
   divides them by clan, declares Yahweh *dwells in Jerusalem forever* so the tabernacle need not be
   carried, and *by the last words of David* lowers service to age twenty.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:3, 6; with *Zadok of the sons of
+  Eleazar* and *Ahimelech of the sons of Ithamar*, divides Aaron's house (16 Eleazar, 8 Ithamar)
+  *impartially by drawing lots* into twenty-four rotating courses before *the king, the princes*,
+  and the priestly and Levitical household heads.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -1410,6 +1410,9 @@ WEB Deuteronomy 12:9–11; 1 Chronicles 23:25–32.
   WEB), permanently ending Levitical carrying of the *tabernacle* (5th/final use, 23:26) and
   reordering service around *the courts*, *the rooms*, *the Tent of Meeting* (3rd/final), and *the
   holy place* (2nd/final, 23:32).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:5, 19; *princes of the sanctuary*
+  (3rd of 4 *sanctuary* uses in 1 Chronicles) ordered in twenty-four rotating courses *to come
+  into Yahweh's house* according to Aaron's commanded ordinance.
 
 ## Related themes
 

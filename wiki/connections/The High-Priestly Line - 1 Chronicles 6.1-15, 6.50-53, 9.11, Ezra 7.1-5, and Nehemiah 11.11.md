@@ -89,9 +89,12 @@ diverging sharply in length, spelling, order, and scope — the priestly counter
   scribal authority (Ezra 7:1–5) and the Second Temple priesthood of [[Jehozadak]]'s son Joshua.
 - See [[Aaron]], [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]],
   [[Zadok (son of Ahitub)]], [[Azariah (son of Zadok)]], [[Hilkiah (high priest)]],
-  [[Seraiah (chief priest)]], [[Jehozadak]], [[Priesthood]], and
+  [[Seraiah (chief priest)]], [[Jehozadak]], [[Priesthood]],
+  [[The Twenty-Four Courses of the Priests]] (where Chronicles balances chapter 6's Eleazar-only
+  succession by granting [[Ithamar]]'s eight courses equal rank beside Eleazar's sixteen),
+  [[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]], and
   [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]].
 
 Sources: stored WEB 1 Kings 4:2, 4; 2 Kings 11–12; 16:10–16; 25:18–21; 1 Chronicles 6:1–15, 50–53;
-9:11; 24:3. Un-ingested WEB passages checked at bible-api.com (`translation=web`), 2026-12-28:
+9:11; 24:1–19. Un-ingested WEB passages checked at bible-api.com (`translation=web`), 2026-12-28:
 2 Chronicles 19:11; 26:17–20; 31:10; Ezra 7:1–5; Nehemiah 11:11.

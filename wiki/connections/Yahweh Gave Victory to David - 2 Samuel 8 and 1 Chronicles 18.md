@@ -80,5 +80,6 @@ introduces [[Solomon]]'s first narrative appearance and the book's sole occurren
 Chronicles; see
 [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
 18:14 holds the sole occurrences of both *justice* and *righteousness* in stored WEB 1 Chronicles,
-and 18:16's *Abimelech the son of Abiathar* diverges even from 1 Chronicles 24:3, 6, 31's own
-*Ahimelech*. Source: stored WEB 2 Samuel 8:1–18; 1 Chronicles 18:1–17; 24:3, 6, 31.
+and 18:16's *Abimelech the son of Abiathar* diverges even from
+[[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:3, 6, plus 24:31)'s own *Ahimelech*.
+Source: stored WEB 2 Samuel 8:1–18; 1 Chronicles 18:1–17; 24:3, 6, 31.

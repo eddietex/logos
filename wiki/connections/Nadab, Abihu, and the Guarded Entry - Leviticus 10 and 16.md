@@ -40,6 +40,16 @@ Source: stored WEB Leviticus 10:1–11 and 16:1–34; comparison is paraphrase e
 
 The third account is the shortest. It keeps *strange fire* and *before Yahweh*, gives the place, and adds that the brothers had no children. It says nothing about the entry rules, but the chapter goes on to set the Levites around the Tent and repeat the death sentence for the outsider (10). See [[The Stranger Who Comes Near - Numbers 1.51, 3.10, 18.7, and Leviticus 10]].
 
+### 1 Chronicles 24:2 — childless death without *strange fire*
+
+[[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:1–2) supplies Chronicles' lone notice
+of their death: *But Nadab and Abihu died before their father, and had no children: therefore
+Eleazar and Ithamar executed the priest's office* (sole *died before their father* in stored WEB;
+joining Numbers 3:4 and 1 Samuel 1:2 as the only three *had no children* verses in stored WEB).
+Chronicles drops *strange fire* and *before Yahweh* completely, keeping only the genealogical
+result that leaves the priesthood split into two houses (16 Eleazar, 8 Ithamar). Source: stored
+WEB Numbers 3:4; 1 Chronicles 6:3; 24:1–2.
+
 ## Significance
 
 The pairing keeps the Day of Atonement from being read as a freestanding ritual. It is the

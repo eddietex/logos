@@ -258,6 +258,17 @@ of Eleazar was ruler over them in time past, and Yahweh was with him* — where 
 Eleazar himself the title *prince of the princes of the Levites*; tension flagged on
 [[Phinehas (son of Eleazar)]]). Source: stored WEB 1 Chronicles 6:3–15, 50–53; 9:20; Numbers 3:32.
 
+In [[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:1–6), after Nadab and Abihu die
+childless before Aaron, Eleazar and [[Ithamar]] *executed the priest's office* (24:2 — one of
+only two uses of that phrase in stored WEB, with 6:10). Represented by *Zadok of the sons of
+Eleazar* (24:3), Eleazar's house supplies *sixteen, heads of fathers' houses* against Ithamar's
+*eight* (24:4), both branches recognized as *princes of the sanctuary, and princes of God* and
+divided *impartially by drawing lots* (24:5; the arithmetic tension between the 16:8 ratio and
+24:6's *one fathers' house being taken for Eleazar, and one taken for Ithamar* is recorded on
+[[The Twenty-Four Courses of the Priests]]). See
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]]. Source:
+stored WEB 1 Chronicles 24:1–6.
+
 ## Timeline / key events
 
 - Exodus 35:1–29 — Included collectively among the sons whose garments are commissioned (35:19). See [[The Freewill Offering]].
@@ -437,6 +448,9 @@ See [[The Service of Kohath, Gershon, and Merari]]. Source: stored WEB Numbers 4
   repeated from Aaron to Ahimaaz (6:50–53).
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:20; named as father of *Phinehas the son of
   Eleazar*, ruler over the Korahite gatekeepers in time past.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:1–6; *executed the priest's office*
+  with Ithamar after Nadab and Abihu died childless, and through *Zadok of the sons of Eleazar*
+  supplies *sixteen* of the twenty-four priestly courses divided *impartially by drawing lots*.
 
 ## Related people
 

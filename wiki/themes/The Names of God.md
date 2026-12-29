@@ -1005,6 +1005,9 @@ word* in 1 Chronicles. Source: stored WEB 1 Chronicles 11:2; 17:16–17; 21:17; 
   of God* (23:14, sole *man of God* in 1 Chronicles, beside *Moses the servant of God* in 6:49),
   *Yahweh, the God of Israel* (23:25, 6th of 9 in 1 Chronicles), and *God's house* (23:28) — plus
   Aaron separated forever *to bless in his name* (23:13, matching Deuteronomy 10:8).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:5, 19; *princes of God* (sole
+  phrase in stored WEB, 24:5), with *Yahweh* withheld until 24:19 (*Yahweh's house* and *Yahweh,
+  the God of Israel*, 7th of 9 in 1 Chronicles).
 
 ## Related themes
 

@@ -117,8 +117,14 @@ Aaron’s sons present the offering and receive its most holy remainder (2:2–3
 ### In 1 Chronicles 6:3
 
 Listed first of *The sons of Aaron: Nadab, Abihu, Eleazar, and Ithamar* (6:3), without mention of
-his death for strange fire (reserved in Chronicles for 1 Chronicles 24:2). See
-[[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:3; 24:2.
+his death for strange fire. That notice arrives in [[The Twenty-Four Courses of the Priests]] (1
+Chronicles 24:1–2), which borrows Numbers 3:4's genealogical clause (*But Nadab and Abihu died
+before their father, and had no children: therefore Eleazar and Ithamar executed the priest's
+office* — sole *died before their father* in stored WEB) while omitting *strange fire* and
+*before Yahweh*, keeping Chronicles' focus strictly on why the priesthood descends through two
+surviving lines. See [[The High Priests from Levi to the Exile]] and
+[[Nadab, Abihu, and the Guarded Entry - Leviticus 10 and 16]]. Source: stored WEB Numbers 3:4; 1
+Chronicles 6:3; 24:1–2.
 
 ## Timeline / key events
 
@@ -256,6 +262,9 @@ See [[The Generations of Aaron and the Levites Given]]. Source: stored WEB Numbe
 - [[The Tabernacle Raised and the Glory]] — Exodus 40:1–38; Included collectively among Aaron’s sons commanded to be consecrated and reported washing.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; first of Aaron's four sons, with
   no mention of his death.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:1–2; *died before their father, and
+  had no children* (echoing Numbers 3:4 without naming *strange fire*), leaving Eleazar and
+  Ithamar to execute the priest's office.
 
 ## Related people
 

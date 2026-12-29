@@ -154,3 +154,18 @@ The lot is [[Providence]] in its most concrete form and [[Judgment]] at its most
 the sentence collection to the priesthood's decisions ([[Priesthood]]), the division of
 [[Land and Sojourning]], and the apostolic church. It also qualifies how the wiki reads chance in
 narrative: in Scripture's own terms, what falls to the lot has not fallen outside [[God]]'s decision.
+
+### Liturgical scheduling by lot — 1 Chronicles 24:5–18 (and Luke 1:9)
+
+[[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:5–18) opens Chronicles' cluster of
+seven temple-organization lot notices (24:5, 7, 31; 25:8–9; 26:13–14). To order sixteen houses of
+[[Eleazar (son of Aaron)]] and eight houses of [[Ithamar]] without rivalry — since *there were
+princes of the sanctuary, and princes of God* on both sides — David, Zadok, and Ahimelech divide
+them *impartially by drawing lots* (24:5 — sole *impartially* and *drawing lots* in stored WEB),
+and the Levite scribe Shemaiah records twenty-four numbered lots (*the first lot came out to
+Jehoiarib … the eighth to Abijah … the twenty-fourth to Maaziah*, 24:7–18). This is Proverbs
+18:18 (*keeps strong ones apart*) institutionalized for temple worship, and Luke 1:8–9 shows the
+same lot still assigning daily incense duty inside the eighth division (*Abijah*) a millennium
+later. See [[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]].
+Source: stored WEB 1 Chronicles 24:1–19; Luke 1:5–9 checked at bible-api.com (`translation=web`),
+2026-12-29.

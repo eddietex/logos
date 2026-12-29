@@ -141,8 +141,18 @@ See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
 Listed fourth of *The sons of Aaron: Nadab, Abihu, Eleazar, and Ithamar* (6:3). Chronicles then
 follows Eleazar alone to the exile (6:4–15), passing over Ithamar's line — including [[Eli]] and
-[[Abiathar]] — without comment here (Ithamar's priestly courses appear later in 1 Chronicles 24:3).
-See [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:3; 24:3.
+[[Abiathar]] — without comment here. In [[The Twenty-Four Courses of the Priests]] (1 Chronicles
+24:1–6), however, Ithamar's line receives its fullest recognition in Chronicles: after Nadab and
+Abihu die childless before Aaron, Eleazar and Ithamar *executed the priest's office* (24:2);
+*Ahimelech of the sons of Ithamar* stands beside *Zadok of the sons of Eleazar* (24:3 — the sole
+canonical verse linking Ahimelech, and by inference [[Eli]] and [[Abiathar]], to Ithamar); and
+Ithamar's *eight* fathers' houses are titled *princes of the sanctuary, and princes of God*
+alongside Eleazar's *sixteen* and divided *impartially by drawing lots* (24:4–6, with the 16:8
+vs. 1:1 draw wording flagged without harmonizing). See
+[[The High Priests from Levi to the Exile]],
+[[The Word Against the House of Eli - 1 Samuel 2.27-36 and 1 Kings 2.27]], and
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]]. Source:
+stored WEB 1 Chronicles 6:3; 24:1–6.
 
 ## Timeline / key events
 
@@ -286,6 +296,9 @@ See [[The Service of Kohath, Gershon, and Merari]]. Source: stored WEB Numbers 4
 - [[The Two Silver Trumpets]] — Numbers 10:8; not named, among Aaron's living sons (3:4), who hold the trumpets.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; fourth son of Aaron, whose line is
   not traced in the high-priestly register of 6:4–15.
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:1–6; *executed the priest's office*
+  with Eleazar, linked explicitly to *Ahimelech of the sons of Ithamar* (24:3), and supplies
+  *eight* of the twenty-four courses as *princes of the sanctuary, and princes of God*.
 
 ## Related people
 

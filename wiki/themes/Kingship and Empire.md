@@ -2773,6 +2773,10 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   Chronicles 29:22's *second time* and 1 Kings 1's Adonijah crisis), organizes 6,000 Levites as
   *officers and judges* and 4,000 with *the instruments which I made*, and resets the Levite entry
   age to twenty by *the last words of David* (23:27).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:3, 6; [[David]] joins *Zadok of
+  the sons of Eleazar* and *Ahimelech of the sons of Ithamar* to divide Aaron's house into
+  twenty-four courses by lot *in the presence of the king, the princes*, and the priestly and
+  Levitical household heads.
 
 ## Related themes
 

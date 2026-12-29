@@ -90,7 +90,11 @@ Now ingested in [[David's Victories over the Nations]] from stored WEB `raw/bibl
 The three verses hold the sole occurrences in 1 Chronicles of *recorder*, *Jehoshaphat the son of
 Ahilud*, *Abimelech*, *Shavsha*, *Cherethites*, *Pelethites*, and *chief officials* (*chief
 officials serving the king*, replacing 2 Samuel 8:18's *kōhănîm*). Two internal Chronicles notes
-stand out: 18:16's *Abimelech the son of Abiathar* diverges even from 1 Chronicles 24:3, 6, 31's
-*Ahimelech* (*Ahimelech the son of Abiathar*, 24:6), and 18:17 supplies explicit *over* (*ʿal*)
-before *the Cherethites and the Pelethites* (matching 2 Samuel 20:23 against 2 Samuel 8:18).
-Source: stored WEB 2 Samuel 8:16–18; 20:23–26; 1 Chronicles 18:15–17; 24:3, 6, 31.
+stand out: 18:16's *Abimelech the son of Abiathar* diverges even from
+[[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:3, 6, plus 24:31)'s *Ahimelech*
+(*Ahimelech the son of Abiathar*, 24:6 — where 24:3 also explicitly places him *of the sons of
+Ithamar* beside *Zadok of the sons of Eleazar*, and 24:6 introduces *Shemaiah the son of Nethanel
+the scribe, who was of the Levites*, shifting *scribe* beyond the royal court), and 18:17 supplies
+explicit *over* (*ʿal*) before *the Cherethites and the Pelethites* (matching 2 Samuel 20:23
+against 2 Samuel 8:18). Source: stored WEB 2 Samuel 8:16–18; 20:23–26; 1 Chronicles 18:15–17;
+24:3, 6, 31.

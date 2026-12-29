@@ -1260,6 +1260,28 @@ with Aaron's exclusive altar in 6:49). See
 [[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]]. Source: stored WEB Numbers
 3–4; 8:24–26; Deuteronomy 10:8; Judges 18:30; 1 Chronicles 6:48–49; 23:1–32.
 
+### Twenty-four rotating priestly courses by impartial lot (1 Chronicles 24:1–19)
+
+[[The Twenty-Four Courses of the Priests]] (1 Chronicles 24:1–19) turns Aaron's two surviving
+branches — [[Eleazar (son of Aaron)]] and [[Ithamar]], who *executed the priest's office* after
+[[Nadab (son of Aaron)]] and [[Abihu]] *died before their father, and had no children* (24:2,
+echoing Numbers 3:4 without naming *strange fire*) — into a permanent twenty-four-course temple
+rotation, framed by the sole two occurrences of *ordering* in stored WEB (*their ordering in their
+service*, 24:3, 19). Because Eleazar yields *sixteen* heads of fathers' houses and Ithamar
+*eight*, [[David]], *Zadok of the sons of Eleazar*, and *Ahimelech of the sons of Ithamar* (24:3 —
+the sole canonical verse anchoring Ahimelech's house in Ithamar; 24:6 writes *Ahimelech the son of
+Abiathar*) divide them *impartially by drawing lots* (24:5 — both houses titled *princes of the
+sanctuary, and princes of God*, sole phrases in stored WEB), recorded by *Shemaiah the son of
+Nethanel the scribe, who was of the Levites* (24:6 — sole Levite *scribe* in stored WEB). The
+closing rubric anchors the Davidic lottery back to Sinai (*according to the ordinance given to
+them by Aaron their father, as Yahweh, the God of Israel, had commanded him*, 24:19), and the
+eighth course (*Abijah*, 24:10) is still running by lot when Zechariah burns incense in Luke
+1:5–9. See
+[[The Twenty-Four Priestly Courses - 1 Chronicles 24, Ezra 2, Nehemiah 12, and Luke 1]] and
+[[The Lot Is Cast into the Lap - Proverbs 16.33 and the Casting of Lots]]. Source: stored WEB
+Numbers 3:1–4; 1 Chronicles 24:1–19; Luke 1:5–9 checked at bible-api.com (`translation=web`),
+2026-12-29.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1571,6 +1593,11 @@ with Aaron's exclusive altar in 6:49). See
   *minister*, and *bless in his name* (23:13) while *Moses the man of God*'s sons remain ordinary
   Levites (23:14–17), and David's *last words* lower the Levite entry age to twenty for permanent
   service *to wait on the sons of Aaron* (23:24–32).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:1–19; *the divisions of the sons
+  of Aaron* — sixteen Eleazarite and eight Ithamarite houses (*princes of the sanctuary, and
+  princes of God*) — *divided impartially by drawing lots* under David, *Zadok of the sons of
+  Eleazar*, and *Ahimelech of the sons of Ithamar* from *Jehoiarib* (1st) and *Abijah* (8th) to
+  *Maaziah* (24th), sealed by Aaron's commanded ordinance (24:19).
 
 ## Related themes
 

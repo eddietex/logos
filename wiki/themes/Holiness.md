@@ -1199,6 +1199,9 @@ Source: stored WEB Numbers 4:4–20; 1 Chronicles 6:49; 23:13–17, 28, 32.
   *to sanctify the most holy things* (2nd/final *sanctify* and *most holy* in 1 Chronicles, 23:13),
   while the Levites wait on Aaron's sons for *the purifying of all holy things* (sole *purifying*,
   23:28) and *the duty of the holy place* (2nd/final *holy place*, 23:32).
+- [[The Twenty-Four Courses of the Priests]] — 1 Chronicles 24:5; both Eleazar's and Ithamar's
+  houses hold *princes of the sanctuary, and princes of God* (sole exact phrases in stored WEB;
+  3rd of 4 *sanctuary* uses in 1 Chronicles), requiring impartial lot division.
 
 ## Related themes
 
