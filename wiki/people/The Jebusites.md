@@ -19,7 +19,7 @@ blind* (5:8), turns their own words on them. The Chronicles parallel ([[David An
 inhabitants of the land* and *the inhabitants of Jebus*, drops 2 Samuel 5:6, 8's blind-and-lame
 taunt, watercourse, and proverb (keeping only *You will not come in here*), and makes [[Joab]]
 *chief* for striking them first. In 1 Chronicles they return only in *Ornan the Jebusite* (21:15,
-[[Satan Moves David to Take a Census]], and 21:18, 28 ahead).
+[[Satan Moves David to Take a Census]], and 21:18, 28, [[The Threshing Floor of Ornan]]).
 
 This is where the Jebusites stop being said to hold Jerusalem. Judah captured and burned the city (Judges 1:8), but it
 was still theirs *to this day* (Joshua 15:63; Judges 1:21), and the Levite would not lodge in it (Judges 19:12). The text
@@ -116,6 +116,9 @@ Source: stored WEB Deuteronomy 20:17; 1 Kings 5:13; 9:20–22. WEB 2 Chronicles 
   here*) and are struck first by Joab when David and all Israel take Zion.
 - [[Satan Moves David to Take a Census]] — 1 Chronicles 21:15; *Ornan the Jebusite*, owner of the
   threshing floor where Yahweh's angel stops.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18, 28; *Ornan the Jebusite* (final mentions
+  of the Jebusites in 1 Chronicles), whose threshing floor becomes *the house of Yahweh God*
+  (22:1).
 
 ## Related people
 

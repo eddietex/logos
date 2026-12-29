@@ -405,6 +405,10 @@ already gathering around God's chosen king. Source: stored WEB 1 Chronicles 11:1
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:8, 16–18; *the stronghold in the
   wilderness* (unnamed), where eleven Gadites and men of Benjamin and Judah rally to fugitive David
   and *the Spirit* comes on Amasai.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:29; *Yahweh's tabernacle, which Moses made in
+  the wilderness, and the altar of burnt offering, were at that time in the high place at Gibeon*
+  (fourth and final *wilderness* in stored WEB 1 Chronicles), anchoring Israel's shift to the
+  Jerusalem temple site in Sinai's wilderness sanctuary.
 
 ## Related themes
 

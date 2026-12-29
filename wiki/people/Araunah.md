@@ -37,13 +37,23 @@ does not choose.
 
 **In Chronicles.** Named first as a place-marker in [[Satan Moves David to Take a Census]] —
 *Yahweh's angel was standing by the threshing floor of Ornan the Jebusite* (1 Chronicles 21:15,
-stored WEB — first of eleven *Ornan* mentions across 21:15–28). Ahead in 21:18–28 (not yet
-ingested; stored WEB), *Ornan turned back, and saw the angel; and his four sons who were with him
-hid themselves. Now Ornan was threshing wheat* (21:20); he offers *the wheat for the meal
-offering* as well (21:23), and the price there is *six hundred shekels of gold by weight for the
-place* (21:25). 2 Chronicles 3:1 sets Solomon's temple *on the threshing floor of Ornan the
-Jebusite* (WEB checked at bible-api.com, 2026-12-10; not yet ingested). See
-[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
+stored WEB — first of eleven *Ornan* mentions across 21:15–28). In
+[[The Threshing Floor of Ornan]] (21:18–28, stored WEB — the remaining ten *Ornan* mentions),
+*Ornan turned back, and saw the angel; and his four sons who were with him hid themselves. Now
+Ornan was threshing wheat* (21:20 — sole *hid* and *four sons* in 1 Chronicles, and first of only
+two *wheat* occurrences). Leaving the floor to bow face to the ground before David (21:21 — first
+of two *bowed* uses in 1 Chronicles, ahead of 29:20), he answers David's demand for *the place of
+this threshing floor* *for the full price* (*bəḵesep mālēʾ*) with an unprompted total gift: *Take
+it for yourself, and let my lord the king do that which is good in his eyes. Behold, I give the
+oxen for burnt offerings, and the threshing instruments for wood, and the wheat for the meal
+offering. I give it all* (21:23 — adding the wheat/meal offering while dropping Samuel's *yokes*,
+the *hammeleḵ* clause, and *May Yahweh your God accept you*). David refuses to take what is his or
+offer what *costs me nothing* and pays *six hundred shekels of gold by weight for the place*
+(21:24–25 — sole *shekels* and first of ten *by weight* uses in 1 Chronicles, standing beside 2
+Samuel 24:24's *fifty shekels of silver* without harmonizing). 2 Chronicles 3:1 sets Solomon's
+temple *on the threshing floor of Ornan the Jebusite* (WEB checked at bible-api.com, 2026-12-10;
+not yet ingested). See [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]] and
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]].
 
 See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel
 5:6–8; 24:16–24; Genesis 23:11–16. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
@@ -55,8 +65,10 @@ See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Arau
   24:20–24, [[David's Census and the Threshing Floor]]
 - As *Ornan the Jebusite*, his threshing floor is where *Yahweh's angel* stands when Yahweh halts
   the plague — 1 Chronicles 21:15, [[Satan Moves David to Take a Census]]
-- Threshing wheat with four sons, sees the angel; sells *the place* for six hundred shekels of gold
-  — 1 Chronicles 21:18–28 *(not yet ingested)*
+- Threshing wheat with four sons who hide at the sight of the angel; bows to David, offers the
+  floor, oxen, threshing instruments, and wheat (*I give it all*), and receives six hundred
+  shekels of gold by weight for *the place* — 1 Chronicles 21:18–28,
+  [[The Threshing Floor of Ornan]]
 - His floor named as the site of Solomon's temple — 2 Chronicles 3:1 *(not yet ingested)*
 
 ## Appears in
@@ -64,6 +76,10 @@ See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Arau
   to the king*; *May Yahweh your God accept you*.
 - [[Satan Moves David to Take a Census]] — 1 Chronicles 21:15; *Ornan the Jebusite*, owner of the
   threshing floor beside which Yahweh's angel stands when told *It is enough*.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–25, 28; *Ornan* (10x, completing all 11
+  in 1 Chronicles); sees the angel while threshing wheat as his four sons hide; bows to David,
+  offers floor, oxen, wood, and wheat (*I give it all*), and sells *the place* for 600 shekels of
+  gold by weight.
 
 ## Related people
 - [[David]] — the king who buys his floor and builds the altar on it

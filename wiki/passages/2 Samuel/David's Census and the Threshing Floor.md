@@ -280,6 +280,13 @@ death is told in 1 Kings 2:10.
   David's intercession before the drawn sword (*Satan* moves David, *from Beersheba even to Dan*,
   1,100,000 and 470,000 without Levi and Benjamin, three years of famine, drawn sword over
   Jerusalem, elders in sackcloth)
+- [[The Threshing Floor of Ornan]] (1 Chronicles 21:18–22:1) — the Chronicles parallel's second
+  half (the angel commands Gad, Ornan and his four sons see the angel while threshing wheat,
+  *for the full price* and 600 shekels of gold by weight, fire from the sky, the sword sheathed,
+  Gibeon's tabernacle, and *This is the house of Yahweh God, and this is the altar of burnt
+  offering for Israel*)
+- [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]] — Nacon/Chidon and
+  Araunah/Ornan as the two threshing-floor pivots of David's reign
 - [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]] — the parallel account and its differences
 - [[Ha-Satan - The Accuser in Job, Zechariah, and Chronicles]] — who moved David; *šûṭ*
 - [[David's Count and Moses' Count - Numbers 1, 2 Samuel 24, and 1 Chronicles 21]] — commanded and uncommanded counts
@@ -330,7 +337,7 @@ death is told in 1 Kings 2:10.
 - [[Why Do You Not Pardon My Disobedience - Job 7.21 and the God Who Forgives]] — *put away the iniquity*
 - [[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]] —
   *these sheep, what have they done?* beside Numbers 16:22 and Joshua 22:20
-- 1 Chronicles 21:18–22:1; 27:23–24; 2 Chronicles 3:1; 20:9; 1 Kings 8:37–39; Jeremiah 14:12; 26:13, 19; Psalm 106:30
+- 1 Chronicles 27:23–24; 2 Chronicles 3:1; 20:9; 1 Kings 8:37–39; Jeremiah 14:12; 26:13, 19; Psalm 106:30
   *(not yet ingested; WEB checked)*
 
 ## Notes

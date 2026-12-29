@@ -22,7 +22,11 @@ broken my enemies before me* (5:20). See [[Uzzah and the Ark]] and
 
 **Two threshing floors.** 2 Samuel ends at another, Araunah's, where *the angel of Yahweh was by the threshing floor*,
 the plague is stopped, and David builds an altar (24:16–25; see [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]). The text does
-not link them.
+not link them explicitly, though 1 Chronicles binds *Chidon's threshing floor* (13:9–12) and
+*the threshing floor of Ornan the Jebusite* ([[The Threshing Floor of Ornan]], 21:15–22:1) through
+all six *threshing floor* uses, both *displeased* uses (13:11; 21:7), both narrative *afraid* uses
+(13:12; 21:30), and both narrative *oxen* scenes (13:9; 21:23); see
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]].
 
 Source: stored WEB 2 Samuel 5:20; 6:6–8; 24:16–25. WEB 1 Chronicles 13:9–11 checked at bible-api.com, 2026-12-01.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

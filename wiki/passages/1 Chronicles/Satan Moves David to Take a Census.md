@@ -67,9 +67,9 @@ himself and his father's house rather than *these sheep* (21:16–17).
 
 **Boundary and title.** 21:1–17 stands as the first half of Chronicles' census-and-temple-site
 narrative, ending on David's intercession beneath the drawn sword directly before 21:18 pivots to
-the angel's command to Gad to raise an altar on Ornan's threshing floor (*The Threshing Floor of
-Ornan*, 21:18–22:1). Boundary and title follow [[1 Chronicles]] without redrawing and collide with
-no existing passage title (2 Samuel's single-unit parallel is
+the angel's command to Gad to raise an altar on Ornan's threshing floor
+([[The Threshing Floor of Ornan]], 21:18–22:1). Boundary and title follow [[1 Chronicles]] without
+redrawing and collide with no existing passage title (2 Samuel's single-unit parallel is
 [[David's Census and the Threshing Floor]]).
 
 **1. Chronicles' revision of [[David's Census and the Threshing Floor]] (2 Samuel 24:1–17).**
@@ -325,10 +325,16 @@ without harmonizing (compare [[David's Census - 2 Samuel 24 and 1 Chronicles 21.
   hand*; Balaam falls on his face and says *I have sinned*
 - [[The Commander of Yahweh's Army]] (Joshua 5:13–14) — Joshua *lifted up his eyes*, sees *his
   sword drawn in his hand*, and *fell on his face*
-- 1 Chronicles 21:18–22:1; 27:23–24; 29:29; 2 Chronicles 3:1; 30:5 *(not yet ingested; 1 Chronicles
-  in stored WEB)* — Ornan's threshing floor purchased and declared *the house of Yahweh God*;
-  unfinished census and *wrath*; *the history of Gad the seer*; Mount Moriah; *from Beersheba even
-  to Dan*
+- [[The Threshing Floor of Ornan]] (1 Chronicles 21:18–22:1) — continuation: the angel commands
+  Gad, Ornan sees the angel and offers everything, David pays 600 shekels of gold by weight *for
+  the full price*, Yahweh answers from the sky by fire, the angel sheaths his sword, and David
+  declares *This is the house of Yahweh God, and this is the altar of burnt offering for Israel*
+- [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]] — Chronicles' twin
+  threshing-floor crises (13:9–12 and 21:7–22:1) sharing all 6 *threshing floor* uses, both
+  *displeased* uses, both narrative *afraid* uses, and both narrative *oxen* scenes
+- 1 Chronicles 27:23–24; 29:29; 2 Chronicles 3:1; 30:5 *(not yet ingested; 1 Chronicles in stored
+  WEB)* — unfinished census and *wrath*; *the history of Gad the seer*; Mount Moriah; *from
+  Beersheba even to Dan*
 
 ## Notes
 

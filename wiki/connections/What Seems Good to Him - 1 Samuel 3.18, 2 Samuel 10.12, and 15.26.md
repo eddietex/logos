@@ -16,6 +16,9 @@ tags: [connection]
 - [[The Ammonites Shame David's Envoys]] — **1 Chronicles 19:13** — Joab's words again in the
   parallel: *Be courageous, and let us be strong for our people and for the cities of our God. May
   Yahweh do that which seems good to him.* *(stored WEB)*
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:23** — human-king counterpart (parallel to
+  2 Samuel 24:22): Ornan says *Take it for yourself, and let my lord the king do that which is
+  good in his eyes.* *(stored WEB)*
 
 ## Analysis
 
@@ -84,5 +87,7 @@ names either *God* or *Yahweh* (*for the cities of our God. May Yahweh do that w
 him*). Inside 1 Chronicles itself, *seems good* occurs only here and at 13:2 (David to the assembly
 before fetching the ark: *If it seems good to you, and if it is of Yahweh our God*), while *Be
 courageous* is the first of three occurrences of *courageous* in the book — the other two being
-David's temple charges to Solomon (22:13; 28:20). Source: stored WEB 1 Chronicles 13:2; 19:13;
-22:13; 28:20.
+David's temple charges to Solomon (22:13; 28:20). Two chapters later, in
+[[The Threshing Floor of Ornan]], Ornan uses the parallel human-king form (*let my lord the king
+do that which is good in his eyes*, 21:23 — sole *good in his eyes* in stored WEB 1 Chronicles,
+matching 2 Samuel 24:22). Source: stored WEB 1 Chronicles 13:2; 19:13; 21:23; 22:13; 28:20.

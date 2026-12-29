@@ -25,6 +25,10 @@ tags: [connection]
 - [[The Levites Prepare to Carry the Ark]] — **1 Chronicles 15:13** — *because we didn't seek him
   according to the ordinance* — extending *dāraš* (*seek*) from Saul's failure (10:14) and David's
   proposal (13:3) to obeying the Mosaic ordinance for the ark.
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:30** — *But David couldn't go before it
+  [Gibeon's tabernacle] to inquire of God; for he was afraid because of the sword of Yahweh's
+  angel* — third and final *inquire* in stored WEB 1 Chronicles after Saul's indictment at
+  10:13–14.
 
 ## Analysis
 
@@ -120,3 +124,13 @@ Saul's death (10:14) and the ark's first journey (13:3) by confessing that good 
 obedience still fails to seek Yahweh: *Yahweh our God broke out in anger against us, because we
 didn't seek him according to the ordinance* (15:13). Source: stored WEB 1 Chronicles 10:14; 13:3;
 15:13.
+
+### 1 Chronicles 21:30 — prevented from going to Gibeon *to inquire of God*
+
+In [[The Threshing Floor of Ornan]], *inquire* appears for its third and final time in stored WEB
+1 Chronicles (after Saul's fatal failure at 10:13–14, alongside *inquired* at 14:10, 14): *But
+David couldn't go before it [Moses' tabernacle at Gibeon] to inquire of God; for he was afraid
+because of the sword of Yahweh's angel* (21:30). Saul refused to inquire of Yahweh and lost the
+kingdom; David is held back from inquiring at Gibeon by awe of Yahweh's angel after Yahweh has
+already answered him by fire on Ornan's floor (21:26, 28), pivoting Israel's sanctuary to
+Jerusalem (22:1). Source: stored WEB 1 Chronicles 10:13–14; 14:10, 14; 21:26–22:1.

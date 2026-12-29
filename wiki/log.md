@@ -45068,3 +45068,89 @@ readings rely on previously verified notes in [[David's Census and the Threshing
 [[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]]; WLC was not newly consulted in
 this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 21.18-22.1 — The Threshing Floor of Ornan
+
+Unattended `/ingest auto` pass on [[The Threshing Floor of Ornan]] (1 Chronicles 21:18–22:1,
+closing Movement 4, *David's reign*, 11:1–22:1).
+
+Pages created:
+- Passage (1): [[The Threshing Floor of Ornan]] (`wiki/passages/1 Chronicles/The Threshing Floor of Ornan.md`)
+- Connection (1): [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]
+
+Pages revised:
+- Book (1): [[1 Chronicles]] (Overview, Pericopes box checked, Key themes, Key people, Key places)
+- Passages (2): [[Satan Moves David to Take a Census]] and [[David's Census and the Threshing Floor]]
+- Connections (12): [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+  [[For the Full Price - Machpelah and the Threshing Floor]],
+  [[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]],
+  [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]],
+  [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]],
+  [[The Drawn Sword Before Balaam and Joshua]],
+  [[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]],
+  [[Two Priests Stop the Plague - Aaron and Phinehas]],
+  [[Yahweh Will Provide - Moriah and the Temple Mount]],
+  [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+  [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]], and
+  [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]]
+- People (7): [[David]], [[God]], [[Gad (prophet)]], [[The Angel of Yahweh]], [[Araunah]],
+  [[The Jebusites]], and [[Moses]]
+- Places (4): [[The Threshing Floor of Araunah]], [[Gibeon]], [[Moriah]], and [[Perez Uzzah]]
+- Themes (14): [[Sacrifice and Offering]], [[The Dwelling of God]], [[The Fear of God]],
+  [[Prayer]], [[Signs and Wonders]], [[Wealth and Possessions]], [[Land and Sojourning]],
+  [[Prophecy and Vision]], [[Law and Obedience]], [[Kingship and Empire]], [[The Nations]],
+  [[Holiness]], [[The Wilderness]], and [[The Names of God]]
+- Indexes (10): `wiki/books/index.md` (38 / 52), `wiki/connections/Connections Index A-C.md`,
+  `D-H.md`, `O-S.md`, `T-Z.md`, `wiki/people/People Index A-E.md`, `F-M.md`, `wiki/places/index.md`,
+  `wiki/themes/index.md`, `wiki/index.md` (722 passages · 723 people · 731 places · 88 themes ·
+  1583 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Fifty shekels of silver vs. six hundred shekels of gold by weight (21:25 vs. 2 Samuel 24:24).**
+  2 Samuel records *the threshing floor and the oxen for fifty shekels of silver* (*bimḥîr*); 1
+  Chronicles doubles Genesis 23:9's *for the full price* (*bəḵesep mālēʾ*, 21:22, 24) and records
+  *six hundred shekels of gold by weight for the place* (*hammāqôm*, 21:25 — sole *shekels* and
+  first of ten *by weight* uses in 1 Chronicles, ahead of 28:14–18). The common floor-vs.-mount
+  harmonization is noted as a reader's inference, not the text's.
+- **How the plague ends and Chronicles' fire sign (21:26–27 vs. 2 Samuel 24:25).** Chronicles
+  replaces 2 Samuel 24:25's closing formula (*Yahweh was entreated for the land, and the plague was
+  removed from Israel*) with *called on Yahweh; and he answered him from the sky by fire on the
+  altar of burnt offering* (21:26 — second/final *called on* after Jabez at 4:10, second/final
+  *fire* after 14:12) and *Yahweh commanded the angel, and he put his sword back into its sheath*
+  (21:27 — sole *sheath* in 1 Chronicles, closing all 9 *angel* and all 11 *sword* uses).
+- **Fear of the sword after sheathing and Gibeon's tabernacle (21:27–22:1 vs. 1 Kings 3:2–4).**
+  Three verses after the angel sheaths his sword, David sacrifices on Ornan's floor because he
+  cannot go before *Yahweh's tabernacle, which Moses made in the wilderness, and the altar of burnt
+  offering* *in the high place at Gibeon* *to inquire of God; for he was afraid because of the
+  sword of Yahweh's angel* (21:29–30 — seventh/final *Gibeon*, second/final *high place*,
+  fourth/final *wilderness*, third/final *inquire* after Saul at 10:13–14, second of four *afraid*
+  uses pairing with Chidon's floor at 13:12), transferring *the altar of burnt offering* (three of
+  five uses: 21:26, 29; 22:1) into *This is the house of Yahweh God, and this is the altar of burnt
+  offering for Israel* (22:1 — third of six *Yahweh God* uses and sole occurrences of both phrases
+  in stored WEB). *Moriah* is still unnamed until 2 Chronicles 3:1.
+- **Other Samuel divergences and lexical landmarks.** *Yahweh's angel commanded Gad* (21:18)
+  replaces *Gad came that day*; Ornan sees the angel while threshing wheat as his four sons hide
+  (21:20 — sole *hid* and *four sons*, both *wheat* at 21:20, 23); Ornan adds *the wheat for the
+  meal offering* (first of two *meal offering* uses) while dropping Samuel's *yokes*, *hammeleḵ*
+  clause, and blessing (21:23); 21:18–22:1 holds 12 *Yahweh* and 2 *God*, sole *sell*, *buy*,
+  *plague*, *good in his eyes*, *threshing instruments*, and *costs me nothing* / *nothing*,
+  second/final *in Yahweh's name* (21:19), third/final *oxen* (21:23) and *peace offerings*
+  (21:26), and first of two *bowed* (21:21).
+
+Judgment calls: boundary 21:18–22:1 and title *The Threshing Floor of Ornan* kept as planned on
+[[1 Chronicles]] with no title collision; Ornan's unnamed *four sons who were with him* (21:20)
+receive no separate person page.
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]] created as a new
+literary-parallel connection page capturing the closed lexical and structural symmetry between
+1 Chronicles 13:9–14 and 21:7–22:1.
+
+Sources: stored WEB Genesis 23:9–16; Leviticus 9:24; Numbers 16:48; 25:8; 1 Samuel 17:51; 2 Samuel
+6:6–11; 20:8; 24:18–25; 1 Kings 3:2–4; 8:4; 18:24, 38; 1 Chronicles 4:10; 5:9, 20; 6:49, 78; 8:29;
+9:35; 10:13–14; 12:8, 17, 40; 13:9–12; 14:12, 16; 16:1–2, 39–40; 17:16–17; 21:1–30; 22:1–19;
+23:29; 28:14–20; 29:1, 20, 29. Verified Hebrew WLC readings rely on previously verified notes in
+[[David's Census and the Threshing Floor]],
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+[[For the Full Price - Machpelah and the Threshing Floor]], and
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]; WLC
+was not newly consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

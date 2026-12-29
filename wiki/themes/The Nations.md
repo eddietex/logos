@@ -1724,6 +1724,10 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
   unnamed battle, and at Gath. See
   [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]] and
   [[The Nephilim and the Giants of Canaan]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–25, 28; *Ornan the Jebusite* (final
+  mentions of [[The Jebusites]] in 1 Chronicles) sees the angel while threshing wheat, bows to
+  David, offers the floor, oxen, wood, and wheat freely (*I give it all*), and sells *the place*
+  for 600 shekels of gold by weight so a Jebusite's floor becomes *the house of Yahweh God*.
 
 ## Related themes
 

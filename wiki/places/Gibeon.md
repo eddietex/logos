@@ -149,8 +149,14 @@ Chronicles, ahead of 21:29, both positive and tied to Moses' tabernacle). Beside
 his loving kindness endures forever* with *trumpets and cymbals* and *instruments for the songs of
 God*, while *the sons of Jeduthun* keep the gate (16:41–42). Unlike 1 Kings 3:2–4, which calls
 Gibeon *the great high place* without naming the tabernacle, Chronicles anchors Israel's split
-sanctuary here until Ornan's threshing floor (21:26–22:1) and Solomon's temple (1 Kings 8:4;
-2 Chronicles 5:5). See
+sanctuary here until Ornan's threshing floor ([[The Threshing Floor of Ornan]], 21:26–22:1) and
+Solomon's temple (1 Kings 8:4; 2 Chronicles 5:5). In [[The Threshing Floor of Ornan]] (21:29–30 —
+the seventh and final *Gibeon* and second/final *high place* in 1 Chronicles), Chronicles
+explicitly recalls *Yahweh's tabernacle, which Moses made in the wilderness, and the altar of
+burnt offering, were at that time in the high place at Gibeon*, explaining that David sacrificed
+on Ornan's floor because he *couldn't go before it to inquire of God; for he was afraid because of
+the sword of Yahweh's angel* — transferring Israel's central *altar of burnt offering* to
+Jerusalem (22:1). See
 [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
 Source: stored WEB 1 Chronicles 16:37–42; 21:26–22:1; 1 Kings 3:2–4; 8:4.
 
@@ -184,6 +190,10 @@ Source: stored WEB 1 Chronicles 16:37–42; 21:26–22:1; 1 Kings 3:2–4; 8:4.
   in the high place that was at Gibeon* (first of two *high place* uses in 1 Chronicles), where
   [[Zadok (son of Ahitub)]] and his priestly brothers offer continual morning and evening burnt
   offerings alongside [[Heman (son of Joel)]], [[Jeduthun]], and *the sons of Jeduthun*.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:29–30; seventh and final *Gibeon* and
+  second/final *high place* in 1 Chronicles: *Yahweh's tabernacle, which Moses made in the
+  wilderness, and the altar of burnt offering, were at that time in the high place at Gibeon*,
+  which David cannot approach *to inquire of God* out of fear of the angel's sword.
 
 ## Related places
 - [[Chephirah]]
@@ -211,3 +221,6 @@ Source: stored WEB 1 Chronicles 16:37–42; 21:26–22:1; 1 Kings 3:2–4; 8:4.
   priests for continual morning and evening burnt offerings and Heman, Jeduthun, and Jeduthun's
   sons for thanksgiving, music, and gatekeeping while the ark rests in Jerusalem — 1 Chronicles
   16:39–42, [[Ministers Before the Ark and at Gibeon]]
+- Named as the site of Moses' wilderness tabernacle and *the altar of burnt offering* that David
+  cannot approach out of fear of the angel's sword, pivoting Israel's central altar to Ornan's
+  threshing floor — 1 Chronicles 21:29–22:1, [[The Threshing Floor of Ornan]]

@@ -1261,6 +1261,26 @@ should do this! Shall I drink the blood of these men who have put their lives in
 (11:18–19). Water bought at the risk of life is treated as blood and given to Yahweh alone. Source:
 stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19.
 
+### *Answered him from the sky by fire* — 1 Chronicles 21:18–22:1
+
+In [[The Threshing Floor of Ornan]], Chronicles turns 2 Samuel 24's plague-ending altar into the
+inauguration of Israel's permanent sacrificial center. Commanded through Gad by *Yahweh's angel*
+(21:18), David insists on buying *the place* *for the full price* (*bəḵesep mālēʾ*) — refusing
+Ornan's free gift of *the oxen for burnt offerings*, *the threshing instruments for wood*, and
+*the wheat for the meal offering* (*first of two meal offering uses in 1 Chronicles*, 21:23; *I
+will not take that which is yours for Yahweh, nor offer a burnt offering that costs me nothing*,
+21:24) — and pays *six hundred shekels of gold by weight* (21:25). When David builds the altar,
+offers *burnt offerings and peace offerings* (third and final *peace offerings* in 1 Chronicles),
+and calls on Yahweh, *he answered him from the sky by fire on the altar of burnt offering* (21:26,
+echoing Leviticus 9:24 and 1 Kings 18:24, 38), sheathing the angel's sword (21:27). Three uses of
+*altar of burnt offering* across six verses (21:26, 29; 22:1 — completing all five in 1
+Chronicles after 6:49 and 16:40) trace the transfer from Moses' wilderness tabernacle at Gibeon
+to David's climactic declaration: *This is the house of Yahweh God, and this is the altar of burnt
+offering for Israel* (22:1). See
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]] and
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
+Source: stored WEB 1 Chronicles 6:49; 16:1–2, 40; 21:18–22:1; 23:29.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1592,6 +1612,12 @@ stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19.
   and evening, even according to all that is written in Yahweh's law* (second of five *altar of
   burnt offering* uses and first *morning and evening* in 1 Chronicles; see
   [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]]).
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–22:1; Ornan offers oxen, threshing
+  instruments, and *the wheat for the meal offering* (first of two *meal offering* uses); David
+  refuses a burnt offering that *costs me nothing*, builds an altar, offers *burnt offerings and
+  peace offerings* (third/final *peace offerings*), receives fire from the sky on *the altar of
+  burnt offering*, and declares *this is the altar of burnt offering for Israel* (three of five
+  *altar of burnt offering* uses in 1 Chronicles).
 
 ## Related themes
 

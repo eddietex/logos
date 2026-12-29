@@ -12,6 +12,10 @@ tags: [connection]
 - **Genesis 22:8** — *"God will provide himself the lamb for a burnt offering"* — *ʾĕlōhîm yirʾeh-lô*
 - **Genesis 22:14** — *"Abraham called the name of that place Yahweh Will Provide. As it is said to
   this day, 'On Yahweh's mountain, it will be provided.'"*
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:18–22:1** *(stored WEB)* — *This is the
+  house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1), designating
+  Ornan's floor after the sword is sheathed and fire falls from the sky, without yet naming
+  *Moriah*
 - **2 Chronicles 3:1** — *"Solomon began to build Yahweh's house at Jerusalem on Mount Moriah, where
   Yahweh appeared to David his father, in the place that David had prepared in the threshing floor of
   Ornan the Jebusite"*
@@ -105,3 +109,12 @@ Araunah's threshing floor; it gives dimensions and dates (1 Kings 6:1–38). The
 *Mount Moriah … on the threshing floor of Ornan the Jebusite* is Chronicles' alone (2 Chronicles 3:1, WEB checked), and
 the link to Genesis 22's *land of Moriah* rests on that verse. See [[The Building of the Temple]] and
 [[Solomon Builds the House - 1 Kings 6 and 2 Chronicles 3]]. Source: stored WEB 1 Kings 6:1–38.
+
+### 1 Chronicles 21:18–22:1 now ingested — the house named before Moriah is named
+
+[[The Threshing Floor of Ornan]] completes Chronicles' account of the threshing floor and shows
+the exact halfway point toward 2 Chronicles 3:1: 1 Chronicles 21:26–22:1 adds heavenly fire, the
+angel sheathing his sword (21:27), and David's naming of *the place* (*hammāqôm*, 21:22, 25) as
+*the house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1), yet never
+uses the name *Moriah*. The explicit link joining Ornan's threshing floor to Genesis 22's *Moriah*
+waits for 2 Chronicles 3:1. Source: stored WEB 1 Chronicles 21:18–22:1.

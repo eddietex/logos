@@ -1770,7 +1770,7 @@ him who arose after him* (23:25). The triple is Moses' Shema (Deuteronomy 6:5), 
 [[Josiah's Passover and Death]] and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored WEB Deuteronomy 6:5;
 34:10; 2 Kings 23:21, 25.
 
-### In 1 Chronicles 6:3, 6:49, and 15:15
+### In 1 Chronicles 6:3, 6:49, 15:15, and 21:29
 
 Named second of *The children of Amram: Aaron, Moses, and Miriam* (6:3), after [[Aaron]] as in
 Exodus 6:20 and Numbers 26:59, with no title or narrative in the opening priestly genealogy. At
@@ -1789,8 +1789,13 @@ their shoulders with its poles, as Moses commanded according to Yahweh's word* �
 use of *poles* and *shoulders* (echoing Exodus 25:14–15 and Numbers 4:15; 7:9) and the fourth and
 final *according to Yahweh's word* clause in the book, pairing Moses' liturgical authority with
 [[Samuel]]'s prophetic word at 11:3. See
-[[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]]. Source: stored WEB
-1 Chronicles 6:3, 49; 11:3; 15:15; Exodus 25:14–15; Numbers 4:15; 7:9.
+[[According to Yahweh's Word - 1 Chronicles 11.3, 11.10, 12.23, and 15.15]]. In
+[[The Threshing Floor of Ornan]] (21:29), Moses is remembered as the maker of the wilderness
+sanctuary standing at Gibeon directly as Israel's central altar shifts to Jerusalem: *For Yahweh's
+tabernacle, which Moses made in the wilderness, and the altar of burnt offering, were at that time
+in the high place at Gibeon* (fourth and final *wilderness* in 1 Chronicles; see
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]]).
+Source: stored WEB 1 Chronicles 6:3, 49; 11:3; 15:15; 21:29; Exodus 25:14–15; Numbers 4:15; 7:9.
 
 ## Timeline / key events
 
@@ -2067,6 +2072,9 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; *The children of Amram: Aaron,
   Moses, and Miriam*.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:29; remembered as the maker of *Yahweh's
+  tabernacle, which Moses made in the wilderness*, standing with *the altar of burnt offering* at
+  Gibeon directly as Israel's central altar shifts to Ornan's threshing floor.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *according to all that Moses the
   servant of God had commanded* (first canonical occurrence of *Moses the servant of God*).
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:15; *the children of the Levites bore

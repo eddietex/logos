@@ -639,6 +639,17 @@ is titled *God's ark* five times (15:1, 2×2, 15, 24) and *Yahweh's ark* once (1
 shifts to *the ark of Yahweh's covenant* four consecutive times for the procession. Source: stored
 WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 23:25; 24:19; 28:4; 29:10.
 
+### *In Yahweh's name* and *the house of Yahweh God* — 1 Chronicles 21:18–22:1
+
+In [[The Threshing Floor of Ornan]], *Yahweh* appears 12 times and *God* appears 2 times (21:30,
+*inquire of God*; 22:1, *the house of Yahweh God*). Gad's word to ascend to Ornan's floor is
+spoken *in Yahweh's name* (21:19 — the **second and final** occurrence in stored WEB 1 Chronicles,
+after David's ark blessing at 16:2), and the entire David's-reign movement closes on *the house
+of Yahweh God* (22:1 — the **third of six** *Yahweh God* occurrences in stored WEB 1 Chronicles,
+after 17:16–17 and ahead of 22:19; 28:20; 29:1, and the **sole** occurrence of *house of Yahweh
+God* in all stored WEB). Source: stored WEB 1 Chronicles 16:2; 17:16–17; 21:18–22:1; 22:19; 28:20;
+29:1.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -968,6 +979,10 @@ WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 2
   second of nine), and *Yahweh of Armies is the God of Israel, even a God to Israel* (17:24 —
   third and final *Yahweh of Armies* in 1 Chronicles and sole *God to Israel*). See
   [[Lord Yahweh - The Address of Abram, Moses, and David]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–22:1; *Yahweh* (12x) and *God* (2x);
+  *in Yahweh's name* (21:19, second/final in 1 Chronicles after 16:2) and *the house of Yahweh
+  God* (22:1, third of six *Yahweh God* in 1 Chronicles and sole *house of Yahweh God* in stored
+  WEB).
 
 ## Related themes
 

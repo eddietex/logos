@@ -2755,6 +2755,12 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   and Judah (without Levi and Benjamin), ending with David and the elders in sackcloth claiming
   sole royal responsibility (*Isn't it I who commanded the people to be counted?* … *these sheep,
   what have they done?*). See [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:21–25; 22:1; Ornan bows face to the ground
+  before *my lord the king* (first of two *bowed* uses in 1 Chronicles ahead of 29:20) and offers
+  everything freely (*let my lord the king do that which is good in his eyes*), yet *King David*
+  refuses to take a subject's property for Yahweh without paying *the full price* (600 shekels of
+  gold by weight) and designates *the house of Yahweh God, and this is the altar of burnt offering
+  for Israel* (closing 1 Chronicles' David's-reign movement, 11:1–22:1).
 
 ## Related themes
 

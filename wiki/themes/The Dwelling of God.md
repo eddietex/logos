@@ -1105,6 +1105,22 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
 (15:16–24) — establishing the tent in *David's city* while Moses' tabernacle remains at [[Gibeon]]
 (16:39). Source: stored WEB 1 Chronicles 15:1–24; 16:39; 2 Samuel 6:17.
 
+### *This is the house of Yahweh God* — 1 Chronicles 21:26–22:1
+
+In [[The Threshing Floor of Ornan]], Chronicles resolves the split sanctuary it introduced at
+16:39–42 (*the ark of Yahweh's covenant* in David's Jerusalem tent vs. *Yahweh's tabernacle* at
+Gibeon). When heavenly fire answers David's offerings on Ornan's threshing floor and the angel
+sheaths his sword (21:26–27), the narrator explains why David sacrificed there: *For Yahweh's
+tabernacle, which Moses made in the wilderness, and the altar of burnt offering, were at that time
+in the high place at Gibeon. But David couldn't go before it to inquire of God; for he was afraid
+because of the sword of Yahweh's angel* (21:29–30). David then seals the David's-reign movement
+(11:1–22:1) with a naming found nowhere in Samuel: *This is the house of Yahweh God, and this is
+the altar of burnt offering for Israel* (22:1 — sole occurrences of both phrases in stored WEB),
+launching the temple preparations of chapters 22–29. See
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]]
+and [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]. Source: stored WEB
+1 Chronicles 16:37–42; 21:26–22:1.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1344,6 +1360,11 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
   *pillars* in 1 Chronicles), beside David's first dedication of war spoil to Yahweh (18:11). See
   [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]]
   and [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:26–22:1; *Yahweh's tabernacle, which Moses
+  made in the wilderness, and the altar of burnt offering, were at that time in the high place at
+  Gibeon*, bypassed out of fear of the angel's sword as David names Ornan's fire-answered floor
+  *the house of Yahweh God, and this is the altar of burnt offering for Israel* (sole occurrences
+  of both phrases in stored WEB).
 
 ## Related themes
 

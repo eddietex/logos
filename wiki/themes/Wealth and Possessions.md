@@ -1759,6 +1759,12 @@ at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Da
   *precious stones* (first of three uses in 1 Chronicles ahead of 29:2, 8), and brings out *very
   much plunder* (first of two *plunder* uses ahead of 26:27). See
   [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:22–25; David refuses Ornan's free gift
+  (*I will most certainly buy it for the full price. For I will not take that which is yours for
+  Yahweh, nor offer a burnt offering that costs me nothing*) and pays *six hundred shekels of gold
+  by weight for the place* (sole *shekels*, *sell*, *buy*, and *nothing* in 1 Chronicles; first of
+  ten *by weight* uses ahead of 28:14–18; standing beside 2 Samuel 24:24's *fifty shekels of
+  silver*). See [[For the Full Price - Machpelah and the Threshing Floor]].
 
 ## Related themes
 

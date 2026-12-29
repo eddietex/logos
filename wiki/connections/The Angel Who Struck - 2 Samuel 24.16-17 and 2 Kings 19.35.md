@@ -13,6 +13,10 @@ tags: [connection]
   even pestilence in the land, and Yahweh's angel destroying throughout all the borders of Israel*;
   *God sent an angel to Jerusalem to destroy it*; *Yahweh's angel standing between earth and the
   sky, having a drawn sword in his hand stretched out over Jerusalem* (stored WEB)
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:18, 20, 27, 30** — *Yahweh's angel*
+  commands Gad to send David to Ornan's threshing floor, is seen by Ornan while his four sons hide,
+  puts *his sword back into its sheath* at Yahweh's command after fire answers the altar, and
+  inspires the dread that keeps David from Gibeon's tabernacle (stored WEB)
 - [[Isaiah's Answer and the Fall of Sennacherib]] — **2 Kings 19:34–35** — *For I will defend this city to save it … That night, Yahweh's angel went out, and struck one hundred eighty-five thousand in the camp of the Assyrians* (stored WEB; Isaiah 37:35–36, without *That night*)
 - **2 Chronicles 3:1; 32:21** *(not yet ingested; WEB checked)* — the temple built *on the threshing floor of Ornan the Jebusite*; *Yahweh sent an angel, who cut off all the mighty men of valor*
 
@@ -47,8 +51,12 @@ not compare the night of the Assyrian camp with the Passover night. The comparis
 Chronicles names the plague *the sword of Yahweh*, introduces *the destroying angel* by *God sent
 an angel to Jerusalem to destroy it*, and expands Samuel's outstretched hand into *Yahweh's angel
 standing between earth and the sky, having a drawn sword in his hand stretched out over Jerusalem*
-before David and the elders fall on their faces in sackcloth (chapter 21 holds all nine *angel*
-occurrences in 1 Chronicles). For Sennacherib's army, *Yahweh sent an angel, who cut off*,
+before David and the elders fall on their faces in sackcloth. In [[The Threshing Floor of Ornan]]
+(21:18, 20, 27, 30, stored WEB — completing all nine *angel* occurrences in 1 Chronicles), the
+same angel commands Gad to send David to Ornan's floor, is seen by Ornan as his four sons hide,
+puts *his sword back into its sheath* (sole *sheath* in 1 Chronicles) once Yahweh answers by fire
+on the altar, yet leaves David *afraid because of the sword of Yahweh's angel* so that Israel's
+central altar shifts to Ornan's floor (22:1). For Sennacherib's army, *Yahweh sent an angel, who cut off*,
 *wayyaḵḥēḏ*, *all the mighty men of valor, and the leaders and captains* (2 Chronicles 32:21): a
 different verb, and no number.
 

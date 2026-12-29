@@ -14,10 +14,10 @@ tags: [connection]
   Israel, and moved David to take a census of Israel* (21:1) … *Please let your hand, O Yahweh my
   God, be against me, and against my father's house; but not against your people, that they should
   be plagued* (21:17). (stored WEB)
-- **1 Chronicles 21:18–22:1** *(not yet ingested; stored WEB)* — *Then Yahweh's angel commanded Gad
-  to tell David that David should go up and raise an altar to Yahweh on the threshing floor of
-  Ornan the Jebusite* (21:18) … *Then David said, "This is the house of Yahweh God, and this is the
-  altar of burnt offering for Israel."* (22:1)
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:18–22:1** — *Then Yahweh's angel commanded
+  Gad to tell David that David should go up and raise an altar to Yahweh on the threshing floor of
+  Ornan the Jebusite* (21:18) … *Then David said, "This is the house of Yahweh God, and this is
+  the altar of burnt offering for Israel."* (22:1). (stored WEB)
 - **2 Chronicles 3:1** *(not yet ingested; WEB checked)* — *on Mount Moriah … on the threshing floor of Ornan the
   Jebusite*
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — **1 Chronicles 7:2, 6–11** — Tola's muster in
@@ -100,4 +100,19 @@ Then David and the elders, clothed in sackcloth, fell on their faces* (21:16) jo
 31 and Joshua 5:13–14 as the third drawn-sword-in-hand appearance in stored WEB (see
 [[The Drawn Sword Before Balaam and Joshua]] and
 [[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]]).
-Source: stored WEB 1 Chronicles 13:9–11; 21:1–17.
+### 1 Chronicles 21:18–22:1 now ingested
+
+Ingested as [[The Threshing Floor of Ornan]], completing Chronicles' full parallel to 2 Samuel 24
+and closing the David's-reign movement of 1 Chronicles 11–22:1. Every second-half divergence in
+the table above is now verified in stored WEB: *Yahweh's angel* commands Gad (21:18); Ornan sees
+the angel while threshing wheat as his four sons hide (21:20); David asks for *the place* *for the
+full price* (21:22, 24) and pays *six hundred shekels of gold by weight* (21:25 — sole *shekels*
+and first of ten *by weight* uses in 1 Chronicles); Ornan's *wheat for the meal offering* replaces
+Samuel's *yokes*, *hammeleḵ* clause, and blessing (21:23); Yahweh answers *from the sky by fire on
+the altar of burnt offering* and commands the angel to put *his sword back into its sheath* (sole
+*sheath* in 1 Chronicles, 21:26–27); David sacrifices there because he is *afraid* of the angel's
+sword and cannot go before Moses' tabernacle *in the high place at Gibeon* (21:28–30 — echoing
+13:12's fear at Chidon's threshing floor; see
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]); and 22:1 crowns the
+floor as *the house of Yahweh God, and this is the altar of burnt offering for Israel* (sole
+occurrences of both phrases in stored WEB). Source: stored WEB 1 Chronicles 13:9–12; 21:18–22:1.

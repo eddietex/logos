@@ -13,13 +13,13 @@ tags: [connection]
   his brothers the priests*, with [[Heman (son of Joel)]] and [[Jeduthun]], *before Yahweh's
   tabernacle in the high place that was at Gibeon* to offer continual morning and evening burnt
   offerings according to *Yahweh's law*.
-- **1 Chronicles 21:26–22:1** *(stored WEB; not yet ingested)* — after Yahweh answers David by
-  fire on the altar at Ornan's threshing floor, the narrator explains why David sacrificed there:
-  *For Yahweh's tabernacle, which Moses made in the wilderness, and the altar of burnt offering,
-  were at that time in the high place at Gibeon. But David couldn't go before it to inquire of
-  God; for he was afraid because of the sword of Yahweh's angel* (21:29–30), leading David to
-  declare of Ornan's floor: *"This is the house of Yahweh God, and this is the altar of burnt
-  offering for Israel"* (22:1).
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:26–22:1** *(stored WEB)* — after Yahweh
+  answers David by fire on the altar at Ornan's threshing floor and the angel sheaths his sword,
+  the narrator explains why David sacrificed there: *For Yahweh's tabernacle, which Moses made in
+  the wilderness, and the altar of burnt offering, were at that time in the high place at Gibeon.
+  But David couldn't go before it to inquire of God; for he was afraid because of the sword of
+  Yahweh's angel* (21:29–30), leading David to declare of Ornan's floor: *"This is the house of
+  Yahweh God, and this is the altar of burnt offering for Israel"* (22:1).
 - **2 Chronicles 1:3–6** *(WEB checked; not yet ingested)* — Solomon and *all the assembly with
   him* go to *the high place that was at Gibeon; for God's Tent of Meeting was there, which
   Yahweh's servant Moses had made in the wilderness*, while *David had brought God's ark up from
@@ -92,3 +92,15 @@ Sources: stored WEB 1 Chronicles 15:1, 11; 16:1, 6, 34, 37–42; 21:26–30; 22:
 2 Chronicles 1:3–6 and 5:5 rely on verified notes in
 [[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]] and
 [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]].
+
+### 1 Chronicles 21:26–22:1 now ingested
+
+[[The Threshing Floor of Ornan]] completes the 1 Chronicles arc of this thread. Across 21:26–22:1,
+*altar of burnt offering* occurs three times (21:26, 29; 22:1 — completing all five in 1
+Chronicles after 6:49 and 16:40), *high place* and *Gibeon* appear for their final times in the
+book (21:29), *inquire* returns for its third and final use after Saul's fatal failure (10:13–14;
+21:30), and David's fear of the angel's sword (21:30 — standing three verses after the sword was
+sheathed in 21:27, and echoing 13:12's fear at Chidon's threshing floor; see
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]) explains why Israel's
+worship pivots to *the house of Yahweh God, and this is the altar of burnt offering for Israel*
+(22:1). Source: stored WEB 1 Chronicles 6:49; 10:13–14; 13:12; 16:39–40; 21:26–22:1.

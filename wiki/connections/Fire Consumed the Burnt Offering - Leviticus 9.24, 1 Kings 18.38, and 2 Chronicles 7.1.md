@@ -13,9 +13,11 @@ tags: [connection]
 - [[Elijah on Mount Carmel]] — **1 Kings 18:24, 38–39** — *The God who answers by fire, let him be God*; *Then
   Yahweh's fire fell, and consumed the burnt offering, the wood, the stones, and the dust, and licked up the water
   that was in the trench. When all the people saw it, they fell on their faces* (stored WEB)
-- [[David's Census and the Threshing Floor]] — **1 Chronicles 21:26** — *David built an altar to Yahweh there, and
-  offered burnt offerings and peace offerings, and called on Yahweh; and he answered him from the sky by fire on the
-  altar of burnt offering* (WEB checked; the parallel in 2 Samuel 24:25 has no fire)
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:26–27** — *David built an altar to Yahweh
+  there, and offered burnt offerings and peace offerings, and called on Yahweh; and he answered
+  him from the sky by fire on the altar of burnt offering. Then Yahweh commanded the angel, and he
+  put his sword back into its sheath* (stored WEB; the parallel in
+  [[David's Census and the Threshing Floor]], 2 Samuel 24:25, has no fire)
 - **2 Chronicles 7:1–3** — *when Solomon had finished praying, fire came down from heaven and consumed the burnt
   offering and the sacrifices; and Yahweh's glory filled the house … All the children of Israel looked on, when the
   fire came down … They bowed themselves with their faces to the ground* (WEB checked; not yet ingested)
@@ -80,3 +82,14 @@ the vocabulary of this page's fire of acceptance, turned to judgment. That side 
 [[Fire Came Down from the Sky - Leviticus 10.2, 2 Kings 1.10-14, Luke 9.54, and Revelation 20.9]]. Source: stored WEB
 1 Kings 18:38; 2 Kings 1:10–14. WEB 2 Chronicles 7:1 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew
 WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 21:26–27 now ingested
+
+Now ingested in [[The Threshing Floor of Ornan]] from stored WEB `raw/bible/1 Chronicles.md`. In 1
+Chronicles itself, 21:26 supplies the **second and final** occurrence of *fire* (directly
+reversing 14:12's Philistine gods *burned with fire*), the **second and final** *called on*
+(joining only [[Jabez (person)]] at 4:10), and the third of five *altar of burnt offering* uses
+(21:26, 29; 22:1), staging the fire-consecrated shift of Israel's altar from Moses' tabernacle at
+Gibeon to *the house of Yahweh God* (22:1). Immediately upon the fire, *Yahweh commanded the
+angel, and he put his sword back into its sheath* (21:27 — sole *sheath* in 1 Chronicles). Source:
+stored WEB 1 Chronicles 4:10; 14:12; 21:26–29; 22:1.

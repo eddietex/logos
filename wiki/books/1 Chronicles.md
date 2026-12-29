@@ -975,6 +975,50 @@ with 21:1, 7 flagged). See
 [[Shall One Man Sin - Numbers 16.22, Joshua 22.20, 2 Samuel 24.17, and 1 Chronicles 21.16-17]], and
 [[Great Wrath Against Israel - Joshua 22.20, 2 Kings 3.27, and 1 Chronicles 27.24]].
 
+[[The Threshing Floor of Ornan]] (21:18–22:1) closes the census episode and the entire
+David's-reign movement (11:1–22:1) by turning 2 Samuel 24's plague-ending altar into the
+inauguration of Israel's future temple site. *Yahweh's angel* commands [[Gad (prophet)]] to tell
+[[David]] to raise an altar on *the threshing floor of Ornan the Jebusite* (21:18 — replacing
+Samuel's *Gad came that day*); David ascends *at the saying of Gad, which he spoke in Yahweh's
+name* (21:19 — second/final *in Yahweh's name* after 16:2, and Gad's final narrative action before
+29:29). [[Araunah]] (*Ornan*, 10x here, completing all 11 in 1 Chronicles), *threshing wheat*,
+turns back and sees the angel while his four unnamed sons hide (21:20 — sole *hid* and *four
+sons*), then bows face to the ground before David (21:21 — first of two *bowed* uses ahead of
+29:20) and offers the floor, oxen (third/final *oxen*), threshing instruments, and *the wheat for
+the meal offering* (first of two *meal offering* uses) freely (*I give it all*, 21:23 — dropping
+Samuel's *yokes*, *hammeleḵ* clause, and blessing). David insists on buying *the place of this
+threshing floor* *for the full price* (*bəḵesep mālēʾ*, 21:22, 24 — echoing Abraham at Machpelah,
+Genesis 23:9), refusing to take what is Ornan's or offer a burnt offering that *costs me nothing*,
+and pays *six hundred shekels of gold by weight for the place* (21:25 — sole *shekels* and first
+of ten *by weight* uses ahead of 28:14–18; standing beside 2 Samuel 24:24's *fifty shekels of
+silver* without harmonizing). When David builds an altar, offers *burnt offerings and peace
+offerings* (third/final *peace offerings*), and calls on Yahweh (second/final *called on* after
+[[Jabez (person)]] at 4:10), Yahweh answers *from the sky by fire on the altar of burnt offering*
+(21:26 — second/final *fire* after 14:12) and commands the angel to put *his sword back into its
+sheath* (21:27 — sole *sheath*, closing all 9 *angel* and all 11 *sword* occurrences in 1
+Chronicles). Seeing Yahweh's answer, David sacrifices there because *Yahweh's tabernacle, which
+Moses made in the wilderness, and the altar of burnt offering, were at that time in the high place
+at Gibeon* (21:28–29 — seventh/final *Gibeon*, second/final *high place*, fourth/final
+*wilderness*), and he *couldn't go before it to inquire of God; for he was afraid because of the
+sword of Yahweh's angel* (21:30 — third/final *inquire* after Saul at 10:13–14, and second of four
+*afraid* uses pairing with Chidon's threshing floor at 13:12). Crossing into chapter 22, David
+seals the site: *This is the house of Yahweh God, and this is the altar of burnt offering for
+Israel* (22:1 — third of six *Yahweh God* uses and sole occurrences of both phrases in stored WEB;
+*Moriah* waits for 2 Chronicles 3:1). See
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]],
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]],
+[[For the Full Price - Machpelah and the Threshing Floor]],
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]],
+[[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]],
+[[Solomon at Gibeon - 1 Kings 3.4-15 and 2 Chronicles 1.3-13]],
+[[The Drawn Sword Before Balaam and Joshua]],
+[[The Angel Who Struck - 2 Samuel 24.16-17 and 2 Kings 19.35]],
+[[Two Priests Stop the Plague - Aaron and Phinehas]],
+[[Yahweh Will Provide - Moriah and the Temple Mount]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]], and
+[[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -1051,7 +1095,7 @@ merge, or reorder them freely.
 - [x] [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19
 - [x] [[Rabbah Taken and the Giants of Gath]] — 1 Chronicles 20:1–8
 - [x] [[Satan Moves David to Take a Census]] — 1 Chronicles 21:1–17
-- [ ] The Threshing Floor of Ornan — 1 Chronicles 21:18–22:1
+- [x] [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–22:1
 
 ### The preparations for the house (22:2–29)
 
@@ -1368,6 +1412,17 @@ merge, or reorder them freely.
   *wickedly*, and the book's only two *sinned* occurrences (21:8, 17); *the sword of Yahweh* and
   *Yahweh's angel* with a *drawn sword* over Jerusalem; and David's face-down plea for *these
   sheep*
+- [[Sacrifice and Offering]], [[The Dwelling of God]], [[The Fear of God]], [[Prayer]],
+  [[Signs and Wonders]], [[Wealth and Possessions]], [[Land and Sojourning]],
+  [[Prophecy and Vision]], [[Law and Obedience]], [[Kingship and Empire]], [[The Nations]],
+  [[Holiness]], [[The Wilderness]], and [[The Names of God]] (21:18–22:1) — angel commanding Gad
+  (*in Yahweh's name*, second/final); Ornan threshing wheat as four sons hide; *for the full
+  price* (*bəḵesep mālēʾ*) and 600 shekels of gold *by weight* (sole *shekels*, first of ten *by
+  weight*); *burnt offerings and peace offerings* answered *from the sky by fire* (second/final
+  *called on* after Jabez, second/final *fire* after 14:12); sole *sheath* closing all 9 *angel*
+  and 11 *sword* uses; Moses' wilderness tabernacle *in the high place at Gibeon* (final *Gibeon*,
+  *high place*, *wilderness*, *inquire*) bypassed in fear (second *afraid* after 13:12); and *This
+  is the house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1646,6 +1701,16 @@ merge, or reorder them freely.
   Jerusalem, 21:12, 15–16 — all 9 *angel* occurrences in 1 Chronicles fall in chapter 21),
   [[Araunah]] (*Ornan the Jebusite*, first of 11 mentions, 21:15), and [[The Jebusites]] (21:15) —
   the census, three choices, pestilence, and drawn sword over Jerusalem (21:1–17)
+- [[The Angel of Yahweh]] (commands Gad, seen by Ornan, sheaths sword at 21:27, feared at 21:30 —
+  completing all 9 *angel* occurrences in 1 Chronicles), [[Gad (prophet)]] (speaks *in Yahweh's
+  name*, final narrative action before 29:29, 21:18–19), [[David]] (buys *the place* *for the full
+  price* for 600 gold shekels by weight, refuses costless sacrifice, calls on Yahweh, fears the
+  sword, and names *the house of Yahweh God*, 21:18–22:1), [[Araunah]] (*Ornan*, 10x here,
+  completing all 11; threshing wheat with four hiding sons, offers oxen, wood, and wheat freely),
+  [[The Jebusites]] (final mentions, 21:18, 28), [[God]] (*Yahweh* 12x, *God* 2x including third
+  of six *Yahweh God* at 22:1; answers by fire from the sky and commands the angel to sheath his
+  sword), and [[Moses]] (*Yahweh's tabernacle, which Moses made in the wilderness*, 21:29) —
+  buying Ornan's threshing floor, fire from the sky, and naming the temple site (21:18–22:1)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1787,3 +1852,9 @@ merge, or reorder them freely.
   [[The Threshing Floor of Araunah]] (*the threshing floor of Ornan the Jebusite*, where the angel
   stands when told *It is enough*, 21:15) — geography of the census and plague (21:1–17; Samuel's
   nine-station route omitted).
+- [[The Threshing Floor of Araunah]] (*the threshing floor of Ornan the Jebusite*, 21:18, 21, 22,
+  28 — completing all 6 *threshing floor* uses in 1 Chronicles, bought for 600 shekels of gold by
+  weight and declared *the house of Yahweh God, and this is the altar of burnt offering for
+  Israel*, 22:1) and [[Gibeon]] (*the high place at Gibeon*, 21:29 — seventh/final *Gibeon* and
+  second/final *high place* in 1 Chronicles, housing Moses' wilderness tabernacle; [[Moriah]] not
+  yet named until 2 Chronicles 3:1) — transfer of Israel's central altar (21:18–22:1).

@@ -10,6 +10,9 @@ tags: [connection]
 - [[Aaron Stands Between the Dead and the Living]]
 - [[Baal Peor and the Zeal of Phinehas]]
 - [[The Ark Is Captured]] — 1 Samuel 4:17, the *maggēpâ* in which Eli's son Phinehas dies
+- [[David's Census and the Threshing Floor]] (2 Samuel 24:21, 25) and
+  [[The Threshing Floor of Ornan]] (1 Chronicles 21:22, 26–27) — the royal altar stopping the
+  census plague
 
 ## Analysis
 
@@ -42,3 +45,12 @@ Israel* (Numbers 25:3; 2 Samuel 24:1). But the one who stops it is neither pries
 it, who asks that the hand fall on *me, and … my father's house* (24:17), buys a threshing floor, and offers *burnt
 offerings and peace offerings* (24:25). The text does not say the offering made atonement, and the wiki does not supply
 the word. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### Chronicles' version — 1 Chronicles 21:22, 26–27 now ingested
+
+In [[The Threshing Floor of Ornan]], David keeps the exact Numbers clause in his request to Ornan
+(*that the plague may be stopped from afflicting the people*, 21:22 — sole noun *plague* in 1
+Chronicles, beside *plagued* at 21:17), yet Chronicles drops 2 Samuel 24:25's closing echo (*and
+the plague was removed from Israel*) in favor of fire answering from the sky on the altar and
+Yahweh commanding the angel to sheath his sword (21:26–27). Source: stored WEB 1 Chronicles 21:17,
+22, 26–27.

@@ -1852,10 +1852,23 @@ greatly … put away … the iniquity of your servant; for I have done very fool
 replacing *David's heart struck him*), chooses *Yahweh's hand* over three years of famine or three
 months of enemies' sword *for his mercies are very great* (21:9–13), lifts up his eyes to see
 *Yahweh's angel* with a *drawn sword* over Jerusalem, falls on his face in sackcloth with the
-elders, and pleads to *O Yahweh my God* for *these sheep* (21:14–17). Source:
-stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40;
-13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:1–17, 26, 30; 22:5, 8; 27:24;
-28:3; 29:10–19; Deuteronomy 7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+elders, and pleads to *O Yahweh my God* for *these sheep* (21:14–17). In
+[[The Threshing Floor of Ornan]] (21:18–22:1), closing the David's-reign movement of 1 Chronicles
+11–22:1, David ascends at Gad's saying *in Yahweh's name* (21:19 — second/final in 1 Chronicles),
+insists on buying *the place* of Ornan's threshing floor *for the full price* (*bəḵesep mālēʾ*,
+21:22, 24 — echoing Abraham at Machpelah, Genesis 23:9) rather than taking what is Ornan's or
+offering a burnt offering that *costs me nothing*, pays *six hundred shekels of gold by weight*
+(sole *shekels* and first of ten *by weight* uses in 1 Chronicles, 21:25; in tension with 2 Samuel
+24:24's fifty shekels of silver), builds an altar and calls on Yahweh (second/final *called on*
+after Jabez at 4:10), receives fire from the sky on the altar of burnt offering as the angel
+sheaths his sword (21:26–27), sacrifices there because he is *afraid because of the sword of
+Yahweh's angel* and cannot go before Moses' tabernacle at Gibeon *to inquire of God* (21:28–30 —
+echoing his fear at Chidon's floor in 13:12; see
+[[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]), and names the site
+*the house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1). Source:
+stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40;
+13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:1–30; 22:1, 5, 8; 27:24;
+28:3; 29:10–19; Genesis 23:9; Deuteronomy 7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2140,6 +2153,11 @@ stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–1
   *God* after God strikes Israel, chooses *Yahweh's hand*, falls on his face in sackcloth with the
   elders before the angel's drawn sword, and pleads for *these sheep* — 1 Chronicles 21:1–17,
   [[Satan Moves David to Take a Census]].
+- Goes up to Ornan's threshing floor at Gad's word, refuses a free gift (*for the full price*),
+  pays 600 shekels of gold by weight, builds an altar, calls on Yahweh and receives fire from the
+  sky as the angel sheaths his sword, sacrifices there out of fear of the sword instead of going
+  to Gibeon, and declares *This is the house of Yahweh God, and this is the altar of burnt
+  offering for Israel* — 1 Chronicles 21:18–22:1, [[The Threshing Floor of Ornan]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2424,6 +2442,11 @@ stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–1
   *iniquity*, *done very foolishly*), chooses *Yahweh's hand*, falls on his face in sackcloth with
   the elders before the angel's drawn sword over Jerusalem, and pleads to *O Yahweh my God* for
   *these sheep* (sole two *sinned* occurrences in 1 Chronicles).
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–22:1; ascends at Gad's word *in Yahweh's
+  name*, buys *the place* from Ornan *for the full price* (600 shekels of gold by weight; refuses
+  what *costs me nothing*), builds an altar and calls on Yahweh (answered *from the sky by fire*),
+  sacrifices there out of fear of the angel's sword rather than going to Gibeon's tabernacle, and
+  declares *This is the house of Yahweh God, and this is the altar of burnt offering for Israel*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

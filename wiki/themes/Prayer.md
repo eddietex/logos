@@ -1145,6 +1145,11 @@ must conform to Yahweh's revealed ordinance. See
   to *Yahweh's hand; for his mercies are very great*, and face-down intercession to *O Yahweh my
   God* (first of two in 1 Chronicles, with 22:7) asking that the hand fall on himself rather than
   plaguing *these sheep*.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:26, 28, 30; David *called on Yahweh; and he
+  answered him from the sky by fire on the altar of burnt offering* (second and final *called on*
+  in 1 Chronicles after [[Jabez (person)]] at 4:10; third and fourth/final *answered*), while fear
+  of the angel's sword prevents David from going to Gibeon *to inquire of God* (third and final
+  *inquire* in 1 Chronicles after Saul at 10:13–14).
 
 ## Related themes
 

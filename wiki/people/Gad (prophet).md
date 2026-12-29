@@ -36,7 +36,7 @@ Araunah the Jebusite*, and *David went up according to the saying of Gad, as Yah
 22:5, he speaks a short command and David obeys it at once; between the forest of Hereth and the census he is not
 mentioned. See [[David's Census and the Threshing Floor]] and [[The Threshing Floor of Araunah]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-### *Gad, David's seer* — 1 Chronicles 21:9–13
+### *Gad, David's seer* — 1 Chronicles 21:9–19
 
 In [[Satan Moves David to Take a Census]], Gad makes his first narrative appearance in 1
 Chronicles: *Yahweh spoke to Gad, David's seer* (21:9 — dropping 2 Samuel 24:11's *the prophet*
@@ -45,8 +45,13 @@ Chronicles after Samuel at 9:22). He lays a symmetrical three-three-three choice
 *three years of famine* (against 2 Samuel 24:13's *seven*), *three months* before *the sword of
 your enemies*, or *three days the sword of Yahweh, even pestilence in the land, and Yahweh's angel
 destroying throughout all the borders of Israel* (21:11–12) — and receives David's plea to fall
-into *Yahweh's hand; for his mercies are very great* (21:13). Source: stored WEB 1 Chronicles
-21:9–13.
+into *Yahweh's hand; for his mercies are very great* (21:13). In
+[[The Threshing Floor of Ornan]] (21:18–19), where 2 Samuel 24:18 simply has *Gad came that day
+to David*, Chronicles has *Yahweh's angel commanded Gad to tell David* to go up and raise an altar
+on Ornan's threshing floor, and David ascends *at the saying of Gad, which he spoke in Yahweh's
+name* (second and final *in Yahweh's name* in 1 Chronicles after 16:2) — Gad's final narrative
+action in the book before 29:29's source citation. Source: stored WEB 1 Chronicles 16:2; 21:9–19;
+29:29.
 
 ### What is still ahead
 
@@ -61,6 +66,8 @@ arrangement of the Levite musicians (recalled, not checked).
   threshing floor — 2 Samuel 24:11–19, [[David's Census and the Threshing Floor]]
 - *Gad, David's seer* (*the prophet* omitted), delivers Yahweh's three-three-three judgment choices
   to David — 1 Chronicles 21:9–13, [[Satan Moves David to Take a Census]]
+- Commanded by *Yahweh's angel* to send David up to Ornan's threshing floor; speaks *in Yahweh's
+  name* — 1 Chronicles 21:18–19, [[The Threshing Floor of Ornan]]
 - Cited as a written source for David's reign — 1 Chronicles 29:29 *(not yet ingested)*
 
 ## Appears in
@@ -69,6 +76,9 @@ arrangement of the Levite musicians (recalled, not checked).
 - [[Satan Moves David to Take a Census]] — 1 Chronicles 21:9–13; *Gad, David's seer* (first
   narrative appearance in 1 Chronicles); delivers the three-years / three-months / three-days
   choices including *the sword of Yahweh*.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–19; commanded by *Yahweh's angel* to tell
+  David to raise an altar on Ornan's threshing floor; speaks *in Yahweh's name* (final narrative
+  action in 1 Chronicles before 29:29).
 
 ## Related people
 - [[David]] — the king he advises, from the fugitive years to the census

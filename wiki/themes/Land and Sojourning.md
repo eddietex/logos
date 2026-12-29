@@ -2116,6 +2116,10 @@ Benjamite houses plus Mikloth's Gibeonite branch settle in [[Jerusalem]] alongsi
   picks, and axes before returning to Jerusalem — narrating conquest and plunder rather than
   possession alongside Deuteronomy 2:19's prohibition. See
   [[Ammon Protected and Ammonite Land Allotted]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:22–25; David buys *the place of this
+  threshing floor* (*hammāqôm*) from *Ornan the Jebusite* *for the full price* (*bəḵesep mālēʾ*,
+  echoing Abraham's purchase of Machpelah from Ephron the Hittite in Genesis 23:9) for 600 shekels
+  of gold by weight. See [[For the Full Price - Machpelah and the Threshing Floor]].
 
 ## Related themes
 

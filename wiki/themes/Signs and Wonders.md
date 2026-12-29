@@ -459,6 +459,21 @@ Kings only at 19:29 and 20:8–9. Isaiah had offered Ahaz a sign *in the height 
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Answered him from the sky by fire* — 1 Chronicles 21:26–28
+
+In [[The Threshing Floor of Ornan]], Chronicles adds a public heavenly sign absent from 2 Samuel
+24:25: when David builds an altar on Ornan's threshing floor, offers *burnt offerings and peace
+offerings*, and calls on Yahweh, *he answered him from the sky by fire on the altar of burnt
+offering* (21:26 — the second and final occurrence of *fire* in stored WEB 1 Chronicles, directly
+reversing 14:12's Philistine idols *burned with fire*). Joining Leviticus 9:24 (the tabernacle
+altar), 1 Kings 18:24, 38 (*the God who answers by fire* on Mount Carmel), and 2 Chronicles 7:1
+(Solomon's temple), the sign immediately prompts Yahweh to command the angel to sheath his sword
+(21:27) and authorizes David to sacrifice there and declare the floor *the house of Yahweh God,
+and this is the altar of burnt offering for Israel* (21:28; 22:1). See
+[[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]].
+Source: stored WEB Leviticus 9:24; 2 Samuel 24:25; 1 Kings 18:24, 38; 1 Chronicles 14:12;
+21:26–28; 22:1.
+
 ## Key passages
 
 - [[Jonathan's Attack at Michmash]] — 1 Samuel 14:8–15; the sign named in advance, and the earth quaking.
@@ -594,6 +609,10 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[The Death of Elisha]] — 2 Kings 13:15–21; the arrow and the three strikes; *he revived, and stood up on his feet*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:29; the sign of three years, *that which grows of itself*.
 - [[Hezekiah's Illness]] — 2 Kings 20:8–11; *What will be the sign?*; *let the shadow return backward ten steps*; the sundial of Ahaz.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:26–28; *called on Yahweh; and he answered him
+  from the sky by fire on the altar of burnt offering* (absent from 2 Samuel 24:25; second and
+  final *fire* in 1 Chronicles after 14:12), sheathing the angel's sword and designating the
+  temple site.
 
 ## Related themes
 

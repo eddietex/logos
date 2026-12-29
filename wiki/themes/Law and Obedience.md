@@ -2365,6 +2365,10 @@ WEB Exodus 25:14–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5; 1 Chronicles 1
   at Gibeon performed *even according to all that is written in Yahweh's law, which he commanded
   to Israel* (first of only two *law* occurrences and sole written-Torah *written* use in 1
   Chronicles).
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–19, 27, 29; David obeys at once (*went up
+  at the saying of Gad, which he spoke in Yahweh's name*), *Yahweh commanded the angel, and he put
+  his sword back into its sheath*, and Chronicles anchors Gibeon's sanctuary in *Yahweh's
+  tabernacle, which Moses made in the wilderness*.
 
 ## Related themes
 

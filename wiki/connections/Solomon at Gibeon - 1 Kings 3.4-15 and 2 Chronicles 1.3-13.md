@@ -10,6 +10,10 @@ tags: [connection]
 - [[Ministers Before the Ark and at Gibeon]] — **1 Chronicles 16:39–42** *(stored WEB)* — where
   Chronicles first stations Zadok's priests, Heman, and Jeduthun *before Yahweh's tabernacle in the
   high place that was at Gibeon* for continual morning and evening burnt offerings.
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:29–30** *(stored WEB)* — where Chronicles
+  explains *Yahweh's tabernacle, which Moses made in the wilderness, and the altar of burnt
+  offering, were at that time in the high place at Gibeon*, which David was afraid to approach
+  because of the angel's sword.
 - [[Solomon Asks for Wisdom]] — **1 Kings 3:4–15** — the thousand burnt offerings at *the great high place*, the dream,
   the request, the gift, and the return to the ark. Stored WEB.
 - **2 Chronicles 1:1–13** *(not yet ingested; WEB checked)* — *So Solomon, and all the assembly with him, went to the high
@@ -81,3 +85,14 @@ alongside [[Heman (son of Joel)]] and [[Jeduthun]] (16:39–42). When Solomon an
 later go to Gibeon in 2 Chronicles 1:3–6, they are visiting the exact sanctuary David staffed here.
 See [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
 Source: stored WEB 1 Chronicles 16:39–42; 21:29.
+
+### 1 Chronicles 21:29–30 now ingested — Gibeon's final appearance in 1 Chronicles
+
+[[The Threshing Floor of Ornan]] adds the second explicit bridge to 2 Chronicles 1:3–6, supplying
+the exact clause that Solomon's visit echoes: *Yahweh's tabernacle, which Moses made in the
+wilderness, and the altar of burnt offering, were at that time in the high place at Gibeon*
+(21:29 — second and final *high place* and seventh/final *Gibeon* in 1 Chronicles). David's fear
+of the angel's sword keeps him from going there *to inquire of God* (21:30) and transfers Israel's
+central altar to Ornan's floor (22:1), yet Solomon will still lead *all the assembly* back to
+Gibeon's Mosaic tabernacle once more before building the temple (2 Chronicles 1:3–6). Source:
+stored WEB 1 Chronicles 21:29–22:1.

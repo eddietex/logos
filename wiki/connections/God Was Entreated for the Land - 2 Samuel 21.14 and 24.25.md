@@ -11,6 +11,9 @@ tags: [connection]
   performed all that the king commanded. After that, God answered prayer for the land.*
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:25** — *David built an altar to Yahweh there, and offered burnt offerings
   and peace offerings. So Yahweh was entreated for the land, and the plague was removed from Israel.*
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:26–22:1** *(contrast, stored WEB)* — omits
+  *Yahweh was entreated for the land* and *the plague was removed*, answering David's altar
+  instead with fire from the sky, the sheathed sword, and *This is the house of Yahweh God*.
 
 ## Analysis
 
@@ -48,3 +51,14 @@ The second adds a clause the first lacks: *and the plague was removed from Israe
 yiśrāʾēl*, 24:25), the sentence of Phinehas at Baal Peor (Numbers 25:8; see
 [[Two Priests Stop the Plague - Aaron and Phinehas]]). In chapter 21 the answer follows a burial and no prayer is
 narrated; in chapter 24 it follows an altar, and prayer is narrated twice before it (24:10, 17). See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### Omitted in Chronicles — 1 Chronicles 21:26–22:1 now ingested
+
+Because 1 Chronicles has no parallel to 2 Samuel 21:1–14 (the Gibeonite famine), it drops Samuel's
+frame-closing sentence *So Yahweh was entreated for the land, and the plague was removed from
+Israel* in [[The Threshing Floor of Ornan]]. After *built an altar to Yahweh there, and offered
+burnt offerings and peace offerings*, Chronicles instead adds *and called on Yahweh; and he
+answered him from the sky by fire on the altar of burnt offering. Then Yahweh commanded the angel,
+and he put his sword back into its sheath* (21:26–27), turning Samuel's closed appendix into the
+inauguration of *the house of Yahweh God* (22:1). Source: stored WEB 2 Samuel 24:25; 1 Chronicles
+21:26–22:1.

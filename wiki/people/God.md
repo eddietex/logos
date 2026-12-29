@@ -5500,6 +5500,12 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   three choices (including *the sword of Yahweh*), sends pestilence (70,000 dead) and an angel
   against Jerusalem, then sees and *relented of the disaster*, halting the destroying angel beside
   Ornan's threshing floor (*It is enough. Now withdraw your hand*).
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18–22:1; *Yahweh* (12x) and *God* (2x:
+  *inquire of God* at 21:30 and *the house of Yahweh God* at 22:1 — third of six *Yahweh God* uses
+  in 1 Chronicles and sole *house of Yahweh God* in stored WEB); answers David's burnt and peace
+  offerings *from the sky by fire on the altar of burnt offering* (21:26 — second and final *fire*
+  in 1 Chronicles after 14:12), commands the angel to put *his sword back into its sheath*
+  (21:27), and has his house and altar for Israel designated on Ornan's threshing floor (22:1).
 
 ## Related people
 

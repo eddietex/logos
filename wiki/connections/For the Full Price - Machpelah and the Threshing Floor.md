@@ -12,8 +12,9 @@ tags: [connection]
   silver* (23:16)
 - [[David's Census and the Threshing Floor]] — **2 Samuel 24:20–24** — *All this, O king, does Araunah give to the
   king*; *No; but I will most certainly buy it from you for a price*; *fifty shekels of silver*
-- **1 Chronicles 21:22–25** *(not yet ingested; WEB checked)* — *You shall sell it to me for the full price*; *I will
-  most certainly buy it for the full price*; *six hundred shekels of gold by weight for the place*
+- [[The Threshing Floor of Ornan]] — **1 Chronicles 21:22–25** *(stored WEB)* — *You shall sell it
+  to me for the full price*; *I will most certainly buy it for the full price*; *six hundred
+  shekels of gold by weight for the place*
 
 ## Analysis
 
@@ -71,3 +72,17 @@ two talents. He urged him, and bound two talents of silver in two bags* (5:23). 
 capital; Gehazi receives them for nothing, by a lie, and *stored them in the house* (5:24). Elisha's question names what
 such silver could buy — *olive groves and vineyards* (5:26). See [[Gehazi]]. Source: stored WEB 1 Kings 16:24; 2 Kings
 5:23–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 21:22–25 now ingested
+
+Now ingested in [[The Threshing Floor of Ornan]] from stored WEB `raw/bible/1 Chronicles.md`.
+David's doubled *for the full price* (*bəḵesep mālēʾ*, 21:22, 24 — joining Genesis 23:9 as the
+only three occurrences in stored WEB and checked WLC) pairs with Chronicles' sole occurrence of
+*shekels* (*six hundred shekels of gold by weight for the place*, 21:25) and the first of ten *by
+weight* occurrences in 1 Chronicles (the remaining nine all measuring the gold and silver of the
+temple furnishings in 28:14–18). Chronicles also sharpens David's refusal by adding *For I will
+not take that which is yours for Yahweh* ahead of *nor offer a burnt offering that costs me
+nothing* (21:24). The tension between Samuel's *fifty shekels of silver* for *the threshing floor
+and the oxen* (2 Samuel 24:24) and Chronicles' *six hundred shekels of gold by weight for the
+place* (21:25) stands without harmonizing. Source: stored WEB Genesis 23:9–16; 2 Samuel 24:24; 1
+Chronicles 21:22–25; 28:14–18.

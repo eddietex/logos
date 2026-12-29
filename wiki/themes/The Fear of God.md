@@ -728,6 +728,20 @@ gods* (16:25). See
 [[The Fear of Him on All Nations - Deuteronomy 2.25, 11.25, and 1 Chronicles 14.17]]. Source:
 stored WEB Deuteronomy 2:25; 11:25; 1 Chronicles 13:12; 14:17; 16:25.
 
+### *Afraid because of the sword of Yahweh's angel* — 1 Chronicles 21:20, 30
+
+In [[The Threshing Floor of Ornan]], dread of Yahweh's angel drives two distinct reactions:
+Ornan's *four sons who were with him hid themselves* when Ornan turns back and sees the angel
+(21:20 — sole *hid* in 1 Chronicles), and after Yahweh answers David by fire and commands the
+angel to sheath his sword (21:26–27), the narrator still explains why David sacrificed on Ornan's
+floor rather than going to Moses' tabernacle at Gibeon: *he was afraid because of the sword of
+Yahweh's angel* (21:30). Across stored WEB 1 Chronicles, *afraid* occurs four times: David's fear
+at *Chidon's threshing floor* (13:12) and his fear at *Ornan's threshing floor* (21:30) are the
+book's only two narrative statements of fear — both redirecting Israel's worship — followed
+directly by David's twin charges to Solomon, *Don't be afraid, and don't be dismayed* (22:13;
+28:20). See [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]. Source:
+stored WEB 1 Chronicles 13:12; 21:20, 26–30; 22:13; 28:20.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -1043,6 +1057,10 @@ stored WEB Deuteronomy 2:25; 11:25; 1 Chronicles 13:12; 14:17; 16:25.
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:25, 30; *He also is to be feared above all
   gods* (second and final *fear*/*feared* in 1 Chronicles, redirecting 14:17's international fear
   of David onto Yahweh) and *Tremble before him, all the earth* (16:30).
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:20, 30; Ornan's four sons hide at the sight
+  of the angel (sole *hid*), and David *couldn't go before [Gibeon's tabernacle] to inquire of
+  God; for he was afraid because of the sword of Yahweh's angel* (second of four *afraid* uses in
+  1 Chronicles, pairing with 13:12 ahead of 22:13 and 28:20).
 
 ## Related themes
 

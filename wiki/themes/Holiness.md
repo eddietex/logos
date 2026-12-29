@@ -1173,6 +1173,9 @@ stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
   Yahweh* — the **first of six *dedicated* (*hiqdîš*) uses in 1 Chronicles** (18:11; 26:20, 26–28;
   28:12), consecrating Tou's vessels and silver and gold from five nations to Yahweh. See
   [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:26–22:1; a Jebusite's working wheat threshing
+  floor is consecrated by fire *from the sky* on the altar of burnt offering and declared *the
+  house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1).
 
 ## Related themes
 

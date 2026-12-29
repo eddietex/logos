@@ -388,8 +388,12 @@ him in Gad's third choice (*Yahweh's angel destroying throughout all the borders
 Ornan's threshing floor, gives him *a drawn sword in his hand stretched out over Jerusalem*
 standing *between earth and the sky* (joining Numbers 22:23, 31 and Joshua 5:13 as the third
 *drawn sword in his hand* appearance in stored WEB), has David and the elders fall on their faces
-in sackcloth, and ends with *he put his sword back into its sheath* (1 Chronicles 21:27, stored
-WEB; all nine *angel* occurrences in 1 Chronicles stand in chapter 21). As with
+in sackcloth, and in [[The Threshing Floor of Ornan]] (21:18, 20, 27, 30, stored WEB — completing
+all nine *angel* occurrences in 1 Chronicles) commands Gad to send David up to Ornan's floor, is
+seen by Ornan while his four sons hide, puts *his sword back into its sheath* at Yahweh's command
+after heavenly fire answers the altar (21:27 — sole *sheath* in 1 Chronicles), and still leaves
+David *afraid because of the sword of Yahweh's angel* so that he cannot go before Moses'
+tabernacle at Gibeon (21:30). As with
 the other notices here, inclusion is a grouping by the phrase *Yahweh's angel*, not a settled identification. See [[David's Census and the Threshing Floor]]
 and [[The Door and the Destroyer - Lot's House and the Passover Night]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
@@ -467,7 +471,11 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - Stretches out his hand toward Jerusalem to destroy it, and is stopped by the threshing floor of Araunah — 2 Samuel
   24:16–17, [[David's Census and the Threshing Floor]]; in Chronicles, stands *between earth and the
   sky, having a drawn sword in his hand stretched out over Jerusalem* before David and the elders
-  fall on their faces in sackcloth — 1 Chronicles 21:12, 15–16, [[Satan Moves David to Take a Census]]
+  fall on their faces in sackcloth — 1 Chronicles 21:12, 15–16,
+  [[Satan Moves David to Take a Census]] — then commands Gad, is seen by Ornan and his four hiding
+  sons, sheaths his sword at Yahweh's command after fire answers David's altar, and inspires the
+  dread that keeps David from Gibeon's tabernacle — 1 Chronicles 21:18, 20, 27, 30,
+  [[The Threshing Floor of Ornan]]
 - Feeds Elijah under the broom tree — 1 Kings 19:5–7, [[Elijah at Horeb]]
 - Stands in the heavenly court beside Joshua the high priest and rebukes the accuser — Zechariah
   3:1–5
@@ -555,7 +563,11 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Satan Moves David to Take a Census]] — 1 Chronicles 21:12, 15–16; *Yahweh's angel destroying
   throughout all the borders of Israel*, *the destroying angel* halted by Ornan's threshing floor,
   and *standing between earth and the sky, having a drawn sword in his hand stretched out over
-  Jerusalem* (chapter 21 holds all nine *angel* occurrences in 1 Chronicles).
+  Jerusalem*.
+- [[The Threshing Floor of Ornan]] — 1 Chronicles 21:18, 20, 27, 30; commands Gad to tell David to
+  raise an altar, is seen by Ornan as his four sons hide, puts *his sword back into its sheath* at
+  Yahweh's command (sole *sheath* in 1 Chronicles), and leaves David *afraid because of the sword
+  of Yahweh's angel* (completing all nine *angel* occurrences in 1 Chronicles).
 
 ## Related people
 
