@@ -46,6 +46,16 @@ Zarethan, beneath Jezreel, from Beth Shean to Abel Meholah, as far as beyond Jok
 out* (Judges 1:27); the district is measured *from Beth Shean to Abel Meholah*, so the city is its axis. Source: stored
 WEB Joshua 3:16; Judges 1:27; 7:22; 1 Kings 4:12.
 
+### *Beth Shean and its towns* in Joseph's settlements — 1 Chronicles 7:29
+
+Listed first among Manasseh's four northern border cities under *The children of Joseph the son of
+Israel lived in these* (1 Chronicles 7:29: *Beth Shean and its towns, Taanach and its towns,
+Megiddo and its towns, and Dor and its towns*, omitting *Ibleam* and *Endor*). Chronicles omits
+the notices of Joshua 17:11–13 and Judges 1:27–28 that Manasseh could not / did not drive out its
+Canaanite inhabitants; the tension is flagged without harmonizing. See [[Ephraim and Asher]] and
+[[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]]. Source: stored WEB
+1 Chronicles 7:29; Joshua 17:11–13; Judges 1:27–28.
+
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:10, 12; Saul's body fastened to its wall and taken down by Jabesh Gilead.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
@@ -53,6 +63,8 @@ WEB Joshua 3:16; Judges 1:27; 7:22; 1 Kings 4:12.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:12; *the street of Beth Shan, where the Philistines had hanged them*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
+- [[Ephraim and Asher]] — 1 Chronicles 7:29; *Beth Shean and its towns*, listed among Joseph's
+  settlements without Joshua 17 / Judges 1's non-expulsion notice.
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]

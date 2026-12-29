@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### Elishama's son in Chronicles — 1 Chronicles 7:26–27
+
+1 Chronicles 7:26–27 is the only passage in Scripture that names Nun's father and traces his line
+back to [[Ephraim]]: *Ladan his son, Ammihud his son, Elishama his son, Nun his son, and Joshua his
+son*. This identifies Nun as the son of [[Elishama (son of Ammihud)]], Ephraim's wilderness prince
+in Numbers 1:10; 2:18; 7:48, 53; and 10:22. Still no narrative action is attributed to Nun. See
+[[Ephraim and Asher]] and
+[[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]]. Source: stored WEB
+1 Chronicles 7:26–27; Numbers 1:10; 2:18; 7:48, 53; 10:22.
+
 ### Levitical cities — Joshua 21:1–42
 
 Named only as Joshua’s father (1); no action by Nun is narrated.
@@ -80,6 +90,8 @@ or present. This page records the named relationship without supplying an unrepo
 
 - Named retrospectively as Joshua’s father — Exodus 33:11.
 - Patronymic — Numbers 14:6, 30, 38, [[The People Refuse the Land]]
+- Named as son of [[Elishama (son of Ammihud)]] and father of [[Joshua (son of Nun)]] — 1 Chronicles
+  7:26–27, [[Ephraim and Asher]]
 
 ## Appears in
 
@@ -106,10 +118,14 @@ or present. This page records the named relationship without supplying an unrepo
 - [[The Seventy Elders and the Quail]] — Numbers 11:28; patronymic only.
 - [[The Twelve Spies]] — Numbers 13:8, 16; patronymic only.
 - [[The People Refuse the Land]] — Numbers 14:6, 30, 38; patronymic only.
+- [[Ephraim and Asher]] — 1 Chronicles 7:26–27; *Elishama his son, Nun his son, and Joshua his son*
+  — the only verse in Scripture naming Nun's father.
 
 ## Related people
 
 - [[Joshua (son of Nun)]] — his son.
+- [[Elishama (son of Ammihud)]] — his father (1 Chronicles 7:26–27).
+- [[Ephraim]] and [[Beriah (son of Ephraim)]] — his tribal ancestors (1 Chronicles 7:20–27).
 
 ## Themes associated
 

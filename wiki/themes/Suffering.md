@@ -403,6 +403,16 @@ evil, that I may not cause pain!* (4:10; or *that it may not cause me pain*, rep
 request without further narration. See [[The Clans of Judah and the Prayer of Jabez]] and
 [[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chronicles 4:9–10; Genesis 3:16.
 
+### *Because there was trouble with his house* — 1 Chronicles 7:21–27
+
+Three chapters after Jabez, Ephraim loses Ezer and Elead to *the men of Gath who were born in the
+land*, mourns *many days*, receives comfort from his brothers, and names his next son
+[[Beriah (son of Ephraim)]] *because there was trouble with his house* (7:21–23). Unlike Jabez,
+no prayer is narrated and no divine name is spoken; yet out of the house's *trouble* come the
+city-builder [[Sheerah]] (7:24) and Israel's conqueror [[Joshua (son of Nun)]] (7:27). See
+[[Ephraim and Asher]] and [[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB
+1 Chronicles 7:21–27.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -661,6 +671,9 @@ request without further narration. See [[The Clans of Judah and the Prayer of Ja
 - [[Azariah King of Judah]] — 2 Kings 15:5; *a leper to the day of his death*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:9–10; birth-sorrow (*Because I bore him with sorrow*)
   and Jabez's plea *keep me from evil, that I may not cause pain!*
+- [[Ephraim and Asher]] — 1 Chronicles 7:21–23; Ephraim's bereavement from the Gath raid, *mourned
+  many days*, comforted by his brothers, and naming [[Beriah (son of Ephraim)]] *because there was
+  trouble with his house*.
 
 ## Related themes
 

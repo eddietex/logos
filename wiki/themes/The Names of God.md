@@ -519,6 +519,14 @@ anywhere across the nineteen verses of Issachar, Benjamin, Naphtali, and Manasse
 continuing the unadorned archival register of 1 Chronicles 2:18–4:8 and 4:24–43. See
 [[Issachar, Benjamin, Naphtali, and Manasseh]]. Source: stored WEB 1 Chronicles 7:1–19.
 
+### Silence across all forty verses of 1 Chronicles 7 — 1 Chronicles 7:20–40
+
+Neither *Yahweh* nor *God* appears anywhere in 7:20–40 — not even in Ephraim's bereavement and
+sorrow-naming of [[Beriah (son of Ephraim)]] (7:21–23, unlike Jabez's prayer to *the God of
+Israel* in 4:10) or in the pedigree of [[Joshua (son of Nun)]] (7:25–27). Across all forty verses
+of 1 Chronicles 7, no divine name is spoken once. See [[Ephraim and Asher]]. Source: stored WEB
+1 Chronicles 7:1–40.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -790,6 +798,8 @@ continuing the unadorned archival register of 1 Chronicles 2:18–4:8 and 4:24�
   occurrence in Scripture), the sole divine name across 6:49–81 (*Yahweh* absent).
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19; neither *Yahweh* nor *God*
   appears across the nineteen verses.
+- [[Ephraim and Asher]] — 1 Chronicles 7:20–40; neither *Yahweh* nor *God* appears, leaving all
+  forty verses of 1 Chronicles 7 without a divine name.
 
 ## Related themes
 

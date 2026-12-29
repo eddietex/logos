@@ -74,6 +74,15 @@ the text's meaning). See [[Josiah's Passover and Death]] and
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 4023 in twelve
 verses.
 
+### *Megiddo and its towns* in Joseph's settlements — 1 Chronicles 7:29
+
+Listed third among Manasseh's four northern border cities under *The children of Joseph the son of
+Israel lived in these* (1 Chronicles 7:29), omitting Joshua 17:11–13 and Judges 1:27–28's notice
+that Manasseh did not drive out Megiddo's Canaanites; the tension is flagged without harmonizing.
+See [[Ephraim and Asher]] and
+[[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]]. Source: stored WEB
+1 Chronicles 7:29; Joshua 17:11–13; Judges 1:27–28.
+
 ## Appears in
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
@@ -84,6 +93,8 @@ verses.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:27; *He fled to Megiddo, and died there*.
 - [[Carried in a Chariot to Jerusalem - 2 Kings 9.27-28, 23.29-30, and 2 Chronicles 35.24]]
 - [[Josiah's Passover and Death]] — 2 Kings 23:29–30; *Pharaoh Necoh killed him at Megiddo*; carried *dead from Megiddo*.
+- [[Ephraim and Asher]] — 1 Chronicles 7:29; *Megiddo and its towns*, listed among Joseph's
+  settlements without Joshua 17 / Judges 1's non-expulsion notice.
 
 ## Related places
 - [[Taanach]] — paired with it in the list (12:21) and in 17:11.

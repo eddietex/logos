@@ -979,6 +979,18 @@ Zebulun, and four anonymous words for [[The Daughters of Zelophehad]] (*and Zelo
 daughters*, 7:15). See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
 [[The Twelve Sons and the Lists That Reorder Them]]. Source: stored WEB 1 Chronicles 7:1–19.
 
+### Joshua's sole pedigree, Sheerah's town, and Serah kept a third time — 1 Chronicles 7:20–40
+
+The second half of chapter 7 preserves four pieces of tribal memory found nowhere else or kept
+against expectation: Ephraim's mourning over the Gath raid (7:21–23), [[Sheerah]]'s building of
+the two Beth Horons and [[Uzzen Sheerah]] (7:24), [[Joshua (son of Nun)]]'s sole biblical genealogy
+through [[Elishama (son of Ammihud)]] and [[Nun]] (7:25–27), and [[Serah]]'s third appearance
+across Genesis, Numbers, and Chronicles despite having no story (7:30), closing on Asher's 26,000
+*listed by genealogy for service in war* (7:40). See [[Ephraim and Asher]],
+[[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]], and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
+WEB 1 Chronicles 7:20–40.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1319,6 +1331,8 @@ daughters*, 7:15). See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19; *listed in all by
   genealogy* (7:5, 7, 9), David-era musters, one verse for Naphtali, and Zelophehad's unnamed
   daughters.
+- [[Ephraim and Asher]] — 1 Chronicles 7:20–40; Joshua's sole genealogy (7:25–27), Sheerah's name
+  in *Uzzen Sheerah* (7:24), *Serah* kept a third time (7:30), and Asher's roll of 26,000 (7:40).
 
 ## Related themes
 

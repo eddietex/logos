@@ -21,6 +21,9 @@ tags: [connection]
   Jabez called on the God of Israel, saying, “Oh that you would bless me indeed, and enlarge my
   border! May your hand be with me, and may you keep me from evil, that I may not cause pain!” God
   granted him that which he requested.*
+- [[Ephraim and Asher]] — **1 Chronicles 7:22–24, 27** — *Ephraim their father mourned many days,
+  and his brothers came to comfort him. He went in to his wife, and she conceived, and bore a son,
+  and he named him Beriah, because there was trouble with his house.*
 
 ## Analysis
 
@@ -32,6 +35,7 @@ each time the aftermath handles the name differently.
 | [[Benjamin]] (*Benoni*, Genesis 35:18) | [[Rachel]], dying in hard labor | *son of my sorrow* (*ben-ʾônî*) | **Overruled by the father**: Jacob renames him *Benjamin* (*son of the right hand*), the one time in Genesis a father rejects a mother's name |
 | [[Ichabod]] (1 Samuel 4:21) | [[Phinehas' Wife]], dying in premature labor | *where is the glory?* / *no glory* (*ʾî-ḵāḇôḏ*), marking the ark's capture and the deaths of Eli and Phinehas | **Never changed**: the child carries the disaster's name into the next generation (1 Samuel 14:3, *Ahijah … Ichabod's brother*) |
 | [[Jabez (person)]] (1 Chronicles 4:9–10) | Unnamed Judahite mother | *Because I bore him with sorrow* (*ʿōṣeḇ*, transposed into *yaʿbēṣ*) | **Answered by the son himself in prayer**: Jabez keeps the name, is *more honorable than his brothers*, and prays *that I may not cause pain!* — and God grants his request |
+| [[Beriah (son of Ephraim)]] (1 Chronicles 7:23) | [[Ephraim]], grieving sons killed at Gath | *because there was trouble with his house* (*bərāʿâ*, *in trouble / in calamity*) | **The one father-given sorrow-name**: Ephraim receives comfort and keeps the disaster's name on the son, yet through this line come the city-builder [[Sheerah]] (7:24) and Israel's conqueror [[Joshua (son of Nun)]] (7:27) |
 
 **The word behind Jabez's name.** Genesis 3:16 uses *ʿeṣeḇ* / *ʿiṣṣāḇôn* (*pain*, *toil*) for both
 the woman's childbirth pain and the man's labor on the cursed ground; Lamech echoes that very word
@@ -54,4 +58,15 @@ side is the wiki's comparison.
   (Genesis 35:18) or the son himself appeals to God to overturn the omen of his own name
   (1 Chronicles 4:10). See [[Names and Naming]], [[Suffering]], and [[Prayer]].
 
-Source: stored WEB Genesis 3:16; 5:29; 35:17–18; 1 Samuel 4:20–22; 14:3; 1 Chronicles 4:9–10.
+### A fourth case — paternal sorrow in 1 Chronicles 7:22–23
+
+Three chapters after Jabez, Chronicles adds a fourth sorrow-naming with a distinct shape:
+[[Beriah (son of Ephraim)]]. Whereas Benoni, Ichabod, and Jabez are all named by mothers in the
+pain of childbirth, Beriah is named by his **father** [[Ephraim]] after mourning Ezer and Elead
+(*killed by the men of Gath*, 7:21–22) and accepting his brothers' comfort. Like Ichabod and Jabez,
+the name is never changed; like Jabez, the line that issues from *trouble with his house* turns
+out to be one of building and victory — [[Sheerah]] building lower and upper Beth Horon and Uzzen
+Sheerah (7:24), and [[Joshua (son of Nun)]] ten steps down (7:27).
+
+Source: stored WEB Genesis 3:16; 5:29; 35:17–18; 1 Samuel 4:20–22; 14:3; 1 Chronicles 4:9–10;
+7:21–27.

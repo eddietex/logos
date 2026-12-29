@@ -243,6 +243,15 @@ grave. Hosea's priests (*kəmārîm*) of *the calves of Beth Aven* (Hosea 10:5),
 [[Bethel from Jacob's Pillar to Jeroboam's Calf]]. Source: stored WEB 1 Kings 13:1–32; 2 Kings 23:4–20. WEB Hosea 10:5
 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 
+### *Bethel and its towns* in Joseph's settlements — 1 Chronicles 7:28
+
+Chronicles opens the list of Ephraim's *possessions and settlements* with *Bethel and its towns*
+(1 Chronicles 7:28), closing 7:28–29 under *The children of Joseph the son of Israel lived in these*
+— echoing the house of Joseph's capture of Bethel in Judges 1:22–25 (compare Joshua 16:1–2 on
+Joseph's boundary and Joshua 18:22 assigning Bethel among Benjamin's cities). See
+[[Ephraim and Asher]]. Source: stored WEB 1 Chronicles 7:28–29; Joshua 16:1–2; 18:22; Judges
+1:22–25.
+
 ## Appears in
 - [[Samuel Anoints Saul]] — 1 Samuel 10:3; three men going up *to God to Bethel*.
 - [[Samuel Judges Israel at Mizpah]] — 1 Samuel 7:16; first town on Samuel's yearly circuit.
@@ -302,6 +311,8 @@ checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:29; *the golden calves that were in Bethel and that were in Dan*, kept by Jehu.
 - [[The Resettlement of Samaria]] — 2 Kings 17:28; the deported priest lives there and teaches the settlers
 - [[Josiah's Reform]] — 2 Kings 23:4, 15–20; the ashes carried there; *the altar that was at Bethel* broken down and defiled; the man of God's tomb spared
+- [[Ephraim and Asher]] — 1 Chronicles 7:28; *Bethel and its towns*, first named in Ephraim's
+  possessions and settlements.
 
 ## Related places
 

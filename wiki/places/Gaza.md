@@ -94,6 +94,16 @@ Gaza returns in Kings as the far limit of Hezekiah's war: *to Gaza and its borde
 the fortified city* (18:8). As in Solomon's day (1 Kings 4:24), it marks the southwestern edge of a king of Judah's
 reach. See [[Hezekiah King of Judah]] and [[The Philistines]]. Source: stored WEB 1 Kings 4:24; 2 Kings 18:8.
 
+### *To Azzah and its towns* in Ephraim's register — 1 Chronicles 7:28 (textual tension flagged)
+
+In Ephraim's settlement list (1 Chronicles 7:28), the stored WEB prints *Shechem also and its
+towns, to Azzah and its towns* — reproducing the Hebrew consonants of Philistine Gaza (*ʿazzâ*).
+Because Philistine Gaza lies far south in Judah's allotment (Joshua 15:47) rather than in Ephraim's
+central hill country, many Hebrew manuscripts and modern translations read *Ayyah* (*ʿayyâ*, a town
+near Bethel/Ai; compare Nehemiah 11:31's *Aija*). Both the WEB's *Azzah* (matching Gaza) and the
+geographical clash / *Ayyah* variant are flagged without emending the stored text. See
+[[Ephraim and Asher]]. Source: stored WEB 1 Chronicles 7:28; Joshua 15:47.
+
 ## Appears in
 - [[The Ark Returns to Israel]] — 1 Samuel 6:17; one golden tumor for Gaza.
 - [[The Death of Samson]] — Judges 16:23–30; Dagon's feast and the fallen house, the city by context.
@@ -109,6 +119,8 @@ reach. See [[Hezekiah King of Judah]] and [[The Philistines]]. Source: stored WE
 - [[Around Seir and Past Moab and Ammon]] — Deuteronomy 2:1–23
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:24; *from Tiphsah even to Gaza*.
 - [[Hezekiah King of Judah]] — 2 Kings 18:8; *to Gaza and its borders*
+- [[Ephraim and Asher]] — 1 Chronicles 7:28; stored WEB *to Azzah and its towns* in Ephraim's
+  register (geographical tension with Philistine Gaza and *Ayyah* variant flagged).
 
 ## Related places
 - [[Caphtor]]

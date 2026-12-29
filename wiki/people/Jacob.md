@@ -790,7 +790,7 @@ with *Abraham* from 1:28, uses only the new one. See [[The Sons of Abraham]] and
 [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB 1 Chronicles 1:34; 2:1; 16:13, 17;
 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 2, 5, and 6
+## In 1 Chronicles 2, 5, 6, and 7
 
 *These are the sons of Israel* (2:1) heads the genealogies of chapters 2–9. The patriarch is *Israel* in Chronicles
 from 1:34 on, *The sons of Isaac: Esau and Israel*; the name *Jacob* is not used in the book until the psalm of 16:13,
@@ -799,9 +799,11 @@ Joseph, Benjamin, Naphtali, Gad, and Asher, Bilhah's two split around Rachel's. 
 (*Reuben the firstborn of Israel*, *Joseph the son of Israel*), and his defiled couch (Genesis 35:22) is stated as the
 reason Reuben's birthright passed to Joseph's sons. In chapter 6, Heman's central singer pedigree is the only one of
 the three carried past *Levi* back to the patriarch himself — *the son of Levi, the son of Israel* (6:38), again
-under the name *Israel* alone. See [[The Twelve Sons and the Lists That Reorder Them]],
-[[The Sons of Israel and the Line to David]], [[Reuben, Gad, and the Half-Tribe of Manasseh]], and
-[[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–3; 6:38.
+under the name *Israel* alone. At 7:29 he is again *Israel* alone in the summary closing Manasseh and Ephraim's shared
+settlements (*The children of Joseph the son of Israel lived in these*). See
+[[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]],
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Levites and the Singers]], and
+[[Ephraim and Asher]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–3; 6:38; 7:29.
 
 ## Timeline / key events
 
@@ -1231,6 +1233,8 @@ under the name *Israel* alone. See [[The Twelve Sons and the Lists That Reorder 
   his couch transfers the birthright to Joseph's sons.
 - [[The Levites and the Singers]] — 1 Chronicles 6:38; named *Israel* at the root of Heman's central
   Kohathite lineage (*the son of Levi, the son of Israel*).
+- [[Ephraim and Asher]] — 1 Chronicles 7:29; named *Israel* alone in the Josephite settlement
+  summary (*The children of Joseph the son of Israel lived in these*).
 
 ## Related people
 

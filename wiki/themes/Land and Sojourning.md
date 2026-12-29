@@ -1535,6 +1535,20 @@ summing to 48 (13 + 10 + 13 + 12, 6:60–63), Chronicles names 42 cities and dro
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 6:54–81; Joshua 21:1–42.
 
+### Joseph's *possessions and settlements* — 1 Chronicles 7:21, 28–29
+
+Closing Ephraim and Manasseh together, 1 Chronicles 7:28–29 summarizes Joseph's central and
+northern holdings — *Bethel*, *eastward Naaran*, *westward Gezer*, *Shechem*, *to Azzah*, and
+*by the borders of the children of Manasseh, Beth Shean ... Taanach ... Megiddo ... and Dor* —
+with the clean verdict *The children of Joseph the son of Israel lived in these*. Yet five of those
+cities ([[Gezer]], [[Beth Shean]], [[Taanach]], [[Megiddo]], [[Dor]]) are the exact strongholds
+whose Canaanites Ephraim and Manasseh failed to drive out in Joshua 16:10, 17:11–13, and Judges
+1:27–29 (tension flagged without harmonizing). Earlier in the pericope, *the men of Gath who were
+born in the land* (7:21) highlights native residency in Canaan against Ephraimite raiders. See
+[[Ephraim and Asher]] and
+[[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]]. Source: stored WEB
+1 Chronicles 7:21, 28–29; Joshua 16:10; 17:11–13; Judges 1:27–29.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2069,6 +2083,9 @@ Source: stored WEB 1 Chronicles 6:54–81; Joshua 21:1–42.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81; *their dwelling places according to
   their encampments in their borders* (48 stated, 42 named), with Hebron's fields and villages
   reserved to [[Caleb (son of Jephunneh)]] (6:56).
+- [[Ephraim and Asher]] — 1 Chronicles 7:21, 28–29; *the men of Gath who were born in the land*,
+  and Joseph's *possessions and settlements* (listing five *not driven out* cities of Joshua 16–17
+  and Judges 1 as plainly inhabited).
 
 ## Related themes
 

@@ -43286,3 +43286,94 @@ Sources: stored WEB 1 Chronicles 1:7, 35, 42; 2:21–23, 34, 48; 3:15, 22; 4:9, 
 6:11, 24, 34; 10:1–2; 20:15, 47; 1 Samuel 12:11; 2 Samuel 23:27; 1 Kings 22:11. WLC and Septuagint
 were not consulted directly in this pass. `scripts/link-check.sh` clean (baseline 49
 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 7.20-40 — Ephraim and Asher
+
+Unattended ingest (`/ingest auto`). Created passage page [[Ephraim and Asher]]
+(1 Chronicles 7:20–40). Created three new person pages: [[Beriah (son of Ephraim)]],
+[[Elishama (son of Ammihud)]], and [[Sheerah]]. Created one new place page: [[Uzzen Sheerah]].
+Created three new connection pages:
+[[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]],
+[[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]], and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Updated five
+existing connection pages: [[Named for Sorrow - Benoni, Ichabod, and Jabez]],
+[[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]],
+[[Forced Labor at Gezer and the Command for the Inherited Cities]],
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]], and
+[[The Twelve Sons and the Lists That Reorder Them]]. Updated eight existing person pages:
+[[Ephraim]], [[Joshua (son of Nun)]], [[Nun]], [[Joseph]], [[Jacob]], [[Manasseh (son of Joseph)]],
+[[Asher]], and [[Serah]]. Updated eleven existing place pages: [[Gath]], [[Beth Horon]],
+[[Bethel]], [[Naarah]], [[Gezer]], [[Shechem (city)]], [[Gaza]], [[Beth Shean]], [[Taanach]],
+[[Megiddo]], and [[Dor]]. Updated nine existing theme pages: [[Mourning and Lament]],
+[[Names and Naming]], [[Suffering]], [[City and Civilization]], [[Land and Sojourning]], [[War]],
+[[Brotherhood]], [[Remembrance]], and [[The Names of God]]. Updated book page [[1 Chronicles]] (box
+checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]]
+(17 / 52); people (2 new rows and 2 extended in A–E, 4 extended in F–M, 1 new row and 2 extended in
+N–Z); places (1 new row and 11 extended); themes (9 extended); connections (1 new row in A–C, 1
+extended in D–H, 1 new row and 2 extended in I–N, 1 new row in O–S, 2 extended in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 701 passages, 715 people, 728 places,
+88 themes, 1561 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Ephraim's opening chain vs. Numbers 26:35–36 (7:20–21, 25).** Chronicles repeats *Shuthelah*
+  and *Tahath* twice, omits *Eran*, leaves *Becher* under Benjamin (7:6–8), and moves *Tahan* four
+  steps below Beriah (7:25) rather than directly under Ephraim.
+- **The Gath cattle raid: generations and Egypt vs. Canaan (7:20–22).** *Ezer* and *Elead* sit
+  seven or eight generations below Ephraim in a linear reading, yet *Ephraim their father mourned
+  many days, and his brothers came to comfort him*, and they are killed by *the men of Gath who
+  were born in the land* despite Genesis 41–50 and Exodus 1 placing Ephraim's lifetime in Egypt.
+  Chronicles tells the raid candidly (*because they came down to take away their livestock*) and
+  reverses the outcome under the same names in the next chapter (Benjamite *Beriah* routing Gath at
+  8:13; distinct Beriahs kept apart).
+- **Paternal sorrow-naming and Sheerah's parentage / building notices (7:23–24).** Ephraim gives
+  Scripture's one father-given sorrow-name ([[Beriah (son of Ephraim)]], *because there was trouble
+  with his house*). *His daughter* [[Sheerah]] can attach to Beriah (7:23) or Ephraim (7:22–23);
+  crediting her — the Bible's sole named female city-builder — with building both lower and upper
+  [[Beth Horon]] and [[Uzzen Sheerah]] sits beside Joshua 16:3, 5 (already standing in Joshua's
+  day) and 1 Kings 9:17 / 2 Chronicles 8:5 (built/fortified by Solomon).
+- **Joshua's sole genealogy: ten generations and grandfather Elishama (7:25–27).** Chronicles alone
+  names [[Nun]]'s father (*Elishama*) and traces [[Joshua (son of Nun)]] back to Ephraim across ten
+  generations (or eleven with *Resheph*, up to eighteen if 7:20–21 precedes 7:25) — roughly double
+  Levi→Moses/Aaron (4) and Judah→Nahshon (5), beside Genesis 50:23's *third generation* — while
+  making Numbers' sitting Ephraimite prince [[Elishama (son of Ammihud)]] (Numbers 1, 2, 7, 10)
+  Joshua's grandfather.
+- ***Azzah* vs. *Ayyah* in Ephraim's settlement list (7:28).** Stored WEB prints *to Azzah and its
+  towns* (Hebrew *ʿazzâ*, Philistine [[Gaza]], far south of Ephraim), where many Hebrew manuscripts
+  and modern versions read *Ayyah* (*ʿayyâ*, near Bethel/Ai). WEB text retained; geographical clash
+  and variant explicitly flagged without emending.
+- **Five *not driven out* cities presented as settled Josephite towns (7:28–29).** [[Gezer]],
+  [[Beth Shean]], [[Taanach]], [[Megiddo]], and [[Dor]] are listed plainly under *The children of
+  Joseph the son of Israel lived in these* (omitting *Ibleam*, *Endor*, and every non-expulsion and
+  forced-labor notice of Joshua 16:10; 17:11–13; Judges 1:27–29).
+- **Asher's restored *Ishvah*, internal name shifts, unattached *Ulla*, and halved military count
+  (7:30–40).** Chronicles restores *Ishvah* from Genesis 46:17 (omitted in Numbers 26:44), keeps
+  [[Serah]] for her third and final canonical mention, names a second woman (*Shua their sister*,
+  7:32), leaves *Shomer*/*Shemer* (7:32, 34), *Hotham*/*Helem* (7:32, 35), *Ithran*/*Jether*
+  (7:37–38), and unlinked *Ulla* (7:39) unsmoothed, and records 26,000 warriors (7:40 — less than
+  half Numbers 26:47's 53,400, reversing Issachar and Benjamin's higher counts, while Ephraim has
+  no military count).
+- **Divine names absent across all of chapter 7.** Neither *Yahweh* nor *God* appears anywhere in
+  1 Chronicles 7:1–40.
+
+Judgment calls: boundary 7:20–40 kept as planned (7:20 opens Ephraim after Manasseh's Machirite
+list; 7:29 closes both Joseph tribes together; 7:30–40 completes Asher before Benjamin's second
+genealogy at 8:1). Title kept from the plan; checked against all passage titles, no collision.
+Created [[Sheerah]] (sole woman explicitly credited with building cities in Scripture),
+[[Uzzen Sheerah]] (city built by and named after her), [[Beriah (son of Ephraim)]] (qualified from
+the start against Asher's, Benjamin's, and Levi's Beriahs; narrative sorrow-naming and link to
+Sheerah and Joshua), and [[Elishama (son of Ammihud)]] (qualified from the start against David's
+sons and other Elishamas; recurs across five passages in Numbers and Chronicles as tribal prince
+and Joshua's grandfather). Left *Birzaith* (7:31) and Asher's/Ephraim's list-only figures and
+homonyms (*Shuthelah*, *Tahath*, *Ezer*, *Elead*, *Tahan*, *Ladan*, *Ammihud*, *Imnah*, *Ishvah*,
+*Ishvi*, *Beriah* of Asher, *Heber*, *Malchiel*, *Japhlet*, *Shomer*/*Shemer*, *Hotham*/*Helem*,
+*Shua*, *Aram*, *Zophah*, *Shual*, *Bezer*, *Shamma*, *Ithran*/*Jether*, *Jephunneh*, *Ulla*,
+*Hanniel*) without separate pages, distinguishing all homonyms explicitly on the passage page.
+
+Sources: stored WEB 1 Chronicles 1:38, 41; 2:3–10, 17, 41; 3:6, 8; 4:4–6, 9–10, 15, 18; 5:4, 6;
+6:1–3, 24, 37, 67–68, 70; 7:1–40; 8:13, 16; 23:7, 10–11; Genesis 35:18; 37:34–35; 38:2; 41:50–52;
+46:17, 20; 50:22–23; Exodus 1:5–7; 6:16–20; 17:9; 24:13; 33:11; Numbers 1:10, 32–33, 40–41; 2:18;
+7:48, 53; 10:22; 13:8, 16; 26:25, 29–37, 41, 44–47; 27:1; 34:20, 23, 28; Joshua 15:47; 16:1–10;
+17:11–13; 18:13–14, 22; 20:7; 21:21–22; 24:32; Judges 1:22–29; 5:17; 1 Samuel 4:21; 14:49; 2 Samuel
+5:16; 13:37; 1 Kings 4:11–12; 9:15–17; 12:25; 16:24; 2 Kings 12:21; 25:25; Job 42:11. 2 Chronicles
+8:5 cited as previously verified on [[Beth Horon]]. WLC and Septuagint were not consulted directly
+in this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

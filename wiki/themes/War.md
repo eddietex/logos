@@ -1718,6 +1718,18 @@ See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
 [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 1 Chronicles
 7:1–11.
 
+### A fatal livestock raid at Gath and Asher's 26,000 warriors — 1 Chronicles 7:21, 40
+
+The second half of chapter 7 pairs an unvarnished defeat with a reduced northern muster: Ephraim's
+Ezer and Elead are killed by *the men of Gath who were born in the land ... because they came down
+to take away their livestock* (7:21, with no military count given for Ephraim at all), and Asher
+closes the chapter with 26,000 *choice and mighty men of valor, chief of the princes* listed *for
+service in war* (7:40) — less than half Numbers 26:47's 53,400, reversing Issachar and Benjamin's
+higher chapter 7 totals while casting coastal Asher in martial terms (contrast Judges 5:17). See
+[[Ephraim and Asher]] and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
+WEB 1 Chronicles 7:21, 40; Numbers 1:41; 26:47; Judges 5:17.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2036,6 +2048,8 @@ See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:2, 4–5, 7, 9, 11; Issachar's
   musters (22,600 *in the days of David*, 36,000, 87,000) and Benjamin's 59,434 *mighty men of
   valor*.
+- [[Ephraim and Asher]] — 1 Chronicles 7:21, 40; Ezer and Elead killed raiding Gath's livestock;
+  Asher's 26,000 *choice and mighty men of valor* for war (Ephraim given no muster count).
 
 ## Related themes
 

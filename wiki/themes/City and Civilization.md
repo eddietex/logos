@@ -247,6 +247,18 @@ See [[The Sons of Aaron and Their Cities]] and
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 6:54–81.
 
+### Sheerah the city-builder and Joseph's cities — 1 Chronicles 7:24, 28–31
+
+1 Chronicles 7:24 preserves the sole biblical record of a woman explicitly credited with building
+cities: *His daughter was Sheerah, who built Beth Horon the lower and the upper, and Uzzen
+Sheerah* (standing beside Solomon's later fortification of Beth Horon in 1 Kings 9:17 and
+2 Chronicles 8:5). Verses 28–29 then summarize Joseph's urban network — *Bethel*, *Naaran*,
+*Gezer*, *Shechem*, *Azzah*, *Beth Shean*, *Taanach*, *Megiddo*, and *Dor*, each *and its towns*
+— before 7:31 notes *Malchiel, who was the father of Birzaith* in Asher. See [[Ephraim and Asher]],
+[[Sheerah]], and
+[[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]]. Source:
+stored WEB 1 Chronicles 7:24, 28–31; 1 Kings 9:17.
+
 ## Key passages
 
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–11; the stronghold of Zion taken and named *David's city*; built from the Millo inward.
@@ -307,6 +319,9 @@ Source: stored WEB 1 Chronicles 6:54–81.
 
 - [[Return, Return, Shulammite]] — Song of Solomon 6:11–7:9; pools, gate, and towers.
 - [[Samson at Gaza]] — Judges 16:2–3; the city gate held in ambush, and carried away.
+- [[Ephraim and Asher]] — 1 Chronicles 7:24, 28–31; [[Sheerah]] builds lower and upper Beth Horon
+  and [[Uzzen Sheerah]]; Joseph's nine settlement centers *and their towns*; *Malchiel … father of
+  Birzaith*.
 
 ## Related themes
 

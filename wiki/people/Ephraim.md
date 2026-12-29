@@ -284,6 +284,29 @@ because Dan's tribal heading and first two cities (*Elteke*, *Gibbethon*) are om
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 6:61, 66–69; Joshua 21:5, 20–24.
 
+### Genealogy, the Gath raid, Beriah, Sheerah, and Joshua — 1 Chronicles 7:20–29
+
+1 Chronicles 7:20–29 gives Ephraim's only extended genealogy — differing sharply from Numbers
+26:35–36 (*Shuthelah* and *Tahath* repeated twice, *Eran* absent, *Becher* placed under Benjamin at
+7:6–8, and *Tahan* moved down to 7:25) — and narrates an episode found nowhere else in Scripture:
+*Ezer, and Elead, whom the men of Gath who were born in the land killed, because they came down to
+take away their livestock. Ephraim their father mourned many days, and his brothers came to comfort
+him* (7:21–22). Both the generational tension (seven or eight links above Ezer and Elead in a
+linear reading, yet Ephraim mourns with his brothers) and the geographical clash with Genesis
+41–50's Egyptian setting are explicitly flagged without harmonizing. Unlike Jacob refusing comfort
+(Genesis 37:35), Ephraim receives comfort, fathers [[Beriah (son of Ephraim)]] (*because there was
+trouble with his house*, 7:23 — the Bible's one father-given sorrow-name), and through that line
+produces the city-builder [[Sheerah]] (7:24) and [[Joshua (son of Nun)]] via
+[[Elishama (son of Ammihud)]] and [[Nun]] (7:25–27, a ten-generation pedigree against Levi's four
+and Judah's five). Verses 28–29 list Ephraim's settlements (*Bethel*, *eastward Naaran*, *westward
+Gezer*, *Shechem*, *to Azzah*) beside Manasseh's four northern cities under *The children of Joseph
+the son of Israel lived in these*, omitting every non-expulsion notice of Joshua 16–17 and Judges
+1, and recording no military count for Ephraim. See [[Ephraim and Asher]],
+[[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]],
+[[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]], and
+[[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chronicles 7:6–8, 20–29;
+Numbers 26:35–36.
+
 ## Timeline / key events
 
 - Born to [[Asenath]] in the seven years of plenty, before the famine — Genesis 41:50,
@@ -300,6 +323,10 @@ Source: stored WEB 1 Chronicles 6:61, 66–69; Joshua 21:5, 20–24.
 - Numbers 7:48–53 — Ephraim gives seventh at the altar's dedication, through Elishama. [[The Offerings of the Twelve Princes]]
 - Numbers 10:22 — Ephraim's camp sets out third. [[The March from Sinai]]
 - 2 Samuel 2:9 — Under Ishbosheth's rule, by Abner's making. [[Ishbosheth Made King over Israel]]
+- 1 Chronicles 7:20–29 — Mourns Ezer and Elead killed by the men of Gath, comforted by his brothers,
+  fathers and names [[Beriah (son of Ephraim)]] for *trouble with his house*, traced through
+  [[Sheerah]] and [[Elishama (son of Ammihud)]] to [[Joshua (son of Nun)]], with Josephite
+  settlements listed. [[Ephraim and Asher]]
 
 ## Appears in
 
@@ -313,6 +340,9 @@ Source: stored WEB 1 Chronicles 6:61, 66–69; Joshua 21:5, 20–24.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:66–69; six Kohathite cities listed under
   Ephraim (including *Aijalon* and *Gath Rimmon* with Dan omitted; Ephraim absent from summary 6:61).
+- [[Ephraim and Asher]] — 1 Chronicles 7:20–29; Shuthelah chain, Gath livestock raid, mourning and
+  consolation, birth and naming of [[Beriah (son of Ephraim)]], [[Sheerah]] building Beth Horon and
+  Uzzen Sheerah, Joshua's sole genealogy, and settlements (*Bethel, Naaran, Gezer, Shechem, Azzah*).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.
@@ -366,6 +396,8 @@ Source: stored WEB 1 Chronicles 6:61, 66–69; Joshua 21:5, 20–24.
 - [[Potiphera]] — his maternal grandfather
 - [[Isaac]], [[Jacob]], [[Perez]] — the book's other younger sons who take precedence
 - [[Jeroboam (son of Nebat)]] — *an Ephraimite of Zeredah* (1 Kings 11:26)
+- [[Beriah (son of Ephraim)]], [[Sheerah]], [[Elishama (son of Ammihud)]], [[Nun]], and
+  [[Joshua (son of Nun)]] — descendants traced in 1 Chronicles 7:23–27
 
 ## Themes associated
 

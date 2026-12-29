@@ -846,6 +846,21 @@ registers. See [[Issachar, Benjamin, Naphtali, and Manasseh]],
 and [[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]]. Source: stored WEB
 1 Chronicles 7:1–19.
 
+### Paternal sorrow-naming, a woman's city-name, and shifting tribal names — 1 Chronicles 7:20–40
+
+Closing chapter 7, Chronicles adds the Bible's one father-given sorrow-naming — Ephraim names his
+newborn [[Beriah (son of Ephraim)]] *because there was trouble with his house* (7:23, Hebrew play
+on *bərîʿâ* / *bərāʿâ*, beside Benoni, Ichabod, and Jabez) — and preserves a town named for its
+female builder, [[Uzzen Sheerah]] (7:24). In 7:27 Joshua is named *Joshua*, never *Hoshea*; in
+7:28 *Naaran* shifts Joshua 16:7's *Naarah* and the WEB's *Azzah* stands in the slot where many
+manuscripts read *Ayyah*; in 7:30 [[Serah]] appears for the third and final time with no story;
+and Asher's register keeps internal spelling and name shifts (*Shomer*/*Shemer*, *Hotham*/*Helem*,
+*Ithran*/*Jether*) unsmoothed alongside homonyms (*Beriah* in Ephraim and Asher, *Shua* as a
+woman, *Aram*, *Bezer*, *Jephunneh*, *Hanniel*). See [[Ephraim and Asher]],
+[[Named for Sorrow - Benoni, Ichabod, and Jabez]], and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
+WEB 1 Chronicles 7:20–40.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1107,6 +1122,9 @@ and [[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]]. S
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19; Maacah names Peresh (7:16),
   town-names *Anathoth* and *Alemeth* as sons of Becher (7:8), and homonyms (*Bedan*, *Ehud*,
   *Hushim*, *Mahlah*, *Shechem*).
+- [[Ephraim and Asher]] — 1 Chronicles 7:23–40; paternal sorrow-naming of [[Beriah (son of Ephraim)]],
+  [[Uzzen Sheerah]] named for [[Sheerah]], *Joshua* (not *Hoshea*), *Naaran* and *Azzah*, *Serah*'s
+  third mention, and Asherite name shifts (*Shomer*/*Shemer*, *Hotham*/*Helem*, *Ithran*/*Jether*).
 
 ## Related themes
 

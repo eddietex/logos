@@ -159,9 +159,26 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
 1 Kings 4:7, 16.
 
-## In 1 Chronicles 2 and 6
+## In 1 Chronicles 2, 6, and 7
 
-Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is given at 7:30–40 (not yet ingested). In 6:62, 74–75 Asher supplies four cities to the sons of Gershom (*Mashal, Abdon, Hukok, Rehob*, shifting Joshua 21:30–31's *Mishal* and *Helkath*). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], and [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 6:62, 74–75. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. In
+6:62, 74–75 Asher supplies four cities to the sons of Gershom (*Mashal, Abdon, Hukok, Rehob*,
+shifting Joshua 21:30–31's *Mishal* and *Helkath*). Chapter 7:30–40 (now ingested) gives Asher's
+full tribal register: reproducing Genesis 46:17 almost verbatim (*Imnah, Ishvah, Ishvi, and
+Beriah. Serah was their sister. The sons of Beriah: Heber and Malchiel, who was the father of
+Birzaith*, restoring *Ishvah* omitted by Numbers 26:44 and giving [[Serah]] her third and final
+appearance in Scripture), then tracing *Heber*'s branches (*Japhlet, Shomer, Hotham, and Shua
+their sister*; then *Shemer*, *Helem his brother*, *Zophah*, *Jether*, and unattached *Ulla*, with
+internal name shifts *Shomer*/*Shemer*, *Hotham*/*Helem*, and *Ithran*/*Jether* flagged). Verse 40
+closes on *heads of the fathers' houses, choice and mighty men of valor, chief of the princes* —
+mustering **26,000** men for war (less than half Numbers 26:47's 53,400 and below Numbers 1:41's
+41,500, reversing the higher chapter 7 totals of Issachar and Benjamin, and contrasting with
+Judges 5:17). See [[The Twelve Sons and the Lists That Reorder Them]],
+[[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]],
+[[Ephraim and Asher]], and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
+WEB 1 Chronicles 2:1–17; 6:62, 74–75; 7:30–40. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14 (for 1 Chronicles 2).
 
 ## Timeline / key events
 
@@ -182,6 +199,8 @@ Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own ord
 - Numbers 7:72–77 — Asher gives eleventh at the altar's dedication, through Pagiel. [[The Offerings of the Twelve Princes]]
 - Numbers 10:26 — Asher marches in Dan's camp. [[The March from Sinai]]
 - Named twelfth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- Full tribal register through Beriah, Heber, and Malchiel (with Serah, Shua, and unattached Ulla),
+  mustering 26,000 *choice and mighty men of valor* — 1 Chronicles 7:30–40, [[Ephraim and Asher]]
 
 ## Appears in
 
@@ -255,6 +274,8 @@ Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own ord
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; twelfth and last of the twelve.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 74–75; supplies *Mashal, Abdon,
   Hukok, and Rehob* to Gershom.
+- [[Ephraim and Asher]] — 1 Chronicles 7:30–40; four sons (*Ishvah* restored), *Serah* and *Shua*,
+  Heber's branches and unattached *Ulla*, and 26,000 warriors.
 
 ## Related people
 
@@ -263,6 +284,7 @@ Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own ord
 - [[Gad (son of Jacob)]] — his full brother, the first of Zilpah's two, and the other godless naming
 - [[Bilhah]] — Rachel's slave, whose two sons this pair answers
 - [[Jacob]] — his father
+- [[Serah]] — his daughter, preserved in Genesis 46:17, Numbers 26:46, and 1 Chronicles 7:30
 
 ## Themes associated
 

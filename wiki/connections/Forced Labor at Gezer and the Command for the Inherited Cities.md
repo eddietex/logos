@@ -10,6 +10,8 @@ tags: [connection]
 - [[Laws for Going to War]] — Deuteronomy 20:10–18.
 - [[The Inheritance of Manasseh]] — Joshua 17:13.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:28–35 (stored WEB, now ingested).
+- [[Ephraim and Asher]] — 1 Chronicles 7:28–29 (Gezer and Manasseh's four northern cities listed as
+  Joseph's settlements with no mention of Canaanites or forced labor).
 
 ## Analysis
 
@@ -91,3 +93,12 @@ had grown strong, they put the Canaanites to forced labor* (1:28). The tension t
 result — is now the narrator's own explanation, and it is *inability*. Chronicles has *didn't consume* (*kālâ*,
 2 Chronicles 8:8). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Deuteronomy 20:10–18; Joshua 16:10; Judges 1:28–29; 1 Kings
 9:15–21. WEB 2 Chronicles 8:8 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### Gezer and Manasseh's cities without forced labor — 1 Chronicles 7:28–29
+
+In its tribal settlement register, 1 Chronicles 7:28–29 lists *westward Gezer, with its towns*
+alongside *Beth Shean*, *Taanach*, *Megiddo*, and *Dor* and summarizes simply *The children of
+Joseph the son of Israel lived in these* — mentioning neither Canaanite inhabitants nor forced
+labor (*mas*). The contrast with Joshua 16:10, Joshua 17:12–13, Judges 1:27–29, and 1 Kings 9:16,
+21 is recorded without harmonizing. See [[Ephraim and Asher]]. Source: stored WEB 1 Chronicles
+7:28–29.

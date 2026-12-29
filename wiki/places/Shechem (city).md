@@ -192,6 +192,14 @@ fortified. Shechem is the first royal seat of the northern kingdom; the text doe
 [[Jeroboam's Golden Calves]] and [[Penuel and Succoth - Jacob's Road and Gideon's Pursuit]]. Source: stored WEB Judges
 9:45; 1 Kings 12:25. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Shechem also and its towns* — 1 Chronicles 7:28–29
+
+In Ephraim's settlement register, Chronicles lists *Shechem also and its towns* directly after
+Bethel, Naaran, and Gezer, under *The children of Joseph the son of Israel lived in these*
+(1 Chronicles 7:28–29; nine verses after *Shechem* appeared as a Manassite personal/clan name, son
+of *Shemida*, at 7:19 — the two are kept distinct). See [[Ephraim and Asher]]. Source: stored WEB
+1 Chronicles 7:19, 28–29.
+
 ## Appears in
 
 - [[Wives for Benjamin]] — Judges 21:19; the end of the highway from Bethel.
@@ -247,6 +255,8 @@ fortified. Shechem is the first royal seat of the northern kingdom; the text doe
 - [[The Kingdom Divided]] — 1 Kings 12:1; *all Israel had come to Shechem to make him king*.
 - [[The Kingdom Divided - 1 Kings 12.1-24 and 2 Chronicles 10.1-11.4]]
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:25; *Jeroboam built Shechem … and lived in it*.
+- [[Ephraim and Asher]] — 1 Chronicles 7:28; *Shechem also and its towns* among Joseph's
+  settlements (distinct from Shemida's son *Shechem* at 7:19).
 
 ## Related places
 

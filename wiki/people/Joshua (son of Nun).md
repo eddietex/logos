@@ -426,6 +426,19 @@ words (14:18; 15:29) and next for Elijah's (17:16). See [[Ahab King over Israel]
 [[Joshua’s Curse on Jericho and Hiel’s Sons]]. Source: stored WEB Joshua 6:26; 1 Kings 14:18; 15:29; 16:34; 17:16.
 Hebrew WLC, 2026-12-11.
 
+### Sole biblical genealogy — 1 Chronicles 7:25–27
+
+1 Chronicles 7:25–27 supplies the only pedigree of Joshua in Scripture — tracing him from
+[[Ephraim]] through [[Beriah (son of Ephraim)]], *Rephah*, *Resheph*, *Telah*, *Tahan*, *Ladan*,
+*Ammihud*, [[Elishama (son of Ammihud)]], and [[Nun]]: *Ammihud his son, Elishama his son, Nun his
+son, and Joshua his son* (7:26–27; called *Joshua*, never *Hoshea*). This verse alone names Nun's
+father (*Elishama*), identifying the wilderness prince of Ephraim in Numbers 1:10; 2:18; 7:48, 53;
+and 10:22 as Joshua's grandfather, while setting a ten-generation span from Ephraim to Joshua beside
+the four generations from Levi to Moses/Aaron and five from Judah to Nahshon (flagged without
+harmonizing). See [[Ephraim and Asher]] and
+[[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]]. Source: stored WEB
+1 Chronicles 7:20–27; Numbers 1:10; 2:18; 7:48, 53; 10:22; 13:8, 16.
+
 ## Timeline / key events
 
 - Joshua 1:1–9 — Yahweh's first word to him after Moses' death; land, presence, courage, and the book of the law. [[After the Death of Moses]]
@@ -450,6 +463,8 @@ Hebrew WLC, 2026-12-11.
 - Judges 1:1 — Dead; Israel asks Yahweh who will go up first. [[Judah Goes Up First]]
 - 1 Kings 16:34 — his oath over Jericho fulfilled on Hiel's sons, *according to Yahweh's word, which he spoke by Joshua
   the son of Nun*; [[Ahab King over Israel]].
+- 1 Chronicles 7:25–27 — sole biblical genealogy, tracing him from [[Ephraim]] through
+  [[Beriah (son of Ephraim)]], [[Elishama (son of Ammihud)]], and [[Nun]]; [[Ephraim and Asher]].
 
 ## Appears in
 
@@ -537,12 +552,18 @@ Hebrew WLC, 2026-12-11.
   survives.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the western kings counted.
 - [[Ahab King over Israel]] — 1 Kings 16:34; *according to Yahweh's word, which he spoke by Joshua the son of Nun*.
+- [[Ephraim and Asher]] — 1 Chronicles 7:27; *Nun his son, and Joshua his son*, his only genealogy
+  in Scripture.
 - [[He Served Him - Joshua for Moses and Elisha for Elijah]] — *Moses' servant* (*məšārēṯ*) before he was Moses'
   successor; Elisha *served* Elijah (1 Kings 19:21) with the same verb.
 
 ## Related people
 
-- [[Nun]] — his father, named in Exodus 33:11.
+- [[Nun]] — his father, named in Exodus 33:11 and traced to [[Elishama (son of Ammihud)]] in
+  1 Chronicles 7:26–27.
+- [[Elishama (son of Ammihud)]] — his grandfather (1 Chronicles 7:26–27) and Ephraim's wilderness
+  prince (Numbers 1, 2, 7, 10).
+- [[Beriah (son of Ephraim)]] and [[Sheerah]] — his Ephraimite forebears in 1 Chronicles 7:23–25.
 
 - [[Eldad]] and [[Medad]] — the men he wanted stopped
 

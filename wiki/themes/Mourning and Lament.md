@@ -701,6 +701,17 @@ was the month of Solomon's dedication feast (1 Kings 8:2); the pairing is the wi
 [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]. Source: stored WEB 1
 Kings 8:2; 2 Kings 25:25. WEB Zechariah 7:5; 8:19 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### Ephraim mourns *many days* and receives comfort — 1 Chronicles 7:21–23
+
+When *the men of Gath who were born in the land* kill Ezer and Elead during a livestock raid,
+*Ephraim their father mourned many days, and his brothers came to comfort him* (7:22). The wording
+echoes [[Jacob]] mourning Joseph *many days* while his children rise up to comfort him (Genesis
+37:34–35) and [[Job (person)]]'s brothers and sisters coming to comfort him (Job 42:11) — with one
+quiet contrast: Jacob *refused to be comforted*, whereas Ephraim accepts comfort, goes in to his
+wife, and names the newborn [[Beriah (son of Ephraim)]] *because there was trouble with his house*
+(7:23). See [[Ephraim and Asher]]. Source: stored WEB 1 Chronicles 7:21–23; Genesis 37:34–35; Job
+42:11.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:24; feet, beard, and clothes left undone *from the day the king departed*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:33–19:4; *My son Absalom!*; the victory *turned into mourning*; the face covered.
@@ -852,6 +863,8 @@ Kings 8:2; 2 Kings 25:25. WEB Zechariah 7:5; 8:19 checked at bible-api.com (`tra
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1, 3; the siege's dates, later kept as fasts (Zechariah 8:19).
 - [[The Temple Burned]] — 2 Kings 25:8; the fifth month, later kept as a fast (Zechariah 7:3–5).
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:25; *in the seventh month*, a month Zechariah names as a fast.
+- [[Ephraim and Asher]] — 1 Chronicles 7:22–23; Ephraim mourns his slain sons *many days*,
+  receives his brothers' comfort, and names [[Beriah (son of Ephraim)]] for *trouble with his house*.
 
 ## Related themes
 

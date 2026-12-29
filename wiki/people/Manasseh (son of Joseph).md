@@ -312,8 +312,8 @@ famous men* (*Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel*, 5:23
 trespass against *the God of their fathers*, play the prostitute after foreign gods, and are carried away by Pul and
 Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). In 1 Chronicles 6:61–62, 70–71 both halves of Manasseh contribute Levitical cities: western half-Manasseh supplies *Aner* and *Bileam* (in Joshua 21:25's *Taanach* and duplicate *Gath Rimmon* slots) to the rest of Kohath (6:61, 70), while eastern *Manasseh in Bashan* supplies *Golan in Bashan* and *Ashtaroth* (in Joshua 21:27's *Be Eshterah* slot) to Gershom (6:62, 71).
 
-Chapter 7:14–19 (now ingested) gives Manasseh's main Machirite genealogy, introducing details absent from the Torah and rearranging Numbers 26:29–33 and Joshua 17:1–6's six-clan tree: an unnamed *concubine the Aramitess* bears both *Asriel* (Gilead's son in Numbers 26:31) and [[Machir (son of Manasseh)]] *the father of Gilead* (7:14); Machir marries into Benjamin's *Huppim and Shuppim* (*Maacah*, who names *Peresh*, 7:15–16); [[Zelophehad]] is called *the second* with unnamed daughters (*Hepher* omitted, 7:15); *Ulam*'s son *Bedan* shares the rare name of 1 Samuel 12:11's deliverer (7:17); *His sister Hammolecheth* bears *Ishhod*, *Abiezer* (Gideon's clan), and *Mahlah* (7:18); and *Shechem* becomes a son of *Shemida* rather than his brother (7:19; *Helek* and *Hepher* absent). See [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], [[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]], and
-[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:18–26; 6:61–62, 70–71; 7:14–19.
+Chapter 7:14–19 gives Manasseh's main Machirite genealogy, introducing details absent from the Torah and rearranging Numbers 26:29–33 and Joshua 17:1–6's six-clan tree: an unnamed *concubine the Aramitess* bears both *Asriel* (Gilead's son in Numbers 26:31) and [[Machir (son of Manasseh)]] *the father of Gilead* (7:14); Machir marries into Benjamin's *Huppim and Shuppim* (*Maacah*, who names *Peresh*, 7:15–16); [[Zelophehad]] is called *the second* with unnamed daughters (*Hepher* omitted, 7:15); *Ulam*'s son *Bedan* shares the rare name of 1 Samuel 12:11's deliverer (7:17); *His sister Hammolecheth* bears *Ishhod*, *Abiezer* (Gideon's clan), and *Mahlah* (7:18); and *Shechem* becomes a son of *Shemida* rather than his brother (7:19; *Helek* and *Hepher* absent). At 7:29 (now ingested), closing Ephraim and Manasseh together under *The children of Joseph the son of Israel lived in these*, Chronicles lists four northern Manassite border cities — [[Beth Shean]], [[Taanach]], [[Megiddo]], and [[Dor]] (omitting *Ibleam* and *Endor* and every non-expulsion notice of Joshua 17:11–13 and Judges 1:27–28). See [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], [[Ephraim and Asher]], [[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]], and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:18–26; 6:61–62, 70–71; 7:14–19, 29.
 
 ## Timeline / key events
 
@@ -409,6 +409,8 @@ Chapter 7:14–19 (now ingested) gives Manasseh's main Machirite genealogy, intr
   *Ashtaroth* to Gershom.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14–19; Aramean concubine bearing
   Asriel and Machir, Zelophehad, Bedan, Hammolecheth, and Shemida.
+- [[Ephraim and Asher]] — 1 Chronicles 7:29; *by the borders of the children of Manasseh*, holding
+  Beth Shean, Taanach, Megiddo, and Dor under the shared Josephite summary.
 
 ## Related people
 

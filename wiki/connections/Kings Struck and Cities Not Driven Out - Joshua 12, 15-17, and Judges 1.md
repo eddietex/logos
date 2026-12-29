@@ -19,6 +19,8 @@ tags: [connection]
   WEB, now ingested).
 - [[The Tribes That Did Not Drive Out]] — Judges 1:22–36; Bethel taken, and the tribes' cities not
   driven out (stored WEB, now ingested).
+- [[Ephraim and Asher]] — 1 Chronicles 7:28–29; Gezer, Beth Shean, Taanach, Megiddo, and Dor listed
+  plainly as Joseph's settlements without non-expulsion or forced-labor notices.
 
 ## Analysis
 
@@ -151,3 +153,17 @@ and whose Canaanites Ephraim did not drive out (Joshua 16:10), until Pharaoh *ki
 city* (1 Kings 9:16). Kings gives the summary verdict on the remaining peoples in this book's words: *whom the children
 of Israel were not able utterly to destroy* (9:21). See [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB Joshua 11:10–13; 12:12, 21; 16:10;
 Judges 1:27; 4:2; 1 Kings 9:15–21.
+
+### Joseph's five *not driven out* cities listed as settlements — 1 Chronicles 7:28–29
+
+At the close of Ephraim and Manasseh's genealogies, 1 Chronicles 7:28–29 lists *Bethel*, *Naaran*,
+*Gezer*, *Shechem*, *Azzah*, and *by the borders of the children of Manasseh, Beth Shean ...
+Taanach ... Megiddo ... and Dor*, concluding *The children of Joseph the son of Israel lived in
+these*. Five of those nine cities — **[[Gezer]], [[Beth Shean]], [[Taanach]], [[Megiddo]], and
+[[Dor]]** — are the exact strongholds whose Canaanites Ephraim and Manasseh *didn't* / *couldn't*
+drive out in Joshua 16:10, Joshua 17:11–13, and Judges 1:27–29 (Chronicles omits *Ibleam* and
+*Endor* and drops every notice of Canaanite survival or forced labor). Whether Chronicles reflects
+the later settled reality (compare Solomon's districts in 1 Kings 4:11–12; 9:15–17) or an
+idealized tribal geography, the tension with Joshua 16–17 and Judges 1 is left unremarked and is
+flagged here without harmonizing. See [[Ephraim and Asher]]. Source: stored WEB Joshua 16:10;
+17:11–13; Judges 1:27–29; 1 Kings 4:11–12; 9:15–17; 1 Chronicles 7:28–29.

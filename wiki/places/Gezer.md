@@ -62,6 +62,17 @@ assigned to the Levites (Joshua 21:21) passes into Israel's hands through an Egy
 [[Solomon's Cities, Forced Labor, and Fleet]] and [[Forced Labor at Gezer and the Command for the Inherited Cities]].
 Source: stored WEB Joshua 16:10; 21:21; Judges 1:29; 1 Kings 9:15–17.
 
+### *Westward Gezer, with its towns* — 1 Chronicles 7:28–29
+
+In Ephraim's settlement summary, Chronicles names *westward Gezer, with its towns* and closes on
+*The children of Joseph the son of Israel lived in these* (1 Chronicles 7:28–29) — listing Gezer
+beside Manasseh's four northern cities (Beth Shean, Taanach, Megiddo, Dor) with no mention of the
+Canaanites whom Ephraim *didn't drive out* (Joshua 16:10; Judges 1:29), the forced labor of Joshua
+16:10, or Pharaoh's later capture in 1 Kings 9:16. The tension is flagged without harmonizing. See
+[[Ephraim and Asher]], [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]],
+and [[Forced Labor at Gezer and the Command for the Inherited Cities]]. Source: stored WEB
+1 Chronicles 7:28–29; Joshua 16:10; Judges 1:29; 1 Kings 9:16.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:29; Ephraim does not drive out its Canaanites.
@@ -74,6 +85,8 @@ Source: stored WEB Joshua 16:10; 21:21; Judges 1:29; 1 Kings 9:15–17.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; the end of the pursuit.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:18; not named; Chronicles' *Gezer* where Samuel has *Gob*.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:15–17; taken and burned by Pharaoh, given as a wedding gift, built by Solomon.
+- [[Ephraim and Asher]] — 1 Chronicles 7:28–29; *westward Gezer, with its towns*, listed among
+  Joseph's settlements without non-expulsion or forced-labor notices.
 
 ## Related places
 - [[Lachish]]

@@ -35,6 +35,8 @@ tags: [connection]
   absent**
 
 - [[The Camp Around the Tent]] — Numbers 2:18–24; Ephraim heads the west camp, with Manasseh next to him
+- [[Ephraim and Asher]] — 1 Chronicles 7:28–29; Ephraim's and Manasseh's settlements closed together
+  under *The children of Joseph the son of Israel lived in these*
 
 ## Analysis
 
@@ -174,3 +176,10 @@ and [[Levi]] in**, eight verses after the chapter that made that count impossibl
 prose (*because he defiled his father's couch, his birthright was given to the sons of Joseph … For Judah prevailed
 above his brothers, and from him came the prince; but the birthright was Joseph's*) and grounding why Chronicles began
 its tribal genealogies with Judah rather than Reuben or Joseph. Source: stored WEB 1 Chronicles 5:1–2.
+
+**1 Chronicles 7:14–29 is now ingested** ([[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[Ephraim and Asher]]). After registering Manasseh (7:14–19) and Ephraim (7:20–28) separately —
+with Manasseh first, as in Numbers 26 and Joshua 17 — Chronicles closes both tribes together under
+one territorial summary: *The children of Joseph the son of Israel lived in these* (7:29), binding
+Ephraim's central towns and Manasseh's northern border cities back into Joseph's single house.
+Source: stored WEB 1 Chronicles 7:14–29.

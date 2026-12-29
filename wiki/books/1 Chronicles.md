@@ -285,6 +285,34 @@ divergences from Numbers 26 and Joshua 17 flagged). See
 [[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]], and
 [[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]].
 
+[[Ephraim and Asher]] (7:20–40) closes chapter 7 with Ephraim, Joseph's shared settlements, and
+Asher — naming neither *Yahweh* nor *God* once across all forty verses of the chapter. Ephraim's
+opening *Shuthelah* chain differs sharply from Numbers 26:35–36 (repeating *Shuthelah* and *Tahath*
+twice, omitting *Eran*, leaving *Becher* under Benjamin at 7:6–8, and moving *Tahan* down to 7:25)
+and narrates an unvarnished cattle raid found nowhere else: *Ezer, and Elead, whom the men of Gath
+who were born in the land killed, because they came down to take away their livestock* (7:21;
+generational and Egypt-vs.-Canaan tensions flagged). Mourning *many days*, Ephraim receives his
+brothers' comfort (unlike Jacob in Genesis 37:35) and names his newborn [[Beriah (son of Ephraim)]]
+*because there was trouble with his house* (7:22–23 — Scripture's sole father-given sorrow-name,
+later echoed in reverse by Benjamin's Beriah routing Gath at 8:13). From that house come
+[[Sheerah]], the only woman in Scripture explicitly credited with building cities (*Beth Horon the
+lower and the upper, and Uzzen Sheerah*, 7:24 — alongside Solomon's later work in 1 Kings 9:17 and
+2 Chronicles 8:5), and [[Joshua (son of Nun)]]'s sole biblical genealogy through
+[[Elishama (son of Ammihud)]] (Ephraim's wilderness prince in Numbers 1, 2, 7, 10) and [[Nun]]
+(7:25–27, a ten-generation span flagged against Levi's four and Judah's five). Verses 28–29 unite
+Ephraim (*Bethel*, *eastward Naaran*, *westward Gezer*, *Shechem*, *to Azzah* — *Azzah*/*Ayyah*
+flagged) and Manasseh (*Beth Shean*, *Taanach*, *Megiddo*, *Dor*) under *The children of Joseph the
+son of Israel lived in these*, silently omitting Joshua 16–17 and Judges 1's notices that five of
+those cities were not driven out. [[Asher]] (7:30–40) restores Genesis 46:17 (*Ishvah* kept against
+Numbers 26:44, [[Serah]] preserved for her third and final canonical mention, *Malchiel … father of
+Birzaith*), expands *Heber*'s line with a second woman (*Shua their sister*, 7:32), internal name
+shifts (*Shomer*/*Shemer*, *Hotham*/*Helem*, *Ithran*/*Jether*), and unattached *Ulla* (7:39), and
+musters 26,000 *choice and mighty men of valor, chief of the princes* (less than half Numbers
+26:47's 53,400, while Ephraim receives no military count). See
+[[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]],
+[[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]], and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -334,7 +362,7 @@ merge, or reorder them freely.
 - [x] [[The Levites and the Singers]] — 1 Chronicles 6:16–48
 - [x] [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81
 - [x] [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19
-- [ ] Ephraim and Asher — 1 Chronicles 7:20–40
+- [x] [[Ephraim and Asher]] — 1 Chronicles 7:20–40
 - [ ] The Sons of Benjamin and the House of Saul — 1 Chronicles 8:1–40
 - [ ] Those Who Dwelt in Jerusalem — 1 Chronicles 9:1–34
 - [ ] Saul's Line at Gibeon — 1 Chronicles 9:35–44
@@ -464,6 +492,12 @@ merge, or reorder them freely.
   87,000) and Benjamin's 59,434 warriors; Manasseh's Aramean concubine and Machir's Benjamite wife *Maacah* naming
   *Peresh*; town-names *Anathoth* and *Alemeth* as sons of Becher; uneven archival memory (one verse for Naphtali,
   four words for Zelophehad's daughters, Dan and Zebulun omitted); neither *Yahweh* nor *God* named
+- [[Mourning and Lament]], [[Suffering]], [[Brotherhood]], [[Names and Naming]], [[City and Civilization]],
+  [[Land and Sojourning]], [[War]], [[Remembrance]], and [[The Names of God]] (7:20–40) — Ephraim mourning Ezer and
+  Elead killed in a Gath livestock raid, comforted by his brothers, and naming [[Beriah (son of Ephraim)]] for
+  *trouble with his house*; [[Sheerah]] building lower and upper Beth Horon and [[Uzzen Sheerah]]; Joshua's sole
+  genealogy via [[Elishama (son of Ammihud)]] and [[Nun]]; Joseph's settlements omitting five *not driven out*
+  notices; Asher's 26,000 *choice and mighty men of valor* with [[Serah]] and *Shua*; no divine name across chapter 7
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -587,6 +621,11 @@ merge, or reorder them freely.
   Naphtali's single verse closing with Bilhah's only Chronicles mention (7:13), and Machir's Aramean-maternal and
   Benjamite-married Manassite register including *Bedan* (7:14–19; [[Zebulun]] and [[Dan (person)]] omitted as
   tribal headings)
+- [[Ephraim]], [[Beriah (son of Ephraim)]], [[Sheerah]], [[Elishama (son of Ammihud)]], [[Nun]],
+  [[Joshua (son of Nun)]], [[Manasseh (son of Joseph)]], [[Joseph]], [[Jacob]] (*Israel*), [[Asher]], and [[Serah]] —
+  Ephraim's bereavement at Gath and sorrow-naming of Beriah, sole female city-builder Sheerah, Joshua's ten-step
+  pedigree through Numbers' prince Elishama, Joseph's shared settlement summary, and Asher's register with Serah's
+  final appearance and 26,000 warriors (7:20–40)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -639,3 +678,7 @@ merge, or reorder them freely.
 - [[Gilead]] (*Machir the father of Gilead*, *sons of Gilead*, ancestral/regional name) and [[Aram (place)]]
   (*his concubine the Aramitess*), plus Benjamite/Manassite person homonyms of [[Anathoth]], [[Almon]] (*Alemeth*),
   [[Tarshish (place)]], and [[Shechem (city)]] (7:8, 10, 14, 17, 19)
+- [[Gath]], [[Beth Horon]] (*the lower and the upper*), [[Uzzen Sheerah]], [[Bethel]], [[Naarah]] (*Naaran*),
+  [[Gezer]], [[Shechem (city)]], [[Gaza]] (*Azzah* in stored WEB; *Ayyah* variant flagged), [[Beth Shean]],
+  [[Taanach]], [[Megiddo]], and [[Dor]] (plus hapax *Birzaith* in Asher, 7:31) — the Gath raid, Sheerah's three
+  cities, and Joseph's nine named settlements (7:21, 24, 28–29, 31)

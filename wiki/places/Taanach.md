@@ -53,6 +53,16 @@ Zarethan, beneath Jezreel, from Beth Shean to Abel Meholah, as far as beyond Jok
 out* (Judges 1:27); under Solomon they are one provisioning district. Source: stored WEB Joshua 3:16; Judges 1:27; 7:22;
 1 Kings 4:12.
 
+### *Taanach and its towns* in Joseph's settlements — 1 Chronicles 7:29
+
+Listed second among Manasseh's four northern border cities under *The children of Joseph the son of
+Israel lived in these* (1 Chronicles 7:29, using the name *Taanach* here even though 6:70 had
+*Aner* in Taanach's Levitical-city slot). Chronicles omits Joshua 17:11–13 and Judges 1:27–28's
+notice that Manasseh did not drive out Taanach's Canaanites; the tension is flagged without
+harmonizing. See [[Ephraim and Asher]] and
+[[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]]. Source: stored WEB
+1 Chronicles 6:70; 7:29; Joshua 17:11–13; Judges 1:27–28.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
@@ -62,6 +72,8 @@ out* (Judges 1:27); under Solomon they are one provisioning district. Source: st
 - [[The Kings Struck Down]] — Joshua 12:1–24
 - [[The Song of Deborah]] — Judges 5:19; *the kings of Canaan fought at Taanach*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:12; in Baana the son of Ahilud's district.
+- [[Ephraim and Asher]] — 1 Chronicles 7:29; *Taanach and its towns*, listed among Joseph's
+  settlements (contrasting 6:70's *Aner* and Joshua 17 / Judges 1's non-expulsion notice).
 
 ## Related places
 - [[Megiddo]] — paired with it in the list (12:21) and in 17:11.

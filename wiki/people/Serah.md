@@ -7,6 +7,16 @@ tags: [person]
 
 ## Overview
 
+### Asher's genealogy — 1 Chronicles 7:30
+
+*The sons of Asher: Imnah, Ishvah, Ishvi, and Beriah. Serah was their sister* (1 Chronicles 7:30).
+Now ingested: this is Serah's third and final canonical appearance, repeating Genesis 46:17 almost
+verbatim (and restoring *Ishvah*, omitted in Numbers 26:44) — still with no husband, child, or
+event attached, two verses before Asher's genealogy names a second woman (*Shua their sister*,
+7:32). See [[Ephraim and Asher]] and
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
+WEB Genesis 46:17; Numbers 26:44–46; 1 Chronicles 7:30–32.
+
 ### The second census — Numbers 26:1–65
 
 Asher’s daughter is again named amid the clan register (46). Naming an ancestor in this census does
@@ -41,11 +51,14 @@ not adopted. See [[Names and Naming]].
 - Listed among the seventy who go down into Egypt, *"Serah their sister"* — Genesis 46:17,
   [[Jacob's Family Settles in Egypt]]
 - Numbers 26:46 — named again in the census of Asher, out of the census's own pattern
-- 1 Chronicles 7:30 — the Genesis clause repeated
+- 1 Chronicles 7:30 — the Genesis clause repeated, her third and final canonical appearance,
+  [[Ephraim and Asher]]
 
 ## Appears in
 
 - [[The Second Census]] — Numbers 26:1–65.
+- [[Ephraim and Asher]] — 1 Chronicles 7:30; *Serah was their sister*, repeating Genesis 46:17 for
+  her third and final mention in Scripture.
 
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:17; **one granddaughter in seventy names**, with
   no reason given

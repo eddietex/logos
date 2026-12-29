@@ -424,18 +424,21 @@ WLC *the house of Joseph* for the two tribes stands in Joshua 17:17; 18:5; Judge
 all the house of Joseph* (2 Samuel 19:20); and here. See [[Ahijah's Torn Garment]]. Source: stored WEB Joshua 17:17;
 18:5; Judges 1:22–23, 35; 2 Samuel 19:20; 1 Kings 11:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
-## In 1 Chronicles 2 and 5
+## In 1 Chronicles 2, 5, and 7
 
 Named eighth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, after Dan. No genealogy in
 chapters 2–9 is headed with his name; his sons' tribes are given at 5:23–26 and 7:14–29. At 5:1–2 Chronicles states
 explicitly what Genesis 48 left unspoken: because Reuben defiled his father's couch, *his birthright was given to the
 sons of Joseph the son of Israel; and the genealogy is not to be listed according to the birthright. For Judah
 prevailed above his brothers, and from him came the prince; but the birthright was Joseph's*. The firstborn's double
-portion belongs to Joseph, while royal leadership belongs to Judah. See
+portion belongs to Joseph, while royal leadership belongs to Judah. At the close of Manasseh and Ephraim's chapter 7
+genealogies, 7:28–29 unites both tribes' cities — Bethel, Naaran, Gezer, Shechem, Azzah, Beth Shean, Taanach, Megiddo,
+and Dor — under one summary: *The children of Joseph the son of Israel lived in these*, silently omitting Joshua 16–17
+and Judges 1's notices that five of those cities were not cleared of Canaanites. See
 [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]],
-[[Reuben, Gad, and the Half-Tribe of Manasseh]], and
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[Ephraim and Asher]], and
 [[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]]. Source: stored WEB 1 Chronicles 2:1–17;
-5:1–2.
+5:1–2; 7:28–29.
 
 ## Timeline / key events
 
@@ -737,6 +740,8 @@ portion belongs to Joseph, while royal leadership belongs to Judah. See
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; eighth of the twelve.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–2; receives Reuben's forfeited *birthright*
   through *the sons of Joseph*, while Judah supplies *the prince*.
+- [[Ephraim and Asher]] — 1 Chronicles 7:29; *The children of Joseph the son of Israel lived in
+  these*, uniting Ephraim's and Manasseh's central and northern border cities.
 
 ## Related people
 
