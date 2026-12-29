@@ -450,6 +450,11 @@ Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
   (replacing [[Ethan (son of Kishi)]]) lead chosen singers at Gibeon *to give thanks to Yahweh,
   because his loving kindness endures forever*, with *trumpets and cymbals* (final *trumpets* in 1
   Chronicles) and *instruments for the songs of God* (sole *songs of God* in 1 Chronicles).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:19–24; doxology praising *all this greatness*
+  (first of two *greatness* occurrences in 1 Chronicles, ahead of 29:11), *there is no one like
+  you*, *great and awesome things*, and *Let your name be established and magnified forever*,
+  bridging David's ark psalm (16:7–36) and his closing assembly blessing (29:10–19). See
+  [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]].
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

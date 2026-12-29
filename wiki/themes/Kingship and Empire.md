@@ -2725,6 +2725,12 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   established forever* (17:14 — sole *my kingdom* and first two of five *throne* uses in 1
   Chronicles, launching Chronicles' *throne of Yahweh* theology). See
   [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27; *David the king* (first of seven uses of
+  that title in 1 Chronicles) sits before Yahweh, calls himself *your servant* ten times, marvels
+  at being *respected … according to the standard of a man of high degree* (17:17) and *the honor
+  which is done to your servant* (17:18), and closes declaring *The house of David your servant
+  is established before you* and already *blessed forever* (17:24, 27). See
+  [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]].
 
 ## Related themes
 

@@ -23,6 +23,9 @@ tags: [connection]
   sure* (stored WEB)
 - **Isaiah 55:3** *(not yet ingested; WEB checked)* — *an everlasting covenant with you, even the sure mercies of David*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:24–29** — *forever* five times; *confirm it forever, and do as you have spoken*
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:22–27** (stored WEB) — *forever* five times,
+  zero *if*s, closing in accomplished declaration (*for you, Yahweh, have blessed, and it is
+  blessed forever*)
 - [[Solomon's Wisdom]] — **1 Kings 4:31** — *he was wiser than all men; than Ethan the Ezrahite* — the man to whom Psalm
   89's heading credits the psalm (*maśkîl ləʾêṯān hāʾezrāḥî*, WLC 89:1).
 - [[Solomon Asks for Wisdom]] — **1 Kings 3:14** — *If you will walk in my ways, to keep my statutes and my commandments,
@@ -213,16 +216,20 @@ holds, and that it is a note of finality, are both reported, not adopted. See
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 2 Samuel 7:15–16; 1 Kings 2:4;
 9:7; 2 Kings 25:9, 16, 21, 27–30.
 
-### 1 Chronicles 17:13–14 now ingested — *forever* without even a chastening *if*
+### 1 Chronicles 17:13–14, 22–27 now ingested — *forever* without even a chastening *if*
 
 [[Nathan's Oracle to David]] sharpens the tension inside 1 Chronicles itself. Where 2 Samuel
 7:14–15 already kept the throne unconditional while including a discipline clause (*If he commits
 iniquity, I will chasten him with the rod of men*), 1 Chronicles 17:13 drops that clause
 completely — passing directly from *I will be his father, and he will be my son* to *I will not
 take my loving kindness away from him* and *I will settle him in my house and in my kingdom
-forever. His throne will be established forever* (17:13–14). Yet eleven chapters later in the same
-book, David quotes God with a direct condition on permanence (*I will establish his kingdom
-forever if he continues to do my commandments and my ordinances, as it is today*, 28:7) and warns
-Solomon (*if you forsake him, he will cast you off forever*, 28:9). Both claims stand side by side
-in 1 Chronicles without resolution. Source: stored WEB 2 Samuel 7:14–16; 1 Chronicles 17:13–14;
-28:7, 9.
+forever. His throne will be established forever* (17:13–14). [[David Sits Before Yahweh]]
+(17:22–27) reinforces that unconditional note with five further *forever* occurrences (17:22, 23,
+24, 27 ×2) and zero *if*s, converting 2 Samuel 7:29's plea into an accomplished grant (*that it
+may continue forever before you; for you, Yahweh, have blessed, and it is blessed forever*,
+17:27). Yet eleven chapters later in the same book, David uses the same verb (*continue*, its
+only two occurrences in stored WEB 1 Chronicles: 17:27; 28:7) inside a direct condition on
+permanence (*I will establish his kingdom forever if he continues to do my commandments and my
+ordinances, as it is today*, 28:7) and warns Solomon (*if you forsake him, he will cast you off
+forever*, 28:9). Both claims stand side by side in 1 Chronicles without resolution. Source:
+stored WEB 2 Samuel 7:14–16, 24–29; 1 Chronicles 17:13–14, 22–27; 28:7, 9.

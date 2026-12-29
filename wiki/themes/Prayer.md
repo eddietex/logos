@@ -1132,6 +1132,14 @@ must conform to Yahweh's revealed ordinance. See
   Yahweh and his strength. Seek his face forever more*, the corporate exilic-sounding petition
   *Say, "Save us, God of our salvation! Gather us together and deliver us from the nations..."*
   (16:35), and congregational *Amen* (16:36).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27; *David the king went in, and sat before
+  Yahweh* (sole *sat before* in 1 Chronicles), asks *Who am I* (first of two in 1 Chronicles,
+  ahead of 29:14), calls himself *your servant* ten times, *found courage to pray before you*
+  (17:25 — sole verb *pray* to God in 1 Chronicles, omitting 2 Samuel 7:27's *in his heart* and
+  *this prayer* / *təp̄illâ*), and closes in settled declaration rather than petition (*you,
+  Yahweh, have blessed, and it is blessed forever*, 17:27). See
+  [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] and
+  [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]].
 
 ## Related themes
 

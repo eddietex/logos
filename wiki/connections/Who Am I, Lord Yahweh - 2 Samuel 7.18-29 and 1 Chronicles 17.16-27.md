@@ -8,7 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:18–29**
-- **1 Chronicles 17:16–27** *(not yet ingested; WEB checked)* — the same prayer, with Chronicles' differences
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:16–27** (stored WEB) — the same prayer, with
+  Chronicles' differences
 - [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] — the oracle before it, compared the same way
 
 ## Analysis
@@ -65,6 +66,24 @@ where it ends. In Samuel the house is still waiting to be blessed when David sto
 blessed. The wiki records both and does not decide which is earlier. See [[David's Prayer Before Yahweh]],
 [[Yahweh's Covenant with David]], and [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
 
-Sources: stored WEB 2 Samuel 7:16, 18–29. WEB 1 Chronicles 17:14–27; 1 Kings 8:26 checked at bible-api.com
-(`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files
-`2Sam`, `1Chr`, and `1Kgs`, checked 2026-12-01.
+Sources: stored WEB 2 Samuel 7:16, 18–29; 1 Chronicles 17:14–27; 1 Kings 8:26. Hebrew from the
+Westminster Leningrad Codex (OpenScriptures morphhb), files `2Sam`, `1Chr`, and `1Kgs`, checked
+2026-12-01.
+
+### 1 Chronicles 17:16–27 now ingested
+
+[[David Sits Before Yahweh]] brings the Chronicles side of this parallel into the wiki from stored
+WEB. Beyond the seventeen verse-level shifts tabulated above, reading 17:16–27 inside 1 Chronicles
+adds five book-wide contrasts: (1) *David the king* (17:16) is the first of seven uses of that
+title in 1 Chronicles, and *your servant* occurs ten times in eleven verses (10 of 11 total in 1
+Chronicles, answering 17:4, 7's sole two *my servant* uses); (2) *Yahweh God* (17:16–17) supplies
+the first two of six occurrences in 1 Chronicles, *Yahweh of Armies* (17:24) is the third and
+final occurrence in the book, and *Lord Yahweh* occurs zero times; (3) [[Egypt]] (17:21) is the
+sole exodus mention of Egypt in 1 Chronicles and the only place name in chapter 17, paired with
+the book's only two *redeem* occurrences; (4) dropping 2 Samuel 7:28's *and your words are truth*
+leaves stored WEB 1 Chronicles with zero occurrences of *truth*, and 17:25 is the book's sole
+use of *pray* addressed to God (with no noun *prayer*); and (5) 17:16–27 pairs across the book
+with David's closing assembly prayer (29:10–19) through the book's only two *Who am I* and
+*greatness* occurrences and the closing-to-opening blessing hinge (17:27 → 29:10). See
+[[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]]. Source: stored
+WEB 1 Chronicles 17:1–27; 29:10–19; 2 Samuel 7:18–29.

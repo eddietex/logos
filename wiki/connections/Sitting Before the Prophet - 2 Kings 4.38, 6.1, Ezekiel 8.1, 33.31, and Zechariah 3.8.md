@@ -21,9 +21,10 @@ tags: [connection]
 ## Analysis
 
 ***Yāšaḇ*, *sit*, directly followed by *ləp̄nê*, *before*, is in ten verses of the WLC.** Six of them seat people
-before a prophet or a priest: 2 Kings 4:38; Ezekiel 8:1; 14:1; 20:1; 33:31; Zechariah 3:8. The others are David who
-*sat before Yahweh* (2 Samuel 7:18; 1 Chronicles 17:16), Joseph's brothers at his table (Genesis 43:33), and Isaiah
-23:18's *those who dwell before Yahweh*. 2 Kings 6:1 has the same words with *šām*, *there*, between them: *hammāqôm
+before a prophet or a priest: 2 Kings 4:38; Ezekiel 8:1; 14:1; 20:1; 33:31; Zechariah 3:8. The others are David who *sat before Yahweh* ([[David's Prayer Before Yahweh]], 2 Samuel 7:18;
+[[David Sits Before Yahweh]], 1 Chronicles 17:16 — sole *sat before* in stored WEB 1 Chronicles),
+Joseph's brothers at his table (Genesis 43:33), and Isaiah 23:18's *those who dwell before
+Yahweh*. 2 Kings 6:1 has the same words with *šām*, *there*, between them: *hammāqôm
 ʾăšer ʾănaḥnû yōšəḇîm šām ləp̄āneḵā*, *the place where we sit before you*.
 
 **Elisha's company and Ezekiel's elders.** The sons of the prophets sit before Elisha in a famine and are fed (4:38–41);
@@ -44,9 +45,9 @@ The prophet's house in exile and the prophet's company in the land are drawn in 
 shows a recognized posture — those who belong to a prophet sit before him — and Ezekiel 33:31 supplies its warning:
 sitting before the prophet is not the same as doing his word.
 
-Source: stored WEB Genesis 43:33; 2 Samuel 7:18; 2 Kings 4:38; 6:1, 32. WEB Isaiah 23:18; Ezekiel 8:1; 14:1; 20:1;
-33:31; Zechariah 3:8 checked at bible-api.com, 2026-12-12. Hebrew WLC (OpenScriptures morphhb), all 39 files,
-2026-12-12.
+Source: stored WEB Genesis 43:33; 2 Samuel 7:18; 2 Kings 4:38; 6:1, 32; 1 Chronicles 17:16. WEB
+Isaiah 23:18; Ezekiel 8:1; 14:1; 20:1; 33:31; Zechariah 3:8 checked at bible-api.com, 2026-12-12.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
 ## 2 Kings 6:1 now ingested
 

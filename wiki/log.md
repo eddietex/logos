@@ -44613,3 +44613,93 @@ previously verified notes in [[A House for My Name - 2 Samuel 7.1-17 and 1 Chron
 and [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. WLC was not newly
 consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 17.16-27 — David Sits Before Yahweh
+
+Unattended ingest (`/ingest auto`). Target resolved mechanically as the first unchecked pericope
+on [[1 Chronicles]] (33 / 52). Full WEB text quoted verbatim from `raw/bible/1 Chronicles.md`
+(WEB and WLC verse numbering match across 17:16–27, paralleling 2 Samuel 7:18–29 one for one).
+
+Created (2):
+- Passage: [[David Sits Before Yahweh]] (`wiki/passages/1 Chronicles/David Sits Before Yahweh.md`)
+- Connection: [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]]
+
+Revised:
+- Book: [[1 Chronicles]] (overview, checked 33 / 52, Key themes, Key people, Key places)
+- Passages (2): [[Nathan's Oracle to David]] (linked [[David Sits Before Yahweh]] and corrected
+  *eightfold* to *tenfold* for *your servant* in 17:17–27) and [[David's Prayer Before Yahweh]]
+  (linked [[David Sits Before Yahweh]])
+- Connections (12): [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]],
+  [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]],
+  [[Lord Yahweh - The Address of Abram, Moses, and David]],
+  [[Who Am I - The Objections of the Called]],
+  [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]],
+  [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]],
+  [[I Will Take You as My People - The Covenant Formula]],
+  [[A Name for Ourselves and a Great Name]],
+  [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]],
+  [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+  [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]], and
+  [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]
+- People (2): [[David]] and [[God]]
+- Places (1): [[Egypt]] (sole exodus mention of Egypt in 1 Chronicles and sole geographical place
+  name in chapter 17)
+- Themes (14): [[Prayer]], [[The Names of God]], [[Blessing]], [[Covenant]], [[Redemption]],
+  [[The Nations]], [[Call and Election]], [[Names and Naming]], [[Kingship and Empire]],
+  [[The Dwelling of God]], [[Idolatry]], [[Slavery and Servitude]], [[Praise and Song]], and
+  [[Favor and Grace]]
+- Indexes: `wiki/books/index.md` (33 / 52), `wiki/people/People Index A-E.md`,
+  `wiki/places/index.md`, `wiki/connections/Connections Index D-H.md`,
+  `wiki/connections/Connections Index I-N.md`, `wiki/connections/Connections Index O-S.md`,
+  `wiki/connections/Connections Index T-Z.md`, `wiki/index.md` (717 passages · 722 people · 731
+  places · 88 themes · 1578 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Accomplished blessing (17:27) vs. open petition (2 Samuel 7:29).** Chronicles converts
+  Samuel's plea (*let it please you to bless … Let the house of your servant be blessed forever*)
+  into a declarative statement (*Now it has pleased you to bless … for you, Yahweh, have blessed,
+  and it is blessed forever*), closing the prayer in settled gratitude echoed in reverse by
+  29:10's *You are blessed, Yahweh*.
+- ***Standard of a man of high degree* (17:17) vs. *and this among men* (2 Samuel 7:19).** Both
+  difficult Hebrew clauses (*ûrəʾîṯanî kəṯôr hāʾāḏām hammaʿălâ* vs. *wəzōʾṯ tôraṯ hāʾāḏām*)
+  recorded side by side without reconstructing a single original.
+- ***For your servant's sake* (17:19) vs. *For your word's sake* (2 Samuel 7:21).** Chronicles
+  shifts the opening ground from Yahweh's word to *your servant* while retaining *and according
+  to your own heart* (sole *own heart* in 1 Chronicles).
+- **Smoothed exodus doxology and *driving out nations* without *and their gods* (17:21 vs. 2
+  Samuel 7:23).** Singular *God went* (*hālaḵ hāʾĕlōhîm*), *to make you a name* (*ləḵā*, open to
+  reading of Yahweh or Israel in English), and *in driving out nations from before your people,
+  whom you redeem out of Egypt* (removing foreign gods and Samuel's uneven *lāḵem*, supplying the
+  book's only two *redeem* uses and sole exodus mention of [[Egypt]]).
+- **Twofold *be established* (*yēʾāmēn*, 17:23–24) recovering 2 Samuel 7:16's *neʾman* omitted
+  from 17:14**, paired with *Yahweh of Armies is the God of Israel, even a God to Israel* (third
+  and final *Yahweh of Armies* and sole *God to Israel* in 1 Chronicles) and matching Solomon's
+  *yēʾāmen* in 1 Kings 8:26.
+- **Unconditional *forever* (5x) and *continue* (17:22–27) vs. Chronicles' later *if* (28:7,
+  9).** Zero conditions in 17:22–27, using 1 Chronicles' first of only two *continue* uses
+  (17:27; 28:7).
+- **Divine titles and omissions:** all seven *Lord Yahweh* (*ʾăḏōnāy yhwh*) addresses replaced by
+  *Yahweh God* (first two of six in 1 Chronicles, 17:16–17), *God*, *Yahweh*, and *my God*
+  (second of nine, 17:25); *in his heart* and *this prayer* (*təp̄illâ*) omitted at 17:25 (leaving
+  17:25 as the sole verb *pray* to God in 1 Chronicles); *and your words are truth* omitted at
+  17:26 (leaving stored WEB 1 Chronicles with zero *truth*); and the sanctuary where David *sat
+  before Yahweh* (17:16) left unnamed beside 16:37–42's split worship.
+
+Judgment calls: boundary 17:16–27 and title *David Sits Before Yahweh* kept as planned on
+[[1 Chronicles]] with no title collision. No new person or place pages were required (the
+pericope names only [[David]], [[God]], Israel, and [[Egypt]]). One new connection page was
+created — [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]] — to
+trace the book-wide frame linking 17:16–27 with David's closing assembly prayer (29:10–19), while
+twelve existing connection pages and both adjacent/parallel passage pages were updated.
+
+Sources: stored WEB 1 Chronicles 2:34; 11:9, 19, 23; 13:5; 15:29; 16:1, 7–43; 17:1–27; 18:1;
+21:8, 13, 17; 22:1, 5, 7, 19; 24:31; 26:26; 28:2, 7, 9, 20; 29:1–3, 9–20, 25, 29; 2 Samuel
+7:1–29; 1 Kings 8:23–26, 53. Verified Hebrew WLC readings and checked WEB 2 Chronicles 2:6 rely
+on previously verified notes in
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]],
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]],
+[[Lord Yahweh - The Address of Abram, Moses, and David]],
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]], and
+[[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]. WLC was
+not newly consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

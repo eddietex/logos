@@ -1798,10 +1798,23 @@ sheep pen* to be *prince over my people Israel* (17:7), the promise of *a name*,
 enemies (replacing *rest*, 17:10), and a dynastic reversal (*Yahweh will build you a house*,
 17:10) culminating in an unnamed son settled *in my house and in my kingdom forever* with *his
 throne … established forever* (17:11–14, dropping 2 Samuel 7:14's chastening rod and Saul's
-name). Source: stored WEB 1
+name). In [[David Sits Before Yahweh]] (17:16–27), *David the king* (first of seven uses of that
+title in 1 Chronicles) goes in and *sat before Yahweh* (sole *sat before* in 1 Chronicles),
+replacing all seven of 2 Samuel 7:18–29's *Lord Yahweh* addresses with *Yahweh God* (first two of
+six in 1 Chronicles, 17:16–17), *God*, *Yahweh*, and *my God* (second of nine, 17:25). Asking
+*Who am I* (first of two in 1 Chronicles, ahead of 29:14) and calling himself *your servant* ten
+times (10 of 11 total in 1 Chronicles, answering 17:4, 7's sole two *my servant* uses), he
+praises God's *greatness* (first of two, ahead of 29:11) *for your servant's sake, and according
+to your own heart*, extols Israel's redemption *out of Egypt* (sole exodus mention of [[Egypt]]
+and only two *redeem* uses in 1 Chronicles, dropping *and their gods*), prays *be established*
+(*yēʾāmēn*) over Yahweh's word and name (*Yahweh of Armies is the God of Israel, even a God to
+Israel*, third and final *Yahweh of Armies*), notes he *found courage to pray before you* (sole
+verb *pray* to God in 1 Chronicles, dropping *and your words are truth*), and closes not in
+petition but in accomplished declaration (*Now it has pleased you to bless … for you, Yahweh,
+have blessed, and it is blessed forever*, 17:27). Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–29; 16:1–43; 17:1–15; 21:7, 26, 30; 22:5, 8; 27:24; 28:3; 29:11; Deuteronomy 7:5,
-25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+14:1–17; 15:1–29; 16:1–43; 17:1–27; 21:7–8, 26, 30; 22:5, 8; 27:24; 28:3; 29:10–19; Deuteronomy
+7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2064,6 +2077,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   [[Nathan (prophet)]]; prohibited from building a house to dwell in, yet promised subdued
   enemies, *a name*, a house built by Yahweh, and an unnamed son settled *in my house and in my
   kingdom forever* — 1 Chronicles 17:1–15, [[Nathan's Oracle to David]].
+- Goes in and *sat before Yahweh* as *David the king*; asks *Who am I*, calls himself *your
+  servant* ten times, praises Yahweh's uniqueness and Israel's redemption *out of Egypt*, asks
+  that Yahweh's word and name *be established* and *magnified forever*, and closes in settled
+  declaration (*you, Yahweh, have blessed, and it is blessed forever*) — 1 Chronicles 17:16–27,
+  [[David Sits Before Yahweh]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2324,6 +2342,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   (only two *my servant* uses in 1 Chronicles); prohibited from building Yahweh a house, yet
   promised *a name*, subdued enemies, a built house, and a son settled *in my house and in my
   kingdom forever*.
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27; *David the king* (first of seven uses in
+  1 Chronicles), sits before Yahweh, *Who am I* (first of two, ahead of 29:14), *your servant*
+  ten times (10 of 11 total in 1 Chronicles), *all this greatness* (first of two, ahead of 29:11),
+  *found courage to pray before you* (sole verb *pray* to God in 1 Chronicles), and closes
+  declaring his house already *blessed forever*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -771,6 +771,12 @@ WEB Deuteronomy 10:8; 18:5; 21:5; 1 Chronicles 9:22; 15:2; 23:13.
   (only two *my servant* uses in 1 Chronicles), taken *from the sheep pen, from following the
   sheep, to be prince over my people Israel* (sole *sheep pen*, paired with *judges* commanded
   *to be shepherd of my people*), and promised an unnamed heir *who will be of your sons*.
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16, 19, 21–22; David's astonished *Who am I …
+  and what is my house* (first of two *Who am I* uses in 1 Chronicles, ahead of 29:14), grounding
+  *all this greatness* in *for your servant's sake, and according to your own heart* (17:19,
+  shifting 2 Samuel 7:21's *For your word's sake*), and celebrating Israel made *your own people
+  forever* (17:22). See [[Who Am I - The Objections of the Called]] and
+  [[A Man After His Own Heart - 1 Samuel 13.14, 16.7, and Acts 13.22]].
 
 ## Related themes
 

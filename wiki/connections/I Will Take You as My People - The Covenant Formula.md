@@ -32,6 +32,9 @@ tags: [connection]
   church as God's temple, Jeremiah's new covenant quoted, and God dwelling with people in the new
   creation *(not yet ingested; paraphrased)*
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:24; *You established for yourself your people Israel to be your people forever; and you, Yahweh, became their God*
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:22 (stored WEB); *For you made your people Israel
+  your own people forever; and you, Yahweh, became their God* (*wattittēn* for Samuel's
+  *wattəḵônēn*)
 
 ## Analysis
 
@@ -95,3 +98,12 @@ In [[Athaliah Overthrown and Joash Crowned]] the people's half of the formula is
 Yahweh and the king and the people, that they should be Yahweh's people* (*lihyôṯ ləʿām laYHWH*, 11:17), as Moses and the
 Levitical priests said at Ebal's charge, *Today you have become the people of Yahweh your God* (Deuteronomy 27:9). God's
 half, *I will be their God*, is not spoken in the chapter. Source: stored WEB Deuteronomy 27:9; 2 Kings 11:17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 17:22 now ingested
+
+[[David Sits Before Yahweh]] retains both halves of the covenant formula as accomplished fact
+with *forever* (*For you made your people Israel your own people forever; and you, Yahweh, became
+their God*, 17:22), shifting 2 Samuel 7:24's verb from *established* (*wattəḵônēn*) to *made*
+(*wattittēn*, literally *gave*) while keeping *established* (*yēʾāmēn* / *nāḵôn*) for Yahweh's
+word, name, and David's house in the next two verses (17:23–24). Source: stored WEB 1 Chronicles
+17:22–24; 2 Samuel 7:24–26.

@@ -20,6 +20,9 @@ tags: [connection]
   whom he also testified, 'I have found David the son of Jesse, a man after my heart, who will do all my will.'*
   WEB checked at bible-api.com, 2026-11-18.
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:21** — *For your word's sake, and according to your own heart, you have worked all this greatness*
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:19** (stored WEB) — *for your servant's sake,
+  and according to your own heart, you have done all this greatness* (shifting *word* to
+  *servant*, sole *own heart* in 1 Chronicles)
 
 ## Analysis
 
@@ -75,5 +78,9 @@ David's prayer uses the phrase of 13:14 of Yahweh himself: *For your word's sake
 (*ûḵəlibbəḵā*), *you have worked all this greatness* (2 Samuel 7:21; 1 Samuel 13:14 *kilḇāḇô*, WLC). The preposition
 and noun are the same; here the heart is plainly Yahweh's own will, the reason for the promise, set beside *your word*.
 That fits the reading of 13:14 as *a man of Yahweh's own choosing*, and does not decide it: 7:21 speaks of what Yahweh
-did *according to* his heart, not of a man who matches it. Chronicles has *for your servant's sake, and according to
-your own heart* (1 Chronicles 17:19, WEB checked). See [[David's Prayer Before Yahweh]]. Source: stored WEB 1 Samuel 13:14; 2 Samuel 7:21. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+did *according to* his heart, not of a man who matches it. Chronicles — now ingested in [[David Sits Before Yahweh]] — shifts the opening motive from
+*your word* to *your servant* while keeping the heart clause intact (*Yahweh, for your servant's
+sake, and according to your own heart, you have done all this greatness, to make known all these
+great things*, 1 Chronicles 17:19, sole occurrence of *own heart* in stored WEB 1 Chronicles).
+See [[David's Prayer Before Yahweh]] and [[David Sits Before Yahweh]]. Source: stored WEB 1
+Samuel 13:14; 2 Samuel 7:21; 1 Chronicles 17:19. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

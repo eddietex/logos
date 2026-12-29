@@ -779,6 +779,37 @@ Chronicles, launching Chronicles' *throne of Yahweh* theology in 28:5; 29:11, 23
 [[Prince over My People - Nagid from Saul to Hezekiah]], and
 [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]].
 
+[[David Sits Before Yahweh]] (17:16–27) follows Nathan's vision straight into David's seated
+prayer before Yahweh — his first appearance under the title *David the king* (first of seven in 1
+Chronicles; sole *sat before* in 1 Chronicles). Reshaping 2 Samuel 7:18–29 across seventeen
+targeted shifts, Chronicles replaces all seven *Lord Yahweh* (*ʾăḏōnāy yhwh*) addresses with
+*Yahweh God* (first two of six in 1 Chronicles, 17:16–17), *God*, *Yahweh*, and *my God* (second
+of nine, 17:25); shifts *mî ʾānōḵî* to *mî ʾănî* (*Who am I*, first of two in 1 Chronicles,
+paired with 29:14); renders Samuel's obscure *tôraṯ hāʾāḏām* as *respected me according to the
+standard of a man of high degree* (17:17); calls David *your servant* ten times (10 of 11 total
+in 1 Chronicles, answering 17:4, 7's sole two *my servant* uses); grounds *all this greatness*
+(first of two *greatness* uses, paired with 29:11) in *for your servant's sake, and according to
+your own heart* (17:19, shifting *word* to *servant*); smooths 2 Samuel 7:23 into singular *God
+went to redeem*, *to make you a name*, and *in driving out nations from before your people, whom
+you redeem out of Egypt* (dropping *and their gods*, supplying the book's only two *redeem* uses,
+the sole exodus mention of [[Egypt]] in 1 Chronicles, and the sole place name in chapter 17);
+recovers 2 Samuel 7:16's *ʾāman* verb twice (*be established*, *yēʾāmēn*, 17:23–24, matching 1
+Kings 8:26) around *Yahweh of Armies is the God of Israel, even a God to Israel* (third and final
+*Yahweh of Armies* and sole *God to Israel*, 17:24); notes he *found courage to pray before you*
+(sole verb *pray* to God in 1 Chronicles, omitting *in his heart* and *this prayer*, 17:25);
+drops *and your words are truth* (leaving stored WEB 1 Chronicles with zero *truth*, 17:26); and
+turns 2 Samuel 7:29's open petition into an accomplished declaration: *Now it has pleased you to
+bless the house of your servant, that it may continue forever before you; for you, Yahweh, have
+blessed, and it is blessed forever* (17:27, answered in reverse by 29:10's *You are blessed,
+Yahweh*). See [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]],
+[[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]],
+[[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]],
+[[Lord Yahweh - The Address of Abram, Moses, and David]],
+[[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]],
+[[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]],
+[[I Will Take You as My People - The Covenant Formula]], and
+[[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -850,7 +881,7 @@ merge, or reorder them freely.
 - [x] [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36
 - [x] [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43
 - [x] [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15
-- [ ] David Sits Before Yahweh — 1 Chronicles 17:16–27
+- [x] [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27
 - [ ] David's Victories over the Nations — 1 Chronicles 18:1–17
 - [ ] The Ammonites Shame David's Envoys — 1 Chronicles 19:1–19
 - [ ] Rabbah Taken and the Giants of Gath — 1 Chronicles 20:1–8
@@ -1115,6 +1146,19 @@ merge, or reorder them freely.
   and final *loving kindness* without 2 Samuel 7:14's chastening rod or Saul's name (17:13); and
   *I will settle him in my house and in my kingdom forever. His throne will be established
   forever* (17:14 — sole *my kingdom*, first two of five *throne* uses)
+- [[Prayer]], [[The Names of God]], [[Blessing]], [[Covenant]], [[Redemption]], [[The Nations]],
+  [[Call and Election]], [[Names and Naming]], [[Kingship and Empire]], [[The Dwelling of God]],
+  [[Idolatry]], [[Slavery and Servitude]], [[Praise and Song]], and [[Favor and Grace]]
+  (17:16–27) — *David the king* (first of seven) sits before Yahweh (sole *sat before*), replaces
+  all seven *Lord Yahweh* addresses with *Yahweh God* (first two of six), *God*, *Yahweh*, and
+  *my God* (second of nine), asks *Who am I* (first of two, ahead of 29:14), repeats *your
+  servant* ten times (10 of 11 total), praises *all this greatness* (first of two, ahead of
+  29:11) *for your servant's sake, and according to your own heart*, extols Israel's redemption
+  *out of Egypt* (only two *redeem* uses and sole exodus mention of [[Egypt]], dropping *and
+  their gods*), prays twofold *yēʾāmēn* around *Yahweh of Armies is the God of Israel, even a God
+  to Israel* (final *Yahweh of Armies*, sole *God to Israel*), *found courage to pray before you*
+  (sole verb *pray* to God; zero *truth* in 1 Chronicles), and closes in settled declaration
+  (*you, Yahweh, have blessed, and it is blessed forever*, five *forever*s, zero *if*s)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1348,6 +1392,11 @@ merge, or reorder them freely.
   *God* 2x at 17:2–3 replacing Samuel's *Yahweh*) — dynastic oracle (*my house and in my kingdom*,
   17:14; [[Saul]] unnamed as *him that was before you*, [[Solomon]] unnamed as *of your sons*,
   17:1–15)
+- [[David]] (*David the king*, first of seven uses; *Who am I*, first of two; *your servant* 10x,
+  10 of 11 total in 1 Chronicles) and [[God]] (*Yahweh* 10x, *God* 10x; *Yahweh God* first two of
+  six; *my God* second of nine; *Yahweh of Armies* third and final; sole *God to Israel*; *Lord
+  Yahweh* 0x) — David's seated prayer answering Nathan's oracle and declaring his house already
+  *blessed forever* (17:16–27)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1459,4 +1508,7 @@ merge, or reorder them freely.
   Jerusalem)
 - None named in 17:1–15: unlike 2 Samuel 7:6, which names [[Egypt]], 17:5 omits *Egypt* (*since
   the day that I brought up Israel to this day*), naming only *Israel* as Yahweh's people and *the
-  earth* (17:8); [[Egypt]] returns in David's prayer (17:21).
+  earth* (17:8); [[Egypt]] returns in [[David Sits Before Yahweh]] (17:21).
+- [[Egypt]] (*whom you redeem out of Egypt*, 17:21) — sole mention of Egypt as the land of the
+  exodus in 1 Chronicles (the only other *Egypt* is 13:5's *brook of Egypt*) and the sole
+  geographical place name in all of chapter 17 (paired with the book's only two *redeem* uses).

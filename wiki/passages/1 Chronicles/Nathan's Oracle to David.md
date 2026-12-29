@@ -124,7 +124,7 @@ structures into one.
   *word of Yahweh* occurrences in 10:13; 11:3, 10; 12:23; 15:15; 22:8 and two *word of Yahweh* /
   *sword* phrases in 21:12, 30) and **second of only two *night* occurrences** (9:33; 17:3).
 - **Only two occurrences of *my servant* (Yahweh speaking of David) in 1 Chronicles (17:4, 7)** —
-  *David my servant* (17:4) and *my servant David* (17:7) — preparing for David's eightfold
+  *David my servant* (17:4) and *my servant David* (17:7) — preparing for David's tenfold
   self-designation *your servant* in 17:17–27.
 - **Second of only three occurrences of *Yahweh of Armies* in 1 Chronicles (11:9; 17:7, 24)** and
   **second and final occurrence of *shepherd* in 1 Chronicles (11:2; 17:6)** — paired here with
@@ -224,7 +224,7 @@ structures into one.
   1 Chronicles 17:1–15 omits *Egypt* at 17:5 (*since the day that I brought up Israel to this day*)
   and names no city or land — only *Israel* as Yahweh's people and *the earth* (17:8). The palace
   and the ark's tent stand in [[Jerusalem]] / [[Zion]] by 14:1–3 and 15:1; [[Egypt]] returns in
-  David's prayer at 17:21.
+  [[David Sits Before Yahweh]] (17:21).
 
 ## Themes
 - [[Kingship and Empire]] — shifts 2 Samuel 7:16's *Your house and your kingdom* to *I will settle
@@ -311,8 +311,10 @@ structures into one.
   David's established kingdom presupposed at 17:1.
 - [[David Anointed at Hebron and Zion Taken]] (1 Chronicles 11:2, 9) — prior *shepherd*, *prince*,
   and *Yahweh of Armies* occurrences echoed in 17:6–7.
-- [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] — David's prayer answering
-  this oracle in the next pericope (17:16–27).
+- [[David Sits Before Yahweh]] (1 Chronicles 17:16–27) — David's seated prayer answering this
+  oracle directly.
+- [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] — point-by-point
+  comparison of David's prayer in Samuel and Chronicles.
 
 ## Notes
 

@@ -1334,6 +1334,10 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
   tent, and from one tent to another* (17:5, fitting 16:37–42's split sanctuary); the son
   promised *He will build me a house* (17:12) and settled *in my house and in my kingdom forever*
   (17:14). See [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]].
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16, 25; *David the king went in, and sat before
+  Yahweh* (unnamed setting, implicitly before the ark's Jerusalem tent of 16:1 and 17:1) and
+  recalls *that you will build him a house* (17:25, matching 17:10's *build* directly without 2
+  Samuel 7:11's shift from *make* to *build*).
 
 ## Related themes
 

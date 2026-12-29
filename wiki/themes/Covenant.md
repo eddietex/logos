@@ -1390,6 +1390,13 @@ while leaving its terms and Hebron's sanctuary unstated. See
   17:10–14) without naming the promise a *covenant* and without 2 Samuel 7:14's chastening clause
   (standing in tension with 1 Chronicles 28:7, 9's *if*). See
   [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:22–27; states both halves of the covenant
+  formula as past fact (*For you made your people Israel your own people forever; and you, Yahweh,
+  became their God*, 17:22 — *wattittēn* for Samuel's *wattəḵônēn*), prays *yēʾāmēn* (*be
+  established forever*, 17:23–24) over Yahweh's spoken word and name, and closes on five
+  *forever*s with no *covenant* word and no *if*. See
+  [[I Will Take You as My People - The Covenant Formula]] and
+  [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]].
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

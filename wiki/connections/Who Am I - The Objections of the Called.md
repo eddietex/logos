@@ -30,6 +30,9 @@ tags: [connection]
   *"Don't be afraid because of them, for I am with you to rescue you … Behold, I have put my words in
   your mouth."*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:18** — *Who am I, Lord Yahweh, and what is my house, that you have brought me this far?*
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:16** (stored WEB) — *Who am I, Yahweh God, and
+  what is my house, that you have brought me this far?* (*mî ʾănî*, first of two in 1 Chronicles,
+  paired with 29:14)
 
 ## Analysis
 
@@ -102,10 +105,15 @@ an heir, and a throne (7:11–16). *Mî ʾānōḵî ʾăḏōnāy yhwh ûmî �
 at the bush and his own before Saul, *mî ʾānōḵî*, and the addition is the same as at 1 Samuel 18:18: *and what is my
 house*, as there *what is my life, or my father's family*. No objection follows. The answer of presence has already
 been given, *I have been with you wherever you went* (7:9), and David does not ask for it; he asks that the word be done
-(7:25). Chronicles carries the question further: David again at the temple offering, *But who am I, and what is my
-people, that we should be able to offer so willingly as this?* (1 Chronicles 29:14), and Solomon, *Who am I then, that I
-should build him a house?* (2 Chronicles 2:6) (WEB checked). The question that began with Moses sent to Pharaoh ends, in
-the files checked, with the house of David and the house of Yahweh. See [[David's Prayer Before Yahweh]] and
-[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]]. Source: stored WEB Exodus 3:11; 1 Samuel
-18:18; 2 Samuel 7:9, 18, 25. WEB 1 Chronicles 17:16; 29:14; 2 Chronicles 2:6 checked at bible-api.com, 2026-12-01.
-Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+(7:25). Chronicles carries the question further, shifting from Samuel's *mî ʾānōḵî* to *mî ʾănî* in
+[[David Sits Before Yahweh]] (1 Chronicles 17:16, now ingested — *Who am I, Yahweh God, and what
+is my house*) and repeating it once more at the temple offering, *But who am I, and what is my
+people, that we should be able to offer so willingly as this?* (1 Chronicles 29:14, stored WEB),
+before Solomon takes it up in *Who am I then, that I should build him a house?* (2 Chronicles
+2:6, WEB checked). See
+[[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]]. The question
+that began with Moses sent to Pharaoh ends, in the files checked, with the house of David and the
+house of Yahweh. See [[David's Prayer Before Yahweh]], [[David Sits Before Yahweh]], and
+[[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]]. Source: stored WEB Exodus
+3:11; 1 Samuel 18:18; 2 Samuel 7:9, 18, 25; 1 Chronicles 17:16; 29:14. WEB 2 Chronicles 2:6
+checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.

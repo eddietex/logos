@@ -11,7 +11,9 @@ tags: [connection]
   will be made sure forever before you*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:25–29**; *the word that you have spoken concerning your servant, and
   concerning his house, confirm it forever, and do as you have spoken*
-- **1 Chronicles 17:23–27** *(not yet ingested; WEB checked)* — *let the word … be established forever*
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:23–27** (stored WEB) — *let the word … be
+  established forever … Let your name be established and magnified forever … for you, Yahweh,
+  have blessed, and it is blessed forever*
 - [[Solomon's Prayer of Dedication]] — **1 Kings 8:24–26** — Solomon: *please let your word be verified, which you spoke to
   your servant David my father*
 
@@ -60,6 +62,18 @@ checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew fro
 Solomon's *please let your word be verified* (8:26) is answered in [[Yahweh Appears to Solomon Again]]: *then I will
 establish* (*wahăqimōṯî*) *the throne of your kingdom over Israel forever, as I promised to David your father* (9:5,
 WLC). The verb is *qûm*, David's *confirm it* (*hāqēm*, 2 Samuel 7:25) and the oracle's *I will set up* (7:12); the
-answer gives back the word asked for, and keeps Solomon's *if* (8:25; 9:4). Chronicles' version of the answer has *as
-I covenanted with David* (2 Chronicles 7:18). Source: stored WEB 2 Samuel 7:12, 25; 1 Kings 8:25–26; 9:4–5. 2
-Chronicles 7:18 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+answer gives back the word asked for, and keeps Solomon's *if* (8:25; 9:4). Chronicles' version of the answer has *as I covenanted with David* (2 Chronicles 7:18). Source:
+stored WEB 2 Samuel 7:12, 25; 1 Kings 8:25–26; 9:4–5. 2 Chronicles 7:18 checked at bible-api.com,
+2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Chronicles 17:23–27 now ingested
+
+[[David Sits Before Yahweh]] brings Chronicles' side of this thread into the wiki from stored
+WEB. Replacing 2 Samuel 7:25's *confirm it* (*hāqēm*) with *be established* (*yēʾāmēn*, 17:23)
+and adding *be established* ahead of *magnified* at 17:24 (*wəyēʾāmēn wəyiḡdal*), Chronicles
+recovers the *ʾāman* verb from 2 Samuel 7:16 (*neʾman*) that its own oracle replaced at 17:14
+and matches Solomon's *please let your word be verified* (*yēʾāmen nāʾ*, 1 Kings 8:26). At the
+same time, 17:26 omits Samuel's *and your words are truth* (leaving stored WEB 1 Chronicles
+without *truth*), and 17:27 closes in accomplished declaration (*Now it has pleased you to bless
+… for you, Yahweh, have blessed, and it is blessed forever*) rather than open petition. Source:
+stored WEB 1 Chronicles 17:14, 23–27; 2 Samuel 7:16, 25–29; 1 Kings 8:25–26.

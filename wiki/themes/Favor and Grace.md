@@ -502,6 +502,11 @@ unexplained. See [[Jehoiachin Released from Prison]] and [[Lift Up Your Head - O
 - [[Nathan's Oracle to David]] — 1 Chronicles 17:13; *I will not take my loving kindness away
   from him, as I took it from him that was before you* (third and final *loving kindness* in 1
   Chronicles, omitting 2 Samuel 7:14's chastening clause and leaving Saul unnamed).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:19, 26–27; *for your servant's sake, and
+  according to your own heart* (17:19), *promised this good thing to your servant* (17:26,
+  omitting 2 Samuel 7:28's *and your words are truth* so *truth* never occurs in stored WEB 1
+  Chronicles), and *it has pleased you to bless … for you, Yahweh, have blessed, and it is
+  blessed forever* (17:27).
 
 ## Related themes
 

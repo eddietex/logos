@@ -962,6 +962,12 @@ WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 2
   covenant* [6th of 9], *Yahweh says*, *Yahweh of Armies* [2nd of 3 in 1 Chronicles, 17:7], and
   *Yahweh will build you a house*) paired with *God* (2x replacing 2 Samuel 7:3–4's *Yahweh*: *God
   is with you*, 17:2, and sole *the word of God* in 1 Chronicles, 17:3).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27; *Yahweh* (10x) and *God* (10x), replacing
+  all seven of 2 Samuel 7:18–29's *Lord Yahweh* (*ʾăḏōnāy yhwh*, zero in 1 Chronicles) with
+  *Yahweh God* (17:16–17, first two of six in 1 Chronicles), *God*, *Yahweh*, *my God* (17:25,
+  second of nine), and *Yahweh of Armies is the God of Israel, even a God to Israel* (17:24 —
+  third and final *Yahweh of Armies* in 1 Chronicles and sole *God to Israel*). See
+  [[Lord Yahweh - The Address of Abram, Moses, and David]].
 
 ## Related themes
 

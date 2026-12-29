@@ -17,6 +17,9 @@ tags: [connection]
 - [[The Call of Gideon]] — **Judges 6:22**; *Alas, Lord Yahweh! Because I have seen Yahweh's angel face to face!*
 - [[The Death of Samson]] — **Judges 16:28**; *Lord Yahweh, remember me, please, and strengthen me*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:18–29**; seven times
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:16–27** (contrast; stored WEB) — replaces all
+  seven *Lord Yahweh* addresses with *Yahweh God* (first two of six in 1 Chronicles, 17:16–17),
+  *God*, and *Yahweh* (*Lord Yahweh* occurs zero times in 1 Chronicles)
 - [[Abiathar Banished and Joab Killed]] — **1 Kings 2:26** — *because you bore the Lord Yahweh's ark before David my
   father*. Stored WEB.
 - [[Solomon's Prayer of Dedication]] — **1 Kings 8:53** — the last words of Solomon's prayer, *when you brought our fathers
@@ -42,8 +45,10 @@ recalled, not checked). See [[The Names of God]].
 | Solomon | 1 Kings 2:26 | to Abiathar | *the Lord Yahweh's ark* |
 | Solomon | 1 Kings 8:53 | to Yahweh | the end of the dedication prayer |
 
-Chronicles has no occurrence in the files checked; its parallel to David's prayer has *Yahweh God* instead (1 Chronicles
-17:16–17).
+Chronicles has no occurrence in the files checked; its parallel to David's prayer
+([[David Sits Before Yahweh]], 1 Chronicles 17:16–27) replaces all seven *Lord Yahweh* addresses
+with *Yahweh God* (17:16–17, the first two of six *Yahweh God* uses in 1 Chronicles), *God*
+(17:17), and *Yahweh* (17:19, 20, 26, 27).
 
 **What the uses share.** Every occurrence before David is a person speaking directly to Yahweh, and most are spoken at a
 point of need or fear: childlessness, refusal, the calf, defeat, the fear of death after seeing the angel, blindness.

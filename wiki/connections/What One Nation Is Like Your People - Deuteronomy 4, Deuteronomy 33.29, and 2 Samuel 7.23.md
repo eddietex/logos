@@ -17,6 +17,9 @@ tags: [connection]
 - [[Samuel's Farewell Address]] — **1 Samuel 12:22**; *it has pleased Yahweh to make you a people for himself*
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:22–24**; *What one nation in the earth is like your people, even like
   Israel, whom God went to redeem to himself for a people*
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:20–22** (stored WEB) — singular *God went to
+  redeem*, *to make you a name*, *in driving out nations from before your people* (omitting *and
+  their gods*), and *you made your people Israel your own people forever*
 - [[Solomon's Prayer of Dedication]] — **1 Kings 8:23, 53** — *there is no God like you*; *you separated them from among
   all the peoples of the earth, to be your inheritance*
 
@@ -65,6 +68,18 @@ last blessing, and then carried into the prayers of the kings. In David's prayer
 the older choice of one people. See [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]],
 [[I Will Take You as My People - The Covenant Formula]], [[Call and Election]], and [[The Nations]].
 
-Sources: stored WEB Exodus 15:11; Deuteronomy 4:1, 7–8, 32–35, 40; 33:29; 1 Samuel 12:22; 2 Samuel 7:22–29. WEB 1 Kings
-8:23, 53 checked at bible-api.com (`translation=web`), 2026-12-01; not stored. Hebrew from the Westminster Leningrad
-Codex (OpenScriptures morphhb), files `Exod`, `Deut`, `1Sam`, `2Sam`, and `1Kgs`, checked 2026-12-01.
+Sources: stored WEB Exodus 15:11; Deuteronomy 4:1, 7–8, 32–35, 40; 33:29; 1 Samuel 12:22; 2 Samuel 7:22–29; 1 Kings
+8:23, 53; 1 Chronicles 17:20–22. Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), files `Exod`,
+`Deut`, `1Sam`, `2Sam`, and `1Kgs`, checked 2026-12-01.
+
+### 1 Chronicles 17:20–22 now ingested
+
+[[David Sits Before Yahweh]] keeps the adjacent questions (*there is no one like you*, 17:20;
+*What one nation in the earth is like your people Israel*, 17:21) while smoothing every rough
+edge of 2 Samuel 7:23: plural *hālḵû-ʾĕlōhîm* becomes singular *hālaḵ hāʾĕlōhîm*, *to make
+himself a name* (*lô*) shifts to *to make you a name* (*ləḵā*), Samuel's uneven plural *lāḵem*
+and *for your land* disappear, and *from the nations and their gods* becomes *in driving out
+nations from before your people, whom you redeem out of Egypt* — removing foreign gods from the
+sentence while making 17:21 both the sole exodus mention of [[Egypt]] and the only two *redeem*
+occurrences in 1 Chronicles. At 17:22, Samuel's *established* (*wattəḵônēn*) shifts to *made*
+(*wattittēn*). Source: stored WEB 1 Chronicles 17:20–22; 2 Samuel 7:22–24.

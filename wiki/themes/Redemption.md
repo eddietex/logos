@@ -690,6 +690,11 @@ Philistines; and Yahweh saved them by a great victory* (11:14, shifting 2 Samuel
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:23, 35; *Display his salvation from day to
   day* (16:23) and *Save us, God of our salvation! Gather us together and deliver us from the
   nations* (16:35, replacing Psalm 106:47's *Yahweh, our God* and adding *and deliver us*).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:21; holds the **only two occurrences of *redeem*
+  in all of 1 Chronicles** (*whom God went to redeem to himself for a people … whom you redeem out
+  of Egypt*, singular verb with *God* against 2 Samuel 7:23's plural, and sole exodus mention of
+  [[Egypt]] in the book). See
+  [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

@@ -5477,6 +5477,13 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   a house, adopts his heir as son without 2 Samuel 7:14's chastening rod, guarantees unwithdrawn
   *loving kindness* (3rd and final in 1 Chronicles), and settles him *in my house and in my
   kingdom forever* (sole *my kingdom* in 1 Chronicles).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27; *Yahweh* (10x) and *God* (10x), replacing
+  all seven of 2 Samuel 7:18–29's *Lord Yahweh* addresses with *Yahweh God* (first two of six in
+  1 Chronicles, 17:16–17), *God*, *Yahweh*, *my God* (second of nine, 17:25), and *Yahweh of
+  Armies is the God of Israel, even a God to Israel* (third and final *Yahweh of Armies* in 1
+  Chronicles and sole *God to Israel*, 17:24); praised as incomparable redeemer of Israel *out of
+  Egypt* (singular *God went*, sole two *redeem* uses in 1 Chronicles) whose spoken word and
+  dynastic blessing already stand *forever* (17:27).
 
 ## Related people
 

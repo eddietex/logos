@@ -1380,6 +1380,11 @@ Deuteronomy 7:5, 25; 2 Samuel 5:21; 1 Chronicles 10:10; 14:12; 16:25–26; 21:26
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:25–26; *He also is to be feared above all
   gods. For all the gods of the peoples are idols, but Yahweh made the heavens* (second and final
   occurrence of *idols* in 1 Chronicles after 10:9).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:20–21, 26; confesses *there is no one like you,
+  neither is there any God besides you* (17:20) and *you are God* (17:26), while dropping 2
+  Samuel 7:23's *and their gods* from the exodus sentence (*in driving out nations from before
+  your people*, 17:21). See
+  [[There Is No One Else - Deuteronomy 4.35-39, Isaiah 45, and Mark 12.32]].
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

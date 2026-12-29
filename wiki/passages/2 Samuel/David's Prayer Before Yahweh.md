@@ -271,6 +271,7 @@ David's answer to that reversal is to call himself *your servant* ten times.
 - [[Saul's Sacrifice at Gilgal]] (1 Samuel 13:14) — *a man after his own heart*
 - [[David, Nabal, and Abigail]] (1 Samuel 25:28, 30) — *a sure house*; *all the good that he has spoken*
 - [[The Tower of Babel]] (Genesis 11:4) — *let's make a name for ourselves*
+- [[David Sits Before Yahweh]] (1 Chronicles 17:16–27) — the Chronicles parallel, now ingested
 - [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] — the parallel, point by point
 - 1 Kings 8:23–26, 28–54 *(not yet ingested)* — Solomon: *there is no God like you*; *let your word be verified*; the
   next *təp̄illâ*

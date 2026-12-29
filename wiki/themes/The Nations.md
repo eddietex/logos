@@ -1701,6 +1701,11 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
   nation*; *all the gods of the peoples are idols*; *relatives of the peoples* called to ascribe
   glory and bring offerings; *"Yahweh reigns!"* declared *among the nations*; and the corporate
   plea *Gather us together and deliver us from the nations* (16:35).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:21; *What one nation in the earth is like your
+  people Israel*, shifting 2 Samuel 7:23's *from the nations and their gods* to *in driving out
+  nations from before your people, whom you redeem out of Egypt* (sole *driving out* in 1
+  Chronicles, omitting foreign gods). See
+  [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
 
 ## Related themes
 

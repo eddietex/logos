@@ -1043,6 +1043,9 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33–35; 24:1; bound at Riblah; the taskmaster's verb; *became his servant three years*.
 - [[The Clans of Hezron]] — 1 Chronicles 2:34–35; an Egyptian slave given his master's daughter, and the line carried
   through him.
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:17–27; *your servant* ten times in eleven verses
+  (ten of eleven total *your servant* occurrences in 1 Chronicles, answering Yahweh's sole two
+  *my servant* uses in 17:4, 7), set beside Israel's redemption *out of Egypt* (17:21).
 
 ## Related themes
 

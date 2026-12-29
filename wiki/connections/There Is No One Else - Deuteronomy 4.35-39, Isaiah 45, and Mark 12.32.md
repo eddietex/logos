@@ -17,6 +17,9 @@ tags: [connection]
 - Isaiah 45:5–6, 18, 21–22 — *I am Yahweh, and there is no one else.* (WEB, verified via bible-api.com; not yet ingested)
 - Mark 12:29–33 — the scribe's *he is one, and there is none other but he.* (WEB, verified via bible-api.com; not yet ingested)
 - [[David's Prayer Before Yahweh]] — 2 Samuel 7:22, 28; *there is no one like you, neither is there any God besides you*; *you are God*.
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:20, 26 (stored WEB); *Yahweh, there is no one
+  like you, neither is there any God besides you*; *Now, Yahweh, you are God* (omitting *and your
+  words are truth*).
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:60; *that all the peoples of the earth may know that Yahweh himself is
   God. There is no one else* (stored WEB).
 - [[Elijah on Mount Carmel]] — 1 Kings 18:21, 24, 39; *If Yahweh is God, follow him*; *Yahweh, he is God! Yahweh, he
@@ -121,10 +124,14 @@ Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-11.
 ### Hezekiah's prayer — 2 Kings 19:15, 19
 
 *You are the God, even you alone, of all the kingdoms of the earth* (19:15); *that all the kingdoms of the earth may know
-that you, Yahweh, are God alone* (19:19). *Ləḇaddəḵā*, *you alone*, opens and closes the prayer. *ʾAttâ-hûʾ
-hāʾĕlōhîm*, *you are God*, is in the WLC in four verses: David's prayer (2 Samuel 7:28; 1 Chronicles 17:26), and here
-and Isaiah 37:16. The confession of Deuteronomy 4:35, 39 and of Solomon (1 Kings 8:60) is made by a king under siege,
-against a letter that counted Yahweh among *the gods of the nations*. Nehemiah 9:6 joins *you alone* to *You have made
-heaven*, as 19:15 does. See [[Hezekiah's Prayer]].
-Source: stored WEB Deuteronomy 4:35, 39; 2 Samuel 7:28; 1 Kings 8:60; 2 Kings 19:15, 19. WEB Isaiah 37:16, 20; 1 Chronicles 17:26; Nehemiah 9:6 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
-(OpenScriptures morphhb), all 39 files, 2026-12-13.
+that you, Yahweh, are God alone* (19:19). *Ləḇaddəḵā*, *you alone*, opens and closes the prayer. *ʾAttâ-hûʾ hāʾĕlōhîm*, *you are God*, is in the WLC in four verses: David's prayer
+([[David's Prayer Before Yahweh]], 2 Samuel 7:28; [[David Sits Before Yahweh]], 1 Chronicles
+17:26, now ingested — dropping *and your words are truth*, and paired with 17:20's *Yahweh, there
+is no one like you, neither is there any God besides you* after omitting Samuel's *Therefore you
+are great*), and here and Isaiah 37:16. The confession of Deuteronomy 4:35, 39 and of Solomon (1
+Kings 8:60) is made by a king under siege, against a letter that counted Yahweh among *the gods
+of the nations*. Nehemiah 9:6 joins *you alone* to *You have made heaven*, as 19:15 does. See
+[[Hezekiah's Prayer]].
+Source: stored WEB Deuteronomy 4:35, 39; 2 Samuel 7:28; 1 Kings 8:60; 2 Kings 19:15, 19; 1
+Chronicles 17:20, 26. WEB Isaiah 37:16, 20; Nehemiah 9:6 checked at bible-api.com
+(`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.

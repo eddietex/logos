@@ -726,7 +726,7 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:21; *a huge Egyptian*, killed by Benaiah with his own spear.
-- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26).
+- [[David's Prayer Before Yahweh]] — 2 Samuel 7:23; *whom you redeemed to yourself out of Egypt, from the nations and their gods*, in Moses' words (Deuteronomy 4:34; 9:26); Chronicles drops *and their gods* in [[David Sits Before Yahweh]] (1 Chronicles 17:21).
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:6; *since the day that I brought the children of Israel up out of Egypt*, the start of Yahweh's moving about *in a tent and in a tabernacle*; Chronicles omits the name in [[Nathan's Oracle to David]] (1 Chronicles 17:5).
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:11, 13; *an Egyptian*, *a young man of Egypt*, abandoned by his Amalekite master.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:8; *on the way to Shur, even to the land of Egypt*, the far
@@ -1108,6 +1108,10 @@ the place they reach, *Tahpanhes* (Jeremiah 43:7), and the word they disobeyed, 
   with *a spear like a weaver's beam*, killed by Benaiah with his own spear.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:5; *from the Shihor the brook of
   Egypt*, southern limit of David's ark assembly (WLC *šîḥôr miṣrayim*).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:21; *whom you redeem out of Egypt*, the **sole
+  exodus mention of Egypt in 1 Chronicles** (paired with the book's only two *redeem* uses) and
+  the **only geographical place name in all of chapter 17** (after 17:5 omitted 2 Samuel 7:6's
+  *Egypt*, and dropping 7:23's *and their gods*).
 
 ## Related places
 

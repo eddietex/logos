@@ -18,6 +18,9 @@ tags: [connection]
   to die in the wilderness?* (stored WEB)
 - [[Elijah Taken Up to Heaven]] — **2 Kings 2:14** — *Where is Yahweh, the God of Elijah?* (stored WEB)
 - [[Hezekiah's Prayer]] — **2 Kings 19:19** — *that all the kingdoms of the earth may know that you, Yahweh, are God alone* (stored WEB)
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:24** (stored WEB) — *Yahweh of Armies is the
+  God of Israel, even a God to Israel* (one of the eight WLC *ʾĕlōhîm* + *bə-*/*lə-yiśrāʾēl*
+  verses noted below)
 
 ## Analysis
 
@@ -81,3 +84,13 @@ that there is a God in Israel* (1 Samuel 17:46), in a scene Hezekiah's crisis ec
 (19:4, 16). See [[Hezekiah's Prayer]] and [[To Defy the Living God - 1 Samuel 17 and 2 Kings 19]].
 Source: stored WEB 1 Samuel 17:46; 2 Kings 5:15; 19:4, 16, 19. WEB Isaiah 37:20 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 17:24 now ingested
+
+[[David Sits Before Yahweh]] supplies the eighth of the eight WLC *ʾĕlōhîm* + *bə-*/*lə-yiśrāʾēl*
+verses noted above. Where 2 Samuel 7:26 has *Yahweh of Armies is God over Israel*, 1 Chronicles
+17:24 expands the confession into *Yahweh of Armies is the God of Israel, even a God to Israel*
+(sole occurrence of *God to Israel* and third and final occurrence of *Yahweh of Armies* in
+stored WEB 1 Chronicles), echoing David's own *there is a God in Israel* (*ləyiśrāʾēl*, 1 Samuel
+17:46) inside his dynastic prayer. Source: stored WEB 1 Samuel 17:46; 2 Samuel 7:26; 1 Chronicles
+17:24.

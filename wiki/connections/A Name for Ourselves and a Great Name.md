@@ -22,6 +22,8 @@ tags: [connection]
 - **Philippians 2:6–11** — one who did not consider equality with God something to be grasped, and is
   given *"the name which is above every name"*.
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:23, 26** — *to make himself a name*; *Let your name be magnified forever*
+- [[David Sits Before Yahweh]] — **1 Chronicles 17:21, 24** (stored WEB) — *to make you a name*;
+  *Let your name be established and magnified forever*
 - [[David's Victories and Officials]] — **2 Samuel 8:13** — *David made a name* (WEB *earned a reputation*)
 
 ## Analysis
@@ -119,11 +121,16 @@ refrain is *Yahweh gave victory to David wherever he went* (8:6, 14). The narrat
 reconcile them; the name David makes is the one Yahweh promised to make. See [[David's Victories and Officials]].
 Source: stored WEB Genesis 11:4; 2 Samuel 7:9; 8:6, 13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
-### 1 Chronicles 17:8 now ingested
+### 1 Chronicles 17:8, 21, 24 now ingested
 
 In [[Nathan's Oracle to David]], Chronicles drops the adjective *great* from 2 Samuel 7:9's
 *a great name*, reading *I will make you a name, like the name of the great ones who are in the
 earth* (17:8 — sole occurrence of *great ones* in stored WEB 1 Chronicles), and likewise drops
 *for my name* from 17:12 (*He will build me a house*), reserving *for my name* for David's own
-speeches about the temple in 22:7, 8, 10, 19; 28:3; 29:16. Source: stored WEB 2 Samuel 7:9, 13;
-1 Chronicles 17:8, 12; 22:7–10, 19; 28:3; 29:16.
+speeches about the temple in 22:7, 8, 10, 19; 28:3; 29:16. In [[David Sits Before Yahweh]],
+David's prayer shifts 2 Samuel 7:23's third-person *to make himself a name* (*lô*) to
+second-person *to make you a name by great and awesome things* (*ləḵā*, 17:21 — reading naturally
+of Yahweh's name, though ambiguous in English) and doubles 7:26's petition into *Let your name be
+established and magnified forever* (17:24 — adding *yēʾāmēn* and introducing the first of three
+*magnified* uses in 1 Chronicles, ahead of 22:5 and 29:25). Source: stored WEB 2 Samuel 7:9, 13,
+23, 26; 1 Chronicles 17:8, 12, 21, 24; 22:5, 7–10, 19; 28:3; 29:16, 25.

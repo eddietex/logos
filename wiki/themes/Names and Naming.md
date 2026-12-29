@@ -1238,6 +1238,11 @@ and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored 
   of the great ones who are in the earth* (dropping *great* from 2 Samuel 7:9's *a great name*
   and dropping *for my name* from 17:12's *He will build me a house*), while leaving both
   [[Saul]] (*him that was before you*) and [[Solomon]] (*of your sons*) unnamed.
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:21, 24; *to make you a name by great and awesome
+  things* (shifting 2 Samuel 7:23's third-person *himself* to second-person *you*) and *Let your
+  name be established and magnified forever* (adding *established* / *yēʾāmēn* and introducing
+  the first of three *magnified* uses in 1 Chronicles, ahead of 22:5 and 29:25). See
+  [[A Name for Ourselves and a Great Name]].
 
 ## Related themes
 

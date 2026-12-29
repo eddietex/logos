@@ -1157,6 +1157,13 @@ blessing even as the surrounding verses shift toward *God*. See
 - [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:43; *All the people departed, each
   man to his house; and David returned to bless his house* (sole *bless his house* in 1
   Chronicles, rejoining 2 Samuel 6:19b–20a and closing peacefully without Michal's rebuke).
+- [[David Sits Before Yahweh]] — 1 Chronicles 17:27; shifts 2 Samuel 7:29's closing petition into
+  a threefold declaration of accomplished blessing (*Now it has pleased you to bless the house of
+  your servant, that it may continue forever before you; for you, Yahweh, have blessed, and it is
+  blessed forever*), opening the hinge answered in 29:10 (*You are blessed, Yahweh, the God of
+  Israel our father, forever and ever*). See
+  [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] and
+  [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]].
 
 ## Related themes
 
