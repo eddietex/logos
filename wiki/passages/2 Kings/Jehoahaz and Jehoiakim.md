@@ -310,7 +310,9 @@ adopted. See [[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 C
 - [[The Death of Elisha]] — 2 Kings 13:20–21; *the bands of the Moabites*
 - [[Pharaoh's Dreams and Joseph's Rise]] — Genesis 41:45; Pharaoh renames Joseph
 - [[Joseph Reveals Himself]] — Genesis 45:21; *according to the commandment of Pharaoh*
-- 2 Chronicles 36:1–10; 1 Chronicles 3:15–16; Jeremiah 1:1; 22:10–30; 25:1; 26:20–23; 35:11; 36:29–32; 46:2; 52:1; Daniel 1:1–2, 7; 11:20; Isaiah 3:12; 14:4; Habakkuk 1:6 *(not yet ingested; WEB checked)*
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15–16; Josiah's four numbered sons and
+  Jehoiakim's two
+- 2 Chronicles 36:1–10; Jeremiah 1:1; 22:10–30; 25:1; 26:20–23; 35:11; 36:29–32; 46:2; 52:1; Daniel 1:1–2, 7; 11:20; Isaiah 3:12; 14:4; Habakkuk 1:6 *(not yet ingested; WEB checked)*
 - [[Better Is the Poor Who Walks in Integrity]] — Proverbs 19:19; *ʿōneš*, *the penalty*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:8–17; Jehoiachin's three months; the first deportation; Zedekiah renamed
 - 2 Kings 24:18–25:30 *(stored WEB; not yet ingested)* — Zedekiah, Riblah, and the Chaldeans

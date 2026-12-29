@@ -2065,6 +2065,18 @@ alone. The king's house is laid out by its mothers and its sons before it is lai
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### The royal line from Solomon past the exile — 1 Chronicles 3:10–24
+
+Chronicles narrows David's nineteen sons to Solomon alone and gives the entire monarchy of Judah in five verses of
+unbroken father-to-son succession from Rehoboam to Josiah (3:10–14), passing over Athaliah's six-year usurpation without
+mention. At Josiah's death the single file breaks into four numbered sons (3:15) and Jehoiakim's two (3:16) — matching
+the collapse of hereditary succession under Pharaoh and Babylon. Then the register does what 2 Kings does not: it names
+seven sons of *Jeconiah, the captive* (3:17–18) and follows David's house through [[Zerubbabel]] to Elioenai's seven
+sons ending in Anani (3:19–24). No post-exilic descendant bears a royal title, yet the dynasty's record continues long
+after the throne is gone. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:10–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2475,6 +2487,8 @@ morphhb), all 39 files, 2026-12-14.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43–51; eight kings of Edom *before any king reigned over the children of Israel*, the first kings in the book.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17; Judah first of the twelve, and the line to David first in Judah.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:4; the reign's two cities and two lengths, in a genealogy.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24; Solomon's line in single file to Josiah,
+  its branching at the fall, and its survival without a throne past *Jeconiah, the captive*.
 
 ## Related themes
 

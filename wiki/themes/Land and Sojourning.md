@@ -1472,6 +1472,15 @@ written into a family. And the land is also lost: Jair's twenty-three cities in 
 taken by Geshur and Aram (2:22–23), a loss no other book reports. See [[The Clans of Hezron]]. Source: stored WEB 1
 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Jeconiah, the captive* — 1 Chronicles 3:17–24
+
+No place is named anywhere in 1 Chronicles 3:10–24 — neither Jerusalem nor Babylon, neither Judah nor the land of exile.
+The deportation enters the register solely as an epithet on one man's name, *Jeconiah, the captive* (3:17; WEB's
+rendering of *ʾassîr*, read as a personal name *Assir* by some — reported, not adopted). Yet from that captive king
+the line runs through seven sons and [[Zerubbabel]] to Elioenai's seven sons ending in Anani (3:17–24): the exile
+marks the pedigree without ending it. See [[The Kings of Judah and the Line After the Exile]]. Source: stored WEB
+1 Chronicles 3:10–24.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -1993,6 +2002,8 @@ Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; *the people who were left in the land*; *Dwell in the land*; the people go to Egypt.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; the book ends in Babylon; the year counted from the captivity.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; towns with fathers; Jair's cities taken by Geshur and Aram.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:17–24; the exile marked solely by *Jeconiah, the
+  captive*, with no place named.
 
 ## Related themes
 

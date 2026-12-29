@@ -122,6 +122,21 @@ Bathshua are named here and nowhere else in 1 Chronicles, and their stories are 
 [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]] and
 [[Named in the List and Not Told - David's Household in 2 Samuel 11-1 Kings 2 and 1 Chronicles 3]].
 
+[[The Kings of Judah and the Line After the Exile]] (3:10–24) narrows to Solomon alone and carries his line past the
+collapse of the monarchy and deep into the Persian period — further forward in time than anything narrated in 1–2
+Chronicles. Sixteen kings stand in single file from Solomon to Josiah (*X his son*, 3:10–14), omitting Athaliah's
+six-year usurpation between Ahaziah and Joash, using *Abijah* for 1 Kings' *Abijam* and 2 Kings' *Azariah* against
+2 Chronicles' *Uzziah*. After Josiah the single line breaks into four numbered sons — *the firstborn Johanan* (named
+nowhere else), *Jehoiakim*, *Zedekiah*, and *the fourth Shallum* (flagged against 2 Kings' ages) — and Jehoiakim's
+two, *Jeconiah* and *Zedekiah his son* (flagged against 2 Kings 24:17 and 2 Chronicles 36:10). Then *Jeconiah, the
+captive* is given seven sons (flagged against Jeremiah 22:30's *Record this man as childless*), and through Pedaiah
+comes [[Zerubbabel]] — flagged as a contradiction against the eleven verses across Ezra, Nehemiah, Haggai, Matthew,
+and Luke that call him *the son of Shealtiel* — with seven sons and one daughter (*and Shelomith was their sister*,
+echoing Tamar at 3:9), then the four *the sons of* clauses of 3:21, Shemaiah's five sons counted as *six* (3:22,
+flagged), and Elioenai's seven down to Anani (3:24). Neither God nor any place is named in the fifteen verses. See
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]] and
+[[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -163,7 +178,7 @@ merge, or reorder them freely.
 - [x] [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–17
 - [x] [[The Clans of Hezron]] — 1 Chronicles 2:18–55
 - [x] [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9
-- [ ] The Kings of Judah and the Line After the Exile — 1 Chronicles 3:10–24
+- [x] [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24
 - [ ] The Clans of Judah and the Prayer of Jabez — 1 Chronicles 4:1–23
 - [ ] The Sons of Simeon — 1 Chronicles 4:24–43
 - [ ] Reuben, Gad, and the Half-Tribe of Manasseh — 1 Chronicles 5:1–26
@@ -247,6 +262,11 @@ merge, or reorder them freely.
   line (2:25); *the firstborn, Amnon*, and Solomon fourth of four (3:1–5)
 - [[Kingship and Empire]] (3:4) — David's two reigns stated in a genealogy, eight chapters before they are told
 - [[Sexual Sin]] — Bathshua and Tamar named, and 2 Samuel 11 and 13 not told (3:5, 9)
+- [[Kingship and Empire]] (3:10–24) — the single-file royal line from Solomon to Josiah, its branching under Josiah's
+  sons, and its survival without a throne past *Jeconiah, the captive*
+- [[Hope]] (3:17–24) — David's house traced past the captivity through Zerubbabel to Anani, answering the silence on
+  Jehoiachin's heirs at the close of 2 Kings
+- [[Remembrance]] (3:10–24) — the whole royal house kept in bare names, without verdicts, events, or regnal notices
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -310,6 +330,16 @@ merge, or reorder them freely.
 - [[Bathsheba]] — *Bathshua the daughter of Ammiel* ([[Eliam (father of Bathsheba)]]), mother of four (3:5)
 - [[Nathan (son of David)]] and [[Solomon]] — third and fourth of Bathshua's four; Solomon first named (3:5)
 - [[Tamar (daughter of David)]] — *their sister* (3:9)
+- [[Rehoboam]], [[Abijam]] (*Abijah*), [[Asa]], [[Jehoshaphat (son of Asa)]], [[Jehoram (son of Jehoshaphat)]]
+  (*Joram*), [[Ahaziah (son of Jehoram)]], [[Joash (son of Ahaziah)]], [[Amaziah (son of Joash)]],
+  [[Azariah (son of Amaziah)]], [[Jotham (son of Azariah)]], [[Ahaz (son of Jotham)]], [[Hezekiah]],
+  [[Manasseh (son of Hezekiah)]], [[Amon (son of Manasseh)]], and [[Josiah (son of Amon)]] — Solomon's line in single
+  file, omitting Athaliah (3:10–14)
+- [[Jehoiakim]], [[Zedekiah (son of Josiah)]], [[Jehoahaz (son of Josiah)]] (*Shallum*), and [[Jehoiachin]]
+  (*Jeconiah, the captive*) — the last kings, with Josiah's firstborn Johanan and Jehoiakim's *Zedekiah his son*
+  (3:15–17)
+- [[Shealtiel]], [[Pedaiah (son of Jeconiah)]], and [[Zerubbabel]] — the post-exilic Davidic line, down to Elioenai's
+  seven sons ending in Anani (3:17–24)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -335,3 +365,4 @@ merge, or reorder them freely.
   scribes (2:53–55)
 - [[Hebron]] and [[Jerusalem]] — the two cities of David's reign and of his sons; Jerusalem first named (3:1–5)
 - [[Geshur]] — *Talmai king of Geshur* (3:2); [[Jezreel (Judah)]] and [[Carmel (Judah)]] in the mothers' gentilics (3:1)
+- None named in 3:10–24; the exile appears only in the epithet *Jeconiah, the captive* (3:17)

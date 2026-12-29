@@ -103,6 +103,13 @@ to Yahweh's house, in a reign of one year. See [[The End of Joash's Reign]] and
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15; 2 Kings 8:18,
 27; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Ahaziah his son, Joash his son* — 1 Chronicles 3:11
+
+Listed between Joram and Joash in Chronicles' royal genealogy (1 Chronicles 3:11), passing straight to his son Joash
+without mentioning Athaliah's six-year reign. Matthew 1:8 omits Ahaziah, Joash, and Amaziah between Joram and Uzziah.
+See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:11.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoram — 2 Kings 8:24, [[Jehoram King of Judah]]
@@ -135,6 +142,8 @@ to Yahweh's house, in a reign of one year. See [[The End of Joash's Reign]] and
 - [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
   had dedicated*.
 - [[Amaziah King of Judah]] — 2 Kings 14:13; *Amaziah king of Judah, the son of Jehoash the son of Ahaziah*.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:11; *Ahaziah his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

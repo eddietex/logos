@@ -97,6 +97,13 @@ law of Deuteronomy 24:16 (14:5–6). His wife is named in the son's frame, [[Jeh
 [[Amaziah King of Judah]]. Source: stored WEB 2 Kings 12:2, 18–21; 14:1–6. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *Joash his son* — 1 Chronicles 3:11
+
+Listed directly after Ahaziah in Chronicles' royal genealogy (1 Chronicles 3:11), omitting Athaliah's six-year reign
+between them. One of the three kings omitted between Joram and Uzziah in Matthew 1:8. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:11.
+
 ## Timeline / key events
 - Saved from Athaliah's massacre by Jehosheba; hidden six years in Yahweh's house — 2 Kings 11:1–3,
   [[Athaliah Overthrown and Joash Crowned]]
@@ -138,6 +145,8 @@ files, 2026-12-13.
 - [[Jehoahaz and Jehoash of Israel]] — 2 Kings 13:1, 10; the synchronisms.
 - [[Amaziah King of Judah]] — 2 Kings 14:1, 3, 5, 13; *according to all that Joash his father had done*; *his servants
   who had slain the king his father*.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:11; *Joash his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Ahaziah (son of Jehoram)]] — his father (11:2)

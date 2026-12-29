@@ -62,6 +62,13 @@ The two sons of Hamutal who reigned were both taken at Riblah by a foreign king 
 Babylon by Jeremiah 52:11. See [[Jerusalem Besieged and Zedekiah Captured]] and [[Riblah (Hamath)]]. Source: stored WEB
 2 Kings 23:31–34; 24:18; 25:6–7. WEB Jeremiah 52:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *And the fourth Shallum* — 1 Chronicles 3:15
+
+Chronicles lists him under Jeremiah's name *Shallum* (Jeremiah 22:11) as the fourth of Josiah's four numbered sons,
+after *the third Zedekiah* (1 Chronicles 3:15). That order stands in flagged tension with 2 Kings' accession ages, which
+make Jehoahaz thirteen years older than Zedekiah (2 Kings 23:31; 24:18). See
+[[The Kings of Judah and the Line After the Exile]]. Source: stored WEB 1 Chronicles 3:15.
+
 ## Timeline / key events
 - Taken, anointed, and made king by the people of the land after Josiah's death — 2 Kings 23:30, [[Josiah's Passover and Death]]
 - Reigns three months; evil; bound by Necoh at Riblah; taken to Egypt, where he dies — 2 Kings 23:31–34, [[Jehoahaz and Jehoiakim]]
@@ -74,6 +81,8 @@ Babylon by Jeremiah 52:11. See [[Jerusalem Besieged and Zedekiah Captured]] and 
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]] — *bound him* (23:33)
 - [[From the Broken Yoke to Egypt Again - Leviticus 26 and Deuteronomy 28]] — taken to Egypt (23:34)
 - [[Jerusalem Besieged and Zedekiah Captured]] — related: his full brother taken to Riblah (24:18; 25:6)
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15; *and the fourth Shallum* (flagged against
+  2 Kings' ages)
 
 ## Related people
 - [[Josiah (son of Amon)]] — his father (23:30)

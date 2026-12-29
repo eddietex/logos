@@ -42670,3 +42670,72 @@ Chronicles; 3762 (*karmᵉlîṯ*) only 1 Samuel 27:3 and 1 Chronicles 3:1; 5052
 at 2:13 and 3:5; 7727 (Shobab) at 2:18 and 3:5; 53, 550, 138, 8559 in 1–2 Chronicles as given on the new connection;
 3389 (Jerusalem) first in 1 Chronicles at 3:4; 3068 and 430 not in 3:1–9. Versification: WEB and WLC agree in 3:1–9.
 WEB from the stored books. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 3.10-24 — The Kings of Judah and the Line After the Exile
+
+Unattended (`/ingest auto`). The ninth pericope of [[1 Chronicles]] (9 / 52): Solomon's single-file royal line to
+Josiah (3:10–14), omitting Athaliah between Ahaziah and Joash; the broken succession of Josiah's four numbered sons
+(3:15) and Jehoiakim's two (3:16); the seven sons of *Jeconiah, the captive* (3:17–18); Zerubbabel through Pedaiah,
+with seven sons and *Shelomith was their sister* (3:19–20); and the post-exilic generations through Hananiah, the four
+*the sons of* clauses (3:21), Shemaiah's five named sons counted as *six* (3:22), Neariah's three (3:23), and
+Elioenai's seven ending in Anani (3:24) — the furthest chronological reach of 1–2 Chronicles. Neither God nor any place
+is named in the fifteen verses.
+
+New passage [[The Kings of Judah and the Line After the Exile]]; new people [[Shealtiel]],
+[[Pedaiah (son of Jeconiah)]], and [[Zerubbabel]]; new connections
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]] (`parallel`, files under L) and
+[[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]] (`prophecy`, files
+under S).
+
+Revised: people [[Solomon]], [[Rehoboam]], [[Abijam]], [[Asa]], [[Jehoshaphat (son of Asa)]],
+[[Jehoram (son of Jehoshaphat)]], [[Ahaziah (son of Jehoram)]], [[Joash (son of Ahaziah)]],
+[[Amaziah (son of Joash)]], [[Azariah (son of Amaziah)]], [[Jotham (son of Azariah)]], [[Ahaz (son of Jotham)]],
+[[Hezekiah]], [[Manasseh (son of Hezekiah)]], [[Amon (son of Manasseh)]], [[Josiah (son of Amon)]], [[Jehoiakim]],
+[[Zedekiah (son of Josiah)]], [[Jehoahaz (son of Josiah)]], and [[Jehoiachin]] (an *In 1 Chronicles 3* section and
+appears-in entries; timeline and related-people additions on [[Solomon]] and [[Jehoiachin]]); themes
+[[Kingship and Empire]], [[Names and Naming]], [[Birthright and the Firstborn]], [[Land and Sojourning]], [[Hope]],
+and [[Remembrance]] (a development section and key passage bullet each); connections
+[[The Reigns of Jehoahaz and Jehoiakim - 2 Kings 23.31-24.7 and 2 Chronicles 36.1-8]] and
+[[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Chronicles 36.9-10]] (*not yet ingested* entries for 1 Chronicles
+3:15–17 now linked); passages [[David's Sons in Hebron and Jerusalem]], [[The Death of Solomon]],
+[[Jehoahaz and Jehoiakim]], [[Jehoiachin Taken to Babylon]], and [[Jehoiachin Released from Prison]] (*not yet
+ingested* references to 1 Chronicles 3:10–24 now linked); book page [[1 Chronicles]] (box checked, overview paragraph,
+key themes, people, and places). No place pages created or revised: no place is named in 3:10–24. Indexes:
+[[books/index|Books]] (9 / 52); people (twenty rows extended across A–E, F–M, and N–Z; three new rows in N–Z); themes
+(six extended); connections (one new row in I–N; one new row and two extended rows in O–S); and [[index|Wiki Index]]
+counts (17 / 66 started, 16 complete; 693 passages, 704 people, 726 places, 88 themes, 1542 connections).
+
+**Contradictions and tensions explicitly flagged:**
+- **Zerubbabel's father — Pedaiah vs. Shealtiel (new).** 1 Chronicles 3:19 makes Zerubbabel the son of
+  [[Pedaiah (son of Jeconiah)]], whereas eleven verses across Ezra 3:2, 8; 5:2, Nehemiah 12:1, Haggai 1:1, 12, 14; 2:2,
+  23, Matthew 1:12, and Luke 3:27 call him *the son of Shealtiel* ([[Shealtiel]]). Levirate marriage (Deuteronomy
+  25:5–6), adoption, and scribal drop in 3:19 are reported, none adopted.
+- **Shealtiel's father — Jeconiah vs. Neri (new).** 1 Chronicles 3:17 and Matthew 1:12 trace Shealtiel from Jeconiah
+  and Solomon; Luke 3:27–31 traces him from Neri and Nathan. Reported, not resolved.
+- **Zerubbabel's sons — Chronicles vs. Matthew and Luke (new).** Neither Matthew's *Abiud* (1:13) nor Luke's *Rhesa*
+  (3:27) appears among Zerubbabel's seven sons in 1 Chronicles 3:19–20. Reported, not resolved.
+- **Five sons counted as *six* (3:22, new internal tension).** *Hattush, Igal, Bariah, Neariah, and Shaphat, six*: five
+  names, total six; counting Shemaiah with his sons or a dropped name both reported, neither adopted.
+- **Four kings omitted in Matthew 1:8, 11 (new).** Matthew omits Ahaziah, Joash, Amaziah, and Jehoiakim; genealogical
+  telescoping reported without flattening the difference.
+- **Prior tensions now grounded in ingested text:** Josiah's *fourth Shallum* after *third Zedekiah* (3:15) against
+  2 Kings' accession ages (23:31; 24:18); Jehoiakim's *Zedekiah his son* (3:16) against 2 Kings 24:17 (*father's
+  brother*) and 2 Chronicles 36:10 (*his brother*); Jeconiah's seven sons (3:17–18) against Jeremiah 22:30's *Record
+  this man as childless*.
+- **Recorded, not adopted:** *ʾassîr* (3:17) as epithet *the captive* (WEB) vs. personal name *Assir*; Shenazzar (3:18)
+  identified with Ezra's *Sheshbazzar*; the four *the sons of* clauses of 3:21 as collateral branches (WEB) vs. a linear
+  chain in ancient versions; Hattush (3:22) equated with *Of the sons of David, Hattush* (Ezra 8:2); Haggai 2:23's
+  *signet* as a deliberate reversal of Jeremiah 22:24.
+
+Judgment calls: boundary 3:10–24 kept as planned (3:9 closes David's sons; 4:1 restarts Judah's genealogy). Title kept
+from the plan; checked against all passage titles, no collision. Person pages created for [[Shealtiel]],
+[[Pedaiah (son of Jeconiah)]] (qualified from the start against Pedaiah of Rumah in 2 Kings 23:36 and later Pedaiahs),
+and [[Zerubbabel]]; no person pages for the remaining ~32 post-Josiah names in 3:15–24 that are list-only names with no
+narrative in the ingested books (including Josiah's firstborn Johanan, Shenazzar, Zerubbabel's sister Shelomith —
+explicitly distinguished from [[Shelomith]] of Leviticus 24:11 — Hattush, and Anani). [[Athaliah (daughter of Ahab)]]
+is linked on the passage page as omitted between Ahaziah and Joash and her page was not revised.
+
+Sources: stored WEB 1 Chronicles 3:1–24; 4:1; 1–2 Kings; Deuteronomy 25:5–6. Un-ingested WEB passages checked at
+bible-api.com (`translation=web`), 2026-12-28: Ezra 1:8–11; 2:2; 3:2, 8; 4:2–3; 5:2, 14–16; 8:2; Nehemiah 7:7; 12:1;
+Haggai 1:1, 12–14; 2:2, 23; Zechariah 4:6–10; Matthew 1:6–16; Luke 3:27–31. WLC and Septuagint were not consulted
+directly in this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

@@ -260,7 +260,10 @@ said*, and no renaming. See [[The Reign of Jehoiachin - 2 Kings 24.8-17 and 2 Ch
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:18–25:7; Zedekiah; the last siege; the king who fled
 - [[The Temple Burned]] — 2 Kings 25:8–21; *the poorest of the land*; the bronze and the vessels
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; Jehoiachin released
-- 2 Chronicles 36:9–10; 1 Chronicles 3:15–17; Jeremiah 1:3; 13:18; 21:9; 22:24–30; 23:5–6; 24:1; 26:22; 27:16–22; 28:3–4; 29:1–2; 36:12; 37:1; 38:17–18; 52:28–30; Ezekiel 1:1–3; 17:11–14; 40:1; Esther 2:5–6; Daniel 1:2; 5:2–3; Ezra 1:7–11; 8:16; Haggai 2:23; Matthew 1:11–12 *(not yet ingested; WEB checked)*
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15–19; *Jeconiah, the captive*, his seven sons,
+  and Zerubbabel
+- [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]
+- 2 Chronicles 36:9–10; Jeremiah 1:3; 13:18; 21:9; 22:24–30; 23:5–6; 24:1; 26:22; 27:16–22; 28:3–4; 29:1–2; 36:12; 37:1; 38:17–18; 52:28–30; Ezekiel 1:1–3; 17:11–14; 40:1; Esther 2:5–6; Daniel 1:2; 5:2–3; Ezra 1:7–11; 8:16; Haggai 2:23; Matthew 1:11–12 *(not yet ingested; WEB checked)*
 
 ## Notes
 

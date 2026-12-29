@@ -117,6 +117,13 @@ Chronicles 33:12–13), has no such recall (36:5–8). See [[Jehoahaz and Jehoia
 21:16; 24:2–4. WEB 2 Chronicles 33:12–13; 36:5–8 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Manasseh his son* — 1 Chronicles 3:13
+
+Listed between Hezekiah and Amon in Chronicles' linear register of Solomon's line (1 Chronicles 3:13–14), bare name
+only. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:13–14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 20:21, [[Envoys from Babylon]]
 - Reigns fifty-five years; rebuilds the high places, serves Baal and the army of the sky, passes his son through the
@@ -142,6 +149,8 @@ Chronicles 33:12–13), has no such recall (36:5–8). See [[Jehoahaz and Jehoia
 - [[The Provocation with Which He Provoked - 1 Kings 15.30, 21.22, and 2 Kings 23.26]]
 - [[Turn from the Fierceness of His Anger - Exodus 32.12, Joshua 7.26, 2 Kings 23.26, and Jonah 3.9]]
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:3–4; *for the sins of Manasseh*; the innocent blood; *Yahweh would not pardon*
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:13; *Manasseh his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Hezekiah]] — his father (20:21)

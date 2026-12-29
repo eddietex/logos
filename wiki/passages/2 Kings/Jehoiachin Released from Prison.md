@@ -205,8 +205,11 @@ go up* (2 Chronicles 36:23).
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–26; the people to Egypt
 - [[Curses for Disobedience]] — Deuteronomy 28:36
 - [[Manna and Quail]] — Exodus 16:4
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:17–24; *Jeconiah, the captive*, his seven sons,
+  and the line past Zerubbabel
+- [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]
 - Jeremiah 12:6; 22:24–30; 37:15, 18; 40:5; 52:11, 31–34; Ezekiel 1:2; 33:21; 40:1; Isaiah 42:7, 22; Daniel 1:5;
-  Esther 3:1; 1 Chronicles 3:17–19; 2 Chronicles 36:22–23 *(not yet ingested; WEB checked)*
+  Esther 3:1; 2 Chronicles 36:22–23 *(not yet ingested; WEB checked)*
 
 ## Notes
 

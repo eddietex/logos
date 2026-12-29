@@ -86,6 +86,14 @@ that he dedicated anything to Yahweh's house. See [[The End of Joash's Reign]] a
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15; 2 Kings 8:18,
 27; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Joram his son* — 1 Chronicles 3:11
+
+Listed under the shorter spelling *Joram* between Jehoshaphat and Ahaziah in Chronicles' royal genealogy (1 Chronicles
+3:11). Matthew 1:8 jumps from *Joram* straight to *Uzziah*, omitting the next three kings Chronicles names. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:10–12.
+
 ## Timeline / key events
 
 - Succeeds his father Jehoshaphat — 1 Kings 22:50, [[Jehoshaphat King of Judah]]
@@ -109,6 +117,8 @@ that he dedicated anything to Yahweh's house. See [[The End of Joash's Reign]] a
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2; *Jehosheba, the daughter of king Joram*.
 - [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
   had dedicated*.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:11; *Joram his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

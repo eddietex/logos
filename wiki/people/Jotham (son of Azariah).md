@@ -65,6 +65,13 @@ Source: stored WEB 1 Kings 15:24; 22:50; 2 Kings 10:32; 14:3, 22; 15:5, 32–38;
 27:1–9; Isaiah 1:1; Hosea 1:1; Micah 1:1 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Jotham his son* — 1 Chronicles 3:12
+
+Listed between Azariah and Ahaz in Chronicles' linear register of Solomon's line (1 Chronicles 3:12–13), bare name
+only. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:12–13.
+
 ## Timeline / key events
 - Over the household and judging the people while his father is a leper — 2 Kings 15:5, [[Azariah King of Judah]]
 - Reigns in his father's place — 2 Kings 15:7, [[Azariah King of Judah]]
@@ -83,6 +90,8 @@ Source: stored WEB 1 Kings 15:24; 22:50; 2 Kings 10:32; 14:3, 22; 15:5, 32–38;
 - [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]
 - [[In Those Days Yahweh Began - 2 Kings 10.32 and 15.37]]
 - [[Ahaz King of Judah]] — 2 Kings 16:1; *Ahaz the son of Jotham*; the war *begun* in his days arrives (16:5).
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:12; *Jotham his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Azariah (son of Amaziah)]] — his father (15:5, 7)

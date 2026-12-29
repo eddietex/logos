@@ -221,6 +221,17 @@ Zerubbabel *a signet* (Haggai 2:23), the word Jeremiah had used of Jehoiachin pl
 ingested; WEB checked). See [[Jehoiachin Released from Prison]] and [[Jehoiachin]]. Source: stored WEB 2 Samuel 7:16; 2 Kings 8:19; 25:27–30.
 WEB 1 Chronicles 3:17–19; Jeremiah 22:24; Haggai 2:23 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### Past *Jeconiah, the captive* — 1 Chronicles 3:17–24
+
+Where 2 Kings 25:27–30 closes with Jehoiachin eating bread in Babylon and names no son, 1 Chronicles 3:17–24 names seven
+sons of *Jeconiah, the captive* and traces David's house through [[Zerubbabel]] to Elioenai's seven sons ending in
+Anani — reaching further into the Persian period than anything narrated in 1–2 Chronicles. No promise is spoken and no
+king sits on the throne, yet the bare survival of the pedigree answers the silence at the end of Kings and supplies the
+lineage behind Haggai's word making Zerubbabel *as a signet* (Haggai 2:23). See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]. Source: stored WEB
+1 Chronicles 3:17–24; 2 Kings 25:27–30. WEB Haggai 2:23 checked at bible-api.com (`translation=web`), 2026-12-28.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *all my salvation, and all my desire, although he doesn't make it grow*.
@@ -356,6 +367,8 @@ WEB 1 Chronicles 3:17–19; Jeremiah 22:24; Haggai 2:23 checked at bible-api.com
 - [[Famine in Besieged Samaria]] — 2 Kings 6:33–7:1; *Why should I wait for Yahweh any longer?*; answered with *Tomorrow about this
   time*.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; David's heir alive and fed at the end of Kings; the readings reported, not adopted.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:17–24; David's house carried past *Jeconiah, the
+  captive* through Zerubbabel to Anani.
 
 ## Related themes
 

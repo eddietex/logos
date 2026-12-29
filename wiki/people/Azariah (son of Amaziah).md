@@ -68,6 +68,13 @@ didn't enter into Yahweh's temple* (2 Chronicles 27:2; 26:16). See [[Jotham King
 [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]. Source: stored WEB 2 Kings 15:3, 13, 30, 32–34. WEB 2
 Chronicles 26:16; 27:2 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### *Azariah his son* — 1 Chronicles 3:12
+
+Listed in Chronicles' royal genealogy as *Azariah his son* between Amaziah and Jotham (1 Chronicles 3:12), using 2
+Kings' primary name rather than the *Uzziah* used throughout 2 Chronicles 26 and Matthew 1:8–9. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:12.
+
 ## Timeline / key events
 - Made king at sixteen by *all the people of Judah* after his father's murder — 2 Kings 14:21, [[Amaziah King of Judah]]
 - Builds Elath and restores it to Judah — 2 Kings 14:22, [[Amaziah King of Judah]]
@@ -90,6 +97,9 @@ Chronicles 26:16; 27:2 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:17, 23, 27, 30; the synchronisms
 - [[Jotham King of Judah]] — 2 Kings 15:32, 34; *Jotham the son of Uzziah*; *according to all that his father Uzziah had done*.
 - [[Jotham's Reign - 2 Kings 15.32-38 and 2 Chronicles 27]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:12; *Azariah his son*, against 2 Chronicles'
+  *Uzziah*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Amaziah (son of Joash)]] — his father (14:21)

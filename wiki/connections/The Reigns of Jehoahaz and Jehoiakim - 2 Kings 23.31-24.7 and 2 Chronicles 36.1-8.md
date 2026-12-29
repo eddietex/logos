@@ -10,7 +10,7 @@ tags: [connection]
 - [[Jehoahaz and Jehoiakim]] — **2 Kings 23:31–24:7** — Jehoahaz's three months and his mother; Riblah; the fine; Eliakim made king and renamed; Jehoahaz dies in Egypt; the tax; Jehoiakim's frame and mother; Nebuchadnezzar's servant and rebel; the bands; *because of Manasseh*; the innocent blood; *slept with his fathers*; the king of Egypt stays home
 - **2 Chronicles 36:1–8** *(not yet ingested; WEB checked)* — *Joahaz*, no mother and no verdict; *removed him from office at Jerusalem*; the fine; Eliakim renamed; Jehoiakim evil; Nebuchadnezzar *bound him in fetters to carry him to Babylon*; the vessels; *his abominations … and that which was found in him*
 - **Jeremiah 22:10–19; 36:30** *(not yet ingested; WEB checked)* — Shallum who *will return no more*; Jehoiakim's *burial of a donkey*; *His dead body will be cast out*
-- **1 Chronicles 3:15** *(not yet ingested; WEB checked)* — *the firstborn Johanan, the second Jehoiakim, the third Zedekiah, and the fourth Shallum*
+- [[The Kings of Judah and the Line After the Exile]] — **1 Chronicles 3:15** — *the firstborn Johanan, the second Jehoiakim, the third Zedekiah, and the fourth Shallum*
 
 ## Analysis
 

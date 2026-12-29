@@ -60,6 +60,12 @@ Source: stored WEB Deuteronomy 24:16; 2 Kings 12:20–21; 13:12; 14:1–23; 15:1
 bible-api.com (`translation=web`), 2026-12-11 and 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
 
+### *Amaziah his son* — 1 Chronicles 3:12
+
+Listed between Joash and Azariah in Chronicles' royal genealogy (1 Chronicles 3:12). One of the three kings omitted
+between Joram and Uzziah in Matthew 1:8. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:12.
+
 ## Timeline / key events
 - Reigns in his father's place after Joash is killed — 2 Kings 12:21, [[The End of Joash's Reign]]
 - Named as Joash of Israel's opponent in Joash's source formula — 2 Kings 13:12, [[Jehoahaz and Jehoash of Israel]]
@@ -84,6 +90,8 @@ bible-api.com (`translation=web`), 2026-12-11 and 2026-12-13. Hebrew WLC (OpenSc
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:23; *in the fifteenth year of Amaziah*, the synchronism for Jeroboam's
   accession, flagged against 15:1.
 - [[Azariah King of Judah]] — 2 Kings 15:1, 3; *according to all that his father Amaziah had done*, the measure of his son.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:12; *Amaziah his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Joash (son of Ahaziah)]] — his father (12:21)

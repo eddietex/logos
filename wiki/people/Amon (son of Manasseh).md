@@ -58,6 +58,13 @@ Nehemiah 7:59; Matthew 1:10 checked at bible-api.com (`translation=web`), 2026-1
 morphhb), all 39 files, 2026-12-14: lemma 526 in 1 Kings 22:26; 2 Kings 21:18–25; 1 Chronicles 3:14; 2 Chronicles 18:25;
 33:20–25; Jeremiah 1:2; 25:3; Zephaniah 1:1; Nehemiah 7:59.
 
+### *Amon his son* — 1 Chronicles 3:14
+
+Listed between Manasseh and Josiah in Chronicles' linear register of Solomon's line (1 Chronicles 3:13–14), bare name
+only. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:13–14.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 21:18, [[Manasseh King of Judah]]
 - Reigns two years in Jerusalem; evil *as Manasseh his father did* — 2 Kings 21:19–22, [[Amon King of Judah]]
@@ -74,6 +81,8 @@ morphhb), all 39 files, 2026-12-14: lemma 526 in 1 Kings 22:26; 2 Kings 21:18–
 - [[Conspired Against Him - The Coups of Kings from Baasha to Hoshea]]
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]
 - [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:14; *Amon his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Manasseh (son of Hezekiah)]] — his father (21:18, 20)

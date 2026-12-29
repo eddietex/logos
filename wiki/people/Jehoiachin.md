@@ -114,10 +114,27 @@ Source: stored WEB Genesis 40:13, 20; Exodus 16:4; 2 Samuel 7:16; 9:7, 10; 2 Kin
 WEB Jeremiah 22:30; 52:31–34; Daniel 1:5; 1 Chronicles 3:17–19 checked at bible-api.com (`translation=web`),
 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The sons of Jeconiah, the captive* — 1 Chronicles 3:16–19
+
+Chronicles names him *Jeconiah* (3:16–17) and attaches the one biographical epithet in 3:10–24: *Jeconiah, the captive*
+(WEB; *ʾassîr*, taken as a personal name *Assir* by some readers — reported, not adopted). Where 2 Kings 25:27–30 ends
+with him eating at Babylon's table and names no children, 1 Chronicles 3:17–18 lists seven sons: [[Shealtiel]],
+Malchiram, [[Pedaiah (son of Jeconiah)]], Shenazzar (often compared with Ezra's *Sheshbazzar*, Ezra 1:8; reported, not
+adopted), Jekamiah, Hoshama, and Nedabiah. Through Pedaiah comes [[Zerubbabel]] (3:19, flagged as a contradiction
+against the eleven verses outside Chronicles calling Zerubbabel *the son of Shealtiel*) and the Davidic line down to
+Elioenai's seven sons ending in Anani (3:19–24). The tension between his seven sons here and Jeremiah's *Record this man
+as childless* (Jeremiah 22:30), together with Haggai's signet oracle to his grandson Zerubbabel (Haggai 2:23), is set
+out on [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:16–24.
+
 ## Timeline / key events
 - Succeeds his father — 2 Kings 24:6, [[Jehoahaz and Jehoiakim]]
 - His reign, surrender, and deportation to Babylon — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]
 - Released from prison in Babylon; a throne, garments, and bread for life — 2 Kings 25:27–30, [[Jehoiachin Released from Prison]]
+- Named *Jeconiah, the captive*, with seven sons through whom the line continues past Zerubbabel to Anani — 1 Chronicles
+  3:16–24, [[The Kings of Judah and the Line After the Exile]]
 
 ## Appears in
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:6; *Jehoiachin his son reigned in his place*
@@ -134,6 +151,10 @@ WEB Jeremiah 22:30; 52:31–34; Daniel 1:5; 1 Chronicles 3:17–19 checked at bi
 - [[At the King's Table - 1 Samuel 20, 2 Samuel 9, 1 Kings 2.7, and 2 Kings 25.29]]
 - [[Out of the Prison House - 1 Kings 22.27, 2 Kings 17.4, 25.27, and Isaiah 42.7]]
 - [[A Day's Portion Every Day - Exodus 5.13, 16.4, 1 Kings 8.59, 2 Kings 25.30, and Daniel 1.5]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:16–18; *Jeconiah, the captive*, father of seven
+  sons
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
+- [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]
 
 ## Related people
 - [[Jehoiakim]] — his father (24:6)
@@ -142,6 +163,8 @@ WEB Jeremiah 22:30; 52:31–34; Daniel 1:5; 1 Chronicles 3:17–19 checked at bi
 - [[Nehushta]] — his mother (24:8, 12, 15)
 - [[Zedekiah (son of Josiah)]] — his father's brother, made king in his place (24:17)
 - [[Evilmerodach]] — king of Babylon, who releases him in the thirty-seventh year of his captivity (25:27–30)
+- [[Shealtiel]] and [[Pedaiah (son of Jeconiah)]] — his sons in 1 Chronicles 3:17–18
+- [[Zerubbabel]] — his grandson through Pedaiah (1 Chronicles 3:19) or Shealtiel (Ezra, Haggai, Matthew, Luke)
 
 ## Themes associated
 - [[Kingship and Empire]] — the succession in the house of David (24:6)

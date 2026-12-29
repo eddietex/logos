@@ -16,7 +16,7 @@ tags: [connection]
   the year, king Nebuchadnezzar sent and brought him to Babylon, with the valuable vessels of Yahweh's house, and made
   Zedekiah his brother king over Judah and Jerusalem.*
 - **Jeremiah 52:28** *(not yet ingested; WEB checked)* — *in the seventh year, three thousand twenty-three Jews*
-- **1 Chronicles 3:15–17** *(not yet ingested; WEB checked)* — *the third Zedekiah*; *Jeconiah his son, and Zedekiah his
+- [[The Kings of Judah and the Line After the Exile]] — **1 Chronicles 3:15–17** — *the third Zedekiah*; *Jeconiah his son, and Zedekiah his
   son*; *The sons of Jeconiah, the captive: Shealtiel his son*
 
 ## Analysis

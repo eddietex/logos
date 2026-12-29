@@ -286,6 +286,15 @@ Solomon my son* (28:5).
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### *The firstborn Johanan* — 1 Chronicles 3:15
+
+When the single-file royal succession breaks at Josiah's death, Chronicles gives Josiah four numbered sons: *the
+firstborn Johanan, the second Jehoiakim, the third Zedekiah, and the fourth Shallum* (3:15). The firstborn Johanan
+never reigns and appears nowhere else in Scripture; the people of the land pass over both him and the second son to
+anoint Jehoahaz (2 Kings 23:30–31), and Chronicles places *Shallum* fourth after *Zedekiah*, in flagged tension with
+2 Kings' accession ages (23:31; 24:18). See [[The Kings of Judah and the Line After the Exile]]. Source: stored WEB
+1 Chronicles 3:15; 2 Kings 23:30–36; 24:18.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -462,6 +471,8 @@ morphhb), all 39 files, 2026-12-14.
 - [[The Clans of Hezron]] — 1 Chronicles 2:25; Hezron's firstborn given second, between the halves of the youngest's
   line.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–5; Amnon *the firstborn*; Solomon fourth of four.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15; *the firstborn Johanan* never reigns;
+  *Shallum* fourth after *Zedekiah* against 2 Kings' ages.
 
 ## Related themes
 

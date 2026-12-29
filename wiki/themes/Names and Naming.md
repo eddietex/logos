@@ -777,6 +777,14 @@ None is explained, and the wiki records them without choosing.
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### Kings under their other names — 1 Chronicles 3:10–24
+
+The royal register of 3:10–24 uses *Abijah* where 1 Kings has *Abijam* (3:10), *Joram* and *Joash* (3:11), 2 Kings'
+primary name *Azariah* against 2 Chronicles' *Uzziah* (3:12), Jeremiah's *Shallum* where 2 Kings has *Jehoahaz* (3:15),
+and *Jeconiah* (*the captive*) where 2 Kings and 2 Chronicles 36 have *Jehoiachin* (3:16–17). One daughter is named
+after the exile — *and Shelomith was their sister* (3:19) — echoing *and Tamar was their sister* (3:9). See
+[[The Kings of Judah and the Line After the Exile]]. Source: stored WEB 1 Chronicles 3:10–24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1023,6 +1031,9 @@ morphhb), all 39 files, 2026-12-14.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; *the father of* a town; Ephrath a woman; Jabez a town.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; Daniel and Chileab; Shimea; two Elishamas; Bathshua
   and Ammiel.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24; *Abijah* for Abijam, *Azariah* against
+  2 Chronicles' *Uzziah*, *Shallum* for Jehoahaz, *Jeconiah* (*the captive*) for Jehoiachin, and *Shelomith* echoing
+  *Tamar*.
 
 ## Related themes
 

@@ -80,6 +80,15 @@ that Jehoiakim had done* (24:19), a clause the WLC has only here and in Jeremiah
 [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]]. Source: stored WEB 2 Kings
 23:36; 24:1, 9, 18–20. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The second Jehoiakim … Jeconiah his son, and Zedekiah his son* — 1 Chronicles 3:15–16
+
+Named second among Josiah's four sons — after an otherwise unknown *firstborn Johanan* — and given two sons, *Jeconiah
+his son, and Zedekiah his son* (1 Chronicles 3:15–16). Chronicles' *Zedekiah his son* stands in flagged tension with 2
+Kings 24:17 (*Jehoiachin's father's brother*) and 2 Chronicles 36:10 (*Zedekiah his brother*); Matthew 1:11 omits
+Jehoiakim between Josiah and Jechoniah. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:15–16.
+
 ## Timeline / key events
 - Made king by Necoh in Josiah's place and renamed; Jehoahaz taken to Egypt — 2 Kings 23:34, [[Jehoahaz and Jehoiakim]]
 - Taxes the land to pay Pharaoh — 2 Kings 23:35, [[Jehoahaz and Jehoiakim]]
@@ -95,6 +104,9 @@ that Jehoiakim had done* (24:19), a clause the WLC has only here and in Jeremiah
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]]
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:9; *according to all that his father had done*
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 24:19; *according to all that Jehoiakim had done*
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15–16; *the second Jehoiakim*; *Jeconiah his son,
+  and Zedekiah his son*
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Josiah (son of Amon)]] — his father (23:34)

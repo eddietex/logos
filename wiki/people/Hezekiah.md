@@ -220,6 +220,12 @@ like the *Nehushtan* he broke (18:4); the echo is the wiki's. See [[Jehoiachin T
 [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]. Source: stored WEB
 2 Kings 18:4, 31; 20:17–18; 24:8–15.
 
+### *Hezekiah his son* — 1 Chronicles 3:13
+
+Listed between Ahaz and Manasseh in Chronicles' linear register of Solomon's line (1 Chronicles 3:13), bare name only.
+See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:13.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -280,6 +286,8 @@ like the *Nehushtan* he broke (18:4); the echo is the wiki's. See [[Jehoiachin T
 - [[Manasseh King of Judah]] — 2 Kings 21:3; *the high places which Hezekiah his father had destroyed*
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *as Yahweh had said*, the word to Hezekiah fulfilled
 - [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:13; *Hezekiah his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed

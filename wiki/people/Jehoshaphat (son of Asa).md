@@ -150,6 +150,13 @@ himself had dedicated* (1 Kings 15:15); Kings tells of no dedication by Jehoshap
 [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 15:15; 2 Kings 8:18,
 27; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Jehoshaphat his son* — 1 Chronicles 3:10
+
+Listed in Chronicles' royal genealogy between Asa and Joram (1 Chronicles 3:10–11), bare name only. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:10–11.
+
 ## Timeline / key events
 
 - Succeeds his father Asa — 1 Kings 15:24, [[Abijam and Asa of Judah]]
@@ -195,6 +202,8 @@ himself had dedicated* (1 Kings 15:15); Kings tells of no dedication by Jehoshap
 - [[Jehoram's Reign - 2 Kings 8.16-24 and 2 Chronicles 21.1-22.1]]
 - [[The End of Joash's Reign]] — 2 Kings 12:18; *the holy things that Jehoshaphat and Jehoram and Ahaziah, his fathers …
   had dedicated*.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10; *Jehoshaphat his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

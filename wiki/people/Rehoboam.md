@@ -89,6 +89,13 @@ all the days of his life* (15:6), the sentence of 14:30 repeated inside Abijam's
 of Absalom* in Chronicles, whom he *loved … above all his wives* (2 Chronicles 11:21, WEB checked), is Abijam's mother
 in Kings and is deposed by Asa (15:2, 13). See [[Abijam and Asa of Judah]]. Source: stored WEB 1 Kings 14:22–24, 30; 15:2–6, 13.
 
+### *Solomon’s son was Rehoboam* — 1 Chronicles 3:10
+
+First link in Chronicles' single-file register of the kings of Judah: *Solomon’s son was Rehoboam, Abijah his son*
+(1 Chronicles 3:10), with no division of the kingdom, no mother, and no reign length recorded here. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:10.
+
 ## Timeline / key events
 
 - Succeeds Solomon, *his son reigned in his place* — 1 Kings 11:43, [[The Death of Solomon]].
@@ -118,6 +125,8 @@ in Kings and is deposed by Asa (15:2, 13). See [[Abijam and Asa of Judah]]. Sour
 - [[On Every High Hill and Under Every Green Tree - Deuteronomy 12.2 to Ezekiel 6.13]]
 - [[Abijam and Asa of Judah]] — 1 Kings 15:3, 6; *the sins of his father*; *war between Rehoboam and Jeroboam*.
 - [[Because He Humbled Himself - Ahab, Rehoboam, Hezekiah, and Josiah]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10; *Solomon’s son was Rehoboam*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

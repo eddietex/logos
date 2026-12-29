@@ -133,6 +133,16 @@ mother of Jehoiakim (23:36). Pharaoh Necoh, who killed him, makes Eliakim king *
 it was well with him* (Jeremiah 22:15, not yet ingested). See [[Jehoahaz and Jehoiakim]]. Source: stored WEB 2 Kings
 23:31–37; 24:18. WEB Jeremiah 22:15 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *The sons of Josiah* — 1 Chronicles 3:14–15
+
+Josiah is the last link in Chronicles' single-file royal chain (*Amon his son, and Josiah his son*, 3:14). At verse 15
+the linear form breaks into four numbered sons: *the firstborn Johanan, the second Jehoiakim, the third Zedekiah, and
+the fourth Shallum*. Johanan appears nowhere else in Scripture; Shallum (identified with [[Jehoahaz (son of Josiah)]]
+at Jeremiah 22:11) stands fourth after Zedekiah, flagged as a tension against 2 Kings' accession ages (23:31; 24:18).
+See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:14–15.
+
 ## Timeline / key events
 
 - Named before his birth by the man of God at Bethel — 1 Kings 13:2, [[The Man of God from Judah]]
@@ -172,6 +182,9 @@ it was well with him* (Jeremiah 22:15, not yet ingested). See [[Jehoahaz and Jeh
 - [[None Like Him Before or After - 1 Kings 3.12, 2 Kings 18.5, and 2 Kings 23.25]]
 - [[Uphold the Law by Doing It - Deuteronomy 27 and Galatians 3]]
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:31–37; his sons' frames; *in the place of Josiah his father*
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:14–15; last of the single-file line; four
+  numbered sons (Johanan, Jehoiakim, Zedekiah, Shallum)
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

@@ -91,6 +91,12 @@ the days of his father Asa, he put away out of the land* (22:46). See [[Jehoshap
 [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]. Source: stored WEB 1 Kings
 15:11–14; 22:41–46.
 
+### *Asa his son* — 1 Chronicles 3:10
+
+Listed in Chronicles' linear register of Solomon's line between Abijah and Jehoshaphat (1 Chronicles 3:10), bare name
+only. See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:10.
+
 ## Timeline / key events
 
 - Succeeds his father Abijam in Jeroboam's twentieth year — 1 Kings 15:8–10, [[Abijam and Asa of Judah]]
@@ -115,6 +121,8 @@ the days of his father Asa, he put away out of the land* (22:46). See [[Jehoshap
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:41, 43, 46; *He walked in all the way of Asa his father*; *the remnant of
   the sodomites, that remained in the days of his father Asa*.
 - [[Sodomites in the Land - Deuteronomy 23.17, 1 Kings 14.24, 15.12, 22.46, and 2 Kings 23.7]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10; *Asa his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

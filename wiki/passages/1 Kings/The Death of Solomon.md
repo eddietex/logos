@@ -188,8 +188,9 @@ repeated here. The notice names his wisdom and not his wives.
   the next two closing formulas
 - [[Abijam and Asa of Judah]] (1 Kings 15:3, 23) — *He walked in all the sins of his father*; *all his might*
 - 2 Kings 12:1; 20:20 *(not yet ingested; WLC, WEB not checked)*
-- 1 Chronicles 3:10; 29:28; 2 Chronicles 9:29–31; 12:16; Acts 13:21 *(not yet ingested; WEB checked except 1
-  Chronicles 3:10 and 2 Chronicles 12:16, WLC)*
+- [[The Kings of Judah and the Line After the Exile]] (1 Chronicles 3:10) — *Solomon's son was Rehoboam*
+- 1 Chronicles 29:28; 2 Chronicles 9:29–31; 12:16; Acts 13:21 *(not yet ingested; WEB checked except 2 Chronicles 12:16,
+  WLC)*
 
 ## Notes
 

@@ -839,6 +839,14 @@ recorded.
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### The royal line begins with him — 1 Chronicles 3:10
+
+*Solomon’s son was Rehoboam* (3:10). Of David's nineteen named sons in 3:1–9, Chronicles narrows its royal genealogy to
+Solomon alone and follows his descendants in single file to Josiah (3:10–14) and past *Jeconiah, the captive* through
+[[Zerubbabel]] to Anani (3:15–24). See [[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:10–24.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -926,6 +934,8 @@ morphhb), all 39 files, 2026-12-14.
 - His high places before Jerusalem defiled by Josiah — 2 Kings 23:13, [[Josiah's Reform]]
 - His house, Yahweh's house, and the wall around Jerusalem burned and broken down; his bronze broken up, *not weighed* — 2 Kings 25:9–17, [[The Temple Burned]]
 - First named in Chronicles, fourth of Bathshua's four — 1 Chronicles 3:5, [[David's Sons in Hebron and Jerusalem]]
+- Head of the royal line traced from Rehoboam past the exile to Anani — 1 Chronicles 3:10–24,
+  [[The Kings of Judah and the Line After the Exile]]
 
 ## Appears in
 
@@ -1098,6 +1108,8 @@ morphhb), all 39 files, 2026-12-14.
 - [[His House, Yahweh's House, and the Wall Around - 1 Kings 3.1, 9.15, and 2 Kings 25.9-10]]
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:5; *Shimea, Shobab, Nathan, and Solomon, four, of
   Bathshua*.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10; *Solomon’s son was Rehoboam*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

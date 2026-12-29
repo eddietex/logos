@@ -250,7 +250,8 @@ laid out by its kings, which begins at 3:10. God is not named in the passage.
 - **1 Kings 1:5–11; 2:13–25** — Adonijah and Bathsheba — [[Adonijah Exalts Himself]] and [[The Death of Adonijah]]
 - **1 Chronicles 2:3, 13** — *Shua's daughter*; *Shimea the third* — [[The Sons of Israel and the Line to David]]
 - **1 Chronicles 2:18** — another Shobab — [[The Clans of Hezron]]
-- **1 Chronicles 3:10–24** — Solomon's line to the exile and after *(not yet ingested)*
+- **1 Chronicles 3:10–24** — Solomon's line to the exile and after —
+  [[The Kings of Judah and the Line After the Exile]]
 - **1 Chronicles 11:1–3** — all Israel at Hebron — [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]]
 - **1 Chronicles 22:5; 28:5; 29:1** — Solomon *young and tender*, *chosen* *(not yet ingested)*
 - **Proverbs 4:3** — *tender and an only child in the sight of my mother* — [[Get Wisdom]]

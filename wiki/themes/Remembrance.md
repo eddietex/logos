@@ -925,6 +925,14 @@ book does not say. See [[Adam, Seth, Enosh]] and
 [[From Adam to Jesus - The Genealogy of Genesis 5 in Chronicles and Luke]]. Source: stored WEB 1 Chronicles 1:1–4;
 Genesis 5. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 
+### The royal line kept in bare names — 1 Chronicles 3:10–24
+
+As 1 Chronicles 1:1–4 distilled Genesis 5 to thirteen names, 3:10–24 distills four centuries of Judah's monarchy and its
+post-exilic afterlife to names alone: no verdicts on good or evil kings, no temple reforms or idolatries, no Athaliah,
+and no place names. After the throne falls, the register keeps remembering David's house across six or more post-exilic
+generations to Anani, preserving a family memory that neither Kings nor the narrative close of 2 Chronicles records. See
+[[The Kings of Judah and the Line After the Exile]]. Source: stored WEB 1 Chronicles 3:10–24.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1251,6 +1259,8 @@ Genesis 5. Hebrew WLC (OpenScriptures morphhb), 2026-12-14.
 - [[The Resettlement of Samaria]] — 2 Kings 17:38; *You shall not forget the covenant that I have made with you*.
 - [[Hezekiah's Illness]] — 2 Kings 20:3; *Remember now, Yahweh, I beg you, how I have walked before you*.
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; the line from the first man kept as names, and everything Genesis 5 says of it let go.
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24; the kings of Judah and the post-exilic
+  house of David preserved as bare names without verdicts or events.
 
 ## Related themes
 

@@ -50,6 +50,13 @@ in David's city; and Asa his son reigned in his place* (15:8). See [[Abijam and 
 Source: stored WEB 1 Kings 11:4, 36; 14:30; 15:1–10. WEB 2 Chronicles 13:1–22 checked at bible-api.com
 (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *Abijah his son* — 1 Chronicles 3:10
+
+In Chronicles' royal genealogy he stands as *Abijah his son* between Rehoboam and Asa (1 Chronicles 3:10), using
+Chronicles' and Matthew's spelling rather than 1 Kings' *Abijam*. See [[The Kings of Judah and the Line After the Exile]]
+and [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:10.
+
 ## Timeline / key events
 
 - Succeeds his father Rehoboam as king of Judah — 1 Kings 14:31, [[Rehoboam's Reign in Judah]]
@@ -65,6 +72,8 @@ Source: stored WEB 1 Kings 11:4, 36; 14:30; 15:1–10. WEB 2 Chronicles 13:1–2
 - [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]
 - [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]]
 - [[The Rest of the Acts - 1 Kings 11.41, 14.19, and 14.29]]
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10; *Abijah his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 

@@ -103,6 +103,13 @@ fire* (23:10), the act Kings first told of Ahaz (16:3). See [[Josiah's Reform]].
 23:10–12. WEB Jeremiah 19:13; Zephaniah 1:5 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb),
 2026-12-14: lemmas 5944 + 271 only 2 Kings 23:12.
 
+### *Ahaz his son* — 1 Chronicles 3:13
+
+Listed between Jotham and Hezekiah in Chronicles' royal genealogy (1 Chronicles 3:12–13), bare name only. See
+[[The Kings of Judah and the Line After the Exile]] and
+[[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
+3:12–13.
+
 ## Timeline / key events
 - Reigns in his father's place — 2 Kings 15:38, [[Jotham King of Judah]]
 - Begins in Pekah's seventeenth year, at twenty; sixteen years; not right like David — 2 Kings 16:1–2, [[Ahaz King of Judah]]
@@ -129,6 +136,8 @@ fire* (23:10), the act Kings first told of Ahaz (16:3). See [[Josiah's Reform]].
 - [[The Shadow Went Back - Joshua 10.12-14 and 2 Kings 20.8-11]]
 - [[Save Me Out of the Hand - 2 Kings 16.7 and 19.19]] — 16:7 and its echo at 20:6
 - [[Josiah's Reform]] — 2 Kings 23:12; *the altars that were on the roof of the upper room of Ahaz*
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:13; *Ahaz his son*.
+- [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 
 ## Related people
 - [[Jotham (son of Azariah)]] — his father (15:38)

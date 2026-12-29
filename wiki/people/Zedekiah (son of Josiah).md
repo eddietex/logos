@@ -89,6 +89,14 @@ Source: stored WEB Judges 16:21; Joshua 4:13; 5:10; 2 Kings 23:31–36; 24:12, 1
 36:11–17; Jeremiah 32:3–5; 34:2–5; 38:17–23; 39:1–7; 52:1–11; Ezekiel 12:10–14; 17:15–21 checked at bible-api.com
 (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *The third Zedekiah* and *Zedekiah his son* — 1 Chronicles 3:15–16
+
+1 Chronicles 3:15 lists *the third Zedekiah* among Josiah's four sons — ahead of *the fourth Shallum* (flagged against
+2 Kings' accession ages, 23:31; 24:18) — and 3:16 then lists *Zedekiah his son* under Jehoiakim beside Jeconiah (flagged
+against 2 Kings 24:17's *Jehoiachin's father's brother* and 2 Chronicles 36:10's *his brother*). Both tensions stand
+explicitly recorded, with no resolution adopted. See [[The Kings of Judah and the Line After the Exile]]. Source: stored
+WEB 1 Chronicles 3:15–16.
+
 ## Timeline / key events
 - Made king by the king of Babylon and renamed — 2 Kings 24:17, [[Jehoiachin Taken to Babylon]]
 - His reign and rebellion — 2 Kings 24:18–20, [[Jerusalem Besieged and Zedekiah Captured]]
@@ -106,6 +114,8 @@ Source: stored WEB Judges 16:21; Joshua 4:13; 5:10; 2 Kings 23:31–36; 24:12, 1
 - [[The Fasts of the Fourth, Fifth, Seventh, and Tenth Months - 2 Kings 25 and Zechariah 8.19]]
 - [[Became His Servant - 2 Kings 17.3-4, 24.1, and 24.20]] — *rebelled against the king of Babylon* (24:20); *bound him* (25:7)
 - [[In the Way of His Father and His Mother - 1 Kings 15.26, 22.43, 22.52, and 2 Kings 3.2]] — measured by Jehoiakim (24:19)
+- [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15–16; *the third Zedekiah*; *Zedekiah his son*
+  (flagged)
 
 ## Related people
 - [[Josiah (son of Amon)]] — his father (Jeremiah 1:3; 37:1)
