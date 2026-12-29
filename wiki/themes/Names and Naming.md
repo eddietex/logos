@@ -833,6 +833,19 @@ in Asher vs. Naphtali's *Hukkok*; *Aner* in Manasseh vs. Abram's Amorite ally). 
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
 Source: stored WEB Joshua 21:13–39; 1 Chronicles 6:54–81.
 
+### Maternal naming, town-names as sons, and tribal homonyms — 1 Chronicles 7:1–19
+
+In 7:16, *Maacah the wife of Machir bore a son, and she named him Peresh* — a rare maternal naming
+inside Chronicles' genealogies (compare Jabez's mother in 4:9). In 7:8, Benjamin's priestly cities
+of 6:60 (*Allemeth* and *Anathoth*) reappear as the last two *sons of Becher*. Across 7:1–19,
+spelling shifts (*Puah*, *Jashub*, *Jahziel*, *Shallum*, *Shuppim*, *Huppim*) and homonyms
+(*Bedan* beside 1 Samuel 12:11, *Ehud* beside Judges 3:15, *Tarshish*, *Benjamin*, *Mahlah*,
+*Shechem*, and *Hushim* beside Dan's son in Genesis 46:23) mark the convergence of distinct tribal
+registers. See [[Issachar, Benjamin, Naphtali, and Manasseh]],
+[[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]],
+and [[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]]. Source: stored WEB
+1 Chronicles 7:1–19.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1091,6 +1104,9 @@ Source: stored WEB Joshua 21:13–39; 1 Chronicles 6:54–81.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81; *Gershom* retained; sixteen
   city-name divergences against Joshua 21 and cross-tribal homonyms (*Kedesh*, *Ramoth*, *Hammon*,
   *Kiriathaim*, *Hukok*, *Aner*).
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19; Maacah names Peresh (7:16),
+  town-names *Anathoth* and *Alemeth* as sons of Becher (7:8), and homonyms (*Bedan*, *Ehud*,
+  *Hushim*, *Mahlah*, *Shechem*).
 
 ## Related themes
 

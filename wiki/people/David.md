@@ -1646,7 +1646,7 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 4 and 6
+## In 1 Chronicles 4, 6, and 7
 
 In chapter 4 David appears once as the chronological limit of Simeon's southern cities: *These were
 their cities until David's reign* (4:31; compare 1 Samuel 27:6; 30:26–31). In chapter 6 he appears
@@ -1654,10 +1654,15 @@ as the royal founder of Israel's liturgical music: *These are they whom David se
 of song in Yahweh's house, after the ark came to rest there* (6:31), stationing Kohathite
 [[Heman (son of Joel)]] at the center, Gershonite [[Asaph (son of Berechiah)]] on his right hand,
 and Merarite [[Ethan (son of Kishi)]] on the left hand to minister before the tabernacle until
-Solomon built the temple (6:31–47). See [[The Sons of Simeon]], [[The Levites and the Singers]],
-[[Simeon's Lot Within Judah - Joshua 15 and 19]], and
-[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 4:28–31; 6:31–47; 1 Samuel 27:6; 30:26–31.
+Solomon built the temple (6:31–47). In chapter 7 his reign anchors Issachar's Tola muster — *Their
+number in the days of David was twenty-two thousand six hundred* (7:2) — standing beside
+1 Chronicles 27:24's notice that Joab's census *wasn't put into the account in the chronicles of
+king David*. See [[The Sons of Simeon]], [[The Levites and the Singers]],
+[[Issachar, Benjamin, Naphtali, and Manasseh]],
+[[Simeon's Lot Within Judah - Joshua 15 and 19]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]].
+Source: stored WEB 1 Chronicles 4:28–31; 6:31–47; 7:2; 27:24; 1 Samuel 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2075,6 +2080,8 @@ Source: stored WEB 1 Chronicles 4:28–31; 6:31–47; 1 Samuel 27:6; 30:26–31.
 - [[The Sons of Simeon]] — 1 Chronicles 4:31; *These were their cities until David's reign*.
 - [[The Levites and the Singers]] — 1 Chronicles 6:31; sets the Levitical choirs over *the service
   of song in Yahweh's house, after the ark came to rest there*.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:2; *Their number in the days of
+  David was twenty-two thousand six hundred* (Tola's muster in Issachar).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

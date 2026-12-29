@@ -85,6 +85,18 @@ She is called Jacob's **wife** at 37:2 and his **concubine** at 35:22, and her s
 the twelve without qualification (35:25; 46:25). **The Bible never records a word she said.** See
 [[Slavery and Servitude]].
 
+### In 1 Chronicles 7:13
+
+Bilhah appears by name once in 1 Chronicles, at the end of [[Naphtali]]'s single-verse genealogy:
+*The sons of Naphtali: Jahziel, Guni, Jezer, Shallum, and the sons of Bilhah* (1 Chronicles 7:13;
+the *Bilhah* at 4:29 is a Simeonite town in the Negev). The phrase echoes Genesis 46:25 (*These are
+the sons of Bilhah*), where it summarized both [[Dan (person)]] (*Hushim*, 46:23) and Naphtali
+(46:24). Its arrival right after 7:12's *Hushim, and the sons of Aher* sharpens the open question
+of whether 7:12b preserves a trace of Dan, though Chronicles names neither Dan nor Bilhah's status
+here. See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Twelve Sons and the Lists That Reorder Them]]. Source: stored WEB Genesis 46:23–25;
+1 Chronicles 4:29; 7:12–13.
+
 ## Timeline / key events
 
 - Given by [[Laban (person)]] to [[Rachel]] at Rachel's wedding, a week after Leah's — Genesis 29:29,
@@ -101,6 +113,8 @@ the twelve without qualification (35:25; 46:25). **The Bible never records a wor
 - Called one of *"his father's wives"* — her third designation — in the verse naming whose sons Joseph
   informed on — Genesis 37:2, [[Joseph Sold into Slavery]]
 - Named in Jacob's deathbed disinheriting of Reuben — Genesis 49:3–4 *(not yet ingested)*
+- Recalled in her sole Chronicles appearance (*and the sons of Bilhah*) — 1 Chronicles 7:13,
+  [[Issachar, Benjamin, Naphtali, and Manasseh]]
 
 ## Appears in
 
@@ -128,6 +142,8 @@ the twelve without qualification (35:25; 46:25). **The Bible never records a wor
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:23–25; **seven souls, the smallest of the four lines** —
   [[Dan (person)]] with one son and [[Naphtali]] with four. **Identified as *"whom Laban gave to
   Rachel, his daughter"***, in the same formula as [[Zilpah]]
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:13; *and the sons of Bilhah*,
+  closing Naphtali's single verse (her only personal appearance in 1 Chronicles).
 
 ## Related people
 

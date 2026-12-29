@@ -2114,6 +2114,16 @@ ark came to rest there* (6:31), and they minister before the tabernacle *until S
 Yahweh's house in Jerusalem* (6:32). Organizing Israel's worship is a royal work before it is a
 building project. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:31–32.
 
+### *In the days of David* — 1 Chronicles 7:2
+
+Issachar's Tola muster is anchored explicitly to David's reign — *Their number in the days of David
+was twenty-two thousand six hundred* (7:2) — continuing Chronicles' pattern of framing pre-monarchic
+and tribal history around [[David]] (compare 4:31 and 6:31), while standing in unresolved tension
+with 1 Chronicles 27:24's notice that Joab's unfinished census *wasn't put into the account in the
+chronicles of king David*. See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 1 Chronicles 4:31;
+6:31; 7:2; 27:24.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2534,6 +2544,8 @@ building project. See [[The Levites and the Singers]]. Source: stored WEB 1 Chro
   house) and Nebuchadnezzar (Yahweh's hand in exile) framing the First Temple priesthood.
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–32; David appointing the Levitical choirs
   after the ark rests, until Solomon builds Yahweh's house in Jerusalem.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:2; *Their number in the days of
+  David* anchoring Issachar's military muster (beside 27:24).
 
 ## Related themes
 

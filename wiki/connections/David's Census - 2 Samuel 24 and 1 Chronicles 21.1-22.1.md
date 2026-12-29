@@ -15,6 +15,9 @@ tags: [connection]
   for Israel."* (22:1)
 - **2 Chronicles 3:1** *(not yet ingested; WEB checked)* — *on Mount Moriah … on the threshing floor of Ornan the
   Jebusite*
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — **1 Chronicles 7:2, 6–11** — Tola's muster in
+  Issachar explicitly dated *in the days of David* (22,600), alongside undated military musters for
+  Benjamin totaling 59,434 (22,034 + 20,200 + 17,200). (stored WEB)
 
 ## Analysis
 
@@ -52,8 +55,10 @@ that the adversary was God's instrument, as in Job 1–2; neither account says e
 
 **The numbers.** Samuel's total is 1,300,000; Chronicles' is 1,570,000 while saying two tribes were left out. 1 Chronicles
 27:24 adds that *Joab the son of Zeruiah began to take a census, but didn't finish; and wrath came on Israel for this. The
-number wasn't put into the account in the chronicles of king David*. The figures are recorded as they stand; no
-reconciliation is adopted.
+number wasn't put into the account in the chronicles of king David*. Yet 1 Chronicles 7:2 ([[Issachar, Benjamin, Naphtali, and Manasseh]]) explicitly gives a muster figure for Issachar's Tola clan *in the days of David* (22,600), alongside
+undated Benjamite warrior totals (7:7, 9, 11, totaling 59,434 — right beside 21:6's statement that Joab *didn't count Levi
+and Benjamin*). Whether 7:2 draws on an independent David-era register or sits in tension with 27:24, the figures are
+recorded as they stand; no reconciliation is adopted.
 
 **The price.** Fifty shekels of silver buys *the threshing floor and the oxen* in Samuel; six hundred of gold buys *the
 place* in Chronicles. Chronicles' word *the place* (*hammāqôm*) is also its word in David's request, *Give me the place of

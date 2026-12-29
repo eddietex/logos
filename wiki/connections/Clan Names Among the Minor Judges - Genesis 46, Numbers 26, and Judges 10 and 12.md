@@ -14,6 +14,8 @@ tags: [connection]
 - [[Tola and Jair]] — **Judges 10:1** — *Tola the son of Puah, the son of Dodo, a man of Issachar*.
   (stored WEB)
 - [[Ibzan, Elon, and Abdon]] — **Judges 12:11** — *Elon the Zebulunite*. (stored WEB)
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — **1 Chronicles 7:1** — *Of the sons of Issachar:
+  Tola, and Puah, Jashub, and Shimron, four.* (stored WEB)
 
 ## Analysis
 
@@ -28,6 +30,9 @@ The lemma numbers are the morphhb tagging of the Westminster Leningrad Codex. In
 name and the clan-founder's name share one lemma. The spellings differ in small ways: the father of
 Tola is *pûʾâ* in Judges 10:1 and *puwwâ* in Genesis 46:13 and Numbers 26:23; *Elon* is *ʾêlôn* at
 Judges 12:11, *ʾēlôn* (without the *y*) at 12:12, and *ʾēlôn* in Genesis 46:14 and Numbers 26:26.
+1 Chronicles 7:1 (now ingested) spells Issachar's second son *Puah* (*Tola, and Puah, Jashub, and
+Shimron, four*), matching Judges 10:1's WEB spelling against Genesis 46:13 and Numbers 26:23's
+*Puvah*, while agreeing with Numbers 26:24 on *Jashub* (against Genesis 46:13's *Iob*).
 
 The other three minor judges show no such pattern in the stored text. *Jair* the Gileadite shares a
 name with *Jair the son of Manasseh*, who took the villages of Gilead (Numbers 32:41), but that is a

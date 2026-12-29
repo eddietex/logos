@@ -302,6 +302,16 @@ Bashan, and in its towns, and in all the suburbs of Sharon* (5:16). Notice also 
 ancestor named *Gilead*, distinct from Machir's son Gilead (Numbers 26:29). See
 [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:9–16.
 
+### *Machir the father of Gilead* and *the sons of Gilead* — 1 Chronicles 7:14, 17
+
+Manasseh's genealogy repeats Machir's title *the father of Gilead* (7:14, borne by Manasseh's
+*concubine the Aramitess*) and closes *Peresh*, *Sheresh*, *Ulam*, *Rakem*, and *Bedan* as *the
+sons of Gilead the son of Machir, the son of Manasseh* (7:17). As in Numbers 26:29 and Joshua
+17:1–3, *Gilead* here denotes Machir's genealogical son and eponymous clan rather than the
+Transjordanian highland itself. See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
+stored WEB 1 Chronicles 7:14–17.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
@@ -362,6 +372,9 @@ ancestor named *Gilead*, distinct from Machir's son Gilead (Numbers 26:29). See
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:9–10, 14, 16; Reuben's multiplied livestock,
   Hagrite tents *east of Gilead*, and Gad dwelling *in Gilead in Bashan*.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:80; *Ramoth in Gilead* allotted to Merari.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14, 17; *Machir the father of
+  Gilead* and *the sons of Gilead the son of Machir, the son of Manasseh* (genealogical ancestor,
+  kept distinct from the region).
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)

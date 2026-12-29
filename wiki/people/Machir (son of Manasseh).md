@@ -115,14 +115,22 @@ territory**, and none of it is in this book:
 Jordan, outside it.** **Genesis does not know that and the wiki records the irony as an irony**, not
 as anything the chapter is doing.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 7
 
-*Afterward Hezron went in to the daughter of Machir the father of Gilead, whom he took as wife when he was sixty years
+In chapter 2, *Hezron went in to the daughter of Machir the father of Gilead, whom he took as wife when he was sixty years
 old; and she bore him Segub. Segub became the father of Jair* (2:21–22). Machir's daughter, unnamed, marries a man of
 Judah, and her son and grandson are counted as Machir's: *All these were the sons of Machir the father of Gilead*
-(2:23). Chronicles uses for him the title Numbers 26:29 and Joshua 17:1 give him, *the father of Gilead*. See
-[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
-2026-12-14.
+(2:23). Chronicles uses for him the title Numbers 26:29 and Joshua 17:1 give him, *the father of Gilead*.
+
+In chapter 7, Chronicles adds maternal and marriage notices absent from Genesis, Numbers, and Joshua: Manasseh's unnamed
+*concubine the Aramitess* bears both *Asriel* and *Machir the father of Gilead* (7:14); *Machir took a wife of Huppim
+and Shuppim* (Benjamites just named in 7:12), *whose sister's name was Maacah* (7:15); *Maacah the wife of Machir bore a
+son, and she named him Peresh*, with brother *Sheresh* and grandsons *Ulam*, *Rakem*, and *Bedan* — then summarized in
+7:17b as *the sons of Gilead the son of Machir, the son of Manasseh* (an internal Machir/Gilead seam flagged without
+harmonizing). Together, chapters 2 and 7 link Machir's house to Aram, Judah, and Benjamin. See [[The Clans of Hezron]],
+[[Issachar, Benjamin, Naphtali, and Manasseh]], and
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source: stored WEB 1 Chronicles
+2:18–55; 7:12–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -134,6 +142,8 @@ Judah, and her son and grandson are counted as Machir's: *All these were the son
 - His clan takes Gilead and holds the Transjordan — Numbers 32:39–40; Joshua 17:1 *(outside Genesis)*
 - His daughter married to Hezron of Judah; Segub and Jair *the sons of Machir* — 1 Chronicles 2:21–23, —
   [[The Clans of Hezron]]
+- Borne by Manasseh's Aramean concubine; marries into Benjamite *Huppim and Shuppim* (*Maacah*); father of Gilead —
+  1 Chronicles 7:14–17, [[Issachar, Benjamin, Naphtali, and Manasseh]]
 
 ## Appears in
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
@@ -150,6 +160,8 @@ Judah, and her son and grandson are counted as Machir's: *All these were the son
   the third generation that marks Joseph's life as a completed one
 - [[The Song of Deborah]] — Judges 5:14; *governors come down out of Machir*.
 - [[The Clans of Hezron]] — 1 Chronicles 2:21–23; his daughter Hezron's wife, and Jair counted among his sons.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14–17; borne by Manasseh's Aramean concubine, married
+  into Benjamite *Huppim and Shuppim* (*Maacah*), *the father of Gilead*.
 
 ## Related people
 

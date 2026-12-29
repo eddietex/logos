@@ -259,6 +259,32 @@ cities of refuge*, 6:57, 67). See
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
 and [[Forty-Eight Cities Commanded and Allotted]].
 
+[[Issachar, Benjamin, Naphtali, and Manasseh]] (7:1–19) moves outward from Levi to four northern
+and central tribes, omitting [[Zebulun]] and [[Dan (person)]] as tribal headings and naming neither
+*Yahweh* nor *God* once. [[Issachar]]'s four sons (*Tola, and Puah, Jashub, and Shimron, four*,
+matching Judges 10:1's *Puah* and Numbers 26:24's *Jashub*) lead into military musters — 22,600 for
+Tola *in the days of David* (7:2, standing beside 27:24), four named sons of Izrahiah counted as
+*five* (7:3, flagged) with 36,000 war bands *for they had many wives and sons* (7:4), and 87,000
+among *all the families of Issachar* (7:5). [[Benjamin]] receives the first of two Chronicles
+genealogies (7:6–12, before 8:1–40): three sons (*Bela, Becher, Jediael*, against Genesis 46's ten,
+Numbers 26's five with *Becher* under Ephraim, and 1 Chronicles 8's five) totaling 59,434 fighting
+men across Bela (22,034, five sons overlapping neither Numbers 26:40 nor 8:3–5), Becher (20,200,
+nine sons ending in town-names *Anathoth* and *Alemeth*), and Jediael/Bilhan (17,200, including
+*Benjamin*, *Ehud*, and *Tarshish*), closing on *Shuppim, Huppim, the sons of Ir, Hushim, and the
+sons of Aher* (7:12). [[Naphtali]] receives one sixteen-word verse (*Jahziel, Guni, Jezer, Shallum,
+and the sons of Bilhah*, 7:13 — [[Bilhah]]'s sole personal mention in Chronicles, right after
+7:12's *Hushim*, without adopting the Danite-vestige proposal). Western [[Manasseh (son of Joseph)]]
+(7:14–19) attributes *Asriel* and [[Machir (son of Manasseh)]] *the father of Gilead* to an unnamed
+*concubine the Aramitess*, links Machir by marriage to Benjamin's *Huppim and Shuppim* (*Maacah*,
+who names *Peresh*), compresses [[Zelophehad]] (*the second*, *Hepher* absent) and
+[[The Daughters of Zelophehad]] to four words, places *Bedan* under *Ulam* in Gilead (the sole
+occurrence outside 1 Samuel 12:11, identity left open), assigns *Ishhod, Abiezer, and Mahlah* to
+*Hammolecheth*, and makes *Shechem* a son of *Shemida* (*Helek* and *Hepher* absent, all
+divergences from Numbers 26 and Joshua 17 flagged). See
+[[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]],
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]], and
+[[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -307,7 +333,7 @@ merge, or reorder them freely.
 - [x] [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15
 - [x] [[The Levites and the Singers]] — 1 Chronicles 6:16–48
 - [x] [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81
-- [ ] Issachar, Benjamin, Naphtali, and Manasseh — 1 Chronicles 7:1–19
+- [x] [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19
 - [ ] Ephraim and Asher — 1 Chronicles 7:20–40
 - [ ] The Sons of Benjamin and the House of Saul — 1 Chronicles 8:1–40
 - [ ] Those Who Dwelt in Jerusalem — 1 Chronicles 9:1–34
@@ -433,6 +459,11 @@ merge, or reorder them freely.
   the Levitical cities with suburbs across eleven named tribes (48 stated, 42 named, Dan omitted, sixteen city-name
   shifts against Joshua 21, Caleb son of Jephunneh retaining Hebron's fields, refuge labels kept only for Hebron and
   Shechem)
+- [[War]], [[Kingship and Empire]], [[Marriage]], [[The Nations]], [[Names and Naming]], [[Remembrance]], and
+  [[The Names of God]] (7:1–19) — David-era Issachar musters (22,600 / 36,000 *for they had many wives and sons* /
+  87,000) and Benjamin's 59,434 warriors; Manasseh's Aramean concubine and Machir's Benjamite wife *Maacah* naming
+  *Peresh*; town-names *Anathoth* and *Alemeth* as sons of Becher; uneven archival memory (one verse for Naphtali,
+  four words for Zelophehad's daughters, Dan and Zebulun omitted); neither *Yahweh* nor *God* named
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -550,6 +581,12 @@ merge, or reorder them freely.
   [[Zadok (son of Ahitub)]], [[Ahimaaz (son of Zadok)]], and [[Caleb (son of Jephunneh)]] — Aaron's exclusive altar
   and atonement office, condensed Eleazarite chain to Ahimaaz, and Caleb's fields and villages at Hebron (6:49–56;
   Dan omitted from the contributing tribes of 6:54–81)
+- [[Issachar]], [[David]], [[Benjamin]], [[Naphtali]], [[Bilhah]], [[Manasseh (son of Joseph)]],
+  [[Machir (son of Manasseh)]], [[Zelophehad]], [[The Daughters of Zelophehad]], and [[The Families of Manasseh]] —
+  Issachar's David-era musters (7:1–5), Benjamin's first genealogy of three sons and 59,434 warriors (7:6–12),
+  Naphtali's single verse closing with Bilhah's only Chronicles mention (7:13), and Machir's Aramean-maternal and
+  Benjamite-married Manassite register including *Bedan* (7:14–19; [[Zebulun]] and [[Dan (person)]] omitted as
+  tribal headings)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -599,3 +636,6 @@ merge, or reorder them freely.
   (*Hilen*, *Allemeth*, *Aner*, *Bileam*, *Kedesh* in Issachar, *Ramoth* in Issachar, *Anem*, *Hukok*, *Hammon* in
   Naphtali, *Kiriathaim* in Naphtali) and landmarks [[The Hill Country of Ephraim]], [[Bashan]], [[Galilee]],
   [[The Jordan]], [[Jericho]], and [[Gilead]] (6:54–81)
+- [[Gilead]] (*Machir the father of Gilead*, *sons of Gilead*, ancestral/regional name) and [[Aram (place)]]
+  (*his concubine the Aramitess*), plus Benjamite/Manassite person homonyms of [[Anathoth]], [[Almon]] (*Alemeth*),
+  [[Tarshish (place)]], and [[Shechem (city)]] (7:8, 10, 14, 17, 19)

@@ -53,8 +53,12 @@ phrase describes Benjamin's seven hundred left-handed slingers in Judges 20:16. 
 disability, natural left-handedness, or a trained skill is not settled. See
 [[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]].
 
-**His father.** *Gera* is one of Benjamin's sons in Genesis 46:21 (stored WEB), so *son of Gera* may
-name a clan rather than a father. Gera has no page.
+**His father and a Benjamite homonym.** *Gera* is one of Benjamin's sons in Genesis 46:21 (stored
+WEB), so *son of Gera* may name a clan rather than a father. Gera has no page. In 1 Chronicles 7:10
+([[Issachar, Benjamin, Naphtali, and Manasseh]]), an *Ehud* is listed among *the sons of Bilhan*
+(grandson of Benjamin's son Jediael), and 1 Chronicles 8:6 names *the sons of Ehud* among the heads
+of Geba carried captive to Manahath; because Judges 3:15 calls the deliverer *the son of Gera*
+rather than *the son of Bilhan*, 7:10's *Ehud* is kept distinct rather than equated with the judge.
 
 **After him.** *The children of Israel again did that which was evil in Yahweh's sight, when Ehud was
 dead* (4:1, stored WEB). Shamgar is placed *after him* (3:31), though 4:1 dates the next relapse from
@@ -79,6 +83,8 @@ See [[Ehud and Eglon]]. Source: stored WEB Judges 3:12–31; 4:1; Hebrew WLC (Op
 - [[Deborah and Barak]] — Judges 4:1; the relapse *when Ehud was dead*.
 - [[Ehud and Eglon]] — Judges 3:12–30
 - [[Shamgar and the Ox Goad]] — Judges 3:31; *after him*.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:10 (comparison: a Benjamite
+  *Ehud* son of Bilhan, kept distinct from *Ehud the son of Gera*).
 
 ## Related people
 - [[Eglon (person)]] — the king he kills.

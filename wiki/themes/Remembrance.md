@@ -969,6 +969,16 @@ cities across Israel's tribes (6:54–81), preserving both the institutional pri
 territorial presence across Israel alongside all its textual divergences from Joshua 21. See
 [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 6:49–81.
 
+### Archival musters and uneven tribal memory — 1 Chronicles 7:1–19
+
+Chronicles repeatedly invokes written tribal registers (*listed in all by genealogy*, 7:5, 7, 9;
+*Their number in the days of David*, 7:2), yet preserves dramatically uneven archival memory across
+the northern tribes: five verses of military tallies for Issachar, two separate chapters for
+Benjamin (7:6–12 and 8:1–40), one sixteen-word verse for Naphtali, no dedicated headings for Dan or
+Zebulun, and four anonymous words for [[The Daughters of Zelophehad]] (*and Zelophehad had
+daughters*, 7:15). See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Twelve Sons and the Lists That Reorder Them]]. Source: stored WEB 1 Chronicles 7:1–19.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1306,6 +1316,9 @@ territorial presence across Israel alongside all its textual divergences from Jo
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81; condensed Eleazarite chain to
   Ahimaaz and Levitical cities across Israel's tribes (*these cities which are mentioned by name*,
   6:65).
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19; *listed in all by
+  genealogy* (7:5, 7, 9), David-era musters, one verse for Naphtali, and Zelophehad's unnamed
+  daughters.
 
 ## Related themes
 

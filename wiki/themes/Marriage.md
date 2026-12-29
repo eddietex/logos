@@ -829,6 +829,18 @@ of Hodiah, the sister of Naham* bears the clans of Keilah and Eshtemoa (4:19). S
 [[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]]. Source: stored WEB 1 Chronicles 4:5–7,
 17–19.
 
+### Plural marriage, an Aramean concubine, and Machir's Benjamite wife — 1 Chronicles 7:4, 13–16
+
+Four marital details appear in nineteen verses without moral comment: Issachar's Izrahiah branch
+fields 36,000 war bands explicitly *for they had many wives and sons* (7:4); [[Bilhah]] is recalled
+at the close of Naphtali's single verse (7:13); [[Manasseh (son of Joseph)]]'s *concubine the
+Aramitess* bears *Asriel* and *Machir the father of Gilead* (7:14); and [[Machir (son of Manasseh)]]
+marries into Benjamin's *Huppim and Shuppim* (*Maacah the wife of Machir*, 7:15–16), weaving
+inter-tribal and international marriages directly into Israel's clan structure. See
+[[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
+stored WEB 1 Chronicles 7:4, 13–16.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1105,6 +1117,9 @@ of Hodiah, the sister of Naham* bears the clans of Keilah and Eshtemoa (4:19). S
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; seven mothers; *besides the sons of the concubines*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:5–7, 17–19; Ashhur's two wives, Mered's Judahite wife
   and *Bithiah the daughter of Pharaoh*, and the wife of Hodiah.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:4, 13–16; *for they had many
+  wives and sons*, Bilhah recalled, Manasseh's Aramean concubine, and Machir's marriage into
+  Benjamin (*Maacah*).
 
 ## Related themes
 

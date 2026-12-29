@@ -367,9 +367,9 @@ war against Benjamin *my brother* (Judges 20:23). See [[The Kingdom Divided]]. S
 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11. Stored WEB Judges 20:23; 2 Samuel 20:1.
 
-## In 1 Chronicles 2 and 6
+## In 1 Chronicles 2, 6, and 7
 
-Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is given twice, at 7:6–12 and at 8:1–40, the second leading to Saul (not yet ingested). In 6:60, 65 Benjamin supplies priestly cities to Aaron's sons — three named (*Geba, Allemeth, Anathoth*, omitting Joshua 21:17's *Gibeon*, shifting *Almon* to *Allemeth*, and reversing the final pair), while 6:65 adds Benjamin to Joshua 21:9's Judah-and-Simeon notice. See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], and [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 6:60, 65. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is given twice, at 7:6–12 (now ingested) and at 8:1–40 (not yet ingested), the second leading to Saul. In 6:60, 65 Benjamin supplies priestly cities to Aaron's sons — three named (*Geba, Allemeth, Anathoth*, omitting Joshua 21:17's *Gibeon*, shifting *Almon* to *Allemeth*, and reversing the final pair), while 6:65 adds Benjamin to Joshua 21:9's Judah-and-Simeon notice. In 7:6–12 Benjamin is given **three** sons (*Bela, Becher, and Jediael, three*) — diverging from Genesis 46:21 (ten), Numbers 26:38–40 (five, with *Becher* under Ephraim at 26:35), and 1 Chronicles 8:1–2 (five numbered, omitting *Becher* and *Jediael*) — and three military musters totaling **59,434** warriors: Bela's five sons (**22,034**, none overlapping Numbers 26:40 or 1 Chronicles 8:3–5), Becher's nine sons (**20,200**, ending in the town-names *Anathoth* and *Alemeth*), and Jediael's line through *Bilhan* (**17,200**, including *Benjamin*, *Ehud*, and *Tarshish*), closing on *Shuppim, Huppim, the sons of Ir, Hushim, and the sons of Aher* (7:12; *Huppim and Shuppim* reappear in Machir's inter-tribal marriage at 7:15). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], and [[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]]. Source: stored WEB 1 Chronicles 2:1–17; 6:60, 65; 7:6–15; 8:1–5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -413,6 +413,7 @@ Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - 2 Samuel 16:5, 11 — Shimei of Bahurim, *this Benjamite*, curses David in flight. [[Ziba and Shimei]]
 - 2 Samuel 19:16–20 — Shimei *the Benjamite* comes to the Jordan with a thousand men of Benjamin. [[Shimei and Mephibosheth Meet the King]]
 - Named ninth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- First Chronicles genealogy: three sons (*Bela, Becher, Jediael*), 59,434 fighting men across three branches, and *Shuppim, Huppim, Hushim, Aher* — 1 Chronicles 7:6–12, [[Issachar, Benjamin, Naphtali, and Manasseh]]
 
 ## Appears in
 
@@ -520,6 +521,8 @@ Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; ninth of the twelve.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:60, 65; supplies *Geba, Allemeth, and
   Anathoth* to Aaron's sons (*Gibeon* omitted against Joshua 21:17).
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:6–12, 15; first of two
+  genealogies in Chronicles (three sons, 59,434 warriors, *Huppim and Shuppim* linked to Machir).
 
 ## Related people
 

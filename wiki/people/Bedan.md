@@ -10,9 +10,12 @@ tags: [person]
 A deliverer named once, in Samuel's farewell, between Gideon and Jephthah: *Yahweh sent Jerubbaal, Bedan,
 Jephthah, and Samuel, and delivered you out of the hand of your enemies on every side; and you lived in safety*
 (1 Samuel 12:11, stored WEB). The Hebrew is *Bədān* (WLC). No judge of that name appears in Judges, and in the WLC
-files of Genesis through 2 Samuel the name occurs only here (lemma 917). A Bedan is listed in a Manassite
-genealogy at 1 Chronicles 7:17 (recalled, not checked; 1 Chronicles is not stored), which says nothing of
-judging.
+files of Genesis through 2 Samuel the name occurs only here (lemma 917). The name's sole other occurrence in Scripture
+is now ingested in [[Issachar, Benjamin, Naphtali, and Manasseh]] (1 Chronicles 7:17, stored WEB): *The sons of Ulam:
+Bedan. These were the sons of Gilead the son of Machir, the son of Manasseh* — placing a bearer of the name inside the
+very tribe (Manasseh) and clan (Gilead) shared by *Jerubbaal* and *Jephthah*, though Chronicles assigns him no role as
+a judge or deliverer. Whether the two passages name the same man or share a name independently is left open; see
+[[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]].
 
 The text does not explain the name, and the wiki does not resolve it. Explanations commonly reported, all recalled
 and not checked here, with no version consulted:
@@ -32,6 +35,8 @@ Sisera before the king of Moab (12:9); and it ends with the speaker himself.
 
 ## Appears in
 - [[Samuel's Farewell Address]] — 1 Samuel 12:11; named between Jerubbaal and Jephthah.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:17 (comparison: a Manassite/Gileadite *Bedan*, son
+  of Ulam; identity with 1 Samuel 12:11 left open).
 
 ## Related people
 - [[Gideon]] — *Jerubbaal*, named before him (12:11)
@@ -43,5 +48,5 @@ Sisera before the king of Moab (12:9); and it ends with the speaker himself.
 - [[Redemption]] — *delivered you out of the hand of your enemies* (12:11)
 - [[Names and Naming]] — a name the text does not explain
 
-Sources: stored WEB 1 Samuel 12:9–11; Judges 12:13–15. Hebrew from the Westminster Leningrad Codex (OpenScriptures
+Sources: stored WEB 1 Samuel 12:9–11; Judges 12:13–15; 1 Chronicles 7:16–17. Hebrew from the Westminster Leningrad Codex (OpenScriptures
 morphhb) XML, 2026-11-18, files `Gen` through `2Sam`.

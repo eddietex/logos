@@ -43209,3 +43209,80 @@ Sources: stored WEB 1 Chronicles 2:18–50; 4:15; 6:1–81; Numbers 18:1–7; 32
 2 Chronicles 1:3; 24:6, 9; Nehemiah 10:29; Daniel 9:11; Revelation 15:3. WLC chapter offset noted
 from [[1 Chronicles]]; WLC and Septuagint were not consulted directly in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 7.1-19 — Issachar, Benjamin, Naphtali, and Manasseh
+
+Unattended ingest (`/ingest auto`). Created passage page
+[[Issachar, Benjamin, Naphtali, and Manasseh]] (1 Chronicles 7:1–19). Created three new connection
+pages: [[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]],
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]], and
+[[Bedan in Samuel and Chronicles - 1 Samuel 12.11 and 1 Chronicles 7.17]]. Updated four existing
+connection pages: [[The Twelve Sons and the Lists That Reorder Them]],
+[[Clan Names Among the Minor Judges - Genesis 46, Numbers 26, and Judges 10 and 12]],
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]], and
+[[Inheritance Kept Within the Tribe - Zelophehad's Daughters and the Jubilee]]. Updated fifteen
+existing person pages: [[Issachar]], [[David]], [[Benjamin]], [[Naphtali]], [[Bilhah]],
+[[Manasseh (son of Joseph)]], [[Machir (son of Manasseh)]], [[Zelophehad]],
+[[The Daughters of Zelophehad]], [[The Families of Manasseh]], [[Bedan]], [[Dan (person)]]
+(omission and *Hushim* note), [[Zebulun]] (omission note), [[Tola (son of Puah)]] (comparison),
+and [[Ehud]] (homonym note). Updated five existing place pages: [[Gilead]], [[Aram (place)]],
+[[Anathoth]] (homonym/clan note), [[Almon]] (*Alemeth* homonym/clan note), and
+[[Tarshish (place)]] (homonym note). Updated seven existing theme pages: [[War]], [[Marriage]],
+[[Names and Naming]], [[Remembrance]], [[The Nations]], [[Kingship and Empire]], and
+[[The Names of God]]. Updated book page [[1 Chronicles]] (box checked, overview paragraph, key
+themes, people, and places). Indexes: [[books/index|Books]] (16 / 52); people (7 rows extended in
+A–E, 4 in F–M, 4 in N–Z); places (5 rows extended); themes (7 rows extended); connections (2 new
+rows and 1 extended in A–C, 1 new row and 1 extended in D–H, 1 extended in I–N, 1 extended in T–Z);
+and [[index|Wiki Index]] counts (17 / 66 started, 16 complete; 700 passages, 712 people, 727
+places, 88 themes, 1558 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Four named, five counted (7:3).** *The sons of Izrahiah: Michael, Obadiah, Joel, and Isshiah,
+  five* (compare 3:22's five named / *six* stated).
+- **Issachar's military arithmetic and *in the days of David* (7:2, 4–5).** 22,600 (Tola) + 36,000
+  (Uzzi/Izrahiah, *for they had many wives and sons*) = 58,600 alongside 87,000 for *all the
+  families of Issachar* (inclusive total vs. additive 145,600 left open). Dating Tola's muster *in
+  the days of David* stands beside 1 Chronicles 27:24 (*The number wasn't put into the account in
+  the chronicles of king David*) and 21:6 (Benjamin excluded from David's census, beside Benjamin's
+  undated 59,434 warriors in 7:7, 9, 11).
+- **Benjamin's four incompatible son-lists and Bela's three incompatible son-lists (7:6–12).** Ten
+  sons in Genesis 46:21, five sons in Numbers 26:38–40 (with *Becher* under Ephraim at 26:35),
+  three sons in 1 Chronicles 7:6 (*Bela, Becher, Jediael*), and five numbered sons in 1 Chronicles
+  8:1–2; Bela's five sons in 7:7 overlap neither Numbers 26:40 (*Ard, Naaman*) nor 1 Chronicles
+  8:3–5 (nine names).
+- **Omission of Zebulun and Dan, and the *Hushim*/*Aher* crux (7:12–13).** Benjamin receives two
+  genealogies (7:6–12 and 8:1–40) while Zebulun and Dan receive no dedicated tribal headings.
+  *Hushim* (Dan's sole son in Genesis 46:23) stands at 7:12 right before Naphtali's single verse
+  ending *and the sons of Bilhah* (7:13; [[Bilhah]]'s only personal appearance in 1 Chronicles).
+  Both the Danite-vestige reading of 7:12b and the Zebulun proposal for 7:6–12 are reported without
+  being adopted.
+- **Manasseh's rearranged family tree against Numbers 26:29–33 and Joshua 17:1–6 (7:14–19).**
+  Manasseh's unnamed *concubine the Aramitess* bears *Asriel* (Gilead's son in Numbers 26:31) and
+  *Machir the father of Gilead* (7:14); *Maacah* is called *sister* (7:15) and *wife of Machir*
+  (7:16, naming *Peresh*); [[Zelophehad]] is called *the second* without *Hepher* and with unnamed
+  daughters (7:15); *Peresh*–*Bedan* are summarized as *sons of Gilead* (7:17b) after 7:16 makes
+  Peresh and Sheresh sons of Machir's wife Maacah; *Hammolecheth* bears *Ishhod, Abiezer, and
+  Mahlah* (7:18); *Shechem* is made a son of *Shemida* (7:19, vs. brothers in Numbers 26:31–32 and
+  Joshua 17:2); *Helek* and *Hepher* are absent.
+- **Manassite *Bedan* (7:17) beside 1 Samuel 12:11.** The sole other biblical occurrence of *Bedan*
+  sits in Manasseh/Gilead (between Jerubbaal and Jephthah's shared tribal territory), yet neither
+  text identifies the two men; old *(recalled, not checked)* note on [[Bedan]] updated to verified
+  stored WEB.
+- **Divine names absent.** Neither *Yahweh* nor *God* appears in 7:1–19.
+
+Judgment calls: boundary 7:1–19 kept as planned (7:1 opens the northern tribes after Levi's
+chapter; 7:19 closes Manasseh's Machirite line right before Ephraim's narrative and shared
+Josephite border towns at 7:20–29, keeping 7:12's *Shuppim, Huppim* and 7:15's Machir marriage in
+one unit). Title kept from the plan; checked against all passage titles, no collision. No new
+person or place pages created: all recurring figures and collectives already have pages ([[Bedan]]
+updated in place rather than splitting a list-only homonym), and list-only figures and homonyms
+(*Maacah*, *Hammolecheth*, *Asriel*, *Shemida*, *Anathoth*, *Alemeth*, *Ehud*, *Tarshish*,
+*Shechem*) are documented on the passage, connection, and existing pages without conflating
+distinct referents.
+
+Sources: stored WEB 1 Chronicles 1:7, 35, 42; 2:21–23, 34, 48; 3:15, 22; 4:9, 18, 27, 29; 5:8, 14,
+23–24; 6:57–81; 7:1–19; 8:1–40; 21:5–6; 27:23–24; Genesis 46:13, 21, 23–25; 50:23; Numbers 1:29,
+37; 26:23–25, 29–35, 38–42, 48–50; 27:1–11; 34:20; 36:1–13; Joshua 17:1–6; 21:18; Judges 3:15;
+6:11, 24, 34; 10:1–2; 20:15, 47; 1 Samuel 12:11; 2 Samuel 23:27; 1 Kings 22:11. WLC and Septuagint
+were not consulted directly in this pass. `scripts/link-check.sh` clean (baseline 49
+not-yet-started book pages).

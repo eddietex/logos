@@ -1220,6 +1220,16 @@ Pilneser*) are stirred up by the God of Israel to deport Reuben, Gad, and half-M
 river of Gozan (5:6, 26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:6, 10, 19–26.
 
+### Manasseh's Aramean concubine — 1 Chronicles 7:14
+
+Manasseh's genealogy opens with *Asriel, whom his concubine the Aramitess bore. She bore Machir the
+father of Gilead* (7:14). Alongside Jarha the Egyptian (2:34) and Bithiah the daughter of Pharaoh
+(4:18), Chronicles integrates foreign maternal ancestry — here from [[Aram (place)]] — directly
+into the founding line of Gilead without polemic. See
+[[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
+stored WEB 1 Chronicles 2:34; 4:18; 7:14.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1639,6 +1649,8 @@ river of Gozan (5:6, 26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]] an
   [[The Meunim]] near Gedor; *the remnant of the Amalekites* struck at Mount Seir.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:6, 10, 19–26; [[The Hagrites]], *Jetur*, *Naphish*,
   and *Nodab*; *the gods of the peoples of the land*; Assyrian deportation under Pul and Tilgath Pilneser.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14; Manasseh's *concubine the
+  Aramitess* bearing *Asriel* and *Machir the father of Gilead*.
 
 ## Related themes
 

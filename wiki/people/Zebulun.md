@@ -170,9 +170,9 @@ In Judah's camp, under Eliab son of Helon, third to move.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-## In 1 Chronicles 2 and 6
+## In 1 Chronicles 2, 6, and 7
 
-Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Zebulun is one of two sons named here who are given no genealogy anywhere in chapters 2–9; in chapters 1–9 the tribe appears again only in the Levitical city list (6:63, 77 — now ingested), where Merari receives only two named cities from Zebulun (*Rimmono* and *Tabor*) against Joshua 21:34–35's four (*Jokneam, Kartah, Dimnah, Nahalal*), accounting for two of the six missing cities in Chronicles' 48-stated / 42-named register. Later lists name Zebulun in David's reign (12:33, 40; 27:19, not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]]. Source: stored WEB 1 Chronicles 2:1–17; 6:63, 77. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Zebulun is one of two sons (with Dan) given no genealogy anywhere in chapters 2–9; in chapter 7 (now ingested), Chronicles moves directly from Issachar (7:1–5) to Benjamin's first genealogy (7:6–12) without a Zebulun heading (proposals that 7:6–12 originally belonged to Zebulun are reported without being adopted, since 7:6 explicitly reads *The sons of Benjamin*). In chapters 1–9 the tribe appears again only in the Levitical city list (6:63, 77), where Merari receives only two named cities from Zebulun (*Rimmono* and *Tabor*) against Joshua 21:34–35's four (*Jokneam, Kartah, Dimnah, Nahalal*), accounting for two of the six missing cities in Chronicles' 48-stated / 42-named register. Later lists name Zebulun in David's reign (12:33, 40; 27:19, not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], [[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]], and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]]. Source: stored WEB 1 Chronicles 2:1–17; 6:63, 77; 7:1–12. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -263,6 +263,8 @@ Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; sixth of the twelve.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 77; supplies *Rimmono* and *Tabor* to
   Merari (two cities named against Joshua 21:34–35's four).
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–12 (comparison: omitted as a
+  tribal heading between Issachar and Benjamin).
 
 ## Related people
 

@@ -200,9 +200,9 @@ Dan's standard goes last, *the rear guard of all the camps*, with Ahiezer son of
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-## In 1 Chronicles 2 and 6
+## In 1 Chronicles 2, 6, and 7
 
-Named seventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Chronicles moves him ahead of Rachel's sons, Joseph and Benjamin, and parts him from his full brother Naphtali, who is tenth; no other list the wiki has met puts him here, and the text gives no reason. Dan is also one of two sons given no genealogy in chapters 2–9, and the tribe is completely omitted from chapter 6's Levitical cities (6:61, 69 — now ingested): where Joshua 21:5, 23–24 assigns four Kohathite cities from Dan (*Elteke, Gibbethon, Aijalon, Gath Rimmon*), 1 Chronicles 6:61 drops Dan (and Ephraim) from the summary and 6:69 drops *Elteke*, *Gibbethon*, and Dan's heading, folding *Aijalon* and *Gath Rimmon* under Ephraim. That 7:12, *Hushim, and the sons of Aher*, keeps a trace of Dan's line (Genesis 46:23, *The son of Dan: Hushim*) is a reading some interpreters give; it is reported, not adopted. The Danites are next named at 12:35 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]]. Source: stored WEB 1 Chronicles 2:1–17; 6:61, 66–69. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named seventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Chronicles moves him ahead of Rachel's sons, Joseph and Benjamin, and parts him from his full brother Naphtali, who is tenth; no other list the wiki has met puts him here, and the text gives no reason. Dan is also one of two sons (with Zebulun) given no dedicated genealogy in chapters 2–9, and the tribe is completely omitted from chapter 6's Levitical cities (6:61, 69): where Joshua 21:5, 23–24 assigns four Kohathite cities from Dan (*Elteke, Gibbethon, Aijalon, Gath Rimmon*), 1 Chronicles 6:61 drops Dan (and Ephraim) from the summary and 6:69 drops *Elteke*, *Gibbethon*, and Dan's heading, folding *Aijalon* and *Gath Rimmon* under Ephraim. In 7:12–13 (now ingested), *Hushim, and the sons of Aher* stands at the close of Benjamin's register immediately before Naphtali's single verse ending *and the sons of Bilhah* (7:13): that *Hushim* (matching Dan's sole son in Genesis 46:23) keeps a compressed trace of Dan's line before *the sons of Bilhah* is a reading some interpreters give; it is reported, not adopted, as Dan is never named there. The Danites are next named at 12:35 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]]. Source: stored WEB 1 Chronicles 2:1–17; 6:61, 66–69; 7:12–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -308,6 +308,9 @@ Named seventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:61, 69 (comparison: omitted; Dan's heading
   and *Elteke*/*Gibbethon* dropped against Joshua 21:5, 23–24, with *Aijalon* and *Gath Rimmon*
   folded under Ephraim).
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:12–13 (comparison: omitted as a
+  tribal heading; *Hushim* at 7:12 right before *and the sons of Bilhah* at 7:13 noted without
+  adopting the Danite-trace reading).
 
 ## Related people
 

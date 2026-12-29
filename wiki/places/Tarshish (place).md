@@ -64,6 +64,8 @@ Source: stored WEB 1 Kings 22:48. WEB Psalm 48:7; 2 Chronicles 20:36–37 checke
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:48; *ships of Tarshish to go to Ophir for gold*
 - [[Ships at Ezion Geber - 1 Kings 9.26-28, 22.48-49, and 2 Chronicles 20.35-37]]
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:7; among the sons of Javan, spelled *Tarshishah*
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:10 (homonym notice: *Tarshish*
+  among *the sons of Bilhan* in Benjamin; distinct from the place).
 
 ## Related places
 - [[Ophir]] — the other far voyage of Solomon's and Hiram's ships (9:28; 10:11); Jehoshaphat's *ships of Tarshish* were

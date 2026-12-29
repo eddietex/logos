@@ -512,6 +512,13 @@ not appear once (contrast Joshua 21:2, 3, 8). See [[The Sons of Aaron and Their 
 [[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
 Source: stored WEB 1 Chronicles 6:48–81; Joshua 21:2–8.
 
+### Silence on divine names — 1 Chronicles 7:1–19
+
+After *God* appeared once in 6:49 (*Moses the servant of God*), neither *Yahweh* nor *God* appears
+anywhere across the nineteen verses of Issachar, Benjamin, Naphtali, and Manasseh (7:1–19),
+continuing the unadorned archival register of 1 Chronicles 2:18–4:8 and 4:24–43. See
+[[Issachar, Benjamin, Naphtali, and Manasseh]]. Source: stored WEB 1 Chronicles 7:1–19.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -781,6 +788,8 @@ Source: stored WEB 1 Chronicles 6:48–81; Joshua 21:2–8.
   (third and fourth uses of *Yahweh* in 1 Chronicles), paired with *God's house*.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *Moses the servant of God* (first
   occurrence in Scripture), the sole divine name across 6:49–81 (*Yahweh* absent).
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19; neither *Yahweh* nor *God*
+  appears across the nineteen verses.
 
 ## Related themes
 

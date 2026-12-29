@@ -303,16 +303,17 @@ Moses gave, described in the words of the gift — *all Bashan … I gave to the
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12–13;
 2 Kings 10:32–33.
 
-### The eastern half-tribe in 1 Chronicles 5:18–26
+### The eastern half-tribe and Machir's genealogy in 1 Chronicles 5, 6, and 7
 
-Chronicles registers only *the half-tribe of Manasseh* east of the Jordan here (western Manasseh and Machir's line
-wait until 1 Chronicles 7:14–19). Joining Reuben and Gad in a 44,760-strong army, they cry to God in battle and defeat
+In chapter 5 Chronicles registers only *the half-tribe of Manasseh* east of the Jordan. Joining Reuben and Gad in a 44,760-strong army, they cry to God in battle and defeat
 [[The Hagrites]], *Jetur*, *Naphish*, and *Nodab* *because they put their trust in him* and *because the war was of
 God* (5:18–22). They increase *from Bashan to Baal Hermon, Senir, and Mount Hermon* under seven *mighty men of valor,
 famous men* (*Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel*, 5:23–24). Then all three eastern groups
 trespass against *the God of their fathers*, play the prostitute after foreign gods, and are carried away by Pul and
-Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). In 1 Chronicles 6:61–62, 70–71 both halves of Manasseh contribute Levitical cities: western half-Manasseh supplies *Aner* and *Bileam* (in Joshua 21:25's *Taanach* and duplicate *Gath Rimmon* slots) to the rest of Kohath (6:61, 70), while eastern *Manasseh in Bashan* supplies *Golan in Bashan* and *Ashtaroth* (in Joshua 21:27's *Be Eshterah* slot) to Gershom (6:62, 71). See [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]], and
-[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:18–26; 6:61–62, 70–71.
+Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). In 1 Chronicles 6:61–62, 70–71 both halves of Manasseh contribute Levitical cities: western half-Manasseh supplies *Aner* and *Bileam* (in Joshua 21:25's *Taanach* and duplicate *Gath Rimmon* slots) to the rest of Kohath (6:61, 70), while eastern *Manasseh in Bashan* supplies *Golan in Bashan* and *Ashtaroth* (in Joshua 21:27's *Be Eshterah* slot) to Gershom (6:62, 71).
+
+Chapter 7:14–19 (now ingested) gives Manasseh's main Machirite genealogy, introducing details absent from the Torah and rearranging Numbers 26:29–33 and Joshua 17:1–6's six-clan tree: an unnamed *concubine the Aramitess* bears both *Asriel* (Gilead's son in Numbers 26:31) and [[Machir (son of Manasseh)]] *the father of Gilead* (7:14); Machir marries into Benjamin's *Huppim and Shuppim* (*Maacah*, who names *Peresh*, 7:15–16); [[Zelophehad]] is called *the second* with unnamed daughters (*Hepher* omitted, 7:15); *Ulam*'s son *Bedan* shares the rare name of 1 Samuel 12:11's deliverer (7:17); *His sister Hammolecheth* bears *Ishhod*, *Abiezer* (Gideon's clan), and *Mahlah* (7:18); and *Shechem* becomes a son of *Shemida* rather than his brother (7:19; *Helek* and *Hepher* absent). See [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], [[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]], and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:18–26; 6:61–62, 70–71; 7:14–19.
 
 ## Timeline / key events
 
@@ -333,6 +334,8 @@ Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to 
 - Eastern half-tribe fights the Hagrites with Reuben and Gad, expands from Bashan to Hermon under seven famous heads,
   then trespasses and is deported to Assyria *to this day* — 1 Chronicles 5:18–26,
   [[Reuben, Gad, and the Half-Tribe of Manasseh]]
+- Machirite genealogy: Aramean concubine bearing Asriel and Machir, Zelophehad's daughters, Bedan, Hammolecheth, and
+  Shemida — 1 Chronicles 7:14–19, [[Issachar, Benjamin, Naphtali, and Manasseh]]
 
 ## Appears in
 
@@ -404,6 +407,8 @@ Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to 
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:61–62, 70–71; western half-Manasseh
   contributes *Aner* and *Bileam* to Kohath; eastern *Manasseh in Bashan* contributes *Golan* and
   *Ashtaroth* to Gershom.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14–19; Aramean concubine bearing
+  Asriel and Machir, Zelophehad, Bedan, Hammolecheth, and Shemida.
 
 ## Related people
 

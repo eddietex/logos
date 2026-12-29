@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### Manasseh's Aramean concubine — 1 Chronicles 7:14
+
+In Manasseh's Machirite genealogy, *Asriel* and *Machir the father of Gilead* are borne by *his
+concubine the Aramitess* (1 Chronicles 7:14). Chronicles alone records Aramean maternal ancestry at
+the founding of Gilead, without censure — five chapters after recording that *Geshur and Aram took
+the towns of Jair* in Gilead (2:23). See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
+stored WEB 1 Chronicles 2:23; 7:14.
+
 ### *Geshur and Aram took the towns of Jair* — 1 Chronicles 2:23
 
 Aram's first appearance in Chronicles as a power and not a son of Shem (1:17): *Geshur and Aram took the towns of Jair
@@ -261,6 +270,8 @@ WEB Jeremiah 35:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Syrians*
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17; Shem's fifth son, with no heading for his own sons
 - [[The Clans of Hezron]] — 1 Chronicles 2:23; with Geshur, takes the towns of Jair.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14; Manasseh's *concubine the
+  Aramitess*, mother of Asriel and Machir.
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·

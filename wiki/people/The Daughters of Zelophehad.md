@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### In 1 Chronicles 7:15, 18
+
+Chronicles reduces the five sisters to four anonymous words inside Manasseh's genealogy: *The name
+of the second was Zelophehad; and Zelophehad had daughters* (1 Chronicles 7:15). None of the five
+names (*Mahlah, Noah, Hoglah, Milcah, Tirzah*) appears in verse 15 — yet three verses later,
+*Mahlah* appears as one of three children borne by *Hammolecheth* (*Ishhod, Abiezer, and Mahlah*,
+7:18). The difference is flagged without equating the two placements. See
+[[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
+stored WEB 1 Chronicles 7:15, 18.
+
 ### Manasseh’s inheritance — Joshua 17:1–13
 
 Mahlah, Noah, Hoglah, Milcah, and Tirzah appeal together to Eleazar, Joshua, and the princes (3–4).
@@ -43,12 +54,16 @@ is not the city. Their petition follows the census in Numbers 27:1–11.
 ## Timeline / key events
 
 - Numbers 26 — recorded in the second census.
+- 1 Chronicles 7:15 — remembered anonymously in Manasseh's genealogy (*and Zelophehad had
+  daughters*) — [[Issachar, Benjamin, Naphtali, and Manasseh]].
 
 ## Appears in
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[The Marriage of the Daughters of Zelophehad]] — Numbers 36:1–13.
 - [[The Petition of Zelophehad's Daughters]] — Numbers 27:1–11.
 - [[The Second Census]] — Numbers 26:1–65.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:15; *and Zelophehad had
+  daughters* (unnamed; compare *Mahlah* at 7:18).
 
 ## Related people
 - [[Zelophehad]]

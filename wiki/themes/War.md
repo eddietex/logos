@@ -1706,6 +1706,18 @@ hands the same tribes over to Assyria. See [[Reuben, Gad, and the Half-Tribe of 
 [[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
 5:10, 18–26.
 
+### Tribal musters of Issachar and Benjamin — 1 Chronicles 7:2, 4–5, 7, 9, 11
+
+Chapter 7 turns the genealogies of [[Issachar]] and [[Benjamin]] into military rolls of *mighty men
+of valor* and *bands of the army for war*. Issachar's Tola branch numbers 22,600 *in the days of
+David* (7:2), Uzzi's descendants through Izrahiah field 36,000 *for they had many wives and sons*
+(7:4), and *all the families of Issachar* number 87,000 (7:5). Benjamin's three branches — Bela
+(22,034), Becher (20,200), and Jediael (17,200 *who were able to go out in the army for war*) —
+total 59,434 warriors (7:7, 9, 11), with no battle narrated and no divine name spoken across 7:1–19.
+See [[Issachar, Benjamin, Naphtali, and Manasseh]] and
+[[David's Census - 2 Samuel 24 and 1 Chronicles 21.1-22.1]]. Source: stored WEB 1 Chronicles
+7:1–11.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2021,6 +2033,9 @@ hands the same tribes over to Assyria. See [[Reuben, Gad, and the Half-Tribe of 
   five hundred men strike *the remnant of the Amalekites who escaped* at Mount Seir.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:10, 18–22; Reuben defeats [[The Hagrites]] under
   Saul; 44,760 eastern warriors win massive plunder when they cry to God, *because the war was of God*.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:2, 4–5, 7, 9, 11; Issachar's
+  musters (22,600 *in the days of David*, 36,000, 87,000) and Benjamin's 59,434 *mighty men of
+  valor*.
 
 ## Related themes
 

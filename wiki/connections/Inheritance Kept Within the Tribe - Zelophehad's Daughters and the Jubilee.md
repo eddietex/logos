@@ -7,6 +7,7 @@ tags: [connection]
 
 ## Passages involved
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:15, 18.
 
 - [[The Petition of Zelophehad's Daughters]] — Numbers 27:1–11.
 - [[The Marriage of the Daughters of Zelophehad]] — Numbers 36:1–13.
@@ -15,13 +16,17 @@ tags: [connection]
 
 ## Analysis
 
-### Manasseh’s allotment
+### Manasseh’s allotment and Chronicles' summary
 
 Joshua 17:3–6 records the sisters receiving their inheritance under the earlier command. It does not
 repeat or rescind the marriage restriction described above. The narrative moves from the legal
-provision to allocation.
+provision to allocation. Later, 1 Chronicles 7:15 compresses the entire episode to one clause —
+*The name of the second was Zelophehad; and Zelophehad had daughters* — omitting Hepher and all
+five sisters' names, while 7:18 places a *Mahlah* (the name of Zelophehad's eldest daughter in
+Numbers 26:33) among the children of *Hammolecheth*. See
+[[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]].
 
-Source: stored WEB Joshua 17:1–13.
+Source: stored WEB Joshua 17:1–13; 1 Chronicles 7:15, 18.
 
 Numbers 27 protects a sonless man's inheritance through his daughters. Numbers 36 asks
 what happens to the tribal allotment when those inheriting daughters marry into another

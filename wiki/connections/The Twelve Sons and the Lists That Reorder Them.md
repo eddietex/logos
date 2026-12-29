@@ -9,6 +9,7 @@ tags: [connection]
 - [[Moses Blesses the Tribes]] — Deuteronomy 33:1–29.
 
 - [[The Second Census]] — Numbers 26:28–37, 57–62.
+- [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19 (Issachar, Benjamin's first genealogy, Naphtali's single verse ending *and the sons of Bilhah*, and Manasseh; Dan and Zebulun omitted as tribal headings).
 
 - **Genesis 29:31–30:24; 35:16–18** — the births, in the order they happen: eleven sons and a daughter
   in Paddan Aram, and Benjamin on the road to Ephrath
@@ -163,15 +164,20 @@ sequence narrated in Genesis 29:31–30:24 and 35:16–18 rather than to any lat
 2026-10-30: this page earlier said Levi was excluded because it has no land and no army; Numbers 1
 gives tabernacle service as the reason.* See [[The Census in the Wilderness of Sinai]].
 
-### 1 Chronicles 2:1–2 — Dan moved forward
+### 1 Chronicles 2:1–2 and 7:1–19 — Dan moved forward, and Dan and Zebulun without headings
 
 *These are the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun, Dan, Joseph, Benjamin, Naphtali, Gad,
 and Asher.* Leah's six in birth order, as Genesis 35:23; then Bilhah's Dan ahead of Rachel's two, and Bilhah's Naphtali
 after them; then Zilpah's two. The wiki has met no other list in this order, and Chronicles does not explain it. The
 genealogies that follow use yet another order — Judah, Simeon, Reuben, Gad, half Manasseh, Levi, Issachar, Benjamin,
-Naphtali, Manasseh, Ephraim, Asher, Benjamin again (2:3–8:40) — and give nothing to Dan or Zebulun. Joseph has no
-genealogy under his own name; 5:1–2 ([[Reuben, Gad, and the Half-Tribe of Manasseh]]) explains that the birthright went
-to his sons and the leadership to Judah, *and the genealogy is not to be listed according to the birthright*. That
-7:12 keeps a trace of Dan in *Hushim* (compare Genesis 46:23) is a reading reported, not adopted. See
-[[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–2. Hebrew WLC (OpenScriptures
-morphhb), all 39 files, 2026-12-14.
+Naphtali, Manasseh, Ephraim, Asher, Benjamin again (2:3–8:40) — and give no dedicated heading to Dan or Zebulun.
+Joseph has no genealogy under his own name; 5:1–2 ([[Reuben, Gad, and the Half-Tribe of Manasseh]]) explains that the
+birthright went to his sons and the leadership to Judah, *and the genealogy is not to be listed according to the
+birthright*. Chapter 7:1–19 ([[Issachar, Benjamin, Naphtali, and Manasseh]], now ingested) moves directly from
+Issachar (7:1–5) to Benjamin's first genealogy (7:6–12, omitting Zebulun), closes Benjamin on *Shuppim, Huppim, the
+sons of Ir, Hushim, and the sons of Aher* (7:12), gives Naphtali a single verse ending *and the sons of Bilhah* (7:13,
+echoing Genesis 46:25), and turns to Manasseh (7:14–19). Both the reading that 7:12's *Hushim* (compare Genesis 46:23)
+preserves a vestige of Dan before *the sons of Bilhah* and the proposal that 7:6–12 originally belonged to Zebulun are
+reported, not adopted. See [[The Sons of Israel and the Line to David]] and
+[[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]]. Source: stored WEB
+1 Chronicles 2:1–17; 5:1–2; 7:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
