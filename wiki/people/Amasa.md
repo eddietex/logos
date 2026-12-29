@@ -91,8 +91,10 @@ resolved. The father's name is one name in two spellings, as 1 Kings 2:5, 32 sho
 by one letter, *resh* for *mem*. Inside Chronicles, *the Ishmaelite* points back to Ishmael's twelve, given as sons of
 Abraham at 1:29–31; the gentilic is used once more in the book, of *Obil the Ishmaelite* (27:30). That *the Israelite*
 is an odd title for a man of Israel, and so Chronicles' reading may be original, is a preference some interpreters
-state; it is reported, not adopted. 2:17 is the last verse of 1 Chronicles to name him; whether the *Amasai* of 12:18 is
-he is not settled. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+state; it is reported, not adopted. 2:17 is the last verse of 1 Chronicles to name him; whether [[Amasai (chief of the thirty)]]
+(*Amasai*, 12:18, [[Those Who Came to David at Ziklag]]) is the same man is not settled, and the
+wiki keeps them on separate pages. See [[The Sons of Israel and the Line to David]]. Source: stored
+WEB 1 Chronicles 2:1–17; 12:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 - Set by Absalom over the army in Joab's place — 2 Samuel 17:25, [[David at Mahanaim]]
@@ -112,6 +114,8 @@ he is not settled. See [[The Sons of Israel and the Line to David]]. Source: sto
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:32; not present; *Amasa the son of Jether, captain of the army of
   Judah*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:17; son of Abigail and *Jether the Ishmaelite*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:18 (comparison: [[Amasai (chief of the thirty)]]
+  bears a similar name; whether he is identical with Amasa is unstated and left open).
 
 ## Related people
 - [[Absalom]] — who appoints him (17:25)
@@ -121,6 +125,8 @@ he is not settled. See [[The Sons of Israel and the Line to David]]. Source: sto
 - [[Abishai]] and [[Asahel]] — his cousins
 - [[David]] — his uncle by Chronicles' genealogy (1 Chronicles 2:16–17)
 - [[Abner]] — the other captain Joab killed, named with him in 1 Kings 2:5, 32
+- [[Amasai (chief of the thirty)]] — Spirit-endowed chief of the thirty in 1 Chronicles 12:18;
+  relation to Amasa left open
 
 ## Themes associated
 - [[War]]

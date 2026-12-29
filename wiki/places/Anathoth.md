@@ -28,14 +28,17 @@ march, *You poor Anathoth!* (Isaiah 10:30, WEB checked). See [[Abiathar Banished
 
 *Abiezer the Anathothite* is among the Thirty (2 Samuel 23:27;
 [[The Mighty Men Who Strengthened David]], 1 Chronicles 11:28), and captain of the ninth month,
-*of the Benjamites*, in Chronicles (1 Chronicles 27:12, stored WEB, not yet ingested). Anathoth is
+*of the Benjamites*, in Chronicles (1 Chronicles 27:12, stored WEB, not yet ingested);
+[[Those Who Came to David at Ziklag]] (1 Chronicles 12:3) also lists *Jehu the Anathothite* among
+Saul's Benjamite relatives who rally to fugitive [[David]] at [[Ziklag]]. Anathoth is
 a Levite city of Benjamin (Joshua 21:18). Twenty-nine verses
 after naming *Allemeth* and *Anathoth* as Benjamin's Aaronite cities (1 Chronicles 6:60), Chronicles lists *Anathoth,
 and Alemeth* as the last two *sons of Becher* in Benjamin's genealogy (1 Chronicles 7:8,
 [[Issachar, Benjamin, Naphtali, and Manasseh]]) — town names appearing as personal/clan names, recorded without
 collapsing the Benjamite ancestor and the city. See [[David's Mighty Men]],
-[[The Mighty Men Who Strengthened David]], and [[The Thirty]]. Source: stored WEB
-Joshua 21:18; 2 Samuel 23:27; 1 Chronicles 6:60; 7:8; 11:28; 27:12.
+[[The Mighty Men Who Strengthened David]], [[Those Who Came to David at Ziklag]], and
+[[The Thirty]]. Source: stored WEB Joshua 21:18; 2 Samuel 23:27; 1 Chronicles 6:60; 7:8; 11:28;
+12:3; 27:12.
 
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:27; *Abiezer the Anathothite*.
@@ -46,6 +49,8 @@ Joshua 21:18; 2 Samuel 23:27; 1 Chronicles 6:60; 7:8; 11:28; 27:12.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:8 (homonym/clan notice: *Anathoth*
   listed beside *Alemeth* among *the sons of Becher* in Benjamin).
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:28; *Abiezer the Anathothite*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:3; *Jehu the Anathothite* among Saul's
+  Benjamite relatives joining David at Ziklag.
 
 ## Related places
 - [[Shiloh]] — where the request is made; and where the word against Eli's house was spoken, fulfilled when Abiathar

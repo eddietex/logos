@@ -119,6 +119,14 @@ Gibeon from Benjamin's priestly cities against Joshua 21:17.) See
 Source: stored WEB 1 Chronicles 6:60; 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Samuel 21:1–6; Joshua
 21:17.
 
+### *Ishmaiah the Gibeonite* — 1 Chronicles 12:4
+
+In [[Those Who Came to David at Ziklag]], *Ishmaiah the Gibeonite, a mighty man among the thirty
+and a leader of the thirty* (12:4) is named among the Benjamite-headed warriors who rally to
+fugitive [[David]] at [[Ziklag]] — notable because neither 2 Samuel 23:8–39 nor 1 Chronicles
+11:10–47 lists him in [[The Thirty]]. See [[Those Who Came to David at Ziklag]] and [[The Thirty]].
+Source: stored WEB 1 Chronicles 12:1–4.
+
 ## Appears in
 
 - [[Sheba's Revolt]] — 2 Samuel 20:8; *the great stone which is in Gibeon*, where Joab kills Amasa.
@@ -141,6 +149,8 @@ Source: stored WEB 1 Chronicles 6:60; 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Sa
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:35–39; seat of [[Jeiel (father of Gibeon)]] and
   *Maacah*, repeating Saul's lineage directly ahead of Mount Gilboa (against Samuel's
   [[Gibeah (Benjamin)]]).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:4; *Ishmaiah the Gibeonite, a mighty man
+  among the thirty and a leader of the thirty* joins David at Ziklag.
 
 ## Related places
 - [[Chephirah]]

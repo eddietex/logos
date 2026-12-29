@@ -15,6 +15,10 @@ tags: [connection]
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:19, 31; chief gatekeeper *Shallum the son of
   Kore, the son of Ebiasaph, the son of Korah* and *the Korahites* guard the sanctuary thresholds,
   and Shallum's firstborn *Mattithiah* holds the office of trust over pan-baked offerings.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:6 *(open identification)*; *Elkanah,
+  Isshiah Azarel, Joezer, and Jashobeam, the Korahites* join David at Ziklag inside the
+  Benjamite-headed roster (whether Levitical Korahites or Judahite Korahites from 1 Chronicles 2:43
+  is not stated).
 
 ## Analysis
 
@@ -45,4 +49,8 @@ deaths in the rebellion narrative. In [[The Levites and the Singers]] (1 Chronic
 of Korah* (compare Exodus 6:24's *Abiasaph*), Korah's line yields both the prophet [[Samuel]] and
 David's central Kohathite chief musician [[Heman (son of Joel)]] (alongside the Korahite psalms
 and the temple gatekeepers and bakers of [[Those Who Dwelt in Jerusalem]], 1 Chronicles 9:19, 31).
-Source: stored WEB 1 Chronicles 6:22–28, 33–38; 9:19, 31.
+In [[Those Who Came to David at Ziklag]] (1 Chronicles 12:6), five *Korahites* (*Elkanah, Isshiah
+Azarel, Joezer, and Jashobeam*) also rally to fugitive David at Ziklag within a list headed by
+Saul's Benjamite relatives; whether they belong to Levi's Korahite clan (with *Elkanah* echoing
+Exodus 6:24 and 1 Chronicles 6:23–27) or to Judah's *Korah* son of Hebron (1 Chronicles 2:43) is
+unstated and kept open. Source: stored WEB 1 Chronicles 2:43; 6:22–28, 33–38; 9:19, 31; 12:6.

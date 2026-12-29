@@ -16,6 +16,10 @@ tags: [connection]
 - [[The Fleece]] — **Judges 6:34** — *But Yahweh's Spirit came on Gideon, and he blew a trumpet* (stored WEB). A
   different verb, kept here for contrast.
 - [[Samson's Riddle]] — **Judges 14:6, 19** — *Yahweh's Spirit came mightily on him* (stored WEB); the verb *ṣālaḥ*, kept here for contrast.
+- [[Those Who Came to David at Ziklag]] — **1 Chronicles 12:18** *(WLC 12:19)* — *Then the Spirit
+  came on Amasai, who was chief of the thirty, and he said, "We are yours, David, and on your side,
+  you son of Jesse. Peace, peace be to you, and peace be to your helpers; for your God helps you."*
+  (stored WEB). Kept here for comparison as the first divine Spirit-endowment in 1 Chronicles.
 
 ## Analysis
 
@@ -82,5 +86,16 @@ prophesying, by men sent *to seize David* and then by the king who sent them. As
 hostile errand into prophecy; the further parallels are on
 [[Falling Down Under the Spirit - Balaam and Saul at Naioth]]. The clause again shows nothing about the man's
 standing: Saul has been rejected (15:23) and an evil spirit was on him fifteen verses earlier (19:9). See
-[[Saul Among the Prophets at Naioth]]. Source: stored WEB 1 Samuel 15:23; 19:9, 18–24; Numbers 24:2. Hebrew WLC
-(OpenScriptures morphhb), 2026-11-28.
+[[Saul Among the Prophets at Naioth]]. ### 1 Chronicles 12:18 — *the Spirit came on Amasai*
+
+In [[Those Who Came to David at Ziklag]] (1 Chronicles 12:18; WLC 12:19), the WEB uses the same
+English wording (*Then the Spirit came on Amasai, who was chief of the thirty*) for the first of
+only two occurrences of *the Spirit* in stored WEB 1 Chronicles (the second is 28:12, *the plans of
+all that he had by the Spirit*). As noted above for Judges 6:34, the WEB's *came on* covers more
+than one Hebrew verb; no new WLC check was run for 1 Chronicles 12:18 in this pass, so the Hebrew
+verb is not asserted here. What follows is distinct from Othniel, Gideon, and Jephthah alike: the
+Spirit falls on a warrior at the moment of David's suspicion (12:17) and produces not a battle-cry
+or vow but an oracle of allegiance and threefold *peace* (*We are yours, David, and on your side,
+you son of Jesse. Peace, peace be to you, and peace be to your helpers; for your God helps you*),
+uniting Benjamin and Judah to David's fugitive band. See [[Amasai (chief of the thirty)]]. Source:
+stored WEB 1 Chronicles 12:16–18; 28:12 (verified 2026-12-28).

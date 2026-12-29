@@ -74,6 +74,9 @@ stored WEB Joshua 18:28; 1 Samuel 9:3; 31:13; 2 Samuel 21:12–14. Hebrew WLC (O
   14:51), with a *Kish* also named among [[Jeiel (father of Gibeon)]]'s sons (beside *Ner* in 9:36)
   — 1 Chronicles 8:30, 33, [[The Sons of Benjamin and the House of Saul]]; 9:36, 39,
   [[Saul's Line at Gibeon]].
+- Named in Chronicles' flashback heading *while he was a fugitive from Saul the son of Kish* (sole
+  narrative mention of Kish in 1 Chronicles) — 1 Chronicles 12:1,
+  [[Those Who Came to David at Ziklag]].
 
 ## Appears in
 - [[Saul Comes to the Seer]] — 1 Samuel 9:1–5; the father of the lost donkeys.
@@ -86,6 +89,8 @@ stored WEB Joshua 18:28; 1 Samuel 9:3; 31:13; 2 Samuel 21:12–14. Hebrew WLC (O
 - [[Saul's Line at Gibeon]] — 1 Chronicles 9:36, 39; *Kish* listed beside *Ner* among
   [[Jeiel (father of Gibeon)]]'s ten sons (9:36), and *Ner became the father of Kish. Kish became
   the father of Saul* (9:39).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1; *while he was a fugitive from Saul the
+  son of Kish* (sole narrative mention in 1 Chronicles).
 
 ## Related people
 - [[Saul]] — his son

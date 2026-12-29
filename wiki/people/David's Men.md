@@ -99,8 +99,8 @@ Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
 *David and his men passed on in the rear with Achish* (29:2). The Philistine princes call them *these Hebrews* (29:3),
 and Achish, sending them home, calls them *the servants of your lord who have come with you* (29:10), still Saul's men
-in his eyes. They rise early with David and leave at first light for the land of the Philistines (29:11). 1 Chronicles
-12:19–22 (WEB checked; not yet ingested) adds that men of Manasseh joined David on the way to Ziklag. See
+in his eyes. They rise early with David and leave at first light for the land of the Philistines (29:11). [[Those Who Came to David at Ziklag]] (1 Chronicles 12:19–22, now ingested) adds that seven
+Manassite *captains of thousands* joined David on the way to Ziklag. See
 [[The Philistines Send David Away]] and [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
 Source: stored WEB 1 Samuel 29:1–11. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
@@ -167,6 +167,24 @@ they bring, calling it *the blood of the men who risked their lives to go* (23:1
 [[The Thirty]], and [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB 1 Samuel
 22:1–2; 2 Samuel 23:8–39.
 
+### Reframed in Chronicles as an all-Israel *great army, like God's army* — 1 Chronicles 12:1–22
+
+Having skipped 1 Samuel 22–30 before Saul's death (ch. 10), Chronicles flashes back in
+[[Those Who Came to David at Ziklag]] to portray David's fugitive following at [[Ziklag]] and *the
+stronghold in the wilderness* in markedly different terms from 1 Samuel's four hundred distressed,
+indebted, and bitter men (22:2) and six hundred Ziklag veterans (27:2; 30:9–10). Here four waves
+of tribal warriors rally to him: twenty-three named Benjamite-headed ambidextrous bowmen and
+slingers at Ziklag (12:1–7), eleven lion-faced, gazelle-swift Gadite captains crossing the flooded
+Jordan in the first month (12:8–15), men of Benjamin and Judah led by the Spirit-filled
+[[Amasai (chief of the thirty)]] whom David makes *captains of the band* (12:16–18), and seven
+Manassite *captains of thousands* who join him on the return from Aphek and help him *against the
+band of rovers* (12:19–21). **Scale tension recorded without reconciling:** where 1 Samuel 27:2
+and 30:9–10 hold David's Ziklag band to *six hundred men*, 1 Chronicles 12:22 summarizes *from day
+to day men came to David to help him, until there was a great army, like God's army*. See
+[[Those Who Came to David at Ziklag]], [[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]],
+and [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]]. Source: stored WEB
+1 Samuel 22:2; 27:2; 30:9–10; 1 Chronicles 12:1–22.
+
 ## Timeline / key events
 
 - About four hundred gather to David at the cave of Adullam — 1 Samuel 22:2
@@ -196,8 +214,15 @@ they bring, calling it *the blood of the men who risked their lives to go* (23:1
 - Swear the king will not go out to battle again, *that you don't quench the lamp of Israel*; four of them kill the sons of the giant — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
 - Named: the Three, Abishai, Benaiah, and the Thirty; three break through to bring water from Bethlehem —
   2 Samuel 23:8–39, [[David's Mighty Men]]
+- Reframed in Chronicles' flashback as inter-tribal warriors (Benjamites, Gadites, Benjamin/Judah
+  under [[Amasai (chief of the thirty)]], and seven Manassite captains) rallying daily at Ziklag
+  and the wilderness stronghold *until there was a great army, like God's army* — 1 Chronicles
+  12:1–22, [[Those Who Came to David at Ziklag]]
 
 ## Appears in
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; *his helpers in war*, *captains of
+  the band*, and daily arrivals growing into *a great army, like God's army* (scale tension against
+  1 Samuel's 600 men flagged).
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *the mighty men whom David had*; *the three mighty men did these things*;
   *thirty-seven in all*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17–22; *the men of David swore to him*; *by the hand of his servants*.

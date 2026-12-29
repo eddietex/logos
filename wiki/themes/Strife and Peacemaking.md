@@ -658,6 +658,18 @@ of Ammon behind it and Gedaliah refusing to believe the warning (Jeremiah 40:14�
 Kings is Judahite against Judahite. See [[Gedaliah Governor of Judah]] and [[Gedaliah at Mizpah - 2 Kings 25.22-26 and Jeremiah 40.7-43.7]].
 Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 40:14–16 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *If you have come peaceably … Peace, peace be to you* — 1 Chronicles 12:17–18
+
+In [[Those Who Came to David at Ziklag]], suspicion between a fugitive from Judah and arriving men
+of Benjamin and Judah is met head-on at the threshold of *the stronghold*. David steps out and
+offers union on a single condition: *"If you have come peaceably to me to help me, my heart will be
+united with you; but if you have come to betray me to my adversaries, since there is no wrong in my
+hands, may the God of our fathers see this and rebuke it"* (12:17). Under *the Spirit*,
+[[Amasai (chief of the thirty)]] answers with a threefold blessing of peace — *"Peace, peace be to
+you, and peace be to your helpers; for your God helps you"* (12:18) — and David receives them as
+*captains of the band*. See [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]]. Source:
+stored WEB 1 Chronicles 12:16–18.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -883,6 +895,9 @@ Source: stored WEB 2 Kings 25:22–26. WEB Jeremiah 40:14–16 checked at bible-
 - [[Elah, Zimri, and Omri]] — 1 Kings 16:21–22; *half of the people followed Tibni … and half followed Omri*.
 - [[Jehoshaphat King of Judah]] — 1 Kings 22:44; *Jehoshaphat made peace with the king of Israel*.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:23–25; the governor killed by one of the captains he swore to.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17–18; David's threshold test (*If you
+  have come peaceably to me to help me, my heart will be united with you*) answered by Amasai's
+  Spirit-spoken threefold *Peace, peace be to you, and peace be to your helpers*.
 
 ## Related themes
 

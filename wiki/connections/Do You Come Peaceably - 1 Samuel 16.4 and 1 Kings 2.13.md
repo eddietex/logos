@@ -12,6 +12,11 @@ tags: [connection]
   sacrifice to Yahweh."* Stored WEB.
 - [[The Death of Adonijah]] — **1 Kings 2:13** — *Then Adonijah the son of Haggith came to Bathsheba the mother of
   Solomon. She said, "Do you come peaceably?" He said, "Peaceably."* Stored WEB.
+- [[Those Who Came to David at Ziklag]] — **1 Chronicles 12:17–18** *(comparison; stored WEB)* —
+  David goes out to meet arriving men of Benjamin and Judah: *"If you have come peaceably to me to
+  help me, my heart will be united with you"* (12:17); [[Amasai (chief of the thirty)]] answers
+  under the Spirit: *"Peace, peace be to you, and peace be to your helpers; for your God helps
+  you."* (12:18).
 
 ## Analysis
 
@@ -54,5 +59,15 @@ it, *wəyēhûʾ bāʾ ḇaššaʿar*, *as Jehu entered in at the gate*. So the 
 only in 1 Samuel 16:4 and 1 Kings 2:13 — and 9:31 belongs to the chapter's *hăšālôm* (9:11, 17–22). The scene has the
 shape of these two all the same: a visitor arriving at a change of king, asked at the threshold whether his coming is
 peace. Samuel answers *Peaceably*; Adonijah answers *Peaceably*; Jehu does not answer. See [[The Death of Jezebel]] and
-[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. Source: stored WEB 1 Samuel 16:4; 1 Kings 2:13;
-2 Kings 9:31. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+[[Is It Well - 2 Samuel 18.29-32, 2 Kings 4.26, and 2 Kings 9.17-22]]. ### 1 Chronicles 12:17–18 — conditional threshold test at the stronghold
+
+In [[Those Who Came to David at Ziklag]], David faces arriving men of [[Benjamin]] and [[Judah]]
+at *the stronghold* with the same threshold-of-kingship shape, cast as a conditional rather than a
+question: *"If you have come peaceably to me to help me, my heart will be united with you; but if
+you have come to betray me to my adversaries, since there is no wrong in my hands, may the God of
+our fathers see this and rebuke it"* (12:17). The WLC count above (*šālōm bōʾeḵā* only at 1 Samuel
+16:4 and 1 Kings 2:13) is untouched; unlike Samuel's and Adonijah's single-word *Peaceably*, the
+Spirit-endowed [[Amasai (chief of the thirty)]] answers with a threefold blessing of peace
+(*"Peace, peace be to you, and peace be to your helpers; for your God helps you"*, 12:18), and
+David receives them at once as *captains of the band*. Source: stored WEB 1 Chronicles 12:16–18
+(verified 2026-12-28).

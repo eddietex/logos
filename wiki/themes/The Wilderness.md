@@ -324,6 +324,16 @@ wilderness of Damascus* (19:15), with work to do. See [[Elijah at Horeb]] and
 [[Forty Days and Forty Nights - The Flood, Sinai, Horeb, and the Wilderness]]. Source: stored WEB Genesis 21:14;
 Numbers 14:34; 1 Kings 19:4–15.
 
+### *The stronghold in the wilderness* — 1 Chronicles 12:8, 16
+
+In [[Those Who Came to David at Ziklag]], the wilderness returns as the unnamed crucible of David's
+fugitive kingdom: eleven lion-faced, gazelle-swift Gadites join David *in the stronghold in the
+wilderness* (12:8), and men of Benjamin and Judah come to him at *the stronghold* (12:16), where
+*the Spirit* comes on [[Amasai (chief of the thirty)]] to bind them to David in peace. Chronicles
+never names which wilderness stronghold this is (compare [[Adullam]], Ziph, and En Gedi in 1 Samuel
+22–24 and 1 Chronicles 11:15–16); what matters is that even in wilderness exile, the tribes are
+already gathering around God's chosen king. Source: stored WEB 1 Chronicles 11:15–16; 12:8, 16–18.
+
 ## Key passages
 - [[David at Mahanaim]] — 2 Samuel 17:29; *The people are hungry, and weary, and thirsty in the wilderness*.
 - [[Ziba and Shimei]] — 2 Samuel 16:2, 14; *those who are faint in the wilderness*; *came weary*.
@@ -392,6 +402,9 @@ Numbers 14:34; 1 Kings 19:4–15.
 - [[The Twelve Spies]] — Numbers 13:3, 21, 26; Paran and Zin
 - [[The People Refuse the Land]] — Numbers 14:25–35; the wilderness as a sentence
 - [[Elijah at Horeb]] — 1 Kings 19:4, 8, 15; a day into the wilderness to die; forty days to Horeb; *the wilderness of Damascus*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:8, 16–18; *the stronghold in the
+  wilderness* (unnamed), where eleven Gadites and men of Benjamin and Judah rally to fugitive David
+  and *the Spirit* comes on Amasai.
 
 ## Related themes
 

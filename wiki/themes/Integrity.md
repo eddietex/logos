@@ -397,6 +397,17 @@ simply part of the order. Chronicles has *The men did the work faithfully*, and 
 Source: stored WEB 2 Kings 12:15; 22:7. WEB 2 Chronicles 34:12 checked at bible-api.com (`translation=web`),
 2026-12-14.
 
+### *No wrong in my hands* and not fighting Saul — 1 Chronicles 12:17, 19
+
+In [[Those Who Came to David at Ziklag]], David stakes his meeting with arriving men of Benjamin
+and Judah on clean hands: *"since there is no wrong in my hands, may the God of our fathers see
+this and rebuke it"* (12:17), echoing his En Gedi protestation to Saul (*there is neither evil nor
+disobedience in my hand*, 1 Samuel 24:11–15). Two verses later Chronicles underlines David's
+non-participation against Saul at Aphek — dropping 1 Samuel 29:8's ambiguous protest and stating
+flatly *but they didn't help them; for the lords of the Philistines sent him away after
+consultation* (12:19). See [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
+Source: stored WEB 1 Samuel 24:11–15; 29:8; 1 Chronicles 12:17, 19.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -545,6 +556,9 @@ Source: stored WEB 2 Kings 12:15; 22:7. WEB 2 Chronicles 34:12 checked at bible-
 - [[The Death of Ahab]] — 1 Kings 22:34; *drew his bow at random*, *lətummô*, *in his simplicity*.
 - [[Joash Repairs the Temple]] — 2 Kings 12:15; *they didn't demand an accounting … for they dealt faithfully*.
 - [[The Book of the Law Found]] — 2 Kings 22:7; *no accounting … for they dealt faithfully*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17, 19; David appeals to *the God of our
+  fathers* (*since there is no wrong in my hands*), and Chronicles states simply that David and the
+  Manassites *didn't help* the Philistines against Saul.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

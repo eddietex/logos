@@ -576,6 +576,20 @@ occurrences of *my God*** in stored WEB 1 Chronicles — every one of them in Da
 17:25; 21:17; 22:7; 28:20; 29:2, 3, 17). Source: stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:10,
 14, 18–19; 17:25; 21:17; 22:7; 28:20; 29:2–3, 17.
 
+### *The God of our fathers*, *the Spirit*, and *God's army* — 1 Chronicles 12:1–22
+
+In [[Those Who Came to David at Ziklag]], *Yahweh* does not appear once across twenty-two verses
+(returning immediately at 12:23, *according to Yahweh's word*). Instead, *God* (*ʾĕlōhîm* in English
+WEB) enters four times in the second half: David invokes ***the God of our fathers*** (12:17 — the
+sole occurrence of *the God of our fathers* in stored WEB 1 Chronicles, alongside *the God of their
+fathers* at 5:25 and 29:20, and *Yahweh, the God of Abraham, of Isaac, and of Israel, our fathers*
+at 29:18); ***the Spirit*** comes on [[Amasai (chief of the thirty)]] (12:18 — the first of only
+two occurrences of *the Spirit* in 1 Chronicles, ahead of 28:12); Amasai names ***your God*** (*for
+your God helps you*, 12:18); and the pericope culminates in ***God's army*** (12:22 — sharing its
+exact English phrase in stored WEB only with Jacob at Mahanaim, Genesis 32:2). See
+[[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Source: stored WEB Genesis 32:2;
+1 Chronicles 5:25; 12:1–23; 28:12; 29:18, 20.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -867,6 +881,9 @@ occurrences of *my God*** in stored WEB 1 Chronicles — every one of them in Da
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10, 14, 18–19; *Yahweh* three times
   and the first of eight occurrences of *My God* in 1 Chronicles (*My God forbid me*, replacing
   2 Samuel 23:17's *Yahweh*).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17–18, 22; *Yahweh* absent; *the God of
+  our fathers* (12:17, sole in 1 Chronicles), *the Spirit* (12:18, first in 1 Chronicles), *your
+  God* (12:18), and *God's army* (12:22, echoing Genesis 32:2).
 
 ## Related themes
 

@@ -150,6 +150,9 @@ is written *yišāy* at 2:12 and *ʾîšay*, with an initial *aleph*, at 2:13, t
 - Seven sons numbered, David the seventh, and two daughters — 1 Chronicles 2:12–16, — [[The Sons of Israel and the Line to David]]
 - Named in Chronicles' verdict transferring Saul's kingdom *over to David the son of Jesse* — 1
   Chronicles 10:14, [[Saul Died for His Trespass]].
+- Honored in [[Amasai (chief of the thirty)]]'s Spirit-inspired pledge of allegiance (*We are
+  yours, David, and on your side, you son of Jesse*) — 1 Chronicles 12:18,
+  [[Those Who Came to David at Ziklag]].
 
 ## Appears in
 - [[David's Last Words]] — 2 Samuel 23:1; not present; *David the son of Jesse says*, the patronymic in David's own mouth.
@@ -168,6 +171,8 @@ is written *yišāy* at 2:12 and *ʾîšay*, with an initial *aleph*, at 2:13, t
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:14; *turned the kingdom over to David the son
   of Jesse*, turning Saul's old hostile patronymic into the narrator's title for Yahweh's chosen
   king.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:18; [[Amasai (chief of the thirty)]]
+  speaks *you son of Jesse* under *the Spirit* as a confession of loyalty and peace.
 
 ## Related people
 - [[King of Moab (of David's time)]] — who keeps him and his wife while David is in the stronghold (22:3–4)

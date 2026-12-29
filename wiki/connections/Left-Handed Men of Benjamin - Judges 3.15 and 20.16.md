@@ -14,6 +14,9 @@ tags: [connection]
   WEB)
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — **Genesis 35:18** — *his father named him Benjamin*
   (stored WEB)
+- [[Those Who Came to David at Ziklag]] — **1 Chronicles 12:2** — *They were armed with bows, and
+  could use both the right hand and the left in slinging stones and in shooting arrows from the bow.
+  They were of Saul's relatives of the tribe of Benjamin.* (stored WEB)
 
 ## Analysis
 
@@ -38,9 +41,10 @@ decide between them:
 
 1. a defect or injury of the right hand;
 2. natural left-handedness, described from the right hand's side;
-3. trained ambidexterity or left-handed fighting, a Benjamite specialty. 1 Chronicles 12:2 describes
-   Benjamite archers who *could use both the right hand and the left in slinging stones and in
-   shooting arrows from the bow* (WEB, checked at bible-api.com; not yet ingested).
+3. trained ambidexterity or left-handed fighting, a Benjamite specialty.
+   [[Those Who Came to David at Ziklag]] (1 Chronicles 12:2, now ingested) describes Benjamite
+   warriors who *could use both the right hand and the left in slinging stones and in shooting arrows
+   from the bow*.
 
 That list is reported, not checked. The narrative point does not depend on it: in 3:15–21 the sword is
 on the *right* thigh (16, 21), where a guard would not look for a weapon, and Ehud draws it with his
@@ -68,3 +72,15 @@ Goliath (17:49), Abigail's *sling out* (25:29), and *not one hair of his head* f
 seven hundred are not mentioned again in the battle; the tribe they fought for is reduced to six hundred
 (20:47). See [[The War Against Benjamin]]. Source: stored WEB Judges 20:16, 47; Hebrew WLC
 (OpenScriptures morphhb), 2026-11-17; 1 Samuel 14:45; 17:49; 25:29 checked at bible-api.com (WEB), 2026-11-17.
+
+### 1 Chronicles 12:2 now ingested — ambidextrous Benjamites rallying to David
+
+[[Those Who Came to David at Ziklag]] (1 Chronicles 12:1–7) extends Benjamin's signature fighting
+skill a third time, now explicitly ambidextrous rather than *restricted in his right hand*, and
+combining *slinging stones* (matching Judges 20:16) with *shooting arrows from the bow*: *They were
+armed with bows, and could use both the right hand and the left in slinging stones and in shooting
+arrows from the bow. They were of Saul's relatives of the tribe of Benjamin* (12:2). In Judges 3,
+left-handed Benjamite skill delivered Israel from Moab; in Judges 20, seven hundred left-handed
+Benjamite slingers fought against all Israel; in 1 Chronicles 12, Saul's own ambidextrous Benjamite
+relatives cross over to strengthen fugitive [[David]] at [[Ziklag]]. Source: stored WEB Judges
+3:15; 20:16; 1 Chronicles 12:1–7 (verified 2026-12-28).

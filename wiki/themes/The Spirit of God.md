@@ -295,6 +295,21 @@ spirit from Yahweh's; it puts the two phrases side by side. See [[Elisha Heals t
 [[The Spirit of Yahweh Will Carry You - 1 Kings 18.12, 2 Kings 2.16, Ezekiel 3.14, and Acts 8.39]]. Source: stored WEB
 Numbers 11:25–26; 1 Kings 18:12; 2 Kings 2:15–16. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
 
+### *The Spirit came on Amasai* — 1 Chronicles 12:18
+
+In [[Those Who Came to David at Ziklag]], *the Spirit* enters 1 Chronicles for the first time — and
+one of only two occurrences in the entire book (alongside 28:12, *the plans of all that he had by
+the Spirit*; contrast Pul's stirred human *spirit* at 5:26 and Saul's *familiar spirit* at 10:13).
+When [[David]] confronts arriving men of Benjamin and Judah at *the stronghold* over whether they
+come in peace or betrayal, *the Spirit came on Amasai, who was chief of the thirty*, moving him to
+speak a rhythmic confession of allegiance and threefold peace: *"We are yours, David, and on your
+side, you son of Jesse. Peace, peace be to you, and peace be to your helpers; for your God helps
+you"* (12:17–18). Chronicles omits 1 Samuel 16:13's Spirit rushing on David at his anointing; here
+the Spirit falls instead on a warrior from the rallying tribes to authenticate David's kingship and
+resolve suspicion into unity. See [[Amasai (chief of the thirty)]] and
+[[The Spirit Came on Him - Balaam, Othniel, and Jephthah]]. Source: stored WEB 1 Chronicles 5:26;
+10:13; 12:16–18; 28:12.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:2; *Yahweh's Spirit spoke by me. His word was on my tongue.*
 - [[Saul Among the Prophets at Naioth]] — 1 Samuel 19:20, 23; *God's Spirit came on Saul's messengers*; *came on him also*.
@@ -332,6 +347,9 @@ Numbers 11:25–26; 1 Kings 18:12; 2 Kings 2:15–16. Hebrew WLC (OpenScriptures
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:21–24; *the spirit* in the council; *Which way did Yahweh's Spirit go from me?*
 - [[Elijah Taken Up to Heaven]] — 2 Kings 2:9–10; *Please let a double portion of your spirit be on me*.
 - [[Elisha Heals the Waters of Jericho]] — 2 Kings 2:15–16; *The spirit of Elijah rests on Elisha*; *Perhaps Yahweh's Spirit has taken him up*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:18; *Then the Spirit came on Amasai, who
+  was chief of the thirty* (first of two occurrences of *the Spirit* in 1 Chronicles), inspiring
+  the declaration of loyalty and threefold peace.
 
 ## Related themes
 

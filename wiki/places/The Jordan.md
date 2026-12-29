@@ -7,6 +7,19 @@ tags: [place]
 
 ## Overview
 
+### Crossed at flood stage by Gadite captains — 1 Chronicles 12:15
+
+In [[Those Who Came to David at Ziklag]], the eleven lion-faced, gazelle-swift captains of
+[[Gad (son of Jacob)]] who join fugitive [[David]] *in the stronghold in the wilderness* are
+remembered as *those who went over the Jordan in the first month, when it had overflowed all its
+banks; and they put to flight all who lived in the valleys, both toward the east and toward the
+west* (12:8, 15). Across all seventeen books stored in the WEB, only Joshua 3:15 / 4:18–19 and
+1 Chronicles 12:15 pair *the Jordan* overflowing *all its banks* with *the first month* — where
+Yahweh cut off the floodwaters for Israel to cross *on dry ground* under Joshua, the Gadites cross
+the flooded river themselves. See [[Those Who Came to David at Ziklag]] and
+[[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]]. Source: stored WEB Joshua
+3:15; 4:18–19; 1 Chronicles 12:8, 15.
+
 ### Levitical cities — 1 Chronicles 6:78
 
 Reuben's Merarite cities are introduced as *beyond the Jordan at Jericho, on the east side of the
@@ -620,6 +633,8 @@ Here: the boundary from which the loss is measured.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:78; *beyond the Jordan at Jericho, on the
   east side of the Jordan*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:15; crossed *in the first month, when it
+  had overflowed all its banks* by eleven Gadite captains joining David (echoing Joshua 3:15; 4:19).
 
 ## Related places
 
@@ -657,3 +672,6 @@ Here: the boundary from which the loss is measured.
   float — 2 Kings 6:1–7, [[The Floating Axe Head]]
 - The fleeing Syrian army's trail of thrown-away gear followed to it — 2 Kings 7:15, [[The Lepers and the Lifting of the Siege]]
 - Taken by Hazael, with the whole land east of the Jordan — 2 Kings 10:32–33, [[Jehu Destroys the Worship of Baal]]
+- Crossed in flood during *the first month* by eleven Gadite captains scattering the valley
+  dwellers east and west on their way to fugitive David — 1 Chronicles 12:15,
+  [[Those Who Came to David at Ziklag]]

@@ -43857,3 +43857,79 @@ not newly consulted in this pass; Hebrew forms cited strictly from prior verifie
 [[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]], and
 [[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. `scripts/link-check.sh` clean
 (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 12.1-22 — Those Who Came to David at Ziklag
+
+Unattended ingest (`/ingest auto`). Created passage page [[Those Who Came to David at Ziklag]]
+(1 Chronicles 12:1–22; WLC 12:1–23), flashing back from Hebron and Zion into [[David]]'s fugitive
+years *from Saul the son of Kish* as four tribal contingents — Saul's ambidextrous Benjamite
+relatives at [[Ziklag]], eleven lion-faced, gazelle-swift Gadites crossing the flooded Jordan to
+*the stronghold in the wilderness*, Benjamin and Judah under Spirit-filled
+[[Amasai (chief of the thirty)]], and seven Manassite *captains of thousands* after the Philistine
+dismissal — rally *from day to day … until there was a great army, like God's army* (12:22).
+Created one new person page: [[Amasai (chief of the thirty)]]. Created two new connection pages:
+[[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]] and
+[[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Updated six existing connection pages:
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]],
+[[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]],
+[[The Spirit Came on Him - Balaam, Othniel, and Jephthah]],
+[[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]],
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and
+[[Korah Died but His Sons Lived - Numbers 16 and 26]]. Updated fifteen existing person pages:
+[[David]], [[Saul]], [[Kish (father of Saul)]], [[Jesse]], [[Benjamin]], [[Gad (son of Jacob)]],
+[[Judah]], [[Manasseh (son of Joseph)]], [[Korah (son of Izhar)]], [[The Thirty]], [[David's Men]],
+[[Amasa]], [[Josheb Basshebeth]], [[The Philistines]], and [[God]]. Updated seven existing place
+pages: [[Ziklag]], [[Gibeah (Benjamin)]], [[Anathoth]], [[Gibeon]], [[Gederah]], [[Gedor]], and
+[[The Jordan]]. Updated nine existing theme pages: [[War]], [[The Spirit of God]],
+[[Kingship and Empire]], [[Strife and Peacemaking]], [[Integrity]], [[Providence]],
+[[The Wilderness]], [[Names and Naming]], and [[The Names of God]]. Updated book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (24 / 52); people (1 added and 4 extended in A–E, 8 extended in F–M, 3
+extended in N–Z); places (7 extended); themes (9 extended); connections (1 added in A–C, 2 extended
+in D–H, 1 added and 2 extended in I–N, 2 extended in O–S); and [[index|Wiki Index]] counts (17 / 66
+started, 16 complete; 708 passages, 719 people, 731 places, 88 themes, 1569 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Chronological flashback after Hebron and Zion (11:1–9 vs. 12:1–22).** Chronicles steps backward
+  into David's exile (*while he was a fugitive from Saul the son of Kish*, 12:1; Philistine muster,
+  12:19) before returning to Hebron at 12:23–40.
+- **Scale tension: 1 Samuel's 600 men vs. 1 Chronicles 12's *great army, like God's army* (12:14,
+  20, 22 vs. 1 Samuel 22:2; 27:2; 30:9–10).** Samuel keeps David's Ziklag band at 400–600 men;
+  Chronicles counts Gadite captains equal to 100/1,000, seven Manassite *captains of thousands*,
+  and daily arrivals becoming *a great army, like God's army*; both portraits kept side by side.
+- **Comparison with 1 Samuel 29–30 (12:19–21).** Drops [[Achish (son of Maoch)]] and David's
+  ambiguous protest (1 Samuel 29:8), attributes dismissal to *the lords of the Philistines*
+  (against 1 Samuel 29's *princes*/*lords*), adds seven Manassite defectors *as he went to Ziklag*,
+  and reduces chapter 30 to *against the band of rovers* without naming [[Amalek]], Ziklag's
+  burning, or [[The Brook Besor]].
+- **Further *thirty* leaders outside 2 Samuel 23 and 1 Chronicles 11 (12:4, 18).** *Ishmaiah the
+  Gibeonite* (*a leader of the thirty*, 12:4) and [[Amasai (chief of the thirty)]] (12:18, sharing
+  11:11's title for *Jashobeam*) appear in neither Samuel nor chapter 11.
+- **Amasai (12:18) vs. [[Amasa]] (2:17; 2 Samuel 17–20).** Kept distinct without equating;
+  [[Amasai (chief of the thirty)]] qualified against Chronicles' other *Amasai*s (6:25, 35; 15:24;
+  2 Chronicles 29:12).
+- **Judahite/Levitical entries under a Benjamite heading (12:2, 4, 6–7).** *Jozabad the
+  Gederathite* ([[Gederah]]), five *Korahites* (Levitical [[Korah (son of Izhar)]] vs. Judahite
+  *Korah* of 2:43 left open), and *sons of Jeroham of Gedor* ([[Gedor]] vs. Benjamite name at 8:31;
+  9:37 left open) appear inside Saul's Benjamite contingent.
+- **Punctuation, homonyms, and duplicates (12:4–20).** Stored WEB 12:6 prints `Isshiah Azarel`
+  without a comma; *Jashobeam* (12:6) kept distinct from 11:11 and 27:2; *Jeremiah* occurs three
+  times (twice in Gad, 12:10, 13) and *Jozabad* three times (twice in Manasseh, 12:20); *stronghold
+  in the wilderness* (12:8, 16) left unnamed; WEB 12:4 = WLC 12:4–5 (so WEB 12:1–22 = WLC 12:1–23).
+
+Judgment calls: boundary 12:1–22 and title *Those Who Came to David at Ziklag* kept as planned on
+[[1 Chronicles]] with no title collision against [[David Among the Philistines at Ziklag]] or
+[[David Recovers the Captives of Ziklag]]. [[Amasai (chief of the thirty)]] receives a dedicated
+person page as the book's first Spirit-endowed speaker; the other forty-one roster names are kept
+in structured tables on the passage page (and noted on [[The Thirty]] and town/tribal pages) rather
+than given stub pages. Two new connection pages created for stored-WEB-unique verbal parallels
+([[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]] and
+[[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]).
+
+Sources: stored WEB 1 Chronicles 1:35; 2:17, 43; 4:4, 18, 23, 30, 39; 5:25–26; 6:25, 35; 7:6;
+8:20, 31, 36; 9:37, 42; 10:13–14; 11:1–47; 12:1–23; 15:24; 27:2–3; 28:12; 29:18, 20; Genesis
+32:1–2; 49:19; Deuteronomy 33:20; Joshua 3:15; 4:12, 18–19; 15:36, 58; Judges 3:15; 20:16;
+1 Samuel 20:27–31; 22:1–13; 23:14, 19, 29; 24:11–15, 22; 25:10; 27:1–12; 29:1–11; 30:1–20;
+2 Samuel 2:18; 17:24–29; 20:1, 4–12; 23:8–39. WLC and Septuagint were not newly consulted in this
+pass; the WLC verse-numbering offset (WEB 12:4 = WLC 12:4–5) is carried from [[1 Chronicles]].
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

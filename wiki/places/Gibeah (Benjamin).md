@@ -120,6 +120,14 @@ after Saul's genealogies in chapters 8–9 anchored Saul's ancestral house at [[
 [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and [[The Thirty]]. Source:
 stored WEB 2 Samuel 21:6, 9; 23:29; 1 Chronicles 8:29–33; 9:35–39; 11:31.
 
+### *Shemaah the Gibeathite* at Ziklag — 1 Chronicles 12:3
+
+In [[Those Who Came to David at Ziklag]], the twenty-three Benjamite-headed warriors who rally to
+fugitive [[David]] at [[Ziklag]] are led by men from Saul's own town: *The chief was Ahiezer, then
+Joash, the sons of Shemaah the Gibeathite* (12:3) — Gibeah's second explicit appearance in 1
+Chronicles after *Ithai* at 11:31. See [[Those Who Came to David at Ziklag]]. Source: stored WEB
+1 Chronicles 11:31; 12:1–3.
+
 ### Absent from Chronicles' genealogy of Saul — 1 Chronicles 8:29–33; 9:35–39
 
 While 1–2 Samuel consistently roots [[Saul]] in *Gibeah of Saul* (1 Samuel 10:26; 11:4; 15:34;
@@ -150,6 +158,8 @@ Source: stored WEB 1 Chronicles 8:29–33; 9:35–39; 1 Samuel 10:26; 2 Samuel 2
   Saul's ancestry at [[Gibeon]] under [[Jeiel (father of Gibeon)]] directly ahead of Mount Gilboa).
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:31; *Ithai the son of Ribai of Gibeah
   of the children of Benjamin* (Gibeah's first explicit appearance in 1 Chronicles).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:3; *Ahiezer, then Joash, the sons of
+  Shemaah the Gibeathite* head the Benjamite warriors joining David at Ziklag.
 
 ## Related places
 - [[Nob]] — the priests' town, whose priests are summoned to Gibeah and condemned (22:11–19)

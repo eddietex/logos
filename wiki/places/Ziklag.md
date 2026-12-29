@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Rallying point of David's fugitive warriors — 1 Chronicles 12:1, 20
+
+In [[Those Who Came to David at Ziklag]], Chronicles flashes back into David's exile without
+mentioning Achish or the Amalekite burning: twenty-three Benjamite-headed warriors *came to David
+to Ziklag, while he was a fugitive from Saul the son of Kish* (12:1–7), and *as he went to Ziklag*
+after the Philistine lords dismiss him, seven Manassite *captains of thousands* join him and help
+him *against the band of rovers* (12:19–21). See [[Those Who Came to David at Ziklag]] and
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]]. Source: stored WEB
+1 Chronicles 12:1–7, 19–22.
+
 ### *Until David's reign* — 1 Chronicles 4:30–31
 
 Listed ninth among Simeon's thirteen southern towns, followed two verses later by Chronicles'
@@ -54,14 +64,14 @@ possession of *the kings of Judah* (plural, presupposing the divided monarchy) a
 From Ziklag, David and his six hundred men raid [[The Geshurites]], [[The Girzites]], and [[Amalek]] toward [[Shur]] and
 [[Egypt]] for *a full year and four months* (27:7–11). Later in the book, Amalek burns Ziklag and takes its families
 captive (30:1–5, [[David Recovers the Captives of Ziklag]]), and David returns there to hear of Saul's death and execute the
-Amalekite messenger (2 Samuel 1:1; 4:10, WEB checked). 1 Chronicles 12:1–2, 20–21 (WEB checked) notes that Benjamite
-and Manassite warriors joined David at Ziklag; Nehemiah 11:28 (WEB checked) lists it among resettled Judean towns. See
-[[David Among the Philistines at Ziklag]].
+Amalekite messenger (2 Samuel 1:1; 4:10, WEB checked). [[Those Who Came to David at Ziklag]] (1 Chronicles 12:1–2, 20–21,
+now ingested) notes that Benjamite and Manassite warriors joined David at Ziklag; Nehemiah 11:28 (WEB checked) lists it
+among resettled Judean towns. See [[David Among the Philistines at Ziklag]].
 
 At Aphek the Philistine princes call it David's *place where you have appointed him* (*məqômô ʾăšer hip̄qaḏtô šām*,
-29:4, WLC) and send him back to it (29:11); he reaches it *on the third day* (30:1). 1 Chronicles 12:20 (WEB checked)
-says men of Manasseh joined him *as he went to Ziklag*. See [[The Philistines Send David Away]] and
-[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
+29:4, WLC) and send him back to it (29:11); he reaches it *on the third day* (30:1). [[Those Who Came to David at Ziklag]]
+(1 Chronicles 12:20) says seven Manassite *captains of thousands* joined him *as he went to Ziklag*. See
+[[The Philistines Send David Away]] and [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
 
 Source: stored WEB Joshua 15:31; 19:5; 1 Samuel 27:5–12; 29:4, 11; 30:1–5. 2 Samuel 1:1; 4:10; 1 Chronicles 12:1–2, 20–21;
 Nehemiah 11:28 checked at bible-api.com (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), files
@@ -80,6 +90,9 @@ Simeon's list in 19:5 also names Ziklag; see [[Simeon's Lot Within Judah - Joshu
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Appears in
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1, 20; Benjamite-headed warriors join
+  fugitive David here (12:1–7), and seven Manassite captains join him *as he went to Ziklag* after
+  the Philistine dismissal (12:19–21).
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:10; *I seized him and killed him in Ziklag*.
 - [[The Sons of Simeon]] — 1 Chronicles 4:30–31; among Simeon's thirteen cities *until David's
   reign*.
@@ -104,3 +117,5 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 - Burned by the Amalekites, its families carried off and recovered; David's gifts to Judah sent from it — 1 Samuel
   30:1–31, [[David Recovers the Captives of Ziklag]]
 - David cites the Amalekite's execution there to Ishbosheth's killers — 2 Samuel 4:10, [[The Murder of Ishbosheth]]
+- Benjamite warriors rally here to fugitive David, and seven Manassite captains join him on his
+  return to Ziklag — 1 Chronicles 12:1–7, 19–21, [[Those Who Came to David at Ziklag]]

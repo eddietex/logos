@@ -909,6 +909,21 @@ Uriah with sixteen further names (including two *Eliel*s in 11:46–47) without 
 [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]] and [[The Thirty]]. Source:
 stored WEB 2 Samuel 23:8–39; 1 Chronicles 11:11–47.
 
+### Forty-two fugitive warriors, duplicates, and *you son of Jesse* — 1 Chronicles 12:1–22
+
+[[Those Who Came to David at Ziklag]] preserves forty-two named warriors across three rosters
+(twenty-three at Ziklag under Benjamin, eleven numbered Gadites, [[Amasai (chief of the thirty)]],
+and seven Manassite captains), with notable repetitions and open homonyms: *Jeremiah* occurs three
+times (once at Ziklag, 12:4, and twice inside the eleven Gadites, fifth and tenth, 12:10, 13);
+*Jozabad* occurs three times (12:4, and twice inside the seven Manassites of 12:20); *Jashobeam*
+among *the Korahites* (12:6) shares a name with 11:11's Hachmonite and 27:2's Perezite without
+identifying them; *Gedor* (12:7), *Jediael* (12:20), and *Zillethai* (12:20) echo earlier
+Chronicles names; *Haruphite* (12:5) is a hapax in stored WEB; and *Amasai* (12:18) stands beside
+*Amasa* (2:17) without equating them. At the climax, Amasai turns 1–2 Samuel's hostile epithet
+*son of Jesse* (1 Samuel 20:27–31; 22:7–13; 25:10; 2 Samuel 20:1) into a Spirit-spoken cry of
+loyalty: *"We are yours, David, and on your side, you son of Jesse"* (12:18). Source: stored WEB
+1 Chronicles 2:17; 7:6; 8:20, 31; 11:11, 45; 12:1–22; 27:2.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1185,6 +1200,9 @@ stored WEB 2 Samuel 23:8–39; 1 Chronicles 11:11–47.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:11, 20, 24, 26–47; *This is the
   number of the mighty men*; *had a name among the three* (Abishai and Benaiah); extensive name
   variants against 2 Samuel 23 and sixteen added names after Uriah with no total.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; forty-two named warriors with
+  internal duplicates (three *Jeremiah*s, three *Jozabad*s), *Korahite* *Jashobeam* and *Amasai*
+  homonyms, and *you son of Jesse* redeemed in loyalty (12:18).
 
 ## Related themes
 

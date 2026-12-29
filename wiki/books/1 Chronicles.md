@@ -473,6 +473,40 @@ Aroerite*, and *Ithmah the Moabite*. See
 [[Goliath and Elhanan - 1 Samuel 17 and 2 Samuel 21.19]], and
 [[By the Hand of the Enemy - Saul's Plot against David and David's against Uriah]].
 
+[[Those Who Came to David at Ziklag]] (12:1–22; WLC 12:1–23) flashes back from Hebron and Zion
+into David's fugitive years *from Saul the son of Kish* — a period Chronicles skipped between 9:44
+and 10:1 — to show four tribal waves already rallying to him before Saul fell. At [[Ziklag]],
+twenty-three named warriors headed by *Saul's relatives of the tribe of Benjamin* (*armed with
+bows*, ambidextrous *in slinging stones and in shooting arrows from the bow*, led by *Ahiezer* and
+*Joash, the sons of Shemaah the Gibeathite*, with *Ishmaiah the Gibeonite* called *a leader of the
+thirty*, plus Judahite/Levitical-associated entries *Gederathite*, five *Korahites* including
+*Jashobeam*, and *Gedor*, flagged) join David as *his helpers in war* (12:1–7). At *the stronghold
+in the wilderness* (unnamed), eleven numbered Gadite captains (*faces like the faces of lions*,
+*as swift as the gazelles on the mountains*, least equal to 100 and greatest to 1,000, naming
+*Jeremiah* twice) join him after crossing [[The Jordan]] *in the first month, when it had
+overflowed all its banks* and routing the valley dwellers east and west (12:8–15, echoing Joshua
+3:15; 4:19). When *children of Benjamin and Judah* arrive at the stronghold, David tests them
+(*If you have come peaceably to me to help me … since there is no wrong in my hands, may the God
+of our fathers see this and rebuke it*, sole *God of our fathers* in 1 Chronicles), and *the
+Spirit* — its first of only two occurrences in 1 Chronicles — comes on
+[[Amasai (chief of the thirty)]], who redeems *you son of Jesse* in loyalty and threefold peace:
+*We are yours, David, and on your side, you son of Jesse. Peace, peace be to you, and peace be to
+your helpers; for your God helps you* (12:16–18; *Amasai* vs. *Amasa* and *chief of the thirty*
+vs. 11:11 flagged). Returning from the Philistine muster after *the lords of the Philistines sent
+him away* (*they didn't help them*, omitting Achish and David's protest), David is joined by seven
+Manassite *captains of thousands* (naming *Jozabad* twice) who help him *against the band of
+rovers* (Amalek and Besor unnamed, 12:19–21), building *from day to day* into *a great army, like
+God's army* (12:22 — echoing Genesis 32:2; scale tension against 1 Samuel's 600 men flagged, with
+*Yahweh* absent across all twenty-two verses). See
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]],
+[[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]],
+[[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]],
+[[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]],
+[[The Spirit Came on Him - Balaam, Othniel, and Jephthah]],
+[[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]],
+[[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and
+[[Korah Died but His Sons Lived - Numbers 16 and 26]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -535,7 +569,7 @@ merge, or reorder them freely.
 
 - [x] [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9
 - [x] [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47
-- [ ] Those Who Came to David at Ziklag — 1 Chronicles 12:1–22
+- [x] [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22
 - [ ] The Armies That Came to Hebron — 1 Chronicles 12:23–40
 - [ ] The Ark Brought from Kiriath Jearim — 1 Chronicles 13:1–14
 - [ ] David's House and the Philistines Defeated — 1 Chronicles 14:1–17
@@ -704,6 +738,15 @@ merge, or reorder them freely.
   first *My God* and first of three *blood* occurrences in 1 Chronicles); Abishai and Benaiah
   (five-cubit Egyptian, *spear like a weaver's beam*, set over guard); and *the mighty men of the
   armies* extended sixteen names past Uriah into Transjordan and Moab with no total
+- [[War]], [[The Spirit of God]], [[Kingship and Empire]], [[Strife and Peacemaking]],
+  [[Integrity]], [[Providence]], [[The Wilderness]], [[Names and Naming]], and [[The Names of God]]
+  (12:1–22) — flashback to fugitive David: sevenfold *help* grounded in *for your God helps you*;
+  ambidextrous Benjamite bowmen and slingers; eleven lion-faced, gazelle-swift Gadites crossing the
+  flooded Jordan in the first month; David's threshold test (*If you have come peaceably … no wrong
+  in my hands*, sole *the God of our fathers* in 1 Chronicles); first of two *the Spirit*
+  occurrences in 1 Chronicles on [[Amasai (chief of the thirty)]] (*you son of Jesse*, threefold
+  *peace*); seven Manassite *captains of thousands* after the Philistine dismissal; *Yahweh* absent
+  across 12:1–22; daily arrivals becoming *a great army, like God's army* (echoing Genesis 32:2)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -869,6 +912,14 @@ merge, or reorder them freely.
   him*), [[The Hagrites]] (*Mibhar the son of Hagri*), and [[God]] (*Yahweh*, *My God*) — the
   mighty men who strengthened David's kingdom (11:10–47; [[Shammah (son of Agee)]],
   [[Eliam (father of Bathsheba)]], and [[Ahithophel]] absent)
+- [[David]], [[Saul]], [[Kish (father of Saul)]], [[Benjamin]], [[Korah (son of Izhar)]] (five
+  *Korahites*, Levitical vs. Judahite open), [[Gad (son of Jacob)]] (eleven numbered captains),
+  [[Judah]], [[Amasai (chief of the thirty)]] (Spirit-filled spokesman; relation to [[Amasa]] open),
+  [[Jesse]] (*you son of Jesse*), [[Manasseh (son of Joseph)]] (seven *captains of thousands*),
+  [[The Philistines]] (*lords*, [[Achish (son of Maoch)]] absent), [[The Thirty]] (*Ishmaiah* and
+  *Amasai*), [[David's Men]], and [[God]] (*the God of our fathers*, *the Spirit*, *your God*,
+  *God's army*; *Yahweh* absent) — four tribal waves rallying to fugitive David at Ziklag and the
+  wilderness stronghold (12:1–22; [[Amalek]] unnamed)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -950,3 +1001,7 @@ merge, or reorder them freely.
   [[Mount Gaash]], [[Carmel (Judah)]], [[Ammon]], [[Beeroth]], [[Ashtaroth]], and [[Aroer]] —
   battlefields and home towns of David's mighty men and Chronicles' Transjordanian extension
   (11:13–47; [[Giloh]], [[Maacath]], [[Arab]], and [[The Spring of Harod]] absent)
+- [[Ziklag]], [[Gibeah (Benjamin)]] (*Gibeathite*), [[Anathoth]] (*Anathothite*), [[Gibeon]]
+  (*Gibeonite*), [[Gederah]] (*Gederathite*), [[Gedor]], and [[The Jordan]] (crossed in flood
+  during *the first month*) — towns and river of David's fugitive rallying (12:1–20; *the stronghold
+  in the wilderness* unnamed)

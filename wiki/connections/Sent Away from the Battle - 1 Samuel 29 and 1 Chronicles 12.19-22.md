@@ -11,11 +11,12 @@ tags: [connection]
   battle he become an adversary to us. For with what should this fellow reconcile himself to his lord? Should it not be
   with the heads of these men?* … *the princes of the Philistines have said, "He shall not go up with us to the
   battle."* Stored WEB.
-- **1 Chronicles 12:19–22** *(not yet ingested)* — *Some of Manasseh also joined David, when he came with the
-  Philistines against Saul to battle; but they didn't help them; for the lords of the Philistines sent him away after
-  consultation, saying, "He will desert to his master Saul to the jeopardy of our heads." As he went to Ziklag, some from
-  Manasseh joined him … They helped David against the band of rovers … For from day to day men came to David to help
-  him, until there was a great army, like God's army.* WEB checked.
+- [[Those Who Came to David at Ziklag]] — **1 Chronicles 12:19–22** *(stored WEB; WLC 12:20–23)* —
+  *Some of Manasseh also joined David, when he came with the Philistines against Saul to battle;
+  but they didn't help them; for the lords of the Philistines sent him away after consultation,
+  saying, "He will desert to his master Saul to the jeopardy of our heads." As he went to Ziklag,
+  some from Manasseh joined him … They helped David against the band of rovers … For from day to
+  day men came to David to help him, until there was a great army, like God's army.*
 
 ## Analysis
 
@@ -46,5 +47,26 @@ and uses the moment to count the men who were already coming over to the next ki
 [[The Philistines]], and [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]] for the Chronicler's
 verdict on Saul in the same campaign.
 
-Sources: stored WEB 1 Samuel 29:1–11; 30. 1 Chronicles 12:1, 19–22 checked at bible-api.com (`translation=web`),
-2026-11-30. Hebrew from the WLC (OpenScriptures morphhb), file `1Sam`, checked 2026-11-30.
+### 1 Chronicles 12:19–22 now ingested
+
+Now ingested in [[Those Who Came to David at Ziklag]], the Chronicles parallel adds three further
+points to the comparison above:
+
+1. **The *help* thread.** *But they didn't help them* (12:19) and *They helped David against the
+   band of rovers* (12:21) sit inside the pericope's sevenfold *help* motif (12:1, 17, 18 [2x], 19,
+   21, 22), grounded in [[Amasai (chief of the thirty)]]'s Spirit-word *for your God helps you*
+   (12:18). David's refusal/inability to fight alongside Philistia is framed as the negative pole
+   of the divine help gathering Israel to him.
+2. **Duplicate *Jozabad* and omission of Amalek and Besor.** The seven Manassite *captains of
+   thousands* (12:20) name *Jozabad* twice (*Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and
+   Zillethai*), and 12:21 condenses all of [[David Recovers the Captives of Ziklag]] (1 Samuel 30)
+   to *against the band of rovers* without naming [[Amalek]], the burning of [[Ziklag]], or the two
+   hundred left at [[The Brook Besor]].
+3. **Scale tension: 600 men vs. *a great army, like God's army*.** 1 Samuel 27:2 and 30:9–10 keep
+   David's Ziklag band at *six hundred men*; 1 Chronicles 12:20–22 adds seven *captains of
+   thousands* and culminates in *a great army, like God's army* (echoing Genesis 32:2; see
+   [[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]). Both accounts are preserved side by
+   side without reconciling the numbers.
+
+Sources: stored WEB 1 Samuel 29:1–11; 30:1–20; 1 Chronicles 12:1, 17–22 (verified 2026-12-28).
+Hebrew from the WLC (OpenScriptures morphhb), file `1Sam`, checked 2026-11-30.

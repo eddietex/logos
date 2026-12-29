@@ -13,6 +13,10 @@ tags: [connection]
   are the chief of the mighty men whom David had, who showed themselves strong with him in his
   kingdom, together with all Israel, to make him king, according to Yahweh's word concerning Israel*
   (11:10), through *Eliel, and Obed, and Jaasiel the Mezobaite* (11:47).
+- [[Those Who Came to David at Ziklag]] — **1 Chronicles 12:4, 6, 18** *(companion notice; stored
+  WEB)* — names two further leaders tied to *the thirty* who appear in neither 2 Samuel 23 nor 1
+  Chronicles 11: *Ishmaiah the Gibeonite, a mighty man among the thirty and a leader of the thirty*
+  (12:4) and [[Amasai (chief of the thirty)]] (12:18), plus Korahite *Jashobeam* (12:6).
 - **1 Chronicles 27:2–15** *(not yet ingested; WEB checked)* — the twelve monthly captains, most bearing names from the
   list.
 
@@ -102,6 +106,18 @@ book-wide observations to the comparison above:
    Hagri* (11:38, recalling [[The Hagrites]] of chapter 5) and *Ithai … of Gibeah* (11:31, Gibeah's
    first explicit mention in 1 Chronicles).
 
-Sources: stored WEB 2 Samuel 23:8–39; stored WEB 1 Chronicles 11:1–47; 27:2–15 (verified 2026-12-28).
-Hebrew WLC (OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09. The account of *ʿal-haṣṣur*
-and *ʾel-qāṣîr* is from the WLC letters; that one arose from the other is not claimed.
+### Companion note — 1 Chronicles 12:4, 6, 18 now ingested
+
+Immediately after chapter 11's roll, [[Those Who Came to David at Ziklag]] (1 Chronicles 12:1–22)
+compounds the title overlap around *the thirty*: *Ishmaiah the Gibeonite* is called *a mighty man
+among the thirty and a leader of the thirty* (12:4), and [[Amasai (chief of the thirty)]] is called
+*chief of the thirty* (12:18, the same title given to *Jashobeam, the son of a Hachmonite* at
+11:11), yet neither Ishmaiah nor Amasai appears in 2 Samuel 23:8–39 or 1 Chronicles 11:10–47. In
+addition, 12:6 lists a Korahite *Jashobeam* at Ziklag without linking or distinguishing him from
+11:11's Hachmonite or 27:2–3's Perezite *Jashobeam the son of Zabdiel*. Recorded without
+harmonizing; see [[The Thirty]].
+
+Sources: stored WEB 2 Samuel 23:8–39; stored WEB 1 Chronicles 11:1–47; 12:4, 6, 18; 27:2–15
+(verified 2026-12-28). Hebrew WLC (OpenScriptures morphhb), `2Sam` and `1Chr`, 2026-12-09. The
+account of *ʿal-haṣṣur* and *ʾel-qāṣîr* is from the WLC letters; that one arose from the other is
+not claimed.

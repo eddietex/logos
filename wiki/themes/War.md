@@ -1768,6 +1768,23 @@ spear (11:22–25), followed by *the mighty men of the armies* extended sixteen 
 [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB 2 Samuel
 23:8–39; 1 Chronicles 11:10–47.
 
+### *Helpers in war* and *a great army, like God's army* — 1 Chronicles 12:1–22
+
+In [[Those Who Came to David at Ziklag]], Chronicles flashes back to David's fugitive years and
+gathers four elite fighting contingents around him: ambidextrous Benjamite bowmen and slingers
+(*could use both the right hand and the left in slinging stones and in shooting arrows from the
+bow*, 12:1–7), eleven lion-faced, gazelle-swift Gadites trained with *shield and spear* (*he who
+was least was equal to one hundred, and the greatest to one thousand*) who crossed the flooded
+Jordan in the first month and routed valley dwellers east and west (12:8–15), men of Benjamin and
+Judah made *captains of the band* under Spirit-filled [[Amasai (chief of the thirty)]] (12:16–18),
+and seven Manassite *captains of thousands* who joined David on his return to Ziklag and helped him
+*against the band of rovers* (12:19–21). Where 1 Samuel 27:2 and 30:9–10 keep David's band at six
+hundred men, Chronicles closes on *a great army, like God's army* (12:22; scale tension flagged).
+See [[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]],
+[[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]],
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]], and
+[[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Source: stored WEB 1 Chronicles 12:1–22.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2101,6 +2118,10 @@ spear (11:22–25), followed by *the mighty men of the armies* extended sixteen 
   themselves strong with him in his kingdom* (Jashobeam, Eleazar at Pasdammim, the three at
   Bethlehem, Abishai, Benaiah's five-cubit Egyptian with a weaver's-beam spear, and *the mighty men
   of the armies* extended sixteen names past Uriah).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; ambidextrous Benjamite bowmen and
+  slingers, eleven lion-faced, gazelle-swift Gadites crossing the flooded Jordan (least=100,
+  greatest=1,000), Benjamin/Judah captains under Amasai, seven Manassite *captains of thousands*
+  against *the band of rovers*, and daily arrivals becoming *a great army, like God's army*.
 
 ## Related themes
 

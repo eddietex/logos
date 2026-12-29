@@ -2182,6 +2182,19 @@ Uriah to include Transjordanian chief *Adina the son of Shiza the Reubenite … 
 [[Honorable and Over the Guard - 1 Samuel 22.14 and 2 Samuel 23.23]]. Source: stored WEB 2 Samuel
 23:8–39; 1 Chronicles 11:10–47.
 
+### Israel already rallying to a fugitive king — 1 Chronicles 12:1–22
+
+Immediately after Hebron, Zion, and the mighty men (ch. 11), [[Those Who Came to David at Ziklag]]
+flashes back to David *while he was a fugitive from Saul the son of Kish* (12:1) to show that
+Israel's transfer of loyalty began well before Saul fell. *Saul's relatives of the tribe of
+Benjamin* cross to David at Ziklag (12:1–7); eleven Gadite captains cross the flooded Jordan to his
+wilderness stronghold (12:8–15); Benjamin and Judah together pledge allegiance through
+Spirit-filled [[Amasai (chief of the thirty)]] (*We are yours, David, and on your side, you son of
+Jesse*, 12:18); and seven Manassite *captains of thousands* join him on his dismissal from the
+Philistine army (12:19–21), building *from day to day* into *a great army, like God's army*
+(12:22) directly before the national coronation muster of 12:23–40. Source: stored WEB 1 Chronicles
+12:1–22.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2618,6 +2631,9 @@ Uriah to include Transjordanian chief *Adina the son of Shiza the Reubenite … 
   themselves strong with him in his kingdom, together with all Israel, to make him king, according
   to Yahweh's word*; Benaiah set over David's guard; Transjordanian chief Adina with *thirty with
   him*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; flashback showing Saul's Benjamite
+  relatives, Gad, Judah, and Manasseh already rallying to fugitive David (*We are yours, David, and
+  on your side, you son of Jesse*, 12:18) until he has *a great army, like God's army* (12:22).
 
 ## Related themes
 

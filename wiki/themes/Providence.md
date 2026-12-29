@@ -863,6 +863,20 @@ with him* statement in stored WEB 1 Chronicles, after [[Phinehas (son of Eleazar
 [[Going On and Growing Stronger - Exodus 19.19, 1 Samuel 2.26, and 2 Samuel 3.1 and 5.10]].
 Source: stored WEB 1 Chronicles 9:20; 11:3, 9–10; 12:23; 15:15.
 
+### *For your God helps you* and the Philistine dismissal — 1 Chronicles 12:18–22
+
+In [[Those Who Came to David at Ziklag]], seven occurrences of *help* / *helpers* / *helped*
+(12:1, 17, 18 [2x], 19, 21, 22) pivot on [[Amasai (chief of the thirty)]]'s Spirit-spoken verdict:
+*for your God helps you* (12:18). Immediately afterward, *the lords of the Philistines sent him away
+after consultation* so David never fights against Saul (*they didn't help them*, 12:19), seven
+Manassite captains join him on the road to Ziklag, and *from day to day men came to David to help
+him, until there was a great army, like God's army* (12:20–22). Even without naming *Yahweh* once
+in 12:1–22, Chronicles attributes the daily rallying of Israel — and David's deliverance from
+fighting his own king — to God's help. See
+[[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]] and
+[[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Source: stored WEB 1 Chronicles
+12:1, 17–22.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1109,6 +1123,9 @@ Source: stored WEB 1 Chronicles 9:20; 11:3, 9–10; 12:23; 15:15.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:3, 9; David anointed *according to
   Yahweh's word by Samuel* and growing continually *for Yahweh of Armies was with him* (second
   personal presence statement in 1 Chronicles after 9:20).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:18–22; Amasai declares *for your God
+  helps you*, the Philistine lords dismiss David before battle against Saul, and daily arrivals
+  build *a great army, like God's army*.
 
 ## Related themes
 

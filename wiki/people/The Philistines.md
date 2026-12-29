@@ -474,6 +474,7 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
 - Come up *to seek David* when he is anointed king over Israel; spread out twice in the valley of Rephaim; struck at Baal Perazim, leaving their idols, and again from Geba to Gezer — 2 Samuel 5:17–25. [[David Defeats the Philistines in the Valley of Rephaim]]
 - War *again*: four champions *born to the giant* killed by David's servants at Gob and Gath — 2 Samuel 21:15–22, [[The Philistine Giants Fall]]
 - Struck by Eleazar and Shammah; garrison in Bethlehem broken through for water — 2 Samuel 23:9–17, [[David's Mighty Men]]; Chronicles parallel sets the barley-plot defeat at Pasdammim (*They stood … Yahweh saved them by a great victory*) and has *the army of the Philistines* in the valley of Rephaim and a garrison in Bethlehem — 1 Chronicles 11:13–18, [[The Mighty Men Who Strengthened David]]
+- *The lords of the Philistines* send David away *after consultation* before the battle against Saul (*He will desert to his master Saul to the jeopardy of our heads*), omitting Achish and David's protest — 1 Chronicles 12:19, [[Those Who Came to David at Ziklag]]
 - Hold Gibbethon against Israel's siege — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
 - Gibbethon still held when the army there makes Omri king and leaves — 1 Kings 16:15–17, [[Elah, Zimri, and Omri]]
 - Struck by Hezekiah *to Gaza and its borders* — 2 Kings 18:8, [[Hezekiah King of Judah]]
@@ -546,6 +547,9 @@ Ahaz (2 Chronicles 28:18); whether Hezekiah recovered them, neither book says. S
   by the barley plot and struck (*Yahweh saved them by a great victory*); *the army of the
   Philistines* encamped in the valley of Rephaim with a garrison in Bethlehem broken through by the
   three.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:19; *the lords of the Philistines* send
+  David away *after consultation* (*He will desert to his master Saul to the jeopardy of our
+  heads*; [[Achish (son of Maoch)]] omitted; *lords* vs. 1 Samuel 29's *princes*/*lords*).
 
 ## Related people
 

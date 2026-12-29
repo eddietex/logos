@@ -1698,9 +1698,17 @@ put their lives in jeopardy?* (11:15–19 — first *My God* and first of three 
 1 Chronicles, adding the explicit verb *Shall I drink*), sets Benaiah over his guard (11:25), and
 is surrounded by fifty named individuals plus *the sons of Hashem the Gizonite* (including sixteen
 added names past Uriah, among them Reubenite chief Adina with *thirty with him* and *Ithmah the
-Moabite*, 11:26–47). Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 27:24; 1 Samuel 25:1;
-27:6; 30:26–31.
+Moabite*, 11:26–47). Then [[Those Who Came to David at Ziklag]] (12:1–22) flashes back into
+David's fugitive years *from Saul the son of Kish* at [[Ziklag]] and *the stronghold in the
+wilderness*, where ambidextrous Benjamite kinsmen of Saul (12:1–7), eleven lion-faced,
+gazelle-swift Gadite captains crossing the flooded Jordan (12:8–15), men of Benjamin and Judah
+tested by David's *no wrong in my hands* and answered by Spirit-filled
+[[Amasai (chief of the thirty)]] (*We are yours, David … for your God helps you*, 12:16–18), and
+seven Manassite *captains of thousands* joining him after the Philistine lords dismiss him
+(12:19–21) build *from day to day* into *a great army, like God's army* (12:22 — scale tension with
+1 Samuel's 600 men flagged). Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–22; 27:24; 1 Samuel
+25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -1923,6 +1931,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   word*; pours out the Bethlehem water to Yahweh (*My God forbid me … Shall I drink the blood of
   these men*); sets Benaiah over his guard — 1 Chronicles 11:10–47,
   [[The Mighty Men Who Strengthened David]].
+- Flashback to Ziklag and the wilderness stronghold: joined by Saul's ambidextrous Benjamite
+  relatives, eleven Gadites crossing the flooded Jordan, Benjamin and Judah under Spirit-filled
+  [[Amasai (chief of the thirty)]], and seven Manassite captains after the Philistine dismissal,
+  growing daily into *a great army, like God's army* — 1 Chronicles 12:1–22,
+  [[Those Who Came to David at Ziklag]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2143,6 +2156,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   the mighty men *according to Yahweh's word*; pours out Bethlehem's well-water to Yahweh (*My God
   forbid me … Shall I drink the blood of these men*); sets Benaiah over his guard; roll extended
   sixteen names past Uriah.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; fugitive at Ziklag and the
+  wilderness stronghold; challenges arriving men of Benjamin and Judah (*no wrong in my hands*;
+  *the God of our fathers*), receives Spirit-filled [[Amasai (chief of the thirty)]], dismissed by
+  Philistine lords, helped by Manasseh against *the band of rovers*, and commands *a great army,
+  like God's army*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

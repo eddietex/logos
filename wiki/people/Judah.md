@@ -565,8 +565,13 @@ Simeon against Joshua 21:13–16's nine, omitting *Juttah* and substituting *Hil
 (Chronicles' third *maʿal*) and immediately stands first among Jerusalem's post-exilic inhabitants
 with all three surviving clans represented: [[Perez]] (*Uthai*), *the Shilonites*
 ([[Shelah (son of Judah)]], *Asaiah*), and [[Zerah]] (*Jeuel*, 690 men; compare Nehemiah 11:4–6,
-24). See [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source:
-stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6.
+24). In [[Those Who Came to David at Ziklag]] (12:16–18), *some of the children of Benjamin and
+Judah* come to [[David]] at *the stronghold*, where David tests their intent and *the Spirit* comes
+on [[Amasai (chief of the thirty)]] to pledge loyalty and threefold peace (while Judahite towns
+[[Gederah]] and [[Gedor]] also surface inside 12:4, 7's Benjamite-headed Ziklag roster, flagged).
+See [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]] and
+[[Those Who Came to David at Ziklag]]. Source:
+stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6; 12:4, 7, 16–18.
 
 ## Timeline / key events
 
@@ -754,6 +759,10 @@ stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1, 3–6; *carried away captive to Babylon for
   their disobedience* (*maʿal*); represented in Jerusalem by Perez, Shelah (*Shilonites*), and
   Zerah (690 men).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:16–18; *some of the children of Benjamin
+  and Judah* come to David at *the stronghold*, answered by [[Amasai (chief of the thirty)]]'s
+  Spirit-inspired pledge of peace and loyalty (with Judahite town gentilics *Gederathite* and
+  *Gedor* also appearing in 12:4, 7).
 
 ## Related people
 

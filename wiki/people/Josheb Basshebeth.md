@@ -25,8 +25,10 @@ hundred and killed them at one time* (1 Chronicles 11:11, stored WEB). The name,
 and Abishai (11:20). That *Adino the Eznite* is a damaged form of
 that clause, and that *Josheb Basshebeth* replaces a name formed with *-baal*, are recalled as views, not checked. The
 wiki records both texts. A *Jashobeam the son of Zabdiel*, *of the children of Perez*, commands the first month's
-division in 1 Chronicles 27:2–3 (stored WEB, not yet ingested; compare also Korahite *Jashobeam* at 12:6); whether he
-is this man is not stated.
+division in 1 Chronicles 27:2–3 (stored WEB, not yet ingested; compare also Korahite *Jashobeam* in
+[[Those Who Came to David at Ziklag]], 1 Chronicles 12:6); whether he is either of those men is not
+stated. Likewise, 12:18 calls [[Amasai (chief of the thirty)]] *chief of the thirty* and 12:4 calls
+*Ishmaiah the Gibeonite* *a leader of the thirty* without reconciling those titles with 11:11.
 
 See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and
 [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]]. Source: stored WEB
@@ -42,12 +44,16 @@ See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]], and
 - [[David's Mighty Men]] — 2 Samuel 23:8; *a Tahchemonite, chief of the captains*; *Adino the Eznite*; eight hundred.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:11; *Jashobeam, the son of a
   Hachmonite, the chief of the thirty*; lifts his spear against *three hundred*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:4, 6, 18 (comparison: homonymous Korahite
+  *Jashobeam* at 12:6, not identified with him; [[Amasai (chief of the thirty)]] also called *chief
+  of the thirty* at 12:18 beside *leader of the thirty* Ishmaiah at 12:4).
 
 ## Related people
 - [[David]] — *the mighty men whom David had* (23:8)
 - [[Eleazar (son of Dodai)]] and [[Shammah (son of Agee)]] — the other two of the Three (23:9–12)
 - [[Abishai]] — whose spear-lifting Chronicles gives to Jashobeam too (23:18; 1 Chronicles 11:11, 20)
 - [[The Thirty]] — the larger company (23:24–39)
+- [[Amasai (chief of the thirty)]] — also titled *chief of the thirty* in 1 Chronicles 12:18
 
 ## Themes associated
 - [[War]]

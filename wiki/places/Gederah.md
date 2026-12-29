@@ -21,10 +21,20 @@ Alongside the fine-linen workers of 4:21 and the craftsmen of [[Ge Harashim]] (4
 settlement of royal craftsmen working for the king. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored
 WEB 1 Chronicles 4:21–23.
 
+### *Jozabad the Gederathite* — 1 Chronicles 12:4
+
+In [[Those Who Came to David at Ziklag]], *Jozabad the Gederathite* (12:4) appears inside the
+Ziklag roster headed by *Saul's relatives of the tribe of Benjamin* (12:2) — a Judahite town
+gentilic standing inside a Benjamite-headed list (recorded without resolving whether Jozabad was a
+Judahite or a Benjamite from Gederah). See [[Those Who Came to David at Ziklag]]. Source: stored
+WEB Joshua 15:36; 1 Chronicles 4:23; 12:2, 4.
+
 ## Appears in
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:23; *the potters, and the inhabitants of Netaim and
   Gederah: they lived there with the king for his work*.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:4; *Jozabad the Gederathite* among the
+  Ziklag warriors (Judahite town gentilic inside the Benjamite-headed roster, flagged).
 
 ## Related places
 - [[Adithaim]] — listed beside it (15:36).

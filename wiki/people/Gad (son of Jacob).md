@@ -11,8 +11,8 @@ tags: [person]
 
 This page was `Gad` until 1 Samuel 22:5 brought in *the prophet Gad*, *gāḏ hannāḇîʾ* (WLC), David's prophet in
 the fugitive years. He is a different man, at [[Gad (prophet)]], and both pages are now qualified. The text never
-connects the prophet with the tribe. 1 Chronicles 12:8 says that *some Gadites joined David in the stronghold in the
-wilderness* (WEB checked at bible-api.com, 2026-11-30; not yet ingested), but the name is the only link between them.
+connects the prophet with the tribe. [[Those Who Came to David at Ziklag]] (1 Chronicles 12:8, now ingested) says that
+*some Gadites joined David in the stronghold in the wilderness*, but the name is the only link between them.
 See [[The Cave of Adullam]].
 
 ### *The land of Gad and Gilead* — 1 Samuel 13:7
@@ -171,8 +171,8 @@ heel he was born holding and the pun [[Esau]] mocked him with.** **He uses it on
 somebody else's enemies**, and Genesis does not remark on it.
 
 **The saying suits the allotment.** **Gad settles east of the Jordan** (Numbers 32:34–36), **exposed
-on the frontier and raided from it for most of its history**; **1 Chronicles 12:8 calls its men
-*"mighty men of valour… whose faces were like the faces of lions"*.** **Moses' blessing keeps the
+on the frontier and raided from it for most of its history**; [[Those Who Came to David at Ziklag]]
+(1 Chronicles 12:8) calls its men *"mighty men of valor … whose faces were like the faces of lions"*. **Moses' blessing keeps the
 predatory image and upgrades it** — *"he dwells as a lioness, and tears the arm"* (Deuteronomy
 33:20–21). See [[Jacob's Blessing and the Blessing of Moses - Genesis 49 and Deuteronomy 33]].
 
@@ -219,7 +219,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
-## In 1 Chronicles 2, 5, and 6
+## In 1 Chronicles 2, 5, 6, and 12
 
 Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. See
 [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -233,11 +233,21 @@ of Jotham king of Judah, and in the days of Jeroboam king of Israel* (5:17, flag
 2 Kings 14–15). Together with Reuben and half-Manasseh, *the Gadites* cry to God and defeat [[The Hagrites]], *Jetur*,
 *Naphish*, and *Nodab* (5:18–22), then trespass into idolatry and are carried away by Pul and Tilgath Pilneser to
 [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). In 6:63, 80–81 *the tribe of Gad* supplies four cities to the sons of Merari (*Ramoth in Gilead,
-Mahanaim, Heshbon, Jazer*, matching Joshua 21:38–39 without Ramoth's refuge label). See
-[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]],
+Mahanaim, Heshbon, Jazer*, matching Joshua 21:38–39 without Ramoth's refuge label).
+
+In [[Those Who Came to David at Ziklag]] (12:8–15), eleven numbered Gadite captains (*Ezer* through
+*Machbannai*, naming two men *Jeremiah*, fifth and tenth) join fugitive [[David]] *in the
+stronghold in the wilderness* — *mighty men of valor, men trained for war, who could handle shield
+and spear; whose faces were like the faces of lions, and they were as swift as the gazelles on the
+mountains*, *he who was least was equal to one hundred, and the greatest to one thousand* — having
+crossed [[The Jordan]] *in the first month, when it had overflowed all its banks* and scattered all
+the valley dwellers *both toward the east and toward the west* (echoing Joshua 3:15; 4:12, 19 and
+Deuteronomy 33:20's lioness image). See [[Reuben, Gad, and the Half-Tribe of Manasseh]],
+[[The Sons of Aaron and Their Cities]], [[Those Who Came to David at Ziklag]],
+[[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]],
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
-[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 1 Chronicles
-2:1–17; 5:11–26; 6:63, 80–81.
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source:
+stored WEB 1 Chronicles 2:1–17; 5:11–26; 6:63, 80–81; 12:8–15.
 
 ## Timeline / key events
 
@@ -260,6 +270,9 @@ Mahanaim, Heshbon, Jazer*, matching Joshua 21:38–39 without Ramoth's refuge la
 - Registered in Gilead, Bashan to Salecah, and the suburbs of Sharon under Jotham and Jeroboam; joins coalition victory
   over the Hagrites; trespasses and is deported to Assyria *to this day* — 1 Chronicles 5:11–26,
   [[Reuben, Gad, and the Half-Tribe of Manasseh]]
+- Eleven lion-faced, gazelle-swift Gadite captains cross the flooded Jordan in the first month to
+  join fugitive David in the wilderness stronghold — 1 Chronicles 12:8–15,
+  [[Those Who Came to David at Ziklag]]
 
 ## Appears in
 
@@ -345,6 +358,9 @@ Mahanaim, Heshbon, Jazer*, matching Joshua 21:38–39 without Ramoth's refuge la
   patriarchal sons; enrolled under Jotham and Jeroboam; victory over the Hagrites; trespass and Assyrian exile.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 80–81; supplies *Ramoth in Gilead,
   Mahanaim, Heshbon, and Jazer* to Merari.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:8–15; eleven numbered captains (*faces
+  like lions*, *swift as gazelles*, least=100 / greatest=1,000) cross the flooded Jordan in the
+  first month to join David in the wilderness stronghold.
 
 ## Related people
 

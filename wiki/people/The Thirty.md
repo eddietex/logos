@@ -103,18 +103,33 @@ with Adonijah* (1:8), and Adonijah *didn't call* them to his feast (1:10). The p
 verses, is one of them (23:20–23); [[Joab]], who followed Adonijah (1:7), is named in the list three times and never
 listed. See [[Adonijah Exalts Himself]].
 
+**Further leaders of *the thirty* in 1 Chronicles 12.** Immediately after chapter 11's roll,
+[[Those Who Came to David at Ziklag]] names two more officers tied to *the thirty* who appear in
+neither 2 Samuel 23:8–39 nor 1 Chronicles 11:10–47: *Ishmaiah the Gibeonite, a mighty man among the
+thirty and a leader of the thirty* (12:4) and [[Amasai (chief of the thirty)]] (*who was chief of
+the thirty*, 12:18 — sharing the exact title of *Jashobeam, the son of a Hachmonite* at 11:11). In
+addition, 12:6 names a Korahite *Jashobeam* at Ziklag without linking him to 11:11's Hachmonite or
+27:2's Perezite. Chronicles does not explain how these leaders relate to chapter 11's roster; both
+notices stand side by side.
+
 See [[David's Mighty Men]], [[The Mighty Men Who Strengthened David]],
+[[Those Who Came to David at Ziklag]],
 [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and [[David's Men]].
 Source: stored WEB 2 Samuel 2:23; 11:17; 20:26; 21:18–19; 23:8–39; 1 Kings 1:7–10; 1 Chronicles
-11:10–47; 27:1–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
+11:10–47; 12:4, 6, 18; 27:1–15. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
 ## Timeline / key events
 - The roll of the Thirty, from Asahel to Uriah — 2 Samuel 23:24–39, [[David's Mighty Men]]
 - *The mighty men of the armies*, extended by sixteen names past Uriah at the start of David's
   reign — 1 Chronicles 11:26–47, [[The Mighty Men Who Strengthened David]]
+- *Ishmaiah the Gibeonite* (*a leader of the thirty*) and [[Amasai (chief of the thirty)]] named
+  among David's fugitive-era officers — 1 Chronicles 12:4, 18, [[Those Who Came to David at Ziklag]]
 - *The mighty men who belonged to David* stand apart from Adonijah — 1 Kings 1:8, 10, [[Adonijah Exalts Himself]]
 
 ## Appears in
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:4, 18; *Ishmaiah the Gibeonite, a mighty
+  man among the thirty and a leader of the thirty* and [[Amasai (chief of the thirty)]], both
+  absent from 2 Samuel 23 and 1 Chronicles 11.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47; *chief of the thirty* (11:11);
   *three of the thirty chief men* (11:15); *more honorable than the thirty* (11:25); *the mighty men
   of the armies* (11:26–47), extended sixteen names past Uriah with no total.
@@ -128,6 +143,8 @@ Source: stored WEB 2 Samuel 2:23; 11:17; 20:26; 21:18–19; 23:8–39; 1 Kings 1
 - [[Joab]] — brother of two of them and master of a third, not listed himself (23:18, 24, 37)
 - [[David's Men]] — the band from Adullam and Ziklag, from which the Thirty are drawn
 - [[Uriah the Hittite]], [[Asahel]], [[Eliam (father of Bathsheba)]], and [[Sibbecai]] — members who appear elsewhere
+- [[Amasai (chief of the thirty)]] — called *chief of the thirty* at 1 Chronicles 12:18, outside
+  chapter 11's roster
 
 ## Themes associated
 - [[War]]

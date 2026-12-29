@@ -5420,6 +5420,11 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   Chronicles); *Yahweh saved them by a great victory* (11:14); Bethlehem's water *poured it out to
   Yahweh* (11:18); and *My God forbid me* (11:19 — first of eight *My God* occurrences in 1
   Chronicles, replacing 2 Samuel 23:17's *Yahweh*).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17–18, 22; *Yahweh* absent across
+  12:1–22; invoked as *the God of our fathers* (12:17 — sole *God of our fathers* in 1 Chronicles),
+  active through *the Spirit* coming on [[Amasai (chief of the thirty)]] (12:18 — first of two
+  *the Spirit* occurrences in 1 Chronicles) and *for your God helps you* (12:18), and recalled in
+  *like God's army* (12:22, echoing Genesis 32:2).
 
 ## Related people
 

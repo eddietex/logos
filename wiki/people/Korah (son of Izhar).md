@@ -77,6 +77,19 @@ Shallum the Korahite, had the office of trust over the things that were baked in
 [[Those Who Dwelt in Jerusalem]] and [[Korah Died but His Sons Lived - Numbers 16 and 26]]. Source:
 stored WEB 1 Chronicles 9:19, 31; 26:1.
 
+### Five *Korahites* at Ziklag — 1 Chronicles 12:6
+
+In [[Those Who Came to David at Ziklag]], five men — *Elkanah, Isshiah Azarel, Joezer, and
+Jashobeam, the Korahites* (12:6; stored WEB omits a comma between *Isshiah* and *Azarel*) — appear
+inside the Ziklag roster headed by *Saul's relatives of the tribe of Benjamin* (12:2). **Open
+identification flagged:** *Elkanah* echoes Korah's Levitical son (Exodus 6:24; 1 Chronicles
+6:23–27), yet *Korah* is also a Judahite son of Hebron (1 Chronicles 2:43) and the roster stands
+under a Benjamite heading alongside Judahite town names (*Gederathite*, *Gedor*, 12:4, 7). Whether
+these five warriors belong to Korah son of Izhar's Levitical clan or to another Korahite family is
+unstated and kept open. See [[Those Who Came to David at Ziklag]] and
+[[Korah Died but His Sons Lived - Numbers 16 and 26]]. Source: stored WEB Exodus 6:24; 1 Chronicles
+2:43; 6:23–27; 12:2, 4, 6–7.
+
 ### The revolt and its later retrospective
 
 In Numbers 16 he leads a revolt of Levites, with Reubenites, against Moses and Aaron, and the ground
@@ -122,6 +135,9 @@ See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:19, 31; ancestor of chief gatekeeper *Shallum*
   (*son of Kore, son of Ebiasaph, son of Korah*) and *the Korahites* guarding the thresholds, plus
   *Mattithiah* over pan-baked offerings.
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:6; five *Korahites* (*Elkanah, Isshiah
+  Azarel, Joezer, and Jashobeam*) among the Ziklag warriors (Levitical vs. Judahite origin left
+  open).
 
 ## Related people
 

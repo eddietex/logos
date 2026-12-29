@@ -980,6 +980,10 @@ Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 1 Samuel 28:6; 31:
   (*maʿal*), unkept word, consulting a familiar spirit, and not inquiring of Yahweh — *Therefore
   he killed him, and turned the kingdom over to David the son of Jesse* — 1 Chronicles 10:1–14,
   [[Saul Died for His Trespass]].
+- Named in Chronicles' flashback as *Saul the son of Kish*, from whom David flees while Saul's own
+  Benjamite relatives join David at Ziklag and the Philistine lords fear David will desert *to his
+  master Saul to the jeopardy of our heads* — 1 Chronicles 12:1–2, 19,
+  [[Those Who Came to David at Ziklag]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -1064,6 +1068,10 @@ Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 1 Samuel 28:6; 31:
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:2; not present; recalled by *all
   Israel* (*even when Saul was king, it was you who led out and brought in Israel*, dropping 2
   Samuel 5:2's *over us*).
+- [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–2, 19; not present; David *a fugitive
+  from Saul the son of Kish*, *Saul's relatives of the tribe of Benjamin* rallying to David at
+  Ziklag, and the Philistine lords fearing David will desert *to his master Saul to the jeopardy of
+  our heads*.
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)
