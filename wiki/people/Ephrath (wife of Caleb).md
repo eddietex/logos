@@ -18,7 +18,7 @@ because the person is defined by her marriage.
 Bezalel* (2:19–20). At 2:50 her son is *Hur, the firstborn of Ephrathah*, the longer form of the name, and his sons
 are *Shobal the father of Kiriath Jearim, Salma the father of Bethlehem, and Hareph the father of Beth Gader*
 (2:50–51). 4:4 puts it in one line: *These are the sons of Hur, the firstborn of Ephrathah, the father of Bethlehem.*
-See [[The Clans of Hezron]].
+See [[The Clans of Hezron]] and [[The Clans of Judah and the Prayer of Jabez]].
 
 ### A woman with a town's name
 
@@ -49,12 +49,14 @@ Psalm 132:6 from the WLC only. Hebrew WLC (OpenScriptures morphhb), all 39 files
 
 - Married to Caleb son of Hezron after Azubah's death; bears Hur — 1 Chronicles 2:19, [[The Clans of Hezron]]
 - Her son *the firstborn of Ephrathah*, father of the fathers of Kiriath Jearim, Bethlehem, and Beth Gader — 1
-  Chronicles 2:50–51; 4:4
+  Chronicles 2:50–51; 4:4, [[The Clans of Hezron]], [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 
 - [[The Clans of Hezron]] — 1 Chronicles 2:19, 24, 50; Caleb's wife, Hur's mother, and the name of Bethlehem's
   founding clan.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:4; *Hur, the firstborn of Ephrathah, the father of
+  Bethlehem*.
 
 ## Related people
 

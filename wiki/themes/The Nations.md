@@ -1190,6 +1190,16 @@ Geshur and Aram are here too, as the powers that took the towns of Jair (2:23). 
 [[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]]. See [[The Clans of Hezron]]. Source: stored WEB 1
 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Bithiah the daughter of Pharaoh*, the Kenizzites, and Moab — 1 Chronicles 4:13–22
+
+Judah's closing register continues chapter 2's quiet openness to outsiders. [[Othniel]] and [[Caleb (son of Jephunneh)]]
+stand inside Judah's families (4:13–15, without the epithet *the Kenizzite*); Mered marries [[Bithiah]] *the daughter of
+Pharaoh* — an Egyptian princess bearing a Yahwistic name (*daughter of Yah*), folded into Judah's clans beside *His wife
+the Jewess* with no word of rebuke (4:17–18; contrast 2 Chronicles 8:11 on Solomon's Egyptian wife; see
+[[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]]); and Shelah's ancient records recall
+*Joash, and Saraph, who had dominion in Moab* (4:22). See [[The Clans of Judah and the Prayer of Jabez]]. Source:
+stored WEB 1 Chronicles 4:13–22.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1603,6 +1613,8 @@ Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:35–54; Edom's genealogy, kings, and chiefs, and the Horites without their name.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3, 17; *the Canaanitess* and *the Ishmaelite*.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; Jarha the Egyptian; Seir's names; the Kenites; Geshur and Aram.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:13–22; Kenizzite families, *Bithiah the daughter of
+  Pharaoh* married into Judah, and Shelanite *dominion in Moab*.
 
 ## Related themes
 

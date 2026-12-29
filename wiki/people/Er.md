@@ -49,7 +49,8 @@ way — and the line runs through [[Perez]], the fourth son of his father by a d
 *wayᵉmîṯēhû*, with the subject left to the clause before. It is the first time God is named in 1 Chronicles, and the
 first death in Israel's line in the book; the eight deaths before it are the kings of Edom (1:44–51). He is still
 counted among *the sons of Judah … five* (2:4). No offence is named here either. A second Er, *the father of Lecah*, is a
-grandson through Shelah (4:21) (not yet ingested). See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+grandson through Shelah (4:21, [[The Clans of Judah and the Prayer of Jabez]]), distinct from this Er yet carrying his
+dead uncle's name. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17; 4:21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 

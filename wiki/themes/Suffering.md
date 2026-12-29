@@ -395,6 +395,14 @@ of its eight uses in the WLC — a vow, a grief, a childlessness, a confinement,
 [[To the Day of His Death - Judges 13.7, 1 Samuel 15.35, 2 Samuel 6.23, and 2 Kings 15.5]]. Source: stored WEB 2 Kings
 15:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### Born in sorrow, praying against pain — 1 Chronicles 4:9–10
+
+[[Jabez (person)]]'s mother names him for childbirth pain — *Because I bore him with sorrow* (4:9), echoing the root of
+Genesis 3:16 (*In pain you will bear children*) — and Jabez answers that birth-omen in prayer: *may you keep me from
+evil, that I may not cause pain!* (4:10; or *that it may not cause me pain*, reported alongside the WEB). God grants his
+request without further narration. See [[The Clans of Judah and the Prayer of Jabez]] and
+[[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chronicles 4:9–10; Genesis 3:16.
+
 ## Key passages
 - [[David Plays the Harp for Saul]] — 1 Samuel 16:14–15; Saul *troubled* by an evil spirit from Yahweh.
 - [[Naomi Returns to Bethlehem]] — Ruth 1:20–21; *I went out full, and Yahweh has brought me home again empty*.
@@ -651,6 +659,8 @@ of its eight uses in the WLC — a vow, a grief, a childlessness, a confinement,
 - [[Micaiah Prophesies Against Ahab]] — 1 Kings 22:24–27; struck on the cheek; *bread of affliction and … water of affliction*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:26; *the affliction of Israel, that it was very bitter … no helper for Israel*.
 - [[Azariah King of Judah]] — 2 Kings 15:5; *a leper to the day of his death*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:9–10; birth-sorrow (*Because I bore him with sorrow*)
+  and Jabez's plea *keep me from evil, that I may not cause pain!*
 
 ## Related themes
 

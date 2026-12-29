@@ -469,6 +469,14 @@ verses only (2 Kings 9:26; 19:33; 22:19). See [[Isaiah's Answer and the Fall of 
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The God of Israel* — 1 Chronicles 4:10
+
+Chapter 1 of 1 Chronicles never names God; 2:3 names *Yahweh* once in judgment on Er; and ninety-three verses
+(2:4–4:9) follow with no divine name at all. At 4:10 [[Jabez (person)]] breaks that silence by invoking *the God of
+Israel* (*ʾĕlōhê yiśrāʾēl*), and the narrator closes the verse with *God granted him that which he requested* — the
+first uses of *ʾĕlōhîm* (*God*) and of *the God of Israel* in Chronicles, and the first time God hears and favors
+someone in the book. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:3; 4:10.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -728,6 +736,8 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:4; *to defy the living God*, *ʾĕlōhîm ḥay*; *Yahweh your God*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:15–19; *who sit above the cherubim*; *you are the God, even you alone*; *Yahweh our God*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:22–23, 31, 33; *the Holy One of Israel*; *the Lord*; *Yahweh of Armies* in the qere; *says Yahweh*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:10; *the God of Israel* and *God*, the first
+  *ʾĕlōhîm* in 1 Chronicles and the first divine name since 2:3.
 
 ## Related themes
 

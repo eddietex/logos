@@ -785,6 +785,18 @@ and *Jeconiah* (*the captive*) where 2 Kings and 2 Chronicles 36 have *Jehoiachi
 after the exile — *and Shelomith was their sister* (3:19) — echoing *and Tamar was their sister* (3:9). See
 [[The Kings of Judah and the Line After the Exile]]. Source: stored WEB 1 Chronicles 3:10–24.
 
+### Sorrow-naming, *daughter of Yah*, and towns as sons — 1 Chronicles 4:1–23
+
+1 Chronicles 4:1–23 turns on naming in four distinct ways. [[Jabez (person)]]'s mother names him *Because I bore him
+with sorrow* (4:9; *yaʿbēṣ* transposing *ʿōṣeḇ*, echoing Genesis 3:16 and 35:18), and Jabez turns that exact root back
+to God in prayer (*that I may not cause pain!*, 4:10; see [[Named for Sorrow - Benoni, Ichabod, and Jabez]]). Mered's
+Egyptian wife [[Bithiah]] (*daughter of Yah*, 4:18) is the only *daughter of Pharaoh* given a personal name in
+Scripture. Shelah names his son *Er* (4:21), carrying the name of Judah's dead childless firstborn ([[Er]]) into
+Shelah's line. And Judah's towns again enter as sons — *the father of Gedor* (assigned to both Penuel at 4:4 and Jered
+at 4:18), *Soco*, *Zanoah*, *Eshtemoa*, *Keilah*, *Mareshah*, and *Ge Harashim* (*Valley of Craftsmen*, 4:14) — while
+4:1 puts *Carmi* where chapter 2 had *Chelubai* / *Caleb* and 4:2 has *Reaiah* against 2:52's *Haroeh*. See
+[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:1–23.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1034,6 +1046,8 @@ after the exile — *and Shelomith was their sister* (3:19) — echoing *and Tam
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24; *Abijah* for Abijam, *Azariah* against
   2 Chronicles' *Uzziah*, *Shallum* for Jehoahaz, *Jeconiah* (*the captive*) for Jehoiachin, and *Shelomith* echoing
   *Tamar*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23; Jabez named for *sorrow* and answering his name
+  in prayer; *Bithiah* (*daughter of Yah*); Shelah's son *Er*; towns written as sons; *Carmi* and *Reaiah*.
 
 ## Related themes
 

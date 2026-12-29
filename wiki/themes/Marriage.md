@@ -819,6 +819,16 @@ not named.
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+### Two wives of Ashhur, and Mered's two wives — 1 Chronicles 4:5–7, 17–19
+
+Judah's closing clans name three households through their wives: *Ashhur the father of Tekoa had two wives, Helah and
+Naarah* (4:5–7); Mered has both *His wife the Jewess* and [[Bithiah]] *the daughter of Pharaoh, whom Mered took*
+(4:17–18, in an unsettled clause order, marrying an Egyptian royal daughter into Judah without comment); and *the wife
+of Hodiah, the sister of Naham* bears the clans of Keilah and Eshtemoa (4:19). See
+[[The Clans of Judah and the Prayer of Jabez]] and
+[[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]]. Source: stored WEB 1 Chronicles 4:5–7,
+17–19.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1093,6 +1103,8 @@ morphhb), all 39 files, 2026-12-14.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; Hezron at sixty; Caleb's wives and concubines; Sheshan's daughter
   given to his slave.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; seven mothers; *besides the sons of the concubines*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:5–7, 17–19; Ashhur's two wives, Mered's Judahite wife
+  and *Bithiah the daughter of Pharaoh*, and the wife of Hodiah.
 
 ## Related themes
 

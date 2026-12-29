@@ -6,8 +6,8 @@ tags: [person]
 # Pharaoh's Daughter (of Solomon's time)
 
 *Qualified by the king she appears with, per the `AGENTS.md` convention for figures known only by a title. Scripture has
-at least three daughters of a Pharaoh: [[Pharaoh's Daughter (of Moses' time)]], this one, and *Bithiah the daughter of
-Pharaoh* (1 Chronicles 4:18). She is never named.*
+at least three daughters of a Pharaoh: [[Pharaoh's Daughter (of Moses' time)]], this one, and [[Bithiah]] (*the daughter
+of Pharaoh*, 1 Chronicles 4:18). She is never named.*
 
 ## Overview
 
@@ -89,6 +89,8 @@ Chronicles 8:11), is the only other comment on her, and it is not repeated here.
 - [[Solomon]] — her husband
 - [[Pharaoh (of Solomon's time)]] — her father
 - [[Pharaoh's Daughter (of Moses' time)]] — the other *bat-parʿōh* of the narrative books
+- [[Bithiah]] — the only named *daughter of Pharaoh* in Scripture (1 Chronicles 4:18); see
+  [[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]]
 
 ## Themes associated
 

@@ -33,7 +33,7 @@ records it and does not decide. See [[David's Mighty Men]] and [[The Thirty]]. S
 
 *Jaazaniah the son of the Maacathite*, one of the captains who come to Gedaliah at Mizpah (2 Kings 25:23), is named in
 the same form, *ben-hammaʿăḵāṯî*. Again the gentilic may name this land or a clan of Judah — Chronicles has *Eshtemoa
-the Maacathite* in Judah's genealogy (1 Chronicles 4:19) — and the text does not say; recorded as possible, not
+the Maacathite* in Judah's genealogy (1 Chronicles 4:19, [[The Clans of Judah and the Prayer of Jabez]]) — and the text does not say; recorded as possible, not
 decided. See [[Gedaliah Governor of Judah]] and [[Jaazaniah (son of the Maacathite)]]. Source: stored WEB 2 Kings 25:23.
 WEB 1 Chronicles 4:19 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb):
 lemma 4602 in eight verses.
@@ -44,6 +44,8 @@ lemma 4602 in eight verses.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Kings Struck Down]] — Joshua 12:1–24
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:23; possibly, through *Jaazaniah the son of the Maacathite*; not decided.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:19; possibly, through *Eshtemoa the Maacathite*;
+  whether this land or a Judahite clan is not decided.
 
 ## Related places
 - [[Geshur]] — always paired with it. · [[Bashan]] · [[Argob]]

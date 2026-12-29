@@ -776,6 +776,14 @@ Kings 5:7), the outsider blesses Israel's God for what he has done for Israel's 
 [[Blessed Be God Who Delivered - Melchizedek and Jethro]]. Source: stored WEB Genesis 14:20; Exodus 18:10; 1 Kings 5:7;
 10:8–9. WEB Psalm 1:1 checked at bible-api.com, 2026-12-11.
 
+### *Oh that you would bless me indeed* — 1 Chronicles 4:10
+
+In the first prayer of 1 Chronicles, [[Jabez (person)]] asks *the God of Israel* for emphatic blessing joined directly
+to territory, presence, and protection from evil: *Oh that you would bless me indeed, and enlarge my border! May your
+hand be with me, and may you keep me from evil, that I may not cause pain!* — and *God granted him that which he
+requested* (4:10). Blessing here answers a mother's sorrow-naming (4:9) inside a tribal register. See
+[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:9–10.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:39; *the king kissed Barzillai, and blessed him*.
 - [[Absalom Kills Amnon]] — 2 Samuel 13:25; *he would not go, but blessed him*.
@@ -1125,6 +1133,8 @@ Kings 5:7), the outsider blesses Israel's God for what he has done for Israel's 
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:55–66; the king blesses the assembly with a loud voice, and the people
   bless the king.
 - [[The Queen of Sheba]] — 1 Kings 10:8–9; *Happy are your men*; *Blessed is Yahweh your God*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:10; *Oh that you would bless me indeed, and enlarge
+  my border!* — granted by God.
 
 ## Related themes
 

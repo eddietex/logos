@@ -13,8 +13,16 @@ The second Zanoah of the list; see [[Zanoah (lowland)]] (34).
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### *Jekuthiel the father of Zanoah* — 1 Chronicles 4:18
+
+*His wife the Jewess bore Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah*
+(1 Chronicles 4:18). Chronicles does not specify whether this hill-country Zanoah or [[Zanoah (lowland)]] is meant.
+See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:18.
+
 ## Appears in
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:18; *Jekuthiel the father of Zanoah* (which of
+  Judah's two Zanoahs is not specified).
 
 ## Related places
 - [[Jokdeam]] · [[Kain]] — listed beside it (15:56).

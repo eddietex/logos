@@ -34,17 +34,22 @@ unproved.
 
 See [[The Altar, the Basin, the Court, and the Inventory]].
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 4
 
 1 Chronicles 2:19–20 and 2:50 are now ingested. *Azubah died, and Caleb married Ephrath, who bore him Hur. Hur became
 the father of Uri, and Uri became the father of Bezalel* (2:19–20). At 2:50 he is *the firstborn of Ephrathah*, and
 his sons are *Shobal the father of Kiriath Jearim, Salma the father of Bethlehem, and Hareph the father of Beth Gader*
-(2:50–51), so Chronicles makes the grandfather of the tabernacle's craftsman the ancestor of Bethlehem: *Hur, the
-firstborn of Ephrathah, the father of Bethlehem* (4:4, not yet ingested). The Hebrew of 2:50, *bᵉnê ḵālēḇ ben-ḥûr*,
-has *son of Hur* in the singular, and with the WEB's commas could be read as making Caleb Hur's son; read with 4:4 it
-heads the list of Hur's sons, and is not counted as a contradiction of 2:19. Chronicles does not identify him with the
-companion of Moses. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures
-morphhb), all 39 files, 2026-12-14.
+(2:50–51), so Chronicles makes the grandfather of the tabernacle's craftsman the ancestor of Bethlehem. The Hebrew of
+2:50, *bᵉnê ḵālēḇ ben-ḥûr*, has *son of Hur* in the singular, and with the WEB's commas could be read as making Caleb
+Hur's son; read with 4:4 it heads the list of Hur's sons, and is not counted as a contradiction of 2:19.
+
+1 Chronicles 4:1–4 is now ingested. Hur stands fourth in the five-generation heading *The sons of Judah: Perez, Hezron,
+Carmi, Hur, and Shobal* (4:1; *Carmi* stands in Caleb's slot, flagged as a tension), and 4:4 closes the Etam, Gedor,
+and Hushah branches with *These are the sons of Hur, the firstborn of Ephrathah, the father of Bethlehem* — crediting
+Hur directly with *father of Bethlehem*, where 2:51 called his son Salma *the father of Bethlehem* (a genealogical
+compression recorded without counting it as a contradiction). Chronicles does not identify him with the companion of
+Moses. See [[The Clans of Hezron]] and [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles
+2:18–55; 4:1–4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -52,6 +57,8 @@ morphhb), all 39 files, 2026-12-14.
   [[Bezalel, Oholiab, and the Sabbath Sign]].
 - Son of Caleb and Ephrath; father of Uri, and of Shobal, Salma, and Hareph — 1 Chronicles 2:19–20, 50–51, —
   [[The Clans of Hezron]]
+- Named *the firstborn of Ephrathah, the father of Bethlehem*, heading Shobal, Etam, Penuel of Gedor, and Ezer of
+  Hushah — 1 Chronicles 4:1, 4, [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 
@@ -63,6 +70,8 @@ morphhb), all 39 files, 2026-12-14.
 - [[Bezalel, Oholiab, and the Sabbath Sign]] — Named as the craftsman's grandfather — Exodus 31:2.
 - [[The Clans of Hezron]] — 1 Chronicles 2:19–20, 50–51; Caleb's son by Ephrath, *the firstborn of Ephrathah*, and his
   sons, the fathers of towns.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1, 4; *Hur, the firstborn of Ephrathah, the father of
+  Bethlehem*.
 
 ## Related people
 

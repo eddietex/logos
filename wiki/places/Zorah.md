@@ -12,10 +12,12 @@ tags: [place]
 *The families of Kiriath Jearim … from them came the Zorathites and the Eshtaolites* (2:53), and *the Zorites* among
 the sons of Salma (2:54). The towns of Manoah and Samson and of the Danites who left for the north (Judges 13:2, 25;
 18:2, 11) are in Chronicles the homes of Calebite families of Judah, through Shobal and Kiriath Jearim, and the
-Zorathites are traced again through Shobal at 4:2 (not yet ingested). Joshua 15:33 had listed both towns in Judah's
-lowland. That the Danites' departure left them to Judahite clans is a reading some give; it is reported, not adopted.
-See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39
-files, 2026-12-14.
+Zorathites are traced again through Shobal's son Reaiah (*Reaiah the son of Shobal became the father of Jahath; and
+Jahath became the father of Ahumai and Lahad. These are the families of the Zorathites*, 4:2; compare 2:52's *Haroeh*).
+Joshua 15:33 had listed both towns in Judah's lowland. That the Danites' departure left them to Judahite clans is a
+reading some give; it is reported, not adopted.
+See [[The Clans of Hezron]] and [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:18–55;
+4:2. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ### The Danites set out — Judges 18
 
@@ -54,6 +56,8 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 - [[The Death of Samson]] — Judges 16:31; Samson buried *between Zorah and Eshtaol*.
 - [[The Clans of Hezron]] — 1 Chronicles 2:53–54; *the Zorathites and the Eshtaolites*, from the families of Kiriath
   Jearim.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:2; *These are the families of the Zorathites*, traced
+  through Shobal and Reaiah.
 
 ## Related places
 - [[Eshtaol]] · [[Ashnah (by Zorah)]] — listed beside it (15:33).

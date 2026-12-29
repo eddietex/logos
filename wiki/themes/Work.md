@@ -906,6 +906,16 @@ Kings 12:11; 22:6) are counted among the soldiers. See [[Jehoiachin Taken to Bab
 [[The Craftsmen and the Smiths - 1 Samuel 13.19, 2 Kings 24.14-16, and Jeremiah 24.1, 29.2]]. Source: stored WEB 2 Samuel
 5:11; 2 Kings 12:11; 22:6; 24:14–16. WEB Jeremiah 24:1; 29:2 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### Craftsmen, fine-linen workers, and royal potters — 1 Chronicles 4:14, 21, 23
+
+Judah's genealogy records three hereditary trade guilds alongside its towns: *Joab the father of Ge Harashim; for they
+were craftsmen* (4:14; see [[Ge Harashim]], compare Nehemiah 11:35); *the families of the house of those who worked
+fine linen, of the house of Ashbea* in Shelah's line (4:21); and *the potters, and the inhabitants of Netaim and
+Gederah: they lived there with the king for his work* (4:23). Alongside *the families of scribes who lived at Jabez*
+(2:55), Judah's hundred-verse register — after tracing kings and post-exilic heirs — closes quietly on artisans
+working *with the king for his work*. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1
+Chronicles 2:55; 4:14, 21, 23.
+
 ## Key passages
 - [[No Smith in Israel]] — 1 Samuel 13:19–21; no craftsman allowed, tools sharpened by the occupier for a fee.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:7, 12, 19; a day's gleaning; *May Yahweh repay your work*.
@@ -1202,6 +1212,8 @@ Kings 12:11; 22:6) are counted among the soldiers. See [[Jehoiachin Taken to Bab
 - [[The Floating Axe Head]] — 2 Kings 6:2–5; each man a beam; timber felled at the Jordan with a borrowed iron.
 - [[Joash Repairs the Temple]] — 2 Kings 12:11–15; carpenters, builders, masons, stone cutters; *for they dealt faithfully*.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:14, 16; the craftsmen and the smiths carried away.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:14, 21, 23; craftsmen of *Ge Harashim*, fine-linen
+  workers of Ashbea, and royal potters of Netaim and Gederah living *with the king for his work*.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

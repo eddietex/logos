@@ -52,11 +52,19 @@ and [[Shelah (son of Arpachshad)]], **renamed from `Shelah.md` in the pass that 
 `Shelah.md` without a word, while Obsidian picked one of them for every inbound link — **the silent
 double failure that `AGENTS.md` makes the qualifier mandatory for.**
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 4
 
-Third of the three *born to him of Shua's daughter the Canaanitess* (2:3). His line is held back: the passage follows
-Perez's and Zerah's, and *the sons of Shelah the son of Judah* are given only at 4:21–23, at the end of Judah's whole
-genealogy (not yet ingested). See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Third of the three *born to him of Shua's daughter the Canaanitess* (2:3). His line is held back while Perez's and
+Zerah's lines fill ninety-six verses; then *The sons of Shelah the son of Judah* close Judah's entire genealogy at
+4:21–23. His first-named son is *Er the father of Lecah* — a distinct grandson bearing the name of Judah's dead
+firstborn [[Er]], whom Shelah had been withheld from raising an heir for in Genesis 38 (Chronicles makes no comment).
+His line also includes *Laadah the father of Mareshah* (beside Caleb's *Mareshah* at 2:42), *the families of the house
+of those who worked fine linen, of the house of Ashbea*, *the men of Cozeba* (almost certainly [[Chezib]], Shelah's
+birthplace in Genesis 38:5), *Joash, and Saraph, who had dominion in Moab* (an unexplained memory; *bāʿal* can also
+mean *married*, reported), the antiquarian aside *These records are ancient*, and *the potters, and the inhabitants of
+Netaim and Gederah: they lived there with the king for his work* (4:21–23). See
+[[The Sons of Israel and the Line to David]] and [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1
+Chronicles 2:1–17; 4:21–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -68,6 +76,9 @@ genealogy (not yet ingested). See [[The Sons of Israel and the Line to David]]. 
   [[Jacob's Family Settles in Egypt]]
 - Numbers 26:20 — the Shelanites; 1 Chronicles 4:21–23 — the linen-workers
 - Named third of Shua's daughter's sons, his line held to 4:21 — 1 Chronicles 2:3, — [[The Sons of Israel and the Line to David]]
+- His line closes Judah's genealogy: Er father of Lecah, Laadah father of Mareshah, fine-linen workers, men of Cozeba,
+  rulers in Moab, and royal potters of Netaim and Gederah — 1 Chronicles 4:21–23,
+  [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 
@@ -80,6 +91,8 @@ genealogy (not yet ingested). See [[The Sons of Israel and the Line to David]]. 
   [[Judah]]'s five and the one who lived.** **Genesis 38's unpaid obligation is not mentioned**, and no
   sons are recorded for him here; Numbers 26:20 makes him a clan
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; third son; his line given last of Judah's.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:21–23; closes Judah's genealogy with Er, Mareshah,
+  linen-workers, Cozeba, dominion in Moab, and royal potters.
 
 ## Related people
 

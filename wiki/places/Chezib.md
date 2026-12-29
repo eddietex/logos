@@ -36,7 +36,8 @@ and nothing in the story ever happens at Chezib.
 and Mareshah, and **the Achzib of Micah 1:14** — where the prophet makes the pun that Genesis leaves
 unspoken: *"the houses of Achzib will be a deceitful thing (*ʾakzāb*) to the kings of Israel."* **Micah
 is punning on exactly the root this verse's name comes from**, in a passage that puns its way through
-half a dozen Shephelah towns. A third reference, **1 Chronicles 4:22**, names *Cozeba* among the
+half a dozen Shephelah towns. A third reference, **1 Chronicles 4:22**
+([[The Clans of Judah and the Prayer of Jabez]]), names *the men of Cozeba* among the
 settlements of [[Shelah (son of Judah)]]'s descendants — **the same consonants again, attached to the
 same man's clan**, which is the strongest evidence that all three are one place.
 
@@ -47,6 +48,8 @@ Asher's territory, far to the north.
 
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Judah and Tamar]] — Genesis 38:5; **one clause, and the only thing in it is the name**
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:22; *the men of Cozeba*, among the descendants of
+  Shelah.
 
 ## Related places
 

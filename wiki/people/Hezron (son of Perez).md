@@ -48,11 +48,11 @@ a bare `Hezron` would resolve to one of them by an unstated rule and the failure
 Reuben's Hezron has no page; he is named again at Exodus 6:14, in
 [[The Heads of the Fathers' Houses]].
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 4
 
 *The sons of Perez: Hezron and Hamul* (2:5); *The sons also of Hezron, who were born to him: Jerahmeel, Ram, and
 Chelubai* (2:9). Ruth 4:19 gives him only Ram. Chronicles gives three, and takes the second, Ram, first; Chelubai,
-Caleb, follows at 2:18–24 and Jerahmeel, the firstborn, at 2:25–41 (not yet ingested). The passage at 2:21–24 adds
+Caleb, follows at 2:18–24 and Jerahmeel, the firstborn, at 2:25–41. The passage at 2:21–24 adds
 Hezron's late marriage, at sixty, to the daughter of Machir, and his death in *Caleb Ephrathah*. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 2:18–55 is now ingested, and gives him more than any other book. After Caleb's family, *Hezron went in to the daughter
@@ -63,8 +63,13 @@ Caleb Ephrathah, Abijah Hezron's wife bore him Ashhur the father of Tekoa* (2:24
 line in the book that is not a killing, and a son is born to him after it. *Caleb Ephrathah* is named only here, and a
 Greek reading of the verse is reported, not adopted, on the passage page. His firstborn Jerahmeel's line follows
 (2:25–41), and Caleb's again (2:42–55). The paragraph above that calls him *nothing but a link* stands for Genesis and
-Ruth; Chronicles gives him two marriages, an age, a death, and a place of death. See [[The Clans of Hezron]]. Source:
-stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Ruth; Chronicles gives him two marriages, an age, a death, and a place of death. See [[The Clans of Hezron]].
+
+At 4:1 Hezron stands second in the compressed five-generation heading *The sons of Judah: Perez, Hezron, Carmi, Hur,
+and Shobal* (with *Carmi* standing in the slot where 2:9, 18–19 has *Chelubai* / *Caleb*, flagged as a tension), and
+4:5–7 expands the household of his posthumous son *Ashhur the father of Tekoa*. See
+[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:18–55; 4:1, 5–7. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -77,6 +82,8 @@ stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 f
 - Three sons, Jerahmeel, Ram, and Chelubai, Ram's line first — 1 Chronicles 2:5, 9, — [[The Sons of Israel and the Line to David]]
 - At sixty marries Machir's daughter; Segub and Jair; dies in *Caleb Ephrathah*; Ashhur born after his death — 1
   Chronicles 2:21–24 — [[The Clans of Hezron]]
+- Second in Judah's reopened five-generation heading (before *Carmi*) — 1 Chronicles 4:1,
+  [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 
@@ -87,6 +94,7 @@ stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 f
 - [[The Generations of Perez]] — Ruth 4:18–19; second in the line from Perez to David.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:5, 9; three sons; Ram's line followed first.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; his late marriage and death, and the lines of Caleb and Jerahmeel.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1; second in the compressed heading of Judah's clans.
 
 ## Related people
 

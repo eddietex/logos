@@ -33,8 +33,8 @@ Source: stored WEB 2 Samuel 3:2. Hebrew WLC (OpenScriptures morphhb), 2026-11-30
 ### *The Jezreelitess* — 1 Chronicles 3:1
 
 *Ahinoam the Jezreelitess* (3:1), as in 2 Samuel 3:2. The gentilic *yizrᵉʿēʾlîṯ* occurs in Chronicles only here; a
-*Jezreel* is also named among the clans of Judah at 4:3 (not yet ingested), and whether that name is the town's is not
-yet considered.
+*Jezreel* is also listed among *the sons of the father of Etam* at 4:3 ([[The Clans of Judah and the Prayer of Jabez]]),
+whether as a personal name or the town's clan the text does not say.
 
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
@@ -46,6 +46,8 @@ morphhb), all 39 files, 2026-12-14.
   usual, not explicit).
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1; *Ahinoam the Jezreelitess*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:3; *Jezreel*, listed among *the sons of the father of
+  Etam* (whether linked to this town is not stated).
 
 ## Related places
 - [[Jutah]] · [[Jokdeam]] — listed beside it (15:56).

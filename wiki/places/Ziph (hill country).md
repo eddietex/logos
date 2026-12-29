@@ -12,7 +12,9 @@ tags: [place]
 *The sons of Caleb the brother of Jerahmeel were Mesha his firstborn, who was the father of Ziph* (2:42). Chronicles
 does not say which Ziph. The register sets it beside Hebron, Maon, and Beth Zur (2:42–45), the towns of the hill
 country around this Ziph (Joshua 15:55), which makes this one the likelier; the Negev Ziph of Joshua 15:24,
-[[Ziph (Negev)]], is not excluded. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC
+[[Ziph (Negev)]], is not excluded. A *Ziph* is also listed among *the sons of Jehallelel: Ziph, Ziphah, Tiria, and
+Asarel* at 4:16 ([[The Clans of Judah and the Prayer of Jabez]]); whether that name refers to this town or to a person
+is not stated. See [[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55; 4:16. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 A town of Judah's inheritance, listed among the third group of the hill country (Joshua 15:55), one of the *ten cities with their villages* of the third hill-country group (55–57). The list is an allotment register: no event, inhabitant, or capture is narrated here.
@@ -59,6 +61,8 @@ camp at night with [[Abishai]] to take the king's spear and water jar (26:3–12
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Clans of Hezron]] — 1 Chronicles 2:42; *Mesha his firstborn, who was the father of Ziph* — which Ziph is not
   said; this one the likelier.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:16; *Ziph* among the sons of Jehallelel (town or
+  personal name not stated).
 
 ## Related places
 - [[Carmel (Judah)]] · [[Jutah]] — listed beside it (15:55).

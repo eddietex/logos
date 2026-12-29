@@ -137,6 +137,24 @@ flagged), and Elioenai's seven down to Anani (3:24). Neither God nor any place i
 [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]] and
 [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]].
 
+[[The Clans of Judah and the Prayer of Jabez]] (4:1–23) closes Judah's hundred-verse genealogy (2:3–4:23) by returning
+to *The sons of Judah: Perez, Hezron, Carmi, Hur, and Shobal* — five generations compressed into one heading, with
+*Carmi* standing in the slot where chapter 2 has *Chelubai* / *Caleb* (flagged as a tension). It revisits Shobal's
+Zorathites (*Reaiah* against 2:52's *Haroeh*), Hur *the firstborn of Ephrathah, the father of Bethlehem*, and Ashhur of
+Tekoa with his two wives, then pauses for two prose verses on [[Jabez (person)]] — *more honorable than his brothers*,
+named for his mother's birth-sorrow, the book's first speaking character and first prayer, and the occasion of the
+book's first *the God of Israel* and *God* (after ninety-three verses without a divine name): *Oh that you would bless
+me indeed, and enlarge my border! May your hand be with me, and may you keep me from evil, that I may not cause pain!
+God granted him that which he requested* (4:9–10). The remaining registers gather Kenaz and [[Othniel]] (with Joab
+father of [[Ge Harashim]], *for they were craftsmen*), [[Caleb (son of Jephunneh)]] with three sons and no Achsah
+(grounding the tension with 2:49), Mered's two wives — *His wife the Jewess* and [[Bithiah]] *the daughter of Pharaoh*
+(the only named *daughter of Pharaoh* in Scripture, in an unsettled clause order, 4:17–18) — and finally the deferred
+line of [[Shelah (son of Judah)]] with a son named *Er*, fine-linen workers, the men of Cozeba, rulers in Moab, the
+aside *These records are ancient*, and the potters of Netaim and Gederah who *lived there with the king for his work*
+(4:21–23). See [[Named for Sorrow - Benoni, Ichabod, and Jabez]],
+[[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]], and
+[[Two Calebs - The Son of Hezron and the Son of Jephunneh]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -179,7 +197,7 @@ merge, or reorder them freely.
 - [x] [[The Clans of Hezron]] — 1 Chronicles 2:18–55
 - [x] [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9
 - [x] [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24
-- [ ] The Clans of Judah and the Prayer of Jabez — 1 Chronicles 4:1–23
+- [x] [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23
 - [ ] The Sons of Simeon — 1 Chronicles 4:24–43
 - [ ] Reuben, Gad, and the Half-Tribe of Manasseh — 1 Chronicles 5:1–26
 - [ ] The High Priests from Levi to the Exile — 1 Chronicles 6:1–15
@@ -267,6 +285,15 @@ merge, or reorder them freely.
 - [[Hope]] (3:17–24) — David's house traced past the captivity through Zerubbabel to Anani, answering the silence on
   Jehoiachin's heirs at the close of 2 Kings
 - [[Remembrance]] (3:10–24) — the whole royal house kept in bare names, without verdicts, events, or regnal notices
+- [[Prayer]] and [[Blessing]] (4:9–10) — Jabez's four-part petition to *the God of Israel*, the book's first prayer, and
+  God's unadorned grant
+- [[The Names of God]] (4:10) — *the God of Israel* and *God*, the first *ʾĕlōhîm* in Chronicles and the first divine
+  name since 2:3
+- [[Work]] (4:14, 21, 23) — three working guilds in Judah's register: craftsmen of *Ge Harashim*, fine-linen workers of
+  Ashbea, and royal potters of Netaim and Gederah working *with the king for his work*
+- [[Suffering]] (4:9–10) — Jabez named for his mother's childbirth sorrow and praying *that I may not cause pain!*
+- [[The Nations]] (4:13–18, 22) — *Bithiah the daughter of Pharaoh* married into Judah without comment; Kenizzite clans;
+  Shelanites having *dominion in Moab*
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -340,6 +367,13 @@ merge, or reorder them freely.
   (3:15–17)
 - [[Shealtiel]], [[Pedaiah (son of Jeconiah)]], and [[Zerubbabel]] — the post-exilic Davidic line, down to Elioenai's
   seven sons ending in Anani (3:17–24)
+- [[Jabez (person)]] — *more honorable than his brothers*; named for sorrow; first voice and first prayer in the book
+  (4:9–10)
+- [[Othniel]] and [[Caleb (son of Jephunneh)]] — Kenaz's sons (with Joab father of Ge Harashim) and Caleb's three sons
+  and grandson Kenaz, with no Achsah (4:13–15)
+- [[Bithiah]] — *the daughter of Pharaoh, whom Mered took*, the only named *daughter of Pharaoh* in Scripture (4:18)
+- [[Shelah (son of Judah)]] — his deferred line closes Judah's genealogy with Er, Laadah, linen-workers, Cozeba,
+  dominion in Moab, and royal potters (4:21–23)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -366,3 +400,7 @@ merge, or reorder them freely.
 - [[Hebron]] and [[Jerusalem]] — the two cities of David's reign and of his sons; Jerusalem first named (3:1–5)
 - [[Geshur]] — *Talmai king of Geshur* (3:2); [[Jezreel (Judah)]] and [[Carmel (Judah)]] in the mothers' gentilics (3:1)
 - None named in 3:10–24; the exile appears only in the epithet *Jeconiah, the captive* (3:17)
+- [[Zorah]], [[The Rock of Etam]] (*Etam*), [[Gedor]] (with two fathers, Penuel and Jered), [[Bethlehem]], [[Tekoa]],
+  [[Ge Harashim]] (*Valley of Craftsmen*), [[Eshtemoh]] (*Eshtemoa*), [[Socoh (hill country)]] / [[Socoh (lowland)]],
+  [[Zanoah (hill country)]] / [[Zanoah (lowland)]], [[Keilah]], [[Mareshah]], [[Chezib]] (*Cozeba*), [[Moab (place)]],
+  and [[Gederah]] — the towns, craft settlements, and foreign reach of Judah's clans (4:1–23)

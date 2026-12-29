@@ -406,8 +406,8 @@ named in this pericope; the next divine name in 1 Chronicles is *the God of Isra
 - **2 Kings 10:15** — *Jehonadab the son of Rechab* — [[The Slaughter of Ahab's House]]
 - **Jeremiah 35** — the house of the Rechabites *(not yet ingested)*
 - **1 Chronicles 2:9–17** — Hezron's three sons and Ram's line — [[The Sons of Israel and the Line to David]]
-- **1 Chronicles 4:1–23** — Hur, Shobal, Ashhur, the Zorathites, Caleb son of Jephunneh's sons, and Jabez *(not yet
-  ingested)*
+- **1 Chronicles 4:1–23** — Hur, Shobal, Ashhur, the Zorathites, Caleb son of Jephunneh's sons, and Jabez —
+  [[The Clans of Judah and the Prayer of Jabez]]
 - [[Two Calebs - The Son of Hezron and the Son of Jephunneh]]
 - [[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]]
 - [[The Villages of Jair - Numbers 32.41, Deuteronomy 3.14, Joshua 13.30, and Judges 10.4]]

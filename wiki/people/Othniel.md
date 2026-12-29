@@ -41,16 +41,31 @@ Son of Kenaz who captures Kiriath Sepher (Debir) and receives Caleb’s daughter
 
 Source: stored WEB Joshua 15:13–19.
 
+## In 1 Chronicles 4
+
+*The sons of Kenaz: Othniel and Seraiah. The sons of Othniel: Hathath* (1 Chronicles 4:13). Chronicles sets Othniel
+inside Judah's tribal register directly ahead of [[Caleb (son of Jephunneh)]] (4:15), without repeating *Caleb's
+younger brother* or naming Achsah or Kiriath Sepher, and without linking Kenaz explicitly to Judah's sons above.
+Chronicles adds his brother *Seraiah* — whose son *Joab* is *the father of Ge Harashim; for they were craftsmen*
+(4:14; see [[Ge Harashim]]) — and his son *Hathath* (with *Meonothai* following at 4:14 without a stated father;
+often taken as a second son of Othniel, reported, not adopted). Later in the book, *Heldai the Netophathite, of
+Othniel* commands David's twelfth monthly division (1 Chronicles 27:15, not yet ingested). See
+[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:13–15; 27:15.
+
 ## Timeline / key events
 
 - Captures Debir and marries Achsah; participates in her request for a field (17–18).
 - Judges 1:11–15 — Takes Kiriath Sepher again in the retelling, and marries Achsah — [[Judah's Conquests and Achsah's Springs]]
 - Judges 3:9–11 — Raised up as savior; the Spirit comes on him; judges Israel, defeats Cushan Rishathaim; forty years of rest; dies — [[Othniel the First Judge]]
+- 1 Chronicles 4:13 — Listed under Kenaz beside his brother Seraiah; father of Hathath —
+  [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 - [[Othniel the First Judge]] — Judges 3:7–11; the first judge, savior from Cushan Rishathaim.
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:11–15; *Caleb's younger brother*, taking Kiriath Sepher.
 - [[Achsah Asks for Springs]] — Joshua 15:13–19.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:13; *The sons of Kenaz: Othniel and Seraiah. The sons
+  of Othniel: Hathath.*
 
 ## Related people
 - [[Caleb (son of Jephunneh)]]

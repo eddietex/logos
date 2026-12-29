@@ -785,6 +785,16 @@ Yahweh*, and the shadow went back (20:11). See [[Hezekiah's Illness]].
 
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### The first prayer in Chronicles — 1 Chronicles 4:9–10
+
+After three chapters and eight verses in which nobody speaks, [[Jabez (person)]] breaks into Judah's genealogy as the
+first speaking character and the first voice of prayer in 1 Chronicles: *Jabez called on the God of Israel, saying, “Oh
+that you would bless me indeed, and enlarge my border! May your hand be with me, and may you keep me from evil, that I
+may not cause pain!” God granted him that which he requested* (4:10). Four petitions — emphatic blessing, enlarged
+territory, God's hand, and keeping from evil so that the sorrow of his birth-name does not play out — receive an
+unadorned one-sentence answer with no miracle or battle narrated. See [[The Clans of Judah and the Prayer of Jabez]]
+and [[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chronicles 4:9–10.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1050,6 +1060,8 @@ Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 3
 - [[Hezekiah's Prayer]] — 2 Kings 19:14–19; the letter spread before Yahweh; *Incline your ear … Open your eyes*; *save us … that all the kingdoms of the earth may know*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:20, 34; *You have prayed to me … and I have heard you*; *I will defend this city to save it*.
 - [[Hezekiah's Illness]] — 2 Kings 20:2–5, 11; *he turned his face to the wall, and prayed*; *I have heard your prayer. I have seen your tears*; *Isaiah the prophet cried to Yahweh*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:10; Jabez's four-part petition to *the God of Israel*
+  and *God granted him that which he requested*, the first prayer in 1 Chronicles.
 
 ## Related themes
 

@@ -413,6 +413,15 @@ Judah to destroy it, according to Yahweh's word, which he spoke by his servants 
 Elisha's burial year (13:20) are now an instrument of the sentence. See [[Jehoahaz and Jehoiakim]]. Source: stored WEB
 2 Kings 13:20; 24:2.
 
+### *Who had dominion in Moab* — 1 Chronicles 4:22
+
+In the closing verses of Judah's genealogy, among the descendants of [[Shelah (son of Judah)]], Chronicles records
+*Joash, and Saraph, who had dominion in Moab, and Jashubilehem. These records are ancient* (1 Chronicles 4:22). No
+narrative in Samuel or Kings describes Shelanite rule over Moab. The Hebrew verb *bāʿal* carries both *to rule / have
+dominion* (WEB) and *to marry* (some translations read *who married in Moab*, recalling Ruth 1:4); both senses are
+reported, keeping the WEB primary. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles
+4:22.
+
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
 - [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
@@ -496,6 +505,8 @@ Elisha's burial year (13:20) are now an instrument of the sentence. See [[Jehoah
 - [[Josiah's Reform]] — 2 Kings 23:13; *Chemosh the abomination of Moab*, his high place before Jerusalem defiled
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the Moabites*
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:46; *the field of Moab*, where Hadad son of Bedad struck Midian.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:22; *Joash, and Saraph, who had dominion in Moab*, in
+  Shelah's ancient records.
 
 ## Related places
 

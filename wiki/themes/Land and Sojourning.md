@@ -1481,6 +1481,15 @@ the line runs through seven sons and [[Zerubbabel]] to Elioenai's seven sons end
 marks the pedigree without ending it. See [[The Kings of Judah and the Line After the Exile]]. Source: stored WEB
 1 Chronicles 3:10–24.
 
+### Enlarged borders, Judah's towns, and dominion in Moab — 1 Chronicles 4:1–23
+
+1 Chronicles 4:1–23 maps Judah's hill country and lowland through clans named as *fathers* of towns — Bethlehem,
+Tekoa, Gedor (named twice, 4:4, 18), Eshtemoa, Soco, Zanoah, Keilah, Mareshah, Cozeba, and the craft settlements of
+[[Ge Harashim]] (4:14) and Netaim and [[Gederah]] (4:23). At its center [[Jabez (person)]] prays *enlarge my border!*
+(4:10), asking *the God of Israel* for territory and receiving what he asks. Near its end, Shelah's ancient records
+remember Judahite clans *who had dominion in Moab* (4:22; *bāʿal* can also mean *married*, reported). See
+[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:1–23.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2004,6 +2013,8 @@ marks the pedigree without ending it. See [[The Kings of Judah and the Line Afte
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; towns with fathers; Jair's cities taken by Geshur and Aram.
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:17–24; the exile marked solely by *Jeconiah, the
   captive*, with no place named.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23; *enlarge my border!* (4:10); Judah's towns and
+  craft settlements; Shelanite *dominion in Moab* (4:22).
 
 ## Related themes
 

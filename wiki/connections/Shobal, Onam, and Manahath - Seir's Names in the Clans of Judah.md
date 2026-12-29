@@ -13,8 +13,9 @@ tags: [connection]
   Ebal, Shephi, and Onam*; Korah, a son of Esau; Kenaz, a son of Eliphaz and a chief of Edom.
 - [[The Clans of Hezron]] — **1 Chronicles 2:26–28, 43, 50–54** — Onam son of Jerahmeel; Korah son of Hebron; Shobal
   son of Hur, *the father of Kiriath Jearim*; *half of the Menuhoth*; *half of the Manahathites*.
-- **1 Chronicles 4:1–2** — *The sons of Judah: Perez, Hezron, Carmi, Hur, and Shobal*; Shobal's son Reaiah, and *the
-  families of the Zorathites* *(not yet ingested)*.
+- [[The Clans of Judah and the Prayer of Jabez]] — **1 Chronicles 4:1–2** — *The sons of Judah: Perez, Hezron, Carmi,
+  Hur, and Shobal*; Shobal's son Reaiah (against 2:52's *Haroeh*), and *the families of the Zorathites*; plus Kenaz at
+  4:13, 15.
 
 ## Analysis
 

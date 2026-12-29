@@ -13,8 +13,18 @@ The WEB gives *Gederah (or Gederothaim)*, a single entry with two forms, which t
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### Royal potters — 1 Chronicles 4:23
+
+At the very close of Judah's genealogy, among the descendants of [[Shelah (son of Judah)]], Chronicles names *the
+potters, and the inhabitants of Netaim and Gederah: they lived there with the king for his work* (1 Chronicles 4:23).
+Alongside the fine-linen workers of 4:21 and the craftsmen of [[Ge Harashim]] (4:14), Gederah is remembered as a
+settlement of royal craftsmen working for the king. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored
+WEB 1 Chronicles 4:21–23.
+
 ## Appears in
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:23; *the potters, and the inhabitants of Netaim and
+  Gederah: they lived there with the king for his work*.
 
 ## Related places
 - [[Adithaim]] — listed beside it (15:36).

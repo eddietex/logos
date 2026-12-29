@@ -274,7 +274,8 @@ still 2:3.
 - **1 Chronicles 1:34** — *The sons of Isaac: Esau and Israel* — [[The Sons of Abraham]]
 - **1 Chronicles 2:1** — *These are the sons of Israel* — [[The Sons of Israel and the Line to David]]
 - **1 Chronicles 2:3** — Er's death, and the first divine name — [[The Sons of Israel and the Line to David]]
-- **1 Chronicles 4:13–15, 42–43** — Kenaz in Judah; Mount Seir and the remnant of Amalek *(not yet ingested)*
+- **1 Chronicles 4:13–15, 42–43** — Kenaz in Judah ([[The Clans of Judah and the Prayer of Jabez]]); Mount Seir and the
+  remnant of Amalek *(4:42–43 not yet ingested)*
 - **1 Chronicles 10** — the death of Saul *(not yet ingested)*
 - [[Sons, Kings, and Chiefs - Genesis 36 in 1 Chronicles 1]]
 - [[The Other Line First - The Order of the Toledot in Genesis]]

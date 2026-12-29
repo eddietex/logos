@@ -534,7 +534,7 @@ From here *Judah* is the name of a kingdom as well as a tribe. See [[The Kingdom
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 4
 
 Fourth of the twelve in 2:1, and first of the twelve whose line is given: Judah's genealogy runs from 2:3 to 4:23,
 one hundred verses, before any other son of Israel is given a descendant. Chronicles gives its own reason three
@@ -543,7 +543,16 @@ chapters on: *Judah prevailed above his brothers, and from him came the prince; 
 three were born to him of Shua's daughter the Canaanitess*; Er *wicked in Yahweh's sight; and he killed him*; *Tamar
 his daughter-in-law bore him Perez and Zerah. All the sons of Judah were five* (2:3–4). Nothing of the story is told,
 and nothing in it is hidden: the Canaanite wife, the death, and the daughter-in-law are each given in a word. See
-[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+[[Tamar in the Genealogies - Ruth 4, 1 Chronicles 2, and Matthew 1]]. See [[The Sons of Israel and the Line to David]].
+
+At 4:1–23 Chronicles returns to *The sons of Judah* after David's royal house (chapter 3) and closes the hundred-verse
+register. Verse 1 compresses five consecutive generations into one heading — *Perez, Hezron, Carmi, Hur, and Shobal*
+(flagging *Carmi* against chapter 2's *Chelubai* / *Caleb*) — gathers Hur's, Ashhur's, Othniel's, Caleb son of
+Jephunneh's, and Mered's clans around the two-verse prayer of [[Jabez (person)]] (4:9–10) and the marriage of
+[[Bithiah]] *the daughter of Pharaoh* (4:18), and closes on the long-deferred line of [[Shelah (son of Judah)]] with
+its linen-workers and royal potters working *with the king for his work* (4:21–23). See
+[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:1–17; 4:1–23. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -591,6 +600,8 @@ and nothing in it is hidden: the Canaanite wife, the death, and the daughter-in-
 - Alone follows David's house when the ten tribes secede; mustered with Benjamin against Israel and sent home by
   Shemaiah — 1 Kings 12:17–24, [[The Kingdom Divided]]
 - His line given first of the twelve, five sons by Shua's daughter and Tamar — 1 Chronicles 2:3–4, — [[The Sons of Israel and the Line to David]]
+- His 100-verse tribal register closed with Hur's and Ashhur's clans, Jabez, Othniel, Caleb son of Jephunneh, Bithiah,
+  and Shelah's craftsmen and royal potters — 1 Chronicles 4:1–23, [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 
@@ -716,6 +727,8 @@ and nothing in it is hidden: the Canaanite wife, the death, and the daughter-in-
 -  [[The Man of God from Judah]] — 1 Kings 13:1, 12, 14, 21; *a man of God came out of Judah by Yahweh's word to Beth
   El*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–4; fourth of the twelve, and his line first; five sons, Tamar *his daughter-in-law*.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1, 21; reopened five-generation heading and closing
+  clans of Judah through Shelah.
 
 ## Related people
 

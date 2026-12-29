@@ -131,17 +131,21 @@ readers take that as the name's meaning and some look for another derivation; bo
 neither is in the text. *Jephunneh* (*yəpunneh*) occurs only for his father and a later Asherite by
 the tags (1 Chronicles 7:38). The father has no page of his own, since he is only a patronymic.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 4
 
 1 Chronicles 2:18–55 is now ingested. It gives the son of Hezron, not this Caleb, a register of the towns this Caleb's
 story is set in — *Mareshah the father of Hebron*, Mesha *the father of Ziph*, Maon *the father of Beth Zur*, *Shaaph
 the father of Madmannah* — and ends *and the daughter of Caleb was Achsah* (2:49), the daughter Joshua 15:16–17 and
-Judges 1:12–13 give to this Caleb. Chronicles gives this Caleb, *the son of Jephunneh*, three sons and no daughter at
-4:15 (not yet ingested). The son of Hezron is Bezalel's great-grandfather (2:18–20), three generations above a man who
-was this Caleb's contemporary at Sinai. The paragraph *Two Calebs, or one* above stands; the evidence both ways is now
-on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the wiki keeps two pages. See
-[[The Clans of Hezron]]. Source: stored WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files,
-2026-12-14.
+Judges 1:12–13 give to this Caleb. The son of Hezron is Bezalel's great-grandfather (2:18–20), three generations above
+a man who was this Caleb's contemporary at Sinai.
+
+1 Chronicles 4:15 is now ingested: *The sons of Caleb the son of Jephunneh: Iru, Elah, and Naam. The son of Elah:
+Kenaz.* Chronicles sets him inside Judah's register directly after *The sons of Kenaz: Othniel and Seraiah* (4:13),
+omits the epithet *the Kenizzite* and any explicit link to Judah's sons above, and assigns him three sons and a
+grandson Kenaz, with no daughter Achsah. The paragraph *Two Calebs, or one* above stands; the evidence both ways is
+recorded on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the wiki keeps two pages. See
+[[The Clans of Hezron]] and [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:18–55;
+4:13–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -153,6 +157,8 @@ on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the wiki kee
 - Drives out Sheshai, Ahiman, and Talmai — Joshua 15:13–14; Judges 1:20
 - Judges 1:12–15, 20 — Gives Achsah and the springs again; receives Hebron *as Moses had said* — [[Judah's Conquests and Achsah's Springs]]
 - Judges 3:9 — Named as the kinsman of Othniel, the first judge — [[Othniel the First Judge]]
+- 1 Chronicles 4:15 — Father of Iru, Elah, and Naam, and grandfather of Kenaz, beside Othniel in Judah's register —
+  [[The Clans of Judah and the Prayer of Jabez]]
 
 ## Appears in
 
@@ -179,6 +185,8 @@ on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the wiki kee
 - [[The People Refuse the Land]] — Numbers 14:6–9, 24, 30, 38; *my servant Caleb*
 - [[The Clans of Hezron]] — 1 Chronicles 2:42–49; not by this name: his daughter Achsah and the towns of his story set
   in the line of Caleb son of Hezron.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:15; *The sons of Caleb the son of Jephunneh: Iru,
+  Elah, and Naam. The son of Elah: Kenaz.*
 
 ## Related people
 

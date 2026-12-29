@@ -49,7 +49,10 @@ reported, not adopted, and the Septuagint was not consulted.
 ### Achsah, and the other Caleb
 
 Joshua 15:16–17 and Judges 1:12–13 make Achsah the daughter of *Caleb the son of Jephunneh*. Chronicles names her at
-the end of this Caleb's list (2:49) and gives the son of Jephunneh three sons and no daughter at 4:15. And 2:18–20
+the end of this Caleb's list (2:49) and gives the son of Jephunneh three sons and no daughter at 4:15
+([[The Clans of Judah and the Prayer of Jabez]]). In addition, the reopened five-generation heading of 4:1 (*The sons of
+Judah: Perez, Hezron, Carmi, Hur, and Shobal*) puts *Carmi* in this Caleb's slot between Hezron and Hur — a tension
+flagged on [[The Clans of Judah and the Prayer of Jabez]] without emending either text. And 2:18–20
 makes this Caleb Bezalel's great-grandfather, three generations above a man, who worked at Sinai while the son of
 Jephunneh was a man of about forty (Joshua 14:7). The wiki keeps two pages and flags the tension rather than choosing.
 See [[Two Calebs - The Son of Hezron and the Son of Jephunneh]] and [[Achsah]].

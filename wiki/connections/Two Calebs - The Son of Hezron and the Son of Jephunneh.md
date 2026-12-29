@@ -17,8 +17,9 @@ tags: [connection]
   and eighty-five at Gilgal; Hebron his inheritance.
 - [[Achsah Asks for Springs]] — **Joshua 15:13–19** — *Achsah my daughter*, given to Othniel.
 - [[Judah's Conquests and Achsah's Springs]] — **Judges 1:12–15, 20** — the same.
-- **1 Chronicles 4:13–15** — *The sons of Caleb the son of Jephunneh: Iru, Elah, and Naam. The son of Elah: Kenaz*
-  *(not yet ingested)*.
+- [[The Clans of Judah and the Prayer of Jabez]] — **1 Chronicles 4:13–15** — *The sons of Caleb the son of Jephunneh:
+  Iru, Elah, and Naam. The son of Elah: Kenaz* (directly beside *The sons of Kenaz: Othniel and Seraiah*, with no
+  daughter Achsah).
 
 ## Analysis
 

@@ -29,14 +29,16 @@ Judah's allotment. No modern site is assigned here.
 See [[David Saves Keilah]]. Source: stored WEB Deuteronomy 3:5; Joshua 15:42–44; 1 Samuel 23:1–14. Hebrew WLC
 (OpenScriptures morphhb), 2026-11-30.
 
-**Later (not yet ingested).** Nehemiah 3:17–18 names *the ruler of half the district of Keilah* twice among the
-builders of Jerusalem's wall, and 1 Chronicles 4:19 has *the father of Keilah the Garmite* in Judah's genealogy (both
-checked at bible-api.com, `translation=web`, 2026-11-30).
+**In Judah's genealogy and after the exile.** 1 Chronicles 4:19 lists *the father of Keilah the Garmite* among *the
+sons of the wife of Hodiah, the sister of Naham* (see [[The Clans of Judah and the Prayer of Jabez]]). Later, Nehemiah
+3:17–18 *(not yet ingested)* names *the ruler of half the district of Keilah* twice among the builders of Jerusalem's
+wall (checked at bible-api.com, `translation=web`, 2026-11-30).
 
 ## Appears in
 - [[David Saves Keilah]] — 1 Samuel 23:1–14; raided by the Philistines and saved by David; *a town that has gates and
   bars*; its men *will deliver you up*.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:19; *the father of Keilah the Garmite*.
 
 ## Related places
 - [[Nezib]] · [[Mareshah]] — listed beside it (15:44).

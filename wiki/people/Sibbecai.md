@@ -22,7 +22,8 @@ stored WEB) where Chronicles has *Sibbecai the Hushathite*. That the two names a
 variant, is recalled as a common view, not checked. The wiki records both and will revisit them at 23:27.
 
 **Hushathite.** *Haḥušāṯî* (WLC). *Ezer the father of Hushah* is listed among *the sons of Hur, the firstborn of
-Ephrathah, the father of Bethlehem* (1 Chronicles 4:4, WEB checked). The text does not connect Sibbecai with Hushah.
+Ephrathah, the father of Bethlehem* (1 Chronicles 4:4, [[The Clans of Judah and the Prayer of Jabez]]). The text does
+not connect Sibbecai with Hushah, and 1 Chronicles 27:11 assigns Sibbecai to *the Zerahites* rather than to Hur's line.
 
 Only one man in Scripture bears the name, so no qualifier is needed. See [[The Philistine Giants Fall]] and
 [[The Giants of Gath - 2 Samuel 21.15-22 and 1 Chronicles 20.4-8]]. Source: stored WEB 2 Samuel 21:18; 23:27.

@@ -6,9 +6,8 @@ tags: [place]
 # Jabez (place)
 
 A town of Judah where *families of scribes* lived, named once (1 Chronicles 2:55). Qualified from the start because
-two chapters later Jabez is a man, *more honorable than his brothers* (4:9–10). When that pericope is ingested and the
-man gets his page, it will be `Jabez (person)`, so neither page has the bare name: the person-and-place rule of the
-schema, applied here before the collision arrives, so that no rename is needed.
+two chapters later [[Jabez (person)]] is a man, *more honorable than his brothers* (4:9–10), so neither page takes the
+bare name per the person-and-place rule of `AGENTS.md`.
 
 ## Overview
 
@@ -21,12 +20,12 @@ first use of the word in 1 Chronicles, and the three family names are found only
 profession or is a clan name is not settled; the WEB takes it as the profession. Nothing locates the town. See
 [[The Clans of Hezron]] and [[Kenites]].
 
-### The man of the same name — 1 Chronicles 4:9–10 *(not yet ingested)*
+### The man of the same name — 1 Chronicles 4:9–10
 
 *Jabez was more honorable than his brothers. His mother named him Jabez, saying, "Because I bore him with sorrow"*
 (4:9), and *Jabez called on the God of Israel* (4:10). The morphhb tags the town and the man as one lemma (3258).
 Whether the town is named for the man, or the man for the town, or neither, is not said; the two verses are in the
-same genealogy of Judah, two chapters apart.
+same genealogy of Judah, two chapters apart. See [[Jabez (person)]] and [[The Clans of Judah and the Prayer of Jabez]].
 
 Source: stored WEB 1 Chronicles 2:55; 4:9–10. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma
 3258 (*yaʿbēṣ*, only 2:55; 4:9, 10); 5608 (*sōp̄ēr*) in 1 Chronicles at 2:55; 18:16; 24:6; 27:32.

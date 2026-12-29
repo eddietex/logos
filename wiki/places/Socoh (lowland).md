@@ -28,9 +28,17 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 *Ben Hesed, in Arubboth (Socoh and all the land of Hepher belonged to him)* (4:10) names a Socoh in a district with
 Arubboth and Hepher, outside Judah; it is filed as [[Socoh (Arubboth)]]. Source: stored WEB 1 Kings 4:10.
 
+### *Heber the father of Soco* — 1 Chronicles 4:18
+
+*His wife the Jewess bore Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah*
+(1 Chronicles 4:18). Chronicles does not state whether *Soco* here is this lowland Socoh or [[Socoh (hill country)]].
+See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:18.
+
 ## Appears in
 - [[Goliath Defies Israel]] — 1 Samuel 17:1; where the Philistines gather.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:18; *Heber the father of Soco* (which of Judah's two
+  Socohs is not specified).
 
 ## Related places
 - [[Azekah]], [[Ephes Dammim]], and [[Valley of Elah]] — the battlefield of 1 Samuel 17:1–3

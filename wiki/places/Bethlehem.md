@@ -11,8 +11,9 @@ tags: [place]
 
 Chronicles gives Bethlehem an ancestry. *Caleb married Ephrath, who bore him Hur* (2:19); Hur is *the firstborn of
 Ephrathah*, and his son is *Salma the father of Bethlehem* (2:50–51); and *the sons of Salma* are *Bethlehem, the
-Netophathites, Atroth Beth Joab, and half of the Manahathites, the Zorites* (2:54). 4:4 has *Hur, the firstborn of
-Ephrathah, the father of Bethlehem* (not yet ingested). So the town's old name, *Ephrath* — *on the way to Ephrath
+Netophathites, Atroth Beth Joab, and half of the Manahathites, the Zorites* (2:54). At 4:4 Chronicles summarizes the
+ancestry directly on Hur: *These are the sons of Hur, the firstborn of Ephrathah, the father of Bethlehem*
+([[The Clans of Judah and the Prayer of Jabez]]), compressing the generation of Salma without contradiction. So the town's old name, *Ephrath* — *on the way to Ephrath
 (also called Bethlehem)* (Genesis 35:19) — is in Chronicles a woman, the town's ancestress, and David's line and the
 town's both run back to Hezron: Ram's to Jesse, Caleb's to Salma. This Salma is spelled as Boaz's father is (2:11),
 but has a different father, and Chronicles does not join them. The *Two Ephraths* reading on
@@ -237,6 +238,8 @@ the Thirty also has *Elhanan the son of Dodo of Bethlehem* (23:24). See [[David'
 - [[The Birth of Obed]] — Ruth 4:14–17; the neighbor women bless Yahweh and name Obed; the family of Jesse and David.
 - [[The Clans of Hezron]] — 1 Chronicles 2:19, 50–54; *Salma the father of Bethlehem*, son of Hur, son of Ephrath; and
   Bethlehem among Salma's sons.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:4; *Hur, the firstborn of Ephrathah, the father of
+  Bethlehem*.
 
 ## Related places
 

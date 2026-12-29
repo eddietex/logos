@@ -12,7 +12,8 @@ spares him knowing exactly what he is, and makes him her son.** She is never nam
 page takes the schema's narrative-keyed qualifier because Scripture has at least two other
 daughters of a Pharaoh — Solomon's Egyptian wife (1 Kings 3:1; see
 [[Pharaoh's Daughter (of Solomon's time)]]) and *"Bithiah the daughter of
-Pharaoh, whom Mered took"* (1 Chronicles 4:18) — and a bare title would collide.
+Pharaoh, whom Mered took"* (1 Chronicles 4:18; see [[Bithiah]] and
+[[The Clans of Judah and the Prayer of Jabez]]) — and a bare title would collide.
 
 **She is the decree's nearest neighbour and its undoing.** Her father is
 [[Pharaoh (of the oppression)]], whose order was *"You shall cast every son who is born into the
@@ -35,8 +36,9 @@ did and chose not to ask; the narrative leaves it open.
 **She is the passage's Gentile rescuer, and the narrator gives her no motive but pity** — in a
 chapter where every act of rescue belongs to a woman, she is the one who was supposed to be on the
 other side. Later tradition honoured her: Josephus names her *Thermuthis* (*Antiquities* 2.9.5), and rabbinic
-tradition identifies her with the *Bithiah* of 1 Chronicles 4:18, *daughter of Yah*, who married
-into Judah. **Neither name is in Exodus, and the wiki does not adopt either.**
+tradition identifies her with the *Bithiah* of 1 Chronicles 4:18 ([[Bithiah]]), *daughter of Yah*, who married
+into Judah. **Neither name is in Exodus, and the wiki does not adopt either.** See
+[[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]].
 
 ## Timeline / key events
 
@@ -61,6 +63,8 @@ into Judah. **Neither name is in Exodus, and the wiki does not adopt either.**
 - [[Shiphrah and Puah]] — the other women who saved Hebrew sons against the king's order
 - [[Asenath]] — the other Egyptian woman whose household took in a Hebrew, in the reverse direction
 - [[Pharaoh's Daughter (of Solomon's time)]] — the other *bat-parʿōh* of the narrative books (1 Kings 3:1)
+- [[Bithiah]] — the one named *daughter of Pharaoh* in Scripture (1 Chronicles 4:18); rabbinically identified with
+  Moses' rescuer, reported and not adopted
 
 ## Themes associated
 

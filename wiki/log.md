@@ -42739,3 +42739,83 @@ Sources: stored WEB 1 Chronicles 3:1–24; 4:1; 1–2 Kings; Deuteronomy 25:5–
 bible-api.com (`translation=web`), 2026-12-28: Ezra 1:8–11; 2:2; 3:2, 8; 4:2–3; 5:2, 14–16; 8:2; Nehemiah 7:7; 12:1;
 Haggai 1:1, 12–14; 2:2, 23; Zechariah 4:6–10; Matthew 1:6–16; Luke 3:27–31. WLC and Septuagint were not consulted
 directly in this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 4.1-23 — The Clans of Judah and the Prayer of Jabez
+
+Unattended ingest (`/ingest auto`). Created passage page
+[[The Clans of Judah and the Prayer of Jabez]] (1 Chronicles 4:1–23), two person pages —
+[[Jabez (person)]] (qualified with `(person)` per `AGENTS.md` beside [[Jabez (place)]]) and
+[[Bithiah]] (*the daughter of Pharaoh, whom Mered took*, 4:18) — one place page — [[Ge Harashim]]
+(*Valley of Craftsmen*, 4:14; compare Nehemiah 11:35) — and two connection pages:
+[[Named for Sorrow - Benoni, Ichabod, and Jabez]] (`thread`, Genesis 3:16; 5:29; 35:17–18; 1 Samuel
+4:20–21; 1 Chronicles 4:9–10) and
+[[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]] (`contrast`, Exodus
+2:5–10; 1 Kings 3:1; 7:8; 9:16, 24; 11:1; 2 Chronicles 8:11; 1 Chronicles 4:17–18).
+
+Revised: people [[Judah]], [[Perez]], [[Hezron (son of Perez)]], [[Caleb (son of Hezron)]],
+[[Hur (grandfather of Bezalel)]], [[Ephrath (wife of Caleb)]], [[Othniel]],
+[[Caleb (son of Jephunneh)]], [[Pharaoh's Daughter (of Moses' time)]],
+[[Pharaoh's Daughter (of Solomon's time)]], [[Shelah (son of Judah)]], [[Er]], and [[Sibbecai]]
+(updated 1 Chronicles 4 syntheses, timelines, appears-in lists, and resolved prior *not yet
+ingested* references); places [[Jabez (place)]], [[Zorah]], [[The Rock of Etam]],
+[[Jezreel (Judah)]], [[Gedor]], [[Bethlehem]], [[Tekoa]], [[Ziph (hill country)]], [[Eshtemoh]],
+[[Socoh (hill country)]], [[Socoh (lowland)]], [[Zanoah (hill country)]], [[Zanoah (lowland)]],
+[[Keilah]], [[Maacath]], [[Mareshah]], [[Chezib]], [[Moab (place)]], and [[Gederah]]; themes
+[[Prayer]], [[Blessing]], [[Names and Naming]], [[The Names of God]], [[Suffering]], [[Work]],
+[[Land and Sojourning]], [[The Nations]], and [[Marriage]] (a development section and key passage
+bullet each); connections [[Two Calebs - The Son of Hezron and the Son of Jephunneh]] and
+[[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]] (*not yet ingested* entries for
+1 Chronicles 4 now linked); passages [[The Clans of Hezron]] and
+[[The Sons of Esau and the Kings of Edom]] (*not yet ingested* cross-references to 4:1–23 and
+4:13–15 now linked); book page [[1 Chronicles]] (box checked, overview paragraph, key themes,
+people, and places). Indexes: [[books/index|Books]] (10 / 52); people (two new rows — [[Bithiah]] in
+A–E and [[Jabez (person)]] in F–M — and thirteen rows extended across A–E, F–M, and N–Z); places
+(one new row [[Ge Harashim]] and nineteen rows extended); themes (nine rows extended); connections
+(one new row in I–N, one extended in O–S, one new and one extended in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 694 passages, 706 people, 727 places, 88
+themes, 1544 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Five generations as *The sons of Judah*, and *Carmi* against *Caleb* (4:1, new tension).**
+  *Perez, Hezron, Carmi, Hur, and Shobal* compresses five consecutive generations into one row, and
+  sets *Carmi* in the slot where 2:9, 18–19 has *Chelubai* / [[Caleb (son of Hezron)]] (while 2:7
+  and Joshua 7:1 make Carmi Achan's father in Zerah's line). Variant/scribal form of *Chelubai* and
+  separate clan insertion both reported, neither adopted.
+- ***Reaiah* against *Haroeh* (4:2, recorded).** Shobal's son is *Reaiah* here and *Haroeh* at 2:52;
+  recorded without emending.
+- **Two *fathers of Gedor* (4:4, 18) and two clans for *Mareshah* (2:42; 4:21, recorded).** Penuel
+  (4:4) and Jered (4:18) are both *the father of Gedor* within one chapter; Mareshah appears under
+  both Caleb (2:42) and Shelah (4:21).
+- ***Hur … the father of Bethlehem* (4:4) against *Salma the father of Bethlehem* (2:51).**
+  Genealogical compression recorded, not counted as a contradiction.
+- **Caleb son of Jephunneh without Achsah (4:15, prior tension grounded).** 4:15 gives
+  [[Caleb (son of Jephunneh)]] three sons (*Iru, Elah, and Naam*) and grandson *Kenaz*, with no
+  Achsah, against 2:49 placing Achsah at the end of [[Caleb (son of Hezron)]]'s line.
+- **Clause order of Mered's two wives (4:17–18, recorded).** *and she bore* (4:17) precedes any
+  named mother, and *These are the sons of Bithiah the daughter of Pharaoh, whom Mered took* sits
+  after *His wife the Jewess* (4:18). Both the received order and the common reading (Bithiah as the
+  *she* of 4:17) are reported, not emended.
+- **Reported, not adopted:** rabbinic identification of [[Bithiah]] with
+  [[Pharaoh's Daughter (of Moses' time)]] (Exodus 2:5–10); alternate rendering of 4:10 (*that it may
+  not cause me pain* alongside WEB *that I may not cause pain!*); alternate sense of *bāʿal* at
+  4:22 (*who married in Moab* alongside WEB *who had dominion in Moab*); linking *Hushah* (4:4) with
+  [[Sibbecai]] *the Hushathite* (whom 1 Chronicles 27:11 calls *of the Zerahites*).
+
+Judgment calls: boundary 4:1–23 kept as planned (4:1 reopens Judah's register after chapter 3; 4:23
+closes Judah's 100-verse genealogy before Simeon at 4:24). Title kept from the plan; checked against
+all passage titles, no collision. Person pages created for [[Jabez (person)]] (first speaking
+character and first prayer in 1 Chronicles, qualified beside [[Jabez (place)]]) and [[Bithiah]] (the
+only named *daughter of Pharaoh* in Scripture); no separate person pages for the ~75 list-only names
+in 4:1–23 (including Carmi, Shobal, Reaiah, Ashhur, Chelub, Kenaz, Seraiah, Mered, Hodiah, and the
+list-only homonyms Joab, Miriam, Jered, Heber, Amnon, Ishi, and Er son of Shelah, all explicitly
+distinguished from existing pages on the passage page). Place page created for [[Ge Harashim]]
+(*Valley of Craftsmen*, spanning 1 Chronicles 4:14 and Nehemiah 11:35); single-occurrence names
+Hushah, Ir Nahash, Recah, Ophrah (Judah), Lecah, and Netaim left without separate pages, and Judah's
+Etam noted on [[The Rock of Etam]] without conflating the two.
+
+Sources: stored WEB 1 Chronicles 2–4; 11:29; 20:4; 27:11; Genesis 3:16; 5:29; 35:18; 38:3–7; 46:9,
+12; Exodus 2:5–10; Numbers 26:19–21; 32:12; Joshua 7:1; 14:6–15; 15:13–58; Judges 1:12–15; 3:7–11;
+15:8–13; 1 Samuel 4:21; 2 Samuel 21:18; 23:27; 1 Kings 3:1; 7:8; 9:16, 24; 11:1. Un-ingested WEB
+passages checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 11:6; Nehemiah 11:5,
+35; Micah 1:14. WLC and Septuagint were not consulted directly in this pass. `scripts/link-check.sh`
+clean (baseline 49 not-yet-started book pages).

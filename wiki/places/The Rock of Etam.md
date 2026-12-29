@@ -18,7 +18,7 @@ The Hebrew is *səʿîp selaʿ ʿêṭām* (8, 11, WLC), *the cleft of the rock 
 occurs only in these two verses in the WLC files of Genesis through 2 Samuel checked; the WEB's *cave*
 interprets it. Samson *went down* to it and is *brought up* from it, and the men of Judah *went down*
 to it; the verbs place it below them, and say no more. Chronicles names an Etam among Judah's clans (*the
-father of Etam*, 1 Chronicles 4:3) and among towns built in Judah (*He built Bethlehem, Etam, Tekoa*,
+father of Etam*, 1 Chronicles 4:3, [[The Clans of Judah and the Prayer of Jabez]]) and among towns built in Judah (*He built Bethlehem, Etam, Tekoa*,
 2 Chronicles 11:6; both WEB at bible-api.com, not stored). Whether the rock is near that town Judges does
 not say, and the site is not identified here.
 
@@ -29,6 +29,8 @@ A Danite hides in Judah, and Judah gives him up. See [[Samson Against the Philis
 
 ## Appears in
 - [[Samson Against the Philistines at Lehi]] — Judges 15:8, 11–13.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:3; *the father of Etam* (Judah's town/clan Etam;
+  whether near Samson's rock is not stated).
 
 ## Related places
 - [[Lehi]] — where Judah brought him bound.

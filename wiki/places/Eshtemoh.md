@@ -25,11 +25,20 @@ Joshua 21:14 names an *Eshtemoa* among the priests' cities; the spelling differs
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### In Judah's clans — 1 Chronicles 4:17, 19
+
+Chronicles names *Eshtemoa* twice in Judah's genealogy: *Ishbah the father of Eshtemoa* (4:17, in Mered's family,
+associated with [[Bithiah]] *the daughter of Pharaoh*), and *Eshtemoa the Maacathite* among *the sons of the wife of
+Hodiah, the sister of Naham* (4:19). See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles
+4:17–19.
+
 ## Appears in
 
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:28; sent a share of the Amalekite plunder.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:17, 19; *Ishbah the father of Eshtemoa* and *Eshtemoa
+  the Maacathite*.
 
 ## Related places
 - [[Dannah]] · [[Anim]] — listed beside it (15:50).
