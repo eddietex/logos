@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Transjordan's 120,000 coming to Hebron — 1 Chronicles 12:37
+
+In [[The Armies That Came to Hebron]], the Jordan marks the eastern contingent that closes Israel's
+coronation muster as its largest single body: *On the other side of the Jordan, of the Reubenites,
+the Gadites, and of the half-tribe of Manasseh, with all kinds of instruments of war for the
+battle, one hundred twenty thousand* (12:37 — nearly three times Joshua 4:13's ~40,000 and
+1 Chronicles 5:18's 44,760). See
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB
+Joshua 4:13; 1 Chronicles 5:18; 12:37.
+
 ### Crossed at flood stage by Gadite captains — 1 Chronicles 12:15
 
 In [[Those Who Came to David at Ziklag]], the eleven lion-faced, gazelle-swift captains of
@@ -635,6 +645,8 @@ Here: the boundary from which the loss is measured.
   east side of the Jordan*.
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:15; crossed *in the first month, when it
   had overflowed all its banks* by eleven Gadite captains joining David (echoing Joshua 3:15; 4:19).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:37; *on the other side of the Jordan*,
+  120,000 armed men of Reuben, Gad, and half-Manasseh come to Hebron to make David king.
 
 ## Related places
 
@@ -675,3 +687,6 @@ Here: the boundary from which the loss is measured.
 - Crossed in flood during *the first month* by eleven Gadite captains scattering the valley
   dwellers east and west on their way to fugitive David — 1 Chronicles 12:15,
   [[Those Who Came to David at Ziklag]]
+- 120,000 armed men from *on the other side of the Jordan* (Reuben, Gad, and eastern half-Manasseh)
+  come to Hebron to make David king over all Israel — 1 Chronicles 12:37,
+  [[The Armies That Came to Hebron]]

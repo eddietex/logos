@@ -149,7 +149,23 @@ left open). See [[The High Priests from Levi to the Exile]], [[The Sons of Aaron
 Source: stored WEB 1 Chronicles 6:4–15, 50–53; 9:11; WEB Ezra 7:1–5; Nehemiah 11:11 checked at
 bible-api.com (`translation=web`), 2026-12-28.
 
+### *Zadok, a young man mighty of valor* — 1 Chronicles 12:28
+
+In [[The Armies That Came to Hebron]] (12:28; WLC 12:29), *Zadok, a young man mighty of valor, and
+of his father's house twenty-two captains* arrives at [[Hebron]] immediately after
+[[Jehoiada (leader of Aaron's house)]] (3,700 men of Aaron's household) to turn Saul's kingdom to
+[[David]]. **Note on identification and contrast with Samuel:** 12:28 does not supply the
+patronymic *son of Ahitub*, but his placement directly inside Aaron's household at David's
+accession points to the young [[Zadok (son of Ahitub)]] who will serve David (15:11; 18:16; 24:3;
+29:22; 2 Samuel 8:17). Chronicles thus brings Zadok onto the stage at Hebron as a warrior-priest
+before David even takes Jerusalem, while completely omitting [[Abiathar]] — David's sole fugitive
+priest in 1 Samuel 22–30 — until 15:11. Source: stored WEB 1 Chronicles 12:26–28; 15:11; 18:16;
+24:3; 29:22; 1 Samuel 22:20; 2 Samuel 8:17.
+
 ## Timeline / key events
+- Arrives at Hebron as *a young man mighty of valor* with twenty-two captains of his father's
+  house behind [[Jehoiada (leader of Aaron's house)]] to make David king — 1 Chronicles 12:28,
+  [[The Armies That Came to Hebron]]
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
 - Carries the ark out with the Levites when David flees Absalom, and is sent back with it, as *a seer*, to send word by
   his son — 2 Samuel 15:24–29, 35–36, [[David Flees Jerusalem]]
@@ -186,6 +202,9 @@ bible-api.com (`translation=web`), 2026-12-28.
   closing the repeated Eleazarite chain before the Levitical cities.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11; *son of Zadok, the son of Meraioth, the
   son of Ahitub* (*Meraioth* between Ahitub and Zadok flagged against 6:6–12).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:28; *Zadok, a young man mighty of valor,
+  and of his father's house twenty-two captains*, arriving inside Aaron's household at Hebron
+  (patronymic unstated; [[Abiathar]] absent).
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people
@@ -200,6 +219,8 @@ bible-api.com (`translation=web`), 2026-12-28.
 - [[Nathan (prophet)]] — named with him to anoint Solomon (1 Kings 1:34)
 - [[Benaiah (son of Jehoiada)]] — called with him (1 Kings 1:32)
 - [[Azariah (son of Zadok)]] — his son, or grandson (1 Kings 4:2; 1 Chronicles 6:8–9)
+- [[Jehoiada (leader of Aaron's house)]] — leads Aaron's household directly ahead of young Zadok
+  at Hebron (1 Chronicles 12:27–28)
 
 ## Themes associated
 - [[Priesthood]]

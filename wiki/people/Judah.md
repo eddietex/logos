@@ -534,7 +534,7 @@ From here *Judah* is the name of a kingdom as well as a tribe. See [[The Kingdom
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
-## In 1 Chronicles 2, 4, 5, and 6
+## In 1 Chronicles 2, 4, 5, 6, 9, and 12
 
 Fourth of the twelve in 2:1, and first of the twelve whose line is given: Judah's genealogy runs from 2:3 to 4:23,
 one hundred verses, before any other son of Israel is given a descendant. Chronicles gives its own reason in
@@ -570,8 +570,12 @@ Judah* come to [[David]] at *the stronghold*, where David tests their intent and
 on [[Amasai (chief of the thirty)]] to pledge loyalty and threefold peace (while Judahite towns
 [[Gederah]] and [[Gedor]] also surface inside 12:4, 7's Benjamite-headed Ziklag roster, flagged).
 See [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]] and
-[[Those Who Came to David at Ziklag]]. Source:
-stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6; 12:4, 7, 16–18.
+[[Those Who Came to David at Ziklag]]. In [[The Armies That Came to Hebron]] (12:24), *the children
+of Judah who bore shield and spear were six thousand eight hundred, armed for war* — heading the
+south-to-north tribal muster at Hebron yet sending one of the smallest tribal contingents beside
+the far larger northern and Transjordanian armies (18,000–120,000), underscoring that David's
+coronation is a whole-Israel gathering rather than a southern coup. Source:
+stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6; 12:4, 7, 16–18, 24.
 
 ## Timeline / key events
 
@@ -763,6 +767,8 @@ stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6; 
   and Judah* come to David at *the stronghold*, answered by [[Amasai (chief of the thirty)]]'s
   Spirit-inspired pledge of peace and loyalty (with Judahite town gentilics *Gederathite* and
   *Gedor* also appearing in 12:4, 7).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:24; 6,800 armed men bearing shield and
+  spear head the south-to-north tribal muster crowning David at Hebron.
 
 ## Related people
 

@@ -1785,6 +1785,19 @@ See [[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]],
 [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]], and
 [[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Source: stored WEB 1 Chronicles 12:1–22.
 
+### An army armed for battle array that fights no war — 1 Chronicles 12:23–40
+
+[[The Armies That Came to Hebron]] gathers the fullest tribal military roster since Numbers:
+*those who were armed for war* across all twelve tribes plus [[Levi]] (4,600) and [[Aaron]]'s house
+(3,700 under [[Jehoiada (leader of Aaron's house)]] plus young [[Zadok (son of Ahitub)]] and
+twenty-two captains — contrasting with Numbers 1:47–53's Levitical exemption), equipped with
+*shield and spear* and *all kinds of instruments of war* and trained to *set the battle in array* /
+*order the battle array* (12:23–38; explicit numbers sum to 340,822 with no grand total stated, led
+by Transjordan's 120,000 and Zebulun's 50,000, while Issachar sends 200 discerning heads). Yet this
+vast war muster fights no battle at all: armed to the teeth, the tribes converge at Hebron *with a
+perfect heart* to make David king and spend *three days, eating and drinking* in peace and *joy in
+Israel* (12:38–40). Source: stored WEB Numbers 1:47–53; 1 Chronicles 12:23–40.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2122,6 +2135,10 @@ See [[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]],
   slingers, eleven lion-faced, gazelle-swift Gadites crossing the flooded Jordan (least=100,
   greatest=1,000), Benjamin/Judah captains under Amasai, seven Manassite *captains of thousands*
   against *the band of rovers*, and daily arrivals becoming *a great army, like God's army*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40; full national armed muster across all
+  twelve tribes plus Levi and Aaron's house (~340,822 explicit count, weighted in the north and
+  Transjordan's 120,000), equipped to *order the battle array* yet gathering not for civil war but
+  for a peaceful three-day coronation feast.
 
 ## Related themes
 

@@ -1646,7 +1646,7 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 4, 6, 7, and 9
+## In 1 Chronicles 4, 6, 7, 9, and 10–12
 
 In chapter 4 David appears once as the chronological limit of Simeon's southern cities: *These were
 their cities until David's reign* (4:31; compare 1 Samuel 27:6; 30:26–31). In chapter 6 he appears
@@ -1706,8 +1706,16 @@ tested by David's *no wrong in my hands* and answered by Spirit-filled
 [[Amasai (chief of the thirty)]] (*We are yours, David … for your God helps you*, 12:16–18), and
 seven Manassite *captains of thousands* joining him after the Philistine lords dismiss him
 (12:19–21) build *from day to day* into *a great army, like God's army* (12:22 — scale tension with
-1 Samuel's 600 men flagged). Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–22; 27:24; 1 Samuel
+1 Samuel's 600 men flagged). Closing the accession block, [[The Armies That Came to Hebron]]
+(12:23–40) returns to [[Hebron]] as armed armies from all twelve tribes plus [[Levi]] and
+[[Aaron]]'s house (under [[Jehoiada (leader of Aaron's house)]] and young [[Zadok (son of Ahitub)]];
+explicit numbers summing to 340,822, weighted in the north and Transjordan's 120,000, restoring
+[[Dan (person)]] and [[Zebulun]]) arrive *to turn the kingdom of Saul to him, according to
+Yahweh's word* (12:23 — third of four in 1 Chronicles), *with a perfect heart* alongside *all the
+rest also of Israel … of one heart to make David king* (12:38), and spend *three days, eating and
+drinking* with David in abundant northern provisions *for there was joy in Israel* (12:39–40 —
+first *joy* in 1 Chronicles). Source: stored WEB 1
+Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 27:24; 1 Samuel
 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
@@ -1936,6 +1944,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   [[Amasai (chief of the thirty)]], and seven Manassite captains after the Philistine dismissal,
   growing daily into *a great army, like God's army* — 1 Chronicles 12:1–22,
   [[Those Who Came to David at Ziklag]].
+- Receives armed contingents from all twelve tribes plus Levi and Aaron's house at Hebron *to turn
+  the kingdom of Saul to him, according to Yahweh's word*, crowned *with a perfect heart* and *one
+  heart*, and feasts with them three days in *joy in Israel* — 1 Chronicles 12:23–40,
+  [[The Armies That Came to Hebron]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2161,6 +2173,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   *the God of our fathers*), receives Spirit-filled [[Amasai (chief of the thirty)]], dismissed by
   Philistine lords, helped by Manasseh against *the band of rovers*, and commands *a great army,
   like God's army*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40; armed armies from every tribe plus
+  Levi and Aaron's house come to Hebron *to turn the kingdom of Saul to him, according to Yahweh's
+  word* and make him *king over all Israel* with *a perfect heart* and *one heart*, feasting three
+  days in *joy in Israel*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

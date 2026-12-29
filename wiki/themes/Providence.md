@@ -877,6 +877,16 @@ fighting his own king — to God's help. See
 [[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Source: stored WEB 1 Chronicles
 12:1, 17–22.
 
+### Turning Saul's kingdom *according to Yahweh's word* — 1 Chronicles 12:23
+
+[[The Armies That Came to Hebron]] opens by aligning the armed assembly of all Israel directly with
+Yahweh's prior decree: *who came to David to Hebron, to turn the kingdom of Saul to him, according
+to Yahweh's word* (12:23). Where 10:14 named Yahweh himself as the one who *turned the kingdom over
+to David*, 12:23 shows Israel's tribes executing that same turn *according to Yahweh's word* — the
+third of four *according to Yahweh's word* clauses in 1 Chronicles (11:3, 10; 12:23; 15:15). See
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB
+1 Chronicles 10:14; 11:3, 10; 12:23; 15:15.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1126,6 +1136,9 @@ fighting his own king — to God's help. See
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:18–22; Amasai declares *for your God
   helps you*, the Philistine lords dismiss David before battle against Saul, and daily arrivals
   build *a great army, like God's army*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23; Israel's armed tribes come to Hebron *to
+  turn the kingdom of Saul to him, according to Yahweh's word* (third of four *according to
+  Yahweh's word* clauses in 1 Chronicles, carrying out Yahweh's turn of 10:14).
 
 ## Related themes
 

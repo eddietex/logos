@@ -7,8 +7,9 @@ tags: [person]
 
 The priest in Jerusalem who hid, crowned, and instructed [[Joash (son of Ahaziah)]], and overthrew
 [[Athaliah (daughter of Ahab)]] (2 Kings 11). Qualified by his office, which is how Kings names him (*Jehoiada the
-priest*, 11:9), because the name is borne earlier by the father of [[Benaiah (son of Jehoiada)]], who has no page
-(2 Samuel 8:18; 1 Kings 1–4).
+priest*, 11:9), because the name is borne earlier by [[Jehoiada (leader of Aaron's house)]] at
+Hebron (1 Chronicles 12:27) and by the father of [[Benaiah (son of Jehoiada)]] (2 Samuel 8:18;
+1 Kings 1–4; 1 Chronicles 27:5, whose relation to 12:27's Jehoiada is unstated).
 
 ## Overview
 
@@ -82,6 +83,8 @@ at a hundred and thirty and his burial *among the kings* (24:15–16); Kings tel
 - [[The Carites]] — under his captains (11:4, 19)
 - [[Mattan (priest of Baal)]] — the priest of Baal killed the same day (11:18)
 - [[Benaiah (son of Jehoiada)]] — son of another Jehoiada
+- [[Jehoiada (leader of Aaron's house)]] — earlier Aaronite leader at Hebron (1 Chronicles 12:27),
+  a different man
 
 ## Themes associated
 - [[Priesthood]] — a priest who crowns a king and orders the temple (11:4–18)

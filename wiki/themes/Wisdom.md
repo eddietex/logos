@@ -1074,6 +1074,17 @@ Four of the wise men Solomon surpassed — *Ethan the Ezrahite, Heman, Calcol, a
 4:31) — are listed in Chronicles as sons of Zerah, Judah's son, with no word about wisdom. That *Ezrahite* means
 *Zerahite* is a common reading, reported and not adopted. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Understanding of the times, to know what Israel ought to do* — 1 Chronicles 12:32
+
+Alone among the tribes mustered in [[The Armies That Came to Hebron]], [[Issachar]] is counted not
+by foot soldiers (contrast 7:1–5's 87,000) but by *two hundred* heads characterized by historical
+and political discernment: *men who had understanding of the times, to know what Israel ought to
+do, their heads were two hundred; and all their brothers were at their command* (12:32). In the
+context of 12:23 (*to turn the kingdom of Saul to him, according to Yahweh's word*), knowing the
+times means recognizing the decisive moment in Israel's history and acting together on it — a
+portrait standing in sharp contrast with Genesis 49:14–15's picture of passive forced labor.
+Source: stored WEB Genesis 49:14–15; 1 Chronicles 7:1–5; 12:23, 32.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:16–22; *a wise woman*; *They shall surely ask counsel at Abel*; *in her wisdom*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:23; 17:1–14; *as if a man inquired at the inner sanctuary of God*; *the good counsel of
@@ -1373,6 +1384,9 @@ Four of the wise men Solomon surpassed — *Ethan the Ezrahite, Heman, Calcol, a
   the last *ḥoḵmâ* in Kings.
 - [[The Kingdom Divided]] — 1 Kings 12:6–15; the old men's counsel abandoned.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:6; Solomon's rival sages made sons of Zerah.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:32; Issachar's 200 heads *who had
+  understanding of the times, to know what Israel ought to do*, with *all their brothers … at their
+  command*.
 
 ## Related themes
 

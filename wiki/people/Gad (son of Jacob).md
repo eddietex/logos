@@ -246,8 +246,12 @@ Deuteronomy 33:20's lioness image). See [[Reuben, Gad, and the Half-Tribe of Man
 [[The Sons of Aaron and Their Cities]], [[Those Who Came to David at Ziklag]],
 [[Crossing the Flooded Jordan - Joshua 3.15 and 1 Chronicles 12.15]],
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
-[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source:
-stored WEB 1 Chronicles 2:1–17; 5:11–26; 6:63, 80–81; 12:8–15.
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Then in
+[[The Armies That Came to Hebron]] (12:37), *the Gadites* join the Reubenites and eastern
+half-Manasseh *on the other side of the Jordan* in a **120,000**-strong army *with all kinds of
+instruments of war for the battle* — the largest single contingent crowning David at Hebron
+(nearly triple 5:18's 44,760 and Joshua 4:13's ~40,000, recorded without harmonizing). Source:
+stored WEB 1 Chronicles 2:1–17; 5:11–26; 6:63, 80–81; 12:8–15, 37.
 
 ## Timeline / key events
 
@@ -361,6 +365,8 @@ stored WEB 1 Chronicles 2:1–17; 5:11–26; 6:63, 80–81; 12:8–15.
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:8–15; eleven numbered captains (*faces
   like lions*, *swift as gazelles*, least=100 / greatest=1,000) cross the flooded Jordan in the
   first month to join David in the wilderness stronghold.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:37; joins Reuben and eastern half-Manasseh
+  across the Jordan in the 120,000-man contingent crowning David at Hebron.
 
 ## Related people
 

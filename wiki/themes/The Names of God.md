@@ -590,6 +590,15 @@ exact English phrase in stored WEB only with Jacob at Mahanaim, Genesis 32:2). S
 [[Like God's Army - Genesis 32.2 and 1 Chronicles 12.22]]. Source: stored WEB Genesis 32:2;
 1 Chronicles 5:25; 12:1–23; 28:12; 29:18, 20.
 
+### *Yahweh* returns once; *God* absent — 1 Chronicles 12:23–40
+
+[[The Armies That Came to Hebron]] inverts the divine-name distribution of 12:1–22. After
+twenty-two verses without *Yahweh* (and four uses of *God*), *Yahweh* returns immediately in the
+opening verse — *to turn the kingdom of Saul to him, according to Yahweh's word* (12:23, third of
+four *according to Yahweh's word* clauses in 1 Chronicles) — and neither *Yahweh* nor *God* appears
+again across the muster and three-day feast (12:24–40). Source: stored WEB 1 Chronicles 11:3, 10;
+12:1–40; 15:15.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -884,6 +893,9 @@ exact English phrase in stored WEB only with Jacob at Mahanaim, Genesis 32:2). S
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17–18, 22; *Yahweh* absent; *the God of
   our fathers* (12:17, sole in 1 Chronicles), *the Spirit* (12:18, first in 1 Chronicles), *your
   God* (12:18), and *God's army* (12:22, echoing Genesis 32:2).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23; *Yahweh* returns once after 12:1–22's
+  silence (*according to Yahweh's word*, third of four in 1 Chronicles), while *God* does not
+  appear in 12:23–40.
 
 ## Related themes
 

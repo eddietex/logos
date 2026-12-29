@@ -17,8 +17,7 @@ tags: [connection]
 - [[Saul Died for His Trespass]] — **1 Chronicles 10:14** *(now ingested; stored WEB)* — of Saul:
   *and didn’t inquire of Yahweh. Therefore he killed him, and turned the kingdom over to David the
   son of Jesse.*
-- **1 Chronicles 12:23** *(not yet ingested; WEB checked; WLC 12:24)* — *These are the numbers of the heads of those who
-  were armed for war, who came to David to Hebron, to turn the kingdom of Saul to him, according to Yahweh's word.*
+- [[The Armies That Came to Hebron]] — **1 Chronicles 12:23** *(now ingested; stored WEB; WLC 12:24)* — *These are the numbers of the heads of those who were armed for war, who came to David to Hebron, to turn the kingdom of Saul to him, according to Yahweh's word.*
 
 ## Analysis
 
@@ -86,3 +85,15 @@ narrative chapter. By turning the kingdom directly from dead Saul *over to David
 in Hebron), leading straight into all Israel gathering to David at Hebron (11:1) *to turn the
 kingdom of Saul to him, according to Yahweh's word* (12:23). Source: stored WEB 1 Chronicles 3:4;
 10:13–14; 11:1; 12:23.
+
+### 1 Chronicles 12:23 now ingested
+
+[[The Armies That Came to Hebron]] sets 12:23 (*to turn the kingdom of Saul to him, according to
+Yahweh's word*) at the head of Israel's all-tribal coronation muster at Hebron. Where 10:14 made
+Yahweh himself the subject who *turned the kingdom over to David*, 12:23 makes the armed tribes
+from south, north, and Transjordan the human instruments who enact that turn *according to Yahweh's
+word* — the third of four *according to Yahweh's word* clauses in 1 Chronicles (11:3, 10; 12:23;
+15:15) and the sole occurrence of *Yahweh* in 12:23–40 after 12:1–22's silence. Yet 12:29 (*until
+then, the greatest part of them had kept their allegiance to Saul's house*) quietly registers the
+resistance of Saul's tribe that 10:6 and 11:1–3 passed over. Source: stored WEB 1 Chronicles 10:6,
+14; 11:1–10; 12:23–29; 15:15.

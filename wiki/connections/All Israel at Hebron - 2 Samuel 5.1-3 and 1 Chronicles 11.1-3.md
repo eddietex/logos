@@ -15,7 +15,7 @@ tags: [connection]
   Israel.'" So all the elders of Israel came to the king to Hebron; and David made a covenant with them in Hebron before
   Yahweh; and they anointed David king over Israel, according to Yahweh's word by Samuel.* (stored WEB)
 - Compare [[Saul Died for His Trespass]] — **1 Chronicles 10:14** — *he turned the kingdom over to David the son of Jesse* (stored WEB), and
-  **1 Chronicles 12:38** — *all the rest also of Israel were of one heart to make David king* (stored WEB).
+  [[The Armies That Came to Hebron]] — **1 Chronicles 12:23–40** — *all the rest also of Israel were of one heart to make David king* (12:38; stored WEB).
 - [[David's Sons in Hebron and Jerusalem]] — **1 Chronicles 3:4** — *he reigned there seven years and six months*: one of
   the two places in Chronicles (with 29:27) that give David years in Hebron before Jerusalem, and it drops 2 Samuel
   5:5's *over Judah* (ingested 2026-12-14).
@@ -76,3 +76,16 @@ Yahweh's word* clauses in 1 Chronicles (11:3, 10; 12:23; 15:15) and the sole nar
 people Israel* (11:2) directly answers Chronicles' own genealogical anticipation in
 [[Reuben, Gad, and the Half-Tribe of Manasseh]] (*from him [Judah] came the prince*, 5:2). Source:
 stored WEB 1 Chronicles 5:2; 9:22; 10:14; 11:1–10; 12:23, 38; 15:15; 26:28; 29:27, 29.
+
+### 1 Chronicles 12:23–40 now ingested
+
+[[The Armies That Came to Hebron]] returns from the fugitive flashback of 12:1–22 to supply the
+tribal roster behind 11:1's *all Israel*: armed contingents from every tribe — including Levi
+(4,600), [[Jehoiada (leader of Aaron's house)]] (3,700), and young [[Zadok (son of Ahitub)]] (22
+captains), restoring [[Dan (person)]] (28,600) and [[Zebulun]] (50,000), and weighting the largest
+armies in the north and Transjordan (120,000) — come to Hebron *to turn the kingdom of Saul to
+him, according to Yahweh's word* (12:23), *with a perfect heart* alongside *all the rest also of
+Israel … of one heart* (12:38), and spend *three days, eating and drinking* in *joy in Israel*
+(12:39–40). Yet 12:29 preserves an explicit tension with 10:6 and 11:1–3's seamless accession:
+Benjamin sends only 3,000 *for until then, the greatest part of them had kept their allegiance to
+Saul's house*. Source: stored WEB 1 Chronicles 10:6; 11:1–3; 12:23–40.

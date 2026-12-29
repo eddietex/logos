@@ -43933,3 +43933,83 @@ Sources: stored WEB 1 Chronicles 1:35; 2:17, 43; 4:4, 18, 23, 30, 39; 5:25–26;
 2 Samuel 2:18; 17:24–29; 20:1, 4–12; 23:8–39. WLC and Septuagint were not newly consulted in this
 pass; the WLC verse-numbering offset (WEB 12:4 = WLC 12:4–5) is carried from [[1 Chronicles]].
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 12.23-40 — The Armies That Came to Hebron
+
+Unattended ingest (`/ingest auto`). Created passage page [[The Armies That Came to Hebron]]
+(1 Chronicles 12:23–40; WLC 12:24–41), returning from the fugitive flashback of 12:1–22 to
+[[Hebron]] to enumerate the armed tribal armies coming *to turn the kingdom of Saul to him,
+according to Yahweh's word* (12:23 — returning *Yahweh* once after 12:1–22's silence, while *God*
+is absent, and marking the third of four *according to Yahweh's word* clauses in 1 Chronicles).
+Sweeping geographically from south to north and across [[The Jordan]], the roster restores
+[[Dan (person)]] (28,600) and [[Zebulun]] (50,000, *not of double heart*, sole *double heart* in
+stored WEB) after their omission from chapters 2–8's genealogical headings; includes [[Levi]]
+(4,600), [[Jehoiada (leader of Aaron's house)]] (3,700), and *Zadok, a young man mighty of valor*
+with twenty-two captains (12:26–28; contrast Numbers 1:47–53; [[Abiathar]] absent); weights the
+smallest numbers in the south (Judah 6,800, Simeon 7,100, Benjamin 3,000) and the largest across
+the north and Transjordan (Ephraim 20,800, western half-Manasseh 18,000, Naphtali 1,000 captains +
+37,000, Asher 40,000, and Transjordanian Reuben, Gad, and eastern half-Manasseh at 120,000 —
+explicit numbers summing to 340,822 with no grand total stated); highlights [[Issachar]]'s 200
+heads *who had understanding of the times, to know what Israel ought to do* (12:32); unites the
+armed tribes *with a perfect heart* (first of four in 1 Chronicles) and *all the rest also of
+Israel … of one heart* to make David king (12:38); and closes chapters 11–12 on three days of
+*eating and drinking* supplied from as far north as Issachar, Zebulun, and Naphtali on donkeys,
+camels, mules, and oxen (*flour, cakes of figs, clusters of raisins, wine, oil, cattle, and sheep
+in abundance; for there was joy in Israel*, 12:39–40 — first occurrence of *joy* in 1 Chronicles).
+Created one new person page: [[Jehoiada (leader of Aaron's house)]]. Updated eight existing
+connection pages: [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]],
+[[The Twelve Sons and the Lists That Reorder Them]],
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]], and
+[[Bringing Iniquity to Memory - Numbers 5.15, 1 Kings 17.18, and Ezekiel 21 and 29]]. Updated
+twenty existing person pages: [[David]], [[Saul]], [[Judah]], [[Simeon]], [[Levi]], [[Aaron]],
+[[Zadok (son of Ahitub)]], [[Benjamin]], [[Ephraim]], [[Manasseh (son of Joseph)]], [[Issachar]],
+[[Zebulun]], [[Naphtali]], [[Dan (person)]], [[Asher]], [[Reuben]], [[Gad (son of Jacob)]],
+[[God]], plus disambiguation cross-notes on [[Jehoiada (priest)]] and [[Benaiah (son of Jehoiada)]].
+Updated two existing place pages: [[Hebron]] and [[The Jordan]]. Updated ten existing theme pages:
+[[Kingship and Empire]], [[War]], [[Joy and Enjoyment]], [[Hospitality]], [[Brotherhood]],
+[[Integrity]], [[Wisdom]], [[Priesthood]], [[Providence]], and [[The Names of God]]. Updated book
+page [[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (25 / 52); people (6 extended in A–E, 1 added and 7 extended in F–M, 6
+extended in N–Z); places (2 extended); themes (10 extended); connections (3 extended in A–C, 2
+extended in D–H, 1 extended in I–N, 2 extended in T–Z); and [[index|Wiki Index]] counts (17 / 66
+started, 16 complete; 709 passages, 720 people, 731 places, 88 themes, 1569 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Benjamin's lingering allegiance to Saul's house (12:29 vs. 10:6 and 11:1–3).** 10:6 declared
+  *all his house died together* and 11:1–3 omitted Ishbosheth and civil war, yet 12:29 explains
+  Benjamin's 3,000 by *for until then, the greatest part of them had kept their allegiance to
+  Saul's house* — preserving an open trace of the divided interval of 2 Samuel 2–4 and 1 Chronicles
+  3:4.
+- **Levi and Aaron armed for war (12:26–28 vs. Numbers 1:47–53; 2:33).** Levi (4,600),
+  [[Jehoiada (leader of Aaron's house)]] (3,700), and young [[Zadok (son of Ahitub)]] (22 captains)
+  muster inside *those who were armed for war* (12:23), against Numbers' Levitical exemption;
+  whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated.
+- **Jehoiada, Zadok, and the absence of Abiathar (12:27–28).** [[Jehoiada (leader of Aaron's house)]]
+  is distinct from [[Jehoiada (priest)]] (2 Kings 11–12), absent from 1 Chronicles 6:4–8, and left
+  open relative to Benaiah's father *Jehoiada the priest, chief* (27:5; compare 11:22). *Zadok, a
+  young man mighty of valor* (12:28) lacks *son of Ahitub* here and appears at Hebron while
+  [[Abiathar]] is omitted until 15:11.
+- **Tribal muster differences across 1 Chronicles 5, 7, and 12 and Joshua 4.** Transjordan's
+  120,000 (12:37) vs. Joshua 4:13 (~40,000) and 1 Chronicles 5:18 (44,760); Asher's 40,000 (12:36)
+  vs. 7:40 (26,000); Benjamin's 3,000 (12:29) vs. 7:6–11 (59,434); Issachar's 200 heads (12:32) vs.
+  7:1–5 (87,000); no grand total stated (explicit sum 340,822).
+- **WEB vs. WLC verse numbering.** WEB 12:23–40 = WLC 12:24–41 (WEB 12:4 splits into WLC 12:4–5).
+
+Judgment calls: boundary 12:23–40 and title *The Armies That Came to Hebron* kept as planned on
+[[1 Chronicles]] with no title collision. [[Jehoiada (leader of Aaron's house)]] created as a
+dedicated person page, disambiguated from [[Jehoiada (priest)]] and leaving open any link to
+Benaiah's father (1 Chronicles 27:5). Eight existing connection pages already cover the major
+coronation, verbal, and tribal-list threads and were updated rather than adding redundant
+connection pages.
+
+Sources: stored WEB 1 Chronicles 3:4; 5:18; 6:4–8; 7:1–12, 40; 8:33; 9:39; 10:6, 14; 11:1–10, 22;
+12:1–40; 15:11, 15–16, 25; 16:33; 18:16; 24:3, 6; 27:5, 34; 28:9; 29:9, 17, 19, 22, 27; Genesis
+49:14–15; Numbers 1:41, 47–53; 2:33; Deuteronomy 33:18–19; Joshua 4:13; 15:21; Judges 5:14–18;
+1 Samuel 22:20; 25:18; 30:12, 16; 2 Samuel 2–4; 5:1–5; 8:17; 16:1; 23:20; 1 Kings 1:25, 40; 2:15;
+4:20; 12:15; 2 Kings 11–12. WLC and Septuagint were not newly consulted in this pass; WLC offset
+and Hebrew forms cited strictly from verified notes on [[1 Chronicles]] and linked connection
+pages. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

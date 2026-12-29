@@ -159,7 +159,7 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
 1 Kings 4:7, 16.
 
-## In 1 Chronicles 2, 6, and 7
+## In 1 Chronicles 2, 6, 7, and 12
 
 Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. In
 6:62, 74–75 Asher supplies four cities to the sons of Gershom (*Mashal, Abdon, Hukok, Rehob*,
@@ -176,8 +176,11 @@ mustering **26,000** men for war (less than half Numbers 26:47's 53,400 and belo
 Judges 5:17). See [[The Twelve Sons and the Lists That Reorder Them]],
 [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]],
 [[Ephraim and Asher]], and
-[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
-WEB 1 Chronicles 2:1–17; 6:62, 74–75; 7:30–40. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+[[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. In
+[[The Armies That Came to Hebron]] (12:36), Asher closes the west-bank tribes with **40,000**
+*able to go out in the army, who could set the battle in array* — higher than chapter 7:40's 26,000
+and close to Numbers 1:41's 41,500, recorded side by side without harmonizing. Source: stored
+WEB 1 Chronicles 2:1–17; 6:62, 74–75; 7:30–40; 12:36. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-14 (for 1 Chronicles 2).
 
 ## Timeline / key events
@@ -276,6 +279,8 @@ WEB 1 Chronicles 2:1–17; 6:62, 74–75; 7:30–40. Hebrew WLC (OpenScriptures 
   Hukok, and Rehob* to Gershom.
 - [[Ephraim and Asher]] — 1 Chronicles 7:30–40; four sons (*Ishvah* restored), *Serah* and *Shua*,
   Heber's branches and unattached *Ulla*, and 26,000 warriors.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:36; 40,000 armed men able to *set the
+  battle in array* come to Hebron to make David king (higher than 7:40's 26,000).
 
 ## Related people
 

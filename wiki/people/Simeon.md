@@ -168,7 +168,7 @@ In Reuben's camp, under Shelumiel son of Zurishaddai.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-## In 1 Chronicles 2, 4, and 6
+## In 1 Chronicles 2, 4, 6, and 12
 
 Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is
 the first after Judah's, at 4:24–43 ([[The Sons of Simeon]]). See
@@ -190,8 +190,11 @@ escaped*, and settle there *to this day* (4:42–43). God is not named in the tw
 cities by lot for Aaron's sons (matching Joshua 21:4, 9, moved after Aaron's detailed list). See
 [[The Sons of Simeon]], [[The Sons of Aaron and Their Cities]],
 [[Simeon's Lot Within Judah - Joshua 15 and 19]], and
-[[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. Source: stored WEB 1 Chronicles
-2:1–17; 4:24–43; 6:65.
+[[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. In
+[[The Armies That Came to Hebron]] (12:25), Simeon stands second immediately after Judah in the
+south-to-north Hebron muster with **7,100** *mighty men of valor for the war* — outnumbering
+Judah's 6,800 here even though 4:27 noted Simeon did not multiply like Judah. Source: stored WEB 1 Chronicles
+2:1–17; 4:24–43; 6:65; 12:25.
 
 ## Timeline / key events
 
@@ -313,6 +316,8 @@ cities by lot for Aaron's sons (matching Joshua 21:4, 9, moved after Aaron's det
   reign*, pastoral expansion to Gedor under Hezekiah, and five hundred men at Mount Seir.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:65; tribal contributor of priestly cities
   with Judah and Benjamin.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:25; 7,100 *mighty men of valor for the war*
+  come to Hebron to make David king over all Israel.
 
 ## Related people
 

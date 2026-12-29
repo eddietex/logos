@@ -13,6 +13,10 @@ tags: [connection]
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:20; *Judah and Israel … eating and drinking and making merry*.
 - [[The Wager in Heaven and the Four Messengers]] — Job 1:13, 18; Job's children *eating and drinking wine in their
   oldest brother's house*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:39–40; the armed tribes spend *three days,
+  eating and drinking* with David at Hebron on abundant provisions (*cattle, and sheep in
+  abundance*), *for there was joy in Israel* (compare 1 Chronicles 29:22, *ate and drank before
+  Yahweh on that day with great gladness*).
 
 ## Analysis
 
@@ -42,3 +46,17 @@ narrator's, the eaters are the whole people, and the verse closes the list of of
 
 Source: stored WEB 1 Samuel 30:16–17; 1 Kings 1:25, 41–49; 4:20, 25; Job 1:13, 18–19. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-10.
+
+### 1 Chronicles 12:39–40 now ingested
+
+[[The Armies That Came to Hebron]] adds a second uninterrupted royal feast beside 1 Kings 4:20:
+*They were there with David three days, eating and drinking; for their brothers had supplied
+provisions for them* (12:39), supplied with flour, fig cakes, raisin clusters, wine, oil, and
+*cattle, and sheep in abundance; for there was joy in Israel* (12:40). The phrasing *cattle … and
+sheep in abundance* and *eating and drinking* directly parallels Nathan's report of Adonijah's
+rival coronation meal (1 Kings 1:25, *has slain cattle, fatlings, and sheep in abundance … eating
+and drinking before him*), yet the outcome matches Solomon's settled kingdom (1 Kings 4:20) and
+Chronicles' later coronation meal (*ate and drank before Yahweh on that day with great gladness*,
+1 Chronicles 29:22): nothing interrupts David's three-day Hebron feast, and the chapter ends on
+Chronicles' first occurrence of *joy*. (WLC was not newly checked in this pass; comparison is from
+stored WEB.) Source: stored WEB 1 Kings 1:25; 4:20; 1 Chronicles 12:39–40; 29:22.

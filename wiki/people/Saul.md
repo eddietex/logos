@@ -853,8 +853,15 @@ be killed directly by Yahweh). See
 [[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Immediately after, in
 [[David Anointed at Hebron and Zion Taken]] (11:2), *all Israel* recalls Saul only to highlight
 David's past leadership (*In times past, even when Saul was king, it was you who led out and
-brought in Israel* — adding *even* and dropping 2 Samuel 5:2's *over us*). Source: stored WEB 1
-Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 1 Samuel 28:6; 31:1–13; 2 Samuel 5:2.
+brought in Israel* — adding *even* and dropping 2 Samuel 5:2's *over us*). In
+[[Those Who Came to David at Ziklag]] (12:1–2, 19), Chronicles flashes back to David's exile
+*from Saul the son of Kish* as Saul's Benjamite kin defect to Ziklag and the Philistines fear
+David will desert *to his master Saul*; and in [[The Armies That Came to Hebron]] (12:23, 29),
+all Israel comes to Hebron *to turn the kingdom of Saul to him, according to Yahweh's word*, while
+Benjamin sends only 3,000 *for until then, the greatest part of them had kept their allegiance to
+Saul's house* — a notice standing in open tension with 10:6's *all his house died together*.
+Source: stored WEB 1 Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 12:1–2, 19, 23, 29;
+1 Samuel 28:6; 31:1–13; 2 Samuel 5:2.
 
 ## Timeline / key events
 
@@ -984,6 +991,9 @@ Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 1 Samuel 28:6; 31:
   Benjamite relatives join David at Ziklag and the Philistine lords fear David will desert *to his
   master Saul to the jeopardy of our heads* — 1 Chronicles 12:1–2, 19,
   [[Those Who Came to David at Ziklag]].
+- His kingdom turned to David at Hebron *according to Yahweh's word*, while 12:29 notes *until
+  then, the greatest part* of Benjamin *had kept their allegiance to Saul's house* (flagged against
+  10:6) — 1 Chronicles 12:23, 29, [[The Armies That Came to Hebron]].
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:17, 24, 28; not present; *Ziba the servant of Saul's house*; *Mephibosheth the son of
@@ -1072,6 +1082,9 @@ Chronicles 2:3, 7; 5:25; 8:33; 9:1, 39–44; 10:1–14; 11:2; 1 Samuel 28:6; 31:
   from Saul the son of Kish*, *Saul's relatives of the tribe of Benjamin* rallying to David at
   Ziklag, and the Philistine lords fearing David will desert *to his master Saul to the jeopardy of
   our heads*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23, 29; not present; *to turn the kingdom
+  of Saul to him, according to Yahweh's word*, and Benjamin's 3,000 explained by *until then, the
+  greatest part of them had kept their allegiance to Saul's house*.
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

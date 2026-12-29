@@ -319,7 +319,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
-## In 1 Chronicles 2, 5, and 6
+## In 1 Chronicles 2, 5, 6, 11, and 12
 
 Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, as in every list since Genesis
 35:23. See [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -340,8 +340,14 @@ east side of the Jordan* to the sons of Merari (*Bezer in the wilderness, Jahzah
 Mephaath*, matching Joshua 21:36–37 with *Jahzah* for *Jahaz* and echoing Joshua 20:8). See
 [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]],
 [[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]], and
-[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles
-2:1–17; 5:1–26; 6:63, 78–79.
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. In
+[[The Mighty Men Who Strengthened David]] (11:42), *Adina the son of Shiza the Reubenite, a chief
+of the Reubenites, and thirty with him* appears in Chronicles' Transjordanian extension of David's
+warriors; and in [[The Armies That Came to Hebron]] (12:37), *the Reubenites* join the Gadites and
+eastern half-Manasseh *on the other side of the Jordan* as a **120,000**-man army *with all kinds
+of instruments of war for the battle* — the single largest contingent crowning David at Hebron
+(nearly triple 5:18's 44,760 and Joshua 4:13's ~40,000, recorded without harmonizing). Source: stored WEB 1 Chronicles
+2:1–17; 5:1–26; 6:63, 78–79; 11:42; 12:37.
 
 ## Timeline / key events
 
@@ -502,6 +508,8 @@ Mephaath*, matching Joshua 21:36–37 with *Jahzah* for *Jahaz* and echoing Josh
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:42; *Adina the son of Shiza the
   Reubenite, a chief of the Reubenites, and thirty with him*, in Chronicles' unique continuation
   after Uriah.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:37; joins Gad and eastern half-Manasseh
+  across the Jordan in the 120,000-man contingent crowning David at Hebron.
 
 ## Related people
 

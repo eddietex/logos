@@ -21,6 +21,9 @@ tags: [connection]
 - [[The Song of Deborah]] — Judges 5:15–17; Deborah's song on Reuben and Gilead *(stored WEB)*
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–26; birthright, pasturelands, coalition war against
   [[The Hagrites]], trespass, and Assyrian exile *to this day* *(stored WEB)*
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:37; 120,000 armed men *on the other side of
+  the Jordan, of the Reubenites, the Gadites, and of the half-tribe of Manasseh*, the single
+  largest contingent crowning David at Hebron *(stored WEB)*
 
 ## Analysis
 
@@ -162,3 +165,17 @@ Assyria*, carrying all three eastern groups to [[Halah]], [[Habor]], *Hara*, and
 (5:25–26). See [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] and
 [[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
 5:18–26.
+
+### 1 Chronicles 12:37 now ingested — 120,000 cross to Hebron to crown David
+
+In [[The Armies That Came to Hebron]] (12:37), the two and a half eastern tribes appear as a single
+unified contingent closing Israel's coronation muster: *On the other side of the Jordan, of the
+Reubenites, the Gadites, and of the half-tribe of Manasseh, with all kinds of instruments of war
+for the battle, one hundred twenty thousand.* Three points stand beside the earlier stages of the
+thread: (1) their **120,000** is the single largest contingent in the Hebron muster — more than a
+third of the explicit sum (~340,822) — answering Judges 5:15–17's reproach with massive royal
+solidarity; (2) the number stands nearly three times higher than both Joshua 4:13's ~40,000 armed
+crossers and 1 Chronicles 5:18's 44,760 Hagrite-warriors, recorded side by side without
+harmonizing; and (3) whereas chapter 5 ended their genealogical story in Assyrian exile, chapter 12
+sets them at the peak of David's united kingdom *with a perfect heart* (12:38). Source: stored WEB
+Joshua 4:13; Judges 5:15–17; 1 Chronicles 5:18–26; 12:37–38.

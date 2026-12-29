@@ -7,6 +7,22 @@ tags: [place]
 
 ## Overview
 
+### The tribal armies and three-day coronation feast — 1 Chronicles 12:23–40
+
+In [[The Armies That Came to Hebron]], Hebron is the destination of Israel's full armed national
+muster *to turn the kingdom of Saul to him, according to Yahweh's word* (12:23) and *to make David
+king over all Israel* *with a perfect heart* (12:38). Contingents from every tribe — from Judah
+(6,800) and Simeon (7,100) through Levi (4,600), Aaron's house (3,700 + 22 captains), Benjamin
+(3,000), Ephraim (20,800), western half-Manasseh (18,000), Issachar (200 heads), Zebulun (50,000),
+Naphtali (38,000), Dan (28,600), and Asher (40,000) to Transjordan's 120,000 (explicit numbers
+summing to 340,822, with no grand total stated) — gather here without fighting a battle, spending
+*three days, eating and drinking* on abundant provisions sent from *their brothers* and from as
+far north as Issachar, Zebulun, and Naphtali (*flour, cakes of figs, clusters of raisins, wine,
+oil, cattle, and sheep in abundance; for there was joy in Israel*, 12:39–40). See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]]. Source:
+stored WEB 1 Chronicles 12:23–40.
+
 ### *All Israel gathered themselves to David to Hebron* — 1 Chronicles 11:1–3
 
 In [[David Anointed at Hebron and Zion Taken]], Hebron is the scene of David's sole narrated
@@ -348,6 +364,9 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1, 3; *all Israel* and *all the
   elders* gather to David here, cut a covenant *before Yahweh*, and anoint him king over Israel
   *according to Yahweh's word by Samuel*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23, 38–40; armed contingents from every
+  tribe (including Levi and Aaron's house) gather here *with a perfect heart* to make David king
+  over all Israel and feast three days in joy on provisions brought from across the north.
 
 ## Related places
 
@@ -401,3 +420,6 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
 - In Chronicles, *all Israel* gathers to David here directly after Saul's death, cuts a covenant
   *before Yahweh*, and anoints him king *according to Yahweh's word by Samuel* — 1 Chronicles
   11:1–3, [[David Anointed at Hebron and Zion Taken]]
+- Armed armies from all twelve tribes plus Levi and Aaron's house come to Hebron *with a perfect
+  heart* to turn Saul's kingdom to David and feast with him three days in *joy in Israel* —
+  1 Chronicles 12:23–40, [[The Armies That Came to Hebron]]

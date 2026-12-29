@@ -634,6 +634,15 @@ and flesh* formula in stored WEB 1 Chronicles. See
 [[Your Bone and Your Flesh - Genesis 29.14, Judges 9.2, and 2 Samuel 5.1]]. Source: stored WEB
 2 Samuel 5:1; 1 Chronicles 11:1.
 
+### Brothers at Issachar's command, *of one heart*, supplying the feast — 1 Chronicles 12:32, 38–39
+
+In [[The Armies That Came to Hebron]], *all Israel* acts as an unbroken brotherhood: in Issachar
+*all their brothers were at their command* under the 200 discerning heads (12:32); every tribe
+comes to Hebron *with a perfect heart* while *all the rest also of Israel were of one heart to make
+David king* (12:38); and the three-day feast is sustained *for their brothers had supplied
+provisions for them* (12:39), with supplies arriving from as far north as Issachar, Zebulun, and
+Naphtali (12:40). Source: stored WEB 1 Chronicles 12:32, 38–40.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -805,6 +814,9 @@ and flesh* formula in stored WEB 1 Chronicles. See
   *Ner* stand as brothers under [[Jeiel (father of Gibeon)]] three verses before 9:39.
 - [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1; *all Israel* gathers to David at
   Hebron declaring *Behold, we are your bone and your flesh* (sole occurrence in 1 Chronicles).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:32, 38–39; Issachar's *brothers* at their
+  command, *all the rest also of Israel … of one heart*, and *their brothers* supplying provisions
+  for the three-day feast.
 
 ## Related themes
 

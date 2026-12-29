@@ -5425,6 +5425,10 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   active through *the Spirit* coming on [[Amasai (chief of the thirty)]] (12:18 — first of two
   *the Spirit* occurrences in 1 Chronicles) and *for your God helps you* (12:18), and recalled in
   *like God's army* (12:22, echoing Genesis 32:2).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23; *Yahweh* returns once after 12:1–22's
+  silence (*to turn the kingdom of Saul to him, according to Yahweh's word*, third of four
+  *according to Yahweh's word* clauses in 1 Chronicles), while *God* does not appear across
+  12:23–40.
 
 ## Related people
 

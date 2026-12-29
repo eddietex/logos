@@ -2195,6 +2195,23 @@ Philistine army (12:19–21), building *from day to day* into *a great army, lik
 (12:22) directly before the national coronation muster of 12:23–40. Source: stored WEB 1 Chronicles
 12:1–22.
 
+### All Israel's armed tribes turning Saul's kingdom to David — 1 Chronicles 12:23–40
+
+Closing chapters 11–12, [[The Armies That Came to Hebron]] turns back to [[Hebron]] to enumerate
+the entire nation coming *to turn the kingdom of Saul to him, according to Yahweh's word* (12:23 —
+echoing Yahweh's own act at 10:14 and marking the third of four *according to Yahweh's word*
+clauses in 1 Chronicles). Weighting the smallest contingents in the south (Judah 6,800, Simeon
+7,100, Benjamin 3,000 — where 12:29 candidly notes *for until then, the greatest part of them had
+kept their allegiance to Saul's house*, standing in tension with 10:6's *all his house died
+together*) and the largest across the north (Zebulun 50,000, Asher 40,000, Naphtali 38,000, Dan
+28,600) and Transjordan (120,000), Chronicles presents David's throne not as a southern imposition
+but as the unanimous will of every tribe: *came with a perfect heart to Hebron, to make David king
+over all Israel; and all the rest also of Israel were of one heart to make David king* (12:38),
+sealed in a three-day coronation feast of *joy in Israel* (12:39–40). See
+[[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]] and
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]]. Source: stored WEB
+1 Chronicles 10:6, 14; 11:1–10; 12:23–40.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2634,6 +2651,10 @@ Philistine army (12:19–21), building *from day to day* into *a great army, lik
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22; flashback showing Saul's Benjamite
   relatives, Gad, Judah, and Manasseh already rallying to fugitive David (*We are yours, David, and
   on your side, you son of Jesse*, 12:18) until he has *a great army, like God's army* (12:22).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40; armed armies from every tribe plus
+  Levi and Aaron's house come to Hebron *to turn the kingdom of Saul to him, according to Yahweh's
+  word* with *a perfect heart* and *one heart* (12:23, 38), overcoming Benjamin's lingering
+  allegiance to Saul's house (12:29) and feasting three days in *joy in Israel* (12:39–40).
 
 ## Related themes
 

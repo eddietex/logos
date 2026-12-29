@@ -9,9 +9,10 @@ tags: [person]
 
 Over *the Cherethites and the Pelethites* in David's court (2 Samuel 8:18; 20:23), one of David's mighty men (23:20–23),
 and Solomon's commander after Joab (1 Kings 2:35). Qualified by his father, because more than a dozen Benaiahs appear in
-Chronicles and Ezra (recalled, not checked), including *Benaiah the Pirathonite* among David's thirty (23:30, stored
-WEB). His father *Jehoiada* is named only in the patronymic here and has no page; the priest of 2 Kings 11 is
-[[Jehoiada (priest)]], whom Kings does not link to him.
+Chronicles and Ezra (recalled, not checked), including *Benaiah the Pirathonite* among David's thirty (23:30, stored WEB). His father *Jehoiada* is named only in the patronymic in Samuel–Kings (called
+*Jehoiada the priest, chief* at 1 Chronicles 27:5); whether he is identical with
+[[Jehoiada (leader of Aaron's house)]] (1 Chronicles 12:27) is unstated and left open, and the
+priest of 2 Kings 11 is [[Jehoiada (priest)]], whom Kings does not link to him.
 
 ### Over the guard — 2 Samuel 8:18
 

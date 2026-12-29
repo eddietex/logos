@@ -1194,6 +1194,18 @@ to minister *day and night* (9:33–34). See [[Those Who Dwelt in Jerusalem]],
 [[Wholly Given - Netunim in Numbers and the Temple Servants]]. Source: stored WEB 1 Chronicles
 9:2, 10–34.
 
+### Armed Levites and Aaronites at Hebron — 1 Chronicles 12:26–28
+
+In [[The Armies That Came to Hebron]], [[Levi]] and [[Aaron]]'s house enter Israel's military
+coronation muster (*those who were armed for war*, 12:23) without remarking on Numbers 1:47–53 and
+2:33's exclusion of Levi from the wilderness army counts: *Of the children of Levi four thousand
+six hundred* (12:26), followed by [[Jehoiada (leader of Aaron's house)]] with 3,700 men (12:27) and
+*Zadok, a young man mighty of valor, and of his father's house twenty-two captains* (12:28; see
+[[Zadok (son of Ahitub)]]). Chronicles leaves unstated whether Aaron's 3,700 sit inside or
+alongside Levi's 4,600, leaves open whether 12:27's Jehoiada is Benaiah's father (27:5), and
+introduces young Zadok as a warrior-priest at Hebron while omitting [[Abiathar]] until 15:11.
+Source: stored WEB Numbers 1:47–53; 2:33; 1 Chronicles 12:23, 26–28; 15:11; 27:5.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1472,6 +1484,10 @@ to minister *day and night* (9:33–34). See [[Those Who Dwelt in Jerusalem]],
   God's house*, Levites, [[The Temple Servants]], 212 Korahite gatekeepers under Phinehas and
   David/Samuel, priestly spice-mixing, Levitical baking and Sabbath showbread, and day-and-night
   singers.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:26–28; 4,600 Levites, 3,700 Aaronites under
+  [[Jehoiada (leader of Aaron's house)]], and *Zadok, a young man mighty of valor* with twenty-two
+  captains join the armed coronation muster at Hebron (contrast Numbers 1:47–53; [[Abiathar]]
+  absent).
 
 ## Related themes
 

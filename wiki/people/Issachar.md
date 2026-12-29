@@ -129,7 +129,7 @@ This page grows as those pericopes arrive; what follows is the shape of it.
 
 The territory is the Jezreel valley, the best farmland in the north and the most fought-over.
 
-The tribe's one moment of standing is 1 Chronicles 12:32: *"of the children of Issachar, men who had
+The tribe's one moment of standing is [[The Armies That Came to Hebron]] (1 Chronicles 12:32): *"of the children of Issachar, men who had
 understanding of the times, to know what Israel ought to do"* — **the verse that made the name a
 byword for discernment**, and it has no narrative attached to it anywhere.
 
@@ -171,9 +171,15 @@ Issachar* (15:27). The tribe that had given Israel one judge, Tola (Judges 10:1)
 dynasty, as Ephraim had given it the first (11:26). See [[Nadab and Baasha of Israel]]. Source: stored WEB Judges 10:1;
 1 Kings 11:26; 15:27–33.
 
-## In 1 Chronicles 2, 6, and 7
+## In 1 Chronicles 2, 6, 7, and 12
 
-Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. In 6:62, 72–73 Issachar supplies four cities to the sons of Gershom (*Kedesh, Daberath, Ramoth, Anem*, shifting three of Joshua 21:28–29's names: *Kishion*, *Jarmuth*, and *En Gannim*). His tribal genealogy stands at 7:1–5 (now ingested): four sons (*Tola, and Puah, Jashub, and Shimron, four* — matching Numbers 26:24 on *Jashub* against Genesis 46:13's *Iob*, and matching Judges 10:1's spelling *Puah* against Genesis/Numbers' *Puvah*), followed by Tola's six houses numbering **22,600** *mighty men of valor* *in the days of David* (7:2, standing in tension with 1 Chronicles 27:24), Uzzi's grandson Izrahiah with four named sons counted as *five* (7:3, flagged) and **36,000** war bands *for they had many wives and sons* (7:4), and *Their brothers among all the families of Issachar … listed in all by genealogy* numbering **87,000** (7:5 — inclusive grand total vs. additive 145,600 left open). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], and [[Clan Names Among the Minor Judges - Genesis 46, Numbers 26, and Judges 10 and 12]]. Source: stored WEB 1 Chronicles 2:1–17; 6:62, 72–73; 7:1–5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. In 6:62, 72–73 Issachar supplies four cities to the sons of Gershom (*Kedesh, Daberath, Ramoth, Anem*, shifting three of Joshua 21:28–29's names: *Kishion*, *Jarmuth*, and *En Gannim*). His tribal genealogy stands at 7:1–5 (now ingested): four sons (*Tola, and Puah, Jashub, and Shimron, four* — matching Numbers 26:24 on *Jashub* against Genesis 46:13's *Iob*, and matching Judges 10:1's spelling *Puah* against Genesis/Numbers' *Puvah*), followed by Tola's six houses numbering **22,600** *mighty men of valor* *in the days of David* (7:2, standing in tension with 1 Chronicles 27:24), Uzzi's grandson Izrahiah with four named sons counted as *five* (7:3, flagged) and **36,000** war bands *for they had many wives and sons* (7:4), and *Their brothers among all the families of Issachar … listed in all by genealogy* numbering **87,000** (7:5 — inclusive grand total vs. additive 145,600 left open). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], [[Issachar, Benjamin, Naphtali, and Manasseh]], and [[Clan Names Among the Minor Judges - Genesis 46, Numbers 26, and Judges 10 and 12]]. In
+[[The Armies That Came to Hebron]] (12:32, 40), Issachar stands out as the only tribe quantified
+not by foot soldiers (contrast 7:1–5's 22,600 / 36,000 / 87,000) but by **two hundred** heads —
+*men who had understanding of the times, to know what Israel ought to do, their heads were two
+hundred; and all their brothers were at their command* (12:32) — recognizing that the hour had
+come to turn Saul's kingdom to David, and then joining Zebulun and Naphtali in sending abundant
+provisions south to Hebron for the three-day coronation feast (12:40). Source: stored WEB 1 Chronicles 2:1–17; 6:62, 72–73; 7:1–5; 12:32, 40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -196,6 +202,7 @@ Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - Baasha of Issachar takes the throne of Israel — 1 Kings 15:27, [[Nadab and Baasha of Israel]]
 - Named fifth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 - Tribal genealogy and military musters (22,600 *in the days of David*, 36,000, and 87,000) — 1 Chronicles 7:1–5, [[Issachar, Benjamin, Naphtali, and Manasseh]]
+- Sends 200 heads *who had understanding of the times, to know what Israel ought to do* and supplies provisions to Hebron — 1 Chronicles 12:32, 40, [[The Armies That Came to Hebron]]
 
 ## Appears in
 
@@ -267,6 +274,9 @@ Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
   Ramoth, and Anem* to Gershom.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–5; four sons (*Tola, Puah,
   Jashub, Shimron*), 22,600 *in the days of David*, 36,000 (*many wives and sons*), and 87,000.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:32, 40; 200 heads *who had understanding of
+  the times, to know what Israel ought to do*, with *all their brothers … at their command*, and
+  supplying provisions for the three-day feast.
 
 ## Related people
 

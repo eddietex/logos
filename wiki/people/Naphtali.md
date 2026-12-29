@@ -204,9 +204,9 @@ quotes him when Jesus settles *in the region of Zebulun and Naphtali* (Matthew 4
 [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings
 15:29. WEB Isaiah 9:1; Matthew 4:13–15 checked at bible-api.com (`translation=web`), 2026-12-13.
 
-## In 1 Chronicles 2, 6, and 7
+## In 1 Chronicles 2, 6, 7, and 12
 
-Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, parted from his full brother Dan, who is seventh. In 6:62, 76 Naphtali supplies three cities to the sons of Gershom (*Kedesh in Galilee*, *Hammon*, and *Kiriathaim*, dropping Joshua 21:32's refuge label on Kedesh and reading *Hammon* and *Kiriathaim* for *Hammothdor* and *Kartan*). His entire tribal genealogy in Chronicles is one verse, 7:13 (now ingested) — *The sons of Naphtali: Jahziel, Guni, Jezer, Shallum, and the sons of Bilhah* — the shortest genealogy of any registered tribe, reproducing Genesis 46:24 and Numbers 26:48–49's four sons with slight spelling shifts (*Jahziel* for *Jahzeel*, *Shallum* for *Shillem*), giving no descendants or muster totals, and closing with [[Bilhah]]'s sole personal appearance in 1 Chronicles right after 7:12's *Hushim*. See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], and [[Issachar, Benjamin, Naphtali, and Manasseh]]. Source: stored WEB 1 Chronicles 2:1–17; 6:62, 76; 7:12–13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, parted from his full brother Dan, who is seventh. In 6:62, 76 Naphtali supplies three cities to the sons of Gershom (*Kedesh in Galilee*, *Hammon*, and *Kiriathaim*, dropping Joshua 21:32's refuge label on Kedesh and reading *Hammon* and *Kiriathaim* for *Hammothdor* and *Kartan*). His entire tribal genealogy in Chronicles is one verse, 7:13 (now ingested) — *The sons of Naphtali: Jahziel, Guni, Jezer, Shallum, and the sons of Bilhah* — the shortest genealogy of any registered tribe, reproducing Genesis 46:24 and Numbers 26:48–49's four sons with slight spelling shifts (*Jahziel* for *Jahzeel*, *Shallum* for *Shillem*), giving no descendants or muster totals, and closing with [[Bilhah]]'s sole personal appearance in 1 Chronicles right after 7:12's *Hushim*. See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], and [[Issachar, Benjamin, Naphtali, and Manasseh]]. In [[The Armies That Came to Hebron]] (12:34, 40), Naphtali fields **1,000** captains and **37,000** men *with shield and spear* (38,000 combined) to make David king at Hebron, and joins Issachar and Zebulun as the northernmost named source sending abundant provisions south for the three-day feast (12:40). Source: stored WEB 1 Chronicles 2:1–17; 6:62, 76; 7:12–13; 12:34, 40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -310,6 +310,8 @@ Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
   Hammon, and Kiriathaim* to Gershom.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:13; one-verse genealogy ending
   *and the sons of Bilhah*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:34, 40; 1,000 captains and 37,000 with
+  shield and spear come to Hebron, and Naphtali helps supply abundant provisions for the feast.
 
 ## Related people
 

@@ -18,9 +18,7 @@ tags: [connection]
 - [[David at Mahanaim]] — **2 Samuel 17:27–29** — at Mahanaim, Shobi, Machir, and Barzillai bring *wheat,
   barley, meal, parched grain, beans, lentils … honey, butter, sheep, and cheese*, *for they said, "The people are hungry,
   and weary, and thirsty in the wilderness."*
-- **1 Chronicles 12:40** *(WLC 12:41; WEB checked)* — at Hebron, the tribes *brought bread on donkeys, on camels, on
-  mules, and on oxen: supplies of flour, cakes of figs, clusters of raisins, wine, oil, cattle, and sheep in abundance;
-  for there was joy in Israel.*
+- [[The Armies That Came to Hebron]] — **1 Chronicles 12:40** *(now ingested; stored WEB; WLC 12:41)* — at Hebron, the tribes *brought bread on donkeys, on camels, on mules, and on oxen: supplies of flour, cakes of figs, clusters of raisins, wine, oil, cattle, and sheep in abundance; for there was joy in Israel.*
 
 ## Analysis
 
@@ -61,3 +59,19 @@ Sources: stored WEB 1 Samuel 25:4, 14, 18, 21, 25, 28, 33; 30:11–12; 2 Samuel 
 12:40 checked at bible-api.com (`translation=web`), 2026-12-09; not stored. Hebrew from the WLC (OpenScriptures morphhb),
 files `Gen` through `2Kgs`, `Ruth`, `1Chr`, `2Chr`, `Ps`, `Prov`, `Isa`, and `Jer`, 2026-12-09; occurrence claims cover
 those files only.
+
+### 1 Chronicles 12:40 now ingested
+
+[[The Armies That Came to Hebron]] completes all four stored-WEB occurrences of *clusters of
+raisins* (*ṣimmûqîm*). Unlike the three earlier deliveries in 1–2 Samuel — Abigail's emergency
+appeasement in Carmel, David's resuscitation of an abandoned slave on the Amalekite trail, and
+Ziba's self-interested supply on the Mount of Olives — 12:40 moves the motif out of crisis and
+wilderness flight into a three-day national coronation feast at [[Hebron]]. Supplied by *their
+brothers* and by neighbors *as far as Issachar, Zebulun, and Naphtali* across four kinds of pack
+animals (*donkeys, camels, mules, and oxen*), the *cakes of figs* and *clusters of raisins* (the
+same pair as 1 Samuel 25:18 and 30:12) now sit beside flour, wine, oil, cattle, and sheep *in
+abundance* and close chapters 11–12 on the first occurrence of *joy* in 1 Chronicles: *for there
+was joy in Israel*. **Qualification of the significance note above:** while Abigail and Ziba each
+ask or gain something, 12:39–40 records no petition or private bargain — the tribes bring food
+simply to sustain a three-day feast of unanimous kingship. Source: stored WEB 1 Samuel 25:18;
+30:12; 2 Samuel 16:1; 1 Chronicles 12:39–40.

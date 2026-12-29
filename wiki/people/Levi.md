@@ -301,7 +301,7 @@ Numbers now gives the tribe a rite of its own. The Levites are sprinkled, shaved
 
 See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 
-## In 1 Chronicles 2, 6, and 9
+## In 1 Chronicles 2, 6, 9, and 12
 
 Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve; see
 [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -333,8 +333,13 @@ village rotations under four chief gatekeepers over rooms and treasuries (9:17�
 manage counted vessels, sanctuary stores, pan-baked offerings (*Mattithiah*), and Sabbath
 showbread (*the sons of the Kohathites*) while priests mix spices (9:28–32), and resident singers
 minister *day and night* (9:33), sealing chapters 2–9 with *These were heads of fathers'
-households of the Levites … These lived at Jerusalem* (9:34). Source: stored WEB 1 Chronicles
-2:1–17; 6:1–81; 9:2, 14–34.
+households of the Levites … These lived at Jerusalem* (9:34). In [[The Armies That Came to Hebron]]
+(12:26–28), Levi breaks Numbers 1:47–53 and 2:33's military-census exclusion by appearing inside
+the armed coronation muster (*those who were armed for war*, 12:23): *Of the children of Levi four
+thousand six hundred*, followed immediately by [[Jehoiada (leader of Aaron's house)]] with 3,700
+of Aaron's household and young [[Zadok (son of Ahitub)]] with twenty-two captains of his father's
+house (whether Aaron's 3,700 sit inside or alongside Levi's 4,600 is unstated). Source: stored WEB 1 Chronicles
+2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28.
 
 ## Timeline / key events
 
@@ -495,6 +500,9 @@ households of the Levites … These lived at Jerusalem* (9:34). Source: stored W
   inhabitants*, Merari/Asaph/Jeduthun/Netophathite lines, 212 Korahite gatekeepers (*the camp of
   the children of Levi*), counted vessels, pan-baking, Kohathite Sabbath showbread, day-and-night
   singers, and closing colophon (9:34).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:26; 4,600 armed men join the tribes at
+  Hebron to make David king, followed by Aaron's household under Jehoiada and Zadok (contrast
+  Numbers 1:47–53).
 
 ## Related people
 

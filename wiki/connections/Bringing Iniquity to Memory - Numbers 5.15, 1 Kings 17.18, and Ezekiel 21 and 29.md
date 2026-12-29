@@ -39,7 +39,7 @@ The widow's case is the only one in which the speaker accuses herself, and the o
 does not come. Her son is given back, and the iniquity she named is never mentioned again.
 
 **Meal and oil.** Numbers 5:15 and 1 Kings 17 are also two of the few places in the WLC where *qemaḥ*, *meal*, and
-*šemen*, *oil*, stand in one verse (Numbers 5:15; 1 Kings 17:12, 14, 16; 1 Chronicles 12:40, WLC 12:41). In Numbers
+*šemen*, *oil*, stand in one verse (Numbers 5:15; 1 Kings 17:12, 14, 16; [[The Armies That Came to Hebron]], 1 Chronicles 12:40, WLC 12:41). In Numbers
 the meal is offered with no oil; in Kings the meal and oil are what the widow has left. The coincidence is noted and
 no allusion is claimed.
 

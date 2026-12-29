@@ -405,6 +405,22 @@ Israel goes *to their tents* again, at the division (12:16). See [[Solomon Bless
 [[Merry with Wine - The Good Heart from Judges 16 to 2 Samuel 13]]. Source: stored WEB Deuteronomy 16:15; 1 Kings
 8:66; 12:16. Esther 5:9 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### *For there was joy in Israel* — 1 Chronicles 12:39–40
+
+The first occurrence of *joy* in stored WEB 1 Chronicles (ahead of 15:16, 25; 16:33; 29:9, 17)
+closes [[The Armies That Came to Hebron]] and the entire two-chapter accession block: *They were
+there with David three days, eating and drinking; for their brothers had supplied provisions for
+them. Moreover those who were near to them, as far as Issachar, Zebulun, and Naphtali, brought
+bread on donkeys, on camels, on mules, and on oxen: supplies of flour, cakes of figs, clusters of
+raisins, wine, oil, cattle, and sheep in abundance; for there was joy in Israel* (12:39–40).
+Hundreds of thousands of armed warriors gather at Hebron without fighting a battle, sharing an
+uninterrupted national feast that pairs with Solomon's kingdom in 1 Kings 4:20 (*eating and
+drinking and making merry*) and anticipates 1 Chronicles 29:22 (*ate and drank before Yahweh on
+that day with great gladness*). See
+[[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]] and
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]]. Source:
+stored WEB 1 Kings 4:20; 1 Chronicles 12:39–40; 15:16, 25; 16:33; 29:9, 17, 22.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:35; *Can your servant taste what I eat or what I drink? Can
   I hear the voice of singing men and singing women any more?*
@@ -478,6 +494,9 @@ Israel goes *to their tents* again, at the division (12:16). See [[Solomon Bless
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:40; *rejoiced with great joy, so that the earth shook with their sound*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:20; *eating and drinking and making merry*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:66; *joyful and glad in their hearts for all the goodness*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:39–40; three days *eating and drinking* on
+  abundant provisions from across the north, closing on Chronicles' first *joy*: *for there was joy
+  in Israel*.
 
 ## Related themes
 

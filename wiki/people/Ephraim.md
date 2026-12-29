@@ -311,8 +311,10 @@ named in the heading of those who lived in [[Jerusalem]] alongside Judah and Ben
 Chronicles' all-Israel resettlement vision — yet **zero Ephraimite or Manassite names appear** in
 the list that follows (9:4–9, while parallel Nehemiah 11:4 names only Judah and Benjamin). The
 internal and external tension is flagged without smoothing. See
-[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
-1 Chronicles 7:6–8, 20–29; 9:3–9; Numbers 26:35–36.
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. In
+[[The Armies That Came to Hebron]] (12:30), *the children of Ephraim* send **20,800** *mighty men
+of valor, famous men in their fathers' houses* to Hebron to make David king over all Israel.
+Source: stored WEB 1 Chronicles 7:6–8, 20–29; 9:3–9; 12:30; Numbers 26:35–36.
 
 ## Timeline / key events
 
@@ -352,6 +354,8 @@ internal and external tension is flagged without smoothing. See
   Uzzen Sheerah, Joshua's sole genealogy, and settlements (*Bethel, Naaran, Gezer, Shechem, Azzah*).
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:3; named in the Jerusalem settlement heading
   alongside Judah, Benjamin, and Manasseh, with no Ephraimite names listed in 9:4–9 (flagged).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:30; 20,800 *mighty men of valor, famous men
+  in their fathers' houses* come to Hebron to make David king.
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.

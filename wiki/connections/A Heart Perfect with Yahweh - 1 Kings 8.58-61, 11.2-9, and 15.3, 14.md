@@ -20,8 +20,8 @@ tags: [connection]
   with Yahweh all his days*
 - [[Hezekiah's Illness]] — **2 Kings 20:3** — Hezekiah: *I have walked before you in truth and with a perfect
   heart* (stored WEB)
-- **1 Chronicles 28:9; 29:19** *(not yet ingested; WEB checked)* — David to Solomon: *serve him with a perfect heart*;
-  *give to Solomon my son a perfect heart*
+- [[The Armies That Came to Hebron]] — **1 Chronicles 12:33, 38** *(now ingested; stored WEB; WLC 12:34, 39)* — Zebulun *not of double heart* (12:33); the armed tribes *came with a perfect heart to Hebron, to make David king over all Israel; and all the rest also of Israel were of one heart to make David king* (12:38)
+- **1 Chronicles 28:9; 29:9, 19** *(not yet ingested; stored WEB)* — David to Solomon and the assembly: *serve him with a perfect heart*; *with a perfect heart they offered willingly to Yahweh*; *give to Solomon my son a perfect heart*
 - **Psalm 119:36** *(not yet ingested; WEB checked)* — *Turn my heart toward your statutes, not toward selfish gain*
 
 ## Analysis
@@ -121,3 +121,17 @@ but the city is defended *for my own sake, and for my servant David's sake* (20:
 plea is accurate; its own verdict on him, *right in Yahweh's eyes, according to all that David his father had done*
 (18:3), agrees with it. See [[Hezekiah's Illness]]. Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 12:33, 38 now ingested
+
+[[The Armies That Came to Hebron]] supplies the first of stored WEB 1 Chronicles' four *perfect
+heart* occurrences (12:38; 28:9; 29:9, 19; WLC 12:39 already listed in the source note above) and
+gives the phrase a political rather than strictly cultic object: where Kings and 1 Chronicles 28–29
+use *perfect heart* (*lēḇ šālēm*) for wholehearted devotion *with Yahweh*, 12:38 applies it to the
+armed tribes coming to Hebron *with a perfect heart … to make David king over all Israel*. It
+stands between two rarer heart expressions in the same passage: Zebulun's 50,000 *not of double
+heart* (12:33, the sole occurrence of *double heart* in stored WEB) and *all the rest also of
+Israel … of one heart to make David king* (12:38, the sole occurrence of *one heart* in the stored
+WEB books ingested so far). Together the three phrases present undivided political loyalty to
+David as the national prelude to the undivided temple-giving of chapter 29. Source: stored WEB
+1 Chronicles 12:33, 38; 28:9; 29:9, 19.

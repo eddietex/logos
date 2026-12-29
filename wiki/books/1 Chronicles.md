@@ -507,6 +507,35 @@ God's army* (12:22 — echoing Genesis 32:2; scale tension against 1 Samuel's 60
 [[David's Mighty Men - 2 Samuel 23.8-39 and 1 Chronicles 11.10-47]], and
 [[Korah Died but His Sons Lived - Numbers 16 and 26]].
 
+[[The Armies That Came to Hebron]] (12:23–40; WLC 12:24–41) returns from David's fugitive years to
+the coronation at [[Hebron]], enumerating the armed tribal armies coming *to turn the kingdom of
+Saul to him, according to Yahweh's word* (12:23 — returning *Yahweh* after 12:1–22's silence,
+while *God* is absent, and marking the third of four *according to Yahweh's word* clauses in the
+book). Sweeping geographically from south to north and across [[The Jordan]], the register restores
+[[Dan (person)]] (28,600) and [[Zebulun]] (50,000, *not of double heart*, sole *double heart* in
+stored WEB) after their omission from chapters 2–8's genealogical headings; includes [[Levi]]
+(4,600), [[Jehoiada (leader of Aaron's house)]] (3,700), and *Zadok, a young man mighty of valor*
+with twenty-two captains (12:26–28, contrast Numbers 1:47–53; [[Abiathar]] absent); weights the
+smallest numbers in the south (Judah 6,800, Simeon 7,100, and Benjamin 3,000 — *for until then, the
+greatest part of them had kept their allegiance to Saul's house*, 12:29, flagged against 10:6's
+*all his house died together*) and the largest in the north and east (Ephraim 20,800, western
+half-Manasseh 18,000, Naphtali 1,000 captains + 37,000, Asher 40,000, and Transjordan's Reuben,
+Gad, and eastern half-Manasseh at 120,000, with no grand total stated — explicit numbers summing to
+340,822); and singles out [[Issachar]]'s *two hundred* heads *who had understanding of the times,
+to know what Israel ought to do* (12:32). Armed to *order the battle array*, all come *with a
+perfect heart* (first of four *perfect heart* uses in 1 Chronicles) alongside *all the rest also of
+Israel* of *one heart* to make David king (12:38), and spend *three days, eating and drinking* on
+abundant provisions sent from as far north as Issachar, Zebulun, and Naphtali on donkeys, camels,
+mules, and oxen (*flour, cakes of figs, clusters of raisins, wine, oil, cattle, and sheep in
+abundance*), closing chapters 11–12 on the book's first occurrence of *joy*: *for there was joy in
+Israel* (12:39–40). See [[All Israel at Hebron - 2 Samuel 5.1-3 and 1 Chronicles 11.1-3]],
+[[The Kingdom Turned - 1 Kings 2.15, 12.15, and 1 Chronicles 10.14]],
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]],
+[[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]],
+[[Eating and Drinking - 1 Samuel 30.16, 1 Kings 1.25, 1 Kings 4.20, and Job 1.13]],
+[[The Twelve Sons and the Lists That Reorder Them]], and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -570,7 +599,7 @@ merge, or reorder them freely.
 - [x] [[David Anointed at Hebron and Zion Taken]] — 1 Chronicles 11:1–9
 - [x] [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:10–47
 - [x] [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:1–22
-- [ ] The Armies That Came to Hebron — 1 Chronicles 12:23–40
+- [x] [[The Armies That Came to Hebron]] — 1 Chronicles 12:23–40
 - [ ] The Ark Brought from Kiriath Jearim — 1 Chronicles 13:1–14
 - [ ] David's House and the Philistines Defeated — 1 Chronicles 14:1–17
 - [ ] The Levites Prepare to Carry the Ark — 1 Chronicles 15:1–24
@@ -747,6 +776,15 @@ merge, or reorder them freely.
   occurrences in 1 Chronicles on [[Amasai (chief of the thirty)]] (*you son of Jesse*, threefold
   *peace*); seven Manassite *captains of thousands* after the Philistine dismissal; *Yahweh* absent
   across 12:1–22; daily arrivals becoming *a great army, like God's army* (echoing Genesis 32:2)
+- [[Kingship and Empire]], [[War]], [[Joy and Enjoyment]], [[Hospitality]], [[Brotherhood]],
+  [[Integrity]], [[Wisdom]], [[Priesthood]], [[Providence]], and [[The Names of God]] (12:23–40) —
+  all-Israel armed muster at Hebron *to turn the kingdom of Saul to him, according to Yahweh's word*
+  (third of four in 1 Chronicles; *Yahweh* returns once, *God* absent); south-to-north-to-east
+  order restoring Dan and Zebulun and including Levi and Aaron's house armed for war; Benjamin's
+  3,000 flagging lingering allegiance to Saul's house (12:29 vs. 10:6); Issachar's 200 heads with
+  *understanding of the times*; Zebulun *not of double heart*, armed men *with a perfect heart*
+  (first of four in 1 Chronicles), and all Israel *of one heart*; three days *eating and drinking*
+  on northern provisions (*for there was joy in Israel*, first *joy* in 1 Chronicles)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -920,6 +958,14 @@ merge, or reorder them freely.
   *Amasai*), [[David's Men]], and [[God]] (*the God of our fathers*, *the Spirit*, *your God*,
   *God's army*; *Yahweh* absent) — four tribal waves rallying to fugitive David at Ziklag and the
   wilderness stronghold (12:1–22; [[Amalek]] unnamed)
+- [[David]], [[Saul]], [[Judah]], [[Simeon]], [[Levi]], [[Aaron]],
+  [[Jehoiada (leader of Aaron's house)]], [[Zadok (son of Ahitub)]] (*a young man mighty of valor*,
+  patronymic unstated; [[Abiathar]] absent), [[Benjamin]] (3,000, lingering allegiance to Saul's
+  house), [[Ephraim]], [[Manasseh (son of Joseph)]] (both halves), [[Issachar]] (200 heads with
+  *understanding of the times*), [[Zebulun]] (50,000, *not of double heart*), [[Naphtali]],
+  [[Dan (person)]] (28,600), [[Asher]] (40,000), [[Reuben]], [[Gad (son of Jacob)]], and [[God]]
+  (*Yahweh* once at 12:23; *God* absent) — all-Israel armed muster and three-day coronation feast
+  at Hebron (12:23–40)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1005,3 +1051,5 @@ merge, or reorder them freely.
   (*Gibeonite*), [[Gederah]] (*Gederathite*), [[Gedor]], and [[The Jordan]] (crossed in flood
   during *the first month*) — towns and river of David's fugitive rallying (12:1–20; *the stronghold
   in the wilderness* unnamed)
+- [[Hebron]] (coronation muster and three-day feast, 12:23, 38–40) and [[The Jordan]] (120,000
+  armed men *on the other side of the Jordan*, 12:37)

@@ -437,6 +437,18 @@ no table and no motive. See [[Jehoiachin Released from Prison]],
 [[A Day's Portion Every Day - Exodus 5.13, 16.4, 1 Kings 8.59, 2 Kings 25.30, and Daniel 1.5]]. Source: stored WEB
 Exodus 16:4; 2 Samuel 9:7, 10; 2 Kings 25:29–30. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *Their brothers had supplied provisions for them* — 1 Chronicles 12:39–40
+
+[[The Armies That Came to Hebron]] closes David's accession on nationwide hospitality: the armed
+tribes stay *with David three days, eating and drinking; for their brothers had supplied provisions
+for them*, while neighbors *as far as Issachar, Zebulun, and Naphtali* haul *bread on donkeys, on
+camels, on mules, and on oxen: supplies of flour, cakes of figs, clusters of raisins, wine, oil,
+cattle, and sheep in abundance* (12:39–40). Completing the four stored-WEB occurrences of *clusters
+of raisins* brought to David (1 Samuel 25:18; 30:12; 2 Samuel 16:1; here), the gift shifts from
+wilderness emergency and private petition to joyful national solidarity. See
+[[Clusters of Raisins - 1 Samuel 25.18, 30.12, 2 Samuel 16.1, and 1 Chronicles 12.40]]. Source:
+stored WEB 1 Samuel 25:18; 30:12; 2 Samuel 16:1; 1 Chronicles 12:39–40.
+
 ## Key passages
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:32–38; *I will sustain you with me in Jerusalem*; the return
   refused, and passed to Chimham.
@@ -543,6 +555,9 @@ Exodus 16:4; 2 Samuel 9:7, 10; 2 Kings 25:29–30. Hebrew WLC (OpenScriptures mo
 - [[The Shunammite's Son]] — 2 Kings 4:8–17; bread whenever he passes; *a little room on the roof*; *What is to be done for you?*
 - [[The Blinded Arameans]] — 2 Kings 6:22–23; *Set bread and water before them*; *a great feast* for an enemy army.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:29–30; *ate bread before him continually*; *every day a portion*.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:39–40; *their brothers had supplied
+  provisions for them* and neighbors *as far as Issachar, Zebulun, and Naphtali* send bread, flour,
+  fig cakes, raisin clusters, wine, oil, cattle, and sheep in abundance for three days of feasting.
 
 ## Related themes
 

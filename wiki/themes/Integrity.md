@@ -408,6 +408,17 @@ flatly *but they didn't help them; for the lords of the Philistines sent him awa
 consultation* (12:19). See [[Sent Away from the Battle - 1 Samuel 29 and 1 Chronicles 12.19-22]].
 Source: stored WEB 1 Samuel 24:11–15; 29:8; 1 Chronicles 12:17, 19.
 
+### *Not of double heart*, *with a perfect heart*, and *of one heart* — 1 Chronicles 12:33, 38
+
+[[The Armies That Came to Hebron]] packs three expressions of undivided loyalty into one coronation
+assembly: Zebulun's 50,000 *were not of double heart* (12:33 — the sole occurrence of *double
+heart* in stored WEB); all the armed tribes come to Hebron *with a perfect heart* (12:38 — the
+first of four *perfect heart* uses in 1 Chronicles, ahead of 28:9; 29:9, 19); and *all the rest
+also of Israel were of one heart to make David king* (12:38). Where Kings measures a monarch's
+*perfect heart* toward Yahweh, Chronicles introduces the phrase here as the nation's single-minded
+allegiance to David. See [[A Heart Perfect with Yahweh - 1 Kings 8.58-61, 11.2-9, and 15.3, 14]].
+Source: stored WEB 1 Chronicles 12:33, 38; 28:9; 29:9, 19.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:24, 26, 31, 33; *tāmîm* of the king and of God; the claim against 11–12 recorded.
 - [[The Death of Absalom]] — 2 Samuel 18:12–13; *I still wouldn't stretch out my hand against the king's son*.
@@ -559,6 +570,9 @@ Source: stored WEB 1 Samuel 24:11–15; 29:8; 1 Chronicles 12:17, 19.
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17, 19; David appeals to *the God of our
   fathers* (*since there is no wrong in my hands*), and Chronicles states simply that David and the
   Manassites *didn't help* the Philistines against Saul.
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:33, 38; Zebulun *not of double heart* (sole
+  in stored WEB), the armed tribes coming *with a perfect heart* (first of four in 1 Chronicles),
+  and *all the rest also of Israel … of one heart* to make David king.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

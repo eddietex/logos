@@ -624,7 +624,7 @@ Aaron appears only in *the sons of Aaron, the priests*. The statute goes past hi
 
 See [[The Two Silver Trumpets]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:3–15 and 6:49–60
+### In 1 Chronicles 6 and 12
 
 Named first of *The children of Amram: Aaron, Moses, and Miriam*, ahead of Moses, and father of
 *Nadab, Abihu, Eleazar, and Ithamar* (6:3). Through Eleazar alone, Chronicles traces twenty-two
@@ -637,7 +637,11 @@ city register (thirteen stated, eleven named — omitting *Juttah* and *Gibeon*)
 [[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]],
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]], and
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 6:1–15, 49–60.
+In [[The Armies That Came to Hebron]] (12:27–28), Aaron's house enters the armed coronation muster
+at Hebron right after Levi's 4,600: [[Jehoiada (leader of Aaron's house)]] brings 3,700 of *the
+household of Aaron*, alongside *Zadok, a young man mighty of valor* and twenty-two captains of his
+father's house (contrast Numbers 1:47–53; whether Aaron's 3,700 sit inside or alongside Levi's
+4,600 is unstated). Source: stored WEB 1 Chronicles 6:1–15, 49–60; 12:26–28.
 
 ## Timeline / key events
 
@@ -988,6 +992,8 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–60; exclusive charge of both altars,
   the most holy place, and atonement for Israel (6:49); Eleazarite chain repeated to Ahimaaz
   (6:50–53); first lot of Levitical cities (6:54–60).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:27; *the household of Aaron* musters 3,700
+  armed men under [[Jehoiada (leader of Aaron's house)]] at Hebron to make David king.
 
 ## Related people
 

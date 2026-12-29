@@ -11,6 +11,7 @@ tags: [connection]
 - [[The Second Census]] — Numbers 26:28–37, 57–62.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19 (Issachar, Benjamin's first genealogy, Naphtali's single verse ending *and the sons of Bilhah*, and Manasseh; Dan and Zebulun omitted as tribal headings).
 - [[Ephraim and Asher]] — 1 Chronicles 7:20–40 (Ephraim, shared Josephite settlements closing Manasseh and Ephraim together at 7:29, and Asher closing chapter 7 before Benjamin's second genealogy in chapter 8).
+- [[The Armies That Came to Hebron]] — 1 Chronicles 12:24–37 (south-to-north-to-east geographic muster restoring Dan and Zebulun, splitting Manasseh west and east, and including Levi and Aaron's house armed for war).
 
 - **Genesis 29:31–30:24; 35:16–18** — the births, in the order they happen: eleven sons and a daughter
   in Paddan Aram, and Benjamin on the road to Ephrath
@@ -186,3 +187,19 @@ together under *The children of Joseph the son of Israel lived in these* (7:29),
 [[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]], and
 [[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored WEB 1 Chronicles
 2:1–17; 5:1–2; 7:1–40. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 12:24–37 — Geographic sweep, Dan and Zebulun restored, and Levi armed
+
+[[The Armies That Came to Hebron]] supplies a fourth tribal ordering inside 1 Chronicles itself —
+matching neither 2:1–2, nor the genealogical sequence of chapters 2–8, nor the Levitical city list
+of 6:54–81. Moving geographically from south to north and then across the Jordan, 12:24–37 lists
+**Judah, Simeon, Levi** (with **Aaron**'s house under Jehoiada and Zadok), **Benjamin, Ephraim,
+western half-Manasseh, Issachar, Zebulun, Naphtali, Dan, Asher**, and **Transjordanian Reuben,
+Gad, and eastern half-Manasseh**. Three features stand out against earlier lists: (1) both
+[[Dan (person)]] (28,600) and [[Zebulun]] (50,000, the largest west-bank contingent) are restored
+in full after receiving no tribal headings in chapters 2–8; (2) [[Levi]] (4,600) and Aaron's house
+(3,700 + 22 captains) are counted inside a military muster alongside both halves of Manasseh and
+Ephraim — breaking the usual twelve-slot arithmetic that excludes Levi whenever Joseph is split
+(contrast Numbers 1:47–53); and (3) the smallest numbers lie in the south (Judah 6,800, Simeon
+7,100, Benjamin 3,000) while the north and east bring the overwhelming majority. Source: stored WEB
+Numbers 1:47–53; 1 Chronicles 2:1–2; 6:54–81; 7:1–40; 12:24–37.
