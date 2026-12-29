@@ -292,6 +292,14 @@ names the tribes of Gilead carried away by *Pul … and Tilgath Pilneser* (1 Chr
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 2 Kings 10:33; 15:25, 29. WEB 1
 Chronicles 5:26 checked at bible-api.com (`translation=web`), 2026-12-13.
 
+### Reuben's herds, Hagrites' tents, and Gad's dwelling — 1 Chronicles 5:9–10, 16
+
+Reuben's herds multiply *in the land of Gilead* (5:9), echoing Numbers 32:1; *in the days of Saul*, Reuben defeats
+[[The Hagrites]] and lives *in their tents throughout all the land east of Gilead* (5:10); and Gad dwells *in Gilead in
+Bashan, and in its towns, and in all the suburbs of Sharon* (5:16). Notice also that 5:14 lists a Gadite personal
+ancestor named *Gilead*, distinct from Machir's son Gilead (Numbers 26:29). See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:9–16.
+
 ## Appears in
 - [[David's Charge to Solomon]] — 1 Kings 2:7; *the sons of Barzillai the Gileadite*.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; a station on the census route.
@@ -349,6 +357,8 @@ Chronicles 5:26 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:25, 29; the fifty Gileadites; Gilead taken by Tiglath Pileser
 - [[The Clans of Hezron]] — 1 Chronicles 2:21–23; Jair's twenty-three cities *in the land of Gilead*, and Machir *the
   father of Gilead*.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:9–10, 14, 16; Reuben's multiplied livestock,
+  Hagrite tents *east of Gilead*, and Gad dwelling *in Gilead in Bashan*.
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)

@@ -145,6 +145,17 @@ fall or say whether Necoh came against him or to his help (*ʿal* can be either)
 Assyrian king is the usual historical reading (reported, not adopted). After this the empire in Kings is Babylon. See
 [[King of Assyria (of Josiah's time)]] and [[Josiah's Passover and Death]]. Source: stored WEB 2 Kings 23:29.
 
+### *Pul king of Assyria, and … Tilgath Pilneser king of Assyria* — 1 Chronicles 5:6, 26
+
+Assyria enters Chronicles' historical narrative inside the register of the eastern tribes: *Tilgath Pilneser king of
+Assyria* carries captive *Beerah*, prince of the Reubenites (5:6), and after the eastern tribes trespass in idolatry,
+*the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath Pilneser king of Assyria,
+and he carried them away, even the Reubenites, and the Gadites, and the half-tribe of Manasseh, and brought them to
+Halah, Habor, Hara, and to the river of Gozan, to this day* (5:26). Where 2 Kings 15 records Assyria's arrival without
+cause, Chronicles explicitly attributes it to God stirring up the Assyrian kings' spirit. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
+[[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]. Source: stored WEB 1 Chronicles 5:6, 25–26.
+
 ## Appears in
 
 - [[Balaam's Last Oracles]] — Numbers 23:27–24:25.
@@ -169,6 +180,8 @@ Assyrian king is the usual historical reading (reported, not adopted). After thi
 - [[Hezekiah's Illness]] — 2 Kings 20:6; *I will deliver you and this city out of the hand of the king of Assyria*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *the king of Assyria*, unnamed, the last in Kings.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:17; *Asshur*, Shem's second son; the Assyrian cities of Genesis 10:11–12 dropped
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:6, 26; *Pul king of Assyria* and *Tilgath Pilneser
+  king of Assyria*, stirred up by the God of Israel to deport the eastern tribes.
 
 ## Related places
 
@@ -197,3 +210,5 @@ Assyrian king is the usual historical reading (reported, not adopted). After thi
 
 - Its king named as the hand from which Hezekiah and Jerusalem will be delivered — 2 Kings 20:6, [[Hezekiah's Illness]]
 - Pharaoh Necoh goes up against or to its king at the Euphrates — 2 Kings 23:29, [[Josiah's Passover and Death]]
+- Pul and Tilgath Pilneser stirred up by the God of Israel; Reuben, Gad, and half-Manasseh deported — 1 Chronicles
+  5:6, 26, [[Reuben, Gad, and the Half-Tribe of Manasseh]]

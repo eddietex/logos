@@ -800,6 +800,14 @@ name him there. See [[David's Song of Deliverance]] and
 [[According to My Righteousness - 1 Samuel 26.23 and 2 Samuel 22.21-25]]. Source: stored WEB 1 Samuel 26:23; 28:6;
 2 Samuel 22:1, 21, 42.
 
+### *In the days of Saul* — 1 Chronicles 5:10
+
+Saul enters 1 Chronicles first as a chronological anchor inside Reuben's genealogy: *In the days of Saul, they made war
+with the Hagrites, who fell by their hand; and they lived in their tents throughout all the land east of Gilead*
+(5:10). This Transjordanian war against [[The Hagrites]] is absent from 1 Samuel 14:47–48's summary of Saul's wars,
+and Chronicles does not say whether Saul led it or merely reigned when Reuben fought it. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:10; 1 Samuel 14:47–48.
+
 ## Timeline / key events
 
 - Introduced as Kish's son, impressive and tall — 1 Samuel 9:1–2.
@@ -982,6 +990,8 @@ name him there. See [[David's Song of Deliverance]] and
 - [[The Gibeonites Avenged]] — 2 Samuel 21:1–14; *his bloody house*; *the chosen of Yahweh*; buried in the tomb of Kish
   in Zela.
 - [[David's Song of Deliverance]] — 2 Samuel 22:1; *out of the hand of Saul*.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:10; *In the days of Saul*, Reuben's war with
+  [[The Hagrites]], his first appearance in 1 Chronicles.
 
 ## Related people
 - [[Kish (father of Saul)]] — his father (9:1–3)

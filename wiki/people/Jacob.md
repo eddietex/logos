@@ -790,13 +790,16 @@ with *Abraham* from 1:28, uses only the new one. See [[The Sons of Abraham]] and
 [[Renamed and Still Called Jacob - The Two Namings of Israel]]. Source: stored WEB 1 Chronicles 1:34; 2:1; 16:13, 17;
 29:18. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 5
 
 *These are the sons of Israel* (2:1) heads the genealogies of chapters 2–9. The patriarch is *Israel* in Chronicles
 from 1:34 on, *The sons of Isaac: Esau and Israel*; the name *Jacob* is not used in the book until the psalm of 16:13,
 17, *you children of Jacob*. The twelve are listed in an order of Chronicles' own: Leah's six in birth order, then Dan,
-Joseph, Benjamin, Naphtali, Gad, and Asher, Bilhah's two split around Rachel's. See
-[[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Joseph, Benjamin, Naphtali, Gad, and Asher, Bilhah's two split around Rachel's. At 5:1, 3 he is again *Israel* alone
+(*Reuben the firstborn of Israel*, *Joseph the son of Israel*), and his defiled couch (Genesis 35:22) is stated as the
+reason Reuben's birthright passed to Joseph's sons. See [[The Twelve Sons and the Lists That Reorder Them]],
+[[The Sons of Israel and the Line to David]], and [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB
+1 Chronicles 2:1–17; 5:1–3.
 
 ## Timeline / key events
 
@@ -1222,6 +1225,8 @@ Joseph, Benjamin, Naphtali, Gad, and Asher, Bilhah's two split around Rachel's. 
 - [[The Resettlement of Samaria]] — 2 Kings 17:34; *the children of Jacob, whom he named Israel*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:34; *Esau and Israel*, under the new name only.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; *These are the sons of Israel*; named Israel, not Jacob.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1, 3, 26; named only *Israel*; Reuben's defiling of
+  his couch transfers the birthright to Joseph's sons.
 
 ## Related people
 

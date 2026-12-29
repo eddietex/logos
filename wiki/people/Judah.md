@@ -534,12 +534,13 @@ From here *Judah* is the name of a kingdom as well as a tribe. See [[The Kingdom
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
-## In 1 Chronicles 2 and 4
+## In 1 Chronicles 2, 4, and 5
 
 Fourth of the twelve in 2:1, and first of the twelve whose line is given: Judah's genealogy runs from 2:3 to 4:23,
-one hundred verses, before any other son of Israel is given a descendant. Chronicles gives its own reason three
-chapters on: *Judah prevailed above his brothers, and from him came the prince; but the birthright was Joseph's* (5:2)
-(not yet ingested). The first two verses of his line take Genesis 38 and 46:12 together: *Er, Onan, and Shelah; which
+one hundred verses, before any other son of Israel is given a descendant. Chronicles gives its own reason in
+[[Reuben, Gad, and the Half-Tribe of Manasseh]]: *Judah prevailed above his brothers, and from him came the prince; but
+the birthright was Joseph's* (5:2) — explaining why Judah stood first ahead of both Reuben the firstborn and Joseph the
+holder of the birthright. The first two verses of his line take Genesis 38 and 46:12 together: *Er, Onan, and Shelah; which
 three were born to him of Shua's daughter the Canaanitess*; Er *wicked in Yahweh's sight; and he killed him*; *Tamar
 his daughter-in-law bore him Perez and Zerah. All the sons of Judah were five* (2:3–4). Nothing of the story is told,
 and nothing in it is hidden: the Canaanite wife, the death, and the daughter-in-law are each given in a word. See
@@ -552,8 +553,10 @@ Jephunneh's, and Mered's clans around the two-verse prayer of [[Jabez (person)]]
 [[Bithiah]] *the daughter of Pharaoh* (4:18), and closes on the long-deferred line of [[Shelah (son of Judah)]] with
 its linen-workers and royal potters working *with the king for his work* (4:21–23). At 4:24–43 Judah serves as the demographic benchmark for Simeon (*all their family did not multiply
 like the children of Judah*, 4:27) and as the kingdom naming the date of Simeon's pastoral expansion
-(*in the days of Hezekiah king of Judah*, 4:41). See [[The Sons of Simeon]]. Source: stored WEB
-1 Chronicles 2:1–17; 4:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+(*in the days of Hezekiah king of Judah*, 4:41). At 5:2, 17 Judah is both the tribe that *prevailed above his brothers*
+and supplied *the prince* and the kingdom of *Jotham king of Judah* dating Gad's enrollment. See
+[[The Sons of Simeon]] and [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 2:1–17;
+4:1–43; 5:1–2, 17.
 
 ## Timeline / key events
 
@@ -732,6 +735,8 @@ like the children of Judah*, 4:27) and as the kingdom naming the date of Simeon'
   clans of Judah through Shelah.
 - [[The Sons of Simeon]] — 1 Chronicles 4:27, 41; benchmark for Simeon's smaller numbers (*did not
   multiply like the children of Judah*) and *Hezekiah king of Judah*.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:2, 17; *Judah prevailed above his brothers, and from
+  him came the prince*; *Jotham king of Judah*.
 
 ## Related people
 

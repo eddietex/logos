@@ -477,6 +477,14 @@ Israel* (*ʾĕlōhê yiśrāʾēl*), and the narrator closes the verse with *God
 first uses of *ʾĕlōhîm* (*God*) and of *the God of Israel* in Chronicles, and the first time God hears and favors
 someone in the book. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:3; 4:10.
 
+### *God*, *the God of their fathers*, and *the God of Israel* — 1 Chronicles 5:20, 22, 25–26
+
+After twenty verses of Simeon without a divine name (4:24–43), chapter 5 names God five times in seven verses without
+once using *Yahweh*: *God* (*cried to God*, *the war was of God*, *whom God destroyed before them*, 5:20, 22, 25), *the
+God of their fathers* (5:25 — the first appearance in Chronicles of a signature covenant title across 1–2 Chronicles),
+and *the God of Israel* (5:26, matching Jabez's invocation at 4:10). *Yahweh* remains absent from 2:4 through chapter 5.
+See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:20, 22, 25–26.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -738,6 +746,8 @@ someone in the book. See [[The Clans of Judah and the Prayer of Jabez]]. Source:
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:22–23, 31, 33; *the Holy One of Israel*; *the Lord*; *Yahweh of Armies* in the qere; *says Yahweh*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:10; *the God of Israel* and *God*, the first
   *ʾĕlōhîm* in 1 Chronicles and the first divine name since 2:3.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:20, 22, 25–26; *God*, *the God of their fathers*
+  (first in Chronicles), and *the God of Israel*, while *Yahweh* remains absent.
 
 ## Related themes
 

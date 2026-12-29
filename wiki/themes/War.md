@@ -1693,6 +1693,19 @@ the Bible's centuries-long war with [[Amalek]] (Exodus 17:16; 1 Samuel 15; 30:17
 [[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]], and
 [[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Chronicles 4:39–43.
 
+### *Because the war was of God* — 1 Chronicles 5:10, 18–22
+
+Reuben defeats [[The Hagrites]] *in the days of Saul* and occupies their tents east of Gilead (5:10). Then Reuben,
+Gad, and half-Manasseh field 44,760 *valiant men … skillful in war* against the Hagrites, *Jetur*, *Naphish*, and
+*Nodab* (5:18–19). Chronicles refuses to credit the victory to their weapons or numbers: *They were helped against
+them, and the Hagrites were delivered into their hand … for they cried to God in the battle, and he answered them,
+because they put their trust in him. … For many fell slain, because the war was of God* (5:20, 22), yielding 50,000
+camels, 250,000 sheep, 2,000 donkeys, and 100,000 captives. This is Chronicles' first statement of its programmatic
+holy-war theology, linking 1 Samuel 17:47 to 2 Chronicles 20:15 — and immediately inverted at 5:25–26 when trespass
+hands the same tribes over to Assyria. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
+5:10, 18–26.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2006,6 +2019,8 @@ the Bible's centuries-long war with [[Amalek]] (Exodus 17:16; 1 Samuel 15; 30:17
 - [[The Temple Burned]] — 2 Kings 25:10, 19; the walls broken down; the officers of the army killed at Riblah.
 - [[The Sons of Simeon]] — 1 Chronicles 4:39–43; thirteen princes destroy [[The Meunim]] near Gedor under Hezekiah;
   five hundred men strike *the remnant of the Amalekites who escaped* at Mount Seir.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:10, 18–22; Reuben defeats [[The Hagrites]] under
+  Saul; 44,760 eastern warriors win massive plunder when they cry to God, *because the war was of God*.
 
 ## Related themes
 

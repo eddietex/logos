@@ -170,5 +170,8 @@ and Asher.* Leah's six in birth order, as Genesis 35:23; then Bilhah's Dan ahead
 after them; then Zilpah's two. The wiki has met no other list in this order, and Chronicles does not explain it. The
 genealogies that follow use yet another order — Judah, Simeon, Reuben, Gad, half Manasseh, Levi, Issachar, Benjamin,
 Naphtali, Manasseh, Ephraim, Asher, Benjamin again (2:3–8:40) — and give nothing to Dan or Zebulun. Joseph has no
-genealogy under his own name; 5:1–2 explains that the birthright went to his sons and the leadership to Judah. That
-7:12 keeps a trace of Dan in *Hushim* (compare Genesis 46:23) is a reading reported, not adopted. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+genealogy under his own name; 5:1–2 ([[Reuben, Gad, and the Half-Tribe of Manasseh]]) explains that the birthright went
+to his sons and the leadership to Judah, *and the genealogy is not to be listed according to the birthright*. That
+7:12 keeps a trace of Dan in *Hushim* (compare Genesis 46:23) is a reading reported, not adopted. See
+[[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–2. Hebrew WLC (OpenScriptures
+morphhb), all 39 files, 2026-12-14.

@@ -18,7 +18,9 @@ two do not collide.
 
 *… and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (17:6; again at
 18:11). The last of the four places is a land, not a town: *the cities* of a people. It is the only time Kings names the
-Medes. See [[The Fall of Samaria]].
+Medes. By contrast, 1 Chronicles 5:26 ([[Reuben, Gad, and the Half-Tribe of Manasseh]]) omits *the cities of the Medes*
+from its Assyrian resettlement list (*Halah, Habor, Hara, and to the river of Gozan*, adding hapax *Hara*; flagged).
+See [[The Fall of Samaria]] and [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]].
 
 **In the table of nations.** *The sons of Japheth were: Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras* (Genesis
 10:2). That Madai is the eponym of the Medes is the ordinary reading, as the name is the same word; reported, not
@@ -38,6 +40,8 @@ Source: stored WEB Genesis 10:2; 2 Kings 17:6; 18:11. WEB Daniel 8:20 checked at
 - [[The Table of Nations]] — Genesis 10:2; *Madai*, son of Japheth.
 - [[Hezekiah King of Judah]] — 2 Kings 18:11; the second telling
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:5; *Madai*, son of Japheth
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:26 *(absent)*; *the cities of the Medes* omitted
+  against 2 Kings 17:6 / 18:11, with hapax *Hara* listed instead (flagged).
 
 ## Related places
 - [[Halah]], [[Habor]], and [[Gozan]] — named with it (17:6; 18:11)

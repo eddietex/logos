@@ -510,6 +510,16 @@ temple, and his prayer asks Yahweh to act so that the trust is shown true. See [
 Source: stored WEB 2 Kings 18:19–30; 19:8–19. WEB Isaiah 37:10 checked at bible-api.com (`translation=web`),
 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *Because they put their trust in him* — 1 Chronicles 5:20
+
+In Chronicles' first narrated battle, 44,760 valiant men of Reuben, Gad, and half-Manasseh prevail over [[The Hagrites]],
+*Jetur*, *Naphish*, and *Nodab* not by their numbers or arms, but *for they cried to God in the battle, and he answered
+them, because they put their trust in him* (5:20). Trust (*bāṭaḥ*) is stated explicitly as the reason God answers prayer
+and delivers the enemy into their hand — and its opposite, corporate trespass (*maʿal*) and idolatry five verses later
+(5:25–26), hands the same tribes to Assyria. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
+5:18–26.
+
 ## Key passages
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:6; *David strengthened himself in Yahweh his God*.
 - [[David Among the Philistines at Ziklag]] — 1 Samuel 27:1, 12; David despairs *in his heart* with Yahweh unnamed,
@@ -703,6 +713,8 @@ Source: stored WEB 2 Kings 18:19–30; 19:8–19. WEB Isaiah 37:10 checked at bi
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:19–30; *What confidence is this in which you trust?*; the grounds of trust named and denied.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:6; *Don't be afraid of the words that you have heard*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:10; *Don't let your God in whom you trust deceive you*.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:20; God answers the eastern tribes in battle
+  *because they put their trust in him*.
 
 ## Related themes
 

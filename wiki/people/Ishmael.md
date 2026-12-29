@@ -187,9 +187,10 @@ names in Genesis' order, *the firstborn of Ishmael, Nebaioth*, and Genesis 25:16
 Ishmael*, word for word. It drops the heading that named his mother, *whom Hagar the Egyptian, Sarah's servant, bore to
 Abraham* (25:12), the villages and encampments, the count of *twelve princes* that answered 17:20, his age, his death,
 the formula *gathered to his people*, and his territory from Havilah to Shur. In Chronicles he is a father of twelve
-with no mother and no end. Two of his sons' names, Mibsam and Mishma, recur together as Simeonites at 4:25, and Jetur and
-Naphish are fought by the eastern tribes at 5:19. See [[The Sons of Abraham]] and
-[[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+with no mother and no end. Two of his sons' names, Mibsam and Mishma, recur together as Simeonites at 4:25, and *Jetur* and *Naphish* are fought
+alongside [[The Hagrites]] and *Nodab* by the eastern tribes at 5:19 ([[Reuben, Gad, and the Half-Tribe of Manasseh]]).
+See [[The Sons of Abraham]] and [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]. Source: stored WEB 1
+Chronicles 1:28–34; 5:19; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -264,6 +265,8 @@ Naphish are fought by the eastern tribes at 5:19. See [[The Sons of Abraham]] an
 - [[Gideon's Ephod and Death]] — Judges 8:24; *because they were Ishmaelites*.
 - [[The Sons of Abraham]] — 1 Chronicles 1:28–31; second in the heading, first in the list, his twelve kept and the
   *twelve princes* not counted
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:19; offstage ancestor of *Jetur* and *Naphish*,
+  fought alongside [[The Hagrites]] by the eastern tribes.
 - [[Ishmael, Keturah, Isaac - Genesis 25 in 1 Chronicles 1]]
 
 ## Related people

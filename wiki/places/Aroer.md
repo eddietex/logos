@@ -82,6 +82,12 @@ Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
 
 Here: the southern edge of the loss; *Aroer* with *the Arnon* is in the WLC in eight verses, the other seven the conquest of Sihon's land and Jephthah's answer to Ammon (Deuteronomy 2:36; 3:12; 4:48; Joshua 12:2; 13:9, 16; Judges 11:26).
 
+### *Who lived in Aroer, even to Nebo and Baal Meon* — 1 Chronicles 5:8
+
+In Reuben's genealogy, *Bela the son of Azaz … lived in Aroer, even to Nebo and Baal Meon* (5:8), pairing Aroer with
+the Reubenite towns of Numbers 32:38 and Joshua 13:16–17 and confirming the Arnon-valley Aroer as Reuben's southern
+anchor. See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:8.
+
 ## Appears in
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; the first camp of the census, *in the middle of the valley of Gad*.
 - [[Jephthah's Vow]] — Judges 11:33; the start of the twenty cities.
@@ -94,6 +100,8 @@ Here: the southern edge of the loss; *Aroer* with *the Arnon* is in the WLC in e
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
 - [[The Kings Struck Down]] — Joshua 12:1–24; Sihon's southern edge.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:8; Reubenite dwelling *in Aroer, even to Nebo and
+  Baal Meon*.
 
 ## Related places
 - [[The Arnon]] — the valley by which Deuteronomy 3:12 and Joshua 13:16 place one Aroer.

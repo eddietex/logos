@@ -173,6 +173,31 @@ Bible's historical record of [[Amalek]]. God is not named in the twenty verses. 
 [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]], and
 [[Amalek - From a Concubine's Son to Israel's First Enemy]].
 
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] (5:1–26) crosses the Jordan to trace the two and a half eastern tribes
+from birthright to exile. A two-verse parenthesis at the head explains why chapters 2–4 began with Judah: [[Reuben]]
+forfeited his birthright by defiling his father's couch, so *his birthright was given to the sons of Joseph*, while
+*Judah prevailed above his brothers, and from him came the prince* (5:1–2). Reuben's four patriarchal sons match
+Genesis 46:9, Exodus 6:14, and Numbers 26:5–6 verbatim, followed by an unattached line of *Joel* (gap flagged) down to
+captive prince *Beerah*, Bela's herds from Aroer, Nebo, and Baal Meon toward *the river Euphrates*, and war with
+[[The Hagrites]] *in the days of Saul* (5:3–10). Gad's register omits his seven patriarchal sons, places Gad across
+[[Bashan]] to [[Salecah]] and *the suburbs of Sharon* (territorial tension with Deuteronomy 3 and Joshua 13 flagged),
+and dates the enrollment *in the days of Jotham king of Judah, and in the days of Jeroboam king of Israel* (5:11–17,
+chronological tension flagged). Together the eastern tribes muster 44,760 valiant men against [[The Hagrites]],
+*Jetur*, *Naphish*, and *Nodab*, cry to God in battle, and win huge plunder *because they put their trust in him* and
+*because the war was of God* (5:18–22) — Chronicles' first statement of its theology of battle. After eastern
+Manasseh's seven heads from Bashan to *Baal Hermon, Senir, and Mount Hermon* (5:23–24; Senir/Hermon tension with
+Deuteronomy 3:9 flagged), the chapter reverses: *They trespassed against the God of their fathers, and played the
+prostitute after the gods of the peoples of the land* (the book's second *maʿal*), and *the God of Israel stirred up
+the spirit of Pul king of Assyria, and the spirit of Tilgath Pilneser king of Assyria*, carrying all three eastern
+groups to *Halah, Habor, Hara, and to the river of Gozan, to this day* (5:25–26 — *Pul*/*Tilgath Pilneser* pairing and
+resettlement differences against 2 Kings 15:29 and 17:6 / 18:11 flagged). See
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]],
+[[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]],
+[[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]],
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]],
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]], and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -217,7 +242,7 @@ merge, or reorder them freely.
 - [x] [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24
 - [x] [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23
 - [x] [[The Sons of Simeon]] — 1 Chronicles 4:24–43
-- [ ] Reuben, Gad, and the Half-Tribe of Manasseh — 1 Chronicles 5:1–26
+- [x] [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–26
 - [ ] The High Priests from Levi to the Exile — 1 Chronicles 6:1–15
 - [ ] The Levites and the Singers — 1 Chronicles 6:16–48
 - [ ] The Sons of Aaron and Their Cities — 1 Chronicles 6:49–81
@@ -319,6 +344,16 @@ merge, or reorder them freely.
   Hamite inhabitants and Meunim at Gedor, and the final historical strike on *the remnant of the Amalekites*
 - [[Kingship and Empire]] (4:31, 41) — *until David's reign* and *in the days of Hezekiah king of Judah* as the
   chronological anchors of Simeon's history
+- [[Birthright and the Firstborn]] (5:1–2) — Reuben forfeits his birthright by defiling his father's couch; Joseph's
+  sons receive the birthright, Judah receives preeminence and *the prince*, and the genealogy does not follow the
+  birthright
+- [[War]], [[Prayer]], and [[Faith]] (5:18–22) — 44,760 eastern warriors cry to God in battle and win vast plunder
+  *because they put their trust in him* and *because the war was of God*
+- [[Sin]], [[Idolatry]], and [[Providence]] (5:25–26) — the eastern tribes' corporate *maʿal* (*trespassed*) and
+  idolatry answered by *the God of Israel* stirring up the spirit of Pul and Tilgath Pilneser to carry them into exile
+  *to this day*
+- [[The Names of God]] (5:20, 22, 25–26) — *God*, *the God of their fathers* (first use in Chronicles), and *the God of
+  Israel*, while *Yahweh* remains absent between 2:3 and chapter 6
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -405,6 +440,17 @@ merge, or reorder them freely.
   of the Amalekites who escaped* struck at Mount Seir (4:42–43)
 - [[David]] and [[Hezekiah]] — the two kings whose reigns frame Simeon's southern cities (*until David's reign*, 4:31)
   and pastoral expansion (*in the days of Hezekiah king of Judah*, 4:41)
+- [[Reuben]], [[Gad (son of Jacob)]], and [[Manasseh (son of Joseph)]] — the two and a half eastern tribes traced from
+  Reuben's forfeited birthright (5:1–2) through coalition victory over [[The Hagrites]] (5:10, 18–22) to trespass and
+  Assyrian captivity (5:25–26)
+- [[Joseph]] and [[Judah]] — the twin recipients of the firstborn's divided privileges (*the birthright was Joseph's*,
+  *from him [Judah] came the prince*, 5:1–2)
+- [[Saul]], [[Jotham (son of Azariah)]], and [[Jeroboam (son of Joash)]] — Israelite and Judahite kings dating
+  Transjordanian wars and enrollments (5:10, 17, with the Jotham/Jeroboam pairing flagged)
+- [[The Hagrites]] — desert opponents defeated by Reuben under Saul (5:10) and with *Jetur, and Naphish, and Nodab* by
+  the eastern coalition (5:19–22)
+- [[Pul (king of Assyria)]] and [[Tiglath Pileser]] (*Tilgath Pilneser*) — Assyrian kings whose spirits *the God of
+  Israel stirred up* to carry Beerah and the eastern tribes into captivity (5:6, 26)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -440,3 +486,6 @@ merge, or reorder them freely.
   Biri*), [[Shaaraim]] (in [[Sharuhen]]'s slot), [[The Rock of Etam]] (*Etam*), [[Ain (Negev)]], [[Rimmon (Negev)]],
   [[Ether]] (*Tochen*), [[Ashan]], [[Baalath Beer]] (*Baal*), [[Gedor]], and [[Edom]] (*Mount Seir*) — Simeon's
   cities *until David's reign*, pastoral valley, and Seir settlement (4:28–43)
+- [[Aroer]], [[Nebo (city)]], [[Baal Meon]], [[The Euphrates]], [[Gilead]], [[Bashan]], [[Salecah]], [[Sharon]] (its
+  Transjordanian suburbs), [[Hermon]] (*Baal Hermon, Senir, and Mount Hermon*), [[Assyria]], [[Halah]], [[Habor]],
+  *Hara* (hapax), and [[Gozan]] (*the river of Gozan*) — the eastern tribes' pasturelands and Assyrian exile (5:6–26)

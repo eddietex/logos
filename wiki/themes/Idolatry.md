@@ -1128,6 +1128,15 @@ is its last use in Kings. See [[Josiah's Passover and Death]], [[The Teraphim - 
 Deuteronomy 18:11; 1 Kings 15:12; 21:26; 2 Kings 17:12; 21:6, 11, 21; 23:24. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-14.
 
+### *Played the prostitute after the gods of the peoples of the land* — 1 Chronicles 5:25–26
+
+Chronicles' first indictment of idolatry arrives at the close of the Transjordanian register: *They trespassed against
+the God of their fathers, and played the prostitute after the gods of the peoples of the land, whom God destroyed before
+them* (5:25). Using the covenant-unfaithfulness idiom of Exodus 34:15–16 and Judges 2:17, the verse sharpens the irony:
+they turned to the gods of the very peoples God had already destroyed before them, and the verdict is immediate —
+Assyrian deportation *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1
+Chronicles 5:25–26.
+
 ## Key passages
 - [[The Capture of Rabbah]] — 2 Samuel 12:30–31; *malkām*, *their king*, or *Milcom*; *pass through the brick kiln*.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:21; the Philistines' idols left at Baal Perazim and carried off; burned in
@@ -1336,6 +1345,8 @@ files, 2026-12-14.
 - [[Amon King of Judah]] — 2 Kings 21:21; *served the idols that his father served, and worshiped them*.
 - [[Josiah's Reform]] — 2 Kings 23:4–20; Baal, the Asherah, the army of the sky, Molech, the sun, Ashtoreth, Chemosh, Milcom, and Jeroboam's altar removed.
 - [[Josiah's Passover and Death]] — 2 Kings 23:24; familiar spirits, wizards, teraphim, idols, and abominations removed.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:25–26; *played the prostitute after the gods of the
+  peoples of the land, whom God destroyed before them*, bringing Assyrian captivity.
 
 ## Related themes
 - [[Return to Bethel; the Deaths of Rachel and Isaac]] — Genesis 35:2–4; **the only religious reform any

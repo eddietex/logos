@@ -424,9 +424,18 @@ WLC *the house of Joseph* for the two tribes stands in Joshua 17:17; 18:5; Judge
 all the house of Joseph* (2 Samuel 19:20); and here. See [[Ahijah's Torn Garment]]. Source: stored WEB Joshua 17:17;
 18:5; Judges 1:22–23, 35; 2 Samuel 19:20; 1 Kings 11:28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 5
 
-Named eighth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, after Dan. No genealogy in chapters 2–9 is headed with his name; his sons' tribes are given at 5:23–26 and 7:14–29, and 5:1–2 says *the birthright was Joseph's* though *Judah prevailed above his brothers, and from him came the prince* (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named eighth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, after Dan. No genealogy in
+chapters 2–9 is headed with his name; his sons' tribes are given at 5:23–26 and 7:14–29. At 5:1–2 Chronicles states
+explicitly what Genesis 48 left unspoken: because Reuben defiled his father's couch, *his birthright was given to the
+sons of Joseph the son of Israel; and the genealogy is not to be listed according to the birthright. For Judah
+prevailed above his brothers, and from him came the prince; but the birthright was Joseph's*. The firstborn's double
+portion belongs to Joseph, while royal leadership belongs to Judah. See
+[[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]],
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], and
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]]. Source: stored WEB 1 Chronicles 2:1–17;
+5:1–2.
 
 ## Timeline / key events
 
@@ -529,6 +538,9 @@ Named eighth of *the sons of Israel* (2:1–2), in Chronicles' own order of the 
 - Numbers 1 — Counted through two tribes. [[The Census in the Wilderness of Sinai]]
 - 2 Samuel 19:20 — Shimei, a Benjamite, comes *as the first of all the house of Joseph* to meet David. [[Shimei and Mephibosheth Meet the King]]
 - Named eighth of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- Explicitly named recipient of Reuben's forfeited birthright (*his birthright was given to the sons of Joseph … the
+  birthright was Joseph's*), while Judah receives the prince — 1 Chronicles 5:1–2,
+  [[Reuben, Gad, and the Half-Tribe of Manasseh]]
 
 ## Appears in
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:20; *the first of all the house of Joseph*, spoken by a Benjamite for the northern
@@ -723,6 +735,8 @@ Named eighth of *the sons of Israel* (2:1–2), in Chronicles' own order of the 
 - [[The Census in the Wilderness of Sinai]] — Numbers 1:1–54; counted through two tribes.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:28; *all the labor of the house of Joseph*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; eighth of the twelve.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–2; receives Reuben's forfeited *birthright*
+  through *the sons of Joseph*, while Judah supplies *the prince*.
 
 ## Related people
 

@@ -295,6 +295,18 @@ anoint Jehoahaz (2 Kings 23:30–31), and Chronicles places *Shallum* fourth aft
 2 Kings' accession ages (23:31; 24:18). See [[The Kings of Judah and the Line After the Exile]]. Source: stored WEB
 1 Chronicles 3:15; 2 Kings 23:30–36; 24:18.
 
+### Birthright to Joseph, prince from Judah — 1 Chronicles 5:1–2
+
+Arriving at [[Reuben]], Chronicles pauses mid-sentence to state the clearest division of the firstborn's privileges in
+Scripture: *for he was the firstborn; but, because he defiled his father's couch, his birthright was given to the sons
+of Joseph the son of Israel; and the genealogy is not to be listed according to the birthright. For Judah prevailed
+above his brothers, and from him came the prince; but the birthright was Joseph's* (5:1–2). What Genesis left implicit
+between Reuben's act (35:22), Jacob's adoption of Ephraim and Manasseh (48:5), and the deathbed blessings (49:3–10)
+Chronicles states outright: the double portion passes to [[Joseph]]'s two tribes, while preeminence and the royal
+*prince* (*nāḡîḏ*) pass to [[Judah]], explaining why Judah heads chapters 2–4. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]]. Source: stored WEB 1 Chronicles 5:1–2.
+
 ## Key passages
 - [[Absalom Kills Amnon]] — 2 Samuel 13:28–39; the firstborn killed by the third son; the third son in exile.
 - [[Sons Born to David in Hebron]] — 2 Samuel 3:2–5; *his firstborn was Amnon*; David's six Hebron sons in birth order.
@@ -473,6 +485,8 @@ anoint Jehoahaz (2 Kings 23:30–31), and Chronicles places *Shallum* fourth aft
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–5; Amnon *the firstborn*; Solomon fourth of four.
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:15; *the firstborn Johanan* never reigns;
   *Shallum* fourth after *Zedekiah* against 2 Kings' ages.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–2; Reuben forfeits the birthright to *the sons of
+  Joseph* for defiling his father's couch, while *Judah prevailed above his brothers, and from him came the prince*.
 
 ## Related themes
 

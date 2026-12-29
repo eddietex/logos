@@ -42891,3 +42891,81 @@ Deuteronomy 2:4–5; 25:17–19; 33; Joshua 15:26–32, 36, 42, 58; 19:1–9; 24
 WEB passages checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 26:7; Ezra 2:50;
 Nehemiah 7:52; 1 Chronicles 6:59. WLC and Septuagint were not consulted directly in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 5.1-26 — Reuben, Gad, and the Half-Tribe of Manasseh
+
+Unattended ingest (`/ingest auto`). Created passage page
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] (1 Chronicles 5:1–26), one new person page
+[[The Hagrites]], and two new connection pages
+[[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]] and
+[[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]].
+
+Revised: people [[Reuben]], [[Gad (son of Jacob)]], [[Manasseh (son of Joseph)]], [[Joseph]],
+[[Judah]], [[Jacob]], [[Saul]], [[Jotham (son of Azariah)]], [[Jeroboam (son of Joash)]],
+[[Pul (king of Assyria)]], [[Tiglath Pileser]], [[Ishmael]], and [[Hagar]]; places [[Aroer]],
+[[Nebo (city)]], [[Baal Meon]], [[The Euphrates]], [[Gilead]], [[Bashan]], [[Salecah]], [[Sharon]],
+[[Hermon]], [[Assyria]], [[Halah]], [[Habor]], [[Gozan]], and [[Media]]; themes
+[[Birthright and the Firstborn]], [[War]], [[Prayer]], [[Faith]], [[Sin]], [[Idolatry]],
+[[Providence]], [[Land and Sojourning]], [[Kingship and Empire]], [[The Nations]], and
+[[The Names of God]] (a development section and key passage bullet each); connections
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]],
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]],
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]],
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]], and
+[[The Twelve Sons and the Lists That Reorder Them]]; and book page [[1 Chronicles]] (box checked,
+overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]] (12 / 52);
+people (one new row [[The Hagrites]] in F–M and thirteen rows extended across F–M and N–Z); places
+(fourteen rows extended); themes (eleven rows extended); connections (one row extended in I–N, one
+new row plus one extended row in O–S, and one new row plus three extended rows in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 696 passages, 708 people, 727 places,
+88 themes, 1548 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Unattached *Joel* in Reuben's line (5:3–4, flagged).** Reuben's four patriarchal sons (*Hanoch,
+  Pallu, Hezron, and Carmi*) match Genesis 46:9, Exodus 6:14, and Numbers 26:5–6 verbatim, but
+  verse 4 introduces *The sons of Joel* without linking Joel to any of the four.
+- **Gad's omitted patriarchal sons and Bashan/Salecah/Sharon territory (5:11–16, flagged).**
+  Chronicles omits Gad's seven sons from Genesis 46:16 / Numbers 26:15–18 and places Gad *in the
+  land of Bashan to Salecah* (5:11) and *in Gilead in Bashan … and in all the suburbs of Sharon*
+  (5:16), whereas Deuteronomy 3:10, 13 and Joshua 13:11, 24–31 assign Bashan and Salecah to
+  half-Manasseh. *The suburbs of Sharon* (5:16) is a Transjordanian pastureland, kept distinct on
+  [[Sharon]] from the coastal Plain of Sharon.
+- **Jotham paired with Jeroboam II (5:17, flagged).** *In the days of Jotham king of Judah, and in
+  the days of Jeroboam king of Israel* pairs two kings whose sole reigns do not overlap on 2 Kings'
+  synchronisms (2 Kings 14:23; 15:8, 27, 32; same pairing as Hosea 1:1). Jotham's regency (2 Kings
+  15:5) and two separate enrollments (2 Kings 14:25; 2 Chronicles 27:5) are reported, not adopted.
+- ***Baal Hermon, Senir, and Mount Hermon* (5:23, flagged).** Listed side by side as separate
+  points (compare Song of Solomon 4:8), standing against Deuteronomy 3:9's identification of
+  *Senir* as the Amorite name of Mount Hermon itself.
+- ***Pul* and *Tilgath Pilneser* paired with a singular verb (5:26, flagged).** Chronicles repeats
+  *the spirit of* for both Assyrian kings and continues with singular *and he carried them away*,
+  beside 2 Kings 15:19–20 vs. 15:29. The widely held historical identification of *Pul* (*Pulu*)
+  with Tiglath-pileser III is reported, not adopted, and both person pages remain separate.
+- **Deportation destinations and agent against 2 Kings 15:29 and 17:6 / 18:11 (5:26, flagged).**
+  Chronicles assigns the resettlement of Reuben, Gad, and half-Manasseh directly to Tilgath
+  Pilneser and names *Halah, Habor, Hara, and to the river of Gozan*, whereas 2 Kings 15:29 gives
+  no resettlement places for Tiglath Pileser and 2 Kings 17:6 / 18:11 assign *Halah, and on the
+  Habor, the river of Gozan, and in the cities of the Medes* to Samaria's conqueror under Hoshea.
+  Chronicles adds biblical hapax *Hara*, omits [[Media]] (*the cities of the Medes*), and separates
+  [[Habor]] from *the river of* [[Gozan]]. Recorded explicitly without emending or harmonizing.
+
+Judgment calls: boundary 5:1–26 kept as planned (5:1 opens *The sons of Reuben the firstborn of
+Israel*; 6:1 opens *The sons of Levi*; WEB and WLC versification agree through 5:26). Title kept
+from the plan; checked against all passage titles, no collision. Person page created for
+[[The Hagrites]] (appearing across 1 Chronicles 5:10, 19–22; 11:38; 27:30; and Psalm 83:6,
+paralleling [[The Meunim]]); list-only Reubenite, Gadite, eastern Manassite, and opponent names
+(including single-verse *Beerah*, *Gog*, *Baal*, *Bela*, *Abihail*, *Gilead*, *Guni*, *Nodab*,
+*Epher*, *Ishi*, *Jeremiah*) left without separate pages, with all homonyms explicitly
+distinguished on the passage page. Single-occurrence *Hara* (5:26) recorded on the passage page,
+[[Halah]], [[Habor]], [[Gozan]], [[Media]], and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] rather than creating a one-verse
+stub.
+
+Sources: stored WEB 1 Chronicles 1:29–31; 2:7; 4:1, 10, 24; 5:1–26; 7:14–19; 10:13; 11:38;
+27:29–30; Genesis 35:22; 46:8–9, 16; 48:5; 49:3–4, 8–10, 22–26; Exodus 6:14; 34:15–16; Numbers
+26:5–6, 15–18; 31:32–35; 32:1, 3, 33–38; Deuteronomy 3:8–13; 21:17; Joshua 4:12–13; 13:11, 16–17,
+24–31; Judges 2:17; 3:3; 1 Samuel 14:47–48; 17:47; 2 Kings 10:32–33; 14:23–28; 15:5, 8, 19–20,
+27–38; 17:6; 18:11; 19:7; Song of Solomon 2:1; 4:8. Un-ingested WEB passages checked at
+bible-api.com (`translation=web`), 2026-12-28: Psalm 83:6; 2 Chronicles 20:15; 21:16; 27:5; 36:22;
+Ezra 1:1. WLC and Septuagint were not consulted directly in this pass. `scripts/link-check.sh`
+clean (baseline 49 not-yet-started book pages).

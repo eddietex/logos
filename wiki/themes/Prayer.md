@@ -795,6 +795,16 @@ territory, God's hand, and keeping from evil so that the sorrow of his birth-nam
 unadorned one-sentence answer with no miracle or battle narrated. See [[The Clans of Judah and the Prayer of Jabez]]
 and [[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chronicles 4:9–10.
 
+### *They cried to God in the battle, and he answered them* — 1 Chronicles 5:20
+
+The second answered prayer in 1 Chronicles (after Jabez at 4:10) is corporate and spoken on the battlefield: 44,760
+valiant men of Reuben, Gad, and half-Manasseh win a decisive victory over [[The Hagrites]], *Jetur*, *Naphish*, and
+*Nodab* *for they cried to God in the battle, and he answered them, because they put their trust in him* (5:20). Unlike
+Jabez's quoted words, Chronicles does not record what they said; it names only the cry, the answer, and the trust that
+grounded it. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
+5:18–22.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:4, 7, 42; *I called on Yahweh … He heard my voice out of his temple*; *he didn't answer them*.
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; the outcome of David's prayer of 15:31, not said to be its answer.
@@ -1062,6 +1072,8 @@ and [[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chro
 - [[Hezekiah's Illness]] — 2 Kings 20:2–5, 11; *he turned his face to the wall, and prayed*; *I have heard your prayer. I have seen your tears*; *Isaiah the prophet cried to Yahweh*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:10; Jabez's four-part petition to *the God of Israel*
   and *God granted him that which he requested*, the first prayer in 1 Chronicles.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:20; *they cried to God in the battle, and he
+  answered them, because they put their trust in him*.
 
 ## Related themes
 

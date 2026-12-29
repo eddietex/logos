@@ -18,8 +18,9 @@ tags: [connection]
 - Joshua 4:12–13 — they cross armed (stored WEB; now ingested).
 - [[The Eastern Tribes Sent Home]] — Joshua 22:1–9; authorized return, continuing obedience, and shared plunder (stored WEB).
 - [[The Altar of Witness by the Jordan]] — Joshua 22:10–34; the altar, the near war, and the eastern tribes' claim to a *portion in Yahweh* (stored WEB).
-- Judges 5:15–17 — Deborah's song on Reuben and Gilead *(WEB via bible-api.com, not yet ingested)*
-- 1 Chronicles 5:18–26 — their wars and their exile *(WEB via bible-api.com, not yet ingested)*
+- [[The Song of Deborah]] — Judges 5:15–17; Deborah's song on Reuben and Gilead *(stored WEB)*
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–26; birthright, pasturelands, coalition war against
+  [[The Hagrites]], trespass, and Assyrian exile *to this day* *(stored WEB)*
 
 ## Analysis
 
@@ -148,3 +149,16 @@ charge Joshua gave these tribes when he sent them home, *take diligent heed … 
 heart* (Joshua 22:5). Kings does not draw the line between the charge and the loss. See
 [[Jehu Destroys the Worship of Baal]] and [[Hazael]]. Source: stored WEB Deuteronomy 2:36; 3:12–13; 4:48; Joshua 12:2;
 13:9, 16; 22:5; Judges 11:26; 2 Kings 10:31–33. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 5:1–26 now ingested — victory by trust, exile by trespass
+
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] closes the two-and-a-half tribes' history inside Chronicles' tribal
+genealogies. First, 44,760 valiant men of Reuben, Gad, and half-Manasseh (compare Joshua 4:13's ~40,000 armed men) cry
+to God in battle against [[The Hagrites]], *Jetur*, *Naphish*, and *Nodab* and are answered *because they put their
+trust in him* and *because the war was of God* (5:18–22), living *in their place until the captivity*. Then the pivot:
+*They trespassed against the God of their fathers, and played the prostitute after the gods of the peoples of the land*,
+and *the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath Pilneser king of
+Assyria*, carrying all three eastern groups to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day*
+(5:25–26). See [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] and
+[[The War Was of God - 1 Samuel 17.47, 1 Chronicles 5.20-22, and 2 Chronicles 20.15]]. Source: stored WEB 1 Chronicles
+5:18–26.

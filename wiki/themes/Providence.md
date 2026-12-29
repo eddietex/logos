@@ -820,6 +820,18 @@ fulfilled in *departed, and went and returned* (19:36). See [[Isaiah's Answer an
 Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21–23 checked at bible-api.com
 (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
+### *The God of Israel stirred up the spirit of Pul … and Tilgath Pilneser* — 1 Chronicles 5:26
+
+Where 2 Kings 15 narrates the coming of Assyria without naming a divine cause, Chronicles places imperial movement
+explicitly inside God's providence: *So the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit
+of Tilgath Pilneser king of Assyria, and he carried them away* (5:26). That exact idiom — God stirring up the spirit of
+foreign rulers — recurs against Jehoram (2 Chronicles 21:16) and closes the entire work when Yahweh stirs up the spirit
+of Cyrus king of Persia to send the exiles home (2 Chronicles 36:22; Ezra 1:1, WEB checked). Both the exile of the
+eastern tribes and the restoration under Persia move by the same sovereign hand. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
+[[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]. Source: stored WEB 1 Chronicles 5:26; WEB 2 Chronicles
+21:16; 36:22; Ezra 1:1 checked at bible-api.com (`translation=web`), 2026-12-28.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 17:14; *Yahweh had ordained to defeat the good counsel of Ahithophel*.
 - [[Ziba and Shimei]] — 2 Samuel 16:10–12; *Yahweh has said to him, 'Curse David'*; *It may be that Yahweh will look*.
@@ -1057,6 +1069,8 @@ Source: stored WEB 2 Kings 19:20–37. WEB Isaiah 37:21–38; 2 Chronicles 32:21
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–3; *they hid him from Athaliah, so that he was not slain*; the lamp of David kept without a narrated word of Yahweh.
 - [[Hezekiah Sends to Isaiah]] — 2 Kings 19:7; *I will put a spirit in him, and he will hear news, and will return to his own land*.
 - [[Isaiah's Answer and the Fall of Sennacherib]] — 2 Kings 19:25–28; *I have done it long ago, and formed it of ancient times*.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:26; *the God of Israel stirred up the spirit of Pul
+  king of Assyria, and the spirit of Tilgath Pilneser king of Assyria* to deport the eastern tribes.
 
 ## Related themes
 

@@ -16,7 +16,8 @@ adopted. Unqualified: no other place or person has the name.
 
 *… and placed them in Halah, and on the Habor, the river of Gozan, and in the cities of the Medes* (17:6; again at
 18:11). In Kings, Gozan is first a river's name, *nəhar Gôzān*, set in apposition to the Habor; Chronicles too has *the
-river of Gozan*, as the last of four places (1 Chronicles 5:26). See [[Habor]], [[The Fall of Samaria]], and
+river of Gozan*, as the last of four places separated from Habor by hapax *Hara* (1 Chronicles 5:26,
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] — difference flagged). See [[Habor]], [[The Fall of Samaria]], and
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]].
 
 ### *Which my fathers have destroyed* — 2 Kings 19:12
@@ -36,6 +37,8 @@ Source: stored WEB 2 Kings 17:6; 18:11; 19:12. WEB 1 Chronicles 5:26; Isaiah 37:
 - [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]] — 1 Chronicles 5:26.
 - [[Hezekiah King of Judah]] — 2 Kings 18:11; the second telling
 - [[Hezekiah's Prayer]] — 2 Kings 19:12; in Sennacherib's letter
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:26; *to the river of Gozan*, fourth resettlement
+  place for the eastern tribes.
 
 ## Related places
 - [[Habor]] — the river named with it (17:6)
@@ -46,3 +49,5 @@ Source: stored WEB 2 Kings 17:6; 18:11; 19:12. WEB 1 Chronicles 5:26; Isaiah 37:
 ## Events here
 - Israel settled on its river after the fall of Samaria — 2 Kings 17:6; 18:11
 - Named among the nations Sennacherib's fathers destroyed — 2 Kings 19:12, [[Hezekiah's Prayer]]; Isaiah 37:12
+- Reuben, Gad, and half-Manasseh brought to its river by Tilgath Pilneser — 1 Chronicles 5:26,
+  [[Reuben, Gad, and the Half-Tribe of Manasseh]]

@@ -21,9 +21,16 @@ bible-api.com, not yet ingested).
 
 Source: stored WEB Numbers 32.
 
+### *Even to Nebo and Baal Meon* — 1 Chronicles 5:8
+
+Reuben's clan of *Bela* lives *in Aroer, even to Nebo and Baal Meon* (5:8), again retaining the old *Baal Meon* name
+despite Numbers 32:38's parenthetical *(their names being changed)*. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:8.
+
 ## Appears in
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:8; Reubenite town paired with Aroer and Nebo.
 
 ## Related places
 - [[Nebo (city)]] — the other renamed town (32:38).

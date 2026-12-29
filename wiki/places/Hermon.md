@@ -85,6 +85,13 @@ identification and is not argued from the verses here.
 
 **Joshua 12:1–24 — the list of kings.** Mount Hermon is the northern limit of the east-bank conquest (12:1) and part of Og's rule (5); Baal Gad, the western list's northern limit, lies in the valley of Lebanon below it (7; compare 11:17). See [[The Kings Struck Down]].
 
+### *Baal Hermon, Senir, and Mount Hermon* — 1 Chronicles 5:23 (now ingested)
+
+In [[Reuben, Gad, and the Half-Tribe of Manasseh]], *the children of the half-tribe of Manasseh … increased from Bashan
+to Baal Hermon, Senir, and Mount Hermon* (5:23). The verse is now ingested, confirming the three-name list already
+flagged above against Deuteronomy 3:9's equation of *Senir* with *Hermon* itself. Source: stored WEB 1 Chronicles 5:23;
+Deuteronomy 3:9.
+
 ## Appears in
 - [[The Nations Left to Test Israel]] — Judges 3:3; *Mount Baal Hermon*.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
@@ -96,6 +103,8 @@ identification and is not argued from the verses here.
 
 - [[A Garden Locked and Opened]] — Song of Solomon 4:8; *"from the top of Senir and Hermon"*.
 - [[The Kings Struck Down]] — Joshua 12:1–24; the northern limit of the east bank.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:23; *from Bashan to Baal Hermon, Senir, and Mount
+  Hermon*.
 
 ## Related places
 

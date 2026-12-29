@@ -21,12 +21,14 @@ didn't stay there in the land* (15:19–20). Kings gives him no cause, no route,
 and the payment buys more than his leaving — *that his hand might be with him*. A king of Israel holds his throne with
 the support of the king of Assyria.
 
-### *The spirit of Pul* — 1 Chronicles 5:26 *(not yet ingested; WEB checked)*
+### *The spirit of Pul* — 1 Chronicles 5:26
 
 *The God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgath Pilneser king of Assyria, and
-he carried them away, even the Reubenites, and the Gadites, and the half-tribe of Manasseh* (1 Chronicles 5:26). The
-Chronicler names the two kings side by side and follows with a singular verb, *wayyaglēm*, *and he carried them away*.
-See [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]].
+he carried them away, even the Reubenites, and the Gadites, and the half-tribe of Manasseh, and brought them to Halah,
+Habor, Hara, and to the river of Gozan, to this day* (1 Chronicles 5:26). The Chronicler names the two kings side by
+side — repeating *the spirit of* — and follows with a singular verb, *wayyaglēm*, *and he carried them away*. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
+[[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]].
 
 **Outside the text.** Babylonian and Assyrian records are commonly read to give *Pulu* as a throne name of
 Tiglath-pileser III. If so, Pul and [[Tiglath Pileser]] are one man. Kings names them in two verses without connecting
@@ -39,11 +41,14 @@ Source: stored WEB 2 Kings 15:19–20, 29. WEB 1 Chronicles 5:26; Isaiah 66:19 c
 
 ## Timeline / key events
 - Comes against the land; receives a thousand talents from Menahem; turns back — 2 Kings 15:19–20
-- *(Not yet ingested)* His spirit stirred up by God; the Transjordan tribes carried away — 1 Chronicles 5:26
+- His spirit stirred up by *the God of Israel* alongside Tilgath Pilneser; the Transjordan tribes carried away to
+  Halah, Habor, Hara, and Gozan — 1 Chronicles 5:26, [[Reuben, Gad, and the Half-Tribe of Manasseh]]
 
 ## Appears in
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:19–20
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:26; *stirred up the spirit of Pul king of Assyria*.
 - [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]
+- [[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]
 
 ## Related people
 - [[Menahem]] — who pays him (15:19–20)

@@ -1210,6 +1210,16 @@ Mount Seir by five hundred Simeonites (4:42–43; [[Amalek]]), closing Amalek's 
 [[The Sons of Simeon]] and [[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB
 1 Chronicles 4:24, 40–43.
 
+### The Hagrites, Ishmael's sons, the peoples of the land, and Assyria — 1 Chronicles 5:6–26
+
+The Transjordanian tribes meet the nations across three registers in chapter 5: desert pastoralists ([[The Hagrites]],
+defeated under Saul at 5:10, and again alongside Ishmael's sons *Jetur* and *Naphish* plus *Nodab* at 5:19–22); *the
+peoples of the land, whom God destroyed before them*, whose gods nonetheless ensnare the eastern tribes into playing the
+prostitute (5:25); and imperial [[Assyria]], whose kings [[Pul (king of Assyria)]] and [[Tiglath Pileser]] (*Tilgath
+Pilneser*) are stirred up by the God of Israel to deport Reuben, Gad, and half-Manasseh to Halah, Habor, Hara, and the
+river of Gozan (5:6, 26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:6, 10, 19–26.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1627,6 +1637,8 @@ Mount Seir by five hundred Simeonites (4:42–43; [[Amalek]]), closing Amalek's 
   Pharaoh* married into Judah, and Shelanite *dominion in Moab*.
 - [[The Sons of Simeon]] — 1 Chronicles 4:24, 40–43; Shaul's Canaanite-mother clause omitted; Hamite inhabitants and
   [[The Meunim]] near Gedor; *the remnant of the Amalekites* struck at Mount Seir.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:6, 10, 19–26; [[The Hagrites]], *Jetur*, *Naphish*,
+  and *Nodab*; *the gods of the peoples of the land*; Assyrian deportation under Pul and Tilgath Pilneser.
 
 ## Related themes
 

@@ -137,8 +137,9 @@ mistress's household; Genesis lets God meet the servant who fled it. See
 Chronicles gives her son's twelve (1:29–31) and leaves out the heading that named her, *whom Hagar the Egyptian, Sarah's
 servant, bore to Abraham* (Genesis 25:12). Keturah, three verses later, is named and given that verse's verb, *yālᵉḏâ*,
 *she bore* (1:32). In the Hebrew Bible Hagar's name stands in ten verses, all in Genesis 16, 21, and 25:12; she is not
-named in Chronicles or anywhere after Genesis. *The Hagrites* of 1 Chronicles 5:10, 19–20 bear a name often connected
-with hers; that connection is reported, not adopted. See [[The Sons of Abraham]]. Source: stored WEB 1 Chronicles 1:28–34; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+named in Chronicles or anywhere after Genesis. [[The Hagrites]] of 1 Chronicles 5:10, 19–20 ([[Reuben, Gad, and the Half-Tribe of Manasseh]]) bear a name often
+connected with hers; that connection is reported, not adopted. See [[The Sons of Abraham]]. Source: stored WEB 1
+Chronicles 1:28–34; 5:10, 19–20; Genesis 25:1–19. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 

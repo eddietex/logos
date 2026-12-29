@@ -219,9 +219,24 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 5
 
-Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given among the tribes east of the Jordan, at 5:11–17 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. See
+[[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
+
+At 5:11–17 Chronicles omits Gad's seven patriarchal sons (Genesis 46:16; Numbers 26:15–18) and registers instead later
+Bashan chiefs (*Joel*, *Shapham*, *Janai*, *Shaphat*), seven brothers of fathers' houses (*Michael* through *Eber*),
+*Abihail*'s ascending line back to *Buz*, and *Ahi* son of *Abdiel*. Gad is placed *in the land of Bashan to Salecah*
+(5:11) and *in Gilead in Bashan … and in all the suburbs of Sharon* (5:16) — in flagged territorial tension with
+Deuteronomy 3:10, 13 and Joshua 13:11, 30, which assign Bashan and Salecah to half-Manasseh — and enrolled *in the days
+of Jotham king of Judah, and in the days of Jeroboam king of Israel* (5:17, flagged chronological tension against
+2 Kings 14–15). Together with Reuben and half-Manasseh, *the Gadites* cry to God and defeat [[The Hagrites]], *Jetur*,
+*Naphish*, and *Nodab* (5:18–22), then trespass into idolatry and are carried away by Pul and Tilgath Pilneser to
+[[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]],
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 1 Chronicles
+2:1–17; 5:11–26.
 
 ## Timeline / key events
 
@@ -241,6 +256,9 @@ Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of th
 - Numbers 7:42–47 — Gad gives sixth at the altar's dedication, through Eliasaph. [[The Offerings of the Twelve Princes]]
 - Numbers 10:20 — Gad marches in Reuben's camp. [[The March from Sinai]]
 - Named eleventh of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- Registered in Gilead, Bashan to Salecah, and the suburbs of Sharon under Jotham and Jeroboam; joins coalition victory
+  over the Hagrites; trespasses and is deported to Assyria *to this day* — 1 Chronicles 5:11–26,
+  [[Reuben, Gad, and the Half-Tribe of Manasseh]]
 
 ## Appears in
 
@@ -322,6 +340,8 @@ Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of th
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:7; *the land of Gad and Gilead*, where some Hebrews flee.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; eleventh of the twelve.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:11–26; Bashan/Gilead/Sharon register omitting
+  patriarchal sons; enrolled under Jotham and Jeroboam; victory over the Hagrites; trespass and Assyrian exile.
 
 ## Related people
 

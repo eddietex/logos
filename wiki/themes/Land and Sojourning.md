@@ -1502,6 +1502,18 @@ beside Deuteronomy 2:5's grant of Mount Seir to Esau without reconciliation. See
 [[Simeon's Lot Within Judah - Joshua 15 and 19]], and
 [[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. Source: stored WEB 1 Chronicles 4:28–43.
 
+### Pastoral expansion and exile east of the Jordan — 1 Chronicles 5:8–26
+
+Chapter 5 traces the two and a half eastern tribes from overflowing pasture to captivity. Reuben spreads from [[Aroer]],
+[[Nebo (city)]], and [[Baal Meon]] eastward *to the entrance of the wilderness from the river Euphrates, because their
+livestock were multiplied in the land of Gilead*, taking the tents of [[The Hagrites]] *east of Gilead* (5:8–10); Gad
+dwells across [[Gilead]], [[Bashan]] to [[Salecah]], and *all the suburbs of Sharon* (5:11, 16, flagged against
+Deuteronomy 3 and Joshua 13); half-Manasseh increases from Bashan to *Baal Hermon, Senir, and Mount Hermon* (5:23); and
+after defeating the Hagrite coalition they live *in their place until the captivity* (5:22). Trespass reverses that
+possession: Pul and Tilgath Pilneser carry all three groups away to [[Halah]], [[Habor]], *Hara*, and *the river of
+Gozan*, *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB 1 Chronicles 5:8–26.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2029,6 +2041,8 @@ beside Deuteronomy 2:5's grant of Mount Seir to Esau without reconciliation. See
   craft settlements; Shelanite *dominion in Moab* (4:22).
 - [[The Sons of Simeon]] — 1 Chronicles 4:28–43; cities held *until David's reign*, pastoral migration to *the
   entrance of Gedor*, and five hundred settling at Mount Seir *to this day*.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:8–26; eastern pasturelands to the Euphrates, Bashan,
+  Sharon, and Hermon held *until the captivity*, then exile to Halah, Habor, Hara, and Gozan *to this day*.
 
 ## Related themes
 

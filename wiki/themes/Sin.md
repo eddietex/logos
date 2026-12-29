@@ -1050,6 +1050,15 @@ devoted thing* (2:7), Joshua 7:1's phrase said of one man. The book uses it agai
 trespass* (10:13). Neither verb nor noun occurs in Samuel or Kings (WLC lemmas 4603, 4604). The observation that the
 book's first *maʿal* belongs to the first sinner it names in Israel's line is the wiki's. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Defiling his father's couch, and corporate *maʿal* — 1 Chronicles 5:1, 25–26
+
+Chapter 5 is framed by two sins. It opens by recalling [[Reuben]]'s offense (*because he defiled his father's couch,
+his birthright was given to the sons of Joseph*, 5:1) and closes with Chronicles' second use of *maʿal* (*trespass /
+unfaithfulness*, after Achar at 2:7): *They trespassed against the God of their fathers, and played the prostitute after
+the gods of the peoples of the land, whom God destroyed before them* (5:25). Where trust in battle brought help (5:20),
+corporate *maʿal* brings Assyrian deportation *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]].
+Source: stored WEB 1 Chronicles 5:1, 25–26.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1391,6 +1400,8 @@ book's first *maʿal* belongs to the first sinner it names in Israel's line is t
 - [[Manasseh King of Judah]] — 2 Kings 21:11, 16–17; *made Judah to sin*; *his sin that he sinned*.
 - [[Amon King of Judah]] — 2 Kings 21:20, 22; *as Manasseh his father did*; *abandoned Yahweh, the God of his fathers*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; Achar's *maʿal*, the first in the book.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1, 25–26; Reuben defiles his father's couch; the
+  eastern tribes' corporate *maʿal* (*They trespassed against the God of their fathers*) brings Assyrian exile.
 
 ## Related themes
 

@@ -50,6 +50,16 @@ Source: stored WEB Deuteronomy 32:36; 2 Kings 10:30; 13:5, 11, 13; 14:16, 23–2
 6:13–14; 7:9–11 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39
 files, 2026-12-13.
 
+### *In the days of Jeroboam king of Israel* — 1 Chronicles 5:17
+
+Chronicles dates Gad's genealogical enrollment *in the days of Jotham king of Judah, and in the days of Jeroboam king
+of Israel* (5:17). On 2 Kings' numbers, Jeroboam's forty-one years end before Azariah's thirty-eighth year (15:8),
+before [[Jotham (son of Azariah)]] begins his sole reign in Pekah's second year (15:32); the pairing is **flagged** as
+a chronological tension (matching Hosea 1:1), with Jotham's regency (15:5) or two separate enrollments reported, not
+adopted. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 1 Chronicles
+5:17; 2 Kings 14:23; 15:5, 8, 27, 32.
+
 ## Timeline / key events
 - *Sat on his throne* when his father dies — 2 Kings 13:13, [[Jehoahaz and Jehoash of Israel]]
 - *Reigned in his place*, in his father's second closing — 2 Kings 14:16, [[Amaziah King of Judah]]
@@ -71,6 +81,8 @@ files, 2026-12-13.
 - [[Yahweh Gave Israel a Savior - Judges 2.18, 2 Kings 13.4-5, and Nehemiah 9.27]] — *he saved them* (14:27)
 - [[Azariah King of Judah]] — 2 Kings 15:1; *in the twenty-seventh year of Jeroboam*, the synchronism for Azariah, flagged against 14:2, 17, 23.
 - [[Zechariah and Shallum]] — 2 Kings 15:8; *Zechariah the son of Jeroboam*; the house of Jeroboam ends by the sword.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:17; paired with *Jotham king of Judah* in dating
+  Gad's enrollment (chronological tension flagged).
 
 ## Related people
 - [[Joash (son of Jehoahaz)]] — his father (13:13; 14:16)

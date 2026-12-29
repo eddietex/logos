@@ -303,6 +303,18 @@ Moses gave, described in the words of the gift — *all Bashan … I gave to the
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12–13;
 2 Kings 10:32–33.
 
+### The eastern half-tribe in 1 Chronicles 5:18–26
+
+Chronicles registers only *the half-tribe of Manasseh* east of the Jordan here (western Manasseh and Machir's line
+wait until 1 Chronicles 7:14–19). Joining Reuben and Gad in a 44,760-strong army, they cry to God in battle and defeat
+[[The Hagrites]], *Jetur*, *Naphish*, and *Nodab* *because they put their trust in him* and *because the war was of
+God* (5:18–22). They increase *from Bashan to Baal Hermon, Senir, and Mount Hermon* under seven *mighty men of valor,
+famous men* (*Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel*, 5:23–24). Then all three eastern groups
+trespass against *the God of their fathers*, play the prostitute after foreign gods, and are carried away by Pul and
+Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 5:18–26.
+
 ## Timeline / key events
 
 - Born to [[Asenath]] in the seven years of plenty, before the famine — Genesis 41:50,
@@ -319,6 +331,9 @@ Moses gave, described in the words of the gift — *all Bashan … I gave to the
 - Numbers 2 — In Ephraim's camp on the west. [[The Camp Around the Tent]]
 - Numbers 7:54–59 — Manasseh gives eighth at the altar's dedication, through Gamaliel. [[The Offerings of the Twelve Princes]]
 - Numbers 10:23 — Manasseh marches in Ephraim's camp. [[The March from Sinai]]
+- Eastern half-tribe fights the Hagrites with Reuben and Gad, expands from Bashan to Hermon under seven famous heads,
+  then trespasses and is deported to Assyria *to this day* — 1 Chronicles 5:18–26,
+  [[Reuben, Gad, and the Half-Tribe of Manasseh]]
 
 ## Appears in
 
@@ -385,6 +400,8 @@ Moses gave, described in the words of the gift — *all Bashan … I gave to the
 - [[The Twelve Spies]] — Numbers 13:11; Gaddi, and *the tribe of Joseph* attached to Manasseh
 - [[The Kings Struck Down]] — Joshua 12:1–24; the eastern half-tribe.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:18–26; eastern half-tribe in the Hagrite war,
+  expanding from Bashan to Hermon under seven heads, and carried into Assyrian captivity.
 
 ## Related people
 

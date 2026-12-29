@@ -2086,6 +2086,16 @@ near Gedor is anchored *in the days of Hezekiah king of Judah* (4:41). Judah's m
 the southern brother-tribe's contractions and expansions are dated. See [[The Sons of Simeon]]. Source: stored WEB
 1 Chronicles 4:31, 41; 1 Samuel 27:6.
 
+### Judah's *prince*, Israelite reigns, and Assyria's stirred spirit — 1 Chronicles 5:2, 6, 10, 17, 26
+
+Chapter 5 anchors its opening and closing in kingship. At 5:2 it explains Judah's primacy in Chronicles: *Judah
+prevailed above his brothers, and from him came the prince* (*nāḡîḏ*). Along the way, Israelite and Judahite kings date
+Transjordanian events — *in the days of Saul* (5:10, Saul's first mention in Chronicles) and *in the days of Jotham king
+of Judah, and in the days of Jeroboam king of Israel* (5:17, flagged chronological tension). At 5:6 and 5:26 imperial
+kingship arrives as divine instrument: *the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit
+of Tilgath Pilneser king of Assyria* to deport the eastern tribes. See [[Reuben, Gad, and the Half-Tribe of Manasseh]]
+and [[Stirred Up the Spirit - From Pul to Cyrus in Chronicles]]. Source: stored WEB 1 Chronicles 5:2, 6, 10, 17, 26.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2500,6 +2510,8 @@ the southern brother-tribe's contractions and expansions are dated. See [[The So
   its branching at the fall, and its survival without a throne past *Jeconiah, the captive*.
 - [[The Sons of Simeon]] — 1 Chronicles 4:31, 41; *until David's reign* and *in the days of Hezekiah king of Judah*
   framing Simeon's territorial history.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:2, 6, 10, 17, 26; *from him [Judah] came the prince*;
+  Saul, Jotham, and Jeroboam as anchors; Pul and Tilgath Pilneser stirred up by God.
 
 ## Related themes
 

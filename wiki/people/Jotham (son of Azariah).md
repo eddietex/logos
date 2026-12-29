@@ -72,6 +72,16 @@ only. See [[The Kings of Judah and the Line After the Exile]] and
 [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
 3:12–13.
 
+### *In the days of Jotham king of Judah* — 1 Chronicles 5:17
+
+Chronicles dates the genealogical enrollment of Gad *in the days of Jotham king of Judah, and in the days of Jeroboam
+king of Israel* (5:17). Because [[Jeroboam (son of Joash)]]'s sole reign ends before Azariah's thirty-eighth year (2
+Kings 15:8) while Jotham's begins in Pekah's second year after Azariah's fifty-second (15:27, 32), the pairing is
+**flagged** as a chronological tension (matching Hosea 1:1); proposals invoking Jotham's regency (2 Kings 15:5) or two
+separate enrollments are reported, not adopted. See [[Reuben, Gad, and the Half-Tribe of Manasseh]] and
+[[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 1 Chronicles
+5:17; 2 Kings 14:23; 15:5, 8, 27, 32.
+
 ## Timeline / key events
 - Over the household and judging the people while his father is a leper — 2 Kings 15:5, [[Azariah King of Judah]]
 - Reigns in his father's place — 2 Kings 15:7, [[Azariah King of Judah]]
@@ -92,6 +102,8 @@ only. See [[The Kings of Judah and the Line After the Exile]] and
 - [[Ahaz King of Judah]] — 2 Kings 16:1; *Ahaz the son of Jotham*; the war *begun* in his days arrives (16:5).
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:12; *Jotham his son*.
 - [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:17; paired with *Jeroboam king of Israel* in dating
+  Gad's enrollment (chronological tension flagged).
 
 ## Related people
 - [[Azariah (son of Amaziah)]] — his father (15:5, 7)

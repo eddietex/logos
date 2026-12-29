@@ -319,9 +319,25 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 5
 
-Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, as in every list since Genesis 35:23. His own line is given at 5:1–10, after a parenthesis that explains why it is not first: *because he defiled his father's couch, his birthright was given to the sons of Joseph* (5:1) (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, as in every list since Genesis
+35:23. See [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
+
+At 5:1–10 Chronicles finally reaches his line, opening with the parenthesis that explains why Judah came first: *for he
+was the firstborn; but, because he defiled his father's couch, his birthright was given to the sons of Joseph the son
+of Israel; and the genealogy is not to be listed according to the birthright. For Judah prevailed above his brothers,
+and from him came the prince; but the birthright was Joseph's* (5:1–2). His four sons (*Hanoch, Pallu, Hezron, and
+Carmi*, 5:3) match Genesis 46:9, Exodus 6:14, and Numbers 26:5–6 verbatim; an unattached line of *Joel* (gap flagged)
+runs down to *Beerah … prince of the Reubenites*, carried captive by [[Tiglath Pileser]] (*Tilgath Pilneser*, 5:6),
+while *Bela*'s clan holds [[Aroer]], [[Nebo (city)]], and [[Baal Meon]], spreads eastward to *the entrance of the
+wilderness from the river Euphrates* for their livestock in [[Gilead]], and takes the tents of [[The Hagrites]] *in the
+days of Saul* (5:7–10). With Gad and half-Manasseh, Reuben fields 44,760 men, cries to God and wins a huge victory over
+the Hagrites, Jetur, Naphish, and Nodab *because the war was of God* (5:18–22), then trespasses into idolatry and is
+carried away by Pul and Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day*
+(5:25–26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]],
+[[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]], and
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–26.
 
 ## Timeline / key events
 
@@ -352,6 +368,9 @@ Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - Numbers 7:30–35 — Reuben gives fourth at the altar's dedication, through Elizur. [[The Offerings of the Twelve Princes]]
 - Numbers 10:18 — Reuben's camp sets out second. [[The March from Sinai]]
 - Named first of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- Birthright explicitly transferred to Joseph's sons for defiling his father's couch; tribe expands east to the
+  Euphrates, defeats the Hagrites under Saul and in the eastern coalition, then trespasses and is exiled by Assyria
+  *to this day* — 1 Chronicles 5:1–10, 18–26, [[Reuben, Gad, and the Half-Tribe of Manasseh]]
 
 ## Appears in
 
@@ -468,6 +487,9 @@ Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[The Song of Deborah]] — Judges 5:15–16; stays *among the sheepfolds*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; the tribe's land east of the Jordan taken by Hazael.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; first of the twelve.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–10, 18–26; birthright transferred to Joseph's
+  sons; four sons; prince Beerah deported; pasturelands to the Euphrates; victory over the Hagrites; trespass and
+  Assyrian captivity.
 
 ## Related people
 

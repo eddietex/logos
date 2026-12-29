@@ -134,6 +134,13 @@ time in Kings, as Babylon's. Jeremiah 46:2 names the battle, *by the river Euphr
 presupposes. See [[Jehoahaz and Jehoiakim]]. Source: stored WEB Genesis 15:18; 2 Kings 23:29; 24:7. WEB Jeremiah 46:2
 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *To the entrance of the wilderness from the river Euphrates* — 1 Chronicles 5:9
+
+Reuben's clan of *Bela* expands *eastward even to the entrance of the wilderness from the river Euphrates, because
+their livestock were multiplied in the land of Gilead* (5:9). Here the river marks not a political conquest border
+(as in Genesis 15:18 or 1 Kings 4:21) but the far desert horizon of Reuben's Transjordanian grazing range. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:9.
+
 ## Appears in
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:16; *the Syrians who were beyond the River*.
@@ -160,6 +167,8 @@ checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[The Fall of Samaria]] — 2 Kings 17:6; Israel settled in Halah, on the Habor, and in the cities of the Medes.
 - [[Josiah's Passover and Death]] — 2 Kings 23:29; *Pharaoh Necoh … went up … to the river Euphrates*.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:7; *from the brook of Egypt to the river Euphrates*
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:9; *the entrance of the wilderness from the river
+  Euphrates*, far horizon of Reuben's herds.
 
 ## Related places
 

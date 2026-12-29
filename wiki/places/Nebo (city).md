@@ -23,10 +23,17 @@ qualified *(city)* so that the mountain and the god can have their own pages wit
 
 Source: stored WEB Numbers 32.
 
+### *Even to Nebo and Baal Meon* — 1 Chronicles 5:8
+
+Reuben's clan of *Bela* lives *in Aroer, even to Nebo and Baal Meon* (5:8) — preserving the old name *Nebo* beside
+[[Baal Meon]] without mention of the name change noted in Numbers 32:38. See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]]. Source: stored WEB 1 Chronicles 5:8.
+
 ## Appears in
 
 - [[The Stages of the Journey]] — Numbers 33:1–49, comparison rather than an explicit identification.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:8; Reubenite town paired with Aroer and Baal Meon.
 
 ## Related places
 - [[Baal Meon]] — the other renamed town (32:38).

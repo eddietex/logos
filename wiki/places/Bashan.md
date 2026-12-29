@@ -136,6 +136,15 @@ Manasseh* (Deuteronomy 3:12–13). See [[Jehu Destroys the Worship of Baal]] and
 
 Here: the northern end of the loss, the last word of the list.
 
+### Gad and half-Manasseh in Bashan — 1 Chronicles 5:11–12, 16, 23
+
+Chronicles names Bashan for both Gad and the half-tribe of Manasseh: *The sons of Gad lived over against them, in the
+land of Bashan to Salecah* (5:11; chiefs *in Bashan*, 5:12; *in Gilead in Bashan*, 5:16), and *the half-tribe of
+Manasseh … increased from Bashan to Baal Hermon, Senir, and Mount Hermon* (5:23). **Flagged as a territorial tension:**
+Deuteronomy 3:10, 13 and Joshua 13:11, 24–31 assign all Bashan and Salecah to half-Manasseh rather than Gad;
+Chronicles records Gad in Bashan without narrating a transfer. See [[Reuben, Gad, and the Half-Tribe of Manasseh]].
+Source: stored WEB 1 Chronicles 5:11–12, 16, 23; Deuteronomy 3:10, 13; Joshua 13:11, 24–31.
+
 ## Appears in
 
 - [[The Eastern Tribes Sent Home]] — Joshua 22:1–9.
@@ -162,6 +171,8 @@ Here: the northern end of the loss, the last word of the list.
 - [[The Kings Struck Down]] — Joshua 12:1–24; Og's kingdom.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13, 19; Argob in Bashan; *Og king of Bashan*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
+- [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:11–12, 16, 23; Gad *in the land of Bashan to
+  Salecah* (flagged against Deuteronomy 3 / Joshua 13) and half-Manasseh *from Bashan to Baal Hermon*.
 
 ## Related places
 - [[Heshbon]] — Sihon’s center.
