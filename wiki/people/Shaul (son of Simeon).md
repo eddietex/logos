@@ -7,6 +7,17 @@ tags: [person]
 
 ## Overview
 
+### In 1 Chronicles 4:24–27
+
+Listed fifth and last of Simeon's five sons (*Nemuel, Jamin, Jarib, Zerah, Shaul*, 4:24), with
+Genesis 46:10's *the son of a Canaanite woman* dropped, as in Numbers 26:13. Remarkably, Shaul is
+the **only** son of Simeon whose descendants Chronicles traces: *Shallum his son, Mibsam his son,
+and Mishma his son. The sons of Mishma: Hammuel his son, Zaccur his son, Shimei his son* (4:25–26),
+ending with Shimei's sixteen sons and six daughters while *his brothers didn't have many children*
+(4:27). See [[The Sons of Simeon]] and
+[[Simeon's Sons in Four Lists - Genesis 46, Exodus 6, Numbers 26, and 1 Chronicles 4]]. Source:
+stored WEB 1 Chronicles 4:24–27.
+
 ### The second census — Numbers 26:1–65
 
 The Shaulites appear among Simeon’s families (13).
@@ -47,10 +58,13 @@ page for that reason.** See [[The Nations]] and
   [[Jacob's Family Settles in Egypt]]
 - The same clause, with the same annotation — Exodus 6:15, [[The Heads of the Fathers' Houses]]
 - Numbers 26:13 — the Shaulites, a clan of Simeon
-- 1 Chronicles 4:24 — the register repeated
+- 1 Chronicles 4:24–27 — fifth and last son, Canaanite-mother note absent; the only son of Simeon
+  whose line Chronicles traces, down six generations to Shimei — [[The Sons of Simeon]]
 
 ## Appears in
 
+- [[The Sons of Simeon]] — 1 Chronicles 4:24–27; last of five sons, without the Canaanite-mother
+  clause, and the sole Simeonite branch traced down to Shimei.
 - [[The Second Census]] — Numbers 26:1–65.
 
 - [[Jacob's Family Settles in Egypt]] — Genesis 46:10; **the register's one ethnic note**, attached to

@@ -1200,6 +1200,16 @@ the Jewess* with no word of rebuke (4:17–18; contrast 2 Chronicles 8:11 on Sol
 *Joash, and Saraph, who had dominion in Moab* (4:22). See [[The Clans of Judah and the Prayer of Jabez]]. Source:
 stored WEB 1 Chronicles 4:13–22.
 
+### Ham's descendants, [[The Meunim]], and the remnant of Amalek — 1 Chronicles 4:24, 40–43
+
+Simeon's register omits Genesis 46:10's ethnic note on [[Shaul (son of Simeon)]] (*the son of a Canaanite woman*)
+while tracing his branch alone (4:24–27). In its closing campaigns, three non-Israelite groups appear: the earlier
+inhabitants of the valley near Gedor are identified as *descended from Ham* (4:40; [[Ham]]), [[The Meunim]] found
+there are destroyed utterly in Hezekiah's days (4:41), and *the remnant of the Amalekites who escaped* is struck at
+Mount Seir by five hundred Simeonites (4:42–43; [[Amalek]]), closing Amalek's historical record in Scripture. See
+[[The Sons of Simeon]] and [[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB
+1 Chronicles 4:24, 40–43.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:34–39; a man of Zobah, an Ammonite, and a Hittite among the Thirty.
 - [[David's Song of Deliverance]] — 2 Samuel 22:44–50; *the head of the nations*; *I will give thanks to you … among the nations*.
@@ -1615,6 +1625,8 @@ stored WEB 1 Chronicles 4:13–22.
 - [[The Clans of Hezron]] — 1 Chronicles 2:18–55; Jarha the Egyptian; Seir's names; the Kenites; Geshur and Aram.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:13–22; Kenizzite families, *Bithiah the daughter of
   Pharaoh* married into Judah, and Shelanite *dominion in Moab*.
+- [[The Sons of Simeon]] — 1 Chronicles 4:24, 40–43; Shaul's Canaanite-mother clause omitted; Hamite inhabitants and
+  [[The Meunim]] near Gedor; *the remnant of the Amalekites* struck at Mount Seir.
 
 ## Related themes
 

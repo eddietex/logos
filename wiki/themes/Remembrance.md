@@ -933,6 +933,16 @@ and no place names. After the throne falls, the register keeps remembering David
 generations to Anani, preserving a family memory that neither Kings nor the narrative close of 2 Chronicles records. See
 [[The Kings of Judah and the Line After the Exile]]. Source: stored WEB 1 Chronicles 3:10–24.
 
+### Archival registers and Amalek's final erasure — 1 Chronicles 4:33, 38–43
+
+Simeon's short genealogy explicitly invokes its written records: *These were their settlements, and they have their
+genealogy* (4:33), *these mentioned by name* (4:38), *these written by name* (4:41), and a twofold *to this day*
+(4:41, 43) preserving the memory of a land-squeezed tribe's survival into Hezekiah's era. That preserved record ends
+on the historical execution of the Bible's most paradoxical memory command (*blot out the memory of Amalek … You
+shall not forget*, Deuteronomy 25:19): five hundred Simeonites strike *the remnant of the Amalekites who escaped* at
+Mount Seir (4:43). See [[The Sons of Simeon]] and [[Amalek - From a Concubine's Son to Israel's First Enemy]].
+Source: stored WEB 1 Chronicles 4:33, 38–43; Deuteronomy 25:19.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1261,6 +1271,8 @@ generations to Anani, preserving a family memory that neither Kings nor the narr
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:1–4; the line from the first man kept as names, and everything Genesis 5 says of it let go.
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24; the kings of Judah and the post-exilic
   house of David preserved as bare names without verdicts or events.
+- [[The Sons of Simeon]] — 1 Chronicles 4:33, 38–43; written registers (*they have their genealogy*, *written by
+  name*, *to this day*) and the final historical strike against *the remnant of the Amalekites*.
 
 ## Related themes
 

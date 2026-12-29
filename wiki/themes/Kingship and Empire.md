@@ -2077,6 +2077,15 @@ after the throne is gone. See [[The Kings of Judah and the Line After the Exile]
 [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
 3:10–24.
 
+### Royal reigns as tribal time-markers — 1 Chronicles 4:31, 41
+
+Neither [[David]] nor [[Hezekiah]] speaks or acts in Simeon's genealogy, yet their two reigns frame the entire
+history of Simeon's landholdings: Simeon's thirteen Negev towns are theirs *until David's reign* (4:31; matching
+Ziklag's transfer to *the kings of Judah* at 1 Samuel 27:6), and the thirteen Simeonite princes' pasture campaign
+near Gedor is anchored *in the days of Hezekiah king of Judah* (4:41). Judah's monarchy supplies the clock by which
+the southern brother-tribe's contractions and expansions are dated. See [[The Sons of Simeon]]. Source: stored WEB
+1 Chronicles 4:31, 41; 1 Samuel 27:6.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2489,6 +2498,8 @@ after the throne is gone. See [[The Kings of Judah and the Line After the Exile]
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:4; the reign's two cities and two lengths, in a genealogy.
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24; Solomon's line in single file to Josiah,
   its branching at the fall, and its survival without a throne past *Jeconiah, the captive*.
+- [[The Sons of Simeon]] — 1 Chronicles 4:31, 41; *until David's reign* and *in the days of Hezekiah king of Judah*
+  framing Simeon's territorial history.
 
 ## Related themes
 

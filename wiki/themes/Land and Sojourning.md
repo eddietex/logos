@@ -1490,6 +1490,18 @@ Tekoa, Gedor (named twice, 4:4, 18), Eshtemoa, Soco, Zanoah, Keilah, Mareshah, C
 remember Judahite clans *who had dominion in Moab* (4:22; *bāʿal* can also mean *married*, reported). See
 [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:1–23.
 
+### Simeon's cities *until David's reign* and pastoral expansion — 1 Chronicles 4:28–43
+
+Simeon's register gives its thirteen southern towns and five villages a historical limit Joshua 19 never names:
+*These were their cities until David's reign* (4:31). Yet losing those Negev cities did not end the tribe: in the
+days of [[Hezekiah]], thirteen named princes whose *fathers' houses increased greatly* travel to *the entrance of
+Gedor* seeking pasture, find a land *wide, and quiet, and peaceful*, destroy the Hamite inhabitants and
+[[The Meunim]], and live there *because there was pasture there for their flocks* (4:38–41). Five hundred more
+march southeast to Mount Seir, strike the Amalekite remnant, and *have lived there to this day* (4:42–43) — standing
+beside Deuteronomy 2:5's grant of Mount Seir to Esau without reconciliation. See [[The Sons of Simeon]],
+[[Simeon's Lot Within Judah - Joshua 15 and 19]], and
+[[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. Source: stored WEB 1 Chronicles 4:28–43.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2015,6 +2027,8 @@ remember Judahite clans *who had dominion in Moab* (4:22; *bāʿal* can also mea
   captive*, with no place named.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23; *enlarge my border!* (4:10); Judah's towns and
   craft settlements; Shelanite *dominion in Moab* (4:22).
+- [[The Sons of Simeon]] — 1 Chronicles 4:28–43; cities held *until David's reign*, pastoral migration to *the
+  entrance of Gedor*, and five hundred settling at Mount Seir *to this day*.
 
 ## Related themes
 

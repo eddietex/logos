@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### In Simeon's register — 1 Chronicles 4:30–31
+
+Listed eighth among Simeon's thirteen cities *until David's reign* (1 Chronicles 4:30–31), matching
+Joshua 19:4. The notice *until David's reign* sits directly beside 1 Samuel 30:30, where David sends
+Amalekite plunder to Hormah as one of the towns of *the elders of Judah*. See [[The Sons of Simeon]]
+and [[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:30–31;
+1 Samuel 30:26–30.
+
 ### Among David's gift towns — 1 Samuel 30:30
 
 *To those who were in Hormah* (30:30): the town whose name had marked Israel's defeat (Numbers 14:45) and the
@@ -85,7 +93,8 @@ checked.
 - Joshua 12:14; 15:30; 19:4 — the king and the town lists *(WEB checked, not yet ingested)*
 - Judges 1:17 — Zephath renamed *(WEB checked, not yet ingested)*
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:30; sent a share of the Amalekite plunder.
-- 1 Chronicles 4:30 — among Simeon's cities *(WEB checked, not yet ingested)*
+- [[The Sons of Simeon]] — 1 Chronicles 4:30–31; among Simeon's thirteen cities *until David's
+  reign*.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.
 
 ## Related places

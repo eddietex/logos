@@ -19,9 +19,19 @@ Simeon's list names Ether with Ain, Rimmon, and Ashan (19:7); see [[Simeon's Lot
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### *Tochen* in Ether's slot — 1 Chronicles 4:32
+
+In Simeon's second group of cities, Chronicles lists *Tochen* (a name occurring nowhere else in
+Scripture) in the slot where Joshua 19:7 lists *Ether* (*Etam, Ain, Rimmon, Tochen, and Ashan, five
+cities*, 1 Chronicles 4:32). The difference is recorded without emending. See [[The Sons of Simeon]]
+and [[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:32; Joshua
+19:7.
+
 ## Appears in
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Sons of Simeon]] — 1 Chronicles 4:32; *Tochen* stands in *Ether*'s slot among Simeon's five
+  cities.
 
 ## Related places
 - [[Ashan]] — listed beside it (15:42).

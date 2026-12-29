@@ -1682,6 +1682,17 @@ the army, who mustered the people of the land* are among those killed at Riblah 
 [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 2 Kings 10:27;
 11:18; 14:13; 23:7–15; 25:4, 10, 19–21. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### Simeon's raids at Gedor and Mount Seir — 1 Chronicles 4:39–43
+
+Inside a genealogy that never names God, Simeon conducts two distinct campaigns in the era of [[Hezekiah]]. Thirteen
+named princes come to *the entrance of Gedor*, strike the tents of its Hamite inhabitants, and *destroyed them
+utterly to this day* ([[The Meunim]], 4:41) — total-destruction language driven by pasture (*because there was
+pasture there for their flocks*) with no divine command narrated. Then *five hundred men* under four brothers,
+*the sons of Ishi*, march to Mount Seir and strike *the remnant of the Amalekites who escaped* (4:42–43), closing
+the Bible's centuries-long war with [[Amalek]] (Exodus 17:16; 1 Samuel 15; 30:17). See [[The Sons of Simeon]],
+[[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]], and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Chronicles 4:39–43.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -1993,6 +2004,8 @@ the army, who mustered the people of the land* are among those killed at Riblah 
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:10–16; the siege, the surrender, and the men *fit for war* taken.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:1–5; the siege works, the breach, the night flight, the pursuit.
 - [[The Temple Burned]] — 2 Kings 25:10, 19; the walls broken down; the officers of the army killed at Riblah.
+- [[The Sons of Simeon]] — 1 Chronicles 4:39–43; thirteen princes destroy [[The Meunim]] near Gedor under Hezekiah;
+  five hundred men strike *the remnant of the Amalekites who escaped* at Mount Seir.
 
 ## Related themes
 

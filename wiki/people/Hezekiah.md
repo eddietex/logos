@@ -29,8 +29,9 @@ sickbed, *"Remember now, Yahweh"* (Isaiah 38:3), on
 38:14) on
 [[I Will Be Surety for Him - Judah's Pledge and the Guarantor in Scripture]]; and the boil healed
 with a cake of figs (2 Kings 20:7; Isaiah 38:21) on
-[[The Boil of Deuteronomy 28 on a Blameless Man]]. His reign is also the setting of a Simeonite
-campaign against the remnant of Amalek (1 Chronicles 4:43); see [[Amalek]].
+[[The Boil of Deuteronomy 28 on a Blameless Man]]. His reign is also the setting of the Simeonite pastoral campaign near Gedor against the Meunim
+(1 Chronicles 4:41) and stands directly beside the five hundred Simeonites' strike against the
+remnant of Amalek at Mount Seir (4:42–43); see [[The Sons of Simeon]] and [[Amalek]].
 
 ### *Hezekiah his son reigned in his place* — 2 Kings 16:20
 
@@ -226,6 +227,15 @@ Listed between Ahaz and Manasseh in Chronicles' linear register of Solomon's lin
 See [[The Kings of Judah and the Line After the Exile]] and
 [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles 3:13.
 
+### *In the days of Hezekiah king of Judah* — 1 Chronicles 4:41
+
+His reign dates the pastoral expansion of thirteen Simeonite princes to the entrance of [[Gedor]],
+where they strike the tents and destroy [[The Meunim]] utterly (1 Chronicles 4:41), immediately
+before five hundred Simeonites strike the Amalekite remnant at Mount Seir (4:42–43). Hezekiah does
+not act or speak in the passage; his reign serves as the chronological anchor showing Simeon still
+active as a tribe in the late eighth century. See [[The Sons of Simeon]]. Source: stored WEB
+1 Chronicles 4:34–43.
+
 ## Timeline / key events
 
 - Reigns in his father's place — 2 Kings 16:20, [[Ahaz King of Judah]]
@@ -288,6 +298,8 @@ See [[The Kings of Judah and the Line After the Exile]] and
 - [[Going Out to the King - 1 Samuel 11.3, 1 Kings 20.31, 2 Kings 18.31, 24.12, and Jeremiah 38.17-18]]
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:13; *Hezekiah his son*.
 - [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
+- [[The Sons of Simeon]] — 1 Chronicles 4:41; *in the days of Hezekiah king of Judah*, dating the
+  Simeonite campaign at Gedor.
 
 ## Related people
 - [[Solomon]] — the king to whom the collection his men copied is attributed

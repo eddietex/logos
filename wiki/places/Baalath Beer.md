@@ -13,8 +13,17 @@ The villages around Simeon’s towns extend to Baalath Beer, Ramah of the South 
 
 Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
+### *To Baal* in Simeon's register — 1 Chronicles 4:33
+
+Chronicles closes Simeon's surrounding villages with the shortened terminus *to Baal* (1 Chronicles
+4:33), corresponding to Joshua 19:8's *to Baalath Beer, Ramah of the South*. See
+[[The Sons of Simeon]] and [[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB
+1 Chronicles 4:33; Joshua 19:8.
+
 ## Appears in
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
+- [[The Sons of Simeon]] — 1 Chronicles 4:33; shortened as *Baal*, terminus of Simeon's surrounding
+  villages.
 
 ## Related places
 - [[Beersheba]] — see the same tribal register.

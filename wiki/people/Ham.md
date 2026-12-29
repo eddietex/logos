@@ -94,9 +94,9 @@ to his name. See [[The Curse of Canaan and the Conquest]].
 ### *Noah, Shem, Ham, and Japheth* — 1 Chronicles 1:4
 
 Second of the three after Noah in Chronicles' opening row, and second again when the branches are told, *The sons of
-Ham* (1:8). Chronicles keeps nothing of the vineyard or of the curse that fell on his son. Outside Genesis and 1
-Chronicles 1 his name is a name for Egypt in the Psalms (Psalm 78:51; 105:23, 27; 106:22), and those who lived near
-Gedor before Simeon came are *descended from Ham* (1 Chronicles 4:40). See [[Adam, Seth, Enosh]].
+Ham* (1:8). Chronicles keeps nothing of the vineyard or of the curse that fell on his son. Outside Genesis and 1 Chronicles 1 his name is a name for Egypt in the Psalms (Psalm 78:51; 105:23,
+27; 106:22), and those who lived near Gedor before Simeon came are *descended from Ham* (1
+Chronicles 4:40, [[The Sons of Simeon]]). See [[Adam, Seth, Enosh]].
 
 ### *The sons of Ham* — 1 Chronicles 1:8–16
 
@@ -106,6 +106,16 @@ the parenthesis *where the Philistines came from* (1:12), and drops the hunter, 
 the Canaanite families, and the border (Genesis 10:9–12, 18b–19). Chronicles does not tell the story of Noah's tent, so
 the curse of Genesis 9:25 has nothing to attach to here; his sons are listed as Genesis 10 listed them, without it. See
 [[The Sons of Japheth, Ham, and Shem]].
+
+### *Descended from Ham* — 1 Chronicles 4:40
+
+When thirteen Simeonite princes go to the entrance of [[Gedor]] seeking pasture, Chronicles explains
+the prior occupancy of that *wide, and quiet, and peaceful* land in one clause: *for those who lived
+there before were descended from Ham* (4:40). Chronicles neither cites Noah's curse on Canaan
+(Genesis 9:25) nor specifies which Hamite branch these inhabitants belonged to; in the next verse
+the Simeonites strike their tents and destroy [[The Meunim]] found there (4:41). See
+[[The Sons of Simeon]] and [[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. Source:
+stored WEB 1 Chronicles 4:39–41.
 
 ## Timeline / key events
 
@@ -138,6 +148,8 @@ the curse of Genesis 9:25 has nothing to attach to here; his sons are listed as 
   and Canaan's border at the end of it
 - [[Adam, Seth, Enosh]] — 1 Chronicles 1:4, second of the three sons, set in the row without a word for *son*
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:8–16; thirty names, one sentence of Nimrod, no border
+- [[The Sons of Simeon]] — 1 Chronicles 4:40; *for those who lived there before were descended from
+  Ham*, near the entrance of Gedor.
 
 ## Related people
 

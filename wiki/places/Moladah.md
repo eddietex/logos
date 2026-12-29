@@ -19,9 +19,16 @@ Simeon's list in 19:2 also names Moladah; see [[Simeon's Lot Within Judah - Josh
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### In Simeon's register — 1 Chronicles 4:28, 31
+
+Listed second among Simeon's thirteen cities *until David's reign* (1 Chronicles 4:28, 31),
+matching Joshua 19:2. See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:28, 31.
+
 ## Appears in
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Sons of Simeon]] — 1 Chronicles 4:28, 31; among Simeon's cities *until David's reign*.
 
 ## Related places
 - [[Shema]] · [[Hazar Gaddah]] — listed beside it (15:26).

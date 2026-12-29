@@ -168,9 +168,28 @@ In Reuben's camp, under Shelumiel son of Zurishaddai.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 4
 
-Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is the first after Judah's, at 4:24–43 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is
+the first after Judah's, at 4:24–43 ([[The Sons of Simeon]]). See
+[[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
+
+At 4:24–43 Chronicles lists five sons (*Nemuel, Jamin, Jarib, Zerah, Shaul* — dropping *Ohad* and
+shifting *Jachin* to *Jarib*; see
+[[Simeon's Sons in Four Lists - Genesis 46, Exodus 6, Numbers 26, and 1 Chronicles 4]]) and traces
+only [[Shaul (son of Simeon)]]'s branch down to Shimei (*sixteen sons and six daughters*), stating
+plainly that *all their family did not multiply like the children of Judah* (4:27). Thirteen cities
+and five villages (against Joshua 19:7's four) are recorded with a historical limit: *These were
+their cities until David's reign* (4:28–33). **Qualification of the earlier "disappears" synthesis
+above:** while 4:27 and 4:31 confirm Simeon's smaller numbers and the end of its southern city
+holdings by David's reign, 4:34–43 shows Simeon still active as an identifiable tribe in the days of
+[[Hezekiah]]: thirteen named princes whose *fathers' houses increased greatly* expand for pasture to
+the entrance of [[Gedor]], displacing Hamite inhabitants and [[The Meunim]], and five hundred
+Simeonites under four sons of Ishi march to Mount Seir, strike *the remnant of the Amalekites who
+escaped*, and settle there *to this day* (4:42–43). God is not named in the twenty verses. See
+[[The Sons of Simeon]], [[Simeon's Lot Within Judah - Joshua 15 and 19]], and
+[[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. Source: stored WEB 1 Chronicles
+2:1–17; 4:24–43.
 
 ## Timeline / key events
 
@@ -198,7 +217,10 @@ Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the 
 - Numbers 10:19 — Simeon marches in Reuben's camp. [[The March from Sinai]]
 - Judges 1:3 — Goes up with Judah *his brother* into Judah's lot; shares the victory at Bezek. [[Judah Goes Up First]]
 - Judges 1:17 — With Judah at Zephath, renamed Hormah, in Simeon's own lot — [[Judah's Conquests and Achsah's Springs]]
-- Named second of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
+- Named second of the twelve *sons of Israel* — 1 Chronicles 2:1–2, [[The Sons of Israel and the Line to David]]
+- His five sons, Shaul's line, cities held *until David's reign*, thirteen princes expanding to Gedor
+  in Hezekiah's days, and five hundred men striking the Amalekite remnant at Mount Seir —
+  1 Chronicles 4:24–43, [[The Sons of Simeon]]
 
 ## Appears in
 
@@ -285,6 +307,8 @@ Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the 
 - [[The Offerings of the Twelve Princes]] — Numbers 7:36–41; gives fifth, through Shelumiel.
 - [[The March from Sinai]] — Numbers 10:19; in the second camp, under Shelumiel.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; second of the twelve.
+- [[The Sons of Simeon]] — 1 Chronicles 4:24–43; five sons, Shaul's line, cities *until David's
+  reign*, pastoral expansion to Gedor under Hezekiah, and five hundred men at Mount Seir.
 
 ## Related people
 

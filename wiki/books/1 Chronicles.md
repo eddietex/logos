@@ -155,6 +155,24 @@ aside *These records are ancient*, and the potters of Netaim and Gederah who *li
 [[Three Daughters of Pharaoh - Exodus 2, 1 Kings 3-11, and 1 Chronicles 4.18]], and
 [[Two Calebs - The Son of Hezron and the Son of Jephunneh]].
 
+[[The Sons of Simeon]] (4:24–43) follows Judah immediately, out of birth order, because Simeon's lot lay inside
+Judah's territory. Five sons are listed — *Nemuel, Jamin, Jarib, Zerah, Shaul*, omitting *Ohad* and the
+Canaanite-mother note of Genesis 46:10, and reading *Jarib* for *Jachin* (flagged) — and Chronicles traces only
+[[Shaul (son of Simeon)]]'s branch down to Shimei (*sixteen sons and six daughters*), explaining the short register:
+*all their family did not multiply like the children of Judah* (4:27). Thirteen Negev cities match Joshua 19:2–6 in
+sequence with name shifts (*Bilhah*, *Tolad*, *Bethuel*, *Hazar Susim*, *Beth Biri*, and *Shaaraim* in *Sharuhen*'s
+slot, flagged) and five villages/cities (*Etam, Ain, Rimmon, Tochen, and Ashan*) against Joshua 19:7's four (flagged),
+bounded by Chronicles' watershed: *These were their cities until David's reign* (4:31). Yet Simeon does not vanish:
+*in the days of Hezekiah king of Judah*, thirteen named princes whose *fathers' houses increased greatly* expand for
+pasture to *the entrance of Gedor*, find a land *wide, and quiet, and peaceful* held by descendants of [[Ham]], and
+utterly destroy [[The Meunim]] found there (4:34–41); then five hundred Simeonites under four sons of Ishi march to
+Mount Seir, strike *the remnant of the Amalekites who escaped*, and live there *to this day* (4:42–43) — closing the
+Bible's historical record of [[Amalek]]. God is not named in the twenty verses. See
+[[Simeon's Sons in Four Lists - Genesis 46, Exodus 6, Numbers 26, and 1 Chronicles 4]],
+[[Simeon's Lot Within Judah - Joshua 15 and 19]], [[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]],
+[[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]], and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -198,7 +216,7 @@ merge, or reorder them freely.
 - [x] [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9
 - [x] [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:10–24
 - [x] [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23
-- [ ] The Sons of Simeon — 1 Chronicles 4:24–43
+- [x] [[The Sons of Simeon]] — 1 Chronicles 4:24–43
 - [ ] Reuben, Gad, and the Half-Tribe of Manasseh — 1 Chronicles 5:1–26
 - [ ] The High Priests from Levi to the Exile — 1 Chronicles 6:1–15
 - [ ] The Levites and the Singers — 1 Chronicles 6:16–48
@@ -294,6 +312,13 @@ merge, or reorder them freely.
 - [[Suffering]] (4:9–10) — Jabez named for his mother's childbirth sorrow and praying *that I may not cause pain!*
 - [[The Nations]] (4:13–18, 22) — *Bithiah the daughter of Pharaoh* married into Judah without comment; Kenizzite clans;
   Shelanites having *dominion in Moab*
+- [[Land and Sojourning]] and [[War]] (4:28–43) — Simeon's Negev towns held *until David's reign*, pastoral migration
+  to *the entrance of Gedor* (*wide, and quiet, and peaceful*) destroying [[The Meunim]], and five hundred men
+  settling Mount Seir *to this day*
+- [[The Nations]] and [[Remembrance]] (4:33, 38–43) — written tribal registers (*written by name*, *to this day*),
+  Hamite inhabitants and Meunim at Gedor, and the final historical strike on *the remnant of the Amalekites*
+- [[Kingship and Empire]] (4:31, 41) — *until David's reign* and *in the days of Hezekiah king of Judah* as the
+  chronological anchors of Simeon's history
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -374,6 +399,12 @@ merge, or reorder them freely.
 - [[Bithiah]] — *the daughter of Pharaoh, whom Mered took*, the only named *daughter of Pharaoh* in Scripture (4:18)
 - [[Shelah (son of Judah)]] — his deferred line closes Judah's genealogy with Er, Laadah, linen-workers, Cozeba,
   dominion in Moab, and royal potters (4:21–23)
+- [[Simeon]] and [[Shaul (son of Simeon)]] — five sons (*Jarib* for *Jachin*), Shaul's branch alone traced to Shimei,
+  thirteen princes under Hezekiah, and five hundred fighters under four sons of Ishi (4:24–43)
+- [[The Meunim]], [[Ham]], and [[Amalek]] — Hamite inhabitants and Meunim destroyed near Gedor (4:40–41); *the remnant
+  of the Amalekites who escaped* struck at Mount Seir (4:42–43)
+- [[David]] and [[Hezekiah]] — the two kings whose reigns frame Simeon's southern cities (*until David's reign*, 4:31)
+  and pastoral expansion (*in the days of Hezekiah king of Judah*, 4:41)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -404,3 +435,8 @@ merge, or reorder them freely.
   [[Ge Harashim]] (*Valley of Craftsmen*), [[Eshtemoh]] (*Eshtemoa*), [[Socoh (hill country)]] / [[Socoh (lowland)]],
   [[Zanoah (hill country)]] / [[Zanoah (lowland)]], [[Keilah]], [[Mareshah]], [[Chezib]] (*Cozeba*), [[Moab (place)]],
   and [[Gederah]] — the towns, craft settlements, and foreign reach of Judah's clans (4:1–23)
+- [[Beersheba]], [[Moladah]], [[Hazar Shual]], [[Balah]] (*Bilhah*), [[Ezem]], [[Eltolad]] (*Tolad*), [[Bethul]]
+  (*Bethuel*), [[Hormah]], [[Ziklag]], [[Beth Marcaboth]], [[Hazar Susah]] (*Hazar Susim*), [[Beth Lebaoth]] (*Beth
+  Biri*), [[Shaaraim]] (in [[Sharuhen]]'s slot), [[The Rock of Etam]] (*Etam*), [[Ain (Negev)]], [[Rimmon (Negev)]],
+  [[Ether]] (*Tochen*), [[Ashan]], [[Baalath Beer]] (*Baal*), [[Gedor]], and [[Edom]] (*Mount Seir*) — Simeon's
+  cities *until David's reign*, pastoral valley, and Seir settlement (4:28–43)

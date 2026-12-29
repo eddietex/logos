@@ -797,6 +797,17 @@ at 4:18), *Soco*, *Zanoah*, *Eshtemoa*, *Keilah*, *Mareshah*, and *Ge Harashim* 
 4:1 puts *Carmi* where chapter 2 had *Chelubai* / *Caleb* and 4:2 has *Reaiah* against 2:52's *Haroeh*. See
 [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 4:1–23.
 
+### Shifted names and men *written by name* — 1 Chronicles 4:24–41
+
+Simeon's register carries systematic name variations beside the Torah and Joshua: *Jarib* stands in the slot of
+*Jachin* (4:24; with *Nemuel* and *Zerah* matching Numbers 26 against Genesis 46's *Jemuel*, *Ohad*, and *Zohar*;
+see [[Simeon's Sons in Four Lists - Genesis 46, Exodus 6, Numbers 26, and 1 Chronicles 4]]), and nine towns shift
+form or name against Joshua 19:2–8 (*Bilhah* for *Balah*, *Tolad* for *Eltolad*, *Bethuel* for *Bethul*, *Hazar
+Susim* for *Hazar Susah*, *Beth Biri* for *Beth Lebaoth*, *Shaaraim* for *Sharuhen*, *Etam* added, hapax *Tochen*
+for *Ether*, and *Baal* for *Baalath Beer*, 4:28–33). Verses 38 and 41 then highlight the thirteen Simeonite princes
+by formula: *these mentioned by name* and *these written by name*. See [[The Sons of Simeon]]. Source: stored WEB
+1 Chronicles 4:24–41.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1048,6 +1059,8 @@ at 4:18), *Soco*, *Zanoah*, *Eshtemoa*, *Keilah*, *Mareshah*, and *Ge Harashim* 
   *Tamar*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1–23; Jabez named for *sorrow* and answering his name
   in prayer; *Bithiah* (*daughter of Yah*); Shelah's son *Er*; towns written as sons; *Carmi* and *Reaiah*.
+- [[The Sons of Simeon]] — 1 Chronicles 4:24–41; *Jarib* for *Jachin*; nine town-name shifts against Joshua 19;
+  thirteen princes *mentioned by name* and *written by name*.
 
 ## Related themes
 

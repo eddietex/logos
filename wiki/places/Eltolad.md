@@ -19,9 +19,17 @@ Simeon's list in 19:4 also names Eltolad; see [[Simeon's Lot Within Judah - Josh
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### *Tolad* in Simeon's register — 1 Chronicles 4:29, 31
+
+Listed sixth among Simeon's thirteen cities *until David's reign* in the shortened form *Tolad*
+(1 Chronicles 4:29, 31), matching Joshua 19:4's *Eltolad*. See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:29, 31.
+
 ## Appears in
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Sons of Simeon]] — 1 Chronicles 4:29, 31; *Tolad*, among Simeon's cities *until David's
+  reign*.
 
 ## Related places
 - [[Ezem]] · [[Chesil]] — listed beside it (15:30).

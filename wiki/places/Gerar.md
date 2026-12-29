@@ -43,7 +43,10 @@ is recoverable; Genesis offers no etymology, which is unusual for a place it use
 **Afterwards** it drops out of the story almost entirely. It is a boundary marker in the Table of
 Nations' Canaanite border, *"as you go toward Gerar"* (10:19), and it reappears once in the
 monarchy, when Asa's army pursues the Cushites *"to Gerar"* and plunders the towns around it
-(2 Chronicles 14:13–14). Nobody in the Bible ever settles there permanently.
+(2 Chronicles 14:13–14). Nobody in the Bible ever settles there permanently. (It is widely reported that the Septuagint reads
+*Gerar* where the Hebrew and stored WEB read [[Gedor]] at 1 Chronicles 4:39, placing the Simeonite
+pasture campaign in the western Negev; the Septuagint was not consulted directly here, and the wiki
+follows the WEB's *Gedor* on [[The Sons of Simeon]].)
 
 ## Appears in
 

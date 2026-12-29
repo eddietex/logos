@@ -7,6 +7,8 @@ tags: [connection]
 
 ## Passages involved
 - [[The Cities of Judah]] — Joshua 15:20–63; the southern towns later assigned to Simeon.
+- [[The Sons of Simeon]] — 1 Chronicles 4:24–43; small beside Judah and losing its cities by
+  David's reign, yet still expanding under Hezekiah and striking Amalek at Mount Seir.
 - [[Moses Blesses the Tribes]] — Deuteronomy 33:1–29.
 
 - [[Baal Peor and the Zeal of Phinehas]] — Numbers 25:1–18.
@@ -147,3 +149,16 @@ Yahweh explicitly approves Phinehas’s zeal (11–13), whereas Genesis 49 conde
 cruel anger. That moral tension remains; no blanket approval of ancestral violence follows.
 The chapter neither attributes all plague deaths to Simeon nor explains the tribe’s census loss.
 See [[Baal Peor and the Zeal of Phinehas]].
+
+### 1 Chronicles 4:24–43 now ingested — qualification of "Simeon disappears"
+
+The older synthesis above says that *Simeon is scattered and disappears*. [[The Sons of Simeon]]
+(1 Chronicles 4:24–43) confirms the first half and qualifies the second. Simeon indeed *did not
+multiply like the children of Judah* (4:27), and its southern towns belonged to it only *until
+David's reign* (4:31). Yet centuries later, *in the days of Hezekiah king of Judah*, thirteen named
+Simeonite princes whose *fathers' houses increased greatly* drive out Hamite inhabitants and
+[[The Meunim]] near the entrance of [[Gedor]] (4:34–41), and five hundred Simeonites march to Mount
+Seir, strike *the remnant of the Amalekites who escaped*, and settle there *to this day* (4:42–43).
+Simeon is squeezed and dispersed outside its original lot — fulfilling scattering without vanishing
+from Israel's history. See also [[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]].
+Source: stored WEB 1 Chronicles 4:24–43.

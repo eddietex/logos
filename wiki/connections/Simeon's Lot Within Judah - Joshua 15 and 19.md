@@ -8,6 +8,10 @@ tags: [connection]
 ## Passages involved
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63; Judah's towns by district.
+- [[The Sons of Simeon]] — 1 Chronicles 4:28–33; Simeon's cities *until David's reign*, and five
+  villages/cities against Joshua 19:7's four.
+- [[David Among the Philistines at Ziklag]] and [[David Recovers the Captives of Ziklag]] —
+  1 Samuel 27:6; 30:26–31; Ziklag and southern towns passing into Judah's orbit.
 - [[Jacob Blesses His Sons]] — Genesis 49:5–7; Simeon and Levi to be scattered.
 - [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]] — the thread this extends.
 
@@ -49,6 +53,33 @@ oracle and allotment as the reader's inference rather than the text's statement.
 [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]].
 
 Sources: stored WEB Joshua 15:20–63 and 19:1–9; Genesis 49:5–7.
+
+### 1 Chronicles 4:28–33 now ingested — *until David's reign*
+
+Chronicles preserves the same town sequence as Joshua 19:2–8, with spelling and name shifts and an
+added fifth city in the second group, and supplies a chronological boundary Joshua never gives:
+*These were their cities until David's reign* (1 Chronicles 4:31).
+
+| Joshua 19:2–8 | 1 Chronicles 4:28–33 | Notes |
+|---|---|---|
+| [[Beersheba]] *(or Sheba)*, [[Moladah]], [[Hazar Shual]] (2–3) | *Beersheba, Moladah, Hazarshual* (28) | parenthetical *or Sheba* dropped |
+| [[Balah]], [[Ezem]], [[Eltolad]] (3–4) | *Bilhah, Ezem, Tolad* (29) | *Balah* → *Bilhah*; *Eltolad* → *Tolad* |
+| [[Bethul]], [[Hormah]], [[Ziklag]] (4–5) | *Bethuel, Hormah, Ziklag* (30) | *Bethul* → *Bethuel* |
+| [[Beth Marcaboth]], [[Hazar Susah]] (5) | *Beth Marcaboth, Hazar Susim* (31) | singular → plural |
+| [[Beth Lebaoth]], [[Sharuhen]] (6) | *Beth Biri, Shaaraim* (31) | *Sharuhen* → [[Shaaraim]] (lowland Judah in Joshua 15:36) |
+| [[Ain (Negev)]], [[Rimmon (Negev)]], [[Ether]], [[Ashan]] — *four cities* (7) | *Etam*, *Ain*, *Rimmon*, *Tochen*, *Ashan* — *five cities* (32) | *Etam* added; hapax *Tochen* in *Ether*'s slot |
+| *to [[Baalath Beer]], Ramah of the South* (8) | *to Baal* (33) | shortened terminus |
+
+The phrase *until David's reign* (4:31) gathers scattered notices elsewhere in Samuel and Kings:
+Achish gives [[Ziklag]] to David (*therefore Ziklag belongs to the kings of Judah to this day*,
+1 Samuel 27:6); David sends Amalekite plunder from Ziklag *to the elders of Judah*, naming towns
+inside Simeon's orbit including [[Hormah]], [[Borashan]], [[Bethel (Negev)]], and
+[[Ramoth of the South]] (1 Samuel 30:26–31); and 1 Kings 19:3 calls it *Beersheba, which belongs
+to Judah*. Chronicles notes the demographic background four verses earlier — *all their family did
+not multiply like the children of Judah* (4:27) — yet immediately after the city list records
+Simeonite princes expanding into new pasturelands under Hezekiah (4:34–43). Losing their Negev
+cities by David's reign did not end the tribe. See [[The Sons of Simeon]]. Source: stored WEB
+Joshua 15:26–32, 36, 42; 19:2–8; 1 Samuel 27:6; 30:26–31; 1 Kings 19:3; 1 Chronicles 4:27–43.
 
 ## Significance
 

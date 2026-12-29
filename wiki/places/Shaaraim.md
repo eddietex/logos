@@ -21,9 +21,20 @@ valley of Elah. That *šaʿărayim* means *two gates*, beside *the gates of Ekro
 
 Source: stored WEB 1 Samuel 17:52; Joshua 15:36. Hebrew WLC (OpenScriptures morphhb), 2026-11-21.
 
+### In Simeon's city register — 1 Chronicles 4:31
+
+Chronicles lists *at Shaaraim* as the thirteenth of Simeon's southern cities *until David's reign*
+(1 Chronicles 4:31), in the exact slot where Joshua 19:6 has [[Sharuhen]]. In Joshua 15:36 and
+1 Samuel 17:52, *Shaaraim* belongs to Judah's lowland rather than the Negev district; the
+discrepancy between *Shaaraim* and *Sharuhen* is flagged without harmonizing. See
+[[The Sons of Simeon]] and [[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB
+1 Chronicles 4:31; Joshua 15:36; 19:6.
+
 ## Appears in
 - [[David Kills Goliath]] — 1 Samuel 17:52; the road where the Philistine wounded fall.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Sons of Simeon]] — 1 Chronicles 4:31; listed in *Sharuhen*'s slot among Simeon's cities
+  *until David's reign*.
 
 ## Related places
 - [[Socoh (lowland)]] · [[Adithaim]] — listed beside it (15:36).

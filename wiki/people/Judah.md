@@ -550,9 +550,10 @@ register. Verse 1 compresses five consecutive generations into one heading — *
 (flagging *Carmi* against chapter 2's *Chelubai* / *Caleb*) — gathers Hur's, Ashhur's, Othniel's, Caleb son of
 Jephunneh's, and Mered's clans around the two-verse prayer of [[Jabez (person)]] (4:9–10) and the marriage of
 [[Bithiah]] *the daughter of Pharaoh* (4:18), and closes on the long-deferred line of [[Shelah (son of Judah)]] with
-its linen-workers and royal potters working *with the king for his work* (4:21–23). See
-[[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:1–17; 4:1–23. Hebrew WLC
-(OpenScriptures morphhb), all 39 files, 2026-12-14.
+its linen-workers and royal potters working *with the king for his work* (4:21–23). At 4:24–43 Judah serves as the demographic benchmark for Simeon (*all their family did not multiply
+like the children of Judah*, 4:27) and as the kingdom naming the date of Simeon's pastoral expansion
+(*in the days of Hezekiah king of Judah*, 4:41). See [[The Sons of Simeon]]. Source: stored WEB
+1 Chronicles 2:1–17; 4:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -729,6 +730,8 @@ its linen-workers and royal potters working *with the king for his work* (4:21�
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–4; fourth of the twelve, and his line first; five sons, Tamar *his daughter-in-law*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1, 21; reopened five-generation heading and closing
   clans of Judah through Shelah.
+- [[The Sons of Simeon]] — 1 Chronicles 4:27, 41; benchmark for Simeon's smaller numbers (*did not
+  multiply like the children of Judah*) and *Hezekiah king of Judah*.
 
 ## Related people
 

@@ -7,6 +7,15 @@ tags: [place]
 
 ## Overview
 
+### *Until David's reign* — 1 Chronicles 4:30–31
+
+Listed ninth among Simeon's thirteen southern towns, followed two verses later by Chronicles'
+watershed: *These were their cities until David's reign* (4:30–31). The notice links Joshua 19:5's
+Simeonite allotment directly to 1 Samuel 27:6, where Achish grants Ziklag to David *therefore Ziklag
+belongs to the kings of Judah to this day*. See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:30–31; Joshua
+19:5; 1 Samuel 27:6.
+
 ### Named by David as precedent — 2 Samuel 4:10
 
 *When someone told me, "Behold, Saul is dead," thinking that he brought good news, I seized him and killed him in
@@ -72,6 +81,8 @@ Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:10; *I seized him and killed him in Ziklag*.
+- [[The Sons of Simeon]] — 1 Chronicles 4:30–31; among Simeon's thirteen cities *until David's
+  reign*.
 - [[David Hears of Saul's Death]] — 2 Samuel 1:1; David's two days there; the Amalekite brings the news and is executed.
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:1–3, 14, 26; burned by Amalek and its families taken; David sends the gifts from it.
 - [[The Philistines Send David Away]] — 1 Samuel 29:4, 11; *his place where you have appointed him*; David sent back to it.

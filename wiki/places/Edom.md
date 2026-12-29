@@ -7,6 +7,16 @@ tags: [place]
 
 ## Overview
 
+### Five hundred Simeonites at Mount Seir — 1 Chronicles 4:42–43
+
+Closing Simeon's genealogy, *five hundred men* of the sons of Simeon under four sons of Ishi go to
+*Mount Seir*, strike *the remnant of the Amalekites who escaped, and have lived there to this day*
+(1 Chronicles 4:42–43). Chronicles neither mentions Edomites nor reconciles this Simeonite
+settlement in Mount Seir with Yahweh's earlier grant of Mount Seir to Esau (Deuteronomy 2:5; Joshua
+24:4). See [[The Sons of Simeon]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Chronicles
+4:42–43; Deuteronomy 2:5; Joshua 24:4.
+
 ### The kings and chiefs of Edom — 1 Chronicles 1:43–54
 
 Edom is named first in Chronicles at 1:43, in the heading of Genesis 36:31 copied word for word: *Now these are the
@@ -391,6 +401,8 @@ morphhb), all 39 files, 2026-12-13.
 - [[Amaziah King of Judah]] — 2 Kings 14:7, 10, 22; ten thousand struck; Sela taken; *You have indeed struck Edom*; Elath restored.
 - [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43, 51, 54; the land of the eight kings and the chiefs, never tied to Esau by name.
+- [[The Sons of Simeon]] — 1 Chronicles 4:42–43; *Mount Seir*, where five hundred Simeonites strike
+  *the remnant of the Amalekites who escaped* and live *to this day*.
 
 ## Related places
 
@@ -441,3 +453,5 @@ morphhb), all 39 files, 2026-12-13.
 - Revolts from Judah and makes its own king; Jehoram's night breakout at Zair; free *to this day* — 2 Kings 8:20–22,
   [[Jehoram King of Judah]].
 - Ten thousand Edomites struck in the Valley of Salt; Sela taken — 2 Kings 14:7, [[Amaziah King of Judah]]
+- Five hundred Simeonites strike *the remnant of the Amalekites who escaped* at Mount Seir and
+  settle there *to this day* — 1 Chronicles 4:42–43, [[The Sons of Simeon]]

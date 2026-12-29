@@ -151,6 +151,15 @@ Bethel and Gilgal as a shrine not to be sought (Amos 5:5); Kings does not name a
 [[Josiah's Reform]] and [[Geba]]. Source: stored WEB 1 Kings 4:25; 2 Kings 23:8; Amos 5:5 as cited above on this
 page.
 
+### First of Simeon's cities *until David's reign* — 1 Chronicles 4:28, 31
+
+Chronicles places Beersheba first among Simeon's thirteen southern towns — without Joshua 19:2's
+parenthetical *or Sheba* — and adds a historical boundary Joshua lacks: *These were their cities
+until David's reign* (4:28, 31). That boundary connects Joshua 19:2's Simeonite lot to 1 Kings
+19:3's *Beersheba, which belongs to Judah*. See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:28, 31; Joshua
+19:2; 1 Kings 19:3.
+
 ## Appears in
 - [[Elijah at Horeb]] — 1 Kings 19:3–4; *Beersheba, which belongs to Judah*; Elijah leaves his servant and goes on into the wilderness.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:2, 7, 15; the southern end of the census and of the plague.
@@ -196,6 +205,8 @@ page.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:25; *from Dan even to Beersheba*, the length of Solomon's peace.
 - [[Joash Repairs the Temple]] — 2 Kings 12:1; *Zibiah of Beersheba*, the king's mother.
 - [[Josiah's Reform]] — 2 Kings 23:8; *from Geba to Beersheba*
+- [[The Sons of Simeon]] — 1 Chronicles 4:28, 31; first of Simeon's thirteen cities *until David's
+  reign*.
 
 ## Related places
 

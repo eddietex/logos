@@ -42819,3 +42819,75 @@ Sources: stored WEB 1 Chronicles 2–4; 11:29; 20:4; 27:11; Genesis 3:16; 5:29; 
 passages checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 11:6; Nehemiah 11:5,
 35; Micah 1:14. WLC and Septuagint were not consulted directly in this pass. `scripts/link-check.sh`
 clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 4.24-43 — The Sons of Simeon
+
+Unattended ingest (`/ingest auto`). Created passage page [[The Sons of Simeon]] (1 Chronicles
+4:24–43), one new person page [[The Meunim]], and two new connection pages
+[[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]] and
+[[Simeon's Sons in Four Lists - Genesis 46, Exodus 6, Numbers 26, and 1 Chronicles 4]].
+
+Revised: people [[Simeon]], [[Shaul (son of Simeon)]], [[Judah]], [[David]], [[Hezekiah]], [[Ham]],
+[[Amalek]], and [[The Maonites]]; places [[Beersheba]], [[Moladah]], [[Hazar Shual]], [[Balah]],
+[[Ezem]], [[Eltolad]], [[Bethul]], [[Hormah]], [[Ziklag]], [[Beth Marcaboth]], [[Hazar Susah]],
+[[Beth Lebaoth]], [[Sharuhen]], [[Shaaraim]], [[The Rock of Etam]], [[Ain (Negev)]],
+[[Rimmon (Negev)]], [[Ether]], [[Ashan]], [[Baalath Beer]], [[Gedor]], [[Gerar]], and [[Edom]];
+themes [[Land and Sojourning]], [[War]], [[The Nations]], [[Names and Naming]], [[Remembrance]], and
+[[Kingship and Empire]] (a development section and key passage bullet each); connections
+[[Simeon's Lot Within Judah - Joshua 15 and 19]],
+[[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]], and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]; and book page [[1 Chronicles]] (box
+checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]]
+(11 / 52); people (one new row [[The Meunim]] in F–M and eight rows extended across A–E, F–M, and
+N–Z); places (twenty-three rows extended); themes (six rows extended); connections (one row extended
+in A–C, one new row in I–N under L, and one new row plus two extended rows in O–S); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 695 passages, 707 people, 727 places, 88
+themes, 1546 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- ***Jarib* vs. *Jachin*, and *Ohad* absent (4:24, flagged).** Against Genesis 46:10 and Exodus
+  6:15 (six sons: *Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul the son of a Canaanite woman*) and
+  Numbers 26:12–13 (five sons: *Nemuel, Jamin, Jachin, Zerah, Shaul*), Chronicles reads *Jarib* in
+  *Jachin*'s slot, omits *Ohad* and Shaul's Canaanite-mother clause, and traces [[Shaul (son of Simeon)]]
+  alone.
+- **Simeon's town list against Joshua 19:2–8 (4:28–33, flagged).** Thirteen cities match Joshua
+  19:2–6 in order with name/spelling shifts (*Bilhah* for *Balah*, *Tolad* for *Eltolad*, *Bethuel*
+  for *Bethul*, *Hazar Susim* for *Hazar Susah*, *Beth Biri* for *Beth Lebaoth*, and [[Shaaraim]] in
+  [[Sharuhen]]'s slot, where *Shaaraim* in Joshua 15:36 is a Judahite lowland town). Verse 32 lists
+  **five** cities (*Etam, Ain, Rimmon, Tochen, and Ashan*) against Joshua 19:7's **four** (*Ain,
+  Rimmon, Ether, and Ashan*), adding *Etam* and setting hapax *Tochen* in [[Ether]]'s slot; verse 33
+  shortens *Baalath Beer, Ramah of the South* to *Baal*. Recorded without harmonizing.
+- ***Gedor* (4:39) and the reported Greek reading *Gerar* (recorded, not adopted).** Stored WEB
+  reads *the entrance of Gedor* ([[Gedor]]); the widely reported Septuagint reading [[Gerar]] is
+  noted without adopting or directly consulting the Septuagint.
+- **Verse 41 syntax (*struck their tents. The Meunim…*).** WEB sentence break reflects the known
+  Hebrew textual crux (*dwellings* vs. *Meunim*); quoted verbatim and filed under [[The Meunim]].
+  Proposed identification with [[The Maonites]] (Judges 10:12) reported, not asserted.
+- **Simeonite settlement at Mount Seir (4:42–43) beside Deuteronomy 2:5 (recorded).** Five hundred
+  Simeonites strike *the remnant of the Amalekites who escaped* at Mount Seir and live there *to
+  this day*, standing beside Yahweh's grant of Mount Seir to Esau (Deuteronomy 2:5; Joshua 24:4)
+  without comment or reconciliation.
+- **Qualifying the earlier "Simeon disappears" synthesis.** Earlier pages ([[Simeon]],
+  [[Simeon and Levi - The Sword at Shechem and the Deathbed Curse]]) summarized Simeon as absorbed
+  and gone; 1 Chronicles 4:24–43 confirms Simeon's smaller numbers (4:27) and loss of its southern
+  cities by David's reign (4:31), yet documents active Simeonite princes, growing fathers' houses,
+  and five hundred fighters in Hezekiah's days (4:34–43).
+
+Judgment calls: boundary 4:24–43 kept as planned (4:24 opens *The sons of Simeon* after Judah's
+hundred-verse register; 5:1 moves to Reuben). Title kept from the plan; checked against all passage
+titles, no collision. Person page created for [[The Meunim]] (appearing across 1 Chronicles 4:41,
+2 Chronicles 26:7, Ezra 2:50, and Nehemiah 7:52, paralleling [[The Maonites]]); list-only Simeonite
+names (Nemuel, Jamin, Jarib, Zerah, Shallum, Mibsam, Mishma, Hammuel, Zaccur, Shimei, the thirteen
+princes and their fathers in 4:34–37, and Ishi with his four captain sons in 4:42) left without
+separate pages, with all homonyms explicitly distinguished on the passage page. Single-occurrence
+town/variant forms (*Tochen*, *Beth Biri*, Simeonite *Etam*, and town names *Bilhah* and *Bethuel*)
+recorded on the passage page and their parallel place pages rather than creating 1-verse stubs or
+risking collisions with [[Bilhah]] and [[Bethuel]].
+
+Sources: stored WEB 1 Chronicles 1:8, 29–30; 2:31; 3:22–23; 4:3–4, 10, 18, 20, 24–43; Genesis 10:6;
+25:13–14; 34:21, 25; 46:10; 49:5–7; Exodus 6:15; 17:8–16; Numbers 1:23; 24:20; 26:12–14;
+Deuteronomy 2:4–5; 25:17–19; 33; Joshua 15:26–32, 36, 42, 58; 19:1–9; 24:4; Judges 1:3, 17, 34;
+10:12; 15:8; 18:1, 7–11, 27–30; 1 Samuel 15:8; 17:52; 27:6; 30:17, 26–31; 1 Kings 19:3. Un-ingested
+WEB passages checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 26:7; Ezra 2:50;
+Nehemiah 7:52; 1 Chronicles 6:59. WLC and Septuagint were not consulted directly in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

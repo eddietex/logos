@@ -28,6 +28,8 @@ tags: [connection]
   kingdom's loss and the doom of Gilboa — [[Saul and the Medium at Endor]]
 - **2 Samuel 1:1–16** — David back from *the slaughter of the Amalekites*; an Amalekite brings him Saul's crown and
   is executed — [[David Hears of Saul's Death]]
+- **1 Chronicles 4:42–43** — five hundred Simeonites strike *the remnant of the Amalekites who
+  escaped* at Mount Seir and live there *to this day* — [[The Sons of Simeon]]
 - **Esther 3:1** — *"Haman the son of Hammedatha the Agagite"*
 - **Deuteronomy 23:7** — *"You shall not abhor an Edomite, for he is your brother"*
 
@@ -226,5 +228,18 @@ Gatam, Kenaz, Timna, and Amalek* (1:36): Genesis 36:12's *Timna was concubine to
 Amalek* has become two names at the end of a list of sons. Whether Chronicles has abbreviated Genesis or lists a clan
 Timna is flagged on [[Timna]] and not decided; either way Amalek has no mother in Chronicles. The thread's later stages
 are both in the book: *the remnant of the Amalekites who escaped*, struck from Mount Seir by Simeonites who *have lived
-there to this day* (4:42–43), and Amalek among the nations whose silver and gold David dedicated (18:11). See [[The Sons of Esau and the Kings of Edom]].
+there to this day* (4:42–43, [[The Sons of Simeon]]), and Amalek among the nations whose silver and gold David dedicated (18:11). See [[The Sons of Esau and the Kings of Edom]].
 Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 4:42–43 now ingested — the remnant at Mount Seir
+
+The final historical battle of this thread arrives at the close of Simeon's genealogy: *Some of
+them, even of the sons of Simeon, five hundred men, went to Mount Seir, having for their captains
+Pelatiah, Neariah, Rephaiah, and Uzziel, the sons of Ishi. They struck the remnant of the
+Amalekites who escaped, and have lived there to this day* (4:42–43). Standing directly after the
+Gedor raid dated *in the days of Hezekiah king of Judah* (4:41), the notice closes the long
+unfinished sequel left by Saul's incomplete ban (1 Samuel 15:8) and the four hundred young men who
+escaped David on camels (1 Samuel 30:17). Strikingly, neither Benjamin's king nor Judah's king
+finishes the remnant — five hundred men of the smallest, scattered tribe do — and Chronicles does
+not name God or cite Exodus 17:14 or Deuteronomy 25:17–19 once in the whole passage. See
+[[The Sons of Simeon]]. Source: stored WEB 1 Chronicles 4:41–43; 1 Samuel 15:8; 30:17.

@@ -25,11 +25,18 @@ Qualified to keep it apart from [[Ain]], the landmark beside Riblah in Numbers 3
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### In Simeon's five cities — 1 Chronicles 4:32
+
+Listed second among Simeon's *five cities* (*Etam, Ain, Rimmon, Tochen, and Ashan*, 1 Chronicles
+4:32), matching Joshua 19:7's *Ain, Rimmon*. See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:32.
+
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Sons of Simeon]] — 1 Chronicles 4:32; among Simeon's five cities.
 
 ## Related places
 - [[Shilhim]] · [[Rimmon (Negev)]] — listed beside it (15:32).

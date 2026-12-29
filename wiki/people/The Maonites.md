@@ -20,8 +20,13 @@ Some Greek manuscripts are reported to read *Midian* in this verse. That would p
 the list, which otherwise omits Midian. This reading is reported, not checked; no Greek text was
 consulted.
 
-Sources: stored WEB Judges 10:11–12; Joshua 15:55; Hebrew from the Westminster Leningrad Codex
-(OpenScriptures morphhb), 2026-11-15.
+Commentators frequently connect this people with [[The Meunim]] struck by the Simeonites near
+[[Gedor]] in Hezekiah's days (1 Chronicles 4:41; see also 2 Chronicles 26:7, WEB checked). Because
+Scripture never explicitly equates the two names, the wiki keeps [[The Meunim]] on its own page and
+reports the proposed link without adopting it.
+
+Sources: stored WEB Judges 10:11–12; Joshua 15:55; 1 Chronicles 4:41; Hebrew from the Westminster
+Leningrad Codex (OpenScriptures morphhb), 2026-11-15.
 
 ## Timeline / key events
 - Named among the oppressors Yahweh saved Israel from — [[Israel's Repentance Under Ammon]].
@@ -32,6 +37,8 @@ Sources: stored WEB Judges 10:11–12; Joshua 15:55; Hebrew from the Westminster
 ## Related people
 - [[The Sidonians]] and [[Amalek]] — named with them (Judges 10:12).
 - [[Midian]] — the reported Greek variant.
+- [[The Meunim]] — struck by Simeonites at Gedor (1 Chronicles 4:41); frequently identified with
+  the Maonites, reported without being asserted.
 
 ## Themes associated
 - [[The Nations]]

@@ -19,9 +19,17 @@ Simeon's list in 19:3 also names Hazar Shual; see [[Simeon's Lot Within Judah - 
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
+### In Simeon's register — 1 Chronicles 4:28, 31
+
+Listed third among Simeon's thirteen cities *until David's reign*, spelled *Hazarshual* in the WEB
+(1 Chronicles 4:28, 31), matching Joshua 19:3. See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:28, 31.
+
 ## Appears in
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
+- [[The Sons of Simeon]] — 1 Chronicles 4:28, 31; *Hazarshual*, among Simeon's cities *until
+  David's reign*.
 
 ## Related places
 - [[The Land of Shual]] — a different place with a related name (1 Samuel 13:17)

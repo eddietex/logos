@@ -1646,6 +1646,15 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
+## In 1 Chronicles 4
+
+Named once as the chronological limit of Simeon's southern cities: *These were their cities until
+David's reign* (4:31). Chronicles does not narrate the transfer; compare 1 Samuel 27:6 (Ziklag
+given to David and belonging *to the kings of Judah to this day*) and 30:26–31 (David sending
+plunder from Ziklag to southern towns as *the elders of Judah*). See [[The Sons of Simeon]] and
+[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:28–31; 1 Samuel
+27:6; 30:26–31.
+
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
   Gilgal, where Israel and Judah quarrel over him. [[Barzillai and the Quarrel over the King]]
@@ -2059,6 +2068,7 @@ morphhb), all 39 files, 2026-12-14.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:9–17; *David the seventh*; his sisters and their sons.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; *these were the sons of David*; the reign's two
   cities and two lengths.
+- [[The Sons of Simeon]] — 1 Chronicles 4:31; *These were their cities until David's reign*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)
