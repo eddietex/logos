@@ -7,6 +7,14 @@ tags: [place]
 
 ## Overview
 
+### Levitical city in Bashan — 1 Chronicles 6:71
+
+Allocated with its suburbs from half-Manasseh to the sons of Gershom alongside [[Golan]] (1
+Chronicles 6:71), standing in the parallel slot where Joshua 21:27 reads [[Be Eshterah]] (recorded
+without asserting an equation). See [[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:27; 1 Chronicles 6:71.
+
 ### Eastern allotments — Joshua 13:8–33
 
 Og’s royal city (12), assigned with Edrei and half Gilead to half the children of Machir (31).
@@ -39,6 +47,8 @@ not said in the text.
 - [[The Gibeonite Deception]] — Joshua 9:1–27
 - [[The Words of Moses Beyond the Jordan]] — Deuteronomy 1:1–5
 - [[The Kings Struck Down]] — Joshua 12:1–24; Og's residence.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:71; allotted with its suburbs from
+  half-Manasseh to Gershom (in [[Be Eshterah]]'s slot of Joshua 21:27).
 
 ## Related places
 - [[Moab (place)]] — setting of the address.

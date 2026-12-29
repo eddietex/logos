@@ -57,11 +57,13 @@ returns there after Gibeon (2:29; now ingested, above), and David takes refuge t
 now ingested, above). See [[Ishbosheth Made King over Israel]] and [[Ishbosheth]]. Source: stored WEB
 Genesis 32:2; 1 Samuel 31:7; 2 Samuel 2:8, 29; 17:24, 27. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:80
 
-Allocated with its suburbs from Gad to Merari’s descendants (21:38).
+Allocated with its suburbs from Gad to Merari’s descendants (Joshua 21:38; repeated in 1 Chronicles
+6:80).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:80.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -110,6 +112,8 @@ king with sustenance* (2 Samuel 19:32, *kilkēl*), is now a seat from which the 
   through the Arabah, across the Jordan, and through Bithron all night.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8; where Abner brings Ishbosheth to make him king.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:80; allotted with its suburbs from Gad
+  to Merari.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 
 - [[Wrestling at the Jabbok]] — Genesis 32:1–2; named at the chapter's opening, before the arithmetic

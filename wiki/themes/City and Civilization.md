@@ -237,10 +237,22 @@ The different uses remain distinct; no city becomes the established setting.
 
 See [[Return, Return, Shulammite]]. Source: stored WEB Song of Solomon 6:11–7:9; internal comparisons use the stored Song.
 
+### Levitical cities with suburbs — 1 Chronicles 6:54–81
+
+Chronicles closes Levi's chapter with the parallel register of Levitical cities and their
+surrounding suburbs across Israel (48 stated across the four lots, 42 named, Dan omitted), moving
+Aaron's priestly cities to the front (6:54–60) and distinguishing Hebron's city and suburbs (to
+Aaron's sons) from its surrounding fields and villages (to [[Caleb (son of Jephunneh)]], 6:55–56).
+See [[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:54–81.
+
 ## Key passages
 
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–11; the stronghold of Zion taken and named *David's city*; built from the Millo inward.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81; Levitical cities and suburbs (48
+  stated, 42 named), opening with Aaron's priestly lot.
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 
 - [[Refuge for the Unwitting Killer]] — Deuteronomy 19:1–13; three cities set apart and the land divided around them (2–3); the elders of the town (12).

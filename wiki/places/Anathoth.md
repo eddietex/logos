@@ -7,9 +7,10 @@ tags: [place]
 
 ## Overview
 
-Allocated with its suburbs from Benjamin to Aaron’s descendants (21:18).
+Allocated with its suburbs from Benjamin to Aaron’s descendants (Joshua 21:18; repeated in
+1 Chronicles 6:60 after *Allemeth*, reversing Joshua 21:18's order).
 
-Source: stored WEB Joshua 21:1–42. No precise modern site is assigned.
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:60. No precise modern site is assigned.
 
 ### *Go to Anathoth, to your own fields* — 1 Kings 2:26
 
@@ -32,6 +33,8 @@ Chronicles (1 Chronicles 27:12, WEB checked). Anathoth is a Levite city of Benja
 ## Appears in
 - [[David's Mighty Men]] — 2 Samuel 23:27; *Abiezer the Anathothite*.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:60; allotted with its suburbs from
+  Benjamin to Aaron's sons.
 - [[Abiathar Banished and Joab Killed]] — 1 Kings 2:26; *Go to Anathoth, to your own fields*.
 
 ## Related places

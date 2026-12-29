@@ -23,11 +23,14 @@ WEB 1 Kings 9:16 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScripture
 
 See [[The Tribes That Did Not Drive Out]]. Source: stored WEB Judges 1:22–36.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:67
 
-Allocated with its suburbs from Ephraim to the remaining Kohathites (21:21).  Joshua 16:10 retains Canaanites in Gezer; this Levitical allocation does not narrate their expulsion or establish exclusive occupation.
+Allocated with its suburbs from Ephraim to the remaining Kohathites (Joshua 21:21; repeated in
+1 Chronicles 6:67). Joshua 16:10 retains Canaanites in Gezer; this Levitical allocation does not
+narrate their expulsion or establish exclusive occupation.
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:67.
 
 ### Ephraim’s inheritance — Joshua 16:1–10
 
@@ -63,6 +66,8 @@ Source: stored WEB Joshua 16:10; 21:21; Judges 1:29; 1 Kings 9:15–17.
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:29; Ephraim does not drive out its Canaanites.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:67; allotted with its suburbs from
+  Ephraim to the rest of Kohath.
 - [[The Inheritance of Ephraim]] — Joshua 16:1–10.
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.

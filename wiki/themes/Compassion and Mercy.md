@@ -638,6 +638,16 @@ is reported, not adopted; the text records the act and not its cause. See [[Jeho
 [[Compassion Before the Captors - Genesis 43.14, 1 Kings 8.50, Psalm 106.46, Nehemiah 1.11, and Daniel 1.9]]. Source:
 stored WEB 1 Kings 8:50; 2 Kings 25:27–30.
 
+### Cities of refuge in Chronicles — 1 Chronicles 6:57, 67
+
+In Chronicles' parallel to Joshua 21's Levitical cities, only [[Hebron]] (6:57) and
+[[Shechem (city)]] (6:67) retain an explicit refuge designation — both phrased in the plural (*the
+cities of refuge*, omitting *for the man slayer*) — while Golan (6:71), Kedesh in Galilee (6:76),
+Bezer (6:78), and Ramoth in Gilead (6:80) appear without the refuge label (contrast Joshua 21's
+five explicit labels). See [[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:13–38; 1 Chronicles 6:57, 67, 71, 76, 78, 80.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:22–23; *Shall any man be put to death today in Israel?*
 - [[The Death of Absalom]] — 2 Samuel 18:5, 12; *Deal gently for my sake with the young man, even with Absalom*.
@@ -807,6 +817,8 @@ stored WEB 1 Kings 8:50; 2 Kings 25:27–30.
 - [[The Death of Elisha]] — 2 Kings 13:23; *had compassion on them*; *would not destroy them*; *as yet*.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:26–27; *Yahweh saw the affliction of Israel*; *no helper*; *he saved them*.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; a captive king treated well by his captor; 1 Kings 8:50 not cited.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:57, 67; *the cities of refuge* retained
+  only for Hebron and Shechem (omitted on the other four refuge cities).
 
 ## Related themes
 

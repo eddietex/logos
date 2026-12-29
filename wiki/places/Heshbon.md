@@ -15,11 +15,13 @@ has lived *in Heshbon and its towns* for *three hundred years* without challenge
 
 See [[Jephthah's Message to the King of Ammon]]. Source: stored WEB Judges 11:12–28.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:81
 
-Allocated with its suburbs from Gad to Merari’s descendants (21:39).
+Allocated with its suburbs from Gad to Merari’s descendants (Joshua 21:39; repeated in 1 Chronicles
+6:81).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:81.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -98,6 +100,8 @@ Sources: stored WEB Song 7:4; Numbers 21:26 checked at bible-api.com
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:19, 26; Sihon's city, held by Israel *three hundred years*.
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:81; allotted with its suburbs from Gad
+  to Merari.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Gibeonite Deception]] — Joshua 9:1–27
 

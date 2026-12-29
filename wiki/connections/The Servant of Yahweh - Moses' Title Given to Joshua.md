@@ -42,7 +42,9 @@ marks Joshua as Moses' true successor, which Deuteronomy 34:9 had already begun 
 children of Israel listened to him*). The wiki records both without choosing. The same words are
 repeated at Judges 2:8, so the title stays with Joshua beyond his own book.
 
-See [[Joshua (son of Nun)]], [[Moses]], and [[Slavery and Servitude]].
+See [[Joshua (son of Nun)]], [[Moses]], [[Slavery and Servitude]], and for the later exilic and
+post-exilic shift to *Moses the servant of God* starting at 1 Chronicles 6:49,
+[[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
 
 Sources: Exodus 24:13, Deuteronomy 34:5–9, and Joshua 1:1–7 and 24:29 from stored WEB; the count
 of fourteen is from the stored WEB of Joshua. Judges 2:8 checked at bible-api.com

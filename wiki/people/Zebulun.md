@@ -170,9 +170,9 @@ In Judah's camp, under Eliab son of Helon, third to move.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 6
 
-Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Zebulun is one of two sons named here who are given no genealogy anywhere in chapters 2–9; the tribe is named only among those that gave cities to the Levites (6:63, 77) and in the lists of David's reign (12:33, 40; 27:19) (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, Zebulun is one of two sons named here who are given no genealogy anywhere in chapters 2–9; in chapters 1–9 the tribe appears again only in the Levitical city list (6:63, 77 — now ingested), where Merari receives only two named cities from Zebulun (*Rimmono* and *Tabor*) against Joshua 21:34–35's four (*Jokneam, Kartah, Dimnah, Nahalal*), accounting for two of the six missing cities in Chronicles' 48-stated / 42-named register. Later lists name Zebulun in David's reign (12:33, 40; 27:19, not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], [[The Sons of Aaron and Their Cities]], and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]]. Source: stored WEB 1 Chronicles 2:1–17; 6:63, 77. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -261,6 +261,8 @@ Named sixth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[The March from Sinai]] — Numbers 10:16; in the first camp, under Eliab.
 - [[The Song of Deborah]] — Judges 5:14, 18; *jeopardized their lives to the death*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; sixth of the twelve.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 77; supplies *Rimmono* and *Tabor* to
+  Merari (two cities named against Joshua 21:34–35's four).
 
 ## Related people
 

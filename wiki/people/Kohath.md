@@ -81,7 +81,7 @@ See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–48
+### In 1 Chronicles 6:1–81
 
 Named second of Levi's three sons (6:1, 16) and father of *Amram, Izhar, Hebron, and Uzziel*
 (6:2, 18, omitting Exodus 6:18's 133-year lifespan), heading both the high-priestly branch through
@@ -89,10 +89,15 @@ Amram (6:1–15) and the central musical guild through [[Izhar]] and [[Korah (so
 [[Samuel]] and [[Heman (son of Joel)]] (6:22–28, 33–38). Two internal tensions are flagged: 6:22
 lists *Amminadab* instead of *Izhar* as Korah's father against 6:2, 18, and 6:37–38, and the
 descending Kohathite register (6:22–28) diverges in intermediate links and spellings from Heman's
-ascending pedigree (6:33–38). See [[The High Priests from Levi to the Exile]],
-[[The Levites and the Singers]], and
-[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 6:1–48.
+ascending pedigree (6:33–38). In the city register (6:54–70), Aaron's priestly families of the
+Kohathites receive the first lot (13 stated, 11 named), and *the rest of the sons of Kohath*
+receive ten stated / eight named cities from Ephraim and half-Manasseh — with Dan's heading and
+two cities (*Elteke*, *Gibbethon*) dropped and *Aner* and *Bileam* standing in Joshua 21:25's
+*Taanach* and duplicate *Gath Rimmon* slots. See [[The High Priests from Levi to the Exile]],
+[[The Levites and the Singers]], [[The Sons of Aaron and Their Cities]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1–81.
 
 ## Timeline / key events
 
@@ -127,6 +132,8 @@ Source: stored WEB 1 Chronicles 6:1–48.
   *Amram, Izhar, and Hebron, and Uzziel*.
 - [[The Levites and the Singers]] — 1 Chronicles 6:16, 18, 22, 33, 38; his four sons repeated;
   ancestor of Samuel and central chief singer [[Heman (son of Joel)]].
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54, 61, 66, 70; Aaron's Kohathite lot (13
+  stated, 11 named) and the rest of Kohath's cities (10 stated, 8 named; Dan omitted).
 
 ## Related people
 

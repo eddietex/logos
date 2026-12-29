@@ -43127,3 +43127,85 @@ Un-ingested WEB passages checked at bible-api.com (`translation=web`), 2026-12-2
 [[1 Chronicles]]; Hebrew Psalm 88–89 heading readings and *ʾep̄rāṯî* cited from already-verified
 notes in the wiki. WLC and Septuagint were not consulted directly in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 6.49-81 — The Sons of Aaron and Their Cities
+
+Unattended ingest (`/ingest auto`). Created passage page [[The Sons of Aaron and Their Cities]]
+(1 Chronicles 6:49–81; WLC 6:34–66). Created two new connection pages:
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]] and
+[[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
+Updated six existing connection pages:
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+[[Forty-Eight Cities Commanded and Allotted]],
+[[The Priests Who Kept Their Land and the Levites Who Got None]],
+[[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]],
+[[The Servant of Yahweh - Moses' Title Given to Joshua]], and
+[[Two Calebs - The Son of Hezron and the Son of Jephunneh]]. Updated twenty-three existing person
+pages: [[Aaron]], [[Moses]], [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]],
+[[Zadok (son of Ahitub)]], [[Ahimaaz (son of Zadok)]], [[Caleb (son of Jephunneh)]], [[Levi]],
+[[Kohath]], [[Gershon]], [[Merari]], [[Judah]], [[Simeon]], [[Benjamin]], [[Ephraim]],
+[[Manasseh (son of Joseph)]], [[Issachar]], [[Asher]], [[Naphtali]], [[Zebulun]], [[Reuben]],
+[[Gad (son of Jacob)]], and [[Dan (person)]] (omission noted). Updated fifty-five existing place
+pages: [[Hebron]], [[Libnah (city)]], [[Jattir]], [[Eshtemoh]], [[Holon]], [[Debir (city)]],
+[[Ashan]], [[Ain (Negev)]], [[Beth Shemesh]], [[Geba]], [[Almon]], [[Anathoth]], [[Shechem (city)]],
+[[Gezer]], [[Jokmeam]], [[Kibzaim]], [[Beth Horon]], [[Aijalon]], [[Gath Rimmon]], [[Taanach]],
+[[Ibleam]], [[Golan]], [[Ashtaroth]], [[Be Eshterah]], [[Kishion]], [[Daberath]],
+[[Jarmuth (Issachar)]], [[Engannim]], [[Mishal]], [[Abdon (city)]], [[Helkath]], [[Rehob (Asher)]],
+[[Kedesh]], [[Hammothdor]], [[Kartan]], [[Rimmon (Zebulun)]], [[Dimnah]], [[Tabor]], [[Bezer]],
+[[Jahaz]], [[Kedemoth]], [[Mephaath]], [[Ramoth]], [[Mahanaim]], [[Heshbon]], [[Jazer]],
+[[The Hill Country of Ephraim]], [[Bashan]], [[Galilee]], [[The Jordan]], [[Jericho]], and
+[[Gilead]], plus disambiguation notes on [[Hammon]], [[Hukkok]], and [[Kiriathaim]]. Updated ten
+existing theme pages: [[Priesthood]], [[Atonement]], [[The Dwelling of God]],
+[[Law and Obedience]], [[Land and Sojourning]], [[City and Civilization]],
+[[Compassion and Mercy]], [[The Names of God]], [[Names and Naming]], and [[Remembrance]]. Updated
+book page [[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places).
+Indexes: [[books/index|Books]] (15 / 52); people (8 rows extended in A–E, 9 in F–M, 6 in N–Z);
+places (52 rows extended); themes (10 rows extended); connections (1 row extended in A–C, 1 new row
+and 2 extended in D–H, 1 new row in I–N, 2 extended in O–S, 1 extended in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 699 passages, 712 people, 727 places,
+88 themes, 1555 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **WEB vs. WLC chapter numbering.** WEB 6:49–81 corresponds to WLC 6:34–66.
+- **Condensed Eleazarite chain (6:50–53) vs. 6:3–15.** Repeats Eleazar through Ahimaaz verbatim
+  while omitting Nadab, Abihu, Ithamar, and the Solomon-to-exile continuation.
+- **Structural reordering against Joshua 21:1–42.** Drops Shiloh, Joshua, and the Mosaic-command
+  frame (Joshua 21:1–3); moves Aaron's detailed cities before the lot summaries (6:54–65); adds
+  Benjamin to 6:65 (parallel to Joshua 21:9); omits Joshua 21:41–42's 48-city grand-total verse.
+- **Forty-eight stated vs. forty-two named (6:57–81).** Subtotals sum to 48 (*13 + 10 + 13 + 12*,
+  6:60–63), yet only 42 cities are named (*11 + 8 + 13 + 10*): Aaron omits [[Jutah]] and [[Gibeon]]
+  (and swaps *Allemeth*/*Anathoth*); rest of Kohath omits [[Eltekeh]] and [[Gibbethon]]; Gershom
+  matches 13/13; Merari/Zebulun drops from 4 to 2 (omitting [[Jokneam]], [[Kartah]], [[Nahalal]]
+  and naming *Rimmono* and [[Tabor]]).
+- **Complete disappearance of Dan (6:61, 66–69).** Dropped from both summary (6:61, where Ephraim
+  also drops out) and detail (6:69, folding *Aijalon* and *Gath Rimmon* under Ephraim).
+- **Sixteen city-name divergences against Joshua 21:13–39.** *Hilen*/*Holon*, *Ashan*/*Ain*,
+  *Allemeth*/*Almon*, *Jokmeam*/*Kibzaim*, *Aner*/*Taanach*, *Bileam*/*Gath Rimmon* (avoiding
+  Joshua 21:25's duplication), *Ashtaroth*/*Be Eshterah*, *Kedesh*/*Kishion*, *Ramoth*/*Jarmuth*,
+  *Anem*/*En Gannim*, *Mashal*/*Mishal*, *Hukok*/*Helkath*, *Hammon*/*Hammothdor*,
+  *Kiriathaim*/*Kartan*, *Rimmono*/*Dimnah* (plus *Tabor*), and *Jahzah*/*Jahaz*. Cross-tribal
+  homonyms (*Kedesh*, *Ramoth*, *Hammon*, *Kiriathaim*, *Hukok*, and the Amorite person [[Aner]])
+  kept strictly separate.
+- **Cities of refuge labels pared back.** Only [[Hebron]] (6:57) and [[Shechem (city)]] (6:67)
+  retain a refuge label — both plural (*the cities of refuge*, omitting *for the man slayer*) —
+  while Golan, Kedesh in Galilee, Bezer, and Ramoth in Gilead carry no refuge label here (yet 6:78
+  echoes Joshua 20:8's *beyond the Jordan at Jericho* and *Bezer in the wilderness*).
+- **Divine names and *Moses the servant of God* (6:49).** First canonical occurrence of *Moses the
+  servant of God* (2 Chronicles 24:9; Nehemiah 10:29; Daniel 9:11; Revelation 15:3); *Yahweh* does
+  not appear in 6:49–81 (contrast Joshua 21:2, 3, 8).
+
+Judgment calls: boundary 6:49–81 kept as planned (6:49 contrasts Aaron's altar work with 6:48's
+general Levitical service; 6:81 closes Levi's chapter before Issachar at 7:1). Title kept from the
+plan; checked against all passage titles, no collision. No new person or place pages created: all
+established figures and cities already have pages, the seven intermediate Eleazarite priests were
+left list-only in 6:1–15, and parallel-slot hapax/variant place names (*Hilen*, *Allemeth*, *Aner*,
+*Bileam*, *Anem*, *Mashal*, *Hukok*, *Rimmono*, *Jahzah*, plus cross-tribal homonyms *Kedesh*,
+*Ramoth*, *Hammon*, *Kiriathaim*) are documented on the passage, connection, and parallel place
+pages without silently equating or creating person/place collisions (e.g. with [[Aner]]).
+
+Sources: stored WEB 1 Chronicles 2:18–50; 4:15; 6:1–81; Numbers 18:1–7; 32:37; 35:1–8; Deuteronomy
+4:43; 34:5; Joshua 1:1; 15:23; 17:11; 19:13, 21–22, 28, 34; 20:1–9; 21:1–42; 1 Kings 4:12; 2 Kings
+9:27; 18:12. Un-ingested WEB verses checked at bible-api.com (`translation=web`), 2026-12-28:
+2 Chronicles 1:3; 24:6, 9; Nehemiah 10:29; Daniel 9:11; Revelation 15:3. WLC chapter offset noted
+from [[1 Chronicles]]; WLC and Septuagint were not consulted directly in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

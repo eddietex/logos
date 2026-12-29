@@ -13,11 +13,15 @@ tags: [place]
 
 See [[The Tribes That Did Not Drive Out]]. Source: stored WEB Judges 1:22–36.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:69
 
-Allocated with its suburbs from Dan to the remaining Kohathites (21:24).
+Allocated with its suburbs from Dan to the remaining Kohathites (Joshua 21:24). In the parallel
+register of 1 Chronicles 6:69, Dan's heading and first two cities (*Elteke*, *Gibbethon*) are
+omitted, so *Aijalon with its suburbs* appears directly under Ephraim.
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:66–69.
 
 A town in Dan’s border list (41–46), for which no city total is given (42). Related by name to [[The Valley of Aijalon]] of Joshua 10:12, but this verse lists a city and does not mention the valley.
 
@@ -37,6 +41,8 @@ not *the valley*. See [[Saul's Rash Oath]]. Source: stored WEB Joshua 10:12; 1 S
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:35; held by the Amorites.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:69; allotted to the rest of Kohath under
+  Ephraim (Dan's heading omitted).
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
 - [[Saul's Rash Oath]] — 1 Samuel 14:31; the pursuit runs *from Michmash to Aijalon*.
 

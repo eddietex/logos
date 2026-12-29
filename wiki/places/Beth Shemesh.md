@@ -27,11 +27,13 @@ See [[The Ark Returns to Israel]] and
 [[Lest They Die - The Ark Carried and the Ark Looked Into]]. Source: stored WEB 1 Samuel 6:9–21; Joshua
 21:16. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:59
 
-Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (21:16).
+Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (Joshua 21:16; repeated in
+1 Chronicles 6:59, omitting *Juttah* immediately before it).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:59.
 
 **Other Beth Shemeshes.** Issachar’s and Naphtali’s registers each name one (19:22, 38): [[Beth Shemesh (Issachar)]] and [[Beth Shemesh (Naphtali)]]. Dan’s [[Irshemesh]] (19:41) shares the second element but is not equated with this town.
 
@@ -60,6 +62,8 @@ it from the Beth Shemeshes of Issachar and Naphtali. See [[Amaziah King of Judah
 
 - [[The Ark Returns to Israel]] — 1 Samuel 6:9–21; the ark received with joy, the men struck for looking.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:59; allotted with its suburbs to Aaron's
+  sons.
 - [[The Borders of Judah]] — Joshua 15:1–12.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:9; in Ben Deker's district.
 - [[Amaziah King of Judah]] — 2 Kings 14:11–13; the battle; Amaziah taken.

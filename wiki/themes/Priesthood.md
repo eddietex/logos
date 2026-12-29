@@ -1161,6 +1161,20 @@ house* (6:48) — setting up the contrast with Aaron's exclusive altar work at 6
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 6:16–48.
 
+### Aaron's exclusive altar office and the Levitical cities — 1 Chronicles 6:49–81
+
+Right after assigning the non-Aaronide Levites to *all the service of the tabernacle of God's
+house* (6:48), verse 49 states the Mosaic boundary in one verse: *But Aaron and his sons offered on
+the altar of burnt offering, and on the altar of incense, for all the work of the most holy place,
+and to make atonement for Israel, according to all that Moses the servant of God had commanded.*
+Verses 50–53 repeat the Eleazarite chain stopping at [[Zadok (son of Ahitub)]] and
+[[Ahimaaz (son of Zadok)]], and verses 54–81 reorganize Joshua 21's Levitical city register by
+moving Aaron's priestly cities to the front (6:54–60) before the other three houses (48 stated
+across the four lots, 42 named, Dan omitted). See [[The Sons of Aaron and Their Cities]],
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]],
+and [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
+Source: stored WEB 1 Chronicles 6:48–81.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1432,6 +1446,9 @@ Source: stored WEB 1 Chronicles 6:16–48.
 - [[The Levites and the Singers]] — 1 Chronicles 6:16–48; the three Levitical houses restated,
   reassigned from carrying the tent to *the service of song* (Heman, Asaph, Ethan), and appointed
   for *all the service of the tabernacle of God's house* (6:48).
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81; Aaron's exclusive charge over both
+  altars, the most holy place, and atonement (6:49), condensed Eleazarite chain to Ahimaaz
+  (6:50–53), and the Levitical cities opening with Aaron's lot (6:54–81).
 
 ## Related themes
 

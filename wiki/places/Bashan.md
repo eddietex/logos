@@ -15,11 +15,14 @@ distinction.
 
 See [[The Eastern Tribes Sent Home]]. Source: stored WEB Joshua 22:1–9; comparisons as cited.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:62, 71
 
-The half-tribe of Manasseh supplies Gershonite cities here, including Golan (6, 27).
+The half-tribe of Manasseh supplies Gershonite cities here, including Golan (Joshua 21:6, 27;
+repeated for the sons of Gershom in 1 Chronicles 6:62, 71 as *Manasseh in Bashan* and *Golan in
+Bashan*, with [[Ashtaroth]] in Joshua 21:27's *Be Eshterah* slot).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:62, 71.
 
 ### Refuge cities appointed — Joshua 20:1–9
 
@@ -173,6 +176,8 @@ Source: stored WEB 1 Chronicles 5:11–12, 16, 23; Deuteronomy 3:10, 13; Joshua 
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:11–12, 16, 23; Gad *in the land of Bashan to
   Salecah* (flagged against Deuteronomy 3 / Joshua 13) and half-Manasseh *from Bashan to Baal Hermon*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 71; *Manasseh in Bashan* and *Golan
+  in Bashan* allotted to Gershom.
 
 ## Related places
 - [[Heshbon]] — Sihon’s center.

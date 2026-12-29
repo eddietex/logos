@@ -34,11 +34,16 @@ Joshua gathers *all the tribes of Israel to Shechem* (1), recites Yahweh's histo
 
 See [[The Covenant at Shechem]]. Source: stored WEB Joshua 24:1–28; comparisons as cited.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:67
 
-Allocated with its suburbs from Ephraim to the remaining Kohathites (21:21).
+Allocated with its suburbs from Ephraim to the remaining Kohathites as *Shechem in the hill country
+of Ephraim*, a city of refuge (Joshua 21:21). Repeated in 1 Chronicles 6:67 as *the cities of
+refuge, Shechem in the hill country of Ephraim with its suburbs* — one of only two refuge cities
+(with [[Hebron]]) that retain the refuge label in Chronicles' list.
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:67.
 
 ### Refuge cities appointed — Joshua 20:1–9
 
@@ -199,6 +204,8 @@ fortified. Shechem is the first royal seat of the northern kingdom; the text doe
 - [[The Burials of Joshua, Joseph, and Eleazar]] — Joshua 24:29–33; Joseph's bones buried in Jacob's parcel (32).
 - [[The Covenant at Shechem]] — Joshua 24:1–28; the assembly, the covenant, and the stone under the oak.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:67; *the cities of refuge, Shechem in the
+  hill country of Ephraim with its suburbs* (one of only two refuge cities so labeled in Chronicles).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 

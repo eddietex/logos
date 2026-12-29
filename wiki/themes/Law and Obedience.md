@@ -1898,6 +1898,16 @@ undo the sentence for the law broken. See [[Josiah's Passover and Death]], [[Uph
 and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored WEB Deuteronomy 6:5; 27:26; 2 Kings
 23:24–26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
+### *According to all that Moses the servant of God had commanded* — 1 Chronicles 6:49
+
+Chronicles anchors Aaron's exclusive altar and atonement duties in Mosaic command (*according to
+all that Moses the servant of God had commanded*, 6:49) — introducing the exact title *Moses the
+servant of God* for the first time in Scripture (later recurring in 2 Chronicles 24:9; Nehemiah
+10:29; Daniel 9:11; Revelation 15:3), even as 6:54–81 drops Joshua 21:2, 3, 8's explicit
+commandment formulas from the Levitical city list. See [[The Sons of Aaron and Their Cities]] and
+[[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
+Source: stored WEB 1 Chronicles 6:49, 54–81; Joshua 21:2–8.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2307,6 +2317,8 @@ and [[With All His Might - Deuteronomy 6.5 and 2 Kings 23.25]]. Source: stored W
 - [[The Book of the Law Found]] — 2 Kings 22:8–13; *I have found the book of the law in Yahweh's house*; *our fathers have not listened to the words of this book*.
 - [[Josiah's Reform]] — 2 Kings 23:3; *to keep his commandments, his testimonies, and his statutes, with all his heart, and all his soul*.
 - [[Josiah's Passover and Death]] — 2 Kings 23:24–25; *that he might confirm the words of the law*; *according to all the law of Moses*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *according to all that Moses the
+  servant of God had commanded*.
 
 ## Related themes
 

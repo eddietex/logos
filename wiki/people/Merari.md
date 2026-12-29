@@ -62,16 +62,21 @@ His sons take the tabernacle after Judah's camp has gone, alongside Gershon's so
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–48
+### In 1 Chronicles 6:1–81
 
 Named third of *The sons of Levi* (6:1, 16) and father of *Mahli and Mushi* (6:19). Verses 29–30
 give a seven-name descending line through *Mahli* (*Libni, Shimei, Uzzah, Shimea, Haggiah, Asaiah*),
 while verses 44–47 trace left-hand chief singer [[Ethan (son of Kishi)]] fourteen names back to
 *Mahli, the son of Mushi, the son of Merari, the son of Levi* — making *Mahli* a son of *Mushi*
 rather than his brother as in 6:19 (compare 1 Chronicles 23:21, 23; flagged without harmonizing).
-See [[The High Priests from Levi to the Exile]], [[The Levites and the Singers]], and
-[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47; 23:21, 23.
+In the Levitical city list (6:63, 77–81), *the sons of Merari* are allotted twelve stated cities
+from Reuben, Gad, and Zebulun, yet only ten are named: Zebulun drops from Joshua 21:34–35's four
+(*Jokneam, Kartah, Dimnah, Nahalal*) to two (*Rimmono* and *Tabor*), while Reuben and Gad each
+keep four. See [[The High Priests from Levi to the Exile]], [[The Levites and the Singers]],
+[[The Sons of Aaron and Their Cities]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 23:21, 23.
 
 ## Timeline / key events
 
@@ -104,6 +109,8 @@ Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47; 23:21, 23.
   head of chapter 6.
 - [[The Levites and the Singers]] — 1 Chronicles 6:16, 19, 29, 44, 47; father of *Mahli and Mushi*;
   ancestor of left-hand chief singer [[Ethan (son of Kishi)]].
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 77–81; twelve cities stated from
+  Reuben, Gad, and Zebulun, ten named (only *Rimmono* and *Tabor* from Zebulun).
 
 ## Related people
 

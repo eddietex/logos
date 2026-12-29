@@ -10,9 +10,9 @@ tags: [connection]
 - [[The High Priests from Levi to the Exile]] — **1 Chronicles 6:1–15** — full twenty-two-step chain
   from [[Eleazar (son of Aaron)]] to [[Jehozadak]], anchored at Solomon's temple (6:10) and the
   Babylonian captivity (6:15) (stored WEB).
-- **1 Chronicles 6:50–53** *(not yet ingested; stored WEB)* — *These are the sons of Aaron: Eleazar
-  his son, Phinehas his son, Abishua his son, Bukki his son, Uzzi his son, Zerahiah his son,
-  Meraioth his son, Amariah his son, Ahitub his son, Zadok his son, and Ahimaaz his son.*
+- [[The Sons of Aaron and Their Cities]] — **1 Chronicles 6:50–53** — *These are the sons of Aaron:
+  Eleazar his son, Phinehas his son, Abishua his son, Bukki his son, Uzzi his son, Zerahiah his son,
+  Meraioth his son, Amariah his son, Ahitub his son, Zadok his son, and Ahimaaz his son* (stored WEB).
 - **1 Chronicles 9:11** *(not yet ingested; stored WEB)* — *and Azariah the son of Hilkiah, the son
   of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, the ruler of God's house*.
 - **Ezra 7:1–5** *(not yet ingested; WEB checked)* — *Ezra the son of Seraiah, the son of Azariah,

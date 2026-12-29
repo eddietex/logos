@@ -58,11 +58,13 @@ checked.
 See [[The War Against Benjamin]] and [[Gibeah (Benjamin)]]. Source: stored WEB Judges 20:10, 33; Hebrew
 WLC (OpenScriptures morphhb), 2026-11-17.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:60
 
-Allocated with its suburbs from Benjamin to Aaron’s descendants (21:17).
+Allocated with its suburbs from Benjamin to Aaron’s descendants (Joshua 21:17; repeated first of
+Benjamin's three named cities in 1 Chronicles 6:60, where *Gibeon* is omitted).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:60.
 
 Named among Benjamin’s first twelve cities with their villages (24). No individual event or precise modern site is supplied.
 
@@ -89,6 +91,8 @@ lemmas 1387 + 5704 + 884 consecutive only 2 Kings 23:8.
 
 - [[The War Against Benjamin]] — Judges 20:10 (Hebrew), 33; *Maareh Geba*.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:60; allotted with its suburbs from
+  Benjamin to Aaron's sons.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:3; the garrison Jonathan strikes.
 - [[No Smith in Israel]] — 1 Samuel 13:16; Saul and Jonathan's position.

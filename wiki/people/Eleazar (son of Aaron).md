@@ -244,13 +244,16 @@ See [[The Tabernacle Raised and the Glory]]. Source: Exodus 40 checked in `raw/b
 
 Aaron’s sons present the offering and receive its most holy remainder (2:2–3, 10). Inclusion here is collective, from the family appointment in Exodus 28:1; the chapter neither names him individually nor narrates his performance of the rite. See [[The Meal Offering]].
 
-### In 1 Chronicles 6:3–4
+### In 1 Chronicles 6:3–4 and 6:50
 
 Named third of Aaron's four sons (6:3) and the sole branch Chronicles follows from Sinai to the
 Babylonian exile: *Eleazar became the father of Phinehas* (6:4), heading twenty-two father-to-son
-generations down to [[Jehozadak]] (6:4–15). See [[The High Priests from Levi to the Exile]] and
+generations down to [[Jehozadak]] (6:4–15). Thirty-five verses later, 6:50–53 repeats the same chain
+from *Eleazar his son* to [[Ahimaaz (son of Zadok)]] without naming Nadab, Abihu, or Ithamar,
+immediately before the Levitical cities (omitting Joshua 21:1's Shiloh appearance of Eleazar). See
+[[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]], and
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:3–15.
+Source: stored WEB 1 Chronicles 6:3–15, 50–53.
 
 ## Timeline / key events
 
@@ -427,6 +430,8 @@ See [[The Service of Kohath, Gershon, and Merari]]. Source: stored WEB Numbers 4
 - [[The Two Silver Trumpets]] — Numbers 10:8; not named, among Aaron's living sons (3:4), who hold the trumpets.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3–4; third son of Aaron, heading the
   unbroken Eleazarite high-priestly chain through Phinehas and Zadok to Jehozadak.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:50; heads the condensed Eleazarite chain
+  repeated from Aaron to Ahimaaz (6:50–53).
 
 ## Related people
 

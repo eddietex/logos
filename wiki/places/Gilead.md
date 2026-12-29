@@ -140,11 +140,13 @@ every eastern region into one precise boundary.
 
 See [[The Eastern Tribes Sent Home]]. Source: stored WEB Joshua 22:1–9; comparisons as cited.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:80
 
-Ramoth, the refuge supplied by Gad, is located here (38).
+Ramoth, the refuge supplied by Gad, is located here (Joshua 21:38; repeated as *Ramoth in Gilead
+with its suburbs* in 1 Chronicles 6:80, omitting the refuge label).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:80.
 
 ### Refuge cities appointed — Joshua 20:1–9
 
@@ -359,6 +361,7 @@ ancestor named *Gilead*, distinct from Machir's son Gilead (Numbers 26:29). See
   father of Gilead*.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:9–10, 14, 16; Reuben's multiplied livestock,
   Hagrite tents *east of Gilead*, and Gad dwelling *in Gilead in Bashan*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:80; *Ramoth in Gilead* allotted to Merari.
 
 ## Related places
 - [[The Forest of Ephraim]] — the battle with Absalom's army (2 Samuel 18:6)

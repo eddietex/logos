@@ -171,9 +171,9 @@ Issachar* (15:27). The tribe that had given Israel one judge, Tola (Judges 10:1)
 dynasty, as Ephraim had given it the first (11:26). See [[Nadab and Baasha of Israel]]. Source: stored WEB Judges 10:1;
 1 Kings 11:26; 15:27–33.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 6
 
-Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given at 7:1–5 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is given at 7:1–5 (not yet ingested). In 6:62, 72–73 Issachar supplies four cities to the sons of Gershom (*Kedesh, Daberath, Ramoth, Anem*, shifting three of Joshua 21:28–29's names: *Kishion*, *Jarmuth*, and *En Gannim*). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], and [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 6:62, 72–73. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -262,6 +262,8 @@ Named fifth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:17; a provisioning district under one of the twelve officers.
 - [[Nadab and Baasha of Israel]] — 1 Kings 15:27; *Baasha the son of Ahijah, of the house of Issachar*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; fifth of the twelve.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 72–73; supplies *Kedesh, Daberath,
+  Ramoth, and Anem* to Gershom.
 
 ## Related people
 

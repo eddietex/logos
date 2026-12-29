@@ -274,6 +274,16 @@ Manasseh together. The man to whom Ahijah gives ten tribes is of the tribe that 
 [[Ahijah's Torn Garment]] and [[Jeroboam (son of Nebat)]]. Source: stored WEB Ruth 1:2; 1 Samuel 17:12; 1 Kings
 11:26–28. Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
 
+### Levitical cities — 1 Chronicles 6:66–69
+
+Although Ephraim drops out of the summary in 6:61 (compare Joshua 21:5), 6:66–69 assigns Kohathite
+cities *out of the tribe of Ephraim* — naming six cities (*Shechem in the hill country of Ephraim*,
+*Gezer*, *Jokmeam* [for Joshua 21:22's *Kibzaim*], *Beth Horon*, *Aijalon*, and *Gath Rimmon*)
+because Dan's tribal heading and first two cities (*Elteke*, *Gibbethon*) are omitted. See
+[[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:61, 66–69; Joshua 21:5, 20–24.
+
 ## Timeline / key events
 
 - Born to [[Asenath]] in the seven years of plenty, before the famine — Genesis 41:50,
@@ -301,6 +311,8 @@ Manasseh together. The man to whom Ahijah gives ten tribes is of the tribe that 
 - [[The Sword of Yahweh and of Gideon]] — Judges 7:24–25; takes the waters, and Oreb and Zeeb.
 - [[The Tribes That Did Not Drive Out]] — Judges 1:29; Gezer's Canaanites not driven out.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:66–69; six Kohathite cities listed under
+  Ephraim (including *Aijalon* and *Gath Rimmon* with Dan omitted; Ephraim absent from summary 6:61).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.

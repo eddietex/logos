@@ -20,6 +20,8 @@ tags: [connection]
 - [[The Clans of Judah and the Prayer of Jabez]] — **1 Chronicles 4:13–15** — *The sons of Caleb the son of Jephunneh:
   Iru, Elah, and Naam. The son of Elah: Kenaz* (directly beside *The sons of Kenaz: Othniel and Seraiah*, with no
   daughter Achsah).
+- [[The Sons of Aaron and Their Cities]] — **1 Chronicles 6:55–56** — *the fields of the city, and its villages, they
+  gave to Caleb the son of Jephunneh* at Hebron, naming the son of Jephunneh explicitly inside Chronicles itself.
 
 ## Analysis
 
@@ -74,6 +76,6 @@ different sons. Achsah and Hebron are the evidence the other way, and they are r
 gives the Calebite towns of Judah's hill country — Hebron, Ziph, Maon, Beth Zur, Bethlehem, Kiriath Jearim — a single
 ancestor in Hezron's family, and sets him beside the line of David.
 
-Source: stored WEB 1 Chronicles 1:36, 53; 2:9, 18–20, 42–55; 4:13–15; Genesis 15:19; 36:11, 15, 42; Exodus 31:2;
+Source: stored WEB 1 Chronicles 1:36, 53; 2:9, 18–20, 42–55; 4:13–15; 6:55–56; Genesis 15:19; 36:11, 15, 42; Exodus 31:2;
 Numbers 13:6; 32:12; Joshua 14:6–14; 15:13–17; Judges 1:12–13; 1 Samuel 25:3; 30:14. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14: lemma 5915 (Achsah) Joshua 15:16, 17; Judges 1:12, 13; 1 Chronicles 2:49.

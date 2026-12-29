@@ -204,9 +204,9 @@ quotes him when Jesus settles *in the region of Zebulun and Naphtali* (Matthew 4
 [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]. Source: stored WEB 1 Kings 15:20; 2 Kings
 15:29. WEB Isaiah 9:1; Matthew 4:13–15 checked at bible-api.com (`translation=web`), 2026-12-13.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 6
 
-Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, parted from his full brother Dan, who is seventh. His line is one verse, 7:13, *and the sons of Bilhah* (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, parted from his full brother Dan, who is seventh. His line is one verse, 7:13, *and the sons of Bilhah* (not yet ingested). In 6:62, 76 Naphtali supplies three cities to the sons of Gershom (*Kedesh in Galilee*, *Hammon*, and *Kiriathaim*, dropping Joshua 21:32's refuge label on Kedesh and reading *Hammon* and *Kiriathaim* for *Hammothdor* and *Kartan*). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], and [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 6:62, 76. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -305,6 +305,8 @@ Named tenth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29
 - [[The Land of Naphtali - 2 Kings 15.29, Isaiah 9.1, and Matthew 4.15]]
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; tenth of the twelve.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 76; supplies *Kedesh in Galilee,
+  Hammon, and Kiriathaim* to Gershom.
 
 ## Related people
 

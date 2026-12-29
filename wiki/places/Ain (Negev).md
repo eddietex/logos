@@ -7,11 +7,15 @@ tags: [place]
 
 ## Overview
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:59
 
-Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (21:16).
+Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (Joshua 21:16). In the
+parallel register of 1 Chronicles 6:59, [[Ashan]] stands in Ain's slot (recorded without equating
+the two towns).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:59.
 
 ### Three tribal lots — Joshua 19:1–23
 
@@ -37,6 +41,8 @@ Listed second among Simeon's *five cities* (*Etam, Ain, Rimmon, Tochen, and Asha
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Sons of Simeon]] — 1 Chronicles 4:32; among Simeon's five cities.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:59 (comparison: [[Ashan]] stands in Ain's
+  slot of Joshua 21:16).
 
 ## Related places
 - [[Shilhim]] · [[Rimmon (Negev)]] — listed beside it (15:32).

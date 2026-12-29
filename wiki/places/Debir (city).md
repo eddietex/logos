@@ -15,11 +15,13 @@ has Joshua take and destroy it earlier. The text does not say whether Debir was 
 
 See [[Judah's Conquests and Achsah's Springs]]. Source: stored WEB Judges 1:8–21; comparisons as cited.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:58
 
-Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (21:15).
+Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (Joshua 21:15; repeated in
+1 Chronicles 6:58).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:58.
 
 ### Judah’s cities — Joshua 15:20–63
 
@@ -49,6 +51,8 @@ Source: stored WEB Joshua 10:28–43. No modern identification or dynasty is ass
 
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:11–13; taken by Othniel, retold.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:58; allotted with its suburbs to Aaron's
+  sons.
 
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[Achsah Asks for Springs]] — Joshua 15:13–19.

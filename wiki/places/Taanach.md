@@ -23,11 +23,15 @@ One of Manasseh's five cities not driven out (27), as in Joshua 17:11–12; its 
 
 See [[The Tribes That Did Not Drive Out]]. Source: stored WEB Judges 1:22–36.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:70
 
-Allocated with its suburbs from half-Manasseh to the remaining Kohathites (21:25).  Joshua 17:11–13 records non-removal and forced labor; the Levitical grant does not narrate a new conquest.
-
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+Allocated with its suburbs from half-Manasseh to the remaining Kohathites (Joshua 21:25). Joshua
+17:11–13 records non-removal and forced labor; the Levitical grant does not narrate a new conquest.
+In the parallel register of 1 Chronicles 6:70, *Aner with its suburbs* stands in Taanach's slot
+(distinct from the Amorite ally [[Aner]] in Genesis 14:13; recorded without silently equating the
+names). See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:70.
 
 ### Manasseh’s inheritance — Joshua 17:1–13
 
@@ -53,6 +57,7 @@ out* (Judges 1:27); under Solomon they are one provisioning district. Source: st
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:70 (*Aner* in Taanach's parallel slot).
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[The Kings Struck Down]] — Joshua 12:1–24
 - [[The Song of Deborah]] — Judges 5:19; *the kings of Canaan fought at Taanach*.

@@ -534,7 +534,7 @@ From here *Judah* is the name of a kingdom as well as a tribe. See [[The Kingdom
 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11.
 
-## In 1 Chronicles 2, 4, and 5
+## In 1 Chronicles 2, 4, 5, and 6
 
 Fourth of the twelve in 2:1, and first of the twelve whose line is given: Judah's genealogy runs from 2:3 to 4:23,
 one hundred verses, before any other son of Israel is given a descendant. Chronicles gives its own reason in
@@ -556,9 +556,11 @@ like the children of Judah*, 4:27) and as the kingdom naming the date of Simeon'
 (*in the days of Hezekiah king of Judah*, 4:41). At 5:2, 17 Judah is both the tribe that *prevailed above his brothers*
 and supplied *the prince* and the kingdom of *Jotham king of Judah* dating Gad's enrollment. At 6:15 *Judah* is paired
 with *Jerusalem* as the exiled southern kingdom at the close of Levi's high-priestly genealogy: *when Yahweh carried
-Judah and Jerusalem away by the hand of Nebuchadnezzar*. See [[The Sons of Simeon]],
-[[Reuben, Gad, and the Half-Tribe of Manasseh]], and [[The High Priests from Levi to the Exile]]. Source: stored WEB
-1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15.
+Judah and Jerusalem away by the hand of Nebuchadnezzar*. At 6:55 and 6:65 *the land of Judah* and *the tribe of the
+children of Judah* supply cities for Aaron's sons alongside Simeon and Benjamin (eight cities named from Judah and
+Simeon against Joshua 21:13–16's nine, omitting *Juttah* and substituting *Hilen* and *Ashan*). See [[The Sons of Simeon]],
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The High Priests from Levi to the Exile]], and
+[[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65.
 
 ## Timeline / key events
 
@@ -741,6 +743,8 @@ Judah and Jerusalem away by the hand of Nebuchadnezzar*. See [[The Sons of Simeo
   him came the prince*; *Jotham king of Judah*.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
   Jerusalem away by the hand of Nebuchadnezzar*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:55, 65; *Hebron in the land of Judah* and
+  priestly cities allotted by lot from Judah, Simeon, and Benjamin.
 
 ## Related people
 

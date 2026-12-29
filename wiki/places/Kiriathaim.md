@@ -16,8 +16,10 @@ See [[The Inheritance Beyond the Jordan]]. Source: stored WEB Joshua 13:8–33; 
 Built by the children of Reuben (Numbers 32:37). The name means *two cities*. Genesis 14:5 has
 Chedorlaomer strike *the Emim in Shaveh Kiriathaim* (stored WEB), probably the plain by the same town,
 though Genesis does not say so. Joshua 13:19 lists it in Reuben's border (WEB via bible-api.com, now ingested).
+Kept distinct from the homonymous *Kiriathaim* allotted from Naphtali to Gershom in 1 Chronicles
+6:76 (standing in [[Kartan]]'s slot of Joshua 21:32; see [[The Sons of Aaron and Their Cities]]).
 
-Source: stored WEB Numbers 32.
+Source: stored WEB Numbers 32; 1 Chronicles 6:76.
 
 ## Appears in
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.

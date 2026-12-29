@@ -7,11 +7,13 @@ tags: [place]
 
 ## Overview
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:81
 
-Allocated with its suburbs from Gad to Merari’s descendants (21:39).
+Allocated with its suburbs from Gad to Merari’s descendants (Joshua 21:39; repeated in 1 Chronicles
+6:81 as the final city of the Levitical register).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:81.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -40,6 +42,8 @@ had asked for (Numbers 32:1). See [[David's Census and the Threshing Floor]]. So
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:5; a station on the census route.
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:81; final city allotted with its suburbs
+  from Gad to Merari.
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[Reuben, Gad, and the Land Beyond the Jordan]] — Numbers 32:1–42
 - [[Sihon and Og]] — Numbers 21:21–35

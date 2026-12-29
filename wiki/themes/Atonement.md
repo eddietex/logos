@@ -368,6 +368,16 @@ text does not call the hanging an atonement, and the land is answered only *Afte
 [[The Gibeonites Avenged]] and [[Hanged Up to Yahweh - Numbers 25 and 2 Samuel 21]]. Source: stored WEB Numbers 25:13; 35:31–33;
 1 Samuel 3:14; 2 Samuel 21:1–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-09.
 
+### Aaron's exclusive ministry of atonement — 1 Chronicles 6:49
+
+Separating Aaron's priestly office from the wider Levitical tabernacle service of 6:48, Chronicles
+summarizes the priests' entire sanctuary work under Mosaic command: *But Aaron and his sons offered
+on the altar of burnt offering, and on the altar of incense, for all the work of the most holy
+place, and to make atonement for Israel, according to all that Moses the servant of God had
+commanded* (6:49). Both altars and the most holy place converge on national atonement as the
+exclusive duty of Aaron's house. See [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+1 Chronicles 6:48–49.
+
 ## Key passages
 
 - [[Yahweh Calls Samuel]] — 1 Samuel 3:14; *yiṯkappēr*, iniquity not removed *with sacrifice or offering forever*.
@@ -445,6 +455,8 @@ text does not call the hanging an atonement, and the land is answered only *Afte
 - [[The War Against Midian]] — Numbers 31:1–54; the officers' gold *to make atonement for our souls*.
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:8; *kipper* asked of Yahweh for the people when the killer is unknown.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:3; *with what should I make atonement?*
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; Aaron and his sons offering on both
+  altars and in the most holy place *to make atonement for Israel*.
 
 ## Related themes
 

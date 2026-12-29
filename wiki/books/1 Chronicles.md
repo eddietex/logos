@@ -238,6 +238,27 @@ and Ethan kept distinct from [[Heman (the Ezrahite)]] and [[Ethan (the Ezrahite)
 [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]], and
 [[Korah Died but His Sons Lived - Numbers 16 and 26]].
 
+[[The Sons of Aaron and Their Cities]] (6:49–81; WLC 6:34–66) closes Levi's central chapter in
+three movements. Immediately after assigning the wider Levites to *all the service of the
+tabernacle of God's house* (6:48), verse 49 reserves *the altar of burnt offering*, *the altar of
+incense*, *all the work of the most holy place*, and atonement for Israel exclusively to [[Aaron]]
+and his sons *according to all that Moses the servant of God had commanded* — introducing *Moses
+the servant of God* for the first time in Scripture (while *Yahweh* does not appear once across
+6:49–81). Verses 50–53 repeat the Eleazarite chain verbatim from Aaron to [[Zadok (son of Ahitub)]]
+and [[Ahimaaz (son of Zadok)]], aligning the priestly line with David's era before verses 54–81
+give the reorganized parallel to Joshua 21's Levitical cities: dropping the Shiloh/Joshua opening,
+moving Aaron's cities to the front (keeping [[Caleb (son of Jephunneh)]]'s fields and villages at
+Hebron, 6:56), retaining the four lot subtotals summing to 48 (*13 + 10 + 13 + 12*, 6:60–63) while
+naming only 42 cities (omitting *Juttah*, *Gibeon*, *Elteke*, *Gibbethon*, and two Zebulun slots),
+dropping Dan's heading entirely (folding *Aijalon* and *Gath Rimmon* under Ephraim), shifting
+sixteen city names against Joshua 21 (including *Bileam* in Joshua 21:25's duplicate *Gath Rimmon*
+slot and *Tabor* in Zebulun), and keeping refuge labels only on Hebron and Shechem (plural *the
+cities of refuge*, 6:57, 67). See
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]],
+[[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]],
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+and [[Forty-Eight Cities Commanded and Allotted]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -285,7 +306,7 @@ merge, or reorder them freely.
 - [x] [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–26
 - [x] [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15
 - [x] [[The Levites and the Singers]] — 1 Chronicles 6:16–48
-- [ ] The Sons of Aaron and Their Cities — 1 Chronicles 6:49–81
+- [x] [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81
 - [ ] Issachar, Benjamin, Naphtali, and Manasseh — 1 Chronicles 7:1–19
 - [ ] Ephraim and Asher — 1 Chronicles 7:20–40
 - [ ] The Sons of Benjamin and the House of Saul — 1 Chronicles 8:1–40
@@ -404,6 +425,14 @@ merge, or reorder them freely.
   sets the three Levitical houses over *the service of song in Yahweh's house* (Heman center, Asaph right, Ethan
   left) before the tabernacle *until Solomon had built Yahweh's house in Jerusalem*, with *Yahweh* appearing twice in
   worship (6:31–32) and *the tabernacle of God's house* (6:48)
+- [[Priesthood]], [[Atonement]], [[Law and Obedience]], and [[The Names of God]] (6:49–53) — Aaron's exclusive work on
+  both altars, in the most holy place, and making atonement *according to all that Moses the servant of God had
+  commanded* (first canonical use of *Moses the servant of God*; *Yahweh* absent from 6:49–81), followed by the
+  condensed Eleazarite chain to Ahimaaz
+- [[Land and Sojourning]], [[City and Civilization]], [[Compassion and Mercy]], and [[Names and Naming]] (6:54–81) —
+  the Levitical cities with suburbs across eleven named tribes (48 stated, 42 named, Dan omitted, sixteen city-name
+  shifts against Joshua 21, Caleb son of Jephunneh retaining Hebron's fields, refuge labels kept only for Hebron and
+  Shechem)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -517,6 +546,10 @@ merge, or reorder them freely.
 - [[Korah (son of Izhar)]], [[Elkanah (father of Samuel)]], [[Samuel]], [[Joel (son of Samuel)]], and
   [[Abijah (son of Samuel)]] — placed in Kohath's Korahite line leading to Heman the singer (6:22–28, 33–38;
   Ephraimite-or-Levite tension flagged)
+- [[Aaron]], [[Moses]] (*the servant of God*), [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]],
+  [[Zadok (son of Ahitub)]], [[Ahimaaz (son of Zadok)]], and [[Caleb (son of Jephunneh)]] — Aaron's exclusive altar
+  and atonement office, condensed Eleazarite chain to Ahimaaz, and Caleb's fields and villages at Hebron (6:49–56;
+  Dan omitted from the contributing tribes of 6:54–81)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -558,3 +591,11 @@ merge, or reorder them freely.
 - [[Jerusalem]] — the sole place named in 6:1–48, anchoring *the house that Solomon built in Jerusalem* (6:10),
   Yahweh's exile judgment (*carried Judah and Jerusalem away*, 6:15), and the temple goal of the Levitical singers
   (*until Solomon had built Yahweh's house in Jerusalem*, 6:32)
+- [[Hebron]], [[Libnah (city)]], [[Jattir]], [[Eshtemoh]], [[Debir (city)]], [[Ashan]], [[Beth Shemesh]], [[Geba]],
+  [[Anathoth]], [[Shechem (city)]], [[Gezer]], [[Jokmeam]], [[Beth Horon]], [[Aijalon]], [[Gath Rimmon]], [[Golan]],
+  [[Ashtaroth]], [[Daberath]], [[Mishal]] (*Mashal*), [[Abdon (city)]], [[Rehob (Asher)]], [[Kedesh]] (*Kedesh in
+  Galilee*), [[Rimmon (Zebulun)]] (*Rimmono*), [[Tabor]], [[Bezer]], [[Jahaz]] (*Jahzah*), [[Kedemoth]], [[Mephaath]],
+  [[Ramoth]] (*Ramoth in Gilead*), [[Mahanaim]], [[Heshbon]], and [[Jazer]] — alongside variant/parallel-slot names
+  (*Hilen*, *Allemeth*, *Aner*, *Bileam*, *Kedesh* in Issachar, *Ramoth* in Issachar, *Anem*, *Hukok*, *Hammon* in
+  Naphtali, *Kiriathaim* in Naphtali) and landmarks [[The Hill Country of Ephraim]], [[Bashan]], [[Galilee]],
+  [[The Jordan]], [[Jericho]], and [[Gilead]] (6:54–81)

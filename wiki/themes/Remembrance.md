@@ -961,6 +961,14 @@ three chief musicians — Heman (22 names back to Levi and *Israel*), Asaph (15 
 heart of Israel's liturgical memory without erasing the textual differences between its parallel
 lists. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:16–48.
 
+### The Zadokite chain and Levi's nationwide dwelling places — 1 Chronicles 6:49–81
+
+Chronicles closes Levi's chapter by repeating the Eleazarite chain from Aaron through
+[[Zadok (son of Ahitub)]] to [[Ahimaaz (son of Zadok)]] (6:50–53) and cataloging the Levitical
+cities across Israel's tribes (6:54–81), preserving both the institutional priesthood and Levi's
+territorial presence across Israel alongside all its textual divergences from Joshua 21. See
+[[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 6:49–81.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1295,6 +1303,9 @@ lists. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:16
   Jehozadak kept in unbroken succession across the First Temple era to the exile.
 - [[The Levites and the Singers]] — 1 Chronicles 6:16–48; descending Levitical lines and ascending
   singer pedigrees anchoring David's temple choirs in Levi, Korah, Samuel, and *Israel*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81; condensed Eleazarite chain to
+  Ahimaaz and Levitical cities across Israel's tribes (*these cities which are mentioned by name*,
+  6:65).
 
 ## Related themes
 

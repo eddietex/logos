@@ -14,11 +14,14 @@ Israel* (11:20), close to Numbers 21:23 in the Hebrew. See [[Jephthah's History 
 
 See [[Jephthah's Message to the King of Ammon]]. Source: stored WEB Judges 11:12–28; Numbers 21:23.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:78
 
-Allocated with its suburbs from Reuben to Merari’s descendants (21:36).
+Allocated with its suburbs from Reuben to Merari’s descendants (Joshua 21:36), and spelled *Jahzah
+with its suburbs* in the parallel register of 1 Chronicles 6:78.
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:78.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -42,6 +45,7 @@ Source: stored WEB Numbers 21:21–35.
 - [[Jephthah's Message to the King of Ammon]] — Judges 11:20; Sihon's battle, retold to Ammon's king.
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:78 (spelled *Jahzah*).
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 
 - [[The Defeat of Sihon Recounted]] — Deuteronomy 2:24–37.

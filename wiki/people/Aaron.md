@@ -624,14 +624,20 @@ Aaron appears only in *the sons of Aaron, the priests*. The statute goes past hi
 
 See [[The Two Silver Trumpets]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:3–15
+### In 1 Chronicles 6:3–15 and 6:49–60
 
 Named first of *The children of Amram: Aaron, Moses, and Miriam*, ahead of Moses, and father of
 *Nadab, Abihu, Eleazar, and Ithamar* (6:3). Through Eleazar alone, Chronicles traces twenty-two
-father-to-son links from Aaron's house down to [[Jehozadak]]'s Babylonian captivity (6:4–15). See
-[[The High Priests from Levi to the Exile]] and
-[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:1–15.
+father-to-son links from Aaron's house down to [[Jehozadak]]'s Babylonian captivity (6:4–15). After
+the Levitical singers and tabernacle servants (6:16–48), 6:49 sets Aaron and his sons apart for the
+burnt-offering altar, incense altar, most holy place, and national atonement *according to all that
+Moses the servant of God had commanded*; 6:50–53 repeats the Eleazarite chain stopping at
+[[Ahimaaz (son of Zadok)]]; and 6:54–60 places Aaron's priestly cities at the head of the Levitical
+city register (thirteen stated, eleven named — omitting *Juttah* and *Gibeon*). See
+[[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]],
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1–15, 49–60.
 
 ## Timeline / key events
 
@@ -979,6 +985,9 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
 - [[Too Much for You - Numbers 16, Deuteronomy 1-2, 1 Kings 12.28, and Ezekiel 44-45]]
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:3; first of Amram's children, father
   of Nadab, Abihu, Eleazar, and Ithamar, heading the high-priestly chain to Jehozadak.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–60; exclusive charge of both altars,
+  the most holy place, and atonement for Israel (6:49); Eleazarite chain repeated to Ahimaaz
+  (6:50–53); first lot of Levitical cities (6:54–60).
 
 ## Related people
 

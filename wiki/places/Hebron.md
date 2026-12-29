@@ -7,6 +7,18 @@ tags: [place]
 
 ## Overview
 
+### *Hebron in the land of Judah* — 1 Chronicles 6:55–57
+
+Heading Aaron's first lot in Chronicles' reorganized Levitical city register (6:54–57), *Hebron in
+the land of Judah, and its suburbs around it* is given to Aaron's sons as *the cities of refuge,
+Hebron*, while *the fields of the city, and its villages, they gave to Caleb the son of Jephunneh*
+(6:55–56) — dropping Joshua 21:11's *Kiriath Arba, named after the father of Anak* and retaining
+[[Caleb (son of Jephunneh)]] explicitly (contrasting with 2:42–43's Caleb son of Hezron). See
+[[The Sons of Aaron and Their Cities]],
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]],
+and [[Caleb and Hebron - Numbers 13, Joshua 14-15, and Judges 1]]. Source: stored WEB Joshua
+21:11–13; 1 Chronicles 2:42–43; 6:54–57.
+
 ### *Born to him in Hebron* — 1 Chronicles 3:1–4
 
 *These were the sons of David, who were born to him in Hebron … six were born to him in Hebron; and he reigned there
@@ -318,6 +330,9 @@ Absalom launches his revolt from it (15:7–10). It is also named as one of the 
   of Hezron.
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–4; six sons born in Hebron; *he reigned there seven
   years and six months*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:55–57; *Hebron in the land of Judah*
+  given with its suburbs to Aaron's sons as *the cities of refuge*, while its fields and villages
+  go to [[Caleb (son of Jephunneh)]].
 
 ## Related places
 

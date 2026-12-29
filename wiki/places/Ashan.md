@@ -19,17 +19,22 @@ Simeon's list in 19:7 also names Ashan; see [[Simeon's Lot Within Judah - Joshua
 
 Source: stored WEB Joshua 15:20–63. No modern site is assigned.
 
-### In Simeon's five cities — 1 Chronicles 4:32
+### In 1 Chronicles 4:32 and 6:59
 
 Listed fifth among Simeon's *five cities* (*Etam, Ain, Rimmon, Tochen, and Ashan*, 1 Chronicles
-4:32), matching Joshua 19:7 (and later a Levitical city in 1 Chronicles 6:59, WEB checked). See
-[[The Sons of Simeon]] and [[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB
-1 Chronicles 4:32.
+4:32), matching Joshua 19:7. In 1 Chronicles 6:59, *Ashan with its suburbs* is allotted to the sons
+of Aaron, standing in the parallel slot where Joshua 21:16 reads [[Ain (Negev)]] (recorded without
+silently equating the two towns). See [[The Sons of Simeon]],
+[[The Sons of Aaron and Their Cities]], [[Simeon's Lot Within Judah - Joshua 15 and 19]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:16; 1 Chronicles 4:32; 6:59.
 
 ## Appears in
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Sons of Simeon]] — 1 Chronicles 4:32; fifth of Simeon's five cities.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:59; allotted with its suburbs to Aaron's
+  sons (in [[Ain (Negev)]]'s slot of Joshua 21:16).
 
 ## Related places
 - [[Ether]] · [[Iphtah]] — listed beside it (15:42).

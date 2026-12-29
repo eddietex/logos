@@ -13,11 +13,13 @@ The second of the three Philistine raiding companies from [[Michmash]] *turned t
 western descent from the Benjamin plateau and the road of Joshua's pursuit from Gibeon (Joshua 10:10–11). Upper and
 lower are not distinguished. See [[No Smith in Israel]]. Source: stored WEB 1 Samuel 13:18.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:68
 
-Allocated with its suburbs from Ephraim to the remaining Kohathites (21:22).  This verse does not specify upper or lower Beth Horon.
+Allocated with its suburbs from Ephraim to the remaining Kohathites (Joshua 21:22; repeated in
+1 Chronicles 6:68). Neither verse specifies upper or lower Beth Horon.
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:68.
 
 ### Benjamin’s inheritance — Joshua 18:11–28
 
@@ -47,6 +49,8 @@ Source: stored WEB Joshua 16:3; 1 Kings 9:17. WEB 2 Chronicles 8:5 checked at bi
 
 - [[No Smith in Israel]] — 1 Samuel 13:18.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:68; allotted with its suburbs from
+  Ephraim to the rest of Kohath.
 - [[The Inheritance of Benjamin]] — Joshua 18:11–28.
 - [[The Inheritance of Ephraim]] — Joshua 16:1–10.
 

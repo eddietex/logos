@@ -30,10 +30,22 @@ Named in Issachar’s border and city register (18–23), totaling sixteen citie
 
 Source: stored WEB Joshua 19:1–23. No precise modern site is assigned.
 
+### Levitical city from Zebulun — 1 Chronicles 6:77
+
+*To the rest of the Levites, the sons of Merari, were given, out of the tribe of Zebulun, Rimmono
+with its suburbs, Tabor with its suburbs* (6:77). Where Joshua 19:22 placed Tabor on Issachar's
+border and Joshua 21:34–35 listed four Merarite cities from Zebulun (*Jokneam, Kartah, Dimnah,
+Nahalal*) without naming Tabor, Chronicles names only two Zebulun cities (*Rimmono* and *Tabor*).
+See [[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 19:22; 21:34–35; 1 Chronicles 6:77.
+
 ## Appears in
 - [[Ephraim, Succoth, and Penuel]] — Judges 8:18; where Zebah and Zalmunna had killed Gideon's brothers.
 - [[Deborah and Barak]] — Judges 4:6, 12, 14; Barak's army gathers on *Mount Tabor* and comes down from it.
 - [[The Lots of Simeon, Zebulun, and Issachar]] — Joshua 19:1–23.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:77; allotted from Zebulun to Merari
+  alongside *Rimmono*.
 
 ## Related places
 - [[Kishon]] — where Sisera's chariots wait below (Judges 4:7, 13).

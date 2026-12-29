@@ -159,9 +159,9 @@ See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 fed the king's household for *a month in the year* (4:7). See [[Solomon's Officials and Provisions]]. Source: stored WEB
 1 Kings 4:7, 16.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 6
 
-Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given at 7:30–40 (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is given at 7:30–40 (not yet ingested). In 6:62, 74–75 Asher supplies four cities to the sons of Gershom (*Mashal, Abdon, Hukok, Rehob*, shifting Joshua 21:30–31's *Mishal* and *Helkath*). See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], and [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 6:62, 74–75. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -253,6 +253,8 @@ Named twelfth and last of *the sons of Israel* (2:1–2), in Chronicles' own ord
 - [[The Song of Deborah]] — Judges 5:17; sits still *at the haven of the sea*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:16; a provisioning district under one of the twelve officers.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; twelfth and last of the twelve.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 74–75; supplies *Mashal, Abdon,
+  Hukok, and Rehob* to Gershom.
 
 ## Related people
 

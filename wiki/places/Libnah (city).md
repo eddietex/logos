@@ -7,11 +7,13 @@ tags: [place]
 
 ## Overview
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:57
 
-Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (21:13).
+Allocated with its suburbs from Judah and Simeon to Aaron’s descendants (Joshua 21:13; repeated in
+1 Chronicles 6:57).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:57.
 
 ### Judah’s cities — Joshua 15:20–63
 
@@ -59,6 +61,8 @@ named in a king of Judah's opening frame; both kings whose mother came from it w
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:57; allotted with its suburbs to Aaron's
+  sons.
 - [[The Cities of Judah]] — Joshua 15:20–63.
 - [[The Southern Cities Taken]] — Joshua 10:28–43.
 - [[The Kings Struck Down]] — Joshua 12:1–24; its king counted.

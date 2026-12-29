@@ -1524,6 +1524,17 @@ direct agent removing Judah and Jerusalem. See [[The High Priests from Levi to t
 [[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB
 1 Chronicles 5:26; 6:15.
 
+### Levi's dwelling places across Israel — 1 Chronicles 6:54–81
+
+Chronicles closes Levi's chapter by cataloging *their dwelling places according to their
+encampments in their borders* — Levitical cities with surrounding suburbs across the tribes,
+opening with Aaron's first lot at [[Hebron]] while expressly reserving *the fields of the city,
+and its villages* to [[Caleb (son of Jephunneh)]] (6:54–56). Keeping Joshua 21's four subtotals
+summing to 48 (13 + 10 + 13 + 12, 6:60–63), Chronicles names 42 cities and drops Dan entirely
+(6:61, 69). See [[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:54–81; Joshua 21:1–42.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2055,6 +2066,9 @@ direct agent removing Judah and Jerusalem. See [[The High Priests from Levi to t
   Sharon, and Hermon held *until the captivity*, then exile to Halah, Habor, Hara, and Gozan *to this day*.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *Jehozadak went into captivity,
   when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81; *their dwelling places according to
+  their encampments in their borders* (48 stated, 42 named), with Hebron's fields and villages
+  reserved to [[Caleb (son of Jephunneh)]] (6:56).
 
 ## Related themes
 

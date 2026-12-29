@@ -7,6 +7,12 @@ tags: [place]
 
 ## Overview
 
+### Levitical cities — 1 Chronicles 6:78
+
+Reuben's Merarite cities are introduced as *beyond the Jordan at Jericho, on the east side of the
+Jordan* (1 Chronicles 6:78), echoing Joshua 20:8's wording (absent from Joshua 21:36). See
+[[The Sons of Aaron and Their Cities]]. Source: stored WEB Joshua 20:8; 1 Chronicles 6:78.
+
 ### *Absalom passed over the Jordan* — 2 Samuel 17:22, 24
 
 David's people cross in the night, *there lacked not one* (17:22), and Absalom follows, *he and all the men of Israel
@@ -612,6 +618,8 @@ Here: the boundary from which the loss is measured.
 - [[The Lepers and the Lifting of the Siege]] — 2 Kings 7:15; *They went after them to the Jordan*; the path *full of
   garments and equipment*.
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:33; taken by Hazael in Jehu's reign.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:78; *beyond the Jordan at Jericho, on the
+  east side of the Jordan*.
 
 ## Related places
 

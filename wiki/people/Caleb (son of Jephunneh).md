@@ -131,7 +131,7 @@ readers take that as the name's meaning and some look for another derivation; bo
 neither is in the text. *Jephunneh* (*yəpunneh*) occurs only for his father and a later Asherite by
 the tags (1 Chronicles 7:38). The father has no page of his own, since he is only a patronymic.
 
-## In 1 Chronicles 2 and 4
+## In 1 Chronicles 2, 4, and 6
 
 1 Chronicles 2:18–55 is now ingested. It gives the son of Hezron, not this Caleb, a register of the towns this Caleb's
 story is set in — *Mareshah the father of Hebron*, Mesha *the father of Ziph*, Maon *the father of Beth Zur*, *Shaaph
@@ -142,10 +142,13 @@ a man who was this Caleb's contemporary at Sinai.
 1 Chronicles 4:15 is now ingested: *The sons of Caleb the son of Jephunneh: Iru, Elah, and Naam. The son of Elah:
 Kenaz.* Chronicles sets him inside Judah's register directly after *The sons of Kenaz: Othniel and Seraiah* (4:13),
 omits the epithet *the Kenizzite* and any explicit link to Judah's sons above, and assigns him three sons and a
-grandson Kenaz, with no daughter Achsah. The paragraph *Two Calebs, or one* above stands; the evidence both ways is
+grandson Kenaz, with no daughter Achsah. 1 Chronicles 6:55–56 then names him explicitly a second time in the book:
+while Aaron's sons receive Hebron and its suburbs, *the fields of the city, and its villages, they gave to Caleb the
+son of Jephunneh* (matching Joshua 21:12). The paragraph *Two Calebs, or one* above stands; the evidence both ways is
 recorded on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the wiki keeps two pages. See
-[[The Clans of Hezron]] and [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles 2:18–55;
-4:13–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+[[The Clans of Hezron]], [[The Clans of Judah and the Prayer of Jabez]], and
+[[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:18–55; 4:13–15; 6:55–56.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -187,6 +190,8 @@ recorded on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]], and the
   in the line of Caleb son of Hezron.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:15; *The sons of Caleb the son of Jephunneh: Iru,
   Elah, and Naam. The son of Elah: Kenaz.*
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:56; *the fields of the city, and its villages, they gave to
+  Caleb the son of Jephunneh* at Hebron.
 
 ## Related people
 

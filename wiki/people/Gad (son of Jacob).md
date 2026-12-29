@@ -219,7 +219,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
-## In 1 Chronicles 2 and 5
+## In 1 Chronicles 2, 5, and 6
 
 Named eleventh of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve. See
 [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -232,11 +232,12 @@ Deuteronomy 3:10, 13 and Joshua 13:11, 30, which assign Bashan and Salecah to ha
 of Jotham king of Judah, and in the days of Jeroboam king of Israel* (5:17, flagged chronological tension against
 2 Kings 14–15). Together with Reuben and half-Manasseh, *the Gadites* cry to God and defeat [[The Hagrites]], *Jetur*,
 *Naphish*, and *Nodab* (5:18–22), then trespass into idolatry and are carried away by Pul and Tilgath Pilneser to
-[[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). See
-[[Reuben, Gad, and the Half-Tribe of Manasseh]],
+[[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day* (5:25–26). In 6:63, 80–81 *the tribe of Gad* supplies four cities to the sons of Merari (*Ramoth in Gilead,
+Mahanaim, Heshbon, Jazer*, matching Joshua 21:38–39 without Ramoth's refuge label). See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]],
 [[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]], and
 [[In the Days of Jeroboam the Son of Joash - 2 Kings 14.25, Hosea 1.1, and Amos 1.1]]. Source: stored WEB 1 Chronicles
-2:1–17; 5:11–26.
+2:1–17; 5:11–26; 6:63, 80–81.
 
 ## Timeline / key events
 
@@ -342,6 +343,8 @@ of Jotham king of Judah, and in the days of Jeroboam king of Israel* (5:17, flag
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; eleventh of the twelve.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:11–26; Bashan/Gilead/Sharon register omitting
   patriarchal sons; enrolled under Jotham and Jeroboam; victory over the Hagrites; trespass and Assyrian exile.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 80–81; supplies *Ramoth in Gilead,
+  Mahanaim, Heshbon, and Jazer* to Merari.
 
 ## Related people
 

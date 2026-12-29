@@ -818,6 +818,21 @@ parallel descending and ascending pedigrees (*Joah*/*Ethan*, *Iddo*/*Adaiah*, *J
 of Heman's central lineage (6:38). See [[The Levites and the Singers]]. Source: stored WEB
 1 Chronicles 6:1, 16–48; 15:17; Exodus 6:24; 1 Samuel 1:1.
 
+### Sixteen city-name divergences and homonyms across tribes — 1 Chronicles 6:54–81
+
+Chronicles' parallel to Joshua 21 retains *Gershom* for *Gershon* (6:62, 71) and shifts sixteen
+city names against Joshua 21:13–39 (*Hilen*/*Holon*, *Ashan*/*Ain*, *Allemeth*/*Almon*,
+*Jokmeam*/*Kibzaim*, *Aner*/*Taanach*, *Bileam*/*Gath Rimmon* [resolving Joshua 21:25's duplicate],
+*Ashtaroth*/*Be Eshterah*, *Kedesh*/*Kishion*, *Ramoth*/*Jarmuth*, *Anem*/*En Gannim*,
+*Mashal*/*Mishal*, *Hukok*/*Helkath*, *Hammon*/*Hammothdor*, *Kiriathaim*/*Kartan*,
+*Rimmono*/*Dimnah* [alongside *Tabor*], and *Jahzah*/*Jahaz*). Several Chronicles spellings create
+homonyms with other biblical towns or persons (*Kedesh* in Issachar vs. Naphtali; *Ramoth* in
+Issachar vs. Gilead; *Hammon* in Naphtali vs. Asher; *Kiriathaim* in Naphtali vs. Reuben; *Hukok*
+in Asher vs. Naphtali's *Hukkok*; *Aner* in Manasseh vs. Abram's Amorite ally). See
+[[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:13–39; 1 Chronicles 6:54–81.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1073,6 +1088,9 @@ of Heman's central lineage (6:38). See [[The Levites and the Singers]]. Source: 
   thirteen princes *mentioned by name* and *written by name*.
 - [[The Levites and the Singers]] — 1 Chronicles 6:16–48; *Gershom* for *Gershon*, spelling shifts
   across parallel descending/ascending pedigrees and 1 Samuel 1:1, and *Israel* alone at 6:38.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81; *Gershom* retained; sixteen
+  city-name divergences against Joshua 21 and cross-tribal homonyms (*Kedesh*, *Ramoth*, *Hammon*,
+  *Kiriathaim*, *Hukok*, *Aner*).
 
 ## Related themes
 

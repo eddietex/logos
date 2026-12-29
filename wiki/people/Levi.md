@@ -316,12 +316,16 @@ of *the service of song in Yahweh's house, after the ark came to rest there* (6:
 three ascending pedigrees of the chief singers — Kohathite [[Heman (son of Joel)]] (carried back to
 *Levi, the son of Israel*, 6:38), Gershonite [[Asaph (son of Berechiah)]] on his right hand (6:43),
 and Merarite [[Ethan (son of Kishi)]] on the left hand (6:47) — closing with the wider Levitical
-mandate for *all the service of the tabernacle of God's house* (6:48). See
+mandate for *all the service of the tabernacle of God's house* (6:48). The chapter closes with Aaron's exclusive altar and atonement duties under *Moses the servant of
+God* (6:49), a condensed Eleazarite chain stopping at Ahimaaz (6:50–53), and the Levitical cities
+across Israel's tribes (6:54–81; 48 stated across the four lots, 42 named, Dan omitted). See
 [[The High Priests from Levi to the Exile]], [[The Levites and the Singers]],
+[[The Sons of Aaron and Their Cities]],
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]],
 and [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]]. Source: stored WEB 1
-Chronicles 2:1–17; 6:1–48.
+Chronicles 2:1–17; 6:1–81.
 
 ## Timeline / key events
 
@@ -476,6 +480,8 @@ Chronicles 2:1–17; 6:1–48.
 - [[The Levites and the Singers]] — 1 Chronicles 6:16, 19, 38, 43, 47–48; three houses restated,
   all three chief singers' lineages anchored in him (*the son of Levi, the son of Israel*, 6:38),
   and *their brothers the Levites* appointed over the tabernacle's service.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:64, 77; *The children of Israel gave to the
+  Levites the cities with their suburbs* (48 stated across the four houses, 42 named).
 
 ## Related people
 

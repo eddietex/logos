@@ -319,7 +319,7 @@ Moses gave, described in the words of the gift (Deuteronomy 3:12). See [[Jehu De
 [[The Two and a Half Tribes - Numbers 32, Deuteronomy 3, and Joshua 1, 4, 22]]. Source: stored WEB Deuteronomy 3:12;
 2 Kings 10:32–33.
 
-## In 1 Chronicles 2 and 5
+## In 1 Chronicles 2, 5, and 6
 
 Named first of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, as in every list since Genesis
 35:23. See [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -335,9 +335,13 @@ wilderness from the river Euphrates* for their livestock in [[Gilead]], and take
 days of Saul* (5:7–10). With Gad and half-Manasseh, Reuben fields 44,760 men, cries to God and wins a huge victory over
 the Hagrites, Jetur, Naphish, and Nodab *because the war was of God* (5:18–22), then trespasses into idolatry and is
 carried away by Pul and Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *the river of Gozan*, *to this day*
-(5:25–26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]],
+(5:25–26). In 6:63, 78–79 *the tribe of Reuben* supplies four cities *beyond the Jordan at Jericho, on the
+east side of the Jordan* to the sons of Merari (*Bezer in the wilderness, Jahzah, Kedemoth,
+Mephaath*, matching Joshua 21:36–37 with *Jahzah* for *Jahaz* and echoing Joshua 20:8). See
+[[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The Sons of Aaron and Their Cities]],
 [[Two Tribes in Place of One - The Adoption of Ephraim and Manasseh]], and
-[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles 2:1–17; 5:1–26.
+[[The Spirit of Pul - 2 Kings 15.19-29 and 1 Chronicles 5.26]]. Source: stored WEB 1 Chronicles
+2:1–17; 5:1–26; 6:63, 78–79.
 
 ## Timeline / key events
 
@@ -490,6 +494,8 @@ carried away by Pul and Tilgath Pilneser to [[Halah]], [[Habor]], *Hara*, and *t
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–10, 18–26; birthright transferred to Joseph's
   sons; four sons; prince Beerah deported; pasturelands to the Euphrates; victory over the Hagrites; trespass and
   Assyrian captivity.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 78–79; supplies *Bezer in the
+  wilderness, Jahzah, Kedemoth, and Mephaath* to Merari.
 
 ## Related people
 

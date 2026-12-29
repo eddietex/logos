@@ -7,11 +7,16 @@ tags: [place]
 
 ## Overview
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:80
 
-Allocated with its suburbs from Gad to Merari’s descendants (21:38).
+Allocated with its suburbs from Gad to Merari’s descendants as *Ramoth in Gilead*, a city of refuge
+(Joshua 21:38). Repeated as *Ramoth in Gilead with its suburbs* in 1 Chronicles 6:80, where the
+refuge label is dropped. Kept distinct from the homonymous *Ramoth* in Issachar seven verses
+earlier (1 Chronicles 6:73, standing in [[Jarmuth (Issachar)]]'s slot of Joshua 21:29).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:73, 80.
 
 ### Refuge cities appointed — Joshua 20:1–9
 
@@ -75,6 +80,8 @@ See [[Jehu Anointed King]]. Source: stored WEB 1 Kings 22:20; 2 Kings 9:1–15.
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:80 (*Ramoth in Gilead*, refuge label
+  omitted; distinct from Issachar's *Ramoth* at 6:73).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Three Cities Beyond the Jordan]] — Deuteronomy 4:41–43.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:13; *Ramoth Gilead*, Ben Geber's seat.

@@ -1057,6 +1057,13 @@ God's house* (6:48). Portable carrying yields to settled liturgical praise. See
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 6:31–32, 48.
 
+### Both altars and the most holy place — 1 Chronicles 6:49
+
+Immediately after *the tabernacle of God's house* (6:48), 6:49 maps the sanctuary's three inner
+sacred zones exclusively onto Aaron and his sons: *the altar of burnt offering*, *the altar of
+incense*, and *all the work of the most holy place* *to make atonement for Israel*. See
+[[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 6:48–49.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1254,6 +1261,8 @@ Source: stored WEB 1 Chronicles 6:31–32, 48.
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 48; *after the ark came to rest*,
   ministering *before the tabernacle of the Tent of Meeting, until Solomon had built Yahweh's house
   in Jerusalem*, and *the tabernacle of God's house*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; Aaron's exclusive ministry at *the
+  altar of burnt offering*, *the altar of incense*, and *the most holy place*.
 
 ## Related themes
 

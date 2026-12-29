@@ -8,6 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81.
 
 - [[The Levitical Cities and the Cities of Refuge]] — Numbers 35:1–34.
 
@@ -36,11 +37,17 @@ tags: [connection]
 
 ## Analysis
 
-### The Levitical allocation — Joshua 21:1–42
+### The Levitical allocation — Joshua 21:1–42 and 1 Chronicles 6:54–81
 
-Joshua 21:1–42 now reports the allocation of forty-eight cities and their suburbs. This reinforces the correction of the older absolute-propertylessness claims retained below: no territorial share is not no property. Caleb retains fields and villages at Hebron (12), while priests receive the city and suburbs (13).
+Joshua 21:1–42 now reports the allocation of forty-eight cities and their suburbs, and
+1 Chronicles 6:54–81 preserves the parallel register of *their dwelling places according to their
+encampments in their borders* (48 stated across the four lots, 42 named). This reinforces the
+correction of the older absolute-propertylessness claims retained below: no territorial share is
+not no property. Both Joshua 21:12 and 1 Chronicles 6:56 expressly record that [[Caleb (son of Jephunneh)]]
+retains Hebron's fields and villages while Aaron's sons receive the city and suburbs. See
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
 
-Source: stored WEB Joshua 14:13–14; 21:1–42.
+Source: stored WEB Joshua 14:13–14; 21:1–42; 1 Chronicles 6:54–81.
 
 ### Deuteronomy 18:1–8 now ingested
 

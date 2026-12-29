@@ -7,9 +7,11 @@ tags: [place]
 
 ## Overview
 
-Reached by Naphtali’s westward border from Aznoth Tabor (34).
+Reached by Naphtali’s westward border from Aznoth Tabor (Joshua 19:34). Kept distinct from
+*Hukok* in Asher (1 Chronicles 6:75, standing in [[Helkath]]'s parallel slot from Joshua 21:31)
+without assuming the two are the same site. See [[The Sons of Aaron and Their Cities]].
 
-Source: stored WEB Joshua 19:24–48. No precise modern site is assigned.
+Source: stored WEB Joshua 19:24–48; 1 Chronicles 6:75. No precise modern site is assigned.
 
 ## Appears in
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.

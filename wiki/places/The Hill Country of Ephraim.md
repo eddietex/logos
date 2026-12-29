@@ -93,11 +93,13 @@ Shechem, where Joseph's bones are buried (32), is also in this hill country (20:
 
 See [[The Burials of Joshua, Joseph, and Eleazar]]. Source: stored WEB Joshua 24:29–33; comparisons as cited.
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:67
 
-Shechem, the refuge supplied by Ephraim, is located here (21).
+Shechem, the refuge supplied by Ephraim, is located here (Joshua 21:21; repeated as *Shechem in the
+hill country of Ephraim with its suburbs* in 1 Chronicles 6:67).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:67.
 
 ### Joshua’s own inheritance — Joshua 19:49–51
 
@@ -150,6 +152,8 @@ Judges 4:5; 2 Kings 2:3; 5:22.
 - [[Another Generation Arose]] — Judges 2:9; Joshua's grave at Timnath Heres.
 - [[The Burials of Joshua, Joseph, and Eleazar]] — Joshua 24:29–33; Joshua's and Eleazar's graves (30, 33).
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:67; *Shechem in the hill country of
+  Ephraim*.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 
 - [[The Children of Joseph Ask for More]] — Joshua 17:14–18.

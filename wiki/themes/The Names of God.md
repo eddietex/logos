@@ -502,6 +502,16 @@ worship — *Yahweh's house* in both 6:31 and 6:32 (its third and fourth occurre
 — paired with *God's house* (*the tabernacle of God's house*, 6:48) at the close of the Levitical
 singers' register. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:31–32, 48.
 
+### *Moses the servant of God* — 1 Chronicles 6:49
+
+Immediately after *the tabernacle of God's house* (6:48), 6:49 introduces *Moses the servant of
+God* — the first occurrence of that exact title in the Bible (where Deuteronomy–Kings use *Moses
+the servant of Yahweh*, later echoed in 2 Chronicles 24:9; Nehemiah 10:29; Daniel 9:11; Revelation
+15:3). *God* in 6:49 is the only divine name in all thirty-three verses of 6:49–81; *Yahweh* does
+not appear once (contrast Joshua 21:2, 3, 8). See [[The Sons of Aaron and Their Cities]] and
+[[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]].
+Source: stored WEB 1 Chronicles 6:48–81; Joshua 21:2–8.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -769,6 +779,8 @@ singers' register. See [[The Levites and the Singers]]. Source: stored WEB 1 Chr
   verses (second time in 1 Chronicles after 2:3), both times in divine judgment.
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 48; *Yahweh's house* twice in worship
   (third and fourth uses of *Yahweh* in 1 Chronicles), paired with *God's house*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *Moses the servant of God* (first
+  occurrence in Scripture), the sole divine name across 6:49–81 (*Yahweh* absent).
 
 ## Related themes
 

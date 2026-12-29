@@ -10,6 +10,7 @@ tags: [connection]
 - [[The Division of the Land Begins]] — Joshua 14:1–5.
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54–81.
 
 ## Analysis
 
@@ -28,7 +29,16 @@ occupied by Levites. Gezer’s surviving Canaanites in Joshua 16:10 and Manasseh
 inhabitants in 17:11–13 remain relevant. Nor does the list explain Numbers 35’s two different
 measurements for the surrounding land: Joshua supplies no new dimensions.
 
-Source: stored WEB Numbers 35:1–8; Joshua 14:1–5; 16:10; 17:11–13; 20:1–9; 21:1–42.
+1 Chronicles 6:54–81 transmits the parallel Levitical city list without Joshua 21's Shiloh
+petition, Mosaic-command frame, or forty-eight-city grand-total verse. It moves Aaron's detailed
+cities to the front (6:54–60), keeps the four subtotals that sum to forty-eight (13 + 10 + 13 + 12,
+6:60–63), yet names only forty-two cities (dropping Dan's heading along with *Juttah*, *Gibeon*,
+*Elteke*, *Gibbethon*, and two Zebulun slots), shifts sixteen city names against Joshua 21, and
+retains refuge labels only for Hebron and Shechem (6:57, 67). See
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+
+Source: stored WEB Numbers 35:1–8; Joshua 14:1–5; 16:10; 17:11–13; 20:1–9; 21:1–42; 1 Chronicles
+6:54–81.
 
 ## Significance
 

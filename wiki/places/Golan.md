@@ -7,11 +7,15 @@ tags: [place]
 
 ## Overview
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:71
 
-Allocated with its suburbs from half-Manasseh in Bashan to Gershon’s descendants (21:27).
+Allocated with its suburbs from half-Manasseh in Bashan to Gershon’s descendants as a city of
+refuge (Joshua 21:27). Repeated as *Golan in Bashan with its suburbs* for the sons of Gershom in
+1 Chronicles 6:71, where the refuge designation is dropped.
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]], [[The Sons of Aaron and Their Cities]], and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 21:1–42; 1 Chronicles 6:71.
 
 ### Refuge cities appointed — Joshua 20:1–9
 
@@ -28,6 +32,8 @@ Source: stored WEB Deuteronomy 4:41–43.
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:71 (*Golan in Bashan*, refuge label
+  omitted).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Three Cities Beyond the Jordan]] — Deuteronomy 4:41–43.
 

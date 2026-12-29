@@ -25,10 +25,21 @@ by which the unknown ascent is placed. He dies at Megiddo, the other of Manasseh
 17:11; Judges 1:27). See [[Jehu Kills Joram and Ahaziah]] and [[The Ascent of Gur]]. Source: stored WEB Joshua 17:11;
 Judges 1:27; 2 Kings 9:27.
 
+### *Bileam* in Manasseh — 1 Chronicles 6:70
+
+1 Chronicles 6:70 assigns *Bileam with its suburbs* from half-Manasseh to the rest of the sons of
+Kohath, standing in the slot where Joshua 21:25 repeats [[Gath Rimmon]]. *Bileam* is widely treated
+as a spelling variant of Manasseh's *Ibleam* (reported without silently collapsing the two texts).
+See [[The Sons of Aaron and Their Cities]] and
+[[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB Joshua 17:11; 21:25; 1 Chronicles 6:70.
+
 ## Appears in
 - [[The Tribes That Did Not Drive Out]] — Judges 1:27; not driven out by Manasseh.
 - [[The Inheritance of Manasseh]] — Joshua 17:1–13.
 - [[Jehu Kills Joram and Ahaziah]] — 2 Kings 9:27; *the ascent of Gur, which is by Ibleam*.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:70 (*Bileam*, probable spelling variant
+  standing in Joshua 21:25's repeated [[Gath Rimmon]] slot).
 
 ## Related places
 - [[Dor]] · [[Taanach]] · [[Megiddo]]

@@ -168,7 +168,7 @@ In Reuben's camp, under Shelumiel son of Zurishaddai.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-## In 1 Chronicles 2 and 4
+## In 1 Chronicles 2, 4, and 6
 
 Named second of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is
 the first after Judah's, at 4:24–43 ([[The Sons of Simeon]]). See
@@ -186,10 +186,12 @@ holdings by David's reign, 4:34–43 shows Simeon still active as an identifiabl
 [[Hezekiah]]: thirteen named princes whose *fathers' houses increased greatly* expand for pasture to
 the entrance of [[Gedor]], displacing Hamite inhabitants and [[The Meunim]], and five hundred
 Simeonites under four sons of Ishi march to Mount Seir, strike *the remnant of the Amalekites who
-escaped*, and settle there *to this day* (4:42–43). God is not named in the twenty verses. See
-[[The Sons of Simeon]], [[Simeon's Lot Within Judah - Joshua 15 and 19]], and
+escaped*, and settle there *to this day* (4:42–43). God is not named in the twenty verses. At 6:65 *the tribe of the children of Simeon* is named alongside Judah and Benjamin as supplying
+cities by lot for Aaron's sons (matching Joshua 21:4, 9, moved after Aaron's detailed list). See
+[[The Sons of Simeon]], [[The Sons of Aaron and Their Cities]],
+[[Simeon's Lot Within Judah - Joshua 15 and 19]], and
 [[A Land Wide and Quiet - Judges 18 and 1 Chronicles 4.39-41]]. Source: stored WEB 1 Chronicles
-2:1–17; 4:24–43.
+2:1–17; 4:24–43; 6:65.
 
 ## Timeline / key events
 
@@ -309,6 +311,8 @@ escaped*, and settle there *to this day* (4:42–43). God is not named in the tw
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; second of the twelve.
 - [[The Sons of Simeon]] — 1 Chronicles 4:24–43; five sons, Shaul's line, cities *until David's
   reign*, pastoral expansion to Gedor under Hezekiah, and five hundred men at Mount Seir.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:65; tribal contributor of priestly cities
+  with Judah and Benjamin.
 
 ## Related people
 

@@ -127,7 +127,7 @@ Chronicles' high-priestly line, *Zadok … Ahimaaz … Azariah* (1 Chronicles 6:
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 20:25; 1 Kings 2:35; 4:2, 4; 1 Chronicles 6:8–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-### Eleazar's line to Zadok — 1 Chronicles 6:4–12
+### Eleazar's line to Zadok — 1 Chronicles 6:4–12 and 6:50–53
 
 1 Chronicles 6:4–8 is now ingested and sets Zadok explicitly inside [[Eleazar (son of Aaron)]]'s
 line through [[Phinehas (son of Eleazar)]]: *Eleazar → Phinehas → Abishua → Bukki → Uzzi →
@@ -137,9 +137,12 @@ register are flagged without harmonizing: the gloss *who executed the priest's o
 that Solomon built in Jerusalem* falls not on Zadok's grandson *Azariah* (6:9) but on a second
 *Azariah* two generations further down (6:10, against 1 Kings 4:2); and verses 11–12 repeat the
 exact three-name triplet *Amariah → Ahitub → Zadok* (6:7–8 and 6:11–12), while Ezra 7:3 omits the
-entire 6:7–10a segment (including this Zadok). See [[The High Priests from Levi to the Exile]] and
+entire 6:7–10a segment (including this Zadok). Verses 50–53 repeat the Eleazarite chain verbatim
+from Eleazar through *Zadok his son, and Ahimaaz his son* and stop at David's horizon before the
+Levitical cities. See [[The High Priests from Levi to the Exile]],
+[[The Sons of Aaron and Their Cities]], and
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:4–15; WEB Ezra 7:1–5 checked at bible-api.com
+Source: stored WEB 1 Chronicles 6:4–15, 50–53; WEB Ezra 7:1–5 checked at bible-api.com
 (`translation=web`), 2026-12-28.
 
 ## Timeline / key events
@@ -175,6 +178,8 @@ Source: stored WEB 1 Chronicles 6:4–15; WEB Ezra 7:1–5 checked at bible-api.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:8; placed in Eleazar's line (*Ahitub
   became the father of Zadok. Zadok became the father of Ahimaaz*), with a second *Ahitub → Zadok*
   pair at 6:11–12.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:53; *Zadok his son, and Ahimaaz his son*,
+  closing the repeated Eleazarite chain before the Levitical cities.
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

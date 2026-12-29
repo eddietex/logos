@@ -63,19 +63,24 @@ His sons take the tabernacle after Judah's camp has gone, alongside Merari's son
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–48
+### In 1 Chronicles 6:1–76
 
 Named first of *The sons of Levi: Gershon, Kohath, and Merari* (6:1) at the opening of the
-high-priestly genealogy, keeping the Pentateuch spelling *Gershon* before 6:16, 20, and 43 switch
-to *Gershom* (distinct from Moses' son [[Gershom]]). Verses 16–17 repeat his two sons *Libni and
-Shimei* (matching Exodus 6:17; Numbers 3:18; against *Ladan* in 1 Chronicles 23:7), verses 20–21
+high-priestly genealogy, keeping the Pentateuch spelling *Gershon* before 6:16, 20, 43, 62, and 71
+switch to *Gershom* (distinct from Moses' son [[Gershom]]). Verses 16–17 repeat his two sons *Libni
+and Shimei* (matching Exodus 6:17; Numbers 3:18; against *Ladan* in 1 Chronicles 23:7), verses 20–21
 trace a seven-name descending line through *Libni*, and verses 39–43 trace [[Asaph (son of Berechiah)]]
 *who stood on his right hand* fifteen names back to *Gershom, the son of Levi* — omitting *Libni*
 and placing *Shimei* between *Jahath* and *Zimmah*, alongside shifted intermediate names
 (*Joah*/*Ethan*, *Iddo*/*Adaiah*, *Jeatherai*/*Ethni*; internal tension recorded without
-harmonizing). See [[The High Priests from Levi to the Exile]], [[The Levites and the Singers]], and
-[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43; 23:7.
+harmonizing). In the Levitical city list (6:62, 71–76), *the sons of Gershom* are the only house
+whose named total matches its stated subtotal (13 of 13 from eastern Manasseh, Issachar, Asher, and
+Naphtali), with eight city-name shifts against Joshua 21:27–32. See
+[[The High Priests from Levi to the Exile]], [[The Levites and the Singers]],
+[[The Sons of Aaron and Their Cities]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43, 62, 71–76; 23:7.
 
 ## Timeline / key events
 
@@ -108,6 +113,8 @@ Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43; 23:7.
   with the Torah spelling *Gershon* (shifted to *Gershom* at 6:16).
 - [[The Levites and the Singers]] — 1 Chronicles 6:16–17, 20, 43; spelled *Gershom*; father of
   *Libni and Shimei*; ancestor of [[Asaph (son of Berechiah)]] on Heman's right hand.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:62, 71–76; spelled *Gershom*; thirteen
+  cities stated and all thirteen named from Manasseh in Bashan, Issachar, Asher, and Naphtali.
 
 ## Related people
 

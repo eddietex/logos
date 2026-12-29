@@ -367,9 +367,9 @@ war against Benjamin *my brother* (Judges 20:23). See [[The Kingdom Divided]]. S
 2 Chronicles 10:1–11:4 checked at bible-api.com (`translation=web`), 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 2026-12-11. Stored WEB Judges 20:23; 2 Samuel 20:1.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 6
 
-Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, His line is given twice, at 7:6–12 and at 8:1–40, the second leading to Saul (not yet ingested). See [[The Twelve Sons and the Lists That Reorder Them]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve, his line is given twice, at 7:6–12 and at 8:1–40, the second leading to Saul (not yet ingested). In 6:60, 65 Benjamin supplies priestly cities to Aaron's sons — three named (*Geba, Allemeth, Anathoth*, omitting Joshua 21:17's *Gibeon*, shifting *Almon* to *Allemeth*, and reversing the final pair), while 6:65 adds Benjamin to Joshua 21:9's Judah-and-Simeon notice. See [[The Twelve Sons and the Lists That Reorder Them]], [[The Sons of Israel and the Line to David]], and [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 6:60, 65. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -518,6 +518,8 @@ Named ninth of *the sons of Israel* (2:1–2), in Chronicles' own order of the t
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:18; a provisioning district under one of the twelve officers.
 - [[The Kingdom Divided]] — 1 Kings 12:21, 23; *all the house of Judah and the tribe of Benjamin*.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:1–2; ninth of the twelve.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:60, 65; supplies *Geba, Allemeth, and
+  Anathoth* to Aaron's sons (*Gibeon* omitted against Joshua 21:17).
 
 ## Related people
 

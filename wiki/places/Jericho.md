@@ -7,6 +7,13 @@ tags: [place]
 
 ## Overview
 
+### Levitical cities — 1 Chronicles 6:78
+
+Echoing Joshua 20:8 (absent from Joshua 21:36), 1 Chronicles 6:78 locates Reuben's four Merarite
+cities *beyond the Jordan at Jericho, on the east side of the Jordan*. Jericho serves purely as the
+opposite-bank geographical bearing. See [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 20:8; 1 Chronicles 6:78.
+
 ### *Wait at Jericho* — 2 Samuel 10:5
 
 David's envoys, half-shaved and in cut garments, are told *Wait at Jericho until your beards have grown, and then
@@ -307,6 +314,8 @@ plural construct before 3405 only Joshua 4:13; 5:10; 2 Kings 25:5; Jeremiah 39:5
 - [[Three Days Searched and Not Found - Joshua 2.22 and 2 Kings 2.17]]
 - [[A Land That Bereaves - Exodus 23.26, 2 Kings 2.19-21, and Ezekiel 36.13-14]]
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:5; *overtook him in the plains of Jericho*
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:78; *beyond the Jordan at Jericho*
+  locating Reuben's Merarite cities.
 
 ## Related places
 

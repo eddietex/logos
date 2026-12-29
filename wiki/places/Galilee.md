@@ -7,11 +7,13 @@ tags: [place]
 
 ## Overview
 
-### Levitical cities — Joshua 21:1–42
+### Levitical cities — Joshua 21:1–42 and 1 Chronicles 6:76
 
-Kedesh, the Naphtali refuge, is located here (32).
+Kedesh, the Naphtali refuge, is located here (Joshua 21:32; repeated as *Kedesh in Galilee with its
+suburbs* in 1 Chronicles 6:76, dropping the refuge label).
 
-See [[The Cities of the Levites]]. Source: stored WEB Joshua 21:1–42.
+See [[The Cities of the Levites]] and [[The Sons of Aaron and Their Cities]]. Source: stored WEB
+Joshua 21:1–42; 1 Chronicles 6:76.
 
 Joshua 20:7 locates Kedesh in Galilee, in the hill country of Naphtali, when setting it
 apart as a city of refuge. This notice supplies a regional location, not a boundary
@@ -38,6 +40,8 @@ the land of Naphtali; and he carried them captive to Assyria* (15:29). *Haggāl�
 ## Appears in
 
 - [[The Cities of the Levites]] — Joshua 21:1–42.
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:76; *Kedesh in Galilee* (refuge label
+  omitted).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Solomon's Cities, Forced Labor, and Fleet]] — 1 Kings 9:11; twenty cities given to Hiram.
 - [[Menahem, Pekahiah, and Pekah]] — 2 Kings 15:29; taken by Tiglath Pileser

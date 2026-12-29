@@ -14,6 +14,7 @@ tags: [connection]
 - [[Caleb Claims Hebron]] — Joshua 14:6–15, request, blessing, and grant (stored WEB).
 - [[Achsah Asks for Springs]] — Joshua 15:13–19; Caleb drives out the three (stored WEB, now ingested).
 - [[Judah's Conquests and Achsah's Springs]] — Judges 1:10, 20; Judah strikes them, and Hebron goes to Caleb (stored WEB, now ingested).
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:55–56; Hebron and its suburbs given to Aaron's sons, while *the fields of the city, and its villages, they gave to Caleb the son of Jephunneh* (stored WEB).
 
 ## Analysis
 
@@ -90,3 +91,14 @@ Tappuah, Rekem, and Shema* (2:42–43). The Caleb of this page is *the son of Je
 of Hezron* (2:18), *the brother of Jerahmeel*, and his register also holds Achsah (2:49). Whether the two are one is
 set out on [[Two Calebs - The Son of Hezron and the Son of Jephunneh]]. See [[The Clans of Hezron]]. Source: stored
 WEB 1 Chronicles 2:18–55. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+
+### 1 Chronicles 6:55–56 — *Caleb the son of Jephunneh* keeps Hebron's fields and villages
+
+Four chapters after linking Hebron to Caleb son of Hezron (2:42–43), Chronicles repeats Joshua
+21:11–12's property boundary at Hebron — dropping *Kiriath Arba, named after the father of Anak* —
+and explicitly names *Caleb the son of Jephunneh* (6:56, matching 4:15): Aaron's sons receive
+Hebron and its suburbs, *but the fields of the city, and its villages, they gave to Caleb the son
+of Jephunneh*. Chronicles thus preserves both Calebs in relation to Hebron without harmonizing
+them. See [[The Sons of Aaron and Their Cities]] and
+[[Two Calebs - The Son of Hezron and the Son of Jephunneh]]. Source: stored WEB Joshua 21:11–12;
+1 Chronicles 2:42–43; 4:15; 6:55–56.

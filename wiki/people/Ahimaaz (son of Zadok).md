@@ -59,14 +59,15 @@ carried news to David would be of an age to hold office under Solomon. **Not ide
 [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Kings 4:2, 15; 1 Chronicles 6:8–9.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-### In 1 Chronicles 6:8–9
+### In 1 Chronicles 6:8–9 and 6:53
 
 *Zadok became the father of Ahimaaz. Ahimaaz became the father of Azariah* (6:8–9). Chronicles sets
 Ahimaaz in the single-file Eleazarite high-priestly chain between [[Zadok (son of Ahitub)]] and the
-first *Azariah* (compare 1 Chronicles 6:53, where the shorter Aaronite list stops on Ahimaaz;
-Ezra 7:3 skips him along with five neighboring links). See [[The High Priests from Levi to the Exile]]
+first *Azariah*, and repeats the chain verbatim at 6:50–53 stopping on *and Ahimaaz his son* (6:53)
+at David's horizon before the Levitical cities (Ezra 7:3 skips him along with five neighboring
+links). See [[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]],
 and [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:8–9, 53.
+Source: stored WEB 1 Chronicles 6:8–9, 50–53.
 
 ## Timeline / key events
 - Sent back to Jerusalem with Zadok, to carry word to David — 2 Samuel 15:27, 36, [[David Flees Jerusalem]].
@@ -82,6 +83,8 @@ Source: stored WEB 1 Chronicles 6:8–9, 53.
 - [[Lifted Up His Hand Against the King - 2 Samuel 18.28, 20.21, and 1 Kings 11.26-27]]
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:8–9; *Zadok became the father of
   Ahimaaz. Ahimaaz became the father of Azariah.*
+- [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:53; *Zadok his son, and Ahimaaz his son*,
+  the final name of the condensed Eleazarite chain before the Levitical cities.
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people
