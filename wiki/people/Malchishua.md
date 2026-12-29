@@ -19,13 +19,26 @@ See [[Saul's Wars and Household]].
 Source: stored WEB 1 Samuel 14:49; 31:2. 1 Chronicles 8:33; 9:39 checked at bible-api.com (`translation=web`),
 2026-11-19. Hebrew WLC (OpenScriptures morphhb).
 
+### Second of Saul's four sons — 1 Chronicles 8:33
+
+In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33; repeated at 9:39),
+Malchishua stands **second** of Saul's four sons (*Jonathan, Malchishua, Abinadab, and Eshbaal*),
+ahead of [[Abinadab (son of Saul)]] — reversing their order in 1 Samuel 31:2 (*Jonathan, Abinadab,
+and Malchishua*) and omitting 1 Samuel 14:49's [[Ishvi (son of Saul)]]. See
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Source: stored WEB 1 Chronicles 8:33; 9:39; 1 Samuel 14:49; 31:2.
+
 ## Timeline / key events
 - Named third among Saul's sons — 1 Samuel 14:49.
 - Killed with Saul at Gilboa; buried at Jabesh under the tamarisk — 31:2, 12–13.
+- Listed second of Saul's four sons in Benjamin's genealogy — 1 Chronicles 8:33,
+  [[The Sons of Benjamin and the House of Saul]].
 
 ## Appears in
 - [[Saul's Wars and Household]] — 1 Samuel 14:49; third of Saul's three sons.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 12–13; killed on Gilboa with Jonathan and Abinadab; buried at Jabesh.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33; second of Saul's four sons
+  (ahead of Abinadab).
 
 ## Related people
 - [[Saul]] — his father

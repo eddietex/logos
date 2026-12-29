@@ -29,9 +29,12 @@ Ashbea (4:21) and the royal potters of Netaim and Gederah (4:23). See
 ### *Lod, and Ono, the valley of craftsmen* — Nehemiah 11:35 *(not yet ingested)*
 
 In the post-exilic list of Benjaminite settlements, Nehemiah 11:35 names *Lod, and Ono, the valley
-of craftsmen* (*gê haḥărāšîm*). Whether the valley beside Lod and Ono in the coastal plain is the
-same place whose founding clan Chronicles traces to Othniel's nephew Joab is widely assumed and
-reported here, though neither book cross-references the other. No modern site is assigned.
+of craftsmen* (*gê haḥărāšîm*) — pairing this valley with [[Lod]] and [[Ono]], the two western
+Benjamite towns whose building Chronicles credits to *Shemed* son of Elpaal (1 Chronicles 8:12,
+[[The Sons of Benjamin and the House of Saul]]). Whether the valley beside Lod and Ono in the
+coastal plain is the same place whose founding clan Chronicles traces to Othniel's nephew Joab is
+widely assumed and reported here, though neither book cross-references the other. No modern site is
+assigned.
 
 Source: stored WEB 1 Chronicles 4:13–14, 21, 23. WEB Nehemiah 11:35 checked at bible-api.com
 (`translation=web`), 2026-12-28.
@@ -45,6 +48,8 @@ Source: stored WEB 1 Chronicles 4:13–14, 21, 23. WEB Nehemiah 11:35 checked at
 
 - [[Gederah]] — another Judahite craft settlement in the same pericope (the royal potters of Netaim
   and Gederah, 4:23)
+- [[Lod]] and [[Ono]] — Benjamite towns paired with *the valley of craftsmen* in Nehemiah 11:35
+  (built by Shemed in 1 Chronicles 8:12)
 
 ## Events here
 

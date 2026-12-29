@@ -861,6 +861,25 @@ woman, *Aram*, *Bezer*, *Jephunneh*, *Hanniel*). See [[Ephraim and Asher]],
 [[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
 WEB 1 Chronicles 7:20–40.
 
+### *-Baal* names preserved, double *Gera*, and duplicate-register shifts — 1 Chronicles 8:1–40
+
+Benjamin's second genealogy ([[The Sons of Benjamin and the House of Saul]]) preserves three
+notable naming phenomena. First, where 2 Samuel consistently replaces *-baal* with *-bosheth*
+(*shame*), Chronicles retains ***Eshbaal*** ([[Ishbosheth]], 8:33) and ***Merib Baal***
+([[Mephibosheth (son of Jonathan)]], 8:34) right beside an ancestor simply named *Baal* (8:30;
+compare *Jerub-Baal* / *Jerubbesheth* and *Beeliada* / *Eliada*). Second, the list keeps raw
+internal irregularities and cross-gender/cross-nation homonyms: *Gera* appears twice among Bela's
+nine sons (8:3, 5), *Hushim* is a woman's name (8:8, 11, against Dan's son in Genesis 46:23),
+Shaharaim's Moab-born sons include *Mesha* and *Malcam* (8:9), Benjamite *Beriah* routing Gath
+(8:13) echoes [[Beriah (son of Ephraim)]] in 7:23, and Jerusalem heads include a male *Athaliah*
+and an *Elijah* (8:26–27). Third, verses 29–38 reappear one chapter later (9:35–44) with nine
+name/omission shifts (unnamed *father of Gibeon* vs. *Jeiel*; *Ner* and *Mikloth* absent at
+8:30–31; *Zecher*/*Zechariah*; *Shimeah*/*Shimeam*; *Tarea*/*Tahrea*; *Jehoaddah*/*Jarah*;
+*Raphah*/*Rephaiah*). See
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]]
+and [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Source: stored WEB 1 Chronicles 8:1–40; 9:35–44; 2 Samuel 2:8; 4:4; 11:21.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1125,6 +1144,9 @@ WEB 1 Chronicles 7:20–40.
 - [[Ephraim and Asher]] — 1 Chronicles 7:23–40; paternal sorrow-naming of [[Beriah (son of Ephraim)]],
   [[Uzzen Sheerah]] named for [[Sheerah]], *Joshua* (not *Hoshea*), *Naaran* and *Azzah*, *Serah*'s
   third mention, and Asherite name shifts (*Shomer*/*Shemer*, *Hotham*/*Helem*, *Ithran*/*Jether*).
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40; *-baal* forms (*Baal*,
+  *Eshbaal*, *Merib Baal*) kept against 2 Samuel's *-bosheth*, *Gera* twice, female *Hushim*,
+  *Mesha*/*Malcam*, male *Athaliah* and *Elijah*, and nine shifts against 9:35–44.
 
 ## Related themes
 

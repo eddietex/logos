@@ -527,6 +527,18 @@ Israel* in 4:10) or in the pedigree of [[Joshua (son of Nun)]] (7:25–27). Acro
 of 1 Chronicles 7, no divine name is spoken once. See [[Ephraim and Asher]]. Source: stored WEB
 1 Chronicles 7:1–40.
 
+### Eighty consecutive verses without a divine name — and *-baal* inside personal names — 1 Chronicles 8:1–40
+
+Neither *Yahweh* nor *God* appears once across the forty verses of 1 Chronicles 8
+([[The Sons of Benjamin and the House of Saul]]), extending Chronicles' silence on divine names
+across **eighty consecutive verses** (7:1–8:40, after *the servant of God* in 6:49). Yet divine
+elements saturate the personal names inside the roll — *-el* (*Elpaal*, *Michael*, *Eliel*,
+*Ishmael*), *-yah* (*Ahijah*, *Zebadiah*, *Hananiah*, *Elijah*, *Jehoaddah*, *Obadiah*), and
+notably *-baal* (*Baal*, *Eshbaal*, *Merib Baal*, 8:30, 33–34) preserved where 2 Samuel substitutes
+*-bosheth*. See
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]].
+Source: stored WEB 1 Chronicles 6:49; 7:1–8:40.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -800,6 +812,9 @@ of 1 Chronicles 7, no divine name is spoken once. See [[Ephraim and Asher]]. Sou
   appears across the nineteen verses.
 - [[Ephraim and Asher]] — 1 Chronicles 7:20–40; neither *Yahweh* nor *God* appears, leaving all
   forty verses of 1 Chronicles 7 without a divine name.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40; neither *Yahweh* nor *God*
+  appears (extending silence to 80 verses, 7:1–8:40), while personal names preserve *-el*, *-yah*,
+  and *-baal* (*Baal*, *Eshbaal*, *Merib Baal*).
 
 ## Related themes
 

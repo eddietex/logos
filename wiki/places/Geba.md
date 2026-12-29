@@ -87,6 +87,14 @@ Jerusalem* (Zechariah 14:10). See [[Josiah's Reform]] and [[Beersheba]]. Source:
 Kings 23:8. WEB Zechariah 14:10 checked at bible-api.com, 2026-12-14. Hebrew WLC (OpenScriptures morphhb), 2026-12-14:
 lemmas 1387 + 5704 + 884 consecutive only 2 Kings 23:8.
 
+### *Inhabitants of Geba, who were carried captive to Manahath* — 1 Chronicles 8:6–7
+
+In Benjamin's second genealogy ([[The Sons of Benjamin and the House of Saul]]), *the sons of Ehud*
+are *the heads of fathers' households of the inhabitants of Geba, who were carried captive to
+Manahath: Naaman, Ahijah, and Gera, who carried them captive; and he became the father of Uzza and
+Ahihud* (1 Chronicles 8:6–7). Neither the occasion of the removal nor *Gera*'s role in it is told
+anywhere else in Scripture. See [[Manahath]]. Source: stored WEB 1 Chronicles 8:6–7.
+
 ## Appears in
 
 - [[The War Against Benjamin]] — Judges 20:10 (Hebrew), 33; *Maareh Geba*.
@@ -100,6 +108,8 @@ lemmas 1387 + 5704 + 884 consecutive only 2 Kings 23:8.
 - [[David Defeats the Philistines in the Valley of Rephaim]] — 2 Samuel 5:25; *from Geba to Gezer*.
 - [[Abijam and Asa of Judah]] — 1 Kings 15:22; built by Asa from Ramah's stones.
 - [[Josiah's Reform]] — 2 Kings 23:8; *from Geba to Beersheba*
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:6; home of *the sons of Ehud*,
+  carried captive to [[Manahath]].
 
 ## Related places
 - [[Seneh]] — the crag *in front of Geba* (1 Samuel 14:5)
@@ -107,9 +117,12 @@ lemmas 1387 + 5704 + 884 consecutive only 2 Kings 23:8.
 - [[Gibeon]] — *from Gibeon* in the Chronicles parallel (1 Chronicles 14:16)
 - [[The Jordan]] — Benjamin’s eastern boundary.
 - [[Ramah]] · [[Mizpeh]] — 1 Kings 15:22
+- [[Manahath]] — destination of the removal from Geba (1 Chronicles 8:6)
 
 ## Events here
 - Named in Benjamin’s allotment; no separate conquest is narrated.
 - One end of David's pursuit of the Philistines — 2 Samuel 5:25
 - Built by Asa with the stones and timber of Ramah — 1 Kings 15:22
 - The northern limit of the high places Josiah defiles — 2 Kings 23:8
+- Benjamite household heads (*the sons of Ehud*) carried captive from here to [[Manahath]] —
+  1 Chronicles 8:6–7, [[The Sons of Benjamin and the House of Saul]]

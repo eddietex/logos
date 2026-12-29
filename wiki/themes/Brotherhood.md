@@ -612,6 +612,15 @@ follows, Chronicles preserves two named sisters (*Serah was their sister*, 7:30;
 sister*, 7:32) and links *Helem his brother* (7:35). See [[Ephraim and Asher]]. Source: stored WEB
 1 Chronicles 7:22, 30, 32, 35; Job 42:11.
 
+### Living *with their brothers in Jerusalem, near their brothers* — 1 Chronicles 8:32, 39
+
+In Benjamin's Gibeonite register ([[The Sons of Benjamin and the House of Saul]]), Mikloth and
+Shimeah's branch of Saul's clan *also lived with their brothers in Jerusalem, near their brothers*
+(8:32, repeated verbatim at 9:38) — doubling *brothers* to underscore kinship dwelling together in
+the shared capital. At the end of the chapter, Saul's surviving line splits across two brothers:
+*Azel* (six sons, 8:38) and *Eshek his brother* (father of *Ulam*, whose descendants number 150
+archers, 8:39–40). Source: stored WEB 1 Chronicles 8:32, 38–40; 9:38.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:9–10; *Is it well with you, my brother?*; *Joab and Abishai his brother*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–42; *our brothers the men of Judah*; *the king is a close
@@ -775,6 +784,9 @@ sister*, 7:32) and links *Helem his brother* (7:35). See [[Ephraim and Asher]]. 
 - [[Ahab's Wars with Ben Hadad]] — 1 Kings 20:32–33; *He is my brother*; *Your brother Ben Hadad*.
 - [[Ephraim and Asher]] — 1 Chronicles 7:22, 30, 32, 35; Ephraim's brothers come to comfort him in
   his mourning; Asher's sisters *Serah* and *Shua* remembered.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:32, 39; Mikloth's house lives
+  *with their brothers in Jerusalem, near their brothers*; *Eshek his brother* extends Saul's line
+  alongside Azel.
 
 ## Related themes
 

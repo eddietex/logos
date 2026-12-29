@@ -422,6 +422,16 @@ dominion* (WEB) and *to marry* (some translations read *who married in Moab*, re
 reported, keeping the WEB primary. See [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1 Chronicles
 4:22.
 
+### *Shaharaim became the father of children in the field of Moab* — 1 Chronicles 8:8–10
+
+In Benjamin's second genealogy ([[The Sons of Benjamin and the House of Saul]]), *Shaharaim became
+the father of children in the field of Moab, after he had sent them away. Hushim and Baara were his
+wives. By Hodesh his wife, he became the father of Jobab, Zibia, Mesha, Malcam, Jeuz, Shachia, and
+Mirmah* (1 Chronicles 8:8–10). *The field of Moab* echoes 1 Chronicles 1:46 and Ruth 1:1, and two
+of the seven sons born there carry Transjordanian names (*Mesha*, shared with the Moabite king in
+2 Kings 3:4, and *Malcam*, homonym of the Ammonite deity *Milcom*). Source: stored WEB 1 Chronicles
+1:46; 8:8–10; Ruth 1:1; 2 Kings 3:4.
+
 ## Appears in
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 7; Moabite wives; *Chemosh the abomination of Moab*.
 - [[David's Mighty Men]] — 2 Samuel 23:20; *the two sons of Ariel of Moab* (WEB; no *sons* in the Hebrew).
@@ -507,6 +517,8 @@ reported, keeping the WEB primary. See [[The Clans of Judah and the Prayer of Ja
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:46; *the field of Moab*, where Hadad son of Bedad struck Midian.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:22; *Joash, and Saraph, who had dominion in Moab*, in
   Shelah's ancient records.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:8; *the field of Moab*, where
+  Shaharaim fathers seven sons by Hodesh after sending away Hushim and Baara.
 
 ## Related places
 
@@ -533,6 +545,8 @@ reported, keeping the WEB primary. See [[The Clans of Judah and the Prayer of Ja
 - Elimelech's family sojourns there; Ruth marries into it — Ruth 1:1–4
 - David lodges his parents with its king while hunted by Saul — 1 Samuel 22:3–4, [[The Cave of Adullam]]
 - Mesha rebels against Israel after Ahab's death and commemorates it on the Mesha Stele — 2 Kings 3
+- Benjamite Shaharaim fathers seven sons by Hodesh *in the field of Moab* — 1 Chronicles 8:8–10,
+  [[The Sons of Benjamin and the House of Saul]]
 - Sentenced to the fate of Sodom — Zephaniah 2:9
 - Its *"mighty men"* sung as trembling at the news of the sea — Exodus 15:15
 - [[Ruth Clings to Naomi]] — Naomi hears of bread in Judah and leaves with her daughters-in-law; Orpah turns back, Ruth stays with Naomi (Ruth 1:6–18).

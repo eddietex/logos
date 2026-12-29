@@ -253,6 +253,20 @@ taken them from Beth Shan, and buries them *in the country of Benjamin in Zela, 
 [[The Gibeonites Avenged]] and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored
 WEB 1 Samuel 20:42; 31:10–13; 2 Samuel 1:23; 21:7, 12–14.
 
+### Ten generations through *Merib Baal* and *Micah* — 1 Chronicles 8:33–40
+
+In [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33–40; repeated through Azel in
+9:39–44), Jonathan stands first of Saul's four sons (*Jonathan, Malchishua, Abinadab, and
+Eshbaal*) and is the sole son whose posterity is traced: *The son of Jonathan was Merib Baal.
+Merib Baal became the father of Micah* (8:34), followed by ten generations down to *Azel*'s six
+sons and *Eshek* / *Ulam*'s 150 *mighty men of valor, archers* (8:35–40). Chronicles thereby supplies
+the genealogical sequel to Jonathan's covenant with David (*between my offspring and your
+offspring, forever*, 1 Samuel 20:42; kept in 2 Samuel 21:7) — closing on archers, echoing the bow
+of Jonathan (2 Samuel 1:22). See
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]]
+and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB
+1 Chronicles 8:33–40; 9:39–44; 1 Samuel 20:42; 2 Samuel 1:22; 21:7.
+
 ## Timeline / key events
 
 - Commands a thousand of Saul's three thousand at Gibeah of Benjamin — 1 Samuel 13:2.
@@ -274,6 +288,9 @@ WEB 1 Samuel 20:42; 31:10–13; 2 Samuel 1:23; 21:7, 12–14.
 - His son shown kindness *for Jonathan's sake*, given Saul's land, and seated at David's table — 2 Samuel 9:1–13.
 - His oath spares his son; his bones moved from Jabesh to the tomb of Kish in Zela — 2 Samuel 21:7, 12–14.
   [[The Gibeonites Avenged]]
+- First of Saul's four sons in Chronicles; father of *Merib Baal*, whose line continues ten
+  generations to Azel's six sons and Ulam's 150 archers — 1 Chronicles 8:33–40,
+  [[The Sons of Benjamin and the House of Saul]].
 
 ## Appears in
 - [[David's Kindness to Mephibosheth]] — 2 Samuel 9:1, 3, 6–7; the kindness shown *for Jonathan's sake*.
@@ -293,6 +310,8 @@ WEB 1 Samuel 20:42; 31:10–13; 2 Samuel 1:23; 21:7, 12–14.
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 6, 8, 12–13; killed on Gilboa with his father and brothers; buried at Jabesh.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:7, 12–14; *Yahweh's oath … between David and Jonathan*; his bones buried in
   the tomb of Kish.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33–34; first of Saul's four sons;
+  father of *Merib Baal* (*Mephibosheth*), anchoring a ten-generation Saulide lineage.
 
 ## Related people
 - [[Mephibosheth (son of Jonathan)]] — his son, lame from the age of five (2 Samuel 4:4), seated at David's table (9:13)

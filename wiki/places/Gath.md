@@ -141,17 +141,19 @@ invite and do not state; reported, not adopted. See [[The End of Joash's Reign]]
 Zephaniah 2:4; Zechariah 9:5–6 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13.
 
-### *The men of Gath who were born in the land* — 1 Chronicles 7:21
+### *The men of Gath who were born in the land* and Benjamite *Beriah* routing Gath — 1 Chronicles 7:21; 8:13
 
-Chronicles preserves a pre-monarchic incident found nowhere else in Scripture: in Ephraim's
-genealogy, *Ezer, and Elead, whom the men of Gath who were born in the land killed, because they
-came down to take away their livestock* (1 Chronicles 7:21). The clash — placed inside Ephraim's
-lifetime despite Genesis 41–50's Egyptian setting (flagged without harmonizing) — drives Ephraim to
-mourn many days and name his newborn son [[Beriah (son of Ephraim)]] *because there was trouble
-with his house* (7:22–23). One chapter later, a Benjamite *Beriah* and *Shema* of Aijalon *put to
-flight the inhabitants of Gath* (1 Chronicles 8:13), reversing the outcome under the same personal
-and city names (distinct Beriahs, not conflated). See [[Ephraim and Asher]]. Source: stored WEB
-1 Chronicles 7:21–23; 8:13.
+Chronicles preserves two paired pre-monarchic clashes with Gath found nowhere else in Scripture. In
+Ephraim's genealogy ([[Ephraim and Asher]]), *Ezer, and Elead, whom the men of Gath who were born
+in the land killed, because they came down to take away their livestock* (1 Chronicles 7:21) — a
+loss placed inside Ephraim's lifetime despite Genesis 41–50's Egyptian setting (flagged without
+harmonizing), prompting Ephraim to name his newborn son [[Beriah (son of Ephraim)]] *because there
+was trouble with his house* (7:22–23). One chapter later, in
+[[The Sons of Benjamin and the House of Saul]], a Benjamite *Beriah* and *Shema*, heads of
+[[Aijalon]], *put to flight the inhabitants of Gath* (1 Chronicles 8:13), reversing the defeat
+under the same personal and city names (distinct Beriahs, not conflated). See
+[[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. Source:
+stored WEB 1 Chronicles 7:21–23; 8:13.
 
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:39–41; *Achish, son of Maacah, king of Gath*; Shimei's slaves run there, and he
@@ -173,6 +175,8 @@ and city names (distinct Beriahs, not conflated). See [[Ephraim and Asher]]. Sou
 - [[The End of Joash's Reign]] — 2 Kings 12:17; *fought against Gath, and took it*.
 - [[Ephraim and Asher]] — 1 Chronicles 7:21; *the men of Gath who were born in the land* kill
   Ephraim's Ezer and Elead during a livestock raid.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:13; *Beriah* and *Shema* of
+  [[Aijalon]] *put to flight the inhabitants of Gath*.
 
 ## Related places
 - [[Ekron]] — where the ark is sent next (5:10).

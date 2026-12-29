@@ -16,11 +16,14 @@ the wall of Beth Shan, burn, and bury under the tamarisk (31:12–13). The name 
 *my father is noble* or *generous* (recalled, not checked against a lexicon), is the same as that of Jesse's second
 son and of the man of Kiriath Jearim who kept the ark, hence the qualifier.
 
-**Recorded, not resolved — the lists of Saul's sons.** The summary of Saul's reign names *Jonathan, Ishvi, and
-Malchishua* (14:49) and has no Abinadab. 1 Chronicles 8:33 names *Jonathan, Malchishua, Abinadab, and Eshbaal*
-(WEB checked at bible-api.com), and 1 Chronicles 10:2 repeats this chapter's three. Whether Abinadab is the Ishvi of
-14:49 under another name, or a son that list leaves out, the text does not say. See [[Ishvi (son of Saul)]] and
-[[The Death of Saul and His Sons]].
+**Recorded, not resolved — the lists of Saul's sons.** The summary of Saul's reign names *Jonathan,
+Ishvi, and Malchishua* (14:49) and has no Abinadab. In
+[[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33; repeated at 9:39), Chronicles
+names *Jonathan, Malchishua, Abinadab, and Eshbaal* (placing Abinadab third, after Malchishua), and
+1 Chronicles 10:2 repeats 1 Samuel 31:2's three slain sons. Whether Abinadab is the Ishvi of 14:49
+under another name, or a son that list leaves out, the text does not say. See
+[[Ishvi (son of Saul)]], [[The Death of Saul and His Sons]], and
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 
 Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 checked at bible-api.com
 (`translation=web`), 2026-11-30. Hebrew WLC (OpenScriptures morphhb), 2026-11-30.
@@ -29,9 +32,13 @@ Source: stored WEB 1 Samuel 14:49; 31:2, 6, 8, 12–13. 1 Chronicles 8:33; 10:2 
 - Killed by the Philistines on Gilboa with Jonathan and Malchishua — 1 Samuel 31:2.
 - Found among Saul's three sons the next day; body fastened to the wall of Beth Shan with his father's, recovered,
   burned, and buried at Jabesh — 31:8, 10–13.
+- Listed third of Saul's four sons in Benjamin's genealogy — 1 Chronicles 8:33,
+  [[The Sons of Benjamin and the House of Saul]].
 
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:2, 6, 8, 12–13; killed on Gilboa and buried at Jabesh.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33; third of Saul's four sons
+  (*Jonathan, Malchishua, Abinadab, and Eshbaal*).
 
 ## Related people
 - [[Saul]] — his father

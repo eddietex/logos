@@ -259,6 +259,17 @@ Sheerah* (standing beside Solomon's later fortification of Beth Horon in 1 Kings
 [[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]]. Source:
 stored WEB 1 Chronicles 7:24, 28–31; 1 Kings 9:17.
 
+### Building Ono and Lod, the father of Gibeon, and Benjamite Jerusalem — 1 Chronicles 8:12, 28–32
+
+One chapter after [[Sheerah]] builds lower and upper Beth Horon (7:24), Benjamin's genealogy
+credits *Shemed* son of Elpaal with building two neighboring western towns: *who built Ono and Lod,
+with its towns* (8:12; both [[Ono]] and [[Lod]] recur as post-exilic Benjamite centers in
+Ezra–Nehemiah beside [[Ge Harashim]]). The chapter then locates forty-eight Benjamite clan heads
+inside [[Jerusalem]] (*These lived in Jerusalem*, 8:28), names *the father of Gibeon* living in
+[[Gibeon]] (8:29), and adds that Mikloth's branch *also lived with their brothers in Jerusalem,
+near their brothers* (8:32). See [[The Sons of Benjamin and the House of Saul]]. Source: stored WEB
+1 Chronicles 7:24; 8:12, 28–32.
+
 ## Key passages
 
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–11; the stronghold of Zion taken and named *David's city*; built from the Millo inward.
@@ -322,6 +333,9 @@ stored WEB 1 Chronicles 7:24, 28–31; 1 Kings 9:17.
 - [[Ephraim and Asher]] — 1 Chronicles 7:24, 28–31; [[Sheerah]] builds lower and upper Beth Horon
   and [[Uzzen Sheerah]]; Joseph's nine settlement centers *and their towns*; *Malchiel … father of
   Birzaith*.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:12, 28–32; *Shemed* builds
+  [[Ono]] and [[Lod]] *with its towns*; Benjamite heads and Mikloth's house live in [[Jerusalem]];
+  *the father of Gibeon* in [[Gibeon]].
 
 ## Related themes
 

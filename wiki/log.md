@@ -43377,3 +43377,91 @@ Sources: stored WEB 1 Chronicles 1:38, 41; 2:3–10, 17, 41; 3:6, 8; 4:4–6, 9�
 5:16; 13:37; 1 Kings 4:11–12; 9:15–17; 12:25; 16:24; 2 Kings 12:21; 25:25; Job 42:11. 2 Chronicles
 8:5 cited as previously verified on [[Beth Horon]]. WLC and Septuagint were not consulted directly
 in this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 8.1-40 — The Sons of Benjamin and the House of Saul
+
+Unattended ingest (`/ingest auto`). Created passage page [[The Sons of Benjamin and the House of Saul]]
+(1 Chronicles 8:1–40). Created three new place pages: [[Manahath]], [[Ono]], and [[Lod]]. Created
+three new connection pages:
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]],
+and [[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. Updated
+three existing connection pages:
+[[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]],
+[[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]], and
+[[Shobal, Onam, and Manahath - Seir's Names in the Clans of Judah]]. Updated thirteen existing
+person pages: [[Benjamin]], [[Ehud]], [[Beriah (son of Ephraim)]], [[Ner]],
+[[Kish (father of Saul)]], [[Abiel (father of Kish)]], [[Saul]], [[Jonathan (son of Saul)]],
+[[Malchishua]], [[Abinadab (son of Saul)]], [[Ishbosheth]], [[Mephibosheth (son of Jonathan)]],
+and [[Mica (son of Mephibosheth)]]. Updated eight existing place pages: [[Geba]],
+[[Moab (place)]], [[Aijalon]], [[Gath]], [[Jerusalem]], [[Gibeon]], [[Gibeah (Benjamin)]], and
+[[Ge Harashim]]. Updated ten existing theme pages: [[Names and Naming]], [[Kingship and Empire]],
+[[City and Civilization]], [[Land and Sojourning]], [[War]], [[Marriage]], [[Brotherhood]],
+[[Hope]], [[Remembrance]], and [[The Names of God]]. Updated book page [[1 Chronicles]] (box
+checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]]
+(18 / 52); people (4 extended in A–E, 6 extended in F–M, 2 extended in N–Z); places (3 new rows and
+8 extended); themes (10 extended); connections (1 extended in A–C, 2 new rows in D–H, 1 extended in
+I–N, 1 extended in O–S, 1 new row in T–Z); and [[index|Wiki Index]] counts (17 / 66 started, 16
+complete; 702 passages, 715 people, 731 places, 88 themes, 1564 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Benjamin's second genealogy vs. 1 Chronicles 7:6–12, Genesis 46:21, and Numbers 26:38–40
+  (8:1–5).** 8:1–2 numbers five direct sons (*Bela, Ashbel, Aharah, Nohah, Rapha*) against 7:6's
+  three (*Bela, Becher, Jediael*), Genesis 46:21's ten, and Numbers 26:38–40's five; Bela's nine
+  sons in 8:3–5 list *Gera* twice and share zero names with 7:7's five sons of Bela.
+- **Ehud, Geba, and the unexplained removal to Manahath (8:6–7).** *The sons of Ehud* of [[Geba]]
+  are *carried captive to Manahath*, with knotted syntax (*Gera, who carried them captive*).
+  Relation of 8:6's *Ehud* (next to *Gera*) to the judge [[Ehud]] (*son of Gera*, Judges 3:15;
+  distinct from 7:10's *Ehud* son of Bilhan) is left open; [[Manahath]] is kept distinct from
+  Horite *Manahath* (1:40) and compared without equating to Judah's *Menuhoth* / *Manahathites*
+  (2:52, 54).
+- **Shaharaim in Moab: unattached heading, dismissed wives, and *Hodesh* (8:8–11).** Unlinked to
+  8:7; sends away *Hushim* (a woman here, against Dan's son in Genesis 46:23) and *Baara*, yet
+  fathers seven sons by *Hodesh* (including Moabite/Ammonite-colored *Mesha* and *Malcam*) and two
+  by *Hushim*.
+- **Aijalon's tribal shift and the Beriah/Gath reversal (8:12–13).** [[Aijalon]] shifts from Dan
+  (Joshua 19:42; 21:24) and Ephraim (1 Chronicles 6:69) to Benjamite heads *Beriah* and *Shema*,
+  who *put to flight the inhabitants of Gath* — directly reversing 7:21–23's fatal Gath raid under
+  a distinct tribal *Beriah* (kept apart from [[Beriah (son of Ephraim)]]).
+- **Internal clan transitions and homonyms in Jerusalem (8:14–28).** *Shema* (8:13) vs. *Shimei*
+  (8:21), unattached *Jeroham* (8:27), and male *Athaliah* and *Elijah* (8:26–27) noted without
+  smoothing.
+- **Saul's ancestry, town, sons, and *-baal* names vs. 1–2 Samuel (8:29–40).** (1) *Ner became the
+  father of Kish. Kish became the father of Saul* (8:33) directly contradicts 1 Samuel 9:1 and
+  14:50–51, where Kish and Ner are brothers, both sons of [[Abiel (father of Kish)]] (Abiel and
+  Abner absent; a *Kish* also listed under Gibeon's father at 8:30); (2) Saul's ancestral seat is
+  [[Gibeon]] (8:29) rather than Samuel's [[Gibeah (Benjamin)]] (*Gibeah of Saul*, absent here);
+  (3) Saul's four sons (*Jonathan, Malchishua, Abinadab, and Eshbaal*, 8:33) place Malchishua
+  second and omit *Ishvi*, daughters *Merab* and *Michal*, and Rizpah's two sons; (4) Chronicles
+  preserves *-baal* forms (*Baal*, *Eshbaal*, *Merib Baal*) where 2 Samuel reads *-bosheth*
+  (*Ishbosheth*, *Mephibosheth*); and (5) Saul's house continues ten generations through *Micah* to
+  *Azel* and *Ulam*'s 150 archers.
+- **Nine exact divergences between 1 Chronicles 8:29–40 and its duplicate at 9:35–44.** Unnamed
+  *father of Gibeon* vs. *Jeiel*; *Ner* omitted at 8:30 vs. included at 9:36; *Mikloth* omitted at
+  8:31 (despite opening 8:32) vs. included at 9:37; *Zecher*/*Zechariah*; *Shimeah*/*Shimeam*;
+  *Tarea*/*Tahrea*; *Jehoaddah*/*Jarah*; *Raphah*/*Rephaiah*; *All these* vs. *These*; and
+  8:39–40's *Eshek* and *Ulam*'s 150 archers absent after 9:44.
+- **Divine names absent across eighty consecutive verses (7:1–8:40).** Neither *Yahweh* nor *God*
+  appears once in 1 Chronicles 8:1–40, extending chapter 7's silence across two full chapters even
+  as personal names carry *-el*, *-yah*, and *-baal* elements.
+
+Judgment calls: boundary 8:1–40 kept as planned (opens Benjamin's second genealogy at 8:1 and ends
+on its tribal colophon at 8:40 before 9:1's all-Israel summary). Title kept from the plan; checked
+against all passage titles, no collision. Created [[Manahath]] (unqualified because no person page
+exists for Horite *Manahath*, whose homonym is distinguished in prose), [[Ono]], and [[Lod]]
+(recurring western Benjamite pair in Ezra–Nehemiah, linked to [[Ge Harashim]]). Deferred creating a
+page for *Jeiel* (unnamed *father of Gibeon* in 8:29) until 9:35–44 names him, and left
+chapter-8-only figures (*Bela*, *Ashbel*, *Aharah*, *Nohah*, *Rapha*, *Gera*, *Shaharaim*,
+*Hushim*, *Baara*, *Hodesh*, *Elpaal*, *Shemed*, Benjamite *Beriah*, *Shema*/*Shimei*, *Shashak*,
+*Jeroham*, *Maacah*, *Mikloth*, *Azel*, *Eshek*, *Ulam*, etc.) without separate pages while
+distinguishing all homonyms on the passage page.
+
+Sources: stored WEB 1 Chronicles 1:40, 44, 46; 2:52, 54; 3:6, 8, 10–24; 4:14, 22; 5:5, 8; 6:4–5,
+27, 34, 50, 60, 69; 7:1–40; 8:1–40; 9:1–44; 10:1–6; 12:2, 5; 14:7; 23:10; Genesis 36:23; 46:21,
+23; Numbers 26:35, 38–40; 34:27; Joshua 7:1; 15:8, 58; 18:16, 28; 19:42; 21:17, 24; Judges 1:21,
+35; 3:15; 6:32; 7:1; 8:29, 35; 9:1–57; 20:16; Ruth 1:1; 1 Samuel 1:1; 9:1–2; 10:26; 11:4; 12:11;
+14:49–51; 15:34; 20:15, 42; 22:6; 31:2; 2 Samuel 1:22; 2:8; 4:4; 5:16; 9:1–13; 11:21; 16:1–4;
+19:24–30; 21:1–14; 1 Kings 11:5, 33; 2 Kings 3:4; 23:13. Ezra 2:33, Nehemiah 6:2; 7:37; 11:35,
+Hosea 2:16–17; 9:10, Jeremiah 3:24; 11:13, and Acts 9:32, 35, 38 cited by reference (Nehemiah
+11:35 previously verified on [[Ge Harashim]]). WLC and Septuagint were not consulted directly in
+this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

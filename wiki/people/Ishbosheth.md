@@ -20,12 +20,16 @@ father. *But the house of Judah followed David* (2:10). See [[Ishbosheth Made Ki
 [[Two Years He Reigned - 1 Samuel 13.1, 2 Samuel 2.10, and 2 Samuel 5.4]], and
 [[Judah Alone Followed David - 2 Samuel 2.9-10 and 1 Kings 12.20]].
 
-**The name.** *ʾÎš-bōšeṯ*, *man of shame* (2:8, WLC, written as two words). 1 Chronicles 8:33 and 9:39 name Saul's
-fourth son *Eshbaal*, *ʾešbaʿal* (WEB checked; WLC), and the same alternation runs through his family and beyond it:
-Jonathan's son is *Mephibosheth* (2 Samuel 4:4, stored WEB) and *Merib-baal* (1 Chronicles 8:34, WLC); Gideon is
-*Jerubbaal* (Judges 6:32) and *Jerubbesheth* (2 Samuel 11:21, stored WEB). That *bōšeṯ*, *shame*, replaced *baʿal* in
-these names is the usual explanation (recalled, not checked). The wiki records both forms and does not decide which he
-bore in life. See [[Names and Naming]].
+**The name.** *ʾÎš-bōšeṯ*, *man of shame* (2:8, WLC, written as two words). In
+[[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33; repeated at 9:39), Chronicles
+names Saul's fourth son ***Eshbaal*** (*ʾešbaʿal*, stored WEB), and the same alternation runs
+through his family and beyond it: Jonathan's son is *Mephibosheth* (2 Samuel 4:4) and *Merib Baal*
+(1 Chronicles 8:34; 9:40); Gideon is *Jerub-Baal* (Judges 6:32) and *Jerubbesheth* (2 Samuel
+11:21); David's son is *Eliada* (2 Samuel 5:16; 1 Chronicles 3:8) and *Beeliada* (1 Chronicles
+14:7). That *bōšeṯ*, *shame*, replaced *baʿal* in these names is the usual explanation, reported
+without deciding which form he bore in life. See
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]]
+and [[Names and Naming]].
 
 **Recorded, not resolved — where he was at Gilboa.** He is not in Saul's list of sons at 1 Samuel 14:49 (*Jonathan,
 Ishvi, and Malchishua*) and not among the three sons killed on Gilboa (31:2); 1 Chronicles 10:6 says *all his house
@@ -91,6 +95,8 @@ Source: stored WEB Genesis 6:9; 2 Samuel 2:23; 3:27; 4:1–12. Hebrew WLC (OpenS
   David at David's demand — 2 Samuel 3:7–15.
 - His hands go feeble at Abner's death; killed on his bed at noon by Rechab and Baanah, beheaded; the head buried in
   Abner's grave at Hebron — 2 Samuel 4:1–12.
+- Listed as *Eshbaal*, fourth of Saul's four sons, in Benjamin's genealogy — 1 Chronicles 8:33,
+  [[The Sons of Benjamin and the House of Saul]].
 
 ## Appears in
 - [[The Murder of Ishbosheth]] — 2 Samuel 4:1–12; *Saul's son*; killed on his bed at noon; *a righteous person*; his
@@ -101,6 +107,8 @@ Source: stored WEB Genesis 6:9; 2 Samuel 2:23; 3:27; 4:1–12. Hebrew WLC (OpenS
   and *twelve for Benjamin and for Ishbosheth*.
 - [[Ishbosheth Made King over Israel]] — 2 Samuel 2:8–10; made king by Abner at Mahanaim; *forty years old … he
   reigned two years*.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:33; named *Eshbaal*, fourth of
+  Saul's four sons, with no reign or death narrated.
 
 ## Related people
 - [[Saul]] — his father; *Ishbosheth the son of Saul* (2:8)

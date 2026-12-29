@@ -1730,6 +1730,18 @@ higher chapter 7 totals while casting coastal Asher in martial terms (contrast J
 [[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
 WEB 1 Chronicles 7:21, 40; Numbers 1:41; 26:47; Judges 5:17.
 
+### Routing Gath from Aijalon and Ulam's 150 archers — 1 Chronicles 8:13, 40
+
+Benjamin's second genealogy frames its civic roll with two martial notes. At 8:13, *Beriah, and
+Shema, who were heads of fathers' households of the inhabitants of Aijalon, who put to flight the
+inhabitants of Gath* — directly reversing Ephraim's fatal livestock raid against [[Gath]] in 7:21
+under the same personal name (*Beriah*, kept distinct from [[Beriah (son of Ephraim)]]). At 8:40,
+Saul's line closes on *The sons of Ulam were mighty men of valor, archers, and had many sons, and
+sons' sons, one hundred fifty* — echoing Benjamin's famed martial skill (Judges 20:16; 2 Samuel
+1:22; 1 Chronicles 12:2). See [[The Sons of Benjamin and the House of Saul]] and
+[[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. Source: stored
+WEB 1 Chronicles 7:21; 8:13, 40; 12:2; Judges 20:16; 2 Samuel 1:22.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8–39; *his hand froze to the sword*; *he stood in the middle of the plot*;
   *thirty-seven in all*.
@@ -2050,6 +2062,9 @@ WEB 1 Chronicles 7:21, 40; Numbers 1:41; 26:47; Judges 5:17.
   valor*.
 - [[Ephraim and Asher]] — 1 Chronicles 7:21, 40; Ezer and Elead killed raiding Gath's livestock;
   Asher's 26,000 *choice and mighty men of valor* for war (Ephraim given no muster count).
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:13, 40; Benjamite heads of
+  [[Aijalon]] put [[Gath]]'s inhabitants to flight (reversing 7:21); *the sons of Ulam* close
+  Saul's line as 150 *mighty men of valor, archers*.
 
 ## Related themes
 

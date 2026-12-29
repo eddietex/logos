@@ -43,10 +43,11 @@ tensions attach to this pedigree:
    generational span roughly twice as long as Levi→Moses/Aaron (4) and Judah→Nahshon (5). See
    [[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]].
 
-**Echo in 1 Chronicles 8:13.** One chapter later, Chronicles names a Benjamite *Beriah* (with
-*Shema*, heads of Aijalon) *who put to flight the inhabitants of Gath* (8:13). The shared name and
-city reverse the tragedy that gave Ephraim's Beriah his name; the two men are distinct tribal
-figures and are not conflated.
+**Echo in 1 Chronicles 8:13.** One chapter later, in [[The Sons of Benjamin and the House of Saul]],
+Chronicles names a Benjamite *Beriah* (with *Shema*, heads of Aijalon) *who put to flight the
+inhabitants of Gath* (8:13). The shared name and city reverse the tragedy that gave Ephraim's Beriah
+his name; the two men are distinct tribal figures and are not conflated. See
+[[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]].
 
 See [[Ephraim and Asher]]. Source: stored WEB 1 Chronicles 7:20–27, 30–31; 8:13, 16; 23:10–11;
 Numbers 26:35–36.

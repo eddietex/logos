@@ -313,6 +313,32 @@ musters 26,000 *choice and mighty men of valor, chief of the princes* (less than
 [[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]], and
 [[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]].
 
+[[The Sons of Benjamin and the House of Saul]] (8:1–40) devotes a full forty-verse second register
+to [[Benjamin]] — balancing Judah across central Levi and leading straight to [[Saul]]'s house —
+while extending Chronicles' silence on divine names across eighty consecutive verses (7:1–8:40).
+Five numbered sons (*Bela, Ashbel, Aharah, Nohah, Rapha*) and nine sons of Bela (listing *Gera*
+twice, 8:3–5) diverge completely from 7:6–7 (*Bela, Becher, Jediael* and Bela's five). Local clan
+memories absent from Samuel and Kings follow: *the sons of Ehud* of [[Geba]] carried captive to
+[[Manahath]] (8:6–7, *Ehud*/*Gera* relation to Judges 3 left open), *Shaharaim* fathering children
+*in the field of Moab* after sending away *Hushim* (a woman here) and *Baara*, yet bearing sons by
+*Hodesh* (including *Mesha* and *Malcam*) and *Hushim* (8:8–11), *Shemed* building [[Ono]] and
+[[Lod]] (8:12, echoing Sheerah in 7:24 and reappearing in Ezra–Nehemiah beside [[Ge Harashim]]),
+and *Beriah* and *Shema* of [[Aijalon]] (shifted from Dan/Ephraim to Benjamin) putting [[Gath]]'s
+inhabitants to flight (8:13 — reversing 7:21–23 under distinct Beriahs). After five clan blocks
+settled in [[Jerusalem]] (8:14–28, including male *Athaliah* and *Elijah*), *The father of Gibeon*
+(unnamed in 8:29; *Jeiel* in 9:35) and his wife *Maacah* anchor Saul's line at [[Gibeon]] (against
+Samuel's [[Gibeah (Benjamin)]]) with Mikloth's branch living *with their brothers in Jerusalem*
+(8:29–32). *Ner became the father of Kish. Kish became the father of Saul* contradicts 1 Samuel 9:1
+and 14:50–51 (Kish and Ner as brothers under [[Abiel (father of Kish)]]); four sons end in
+*-baal* (*Eshbaal*, 8:33) and Jonathan's son is *Merib Baal* (8:34, preserving *-baal* against 2
+Samuel's *-bosheth*); and through [[Mica (son of Mephibosheth)]] (*Micah*) Chronicles traces Saul's
+covenant-spared house ten generations to *Azel*'s six sons and *Eshek* / *Ulam*'s 150 *mighty men
+of valor, archers* (8:34–40; duplicated through Azel at 9:35–44 with nine divergences, flagged).
+See [[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]],
+[[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]],
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]],
+and [[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -363,7 +389,7 @@ merge, or reorder them freely.
 - [x] [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81
 - [x] [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19
 - [x] [[Ephraim and Asher]] — 1 Chronicles 7:20–40
-- [ ] The Sons of Benjamin and the House of Saul — 1 Chronicles 8:1–40
+- [x] [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40
 - [ ] Those Who Dwelt in Jerusalem — 1 Chronicles 9:1–34
 - [ ] Saul's Line at Gibeon — 1 Chronicles 9:35–44
 
@@ -498,6 +524,13 @@ merge, or reorder them freely.
   *trouble with his house*; [[Sheerah]] building lower and upper Beth Horon and [[Uzzen Sheerah]]; Joshua's sole
   genealogy via [[Elishama (son of Ammihud)]] and [[Nun]]; Joseph's settlements omitting five *not driven out*
   notices; Asher's 26,000 *choice and mighty men of valor* with [[Serah]] and *Shua*; no divine name across chapter 7
+- [[Names and Naming]], [[Kingship and Empire]], [[City and Civilization]], [[Land and Sojourning]],
+  [[War]], [[Marriage]], [[Brotherhood]], [[Hope]], [[Remembrance]], and [[The Names of God]]
+  (8:1–40) — Benjamin's second, forty-verse register; *-baal* forms (*Baal*, *Eshbaal*, *Merib Baal*)
+  preserved against 2 Samuel's *-bosheth*; Geba heads removed to [[Manahath]]; Shaharaim's dismissed
+  wives in Moab; *Shemed* building [[Ono]] and [[Lod]]; Benjamite *Beriah* routing [[Gath]] from
+  [[Aijalon]]; Jerusalem heads; Saul's Gibeonite pedigree traced ten generations to 150 archers;
+  eighty consecutive verses without a divine name (7:1–8:40)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -626,6 +659,12 @@ merge, or reorder them freely.
   Ephraim's bereavement at Gath and sorrow-naming of Beriah, sole female city-builder Sheerah, Joshua's ten-step
   pedigree through Numbers' prince Elishama, Joseph's shared settlement summary, and Asher's register with Serah's
   final appearance and 26,000 warriors (7:20–40)
+- [[Benjamin]], [[Ehud]] (comparison), [[Ner]], [[Kish (father of Saul)]], [[Saul]],
+  [[Jonathan (son of Saul)]], [[Malchishua]], [[Abinadab (son of Saul)]], [[Ishbosheth]] (*Eshbaal*),
+  [[Mephibosheth (son of Jonathan)]] (*Merib Baal*), and [[Mica (son of Mephibosheth)]] (*Micah*) —
+  Benjamin's five numbered sons and nine of Bela, Geba's *sons of Ehud*, Shaharaim in Moab, Shemed
+  and Benjamite Beriah, Jerusalem heads, and Saul's Gibeonite house traced ten generations to Azel
+  and Ulam's 150 archers (8:1–40; [[Abiel (father of Kish)]] absent)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -682,3 +721,7 @@ merge, or reorder them freely.
   [[Gezer]], [[Shechem (city)]], [[Gaza]] (*Azzah* in stored WEB; *Ayyah* variant flagged), [[Beth Shean]],
   [[Taanach]], [[Megiddo]], and [[Dor]] (plus hapax *Birzaith* in Asher, 7:31) — the Gath raid, Sheerah's three
   cities, and Joseph's nine named settlements (7:21, 24, 28–29, 31)
+- [[Geba]], [[Manahath]], [[Moab (place)]] (*the field of Moab*), [[Ono]], [[Lod]], [[Aijalon]],
+  [[Gath]], [[Jerusalem]], and [[Gibeon]] — Geba's removal to Manahath, Shaharaim in Moab, Ono and
+  Lod built by Shemed, Aijalon routing Gath, Benjamite heads in Jerusalem, and Saul's ancestral seat
+  at Gibeon ([[Gibeah (Benjamin)]] absent, 8:6–32)

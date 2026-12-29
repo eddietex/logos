@@ -16,6 +16,9 @@ tags: [connection]
 - [[The Clans of Judah and the Prayer of Jabez]] — **1 Chronicles 4:1–2** — *The sons of Judah: Perez, Hezron, Carmi,
   Hur, and Shobal*; Shobal's son Reaiah (against 2:52's *Haroeh*), and *the families of the Zorathites*; plus Kenaz at
   4:13, 15.
+- [[The Sons of Benjamin and the House of Saul]] — **1 Chronicles 8:6** — *the inhabitants of Geba,
+  who were carried captive to Manahath* (a place name, [[Manahath]], kept distinct from Seir's son
+  and compared without equating to Judah's *Menuhoth* / *Manahathites*).
 
 ## Analysis
 
@@ -48,5 +51,5 @@ that opens Judah's line with *the Canaanitess* (2:3) and ends it with *the Kenit
 [[Two Calebs - The Son of Hezron and the Son of Jephunneh]] and [[The Nations]].
 
 Source: stored WEB Genesis 36:5, 11, 15, 20–23, 29, 42; 1 Chronicles 1:35–40, 53; 2:26–28, 43, 50–55; 4:1–2, 15;
-Joshua 14:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 7732 (Shobal), 4506 (Manahath),
+8:6; Joshua 14:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemmas 7732 (Shobal), 4506 (Manahath),
 2680 (*Manahathites*, only 2:54), 2679 (Menuhoth, only 2:52), 208 (Onam), 7141 (Korah), 7073 (Kenaz).

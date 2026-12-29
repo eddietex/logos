@@ -166,3 +166,17 @@ the field* (2 Kings 8:6). Both are a king's word returning land its holder could
 then given to Ziba and divided (16:4; 19:29), the Shunammite's came back with seven years' produce. See
 [[Restore All the Land - 2 Samuel 9.7, 2 Kings 8.6, and Nehemiah 5.11]] and [[The Shunammite's Land Restored]]. Source:
 stored WEB 2 Samuel 9:7; 16:4; 19:29; 2 Kings 8:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12.
+
+### 1 Chronicles 8:34–40 — Jonathan's spared line ten generations later
+
+2 Samuel leaves the covenant-spared heir [[Mephibosheth (son of Jonathan)]] with a single *young
+son, whose name was Mica* (2 Samuel 9:12; spared at 21:7). In
+[[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:34–40; repeated through Azel in
+9:40–44), Chronicles picks up *Merib Baal* (*Mephibosheth*) and *Micah* (*Mica*) and traces their
+line ten generations further through *Ahaz*, *Jehoaddah*, *Zimri*, *Moza*, *Binea*, *Raphah*,
+*Eleasah*, *Azel*'s six sons, and *Eshek* / *Ulam*'s **one hundred fifty** *mighty men of valor,
+archers*. Without mentioning Jonathan's oath, Chronicles supplies its genealogical sequel: the
+offspring spared *because of Yahweh's oath* (2 Samuel 21:7) endured as a large Benjamite house
+across the monarchy and beyond. See
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Source: stored WEB 2 Samuel 9:12; 21:7; 1 Chronicles 8:34–40; 9:40–44.

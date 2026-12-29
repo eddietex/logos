@@ -10,7 +10,7 @@ tags: [connection]
 - [[Jacob's Family Settles in Egypt]] — **Genesis 46:21** — *The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, and Ard.* (stored WEB)
 - [[The Second Census]] — **Numbers 26:35, 38–40** — *The sons of Benjamin after their families: of Bela, the family of the Belaites; of Ashbel, the family of the Ashbelites; of Ahiram, the family of the Ahiramites; of Shephupham, the family of the Shuphamites; of Hupham, the family of the Huphamites. The sons of Bela were Ard and Naaman* (with *Becher, the family of the Becherites* listed under Ephraim at 26:35). (stored WEB)
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — **1 Chronicles 7:6–12** — *The sons of Benjamin: Bela, Becher, and Jediael, three* … *The sons of Bela: Ezbon, Uzzi, Uzziel, Jerimoth, and Iri, five* … *So were Shuppim, Huppim, the sons of Ir, Hushim, and the sons of Aher.* (stored WEB)
-- **1 Chronicles 8:1–5** *(not yet ingested; stored WEB)* — *Benjamin became the father of Bela his firstborn, Ashbel the second, Aharah the third, Nohah the fourth, and Rapha the fifth. Bela had sons: Addar, Gera, Abihud, Abishua, Naaman, Ahoah, Gera, Shephuphan, and Huram.*
+- [[The Sons of Benjamin and the House of Saul]] — **1 Chronicles 8:1–5** — *Benjamin became the father of Bela his firstborn, Ashbel the second, Aharah the third, Nohah the fourth, and Rapha the fifth. Bela had sons: Addar, Gera, Abihud, Abishua, Naaman, Ahoah, Gera, Shephuphan, and Huram.* (stored WEB)
 
 ## Analysis
 
@@ -86,8 +86,9 @@ sons. The wiki sets all four side by side without harmonizing or emending them.
   Benjamin's four lists diverge at almost every branch — reflecting both the tribe's catastrophic
   near-extinction and rebuilding (Judges 20–21) and the distinct post-exilic memory of Benjamin
   alongside Judah.
-- See [[The Twelve Sons and the Lists That Reorder Them]], [[Benjamin]], [[Dan (person)]], and
-  [[Zebulun]].
+- See [[The Twelve Sons and the Lists That Reorder Them]],
+  [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]],
+  [[Benjamin]], [[Dan (person)]], and [[Zebulun]].
 
 Sources: stored WEB Genesis 46:21, 23–25; Numbers 26:35, 38–42; 1 Chronicles 7:6–15; 8:1–5. WLC
 and Septuagint were not consulted directly in this pass.

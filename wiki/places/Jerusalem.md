@@ -635,6 +635,18 @@ ministered with song before the tabernacle of the Tent of Meeting, until Solomon
 house in Jerusalem*. See [[The High Priests from Levi to the Exile]] and
 [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:10, 15, 32.
 
+### Benjamite chief men settled in Jerusalem — 1 Chronicles 8:28, 32
+
+Closing the five clan blocks of Beriah, Elpaal, Shimei, Shashak, and Jeroham in
+[[The Sons of Benjamin and the House of Saul]], Chronicles states: *These were heads of fathers'
+households throughout their generations, chief men. These lived in Jerusalem* (1 Chronicles 8:28).
+Four verses later, after introducing *the father of Gibeon*, the text adds of Mikloth and Shimeah:
+*They also lived with their brothers in Jerusalem, near their brothers* (8:32; repeated at 9:38).
+Where Joshua 18:28 places Jerusalem in Benjamin's lot and Judges 1:21 notes Benjamin's failure to
+drive out the Jebusites, Chronicles records substantial Benjamite settlement inside Jerusalem
+before chapter 9's post-exilic Jerusalem register (9:3, 7–9). Source: stored WEB Joshua 18:28;
+Judges 1:21; 1 Chronicles 8:28, 32; 9:3, 7–9, 38.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -748,6 +760,9 @@ house in Jerusalem*. See [[The High Priests from Levi to the Exile]] and
   in Jerusalem*, and *when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*.
 - [[The Levites and the Singers]] — 1 Chronicles 6:32; *until Solomon had built Yahweh's house in
   Jerusalem*, anchoring the Levitical singers' transition from tabernacle to temple.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:28, 32; Benjamite clan heads and
+  Mikloth's Gibeonite branch live *in Jerusalem*, *with their brothers in Jerusalem, near their
+  brothers*.
 
 ## Related places
 

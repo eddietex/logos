@@ -37,6 +37,18 @@ began at the pass runs west off the Benjamin plateau to this town, near the vall
 (Joshua 10:12), with an army fasting under Saul's oath. The WLC has *ʾayyālōnâ*, *to Aijalon* (lemma 357), a place,
 not *the valley*. See [[Saul's Rash Oath]]. Source: stored WEB Joshua 10:12; 1 Samuel 14:31. Hebrew WLC.
 
+### Benjamite heads of Aijalon rout Gath — 1 Chronicles 8:13
+
+In [[The Sons of Benjamin and the House of Saul]], Chronicles records *Beriah, and Shema, who were
+heads of fathers' households of the inhabitants of Aijalon, who put to flight the inhabitants of
+Gath* (1 Chronicles 8:13). **Tribal shift flagged:** Joshua 19:42 and 21:24 assign Aijalon to Dan
+(and Judges 1:35 notes Amorites held it under Joseph's forced labor), 1 Chronicles 6:69 lists it
+under Ephraim (with Dan omitted), and 1 Chronicles 8:13 presents Benjamite clan heads presiding over
+its inhabitants — directly reversing the fatal Gath raid of 7:21–23 under the same personal name
+(*Beriah*, kept distinct from [[Beriah (son of Ephraim)]]). See
+[[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]]. Source: stored
+WEB Joshua 19:42; 21:24; Judges 1:35; 1 Chronicles 6:69; 7:21–23; 8:12–13.
+
 ## Appears in
 
 - [[The Tribes That Did Not Drive Out]] — Judges 1:35; held by the Amorites.
@@ -45,11 +57,19 @@ not *the valley*. See [[Saul's Rash Oath]]. Source: stored WEB Joshua 10:12; 1 S
   Ephraim (Dan's heading omitted).
 - [[The Lots of Asher, Naphtali, and Dan]] — Joshua 19:24–48.
 - [[Saul's Rash Oath]] — 1 Samuel 14:31; the pursuit runs *from Michmash to Aijalon*.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:13; Benjamite heads *Beriah* and
+  *Shema* of *the inhabitants of Aijalon* put the inhabitants of [[Gath]] to flight.
 
 ## Related places
 - [[The Valley of Aijalon]] — named in the same register or as a related landmark.
 - [[Aijalon (Zebulun)]] — a namesake in Zebulun, Elon's grave (Judges 12:12).
 - [[Michmash]] — the other end of the pursuit (1 Samuel 14:31)
+- [[Ono]] and [[Lod]] — neighboring western Benjamite towns built in the preceding verse (1
+  Chronicles 8:12)
+- [[Gath]] — Philistine city whose inhabitants Aijalon's Benjamite heads put to flight (1
+  Chronicles 8:13)
 
 ## Events here
 - Named in the allotment; no separate event is narrated.
+- Benjamite household heads *Beriah* and *Shema* of Aijalon put the inhabitants of [[Gath]] to
+  flight — 1 Chronicles 8:13, [[The Sons of Benjamin and the House of Saul]].

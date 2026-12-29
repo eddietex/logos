@@ -991,6 +991,19 @@ across Genesis, Numbers, and Chronicles despite having no story (7:30), closing 
 [[The Sons of Asher in Three Lists - Genesis 46, Numbers 26, and 1 Chronicles 7]]. Source: stored
 WEB 1 Chronicles 7:20–40.
 
+### Two Benjamite archives and Saul's whole posterity remembered — 1 Chronicles 8:1–40
+
+Chronicles preserves two incompatible Benjamite genealogies in consecutive chapters — 7:6–12's
+muster-based register (three sons) and 8:1–40's forty-verse civic register (five numbered sons) —
+without flattening either archive, and remembers [[Saul]]'s house in full detail across ten
+generations (8:29–40, repeated through Azel in 9:35–44) right before judging Saul's unfaithfulness
+in chapter 10. Even local clan memories absent from Samuel and Kings — Geba's removal to Manahath,
+Shaharaim in Moab, Shemed building Ono and Lod, and Aijalon's rout of Gath — are kept in the roll.
+See [[The Sons of Benjamin and the House of Saul]],
+[[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, and 1 Chronicles 8]], and
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
+Source: stored WEB 1 Chronicles 7:6–12; 8:1–40; 9:35–44.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1333,6 +1346,8 @@ WEB 1 Chronicles 7:20–40.
   daughters.
 - [[Ephraim and Asher]] — 1 Chronicles 7:20–40; Joshua's sole genealogy (7:25–27), Sheerah's name
   in *Uzzen Sheerah* (7:24), *Serah* kept a third time (7:30), and Asher's roll of 26,000 (7:40).
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40; Benjamin's second archive
+  kept beside 7:6–12, local clan histories preserved, and Saul's posterity traced ten generations.
 
 ## Related themes
 

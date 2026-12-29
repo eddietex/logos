@@ -53,12 +53,14 @@ phrase describes Benjamin's seven hundred left-handed slingers in Judges 20:16. 
 disability, natural left-handedness, or a trained skill is not settled. See
 [[Left-Handed Men of Benjamin - Judges 3.15 and 20.16]].
 
-**His father and a Benjamite homonym.** *Gera* is one of Benjamin's sons in Genesis 46:21 (stored
-WEB), so *son of Gera* may name a clan rather than a father. Gera has no page. In 1 Chronicles 7:10
-([[Issachar, Benjamin, Naphtali, and Manasseh]]), an *Ehud* is listed among *the sons of Bilhan*
-(grandson of Benjamin's son Jediael), and 1 Chronicles 8:6 names *the sons of Ehud* among the heads
-of Geba carried captive to Manahath; because Judges 3:15 calls the deliverer *the son of Gera*
-rather than *the son of Bilhan*, 7:10's *Ehud* is kept distinct rather than equated with the judge.
+**His father and Benjamite homonyms in Chronicles.** *Gera* is one of Benjamin's sons in Genesis
+46:21 (stored WEB), so *son of Gera* may name a clan rather than a father. Gera has no page. In 1
+Chronicles 7:10 ([[Issachar, Benjamin, Naphtali, and Manasseh]]), an *Ehud* is listed among *the
+sons of Bilhan* (grandson of Benjamin's son Jediael), kept distinct from *Ehud the son of Gera*. In
+1 Chronicles 8:6–7 ([[The Sons of Benjamin and the House of Saul]]), *the sons of Ehud* — *heads of
+fathers' households of the inhabitants of Geba, who were carried captive to Manahath* — stand
+directly beside *Gera* (8:3, 5, 7); because 8:6 does not identify this Ehud as the judge of Judges
+3, the relation is noted and left open rather than equated.
 
 **After him.** *The children of Israel again did that which was evil in Yahweh's sight, when Ehud was
 dead* (4:1, stored WEB). Shamgar is placed *after him* (3:31), though 4:1 dates the next relapse from
@@ -85,6 +87,9 @@ See [[Ehud and Eglon]]. Source: stored WEB Judges 3:12–31; 4:1; Hebrew WLC (Op
 - [[Shamgar and the Ox Goad]] — Judges 3:31; *after him*.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:10 (comparison: a Benjamite
   *Ehud* son of Bilhan, kept distinct from *Ehud the son of Gera*).
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:6–7 (comparison: *the sons of
+  Ehud*, heads of Geba carried captive to Manahath alongside *Gera*; identification with the judge
+  left open).
 
 ## Related people
 - [[Eglon (person)]] — the king he kills.

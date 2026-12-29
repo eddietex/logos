@@ -841,6 +841,17 @@ inter-tribal and international marriages directly into Israel's clan structure. 
 [[The Families of Manasseh in Three Lists - Numbers 26, Joshua 17, and 1 Chronicles 7]]. Source:
 stored WEB 1 Chronicles 7:4, 13–16.
 
+### Shaharaim's dismissed wives and Gibeon's *Maacah* — 1 Chronicles 8:8–11, 29
+
+1 Chronicles 8:8–11 preserves a rare genealogical notice of marital dismissal: *Shaharaim became
+the father of children in the field of Moab, after he had sent them away. Hushim and Baara were his
+wives* (using *šālaḥ*, *send away*, the vocabulary of divorce), yet verse 9 lists seven sons *By
+Hodesh his wife* (without stating whether *Hodesh* is a new wife in Moab or another name for
+*Baara*) and verse 11 still lists two sons *By Hushim*. Later in the chapter, *The father of
+Gibeon, whose wife's name was Maacah* (8:29; repeated at 9:35) names the matriarch of Saul's
+Gibeonite clan. See [[The Sons of Benjamin and the House of Saul]]. Source: stored WEB 1 Chronicles
+8:8–11, 29; 9:35.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:13, 16; *speak to the king; for he will not withhold me from you*; *sending me
   away*.
@@ -1120,6 +1131,9 @@ stored WEB 1 Chronicles 7:4, 13–16.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:4, 13–16; *for they had many
   wives and sons*, Bilhah recalled, Manasseh's Aramean concubine, and Machir's marriage into
   Benjamin (*Maacah*).
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:8–11, 29; Shaharaim sends away
+  *Hushim and Baara* yet fathers sons by *Hodesh* and *Hushim*; *Maacah* named as wife of Gibeon's
+  father.
 
 ## Related themes
 

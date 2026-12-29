@@ -1549,6 +1549,17 @@ born in the land* (7:21) highlights native residency in Canaan against Ephraimit
 [[Kings Struck and Cities Not Driven Out - Joshua 12, 15-17, and Judges 1]]. Source: stored WEB
 1 Chronicles 7:21, 28–29; Joshua 16:10; 17:11–13; Judges 1:27–29.
 
+### Deportation, Moabite sojourn, and western Benjamite settlement — 1 Chronicles 8:6–13, 28–32
+
+1 Chronicles 8 maps a surprisingly mobile Benjamin: household heads of [[Geba]] (*the sons of
+Ehud*) are *carried captive to Manahath* (8:6–7, an intra-Israelite removal told nowhere else),
+*Shaharaim* fathers seven sons *in the field of Moab* (8:8–10, echoing Elimelech in Ruth 1:1 and
+Shelah's line in 1 Chronicles 4:22), Elpaal's line pushes west to build [[Ono]] and [[Lod]] and
+preside over [[Aijalon]] (8:12–13 — shifting Aijalon from Dan/Ephraim to Benjamin), and five
+Benjamite houses plus Mikloth's Gibeonite branch settle in [[Jerusalem]] alongside [[Gibeon]]
+(8:28–32). See [[The Sons of Benjamin and the House of Saul]]. Source: stored WEB 1 Chronicles
+8:6–13, 28–32; Ruth 1:1.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 19; *no portion … neither … inheritance*; *Yahweh's inheritance*.
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:29–30; *you and Ziba divide the land*; *let him take all*.
@@ -2086,6 +2097,9 @@ born in the land* (7:21) highlights native residency in Canaan against Ephraimit
 - [[Ephraim and Asher]] — 1 Chronicles 7:21, 28–29; *the men of Gath who were born in the land*,
   and Joseph's *possessions and settlements* (listing five *not driven out* cities of Joshua 16–17
   and Judges 1 as plainly inhabited).
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:6–13, 28–32; Geba heads removed
+  to [[Manahath]], Shaharaim in *the field of Moab*, westward expansion to [[Ono]], [[Lod]], and
+  [[Aijalon]], and residence in [[Gibeon]] and [[Jerusalem]].
 
 ## Related themes
 

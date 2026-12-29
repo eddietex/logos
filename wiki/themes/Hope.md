@@ -232,6 +232,19 @@ lineage behind Haggai's word making Zerubbabel *as a signet* (Haggai 2:23). See
 [[The Signet Plucked Off and Restored - Jeremiah 22.24-30, 1 Chronicles 3.17-19, and Haggai 2.23]]. Source: stored WEB
 1 Chronicles 3:17–24; 2 Kings 25:27–30. WEB Haggai 2:23 checked at bible-api.com (`translation=web`), 2026-12-28.
 
+### Saul's surviving house — ten generations from a crippled heir — 1 Chronicles 8:34–40
+
+Mirrored across the tribal genealogies beside David's post-exilic house (1 Chronicles 3:17–24),
+Chronicles refuses to let [[Saul]]'s lineage end in ruin. 2 Samuel leaves Jonathan's crippled son
+[[Mephibosheth (son of Jonathan)]] with a single *young son, whose name was Mica* (2 Samuel 9:12;
+spared at 21:7 when seven Saulides are hanged). In [[The Sons of Benjamin and the House of Saul]]
+(8:34–40), Chronicles carries *Merib Baal* and *Micah* across ten generations down to *Azel*'s six
+sons and *Ulam*'s 150 *mighty men of valor, archers* — showing that the covenant-spared line of
+Jonathan (1 Samuel 20:42) endured and multiplied long after the kingdom passed to David. See
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]]
+and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB
+1 Chronicles 3:17–24; 8:34–40; 1 Samuel 20:42; 2 Samuel 9:12; 21:7.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *all my salvation, and all my desire, although he doesn't make it grow*.
@@ -369,6 +382,8 @@ lineage behind Haggai's word making Zerubbabel *as a signet* (Haggai 2:23). See
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; David's heir alive and fed at the end of Kings; the readings reported, not adopted.
 - [[The Kings of Judah and the Line After the Exile]] — 1 Chronicles 3:17–24; David's house carried past *Jeconiah, the
   captive* through Zerubbabel to Anani.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:34–40; Saul's house traced ten
+  generations past Jonathan's spared son *Merib Baal* and *Micah* to Azel and Ulam's 150 archers.
 
 ## Related themes
 

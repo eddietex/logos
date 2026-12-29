@@ -20,11 +20,13 @@ one of the servants to look for them (9:3). He does not appear again in the peri
 about him: *lest my father stop caring about the donkeys, and be anxious for us* (9:5). See
 [[Saul Comes to the Seer]].
 
-**Recorded, not resolved — Kish's father.** 1 Samuel 9:1 names Abiel. 1 Samuel 14:51 reads *Kish was the father
-of Saul; and Ner the father of Abner was the son of Abiel* (stored WEB; ingested at [[Saul's Wars and Household]]). 1 Chronicles 8:33 and
-9:39 read *Ner became the father of Kish* (WEB checked at bible-api.com; not yet ingested). Harmonizations (two
-men named Kish; Ner as an earlier ancestor; a scribal slip) are recalled, not verified; the wiki does not choose
-between them.
+**Recorded, not resolved — Kish's father.** 1 Samuel 9:1 names Abiel. 1 Samuel 14:51 reads *Kish
+was the father of Saul; and Ner the father of Abner was the son of Abiel* ([[Saul's Wars and Household]]).
+By contrast, [[The Sons of Benjamin and the House of Saul]] (1 Chronicles 8:33; repeated at 9:39)
+reads *Ner became the father of Kish. Kish became the father of Saul* (stored WEB), while 8:30
+(and 9:36) also lists a *Kish* among the sons of *the father of Gibeon* (*Jeiel* in 9:35). The wiki
+records both pedigrees without harmonizing them; see
+[[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 
 ### Anxious for his son — 1 Samuel 10:2, 11
 
@@ -67,6 +69,9 @@ stored WEB Joshua 18:28; 1 Samuel 9:3; 31:13; 2 Samuel 21:12–14. Hebrew WLC (O
 - Named when Saul is chosen by lot at Mizpah — 10:21.
 - Named as Saul's father in the summary of the reign; Ner is his brother by 14:51 with 9:1 — 14:51.
 - Saul and Jonathan buried in his tomb at Zela — 2 Samuel 21:14. [[The Gibeonites Avenged]]
+- Listed in Saul's Gibeonite genealogy as son of [[Ner]] and father of Saul (against 1 Samuel 9:1;
+  14:51), with a *Kish* also named among Gibeon's sons — 1 Chronicles 8:30, 33,
+  [[The Sons of Benjamin and the House of Saul]].
 
 ## Appears in
 - [[Saul Comes to the Seer]] — 1 Samuel 9:1–5; the father of the lost donkeys.
@@ -74,6 +79,8 @@ stored WEB Joshua 18:28; 1 Samuel 9:3; 31:13; 2 Samuel 21:12–14. Hebrew WLC (O
 - [[Saul Chosen by Lot at Mizpah]] — 1 Samuel 10:21; *Saul the son of Kish was chosen*.
 - [[Saul's Wars and Household]] — 1 Samuel 14:51; *Kish was the father of Saul*.
 - [[The Gibeonites Avenged]] — 2 Samuel 21:14; *in the tomb of Kish his father*.
+- [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:30, 33; *Ner became the father of
+  Kish. Kish became the father of Saul* (and a *Kish* listed among Gibeon's sons at 8:30).
 
 ## Related people
 - [[Saul]] — his son
