@@ -1067,6 +1067,48 @@ chapter 22 with 22:1's *Yahweh God*). See
 [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
 [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
 
+[[The Divisions of the Levites]] (23:1–32) opens Chronicles' institutional organization of temple
+ministry (chapters 23–27) with a tranquil enthronement absent from Kings: *Now David was old and
+full of days; and he made Solomon his son king over Israel* (23:1 — echoing Isaac in Genesis 35:29
+and Job in Job 42:17, framing Movement 5 with 29:28's *full of days*, omitting 1 Kings 1's
+Adonijah crisis, and standing ahead of 29:22's *made … king the second time*). Convening *all the
+princes of Israel* (2nd of 3), priests, and Levites, David counts **38,000** Levites *from thirty
+years old and upward* (sole *thirty-eight thousand* in stored WEB; more than fourfold Numbers
+4:48's 8,580) in four corps: 24,000 temple overseers (mirroring chapter 27's twelve 24,000-man
+army divisions), 6,000 *officers and judges* (1st of 2, with 26:29), 4,000 *doorkeepers*, and 4,000
+praising Yahweh *with the instruments which I made for giving praise* (23:2–5). Dividing the tribe
+by [[Gershon]] (restoring *Gershon*/*Gershonites* against 6:16–15:7's *Gershom* right as Moses'
+son *Gershom* enters), [[Kohath]], and [[Merari]], Chronicles records *Ladan* (for *Libni*), a
+double *Shimei* and *Zina*/*Zizah* shift with *Jeush* and *Beriah* merged into *one reckoning*
+(23:6–11); separates [[Aaron]] and his sons *forever* to *sanctify the most holy things*, *burn
+incense*, *minister*, and *bless in his name, forever* (narrowing Deuteronomy 10:8 to Aaron) while
+enrolling the sons of *Moses the man of God* (sole *man of God* in 1 Chronicles, echoing
+Deuteronomy 33:1 and Joshua 14:6) — [[Gershom]] (*Shebuel*, passing silently over Judges 18:30's
+Jonathan) and [[Eliezer (son of Moses)]] (*Rehabiah*, whose sons *were very many*) — strictly
+*among the tribe of Levi* (23:12–17); and records Merarite *Eleazar* dying with *daughters only*
+(sole in stored WEB) who marry their cousins *the sons of Kish*, enacting Numbers 36 inside Levi
+beside a double *Mahli* (23:21–23). Verses 24–32 then pivot to *from twenty years old and upward*
+*by the last words of David* (23:24, 27 — tension with 23:3 and Numbers 4/8 flagged; *last words
+of David* matching only 2 Samuel 23:1) because *Yahweh, the God of Israel, has given rest to his
+people; and he dwells in Jerusalem forever* (sole *dwells in Jerusalem* in stored WEB), ending the
+need *to carry the tabernacle* (5th/final *tabernacle* in 1 Chronicles) while reassigning the
+Levites *to wait on the sons of Aaron* over courts, rooms, purification, showbread, fine flour,
+meal offerings (*unleavened wafers*, *pan*, *soaked*), weights and measures, morning-and-evening
+praise, Sabbath/new-moon/feast burnt offerings (tension with 6:49 flagged), and the threefold
+*duty* of *the Tent of Meeting* (3rd/final), *the holy place* (2nd/final), and Aaron's sons
+(23:25–32). See
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]],
+[[Thirty, Twenty-Five, and Twenty - The Age of Levite Service]],
+[[Twenty-Two Thousand - The Levite Sums in Numbers 3, 4, and 26]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]],
+[[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]],
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]],
+[[Old and Advanced in Years - Abraham, Joshua, and David]],
+[[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]],
+[[The Bread of the Presence - David's Hunger and Matthew 12]], and
+[[Inheritance Kept Within the Tribe - Zelophehad's Daughters and the Jubilee]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -1148,7 +1190,7 @@ merge, or reorder them freely.
 ### The preparations for the house (22:2–29)
 
 - [x] [[David Prepares for the House]] — 1 Chronicles 22:2–19
-- [ ] The Divisions of the Levites — 1 Chronicles 23:1–32
+- [x] [[The Divisions of the Levites]] — 1 Chronicles 23:1–32
 - [ ] The Twenty-Four Courses of the Priests — 1 Chronicles 24:1–19
 - [ ] The Rest of the Sons of Levi — 1 Chronicles 24:20–31
 - [ ] The Singers Who Prophesied — 1 Chronicles 25:1–31
@@ -1491,6 +1533,26 @@ merge, or reorder them freely.
   arc, matching Numbers 32:22) to *set your heart and your soul to follow Yahweh your God* and
   bring *the ark of Yahweh's covenant* (7th of 9) and *the holy vessels of God* into *the sanctuary
   of Yahweh God* (framing ch. 22 with 22:1)
+- [[Priesthood]], [[The Dwelling of God]], [[Praise and Song]], [[Holiness]],
+  [[Sacrifice and Offering]], [[Sabbath]], [[Festivals and First Fruits]], [[Blessing]],
+  [[Kingship and Empire]], [[Law and Obedience]], [[Work]], [[Strife and Peacemaking]],
+  [[Marriage]], [[Birthright and the Firstborn]], [[Life and Death]], [[Clean and Unclean]],
+  [[The Names of God]], and [[Names and Naming]] (23:1–32) — *old and full of days* (1st of 2,
+  echoing Genesis 35:29 and Job 42:17) David makes Solomon king (ahead of 29:22's second time,
+  omitting 1 Kings 1); *all the princes of Israel* (2nd of 3); 38,000 Levites from age 30 (24,000
+  overseers, 6,000 *officers and judges*, 4,000 doorkeepers, 4,000 musicians with *the instruments
+  which I made*); *Gershon* restored as Moses' son *Gershom* enters; *Ladan* for *Libni*, double
+  *Shimei*, *Zina*/*Zizah*, merged *Jeush*/*Beriah*; Aaron *separated … forever* (*most holy*,
+  *burn incense*, *bless in his name* narrowing Deuteronomy 10:8) while *Moses the man of God*
+  (sole in 1 Chronicles) has his sons enrolled among Levi; Merarite Eleazar's *daughters only*
+  marrying cousins (Numbers 36 enacted inside Levi); *Yahweh, the God of Israel, has given rest to
+  his people; and he dwells in Jerusalem forever* (sole *dwells in Jerusalem*), ending *tabernacle*
+  portage (5th/final *tabernacle*), lowering service age to 20 *by the last words of David*
+  (matching 2 Samuel 23:1), and assigning Levites *to wait on the sons of Aaron* over courts,
+  rooms, *purifying*, showbread, fine flour/meal offerings (*unleavened wafers*, *pan*, *soaked*),
+  measurements, morning/evening *thank and praise*, Sabbath/new-moon/set-feast burnt offerings
+  (tension with 6:49 flagged), and the threefold *duty* of *the Tent of Meeting* (3rd/final) and
+  *the holy place* (2nd/final)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1791,6 +1853,20 @@ merge, or reorder them freely.
   22:13), and [[The Sidonians]] (sole mention in 1 Chronicles, bringing abundant cedar with the
   people of Tyre; [[Hiram (king of Tyre)]] unnamed, 22:4) — temple preparations and charges to
   Solomon and the princes (22:2–19)
+- [[David]] (*old and full of days*, makes Solomon king, counts 38,000 Levites from age 30 into
+  four corps, divides by clan, declares Yahweh *dwells in Jerusalem forever*, lowers service age to
+  20 *by the last words of David*, 23:1–6, 25–27), [[Solomon]] (made king over Israel peacefully
+  ahead of 29:22's second time, 23:1), [[God]] (*Yahweh* 10x, *God* 3x, 6th of 9 *Yahweh, the God
+  of Israel*), [[Levi]] (38,000 reorganized from tent-carrying to waiting on Aaron's sons),
+  [[Gershon]] (spelling restored as Moses' son *Gershom* enters; *Ladan*, double *Shimei*,
+  *Zina*/*Zizah*, merged *Jeush*/*Beriah*, 23:6–11), [[Kohath]] (*Amram*, [[Izhar]] [final
+  mention], *Hebron*, [[Uzziel (son of Kohath)]], 23:12–20), [[Amram]] (*Aaron and Moses*, 23:13),
+  [[Aaron]] (*separated … forever* for *most holy*, incense, ministry, and *bless in his name*,
+  23:13, 28, 32), [[Moses]] (*Moses the man of God*, sole *man of God* in 1 Chronicles; his sons
+  [[Gershom]] [*Shebuel*] and [[Eliezer (son of Moses)]] [*Rehabiah*] enrolled among ordinary
+  Levites, 23:13–17), and [[Merari]] (*Mahli*, *Mushi*, double *Mahli*, and sonless *Eleazar*'s
+  daughters marrying their cousins *the sons of Kish*, 23:21–23) — Levitical reorganization
+  (23:1–32)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1944,3 +2020,8 @@ merge, or reorder them freely.
   [[The Threshing Floor of Araunah]] is named in 22:2–19, which speaks of *the land of Israel*,
   *all countries*, *the earth*, and *the land* subdued before Yahweh) — geography of David's
   temple preparations (22:2–19).
+- [[Jerusalem]] (*Yahweh, the God of Israel, has given rest to his people; and he dwells in
+  Jerusalem forever*, 23:25 — sole exact *dwells in Jerusalem* in stored WEB) — the theological
+  hinge that permanently ends the Levites' wilderness duty of carrying the *tabernacle* (5th/final
+  use in 1 Chronicles, 23:26) and reorients their service around *the courts*, *the rooms*, and
+  *the Tent of Meeting* (3rd/final use, 23:32) in [[The Divisions of the Levites]] (23:1–32).

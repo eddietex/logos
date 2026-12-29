@@ -1986,6 +1986,12 @@ David's kingdom without narrating either man's death. See
 - [[David Prepares for the House]] — 1 Chronicles 22:5; *So David prepared abundantly before his
   death* — the sole occurrence of the noun *death* in stored WEB 1 Chronicles, framing all of
   David's closing temple preparations as pre-death stewardship for *young and tender* Solomon.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1, 22, 27; [[David]] is *old and full of
+  days* (23:1 — matching only Isaac at Genesis 35:29 and Job at Job 42:17 in stored WEB,
+  pre-figuring his *last words* in 23:27), while Merarite Eleazar dies without sons (*daughters
+  only*, 23:22), his line preserved through cousin marriage. See
+  [[Old and Advanced in Years - Abraham, Joshua, and David]] and
+  [[Buried in a Good Old Age - The Promise at Genesis 15.15 and Its Fulfilment]].
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

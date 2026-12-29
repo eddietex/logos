@@ -15,9 +15,10 @@ tags: [connection]
   [[The Lamps and the Bread Before Yahweh]].
 - **1 Samuel 21:1–6** — at [[Nob]], [[Ahimelech (son of Ahitub)]] gives [[David]] *"holy bread; for there was no bread
   there but the show bread that was taken from before Yahweh"* — [[David at Nob]]
-- **1 Chronicles 9:32** — *Some of their brothers, of the sons of the Kohathites, were over the show
-  bread, to prepare it every Sabbath* — [[Those Who Dwelt in Jerusalem]] (compare 1 Chronicles
-  23:29, stored WEB)
+- **1 Chronicles 9:32; 23:29** — *Some of their brothers, of the sons of the Kohathites, were over the show
+  bread, to prepare it every Sabbath* ([[Those Who Dwelt in Jerusalem]]), and Levitical oversight
+  *for the show bread also, and for the fine flour for a meal offering* ([[The Divisions of the Levites]],
+  stored WEB)
 - **Matthew 12:3–8** (compare Mark 2:25–26) — *"Haven't you read what David did, when he was hungry …
   how he entered into God's house, and ate the show bread, which was not lawful for him to eat …?"*
   *(not yet ingested)*

@@ -57,10 +57,19 @@ Lamb's worship before God's throne.
 - **From altar to sea of glass.** The title that opens in Chronicles over Aaron's earthly atonement
   (1 Chronicles 6:49) and binds Israel under exile's curse (Daniel 9:11) closes in Revelation 15:3
   in heavenly song beside the Lamb.
+- **Beside *Moses the man of God* inside 1 Chronicles itself.** When 1 Chronicles returns to the
+  exact division between Aaron's priestly line and the rest of Levi in
+  [[The Divisions of the Levites]] (1 Chronicles 23:13–14), it switches epithets to *Moses the man
+  of God* (23:14 — the sole *man of God* in 1 Chronicles, matching only Deuteronomy 33:1 and Joshua
+  14:6 in stored WEB). The two titles frame the same priestly boundary: *Moses the servant of God*
+  (6:49) commands Aaron's atonement work, while *Moses the man of God* (23:14) has his own sons
+  (*Gershom* and *Eliezer*) quietly folded into the ordinary tribe of Levi while Aaron alone is
+  *separated* forever (23:13). See
+  [[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]].
 - See [[Moses]], [[The Servant of Yahweh - Moses' Title Given to Joshua]],
   [[The Song of Moses and the Lamb - Exodus 15 in Revelation 15]], [[The Names of God]], and
   [[Law and Obedience]].
 
-Sources: stored WEB Deuteronomy 34:5; Joshua 1:1; 24:29; 2 Kings 18:12; 1 Chronicles 6:48–49.
-Un-ingested WEB verses checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 1:3;
-24:6, 9; Nehemiah 10:29; Daniel 9:11; Revelation 15:3.
+Sources: stored WEB Deuteronomy 33:1; 34:5; Joshua 1:1; 14:6; 24:29; 2 Kings 18:12; 1 Chronicles
+6:48–49; 23:13–14. Un-ingested WEB verses checked at bible-api.com (`translation=web`),
+2026-12-28: 2 Chronicles 1:3; 24:6, 9; Nehemiah 10:29; Daniel 9:11; Revelation 15:3.

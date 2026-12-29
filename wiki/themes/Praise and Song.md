@@ -373,6 +373,22 @@ trumpets). See
 and [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]]. Source: stored WEB
 Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
 
+### Four thousand musicians and the daily morning-and-evening liturgy (1 Chronicles 23:5, 30)
+
+In [[The Divisions of the Levites]] (1 Chronicles 23:5, 30), praise shifts from an occasional
+processional chorus to an endowed standing corps. Four thousand of the 38,000 numbered Levites are
+assigned to *praise Yahweh with the instruments which I made*, says David, *for giving praise*
+(23:5 — *instruments which I made* is unique in all stored WEB, grounding liturgical instrument
+making in royal institution alongside chapter 15's singing guilds). At the climax of the Levites'
+redefined post-portage duties, their daily rhythm is fixed to the clock of the daily burnt
+offering: *to stand every morning to thank and praise Yahweh, and likewise in the evening* (23:30
+— *thank and praise* is unique in all stored WEB, *every morning* is unique in 1 Chronicles, and
+*evening* makes its final appearance in the book). Song now brackets every day in Jerusalem's
+fixed house just as the tamid offering does in Exodus 29 and Numbers 28. See
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]]
+and [[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]]. Source: stored
+WEB Exodus 29:38–42; Numbers 28:3–8; 1 Chronicles 16:4; 23:5, 30.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -455,6 +471,10 @@ Numbers 10:8; 1 Chronicles 13:8; 15:15–24.
   you*, *great and awesome things*, and *Let your name be established and magnified forever*,
   bridging David's ark psalm (16:7–36) and his closing assembly blessing (29:10–19). See
   [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]].
+- [[The Divisions of the Levites]] — 1 Chronicles 23:5, 30; 4,000 Levites set apart to *praise
+  Yahweh with the instruments which I made* (sole exact phrase in stored WEB) and *to stand every
+  morning to thank and praise Yahweh, and likewise in the evening* (sole *thank and praise* in
+  stored WEB; sole *every morning* and final *evening* in 1 Chronicles).
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*

@@ -73,3 +73,15 @@ pair is in fourteen WLC verses, including Amos 8:5, Isaiah 1:13, and 66:23, WEB 
 was done there; the inference that prophets were consulted on holy days rests on this line alone. Source: stored WEB
 2 Kings 4:22–23. WEB Amos 8:5; Isaiah 1:13 checked at bible-api.com (`translation=web`), 2026-12-12. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-12: 2320 with 7676 in 14 verses.
+
+### 1 Chronicles 23:31 now ingested — Sabbaths, new moons, and set feasts
+
+In [[The Divisions of the Levites]], David anchors Levitical temple liturgy directly in Numbers
+28–29's calendar triad: *and to offer all burnt offerings to Yahweh, on the Sabbaths, on the new
+moons, and on the set feasts, in number according to the ordinance concerning them, continually
+before Yahweh* (23:31 — supplying the **2nd and final** *Sabbaths* after 9:32, the **sole** *new
+moons* and *set feasts*, and the **4th and final** *continually* in stored WEB 1 Chronicles). The
+tension between listing *offer all burnt offerings* inside the Levites' duties (23:28–31) and
+reserving the burnt-offering altar to Aaron's sons (6:49) is recorded on
+[[The Divisions of the Levites]]. Source: stored WEB Numbers 28:9–15; 1 Chronicles 6:49; 9:32;
+23:28–31.

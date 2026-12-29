@@ -11,7 +11,7 @@ tags: [connection]
 - [[David's Charge to Solomon]] — **1 Kings 2:1–2, 10** (stored WEB) — *Now the days of David came near that he should die; and he
   commanded Solomon his son, saying, "I am going the way of all the earth …"*; *David slept with his fathers, and was buried
   in David's city.*
-- **1 Chronicles 23:27** *(not yet ingested; WEB checked)* — *For by the last words of David the sons of Levi were counted,
+- [[The Divisions of the Levites]] — **1 Chronicles 23:27** (stored WEB) — *For by the last words of David the sons of Levi were counted,
   from twenty years old and upward.*
 - **1 Chronicles 29:29** *(not yet ingested; WEB checked)* — *Now the acts of David the king, first and last, behold, they
   are written in the history of Samuel the seer, and in the history of Nathan the prophet, and in the history of Gad the

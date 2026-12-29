@@ -921,6 +921,11 @@ adversaries *all the days of Solomon*). See
   peace* (*ʾîš mənûḥâ*), promised *rest from all his enemies all around* and *peace and quietness
   to Israel in his days* (final two of 9 *peace* uses in 1 Chronicles; sole *man of peace* and
   *peace and quietness* in stored WEB), followed by *rest on every side* for Israel's princes.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:25–26; *Yahweh, the God of Israel, has given
+  rest to his people; and he dwells in Jerusalem forever* (sole *given rest* in 1 Chronicles),
+  making rest from wilderness wandering and warfare the explicit ground for ending Levitical
+  tabernacle portage. See
+  [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]].
 
 ## Related themes
 

@@ -114,6 +114,14 @@ absent from the six divisions (though Kohathite/Korahite [[Heman (son of Joel)]]
 at 15:17). Source: stored WEB 1 Chronicles 6:1–81; 9:32; 15:4–10, 17; 23:29; Leviticus 24:5–9;
 Numbers 4:2–20.
 
+In [[The Divisions of the Levites]] (23:6, 12–20), Kohath returns to birth order (*Gershon,
+Kohath, and Merari*) with his four sons (*Amram, Izhar, Hebron, and Uzziel, four*). While
+[[Aaron]]'s branch of [[Amram]] is *separated … forever* to the priesthood (23:13), the rest of
+Kohath supplies nine non-priestly Levitical houses: Moses' two sons (*Shebuel* under [[Gershom]];
+*Rehabiah* under [[Eliezer (son of Moses)]]), *Shelomith* under [[Izhar]], four under *Hebron*
+(*Jeriah*, *Amariah*, *Jahaziel*, *Jekameam*), and two under [[Uzziel (son of Kohath)]] (*Micah*,
+*Isshiah*). Source: stored WEB 1 Chronicles 23:6, 12–20.
+
 ## Timeline / key events
 
 - Listed among the seventy who go down into Egypt — Genesis 46:11,
@@ -154,6 +162,9 @@ Numbers 4:2–20.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:5, 8–10; placed first of six Levitical
   divisions (*Uriel the chief, and his brothers one hundred twenty*), plus three Kohathite
   sub-clans (*Elizaphan* 200, *Hebron* 80, *Uzziel* 112).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:6, 12–20; second in birth order with his four
+  sons (*Amram, Izhar, Hebron, and Uzziel*), yielding nine non-priestly Levitical houses beside
+  Aaron's separated priestly line.
 
 ## Related people
 

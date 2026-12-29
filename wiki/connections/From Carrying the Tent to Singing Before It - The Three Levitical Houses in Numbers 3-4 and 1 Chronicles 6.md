@@ -31,9 +31,10 @@ tags: [connection]
   the ark) and Gibeon ([[Heman (son of Joel)]] and [[Jeduthun]] before the tabernacle, with
   *the sons of Jeduthun* at the gate and [[Hosah (person)]] / *Obed-Edom* keeping doors at the
   ark).
-- **1 Chronicles 23:25–26; 25:1–8** *(stored WEB; not yet ingested)* — David's explicit
-  reorganization of the Levites once Yahweh gives Israel rest so they *no longer need to carry the
-  tabernacle and all its vessels*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1–32 *(now ingested; stored WEB)* — David's
+  explicit reorganization of all three houses once Yahweh *dwells in Jerusalem forever* so the
+  Levites *no longer need to carry the tabernacle and all its vessels* (23:25–26); ahead: **25:1–8**
+  *(not yet ingested; stored WEB)*.
 
 ## Analysis
 
@@ -109,3 +110,17 @@ Gibeon* with trumpets, cymbals, and *instruments for the songs of God* while *th
 Jeduthun* guard the gate (16:39–42). While the wilderness tabernacle and the ark remain separated
 between Gibeon and Zion, Chronicles binds both sanctuaries in the same continual service of song.
 Source: stored WEB 1 Chronicles 16:37–42.
+
+### 1 Chronicles 23:1–32 now ingested — the explicit end of carrying the tabernacle
+
+[[The Divisions of the Levites]] delivers the book's formal theological charter for the shift from
+carrying to permanent ministry. Returning the three houses to birth order (*Gershon, Kohath, and
+Merari*, 23:6 — restoring *Gershon* as Moses' son *Gershom* enters at 23:15), David assigns 4,000
+of 38,000 Levites to praise Yahweh *with the instruments which I made for giving praise* (23:5)
+and states the ground in two verses: *Yahweh, the God of Israel, has given rest to his people; and
+he dwells in Jerusalem forever. Also the Levites will no longer need to carry the tabernacle and
+all its vessels for its service* (23:25–26 — closing all five *tabernacle* uses in 1 Chronicles,
+followed by the third and final *Tent of Meeting* at 23:32). Waiting on Aaron's sons, the Levites
+now stand *every morning to thank and praise Yahweh, and likewise in the evening* (23:30) while
+keeping the threefold wilderness *duty* translated into temple service (23:32). Source: stored WEB
+1 Chronicles 23:5–6, 25–32.

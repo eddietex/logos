@@ -819,6 +819,10 @@ stored WEB Leviticus 8; Numbers 8:6–21; 1 Chronicles 15:11–14; 23:13.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:12, 14; *the priests and the Levites
   sanctified themselves* together before bearing *the ark of Yahweh, the God of Israel* (broadening
   Numbers 8's *cleanse* / Leviticus 8's *sanctify* distinction).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:28; the Levites wait on the sons of Aaron *in
+  the purifying of all holy things* (sole occurrence of *purifying* in 1 Chronicles), turning
+  sanctuary purity from wilderness transport rules into daily institutional upkeep in *the courts*
+  and *the rooms*.
 
 ## Related themes
 

@@ -908,6 +908,16 @@ Israel* to help him (22:17). See
 [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]]. Source: stored WEB
 1 Chronicles 22:2–19; 29:1; 2 Samuel 12:24–25; 1 Kings 2:6, 9; 3:7; 11:14–25.
 
+### Made king over Israel — 1 Chronicles 23:1
+
+In [[The Divisions of the Levites]], Chronicles opens David's temple reorganization with a single
+serene accession notice: *Now David was old and full of days; and he made Solomon his son king
+over Israel* (23:1). Omitting Adonijah's bid, Bathsheba's appeal, Nathan's counsel, and the ride
+to Gihon ([[Adonijah Exalts Himself]]; [[Solomon Anointed at Gihon]], 1 Kings 1), Chronicles
+records Solomon made king here before six chapters of David organizing Levites, priests, singers,
+gatekeepers, and officers, and then reports Israel *made Solomon the son of David king the second
+time* at 29:22. Source: stored WEB 1 Chronicles 23:1; 29:22; 1 Kings 1:1–53.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -1002,6 +1012,8 @@ Israel* to help him (22:17). See
   commissioned in Moses-to-Joshua terms (*Be strong and courageous. Don't be afraid, and don't be
   dismayed*), handed David's vast stockpile and skilled workmen (*Arise and be doing*), and
   commended to *all the princes of Israel* — 1 Chronicles 22:2–19, [[David Prepares for the House]]
+- Made *king over Israel* by David, *old and full of days*, with no Adonijah crisis (ahead of
+  29:22's *made … king the second time*) — 1 Chronicles 23:1, [[The Divisions of the Levites]]
 
 ## Appears in
 
@@ -1191,6 +1203,9 @@ Israel* to help him (22:17). See
   Yahweh's son on an eternal throne, charged in Moses-to-Joshua terms (*Be strong and courageous.
   Don't be afraid, and don't be dismayed*), handed David's stockpile and skilled workmen (*Arise
   and be doing*), and commended to *all the princes of Israel*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1; made *king over Israel* by aged David
+  (*old and full of days*), with no Adonijah crisis and ahead of 29:22's *made … king the second
+  time*.
 
 ## Related people
 

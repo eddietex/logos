@@ -1167,6 +1167,10 @@ blessing even as the surrounding verses shift toward *God*. See
 - [[David's Victories over the Nations]] — 1 Chronicles 18:10; *Tou king of Hamath* sends
   *Hadoram his son to king David, to Greet him, and to bless him* with vessels of gold, silver,
   and brass after David strikes Hadadezer.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:13; [[Aaron]] and his sons are *separated*
+  forever *to bless in his name, forever* — one of only two occurrences of *bless in his name* in
+  stored WEB (narrowing Deuteronomy 10:8's Levitical wording onto the Aaronic priesthood). See
+  [[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]].
 
 ## Related themes
 

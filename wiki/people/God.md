@@ -5513,6 +5513,12 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   abundantly, naming Solomon before birth as *a man of peace*, adopting him as son (*he will be my
   son, and I will be his father*), and establishing his throne forever, and invoked as giver of
   *discretion and understanding*, *rest on every side*, and subdued land before his sanctuary.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1–32; *Yahweh* (10x) and *God* (3x, including
+  *Moses the man of God* at 23:14 and *Yahweh, the God of Israel* at 23:25 — 6th of 9); separates
+  Aaron and his sons forever to sanctify the most holy things, burn incense, minister, and *bless
+  in his name*, gives rest to his people and *dwells in Jerusalem forever* (sole exact phrase in
+  stored WEB), and receives morning-and-evening praise and continual Sabbath, new-moon, and feast
+  offerings.
 
 ## Related people
 

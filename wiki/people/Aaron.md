@@ -645,8 +645,18 @@ father's house (contrast Numbers 1:47–53; whether Aaron's 3,700 sit inside or 
 *the sons of Aaron and the Levites* to bring up the ark to Jerusalem: [[Zadok (son of Ahitub)]] and
 [[Abiathar]] (first mention of Abiathar in 1 Chronicles) sanctify themselves with the Levites, and
 seven named priests (*Shebaniah, Joshaphat, Nethanel, Amasai, Zechariah, Benaiah, and Eliezer*)
-blow *the trumpets before God's ark* (aligning with Numbers 10:8 against 13:8). Source: stored WEB
-1 Chronicles 6:1–15, 49–60; 12:26–28; 15:4, 11, 14, 24; Numbers 10:8.
+blow *the trumpets before God's ark* (aligning with Numbers 10:8 against 13:8). In
+[[The Divisions of the Levites]] (23:13, 28, 32), Chronicles draws its sharpest constitutional
+boundary between Amram's two sons: *Aaron was separated, that he should sanctify the most holy
+things, he and his sons, forever, to burn incense before Yahweh, to minister to him, and to bless
+in his name, forever* (23:13 — narrowing Deuteronomy 10:8's Levitical wording specifically to
+Aaron's house while Moses' sons remain ordinary Levites, 23:14), and redefines the non-priestly
+Levites' office as *to wait on the sons of Aaron* and keep *the duty of the sons of Aaron their
+brothers* (23:28, 32; tension with 23:31's *burnt offerings* vs. 6:49 flagged). See
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]] and
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]]. Source: stored WEB 1
+Chronicles 6:1–15, 49–60; 12:26–28; 15:4, 11, 14, 24; 23:13–14, 28, 31–32; Numbers 10:8;
+Deuteronomy 10:8.
 
 ## Timeline / key events
 
@@ -1002,6 +1012,10 @@ Aaron joins Miriam in speaking against Moses and in claiming that Yahweh has spo
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:4, 11, 14, 24; *the sons of Aaron*
   gathered with the Levites to bring up the ark (represented by Zadok, Abiathar, and seven priestly
   trumpeters *before God's ark*).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:13, 28, 32; *separated … he and his sons,
+  forever* to sanctify the most holy things, burn incense, minister, and *bless in his name,
+  forever* (narrowing Deuteronomy 10:8 while Moses' sons remain ordinary Levites), and waited upon
+  by the reorganized Levites.
 
 ## Related people
 

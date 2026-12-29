@@ -14,8 +14,11 @@ Uzziel* twice (6:2, 18) and anchors [[Heman (son of Joel)]]'s central singer lin
 son of Izhar, the son of Kohath* (6:37–38). **Contradiction flagged:** at 6:22, the descending
 Kohathite list places *Amminadab* in Izhar's slot as Korah's father (*The sons of Kohath: Amminadab
 his son, Korah his son*), standing directly against 6:2, 18, 37–38, Exodus 6:18, 21, and Numbers
-16:1. See [[The High Priests from Levi to the Exile]] and [[The Levites and the Singers]]. Source:
-stored WEB Exodus 6:18, 21; Numbers 16:1; 1 Chronicles 6:2, 18, 22, 37–38.
+16:1. In [[The Divisions of the Levites]] (23:12, 18 — final mention of *Izhar* in 1 Chronicles),
+he again stands second among Kohath's four sons and is represented by *Shelomith the chief*
+(*Shelomoth* at 24:22). See [[The High Priests from Levi to the Exile]] and
+[[The Levites and the Singers]]. Source: stored WEB Exodus 6:18, 21; Numbers 16:1; 1 Chronicles
+6:2, 18, 22, 37–38; 23:12, 18.
 
 ## Timeline / key events
 
@@ -26,6 +29,8 @@ stored WEB Exodus 6:18, 21; Numbers 16:1; 1 Chronicles 6:2, 18, 22, 37–38.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:2; second of Kohath's four sons.
 - [[The Levites and the Singers]] — 1 Chronicles 6:18, 38; second of Kohath's four sons and father
   of Korah in Heman's ascending pedigree (replaced by *Amminadab* at 6:22, flagged).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:12, 18; final *Izhar* mention in 1 Chronicles;
+  second of Kohath's four sons, represented by *Shelomith the chief*.
 
 ## Related people
 - [[Kohath]]

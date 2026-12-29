@@ -26,11 +26,14 @@ the name's only other bearer in the Torah (WLC). The two men are unrelated; see 
 
 ### His line
 
-**Chronicles names his descendants among the Levites**: *"The sons of Moses: Gershom and Eliezer"*; *"The sons of
-Eliezer were: Rehabiah the chief; and Eliezer had no other sons; but the sons of Rehabiah were very many"*
-(1 Chronicles 23:15, 17; WEB; *not yet ingested*). **Five generations on, *"Shelomoth and his brothers"*, of
-Eliezer's line, are *"over all the treasures of the dedicated things"*** in David's day (1 Chronicles 26:25–26;
-WEB; *not yet ingested*). **One son, and that son's sons *"very many"*** — and, like Gershom's line, no priesthood.
+**Chronicles names his descendants among the Levites** in [[The Divisions of the Levites]]: *"The
+sons of Moses: Gershom and Eliezer"*; *"The sons of Eliezer were: Rehabiah the chief; and Eliezer
+had no other sons; but the sons of Rehabiah were very many"* (1 Chronicles 23:15, 17; stored WEB).
+**Five generations on, *"Shelomoth and his brothers"*, of Eliezer's line, are *"over all the
+treasures of the dedicated things"*** in David's day (1 Chronicles 26:25–26; stored WEB, *not yet
+ingested*). **One son, and that son's sons *"very many"*** — and, like Gershom's line, no
+priesthood (see
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]]).
 
 **The name is borne by several later, unrelated men**; each will get its own page, qualified, when its pericope is
 reached.
@@ -48,6 +51,9 @@ reached.
 - [[Jethro's Counsel]] — Exodus 18:3–6; **first named**: *"My father's God was my help and delivered me from
   Pharaoh's sword"* — the God-bearing name beside Gershom's godless one, and the *ʿēzer* of Genesis 2:18 four verses
   before Jethro's *"not good … alone"*
+- [[The Divisions of the Levites]] — 1 Chronicles 23:15, 17; enrolled with his brother [[Gershom]]
+  *among the tribe of Levi* as sons of *Moses the man of God*; represented by his sole son
+  *Rehabiah the chief*, whose sons *were very many* (the only line traced for Eliezer in Scripture).
 
 ## Related people
 

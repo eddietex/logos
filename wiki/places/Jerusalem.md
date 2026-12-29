@@ -699,6 +699,18 @@ chapter 13 gathered all Israel to fetch the ark from Kiriath Jearim, chapter 15 
 directly at Jerusalem — preparing the capital to receive the ark under a tent while Moses'
 tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1–3; 16:39.
 
+### *He dwells in Jerusalem forever* — 1 Chronicles 23:25
+
+In [[The Divisions of the Levites]], David grounds the permanent reorganization of the tribe of
+Levi in a single theological declaration: *Yahweh, the God of Israel, has given rest to his people;
+and he dwells in Jerusalem forever. Also the Levites will no longer need to carry the tabernacle
+and all its vessels for its service* (23:25–26). *Dwells in Jerusalem* is a **sole exact phrase
+across all stored WEB**, turning Jerusalem from a newly captured Jebusite stronghold into the
+fixed resting place that ends wilderness tabernacle portage and lowers Levitical service from age
+thirty to twenty. See
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 23:25–27.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -839,6 +851,10 @@ tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1�
   census totals; *God sent an angel to Jerusalem to destroy it*; Yahweh relents and halts the
   destroying angel standing *between earth and the sky, having a drawn sword in his hand stretched
   out over Jerusalem*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:25; *Yahweh, the God of Israel, has given rest
+  to his people; and he dwells in Jerusalem forever* (sole *dwells in Jerusalem* in stored WEB),
+  ending wilderness tabernacle portage and grounding the shift to Levitical service from age
+  twenty.
 
 ## Related places
 

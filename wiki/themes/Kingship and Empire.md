@@ -2768,6 +2768,11 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   *the sanctuary of Yahweh God*. See
   [[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
   [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1, 4–5, 27; *old and full of days*, [[David]]
+  *made Solomon his son king over Israel* in a single uncontested verse (flagged against 1
+  Chronicles 29:22's *second time* and 1 Kings 1's Adonijah crisis), organizes 6,000 Levites as
+  *officers and judges* and 4,000 with *the instruments which I made*, and resets the Levite entry
+  age to twenty by *the last words of David* (23:27).
 
 ## Related themes
 

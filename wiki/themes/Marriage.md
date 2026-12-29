@@ -1151,6 +1151,10 @@ Source: stored WEB Deuteronomy 17:17; 2 Samuel 5:13–16; 1 Chronicles 3:5–9; 
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:3–7; *David took more wives at
   Jerusalem* (omitting 2 Samuel 5:13's *concubines* and 1 Chronicles 3:5's *Bathshua*) and fathers
   thirteen named sons and unnamed daughters.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:22; *Eleazar died, and had no sons, but
+  daughters only: and their brothers, the sons of Kish, took them as wives* (sole *daughters only*
+  in all stored WEB), preserving a Merarite Levite house inside the clan on the pattern of
+  Numbers 36. See [[Inheritance Kept Within the Tribe - Zelophehad's Daughters and the Jubilee]].
 
 ## Related themes
 

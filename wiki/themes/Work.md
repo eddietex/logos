@@ -1223,6 +1223,11 @@ Chronicles 2:55; 4:14, 21, 23.
   *couplings*, abundant *workmen … cutters and workers of stone and timber, and all kinds of men
   who are skillful in every kind of work* (sole *workmen* and *cutters*), and David's charge
   *Arise and be doing* (sole phrase in stored WEB).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:4, 24, 28–32; 24,000 Levites assigned to
+  *oversee the work of Yahweh's house* (sole *oversee* in 1 Chronicles), while the rest shift from
+  carrying the *tabernacle* to *the work of the service of Yahweh's house* — courts, rooms, baking
+  *unleavened wafers* and *that which is baked in the pan*, and keeping *all measurements of
+  quantity and size* (sole *measurements* and *quantity* in 1 Chronicles, 23:29).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

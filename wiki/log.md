@@ -45255,3 +45255,85 @@ rely on previously verified notes in
 [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]; WLC was not newly consulted in
 this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 23.1-32 — The Divisions of the Levites
+
+Unattended `/ingest auto` pass.
+
+Created (2):
+- Passage: [[The Divisions of the Levites]] (`wiki/passages/1 Chronicles/The Divisions of the Levites.md`)
+- Connection:
+  [[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]]
+
+Revised (59):
+- Book (1): [[1 Chronicles]] (40 / 52 pericopes)
+- People (14): [[David]], [[Solomon]], [[God]], [[Levi]], [[Gershon]], [[Kohath]], [[Merari]],
+  [[Amram]], [[Aaron]], [[Moses]], [[Gershom]], [[Eliezer (son of Moses)]], [[Izhar]],
+  [[Uzziel (son of Kohath)]]
+- Places (1): [[Jerusalem]]
+- Themes (18): [[Priesthood]], [[The Dwelling of God]], [[Praise and Song]], [[Holiness]],
+  [[Sabbath]], [[Festivals and First Fruits]], [[Sacrifice and Offering]], [[Blessing]],
+  [[Kingship and Empire]], [[Law and Obedience]], [[Work]], [[Strife and Peacemaking]],
+  [[Marriage]], [[Birthright and the Firstborn]], [[Life and Death]], [[Clean and Unclean]],
+  [[The Names of God]], [[Names and Naming]]
+- Connections (13): [[Thirty, Twenty-Five, and Twenty - The Age of Levite Service]],
+  [[Twenty-Two Thousand - The Levite Sums in Numbers 3, 4, and 26]],
+  [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+  [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]],
+  [[Chosen to Carry and to Minister - Deuteronomy 10.8, 18.5, and 1 Chronicles 15.2]],
+  [[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]],
+  [[Old and Advanced in Years - Abraham, Joshua, and David]],
+  [[Buried in a Good Old Age - The Promise at Genesis 15.15 and Its Fulfilment]],
+  [[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]],
+  [[The Bread of the Presence - David's Hunger and Matthew 12]],
+  [[Inheritance Kept Within the Tribe - Zelophehad's Daughters and the Jubilee]],
+  [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]],
+  [[Moses the Servant of God - 1 Chronicles 6.49, 2 Chronicles 24.9, Nehemiah 10.29, Daniel 9.11, and Revelation 15.3]]
+- Indexes & dashboard (12): `wiki/index.md` (`724 passages · 723 people · 731 places · 88 themes ·
+  1585 connections`), `wiki/books/index.md`, `wiki/people/People Index A-E.md`,
+  `wiki/people/People Index F-M.md`, `wiki/people/People Index N-Z.md`, `wiki/places/index.md`,
+  `wiki/themes/index.md`, `wiki/connections/Connections Index A-C.md`,
+  `wiki/connections/Connections Index D-H.md`, `wiki/connections/Connections Index I-N.md`,
+  `wiki/connections/Connections Index O-S.md`, `wiki/connections/Connections Index T-Z.md`
+
+Key observations and recorded tensions (kept without harmonizing):
+- **Uncontested accession (23:1) vs. 1 Chronicles 29:22 (*the second time*) and 1 Kings 1.**
+  *Old and full of days* (matching only Isaac at Genesis 35:29 and Job at Job 42:17 in stored WEB),
+  David *made Solomon his son king over Israel* in a single verse with no Adonijah crisis.
+- **Thirty-eight thousand aged 30+ (23:3–5) vs. twenty years old (23:24, 27) and Numbers 3, 4, 8,
+  and 26.** *Thirty-eight thousand* (sole in stored WEB) splits into 24,000 to *oversee* (sole),
+  6,000 *officers and judges* (one of two in stored WEB, with 26:29), 4,000 *doorkeepers*, and
+  4,000 with *the instruments which I made* (sole in stored WEB). David's *last words* (23:27 —
+  matching only 2 Samuel 23:1 in stored WEB, against 1 Kings 2:1–9) then lower the entry age to
+  twenty because Yahweh *has given rest to his people; and he dwells in Jerusalem forever* (23:25,
+  sole *dwells in Jerusalem* in stored WEB), permanently retiring tabernacle portage (closing
+  *tabernacle*, *Tent of Meeting*, *holy place*, and *duty* in 1 Chronicles).
+- **Aaron *separated* forever (23:13) vs. Moses' sons among ordinary Levi (23:14–17) and Judges
+  18:30.** Aaron alone is *separated* (sole in 1 Chronicles) *to sanctify the most holy things*
+  (closing *sanctify* and *most holy*), *burn incense* (sole), *minister*, and *bless in his name*
+  (narrowing Deuteronomy 10:8's Levitical wording). *Moses the man of God* (23:14 — sole *man of
+  God* in 1 Chronicles, beside *Moses the servant of God* at 6:49, matching Deuteronomy 33:1 and
+  Joshua 14:6) has *Gershom* and *Eliezer* counted among ordinary Levites, omitting Dan's priest
+  Jonathan (Judges 18:30).
+- **Clan names, counts, and altar wording (23:6–23, 28–32).** Chronicles restores
+  *Gershon*/*Gershonites* (23:6–7) after writing *Gershom* 7x in 6:16–15:7 right as Moses' son
+  *Gershom* enters; retains *Ladan* vs. *Libni*, double *Shimei*, *Zina*/*Zizah*, double *Mahli*,
+  22/23 houses vs. 24:20–30, Eleazar's *daughters only* (sole in stored WEB) marrying their cousins
+  *the sons of Kish* (23:22), and *to offer all burnt offerings to Yahweh, on the Sabbaths, on the
+  new moons, and on the set feasts … continually* (23:31 — in tension with Aaron's exclusive altar
+  at 6:49) alongside *to stand every morning to thank and praise Yahweh, and likewise in the
+  evening* (23:30 — sole *thank and praise* in stored WEB). Divine names: *Yahweh* 10x, *God* 3x
+  (including 6th of 9 *Yahweh, the God of Israel* at 23:25).
+
+Judgment calls: boundary 23:1–32 and title *The Divisions of the Levites* kept as planned on
+[[1 Chronicles]] with no title collision; single-list sub-clan heads in 23:7–23 receive no separate
+person pages (matching chapters 6 and 15).
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]] created
+as a new connection page tracing the canonical split between Aaron's perpetual priesthood and
+Moses' non-priestly descendants.
+
+Sources: stored WEB Genesis 35:29; Exodus 6:16–25; 29:38–42; Leviticus 24:5–9; Numbers 3–4; 8:24–26;
+26:57–62; 28–29; 36:1–13; Deuteronomy 10:8; 12:9–11; 33:1; Joshua 14:6; Judges 18:30; 2 Samuel 23:1;
+1 Kings 1–2; Job 42:17; 1 Chronicles 6:1–81; 9:14–34; 15:1–24; 16:4–42; 22:1–19; 23:1–32; 24:20–30;
+26:21–29; 29:8, 22, 28–29.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

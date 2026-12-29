@@ -54,3 +54,14 @@ is restricted. The ending of Numbers records compliance without reporting the co
 
 Sources: stored WEB Numbers 27:1–11; 36:1–13 and Leviticus 25:10–16, 23–34.
 No external quotation or original-language claim is used.
+
+### Enacted inside Levi — 1 Chronicles 23:22
+
+In [[The Divisions of the Levites]], the same cousin-marriage pattern appears inside a tribe with
+no territorial allotment of its own: *Eleazar died, and had no sons, but daughters only: and their
+brothers the sons of Kish took them as wives* (1 Chronicles 23:22 — sole occurrence of *daughters
+only* in stored WEB, and 2nd of 3 *had no sons* in 1 Chronicles beside Sheshan at 2:34 and 24:28).
+Though Numbers 36:6–12 was framed to keep tribal land inside Manasseh, Chronicles shows Merarite
+*Mahli*'s heiresses marrying their paternal cousins *the sons of Kish* to preserve a Levitical
+fathers' house without citing Numbers 36. Source: stored WEB Numbers 36:6–12; 1 Chronicles 2:34;
+23:21–22; 24:28.

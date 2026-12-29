@@ -1139,6 +1139,23 @@ for Yahweh's name*, 22:18–19 — framing chapter 22 in a *Yahweh God* inclusio
 [[The Tent Established at Shiloh - Exodus 40 and Joshua 18]]. Source: stored WEB Numbers 32:22;
 Joshua 18:1; 1 Kings 8:4; 1 Chronicles 14:17; 22:1–19.
 
+### He dwells in Jerusalem forever — the end of carrying the tabernacle (1 Chronicles 23:25–32)
+
+In [[The Divisions of the Levites]] (1 Chronicles 23:25–26), David states the theological hinge
+that permanently transforms Israel's sanctuary service: *Yahweh, the God of Israel, has given rest
+to his people; and he dwells in Jerusalem forever. Also the Levites will no more need to carry the
+tabernacle and all its vessels for its service.* The phrase *dwells in Jerusalem* is unique in all
+stored WEB, and *tabernacle* (23:26) and *Tent of Meeting* (23:32) both make their final
+appearances in 1 Chronicles here. Because God's *rest* and permanent residence in [[Jerusalem]]
+retire the wilderness camp's portability, the Levites move from bearing boards, curtains, and
+vessels on their shoulders to staffing *the courts*, *the rooms*, *the purifying of all holy
+things*, *the show bread*, and *the duty of the Tent of Meeting, and the duty of the holy place*
+(23:28–32 — closing out all three of *Tent of Meeting*, *holy place*, and *duty* in 1 Chronicles)
+under *the sons of Aaron*. See
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]]
+and [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]]. Source: stored
+WEB Deuteronomy 12:9–11; 1 Chronicles 23:25–32.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1388,6 +1405,11 @@ Joshua 18:1; 1 Kings 8:4; 1 Chronicles 14:17; 22:1–19.
   fame and of glory throughout all countries*, four *house for/to the name* clauses, and *build the
   sanctuary of Yahweh God, to bring the ark of Yahweh's covenant and the holy vessels of God*
   (framing chapter 22 with 22:1 and echoing Joshua 18:1's subdued-land sanctuary).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:25–32; *Yahweh, the God of Israel, has given
+  rest to his people; and he dwells in Jerusalem forever* (sole *dwells in Jerusalem* in stored
+  WEB), permanently ending Levitical carrying of the *tabernacle* (5th/final use, 23:26) and
+  reordering service around *the courts*, *the rooms*, *the Tent of Meeting* (3rd/final), and *the
+  holy place* (2nd/final, 23:32).
 
 ## Related themes
 

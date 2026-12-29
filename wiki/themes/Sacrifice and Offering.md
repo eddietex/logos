@@ -1618,6 +1618,13 @@ Source: stored WEB 1 Chronicles 6:49; 16:1–2, 40; 21:18–22:1; 23:29.
   peace offerings* (third/final *peace offerings*), receives fire from the sky on *the altar of
   burnt offering*, and declares *this is the altar of burnt offering for Israel* (three of five
   *altar of burnt offering* uses in 1 Chronicles).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:13, 29, 31; [[Aaron]] and his sons are
+  *separated* forever *to burn incense before Yahweh* (23:13), while the Levites oversee *the show
+  bread*, *the fine flour for a meal offering* (2nd/final *fine flour* and *meal offering* in 1
+  Chronicles), *unleavened wafers*, *that which is baked in the pan*, *that which is soaked*, and
+  *all measurements of quantity and size* (23:29), and *offer all burnt offerings to Yahweh, on the
+  Sabbaths, on the new moons, and on the set feasts … continually* (23:31 — in deliberate tension
+  with Aaron's exclusive altar charge in 6:49).
 
 ## Related themes
 

@@ -1001,6 +1001,10 @@ word* in 1 Chronicles. Source: stored WEB 1 Chronicles 11:2; 17:16–17; 21:17; 
   God* (22:11, 12, 18, 19 — 4 of 7 in 1 Chronicles), *Yahweh God* (22:19 — 4th of 6, framing
   chapter 22 with 22:1 as *the sanctuary of Yahweh God*), 6th/final *Yahweh's word* (22:8), and
   four *house for/to the name* clauses.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1–32; *Yahweh* 10x, *God* 3x — *Moses the man
+  of God* (23:14, sole *man of God* in 1 Chronicles, beside *Moses the servant of God* in 6:49),
+  *Yahweh, the God of Israel* (23:25, 6th of 9 in 1 Chronicles), and *God's house* (23:28) — plus
+  Aaron separated forever *to bless in his name* (23:13, matching Deuteronomy 10:8).
 
 ## Related themes
 

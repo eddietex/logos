@@ -28,8 +28,10 @@ In [[The Levites Prepare to Carry the Ark]] (15:10), *the sons of Uzziel* stand 
 Levitical divisions gathered to carry God's ark — right after his son [[Elzaphan (son of Uzziel)]]
 (*Elizaphan*, 15:8) and brother *Hebron* (15:9): *of the sons of Uzziel, Amminadab the chief, and
 his brothers one hundred twelve* (15:10–11; this Uzzielite *Amminadab* is distinct from Judah's
-[[Amminadab]] at 2:10 and from 6:22's *Amminadab* in Izhar's slot). Source: stored WEB 1 Chronicles
-6:2, 18; 15:8–11.
+[[Amminadab]] at 2:10 and from 6:22's *Amminadab* in Izhar's slot). In
+[[The Divisions of the Levites]] (23:12, 20), Uzziel again stands fourth among Kohath's four sons,
+represented by *Micah the chief, and Isshiah the second* (23:20). Source: stored WEB 1 Chronicles
+6:2, 18; 15:8–11; 23:12, 20.
 
 ## Timeline / key events
 
@@ -47,6 +49,8 @@ his brothers one hundred twelve* (15:10–11; this Uzzielite *Amminadab* is dist
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:10; sixth of six Levitical divisions
   (*Amminadab the chief, and his brothers one hundred twelve*, alongside his son *Elizaphan* at
   15:8).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:12, 20; fourth of Kohath's four sons,
+  represented by *Micah the chief, and Isshiah the second*.
 
 ## Related people
 - [[Mishael (son of Uzziel)]]; [[Elzaphan (son of Uzziel)]]; [[Aaron]]

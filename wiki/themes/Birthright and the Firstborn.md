@@ -487,6 +487,12 @@ Chronicles states outright: the double portion passes to [[Joseph]]'s two tribes
   *Shallum* fourth after *Zedekiah* against 2 Kings' ages.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–2; Reuben forfeits the birthright to *the sons of
   Joseph* for defiling his father's couch, while *Judah prevailed above his brothers, and from him came the prince*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:11, 17, 19–22; *chief* / *first* (*rōʾš*)
+  headship governs the Levite father's houses — *Jahath was the chief* (23:11), *Rehabiah was the
+  chief* (sole son of [[Eliezer (son of Moses)]], yet *the sons of Rehabiah were very many*,
+  23:17), *Jeriah the chief* (23:19), and *Micah the chief* (23:20) — while *Jeush and Beriah* are
+  merged into *one fathers' house* for lack of sons (23:11) and Eleazar's *daughters only* marry
+  their cousins *the sons of Kish* (23:22).
 
 ## Related themes
 

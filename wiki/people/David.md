@@ -1885,11 +1885,23 @@ unweighed brass and iron, timber, stone, and skilled workmen, 22:14–16); and c
 princes of Israel* to help Solomon, appealing to *rest on every side* and *the land is subdued
 before Yahweh* (22:17–19 — matching Numbers 32:22 and Joshua 18:1's sanctuary pattern). See
 [[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
-[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source:
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. In
+[[The Divisions of the Levites]] (23:1–32), *old and full of days* (echoing Genesis 35:29 and Job
+42:17 against 1 Kings 1:1's cold, passive David), David makes Solomon king over Israel (23:1,
+with no Adonijah crisis and ahead of 29:22's second coronation), convenes *all the princes of
+Israel*, priests, and Levites, counts 38,000 Levites from age thirty into four corps (24,000
+overseers, 6,000 *officers and judges*, 4,000 doorkeepers, and 4,000 praising with *the
+instruments which I made for giving praise*), divides the tribe by Gershon, Kohath, and Merari,
+declares *Yahweh, the God of Israel, has given rest to his people; and he dwells in Jerusalem
+forever* so Levites no longer carry the tabernacle, and *by the last words of David* lowers their
+service age to twenty (23:24–27; see
+[[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]] and
+[[Thirty, Twenty-Five, and Twenty - The Age of Levite Service]]). Source:
 stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40;
-13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:1–30; 22:1–19; 27:24;
-28:3, 20; 29:1–19; Genesis 23:9; Numbers 32:22; Deuteronomy 7:5, 25; 10:8; 18:5; Joshua 1:6–9;
-18:1; 1 Samuel 14:18; 25:1; 27:6; 30:26–31; 2 Samuel 7:5–7; 12:24–25.
+13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:1–30; 22:1–19; 23:1–32;
+27:24; 28:3, 20; 29:1–28; Genesis 23:9; 35:29; Numbers 32:22; Deuteronomy 7:5, 25; 10:8; 18:5;
+Joshua 1:6–9; 18:1; 1 Samuel 14:18; 25:1; 27:6; 30:26–31; 2 Samuel 7:5–7; 12:24–25; 23:1; 1 Kings
+1:1; Job 42:17.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2186,6 +2198,11 @@ stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13
   be dismayed*) with his *in my affliction* stockpile (100,000 talents of gold, 1,000,000 talents
   of silver); and commands *all the princes of Israel* to help build *the sanctuary of Yahweh God*
   — 1 Chronicles 22:2–19, [[David Prepares for the House]].
+- *Old and full of days*, makes Solomon king over Israel, convenes princes, priests, and Levites,
+  counts 38,000 Levites from age thirty into four corps, divides them by Gershon, Kohath, and
+  Merari, declares Yahweh *dwells in Jerusalem forever* so the tabernacle need not be carried, and
+  *by the last words of David* lowers Levitical service to age twenty — 1 Chronicles 23:1–32,
+  [[The Divisions of the Levites]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2482,6 +2499,11 @@ stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13
   in Moses-to-Joshua terms (*Be strong and courageous. Don't be afraid, and don't be dismayed*)
   with his *in my affliction* stockpile (100,000 gold and 1,000,000 silver talents), and commands
   *all the princes of Israel* to help build *the sanctuary of Yahweh God*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1–32; *old and full of days*, makes Solomon
+  king over Israel (omitting 1 Kings 1), convenes princes, priests, and Levites, counts 38,000
+  Levites from age thirty into four corps (including 4,000 with *the instruments which I made*),
+  divides them by clan, declares Yahweh *dwells in Jerusalem forever* so the tabernacle need not be
+  carried, and *by the last words of David* lowers service to age twenty.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

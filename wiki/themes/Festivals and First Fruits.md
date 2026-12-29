@@ -308,6 +308,19 @@ recorded, on [[Josiah's Passover and Death]] and [[No Passover Like It - 2 Kings
 stored WEB Deuteronomy 16:5–6; Joshua 5:10; 2 Kings 23:21–23. WEB 2 Chronicles 30:26; 35:1–19 checked at bible-api.com
 (`translation=web`), 2026-12-14.
 
+### Sabbaths, new moons, and set feasts in David's Levitical charter (1 Chronicles 23:30–31)
+
+In [[The Divisions of the Levites]] (1 Chronicles 23:30–31), Chronicles folds Numbers 28–29's
+entire calendar of appointed times into the Levites' post-portage mandate: *every morning* and *in
+the evening* for praise (23:30), and *on the Sabbaths, on the new moons, and on the set feasts, in
+number according to the ordinance concerning them, continually before Yahweh* for the burnt
+offerings (23:31 — sole occurrences of *new moons* and *set feasts* in 1 Chronicles, and the
+book's final occurrences of *Sabbaths* and *continually*). The triad — weekly Sabbath, monthly
+new moon, and seasonal *set feasts* — becomes Chronicles' shorthand for faithful temple worship
+(later echoed in 2 Chronicles 2:4; 8:13; 31:3) and the exact sequence Paul cites in Colossians
+2:16. See [[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]]. Source:
+stored WEB Numbers 28–29; 1 Chronicles 23:30–31.
+
 ## Key passages
 - [[Jonathan's Covenant and the Arrows]] — 1 Samuel 20:5–6, 18, 24–29, 34; the two-day new-moon royal meal and the pretext of a yearly family sacrifice at Bethlehem.
 - [[Ruth Gleans in the Field of Boaz]] — Ruth 2:23; the whole grain season, barley to wheat; no feast named.
@@ -362,6 +375,10 @@ stored WEB Deuteronomy 16:5–6; Joshua 5:10; 2 Kings 23:21–23. WEB 2 Chronicl
 - [[Jeroboam's Golden Calves]] — 1 Kings 12:32–33; a feast *in the eighth month … like the feast that is in Judah*.
 - [[A Hundred Men Fed]] — 2 Kings 4:42; *bread of the first fruits* brought to the man of God and given to the people.
 - [[Josiah's Passover and Death]] — 2 Kings 23:21–23; *Keep the Passover … as it is written in this book of the covenant*; *not … such a Passover from the days of the judges*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:30–31; morning-and-evening praise joined to
+  *all burnt offerings to Yahweh, on the Sabbaths, on the new moons, and on the set feasts, in
+  number according to the ordinance concerning them, continually before Yahweh* (sole *new moons*
+  and *set feasts*, final *Sabbaths* and *continually* in 1 Chronicles).
 
 ## Related themes
 

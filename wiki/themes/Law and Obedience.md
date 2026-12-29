@@ -2389,6 +2389,12 @@ Joshua 1:7–8; 1 Kings 2:3; 1 Chronicles 16:40; 22:10, 12–13, 19; 28:7–8.
   (2nd/final genuine *law* in 1 Chronicles), *prosper, if you observe to do the statutes and the
   ordinances which Yahweh gave Moses concerning Israel*, and *set your heart and your soul to
   follow Yahweh your God* (sole *soul*, *follow*, and *set your heart* in 1 Chronicles).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:4, 24, 27, 31–32; 6,000 Levites appointed as
+  *officers and judges* (one of two occurrences in stored WEB, with 26:29), David's *last words*
+  lawfully adapt Moses' thirty-year Levite entry threshold (Numbers 4) down to twenty because
+  tabernacle portage has ended (23:24–27), and burnt offerings are offered *in number according to
+  the ordinance concerning them* as Levites *keep the duty* of the Tent, the holy place, and the
+  sons of Aaron (23:31–32 — closing out all three final *duty* uses in 1 Chronicles).
 
 ## Related themes
 

@@ -1800,9 +1800,16 @@ binds Solomon's prosperity directly to Moses' law in Joshua-commissioning langua
 prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning
 Israel. Be strong and courageous. Don't be afraid, and don't be dismayed* (see
 [[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
-[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]).
-Source: stored WEB 1 Chronicles 6:3, 49; 11:3; 15:15; 21:29; 22:13; Exodus 25:14–15; Numbers 4:15;
-7:9; Joshua 1:6–9.
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]). In
+[[The Divisions of the Levites]] (23:13–15 — 6th, 7th, and 8th of 9 *Moses* mentions in 1
+Chronicles), right as Aaron and his sons are *separated* to the priesthood *forever*, Chronicles
+honors Moses with the title *Moses the man of God* (23:14 — sole *man of God* in 1 Chronicles,
+matching only Deuteronomy 33:1 and Joshua 14:6 in stored WEB, beside *Moses the servant of God* at
+6:49) while explicitly placing his sons [[Gershom]] and [[Eliezer (son of Moses)]] *among the tribe
+of Levi* rather than the priesthood (see
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]]).
+Source: stored WEB 1 Chronicles 6:3, 49; 11:3; 15:15; 21:29; 22:13; 23:13–15; Exodus 25:14–15;
+Numbers 4:15; 7:9; Deuteronomy 33:1; Joshua 1:6–9; 14:6.
 
 ## Timeline / key events
 
@@ -2085,6 +2092,10 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[David Prepares for the House]] — 1 Chronicles 22:13; remembered as the mediator of *the statutes
   and the ordinances which Yahweh gave Moses concerning Israel* (5th of 9 *Moses* mentions in 1
   Chronicles), tying Solomon's prosperity to Mosaic obedience in Joshua-commissioning terms.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:13–15; called *Moses the man of God* (sole
+  *man of God* in 1 Chronicles, echoing Deuteronomy 33:1 and Joshua 14:6; 6th–8th of 9 *Moses*
+  mentions), while his sons [[Gershom]] and [[Eliezer (son of Moses)]] are enrolled strictly *among
+  the tribe of Levi* beside Aaron's separated priestly line.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *according to all that Moses the
   servant of God had commanded* (first canonical occurrence of *Moses the servant of God*).
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:15; *the children of the Levites bore

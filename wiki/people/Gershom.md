@@ -37,9 +37,14 @@ deliverance.
 
 ### His line
 
-- **1 Chronicles 23:15–16** — *"The sons of Moses: Gershom and Eliezer. The sons of Gershom: Shebuel
-  the chief."* Moses' sons are counted among the Levites, not the priests; **the priesthood goes to
-  Aaron's line, and Moses' descendants receive no office of their own.**
+- **1 Chronicles 23:15–16** ([[The Divisions of the Levites]]) — *"The sons of Moses: Gershom and
+  Eliezer. The sons of Gershom: Shebuel the chief."* Moses' sons are counted among the Levites, not
+  the priests; **the priesthood goes to Aaron's line, and Moses' descendants receive no office of
+  their own** (spelled *Shubael* at 24:20; *Shebuel* rules the temple treasures at 26:24). Notably,
+  Chronicles switches Levi's firstborn back from *Gershom* to *Gershon* in the same chapter (23:6–7)
+  so uncle and great-nephew stay visually distinct, and passes silently over Judges 18:30's
+  [[Jonathan (son of Gershom)]]. See
+  [[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]].
 - **Judges 18:30** — *"Jonathan, the son of Gershom, the son of Moses, and his sons were priests to
   the tribe of the Danites"* at the image of Dan. **The Masoretic text writes *Moses* (*mšh*) with a
   suspended *nun* above the line, making it read *Manasseh* (*mnšh*)** — a scribal intervention
@@ -87,6 +92,9 @@ help"* (18:4). See [[Jethro's Counsel]] and [[Eliezer (son of Moses)]].
 - [[The Heads of the Fathers' Houses]] — Exodus 6:14–27; **absent.** Moses' sons are left out of the list that
   carries Aaron's to a grandson
 - [[Jethro's Counsel]] — Exodus 18:3; **renamed in the same words**, beside his brother Eliezer
+- [[The Divisions of the Levites]] — 1 Chronicles 23:15–16; enrolled with [[Eliezer (son of Moses)]]
+  *among the tribe of Levi* as sons of *Moses the man of God*; represented by *Shebuel the chief*
+  (Judges 18:30's Jonathan omitted).
 
 ## Related people
 

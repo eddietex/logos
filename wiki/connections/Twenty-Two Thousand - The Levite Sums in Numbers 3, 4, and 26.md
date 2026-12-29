@@ -56,3 +56,12 @@ The unit is careful with numbers, down to five shekels on 273 men, which is why 
 question of Numbers' figures, and [[Five Shekels a Head - Numbers 3, Numbers 18, and Leviticus 27]] for the money.
 
 WEB from `raw/bible/`. Hebrew from the WLC (morphhb), 2026-10-31. Rashi via Sefaria the same day.
+
+### David's 38,000 Levites — 1 Chronicles 23:3–5
+
+In [[The Divisions of the Levites]], David counts the Levites *from thirty years old and upward*
+at **38,000** (sole *thirty-eight thousand* in stored WEB) — a fourfold jump over Numbers 4:48's
+8,580 working men aged 30–50 (and surpassing even Numbers 3:39's 22,000 and 26:62's 23,000 males
+from a month old). Unlike Numbers 3's 300-man gap, David's four corps sum exactly: 24,000 temple
+overseers + 6,000 officers and judges + 4,000 doorkeepers + 4,000 musicians = 38,000 (23:4–5).
+Source: stored WEB Numbers 3:39; 4:48; 26:62; 1 Chronicles 23:3–5.

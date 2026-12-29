@@ -948,6 +948,21 @@ out on them* (Exodus 19:22), before the Levites bear God's ark *on their shoulde
 [[Cleansed, Not Anointed - The Levites of Numbers 8 and the Priests of Leviticus 8]]. Source:
 stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
 
+### Separated to sanctify the most holy things (1 Chronicles 23:13, 28, 32)
+
+[[The Divisions of the Levites]] (1 Chronicles 23:13, 28, 32) draws the sharpest graded-holiness
+line in 1 Chronicles. [[Aaron]] and his sons are *separated* (*separated* appears nowhere else in
+1 Chronicles) *that he should sanctify the most holy things, he and his sons, forever, to burn
+incense before Yahweh, to minister to him, and to bless in his name, forever* (23:13 — closing out
+both *sanctify* and *most holy* in 1 Chronicles, 2nd/final use of each). Meanwhile the non-Aaronic
+Levites — including the sons of *Moses the man of God* (23:14–17) — stand in the outer ring *to
+wait on the sons of Aaron* for *the courts*, *the rooms*, *the purifying of all holy things* (sole
+*purifying* in 1 Chronicles, 23:28), and *the duty of the holy place* (2nd/final *holy place* in
+1 Chronicles, 23:32). Holiness in Chronicles is no longer guarded primarily by covering furniture
+for transit (Numbers 4), but by permanent division of labor inside a permanent house. See
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]].
+Source: stored WEB Numbers 4:4–20; 1 Chronicles 6:49; 23:13–17, 28, 32.
+
 ## Key passages
 - [[David's Victories and Officials]] — 2 Samuel 8:11; *dedicated these to Yahweh*; the spoil of the nations made holy.
 - [[Uzzah and the Ark]] — 2 Samuel 6:6–7; Uzzah takes hold of the ark and is struck *for his error*.
@@ -1180,6 +1195,10 @@ stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
   the sanctuary of Yahweh God, to bring the ark of Yahweh's covenant and the holy vessels of God
   into the house that is to be built for Yahweh's name* (2nd of 4 *sanctuary* uses in 1 Chronicles;
   sole *sanctuary of Yahweh God* in stored WEB; *holy vessels* matching 1 Kings 8:4).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:13, 28, 32; [[Aaron]] is *separated* forever
+  *to sanctify the most holy things* (2nd/final *sanctify* and *most holy* in 1 Chronicles, 23:13),
+  while the Levites wait on Aaron's sons for *the purifying of all holy things* (sole *purifying*,
+  23:28) and *the duty of the holy place* (2nd/final *holy place*, 23:32).
 
 ## Related themes
 

@@ -359,8 +359,19 @@ Levites who bore the ark of Yahweh's covenant* (15:26, answered by *seven bulls 
 the ark-bearers, singers, and [[Chenaniah]] wear *fine linen* alongside David (15:27), and once
 the ark enters David's tent, David appoints Levites *to minister before Yahweh's ark, and to
 commemorate, to thank, and to praise Yahweh, the God of Israel* under [[Asaph (son of Berechiah)]]
-(16:4–5). Source: stored WEB 1 Chronicles
-2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:1–29; 16:1–6; Deuteronomy 10:8; 18:5.
+(16:4–5). In [[The Divisions of the Levites]] (23:1–32), David counts **38,000** Levites from age
+thirty (24,000 temple overseers, 6,000 *officers and judges*, 4,000 doorkeepers, 4,000 musicians),
+registers their fathers' houses across [[Gershon]], [[Kohath]], and [[Merari]] (explicitly placing
+the sons of *Moses the man of God* *among the tribe of Levi* while separating Aaron forever,
+23:13–17), and *by the last words of David* lowers their entry age to twenty (23:24, 27 — tension
+with 23:3 and Numbers 4/8 flagged) because Yahweh *dwells in Jerusalem forever* and Levites no
+longer carry the tabernacle, assigning them *to wait on the sons of Aaron* over courts, rooms,
+purification, showbread, meal offerings, weights and measures, morning-and-evening praise, and
+threefold sanctuary *duty* (23:25–32). See
+[[Thirty, Twenty-Five, and Twenty - The Age of Levite Service]] and
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]].
+Source: stored WEB 1 Chronicles 2:1–17; 6:1–81; 9:2, 14–34; 12:23, 26–28; 13:2, 7; 15:1–29;
+16:1–6; 23:1–32; Deuteronomy 10:8; 18:5.
 
 ## Timeline / key events
 
@@ -550,6 +561,10 @@ commemorate, to thank, and to praise Yahweh, the God of Israel* under [[Asaph (s
   and to commemorate, to thank, and to praise Yahweh, the God of Israel*.
 - [[Satan Moves David to Take a Census]] — 1 Chronicles 21:6; *he didn't count Levi and Benjamin
   among them; for the king's word was abominable to Joab* (absent from 2 Samuel 24).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1–32; 38,000 counted from age thirty into four
+  corps, registered across Gershon, Kohath (including the sons of *Moses the man of God*), and
+  Merari, then recounted from age twenty *by the last words of David* *to wait on the sons of
+  Aaron* once Yahweh *dwells in Jerusalem forever* and tabernacle portage ends.
 
 ## Related people
 

@@ -89,6 +89,15 @@ at 15:17), while Gershonite [[Asaph (son of Berechiah)]] is appointed second of 
 cymbalists (15:17, 19). Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43, 62, 71–76; 15:7, 17,
 19; 23:7.
 
+In [[The Divisions of the Levites]] (23:6–11), Chronicles restores his Torah spelling (*Gershon*,
+*Gershonites*, against 6:16–15:7's *Gershom*) directly as Moses' son [[Gershom]] enters the same
+register (23:15–16). His two sons are listed as *Ladan and Shimei* (replacing *Libni* with *Ladan*,
+flagged against Exodus 6:17; Numbers 3:18; 1 Chronicles 6:17), yielding nine fathers' houses —
+three under *Ladan* (*Jehiel*, *Zetham*, *Joel*), three under a *Shimei* counted in *Ladan*'s
+households (*Shelomoth*, *Haziel*, *Haran*), and three under Gershon's *Shimei* (*Jahath*,
+*Zina*/*Zizah*, and *Jeush* + *Beriah* merged into *one reckoning* because they *didn't have many
+sons*). Source: stored WEB 1 Chronicles 6:1, 16–21; 15:7; 23:6–11, 15–16.
+
 ## Timeline / key events
 
 - Listed among the seventy who go down into Egypt — Genesis 46:11,
@@ -124,6 +133,9 @@ cymbalists (15:17, 19). Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43, 6
   cities stated and all thirteen named from Manasseh in Bashan, Issachar, Asher, and Naphtali.
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:7; spelled *Gershom*, third of six
   Levitical divisions (*Joel the chief, and his brothers one hundred thirty*).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:6–11; restored to *Gershon*/*Gershonites* as
+  Moses' son *Gershom* enters; fathers *Ladan* (for *Libni*) and *Shimei*, with nine fathers'
+  houses including merged *Jeush* and *Beriah*.
 
 ## Related people
 

@@ -191,3 +191,12 @@ Yahweh, and before his people* (22:18 — closing Chronicles' four-verse *subdue
 Numbers 32:22 verbatim, directly ahead of building *the sanctuary of Yahweh God* as in Joshua
 18:1). Source: stored WEB Numbers 32:22; Joshua 18:1; 1 Chronicles 17:1, 10; 18:1; 20:4; 22:9,
 18–19.
+
+### 1 Chronicles 23:25 now ingested — rest authorizes the end of carrying the tabernacle
+
+In [[The Divisions of the Levites]], David turns Deuteronomy 12:9–11's link between *rest* and the
+chosen place into an explicit liturgical charter: *Yahweh, the God of Israel, has given rest to his
+people; and he dwells in Jerusalem forever. Also the Levites will no longer need to carry the
+tabernacle and all its vessels for its service* (23:25–26 — sole *given rest* in 1 Chronicles and
+sole *dwells in Jerusalem* in stored WEB), grounding the reduction of Levitical entry age from
+thirty to twenty (23:27). Source: stored WEB Deuteronomy 12:9–11; 1 Chronicles 23:24–27.

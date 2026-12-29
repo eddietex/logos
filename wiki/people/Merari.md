@@ -88,6 +88,14 @@ twenty* — the largest single division of the six), and supplies the third chie
 15:17, 19). Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 9:14; 15:6, 17,
 19; 23:21, 23.
 
+In [[The Divisions of the Levites]] (23:6, 21–23), Merari stands third in birth order (*Mahli and
+Mushi*), repeating 6:19 vs. 6:47's double *Mahli* (son of Merari at 23:21 and son of Mushi at
+23:23, beside *Eder* and *Jeremoth*) and preserving an heiress-marriage notice echoing Numbers 36:
+*Mahli*'s son *Eleazar died, and had no sons, but daughters only: and their brothers the sons of
+Kish took them as wives* (23:22 — sole *daughters only* in stored WEB; see
+[[Inheritance Kept Within the Tribe - Zelophehad's Daughters and the Jubilee]]). Source: stored WEB
+1 Chronicles 23:6, 21–23; Numbers 36:6–12.
+
 ## Timeline / key events
 
 - Listed among the seventy who go down into Egypt — Genesis 46:11,
@@ -126,6 +134,9 @@ twenty* — the largest single division of the six), and supplies the third chie
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:6, 17; second of six divisions
   (*Asaiah the chief, and his brothers two hundred twenty*) and house of chief singer *Ethan the
   son of Kushaiah*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:6, 21–23; third in birth order (*Mahli and
+  Mushi*), with double *Mahli* and sonless *Eleazar*'s daughters marrying their cousins *the sons
+  of Kish* (enacting Numbers 36 inside Levi).
 
 ## Related people
 

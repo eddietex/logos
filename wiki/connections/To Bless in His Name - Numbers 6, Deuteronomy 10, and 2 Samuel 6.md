@@ -13,7 +13,7 @@ tags: [connection]
   bible-api.com; not yet ingested)*
 - [[An Unsolved Killing and the Broken-Necked Heifer]] — Deuteronomy 21:5; the priests chosen *"to minister to him, and to bless in Yahweh’s
   name"* (stored WEB).
-- 1 Chronicles 23:13 — Aaron and his sons *"to bless in his name, forever."* *(same)*
+- [[The Divisions of the Levites]] — 1 Chronicles 23:13 (stored WEB) — Aaron and his sons *"to bless in his name, forever."*
 - [[The Ark Brought to the City of David]] — 2 Samuel 6:18, 20 — David *"blessed the people in the name of Yahweh of
   Armies"*, and *"returned to bless his household."* (stored WEB)
 - [[The Ark Brought Up with Joy]] — 1 Chronicles 16:2 *(now ingested; stored WEB)* — David *blessed
@@ -82,3 +82,13 @@ peace offerings, he blessed the people in Yahweh's name* (16:2). Chronicles shor
 human-to-people blessing in 1 Chronicles, and separates it from *David returned to bless his house*
 by forty verses of Levitical worship (16:4–43) with no Michal confrontation at the door. Source:
 stored WEB 1 Chronicles 16:1–4, 43; 2 Samuel 6:18–20.
+
+### 1 Chronicles 23:13 now ingested
+
+In [[The Divisions of the Levites]], *bless in his name* makes its sole occurrence in 1 Chronicles
+(matching only Deuteronomy 10:8 across all stored WEB) right at the boundary separating [[Aaron]]
+from [[Moses]]: *Aaron was separated, that he should sanctify the most holy things, he and his
+sons, forever, to burn incense before Yahweh, to minister to him, and to bless in his name,
+forever* (23:13), immediately before enrolling Moses' sons among ordinary Levites (23:14). See
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]].
+Source: stored WEB Deuteronomy 10:8; 1 Chronicles 23:13–14.

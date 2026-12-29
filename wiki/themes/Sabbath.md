@@ -329,6 +329,19 @@ loaves. See [[Those Who Dwelt in Jerusalem]] and
 [[The Bread of the Presence - David's Hunger and Matthew 12]]. Source: stored WEB Leviticus
 24:5–9; 2 Kings 11:5–9; 1 Chronicles 9:25, 32; 23:29.
 
+### Show bread and the Sabbath-new moon-feast calendar (1 Chronicles 23:29–31)
+
+In [[The Divisions of the Levites]] (1 Chronicles 23:29–31), Sabbath anchors both the Levites'
+baking charge and the temple's full sacrificial calendar. Having already assigned Kohathite
+Levites *the show bread, to prepare it every Sabbath* in 9:32, Chronicles places *the show bread*
+at the head of the Levites' kitchen and measure duties in 23:29 and then pairs *the Sabbaths*
+(2nd/final *Sabbaths* in 1 Chronicles) with *the new moons* and *the set feasts* in the full
+liturgical triad *continually before Yahweh* (23:31 — 4th/final *continually* in the book). The
+post-portage Levites now serve sacred time rather than sacred travel. See
+[[Sabbath and New Moon - Numbers 28, Ezekiel 46, Isaiah 66, and Colossians 2]] and
+[[The Bread of the Presence - David's Hunger and Matthew 12]]. Source: stored WEB Numbers
+28:9–29:39; 1 Chronicles 9:32; 23:29–31.
+
 ## Key passages
 
 - [[Ziba and Shimei]] — 2 Samuel 16:14; *he refreshed himself there*, the Sabbath's verb.
@@ -417,6 +430,10 @@ loaves. See [[Those Who Dwelt in Jerusalem]] and
 - [[Ahaz King of Judah]] — 2 Kings 16:18; *the covered way for the Sabbath*, changed *because of the king of Assyria*.
 - [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:25, 32; seven-day gatekeeper rotations from
   the villages and Kohathite Levites preparing *the show bread … every Sabbath*.
+- [[The Divisions of the Levites]] — 1 Chronicles 23:29, 31; Levites charged with *the show bread*
+  and *to offer all burnt offerings to Yahweh, on the Sabbaths, on the new moons, and on the set
+  feasts … continually before Yahweh* (2nd/final *Sabbaths* and 4th/final *continually* in 1
+  Chronicles).
 
 ## Related themes
 

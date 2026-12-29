@@ -1265,6 +1265,12 @@ Genesis 17:19; 2 Samuel 12:24–25; 1 Kings 13:2; 1 Chronicles 22:7–10, 19.
   with an explicit peace etymology (*for his name shall be Solomon, and I will give peace and
   quietness*, 22:9 — flagged against 2 Samuel 12:24–25's birth-naming / *Jedidiah*), surrounded by
   four *house for/to the name* clauses (22:7, 8, 10, 19).
+- [[The Divisions of the Levites]] — 1 Chronicles 23:6–17; Chronicles restores *Gershon* /
+  *Gershonites* (23:6–7) after writing *Gershom* seven times in 6:16–15:7 right as Moses' son
+  *Gershom* enters at 23:15–16, records the variant pairs *Ladan* / *Libni* and *Zina* (23:10) /
+  *Zizah* (23:11) plus double *Shimei* and double *Mahli*, and notes that *the sons of Moses* were
+  *named* (*called*) *among the tribe of Levi* (23:14) while Aaron is separated *to bless in his
+  name* (23:13).
 
 ## Related themes
 

@@ -9,7 +9,7 @@ tags: [connection]
 
 - [[The Service of Kohath, Gershon, and Merari]] — Numbers 4:3, 23, 30, 47; from thirty to fifty
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:24–26; from twenty-five, retiring at fifty
-- 1 Chronicles 23:3, 24, 26–27 — thirty, then twenty *(not yet ingested; WEB verified)*
+- [[The Divisions of the Levites]] — 1 Chronicles 23:3, 24, 26–27; thirty (38,000), then twenty *by the last words of David* (stored WEB)
 - 2 Chronicles 31:17 — from twenty *(not yet ingested; WEB verified)*
 - Ezra 3:8 — from twenty *(not yet ingested; WEB verified)*
 
@@ -54,3 +54,14 @@ The numbers follow the task. See [[Work]] and [[Priesthood]].
 
 WEB of Numbers from `raw/bible/`; the rest checked at bible-api.com, 2026-10-31. Hebrew from the WLC
 (morphhb) the same day.
+
+### 1 Chronicles 23:3, 24–27 now ingested
+
+[[The Divisions of the Levites]] confirms both ages from stored WEB without smoothing the internal
+shift between verse 3 (*from thirty years old and upward*, sole *thirty years old* in 1 Chronicles,
+yielding 38,000 men with no age-50 ceiling) and verses 24 and 27 (*from twenty years old and
+upward*, *by the last words of David* — the first two of three *twenty years old* uses in 1
+Chronicles, ahead of David's military census limit at 27:23). Grounded in *he dwells in Jerusalem
+forever* (23:25, sole in stored WEB) and closing all five *tabernacle* uses in 1 Chronicles
+(23:26), the change turns portable-tent burden-bearing into permanent Jerusalem temple service
+*waiting on the sons of Aaron*. Source: stored WEB 1 Chronicles 23:3, 24–28; 27:23.

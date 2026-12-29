@@ -20,7 +20,7 @@ tags: [connection]
   ought to carry God’s ark but the Levites. For Yahweh has chosen them to carry God’s ark, and to
   minister to him forever.”* … *The children of the Levites bore God’s ark on their shoulders with
   its poles, as Moses commanded according to Yahweh’s word.*
-- **1 Chronicles 23:13** *(stored WEB; not yet ingested)* — *Aaron was separated, that he should
+- [[The Divisions of the Levites]] — **1 Chronicles 23:13** (stored WEB) — *Aaron was separated, that he should
   sanctify the most holy things, he and his sons, forever, to burn incense before Yahweh, to
   minister to him, and to bless in his name, forever.*
 

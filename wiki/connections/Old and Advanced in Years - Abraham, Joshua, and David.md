@@ -70,3 +70,15 @@ the land was divided and before his farewell, *I am going the way of all the ear
 charge, which uses the same words (1 Kings 2:2). See [[David's Charge to Solomon]] and
 [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]]. Source: stored WEB Genesis 24:1;
 Joshua 13:1; 23:1–14; 1 Kings 1:1; 2:1–2.
+
+### 1 Chronicles 23:1 now ingested — *old and full of days* instead of *cold in bed*
+
+In [[The Divisions of the Levites]], Chronicles opens David's old age and Solomon's accession in
+deliberate contrast to 1 Kings 1:1: *Now David was old and full of days; and he made Solomon his
+son king over Israel* (23:1). Replacing 1 Kings 1:1's *advanced in years* (*bāʾ bayyāmîm*, cold
+under clothes while Adonijah bids for the throne) with Isaac's and Job's patriarchal formula *old
+and full of days* (Genesis 35:29; Job 42:17 — the only three verses with that exact phrase in
+stored WEB), Chronicles shows an active, commanding king making Solomon king peacefully before
+organizing the entire temple ministry. See
+[[Buried in a Good Old Age - The Promise at Genesis 15.15 and Its Fulfilment]]. Source: stored WEB
+Genesis 35:29; Job 42:17; 1 Kings 1:1; 1 Chronicles 23:1; 29:28.

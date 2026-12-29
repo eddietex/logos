@@ -1235,6 +1235,31 @@ trumpets before God's ark* (15:16–24, aligning with Numbers 10:8). See
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
 Source: stored WEB 1 Chronicles 15:2–24; Numbers 4:15; 7:9; 10:8; Deuteronomy 10:8; 18:5.
 
+### Aaron separated forever and the Levites reorganized for the fixed house (1 Chronicles 23)
+
+[[The Divisions of the Levites]] (1 Chronicles 23:1–32) turns the Levitical tribe from mobile
+tabernacle porters into a permanent temple bureaucracy. David numbers *thirty-eight thousand*
+Levites from *thirty years old and upward* (23:3 — sole *thirty-eight thousand* in stored WEB;
+beside Numbers 4's 8,580 aged 30–50 and Numbers 3/26's 22,000/23,000) into four functional corps:
+24,000 to *oversee the work of Yahweh's house*, 6,000 *officers and judges*, 4,000 *doorkeepers*,
+and 4,000 praising Yahweh with *the instruments which I made* (23:4–5). Inside the Kohathite roll,
+[[Aaron]] and his sons are *separated* forever *to sanctify the most holy things*, *to burn
+incense before Yahweh*, *to minister to him*, and *to bless in his name* (23:13) — narrowing
+Deuteronomy 10:8's Levitical wording exclusively onto Aaron while folding the sons of *Moses the
+man of God* (*Gershom* and *Eliezer*) into the ordinary tribe of Levi (23:14–17; omitting Judges
+18:30's Danite priest Jonathan). Then David's *last words* lower the Levite entry age from thirty
+to *twenty years old and upward* (23:24, 27) because Yahweh *dwells in Jerusalem forever* and the
+Levites *will no more need to carry the tabernacle* (23:25–26): their office is now *to wait on
+the sons of Aaron for the service of Yahweh's house* — courts, rooms, purifying, show bread, grain
+offerings, measures, morning-and-evening praise, and *to offer all burnt offerings to Yahweh, on
+the Sabbaths, on the new moons, and on the set feasts* (23:28–31 — a phrase in deliberate tension
+with Aaron's exclusive altar in 6:49). See
+[[Aaron Separated, Moses' Sons Among Levi - Exodus 6, Judges 18, and 1 Chronicles 23.13-17]],
+[[Thirty, Twenty-Five, and Twenty - The Age of Levite Service]],
+[[Twenty-Two Thousand - The Levite Sums in Numbers 3, 4, and 26]], and
+[[To Bless in His Name - Numbers 6, Deuteronomy 10, and 2 Samuel 6]]. Source: stored WEB Numbers
+3–4; 8:24–26; Deuteronomy 10:8; Judges 18:30; 1 Chronicles 6:48–49; 23:1–32.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1541,6 +1566,11 @@ Source: stored WEB 1 Chronicles 15:2–24; Numbers 4:15; 7:9; 10:8; Deuteronomy 
   were priests* (*kōhănîm*) with *the sons of David were chief officials serving the king*,
   preserving Aaron's exclusive priesthood (6:49). See
   [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]].
+- [[The Divisions of the Levites]] — 1 Chronicles 23:1–32; 38,000 Levites aged 30+ organized into
+  four corps, [[Aaron]] *separated* forever *to sanctify the most holy things*, *burn incense*,
+  *minister*, and *bless in his name* (23:13) while *Moses the man of God*'s sons remain ordinary
+  Levites (23:14–17), and David's *last words* lower the Levite entry age to twenty for permanent
+  service *to wait on the sons of Aaron* (23:24–32).
 
 ## Related themes
 
