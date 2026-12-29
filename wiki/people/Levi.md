@@ -309,11 +309,19 @@ At the center of the tribal genealogies, chapter 6 opens *The sons of Levi: Gers
 Merari* (6:1) and traces the unbroken Eleazarite high-priestly line through [[Kohath]], [[Amram]],
 [[Aaron]], [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]], [[Zadok (son of Ahitub)]],
 [[Hilkiah (high priest)]], and [[Seraiah (chief priest)]] to [[Jehozadak]], who went into captivity
-when Yahweh carried Judah and Jerusalem away by the hand of [[Nebuchadnezzar]] (6:1–15). See
-[[The High Priests from Levi to the Exile]],
-[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]], and
-[[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]]. Source: stored WEB 1 Chronicles
-2:1–17; 6:1–15.
+when Yahweh carried Judah and Jerusalem away by the hand of [[Nebuchadnezzar]] (6:1–15). Verse 16
+immediately restarts from Levi's three sons (*Gershom, Kohath, and Merari*) to record the eight
+founding Levitical clans (6:16–19), three descending tribal lines (6:20–30), [[David]]'s ordering
+of *the service of song in Yahweh's house, after the ark came to rest there* (6:31–32), and the
+three ascending pedigrees of the chief singers — Kohathite [[Heman (son of Joel)]] (carried back to
+*Levi, the son of Israel*, 6:38), Gershonite [[Asaph (son of Berechiah)]] on his right hand (6:43),
+and Merarite [[Ethan (son of Kishi)]] on the left hand (6:47) — closing with the wider Levitical
+mandate for *all the service of the tabernacle of God's house* (6:48). See
+[[The High Priests from Levi to the Exile]], [[The Levites and the Singers]],
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]]. Source: stored WEB 1
+Chronicles 2:1–17; 6:1–48.
 
 ## Timeline / key events
 
@@ -346,6 +354,10 @@ when Yahweh carried Judah and Jerusalem away by the hand of [[Nebuchadnezzar]] (
 - Named third of the twelve *sons of Israel* — 1 Chronicles 2:1–2, — [[The Sons of Israel and the Line to David]]
 - Heads the central tribal genealogy of chapters 2–9; his line traced through Kohath, Amram, Aaron,
   and Eleazar to Jehozadak's captivity — 1 Chronicles 6:1–15, [[The High Priests from Levi to the Exile]]
+- Three houses (*Gershom, Kohath, and Merari*) and eight clans restated; all three Davidic choir
+  leaders (Heman, Asaph, Ethan) traced back to him, and *their brothers the Levites* appointed for
+  *all the service of the tabernacle of God's house* — 1 Chronicles 6:16–48,
+  [[The Levites and the Singers]]
 
 ## Appears in
 
@@ -461,6 +473,9 @@ when Yahweh carried Judah and Jerusalem away by the hand of [[Nebuchadnezzar]] (
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1; heads Levi's eighty-one-verse
   register at the center of chapters 2–9, beginning with the Eleazarite high-priestly chain to
   Jehozadak.
+- [[The Levites and the Singers]] — 1 Chronicles 6:16, 19, 38, 43, 47–48; three houses restated,
+  all three chief singers' lineages anchored in him (*the son of Levi, the son of Israel*, 6:38),
+  and *their brothers the Levites* appointed over the tabernacle's service.
 
 ## Related people
 

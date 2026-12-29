@@ -52,10 +52,18 @@ and [[Aaron]] are his cousins. **He is the only one of Amram's nephews whose own
 (6:24). **The list gives him a clan before it gives him a story.** See
 [[The Heads of the Fathers' Houses]].
 
-**A later Elkanah traced to him.** 1 Chronicles 6:33–38 runs Samuel's line back through *Elkanah, the son
-of Jeroham … the son of Zuph* to *Ebiasaph, the son of Korah, the son of Izhar, the son of Kohath* (WEB
-checked at bible-api.com, 2026-11-17; not yet ingested). 1 Samuel 1:1 calls Samuel's father *an
-Ephraimite* instead; the two claims are kept side by side on [[Elkanah (father of Samuel)]].
+**A later Elkanah, Samuel, and Heman traced to him — 1 Chronicles 6:22–28, 33–38 (now ingested).**
+Chronicles traces [[Samuel]] and David's central chief singer [[Heman (son of Joel)]] straight back
+to *Ebiasaph, the son of Korah, the son of Izhar, the son of Kohath, the son of Levi* (6:33–38;
+compare the descending register of 6:22–28, which puts *Amminadab* in Izhar's slot at 6:22 and
+arranges Exodus 6:24's three Korahite brothers *Assir, Elkanah, Abiasaph* as a father-to-son
+sequence — both internal tensions flagged). Because *the sons of Korah did not die* (Numbers
+26:11), the rebel swallowed by the earth in Numbers 16 becomes the ancestor of both Israel's
+kingmaking prophet and the central voice of temple song. 1 Samuel 1:1 calls Samuel's father *an
+Ephraimite* instead; the two claims are kept side by side on [[Elkanah (father of Samuel)]] and
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]]. See
+[[The Levites and the Singers]] and [[Korah Died but His Sons Lived - Numbers 16 and 26]]. Source:
+stored WEB 1 Chronicles 6:22–28, 33–38; Exodus 6:24; Numbers 26:11.
 
 ### The revolt and its later retrospective
 
@@ -82,6 +90,8 @@ See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 - Numbers 3:19, 27 — The Izharites listed among the Kohathites. [[The Levites and the Firstborn Counted]]
 - Leads the revolt against Moses and Aaron — Numbers 16:1–40, [[The Rebellion of Korah]]
 - His sons survive — Numbers 26:11, [[The Second Census]]
+- Traced as ancestor of [[Samuel]] and David's central chief singer [[Heman (son of Joel)]] — 1
+  Chronicles 6:22, 37, [[The Levites and the Singers]]
 
 ## Appears in
 - [[The Petition of Zelophehad's Daughters]] — Numbers 27:1–11.
@@ -95,10 +105,13 @@ See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 - [[The Heads of the Fathers' Houses]] — Exodus 6:21, 24; **a cousin, and the head of a clan**, listed
   in the priestly genealogy he will contest
 - [[The Levites and the Firstborn Counted]] — Numbers 3:14–51; his father's clan among the Kohathites.
+- [[The Levites and the Singers]] — 1 Chronicles 6:22, 37; ancestor of Samuel and Heman the Kohathite
+  chief singer (listed under *Amminadab* at 6:22 and under *Izhar* at 6:37–38).
 
 ## Related people
 
-- [[Elkanah (father of Samuel)]] and [[Samuel]] — his descendants in 1 Chronicles 6:33–38
+- [[Elkanah (father of Samuel)]], [[Samuel]], and [[Heman (son of Joel)]] — his descendants in
+  1 Chronicles 6:22–28, 33–38
 - [[Kohath]] — his grandfather
 - [[Amram]] — his uncle
 - [[Moses]], [[Aaron]] — his cousins
@@ -108,3 +121,4 @@ See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 ## Themes associated
 
 - [[Priesthood]]
+- [[Praise and Song]] — his surviving line produces Heman the chief singer and the Korahite singers

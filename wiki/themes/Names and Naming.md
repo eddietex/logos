@@ -808,6 +808,16 @@ for *Ether*, and *Baal* for *Baalath Beer*, 4:28–33). Verses 38 and 41 then hi
 by formula: *these mentioned by name* and *these written by name*. See [[The Sons of Simeon]]. Source: stored WEB
 1 Chronicles 4:24–41.
 
+### Shifting spellings across parallel Levitical lists — 1 Chronicles 6:16–48
+
+Within a single chapter Chronicles shifts Levi's firstborn from *Gershon* (6:1) to *Gershom*
+(6:16, 20, 43) — matching the spelling of Moses' son — and preserves variant name forms across
+parallel descending and ascending pedigrees (*Joah*/*Ethan*, *Iddo*/*Adaiah*, *Jeatherai*/*Ethni*,
+*Ebiasaph*/*Abiasaph*, *Ahimoth*/*Mahath*, *Zophai*/*Zuph*, *Nahath*/*Toah*/*Tohu*,
+*Eliab*/*Eliel*/*Elihu*, *Kishi*/*Kushaiah*), while keeping *Israel* (never *Jacob*) at the root
+of Heman's central lineage (6:38). See [[The Levites and the Singers]]. Source: stored WEB
+1 Chronicles 6:1, 16–48; 15:17; Exodus 6:24; 1 Samuel 1:1.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1061,6 +1071,8 @@ by formula: *these mentioned by name* and *these written by name*. See [[The Son
   in prayer; *Bithiah* (*daughter of Yah*); Shelah's son *Er*; towns written as sons; *Carmi* and *Reaiah*.
 - [[The Sons of Simeon]] — 1 Chronicles 4:24–41; *Jarib* for *Jachin*; nine town-name shifts against Joshua 19;
   thirteen princes *mentioned by name* and *written by name*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:16–48; *Gershom* for *Gershon*, spelling shifts
+  across parallel descending/ascending pedigrees and 1 Samuel 1:1, and *Israel* alone at 6:38.
 
 ## Related themes
 

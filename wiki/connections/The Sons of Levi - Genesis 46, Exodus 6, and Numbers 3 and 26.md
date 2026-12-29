@@ -21,6 +21,10 @@ tags: [connection]
   (*Gershon, Kohath, and Merari*), Kohath's four, Amram's three (*Aaron, Moses, and Miriam*,
   matching Numbers 26:59), Aaron's four, and Eleazar's unbroken twenty-two-generation chain through
   Phinehas and Zadok to Jehozadak's captivity (stored WEB)
+- **1 Chronicles 6:16–48** — [[The Levites and the Singers]]; restarts Levi's three sons as
+  *Gershom, Kohath, and Merari* with the exact eight grandsons of Exodus 6:17–19 and Numbers
+  3:18–20, turns Exodus 6:24's three Korahite brothers into linear father-son sequences, and assigns
+  all three houses to David's liturgical choirs (stored WEB)
 
 ## Analysis
 
@@ -89,13 +93,20 @@ within Aaron’s line; no new Levite census or family list is supplied here.
 
 See [[Baal Peor and the Zeal of Phinehas]].
 
-### 1 Chronicles 6:1–15 now ingested
+### 1 Chronicles 6:1–48 now ingested
 
-[[The High Priests from Levi to the Exile]] opens Levi's central genealogy in Chronicles by
-distilling Exodus 6:16–25 and Numbers 26:57–60 to bare names — keeping the Torah spelling *Gershon*
-at 6:1 (before 6:16 shifts to *Gershom*) and including *Miriam* with Numbers 26:59 while dropping
-all lifespans, wives, and Nadab and Abihu's death — and then picks up on the exact name where
-Exodus 6:25 stopped (*Phinehas*) to carry Eleazar's high-priestly line straight down to
-[[Jehozadak]]'s Babylonian captivity (6:4–15). See
-[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:1–16.
+[[The High Priests from Levi to the Exile]] (6:1–15) opens Levi's central genealogy in Chronicles
+by distilling Exodus 6:16–25 and Numbers 26:57–60 to bare names — keeping the Torah spelling
+*Gershon* at 6:1 and including *Miriam* with Numbers 26:59 while dropping all lifespans, wives, and
+Nadab and Abihu's death — and picking up on *Phinehas* (Exodus 6:25) to trace Eleazar's
+high-priestly line straight down to [[Jehozadak]]'s Babylonian captivity. Immediately after,
+[[The Levites and the Singers]] (6:16–48) restarts with the exact three sons (*Gershom, Kohath, and
+Merari*, shifting the firstborn's spelling) and eight grandsons (*Libni, Shimei; Amram, Izhar,
+Hebron, Uzziel; Mahli, Mushi*) *according to their fathers' households* (6:16–19, matching Numbers
+3:17–20), turns Exodus 6:24's three Korahite brothers (*Assir, Elkanah, Abiasaph*) into linear
+father-son chains (6:22–23, 37, flagged), and reassigns the three wilderness carrying houses to
+David's three temple choirs under [[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], and
+[[Ethan (son of Kishi)]]. See
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]] and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1–48.

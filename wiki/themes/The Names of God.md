@@ -495,6 +495,13 @@ the pattern of chapters 4–5, which used only *God*, *the God of their fathers*
 Israel*. See [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 2:3;
 4:10; 5:20–26; 6:15.
 
+### *Yahweh's house* and *God's house* — 1 Chronicles 6:31–32, 48
+
+Immediately after *Yahweh* returned in judgment at 6:15, the covenant name appears twice in
+worship — *Yahweh's house* in both 6:31 and 6:32 (its third and fourth occurrences in 1 Chronicles)
+— paired with *God's house* (*the tabernacle of God's house*, 6:48) at the close of the Levitical
+singers' register. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:31–32, 48.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -760,6 +767,8 @@ Israel*. See [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 C
   (first in Chronicles), and *the God of Israel*, while *Yahweh* remains absent.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *Yahweh* returns after 159
   verses (second time in 1 Chronicles after 2:3), both times in divine judgment.
+- [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 48; *Yahweh's house* twice in worship
+  (third and fourth uses of *Yahweh* in 1 Chronicles), paired with *God's house*.
 
 ## Related themes
 

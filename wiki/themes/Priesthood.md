@@ -1148,6 +1148,19 @@ generations out of the middle of the same chain. See [[The High Priests from Lev
 and [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
 Source: stored WEB 1 Chronicles 6:1–15.
 
+### The three Levitical houses, the singers, and the service of the tabernacle — 1 Chronicles 6:16–48
+
+Immediately after Aaron and Eleazar's high-priestly chain, Chronicles restarts from Levi's three
+sons (*Gershom, Kohath, and Merari*) and eight founding clans (6:16–19, matching Exodus 6:16–19
+and Numbers 3:17–20) to define the non-Aaronide Levites' enduring office once *the ark came to
+rest*: Kohathite [[Heman (son of Joel)]] (center), Gershonite [[Asaph (son of Berechiah)]] (right),
+and Merarite [[Ethan (son of Kishi)]] (left) lead *the service of song in Yahweh's house* (6:31–47),
+while *their brothers the Levites were appointed for all the service of the tabernacle of God's
+house* (6:48) — setting up the contrast with Aaron's exclusive altar work at 6:49. See
+[[The Levites and the Singers]] and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:16–48.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1416,6 +1429,9 @@ Source: stored WEB 1 Chronicles 6:1–15.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15; unbroken Eleazarite chain from
   Aaron and Phinehas through Zadok, Hilkiah, and Seraiah to Jehozadak's captivity, anchored in
   Solomon's house (6:10).
+- [[The Levites and the Singers]] — 1 Chronicles 6:16–48; the three Levitical houses restated,
+  reassigned from carrying the tent to *the service of song* (Heman, Asaph, Ethan), and appointed
+  for *all the service of the tabernacle of God's house* (6:48).
 
 ## Related themes
 

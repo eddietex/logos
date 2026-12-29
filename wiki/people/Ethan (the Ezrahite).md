@@ -36,8 +36,13 @@ See [[Solomon's Wisdom]]. Source: stored WEB 1 Kings 4:31. 1 Chronicles 2:6; 6:4
 
 *The sons of Zerah: Zimri, Ethan, Heman, Calcol, and Dara; five of them in all* (2:6). The two genealogies this page records
 — *the sons of Mahol* in 1 Kings 4:31 and *the sons of Zerah* here — are now read from the ingested passage; nothing in
-it resolves them, and the page's statement stands. Ethan alone of the four is given a son: *The son of Ethan: Azariah* (2:8). See [[Mahol]] and
-[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+it resolves them, and the page's statement stands. Ethan alone of the four is given a son: *The son of Ethan: Azariah* (2:8).
+Chronicles' Merarite chief singer [[Ethan (son of Kishi)]] (1 Chronicles 6:44–47, now ingested in
+[[The Levites and the Singers]]) is tracked on a separate page, alongside a Gershonite ancestor *Ethan* at 6:42; their
+relation to this man remains open. See [[Mahol]],
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]], and
+[[The Wisdom of Solomon - 1 Kings 3-4 and the Headings of Proverbs]]. See [[The Sons of Israel and the Line to David]].
+Source: stored WEB 1 Chronicles 2:1–17; 6:42, 44–47. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -55,6 +60,8 @@ it resolves them, and the page's statement stands. Ethan alone of the four is gi
 - [[Mahol]] — *the sons of Mahol* (4:31)
 - [[Zerah]] — his father in 1 Chronicles 2:6
 - [[Solomon]] — *wiser than* he
+- [[Ethan (son of Kishi)]] — David's Merarite chief singer (1 Chronicles 6:44–47); whether the same
+  man is left open
 
 ## Themes associated
 

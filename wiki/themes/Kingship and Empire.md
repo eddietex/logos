@@ -2106,6 +2106,14 @@ foreign conqueror serves as Yahweh's hand in exile. See [[The High Priests from 
 and [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Source: stored WEB
 1 Chronicles 6:10, 15.
 
+### David orders the song; Solomon builds the house — 1 Chronicles 6:31–32
+
+In the second movement of Levi's chapter, Israel's two foundational temple kings act in tandem:
+[[David]] sets the three Levitical houses *over the service of song in Yahweh's house, after the
+ark came to rest there* (6:31), and they minister before the tabernacle *until Solomon had built
+Yahweh's house in Jerusalem* (6:32). Organizing Israel's worship is a royal work before it is a
+building project. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:31–32.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 15–17, 23; *the mighty men whom David had*; *David set him over his guard*.
 - [[David's Last Words]] — 2 Samuel 23:3–5; *One who rules over men righteously, who rules in the fear of God*; *Isn't my house so with God?*
@@ -2524,6 +2532,8 @@ and [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]]. Sour
   Saul, Jotham, and Jeroboam as anchors; Pul and Tilgath Pilneser stirred up by God.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10, 15; Solomon (builder of the
   house) and Nebuchadnezzar (Yahweh's hand in exile) framing the First Temple priesthood.
+- [[The Levites and the Singers]] — 1 Chronicles 6:31–32; David appointing the Levitical choirs
+  after the ark rests, until Solomon builds Yahweh's house in Jerusalem.
 
 ## Related themes
 

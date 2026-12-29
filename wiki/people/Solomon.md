@@ -847,14 +847,14 @@ Solomon alone and follows his descendants in single file to Josiah (3:10–14) a
 [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]. Source: stored WEB 1 Chronicles
 3:10–24.
 
-### *The house that Solomon built in Jerusalem* — 1 Chronicles 6:10
+### *The house that Solomon built in Jerusalem* — 1 Chronicles 6:10, 32
 
-Solomon appears once in Levi's high-priestly genealogy as the builder who anchors the First Temple
-priesthood: *Johanan became the father of Azariah, who executed the priest's office in the house
-that Solomon built in Jerusalem* (6:10). The chronological tension between that gloss on the second
-*Azariah* (four generations after David's priest Zadok) and 1 Kings 4:2 (*Azariah the son of Zadok,
-the priest*) is flagged on [[The High Priests from Levi to the Exile]]. Source: stored WEB
-1 Chronicles 6:8–10.
+Solomon anchors both halves of Levi's genealogy in chapter 6 as the builder of the temple: first
+in the high-priestly chain (*who executed the priest's office in the house that Solomon built in
+Jerusalem*, 6:10; the chronological tension with 1 Kings 4:2 is flagged on
+[[The High Priests from Levi to the Exile]]), and then as the terminus of the Levitical singers'
+interim ministry before the tabernacle (*until Solomon had built Yahweh's house in Jerusalem*,
+6:32). See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:8–10, 31–32.
 
 ## Timeline / key events
 
@@ -1121,6 +1121,8 @@ the priest*) is flagged on [[The High Priests from Levi to the Exile]]. Source: 
 - [[The Line of Solomon - 1 Chronicles 3.10-24, Matthew 1.6-16, and Luke 3.27-31]]
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10; *in the house that Solomon built
   in Jerusalem*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:32; *until Solomon had built Yahweh's house in
+  Jerusalem*.
 
 ## Related people
 

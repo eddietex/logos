@@ -47,12 +47,13 @@ Listed first of Kohath's sons (19), and the Amramites head the house (27). His s
 
 See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 
-### In 1 Chronicles 6:2–3
+### In 1 Chronicles 6:2–3, 18
 
-Firstborn of Kohath (6:2); *The children of Amram: Aaron, Moses, and Miriam* (6:3). Following
+Firstborn of Kohath (6:2, 18); *The children of Amram: Aaron, Moses, and Miriam* (6:3). Following
 Numbers 26:59 rather than Exodus 6:20, Chronicles includes [[Miriam]] alongside Aaron and Moses,
-while omitting [[Jochebed]] and Amram's 137-year lifespan. See
-[[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:2–3.
+while omitting [[Jochebed]] and Amram's 137-year lifespan. Verse 18 repeats him at the head of
+Kohath's four sons when Levi's wider clans open. See [[The High Priests from Levi to the Exile]]
+and [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:2–3, 18.
 
 ## Timeline / key events
 
@@ -72,6 +73,8 @@ while omitting [[Jochebed]] and Amram's 137-year lifespan. See
 - [[The Levites and the Firstborn Counted]] — Numbers 3:14–51; a clan of Kohath.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:2–3; first of Kohath's four sons;
   father of *Aaron, Moses, and Miriam* (Jochebed omitted).
+- [[The Levites and the Singers]] — 1 Chronicles 6:18; first of Kohath's four sons in the Levitical
+  clan register.
 
 ## Related people
 

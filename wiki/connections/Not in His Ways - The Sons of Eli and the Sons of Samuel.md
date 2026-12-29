@@ -18,6 +18,9 @@ tags: [connection]
 - [[Adonijah Exalts Himself]] — 1 Kings 1:1, 6 — *Now king David was old and advanced in years*; *His father had not
   displeased him at any time in saying, "Why have you done so?"*
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2–5 *(stored WEB; now ingested)* — *I am old and gray-headed. Behold, my sons are with you.*
+- [[The Levites and the Singers]] — 1 Chronicles 6:28, 33 — lists *The sons of Samuel: the firstborn,
+  Joel, and the second, Abijah* without mentioning their corruption, and makes *Joel* the father of
+  David's central chief singer [[Heman (son of Joel)]].
 
 ## Analysis
 
@@ -79,9 +82,13 @@ passes outside the line the son assumed. See [[Adonijah Exalts Himself]] and
 
 The comparison puts the request of 8:5 in context. The elders' reason is true, and the narrator has already
 shown it to be true once: an old leader's sons abusing an office given to them by birth or by appointment. What
-the elders ask for is another hereditary office. See [[Kingship and Empire]], [[Priesthood]], and
-[[A Bribe Blinds - Proverbs 17.23, Exodus 23.8, and Deuteronomy 16.19]]. Related people: [[Eli]], [[Hophni]],
-[[Phinehas (son of Eli)]], [[Samuel]], [[Joel (son of Samuel)]], [[Abijah (son of Samuel)]].
+the elders ask for is another hereditary office. Chronicles adds an unexpected postscript: in
+[[The Levites and the Singers]] (1 Chronicles 6:28, 33), Joel and Abijah are recorded without
+reproach in Kohath's register, and the corrupt judge [[Joel (son of Samuel)]] becomes the father of
+[[Heman (son of Joel)]], the central leader of David's temple choir. See [[Kingship and Empire]],
+[[Priesthood]], and [[A Bribe Blinds - Proverbs 17.23, Exodus 23.8, and Deuteronomy 16.19]]. Related
+people: [[Eli]], [[Hophni]], [[Phinehas (son of Eli)]], [[Samuel]], [[Joel (son of Samuel)]],
+[[Abijah (son of Samuel)]], [[Heman (son of Joel)]].
 
 Sources: stored WEB 1 Samuel 1:3; 2:12–17, 22–25, 34; 3:13; 4:11; 8:1–5, 9–16; 12:2–3; Deuteronomy 16:19.
 Hebrew from the Westminster Leningrad Codex (OpenScriptures morphhb), 2026-11-17; the *mišpāṭ* count covers

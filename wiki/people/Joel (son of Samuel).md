@@ -22,10 +22,13 @@ the charge is made against both brothers together, and neither is mentioned agai
 WLC files searched (Genesis through 2 Kings, Ruth, Psalms) the name occurs only at 1 Samuel 8:2. The prophet
 of the book of Joel bears the same name and is a different man; this page is qualified by his father.
 
-**Later.** 1 Chronicles 6:28 names *the sons of Samuel: the firstborn, Joel, and the second, Abijah*, and 6:33
-makes Heman the singer *the son of Joel, the son of Samuel* (WEB checked at bible-api.com, 2026-11-17; not yet
-ingested). If that Joel is this one, Samuel's line continues in the temple singers. The Chronicles genealogy is
-also the evidence for a Levite line discussed under [[Elkanah (father of Samuel)]].
+**In 1 Chronicles 6:28, 33 (now ingested).** [[The Levites and the Singers]] lists *The sons of
+Samuel: the firstborn, Joel, and the second, Abijah* (6:28) and introduces David's central chief
+musician as *Heman the singer, the son of Joel, the son of Samuel* (6:33). Chronicles passes over
+Joel's bribery at Beersheba in complete silence and traces Israel's central Kohathite choir through
+him. See [[Heman (son of Joel)]], [[Elkanah (father of Samuel)]], and
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]]. Source: stored WEB
+1 Chronicles 6:28, 33.
 
 Source: stored WEB 1 Samuel 8:1–5; Deuteronomy 16:19. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
@@ -33,14 +36,19 @@ Source: stored WEB 1 Samuel 8:1–5; Deuteronomy 16:19. Hebrew WLC (OpenScriptur
 
 - Made a judge by his father, with his brother, at Beersheba; takes bribes and perverts justice — 1 Samuel 8:1–3.
 - Cited by the elders in their request for a king — 8:5.
+- Named as Samuel's firstborn and father of Kohathite chief singer [[Heman (son of Joel)]] — 1
+  Chronicles 6:28, 33, [[The Levites and the Singers]].
 
 ## Appears in
 - [[Israel Asks for a King]] — 1 Samuel 8:2–5.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2; not named; *my sons are with you*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:28, 33; Samuel's firstborn and father of
+  [[Heman (son of Joel)]] (distinct from the earlier Kohathite ancestor *Joel* in 6:36).
 
 ## Related people
 - [[Samuel]] — his father
 - [[Abijah (son of Samuel)]] — his younger brother and fellow judge
+- [[Heman (son of Joel)]] — his son, David's Kohathite chief singer (1 Chronicles 6:33)
 - [[Hophni]] and [[Phinehas (son of Eli)]] — the earlier sons of an old judge who abused their office
 
 ## Themes associated

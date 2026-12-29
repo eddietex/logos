@@ -953,6 +953,14 @@ Solomon's temple and Jerusalem fall. See [[The High Priests from Levi to the Exi
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
 Source: stored WEB 1 Chronicles 6:1–15.
 
+### Preserving the Levitical clans and the singers' pedigrees — 1 Chronicles 6:16–48
+
+Chronicles preserves both descending clan registers (6:20–30) and ascending pedigrees for David's
+three chief musicians — Heman (22 names back to Levi and *Israel*), Asaph (15 names), and Ethan
+(14 names) — retaining [[Korah (son of Izhar)]]'s surviving line and [[Samuel]]'s house at the
+heart of Israel's liturgical memory without erasing the textual differences between its parallel
+lists. See [[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:16–48.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1285,6 +1293,8 @@ Source: stored WEB 1 Chronicles 6:1–15.
   name*, *to this day*) and the final historical strike against *the remnant of the Amalekites*.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15; twenty-six names from Levi to
   Jehozadak kept in unbroken succession across the First Temple era to the exile.
+- [[The Levites and the Singers]] — 1 Chronicles 6:16–48; descending Levitical lines and ascending
+  singer pedigrees anchoring David's temple choirs in Levi, Korah, Samuel, and *Israel*.
 
 ## Related themes
 

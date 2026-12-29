@@ -24,9 +24,11 @@ come on his head* (1:11). The Masoretic text does not call him a Nazirite; see
 young*, literally *the child was a child* (1:24, WLC). See [[Hannah Asks Yahweh for a Son]].
 
 **Name.** [[Shemuel]], the Simeonite of Numbers 34:20, bears the same Hebrew name, *Šəmûʾēl* (WLC lemma
-8050); the WEB spells it differently there. 1 Chronicles 6:28, 33 names Samuel's sons Joel and Abijah and
-places him in a Levite line (WEB checked at bible-api.com; not yet ingested); see
-[[Elkanah (father of Samuel)]] for the Ephraimite-or-Levite question.
+8050); the WEB spells it differently there. [[The Levites and the Singers]] (1 Chronicles 6:28, 33, now
+ingested) names Samuel's sons *Joel* and *Abijah* and places his entire line inside [[Kohath]]'s
+Korahite Levites as grandfather of [[Heman (son of Joel)]]; see [[Elkanah (father of Samuel)]] and
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]] for the
+Ephraimite-or-Levite tension.
 
 Source: stored WEB 1 Samuel 1:11, 19–28; 9:2; Numbers 34:20. 1 Chronicles 6:28, 33 at bible-api.com,
 2026-11-17. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
@@ -325,6 +327,18 @@ sentence on Eli's house delivered as a boy (3:11–18), was fulfilled in a Phili
 same day (4:11, 18); so is his last. See [[The Death of Saul and His Sons]] and
 [[In One Day - The Sons of Eli and the Sons of Saul]]. Source: stored WEB 1 Samuel 3:11–18; 4:11, 18; 28:19; 31:1–6.
 
+### In 1 Chronicles 6:28, 33
+
+Chronicles places Samuel in the Kohathite Korahite lineage of [[Levi]] (standing beside 1 Samuel
+1:1's *an Ephraimite*, recorded without harmonizing): in the descending list of 6:22–28, verse 28
+reads *The sons of Samuel: the firstborn, Joel, and the second, Abijah* (omitting *and Samuel his
+son* after *Elkanah his son* in 6:27), and in Heman's ascending pedigree (6:33–38), *Heman the
+singer* is *the son of Joel, the son of Samuel, the son of Elkanah*, carrying Samuel's house into
+the center of David's liturgical choir without mentioning his sons' corruption in 1 Samuel 8:1–5.
+See [[The Levites and the Singers]] and
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]]. Source: stored WEB
+1 Chronicles 6:22–28, 33–38.
+
 ## Timeline / key events
 
 - Born after Hannah's vow; named *because I have asked him of Yahweh* — 1 Samuel 1:20.
@@ -352,6 +366,8 @@ same day (4:11, 18); so is his last. See [[The Death of Saul and His Sons]] and
   cites Amalek, and foretells tomorrow's defeat and death for Saul and his sons — 28:3, 11–20,
   [[Saul and the Medium at Endor]].
 - Not present; his sentence of 28:19 fulfilled on Gilboa — 31:1–6, [[The Death of Saul and His Sons]].
+- Placed in Kohath's Korahite line as father of Joel and Abijah and grandfather of chief singer
+  [[Heman (son of Joel)]] — 1 Chronicles 6:28, 33, [[The Levites and the Singers]].
 
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; not present; his sentence on Saul and his sons fulfilled.
@@ -376,13 +392,16 @@ same day (4:11, 18); so is his last. See [[The Death of Saul and His Sons]] and
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:7, 12–14; named in the summons, and the call to renew the kingdom at Gilgal.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:1–25; the audit, the history, the thunder, and the promise to keep praying.
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:8–15; *What have you done?*, and the sentence on Saul's kingdom.
+- [[The Levites and the Singers]] — 1 Chronicles 6:28, 33; placed in Kohath's Korahite line as
+  father of Joel and Abijah and grandfather of [[Heman (son of Joel)]].
 
 ## Related people
 
 - [[Saul]] — the man from Benjamin he is told to anoint *prince* (9:16), and anoints (10:1)
 - [[Agag]] — the king of Amalek he kills at Gilgal (15:32–33)
 - [[Band of Prophets (of Samuel's time)]] — the prophets of the third sign (10:5); a company he heads at 19:20
-- [[Joel (son of Samuel)]] and [[Abijah (son of Samuel)]] — his sons, corrupt judges at Beersheba (8:2–3)
+- [[Joel (son of Samuel)]] and [[Abijah (son of Samuel)]] — his sons, corrupt judges at Beersheba (1 Samuel 8:2–3); listed in Chronicles' Kohathite register (1 Chronicles 6:28)
+- [[Heman (son of Joel)]] — his grandson, David's Kohathite chief singer (1 Chronicles 6:33)
 - [[Hannah]] — his mother
 - [[Elkanah (father of Samuel)]] — his father
 - [[Eli]] — the priest he is given to

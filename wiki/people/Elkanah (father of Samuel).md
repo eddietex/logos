@@ -24,15 +24,20 @@ husband's confirming word that Numbers 30 provides for. *Elkanah knew Hannah his
 remembered her* (1:19). See [[Hannah Asks Yahweh for a Son]] and
 [[May Yahweh Establish His Word - Numbers 30 and 1 Samuel 1]].
 
-**Ephraimite or Levite — two claims, flagged.** 1 Samuel 1:1 calls him *ʾep̄rāṯî*, which the WEB renders
-*an Ephraimite*, and places his home in the hill country of Ephraim. 1 Chronicles 6:33–38 lists *Heman the
-singer, the son of Joel, the son of Samuel, the son of Elkanah, the son of Jeroham, the son of Eliel, the
-son of Toah, the son of Zuph* among the Kohathites, back to *Korah, the son of Izhar, the son of Kohath,
-the son of Levi* (WEB checked at bible-api.com; not yet ingested). The two lists share Jeroham and Zuph;
-*Elihu, Tohu* in 1 Samuel appear as *Eliel, Toah* in Chronicles. 1 Samuel never calls the family Levites.
-A Levite could live in Ephraim (Joshua 21:5 gives Kohathites cities there), so the claims need not
-conflict, but the text of 1 Samuel does not make that harmonization, and the wiki records both rather
-than choosing. See [[Korah (son of Izhar)]].
+**Ephraimite or Levite — two claims, flagged (1 Chronicles 6:22–28, 33–38 now ingested).** 1
+Samuel 1:1 calls him *ʾep̄rāṯî*, which the WEB renders *an Ephraimite*, and places his home in the
+hill country of Ephraim. [[The Levites and the Singers]] (1 Chronicles 6:22–28, 33–38) instead
+places him inside [[Kohath]]'s Korahite line as *Elkanah, the son of Jeroham, the son of Eliel, the
+son of Toah, the son of Zuph … the son of Korah, the son of Izhar, the son of Kohath, the son of
+Levi* (6:34–38), while the descending register immediately before it gives *Zophai, Nahath, Eliab,
+Jeroham, Elkanah* (6:26–27) and omits *Samuel his son* between 6:27 and 6:28. The three lists share
+*Jeroham* and *Elkanah*, shift spellings across *Elihu*/*Eliab*/*Eliel*, *Tohu*/*Nahath*/*Toah*,
+and *Zuph*/*Zophai*, and 1 Samuel never calls the family Levites. A Levite could live in Ephraim
+(Joshua 21:5 gives Kohathites cities there), so the claims need not conflict, but neither book
+states that harmonization, and the wiki records both side by side. See [[Korah (son of Izhar)]],
+[[Heman (son of Joel)]], and
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]]. Source: stored WEB
+1 Samuel 1:1–28; Joshua 21:5; 1 Chronicles 6:22–28, 33–38.
 
 **Name.** *ʾElqānâ* (WLC) is usually glossed *God has acquired* or *God has created*; this is a
 conventional lexical gloss, not verified here. Exodus 6:24 names an Elkanah among *the sons of Korah*;
@@ -68,6 +73,8 @@ Source: stored WEB 1 Samuel 2:19–21. Hebrew WLC (OpenScriptures morphhb), 2026
 - [[Hannah Asks Yahweh for a Son]] — 1 Samuel 1:1–28.
 - [[The Song of Hannah]] — 1 Samuel 2:11.
 - [[The Sins of Eli's Sons]] — 1 Samuel 2:19–21.
+- [[The Levites and the Singers]] — 1 Chronicles 6:27, 34; placed in Kohath's Korahite line as
+  great-grandfather of [[Heman (son of Joel)]] (against 1 Samuel 1:1's *an Ephraimite*, flagged).
 
 ## Related people
 
@@ -76,6 +83,7 @@ Source: stored WEB 1 Samuel 2:19–21. Hebrew WLC (OpenScriptures morphhb), 2026
 - [[Samuel]] — his son by Hannah
 - [[Eli]] — the priest at Shiloh, who blesses him and his wife (2:20)
 - [[Korah (son of Izhar)]] — his ancestor in 1 Chronicles 6:37
+- [[Heman (son of Joel)]] — his great-grandson, David's Kohathite chief singer (1 Chronicles 6:33–34)
 
 ## Themes associated
 

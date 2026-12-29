@@ -9,10 +9,13 @@ tags: [person]
 
 Father of Korah and son of Kohath, named in Numbers 16:1. Exodus 6:18, 21 already lists him and his
 sons; the present narrative identifies a rebel through that genealogy without describing any act of
-Izhar himself. 1 Chronicles 6:2 lists him second among *The sons of Kohath: Amram, Izhar, and
-Hebron, and Uzziel*, at the head of Levi's high-priestly genealogy. See
-[[The High Priests from Levi to the Exile]]. Source: stored WEB Exodus 6:18, 21; Numbers 16:1;
-1 Chronicles 6:2.
+Izhar himself. 1 Chronicles 6 lists him second among *The sons of Kohath: Amram, Izhar, Hebron, and
+Uzziel* twice (6:2, 18) and anchors [[Heman (son of Joel)]]'s central singer lineage in *Korah, the
+son of Izhar, the son of Kohath* (6:37–38). **Contradiction flagged:** at 6:22, the descending
+Kohathite list places *Amminadab* in Izhar's slot as Korah's father (*The sons of Kohath: Amminadab
+his son, Korah his son*), standing directly against 6:2, 18, 37–38, Exodus 6:18, 21, and Numbers
+16:1. See [[The High Priests from Levi to the Exile]] and [[The Levites and the Singers]]. Source:
+stored WEB Exodus 6:18, 21; Numbers 16:1; 1 Chronicles 6:2, 18, 22, 37–38.
 
 ## Timeline / key events
 
@@ -21,6 +24,8 @@ Hebron, and Uzziel*, at the head of Levi's high-priestly genealogy. See
 ## Appears in
 - [[The Rebellion of Korah]] — Numbers 16:1–40.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:2; second of Kohath's four sons.
+- [[The Levites and the Singers]] — 1 Chronicles 6:18, 38; second of Kohath's four sons and father
+  of Korah in Heman's ascending pedigree (replaced by *Amminadab* at 6:22, flagged).
 
 ## Related people
 - [[Kohath]]

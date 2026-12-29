@@ -81,12 +81,18 @@ See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–2
+### In 1 Chronicles 6:1–48
 
-Named second of Levi's three sons (6:1) and father of *Amram, Izhar, and Hebron, and Uzziel* (6:2,
-omitting Exodus 6:18's 133-year lifespan), heading the branch through which the entire high-priestly
-line runs to Jehozadak's captivity. See [[The High Priests from Levi to the Exile]]. Source: stored
-WEB 1 Chronicles 6:1–15.
+Named second of Levi's three sons (6:1, 16) and father of *Amram, Izhar, Hebron, and Uzziel*
+(6:2, 18, omitting Exodus 6:18's 133-year lifespan), heading both the high-priestly branch through
+Amram (6:1–15) and the central musical guild through [[Izhar]] and [[Korah (son of Izhar)]] to
+[[Samuel]] and [[Heman (son of Joel)]] (6:22–28, 33–38). Two internal tensions are flagged: 6:22
+lists *Amminadab* instead of *Izhar* as Korah's father against 6:2, 18, and 6:37–38, and the
+descending Kohathite register (6:22–28) diverges in intermediate links and spellings from Heman's
+ascending pedigree (6:33–38). See [[The High Priests from Levi to the Exile]],
+[[The Levites and the Singers]], and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1–48.
 
 ## Timeline / key events
 
@@ -97,7 +103,9 @@ WEB 1 Chronicles 6:1–15.
 - Numbers 3:27–32 · 4:4–15 · 7:9 — the Kohathite charge over the ark and the holy vessels, [[The Levites and the Firstborn Counted]]
 - Numbers 4:1–20, 34–37 — 2,750 working men carry the wrapped holy things. [[The Service of Kohath, Gershon, and Merari]]
 - Numbers 7:9 — Kohathites given no wagon; the sanctuary goes on the shoulder. [[The Offerings of the Twelve Princes]]
-- 1 Chronicles 6:33–38 — Heman's descent traced to him
+- 1 Chronicles 6:16, 18, 22–28, 33–38 — Kohath's four sons repeated; descending line through Korah
+  to Samuel's sons and ascending central choir line of [[Heman (son of Joel)]] traced through him —
+  [[The Levites and the Singers]]
 - Numbers 10:21 — The Kohathites carry the sanctuary, in the middle of the column. [[The March from Sinai]]
 
 ## Appears in
@@ -117,6 +125,8 @@ WEB 1 Chronicles 6:1–15.
 - [[The March from Sinai]] — Numbers 10:21; the Kohathites carry the sanctuary.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–2; second son of Levi, father of
   *Amram, Izhar, and Hebron, and Uzziel*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:16, 18, 22, 33, 38; his four sons repeated;
+  ancestor of Samuel and central chief singer [[Heman (son of Joel)]].
 
 ## Related people
 
@@ -130,6 +140,7 @@ WEB 1 Chronicles 6:1–15.
 - [[Aaron]] — his grandson
 - [[Korah (son of Izhar)]] — his grandson, through Izhar
 - [[Elzaphan (son of Uzziel)]] — his grandson, prince of his house (Numbers 3:30)
+- [[Heman (son of Joel)]] — Kohathite chief singer under David (1 Chronicles 6:33–38)
 
 ## Themes associated
 

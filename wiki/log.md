@@ -43050,3 +43050,80 @@ at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 19:11; 24:20–22
 Ezra 3:2; 5:2; 7:1–5; 10:18; Nehemiah 11:11; 12:26; Haggai 1:1; Zechariah 3:1; 6:11. WLC chapter
 offset noted from [[1 Chronicles]]; WLC and Septuagint were not consulted directly in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 6.16-48 — The Levites and the Singers
+
+Unattended ingest (`/ingest auto`). Created passage page [[The Levites and the Singers]]
+(1 Chronicles 6:16–48; WLC 6:1–33). Created three new person pages: [[Heman (son of Joel)]],
+[[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]]. Created three new connection pages:
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]], and
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Updated seventeen existing
+person pages: [[Levi]], [[Gershon]], [[Kohath]], [[Merari]], [[Amram]], [[Izhar]],
+[[Uzziel (son of Kohath)]], [[Korah (son of Izhar)]], [[Elkanah (father of Samuel)]], [[Samuel]],
+[[Joel (son of Samuel)]], [[Abijah (son of Samuel)]], [[David]], [[Solomon]], [[Jacob]],
+[[Heman (the Ezrahite)]], and [[Ethan (the Ezrahite)]]; place page [[Jerusalem]]; seven theme
+pages: [[Praise and Song]], [[Priesthood]], [[The Dwelling of God]], [[The Names of God]],
+[[Remembrance]], [[Kingship and Empire]], and [[Names and Naming]]; three existing connection
+pages: [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]],
+[[Korah Died but His Sons Lived - Numbers 16 and 26]], and
+[[Not in His Ways - The Sons of Eli and the Sons of Samuel]]; and book page [[1 Chronicles]] (box
+checked, overview paragraph, key themes, people, and places). Indexes: [[books/index|Books]]
+(14 / 52); people (two new rows [[Asaph (son of Berechiah)]] and [[Ethan (son of Kishi)]] plus five
+rows extended in A–E, one new row [[Heman (son of Joel)]] plus nine rows extended in F–M, and three
+rows extended in N–Z); places ([[Jerusalem]] row extended); themes (seven rows extended);
+connections (three new rows in D–H, two rows extended in I–N, one row extended in O–S); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 698 passages, 712 people, 727 places,
+88 themes, 1553 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **WEB vs. WLC chapter numbering.** WEB 6:16–48 corresponds to WLC 6:1–33 (WLC opens chapter 6 at
+  WEB 6:16).
+- ***Gershon* vs. *Gershom* and *Libni* vs. *Ladan*.** Fifteen verses after *Gershon* (6:1), 6:16,
+  20, and 43 shift to *Gershom* (distinct from Moses' son [[Gershom]]); 6:17, 20 read *Libni*
+  against 1 Chronicles 23:7's *Ladan*.
+- **Gershom descending (6:20–21) vs. Asaph ascending (6:39–43).** Verse 20 runs *Gershom → Libni →
+  Jahath → Zimmah*, whereas 6:42–43 omits *Libni* and inserts *Shimei* between *Jahath* and
+  *Zimmah*, with parallel name shifts (*Joah*/*Ethan*, *Iddo*/*Adaiah*, *Jeatherai*/*Ethni*).
+- ***Amminadab* in Izhar's slot (6:22).** Verse 22 makes *Amminadab* Korah's father against 6:2,
+  18, 37–38, Exodus 6:18, 21, and Numbers 16:1 (which all name [[Izhar]]).
+- **Exodus 6:24's three Korahite brothers arranged as father-son sequences (6:22–23, 37).**
+  *Assir, Elkanah, Abiasaph* appear as linear generations (with *Assir* twice in 6:22–23 and
+  *Elkanah* omitted between them in 6:37; *Abiasaph* spelled *Ebiasaph*).
+- **Kohath descending (6:24–28) vs. Heman ascending (6:33–36) vs. 1 Samuel 1:1.** *Uriel, Uzziah,
+  Shaul* (6:24) vs. *Zephaniah, Azariah, Joel* (6:36); spelling shifts *Ahimoth*/*Mahath*,
+  *Zophai*/*Zuph*, *Nahath*/*Toah*/*Tohu*, *Eliab*/*Eliel*/*Elihu*; and missing *Samuel his son*
+  between 6:27 and 6:28 (supplied in 6:33–34).
+- **Samuel as Kohathite Levite (6:22–28, 33–38) vs. *an Ephraimite* (1 Samuel 1:1).** Both claims
+  recorded side by side without harmonizing; Samuel's sons *Joel* and *Abijah* (corrupt judges in
+  1 Samuel 8:1–5) appear without reproach as Joel fathers Heman.
+- **Merari's two branches and *Mahli* as *son of Mushi* (6:19, 29–30, 44–47).** *Mahli and Mushi*
+  are brothers at 6:19 (matching Exodus 6:19; Numbers 3:20), whereas 6:47 reads *Mahli, the son of
+  Mushi, the son of Merari* (compare 1 Chronicles 23:21, 23); 6:29–30 traces a distinct Mahli line.
+- **Unequal generation counts from Levi to David's contemporaries.** Heman 22 names (21 steps,
+  carried one further to *Israel*), Asaph 15 names (14 steps), Ethan 14 names (13 steps), beside
+  Zadok's 14 names (13 steps) in 6:1–8.
+- ***Ethan the son of Kishi* (6:44) vs. *Ethan the son of Kushaiah* (15:17) vs. *Jeduthun*
+  (16:41–42; 25:1–6; 2 Chronicles 5:12; 35:15).** Recorded without collapsing.
+- **Levite singers Heman and Ethan vs. [[Heman (the Ezrahite)]] and [[Ethan (the Ezrahite)]]
+  (1 Kings 4:31; 1 Chronicles 2:6; Psalms 88–89).** Maintained on separate pages with identification
+  left open.
+
+Judgment calls: boundary 6:16–48 kept as planned (6:16 restarts Levi's three houses at WLC 6:1;
+6:48 closes the non-Aaronide Levites immediately before Aaron's altar work at 6:49). Title kept
+from the plan; checked against all passage titles, no collision. Created qualified person pages for
+all three chief musicians using their Chronicles patronymics — [[Heman (son of Joel)]],
+[[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] — to separate Heman and Ethan cleanly
+from the existing [[Heman (the Ezrahite)]] and [[Ethan (the Ezrahite)]] pages and to pre-empt
+collisions with the homonymous Asaphs of 2 Kings 18:18 and Nehemiah 2:8. Founding clan heads
+(*Libni*, *Shimei*, *Hebron*, *Mahli*, *Mushi*) and intermediate list-only ancestors were left
+without separate pages, with all homonyms explicitly distinguished on [[The Levites and the Singers]].
+
+Sources: stored WEB 1 Chronicles 2:6; 6:1–48; 9:19; 15:16–24; 16:4–7, 37–42; 23:6–23; 25:1–8;
+Genesis 46:11; Exodus 2:22; 6:16–24; Numbers 3:17–37; 4:1–49; 7:5–9; 16:1–40; 26:10–11, 57–58;
+Joshua 21:5, 20–26; Judges 17:7–9; 1 Samuel 1:1, 20; 2:18; 3:3; 7:9, 17; 8:1–5; 1 Kings 4:31.
+Un-ingested WEB passages checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles
+5:12; 29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46. WLC chapter offset noted from
+[[1 Chronicles]]; Hebrew Psalm 88–89 heading readings and *ʾep̄rāṯî* cited from already-verified
+notes in the wiki. WLC and Septuagint were not consulted directly in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

@@ -316,6 +316,21 @@ Kings names *the singers* without saying who they were. See [[The Queen of Sheba
 [[The Harp of David - Jubal, the Prophets, and the Sweet Psalmist]]. Source: stored WEB 1 Samuel 10:5; 2 Samuel 6:5;
 1 Kings 10:12. WEB 1 Chronicles 15:16 checked at bible-api.com, 2026-12-11.
 
+### *The service of song in Yahweh's house* — 1 Chronicles 6:31–47
+
+Chronicles grounds permanent liturgical music inside Levi's genealogy itself: *These are they whom
+David set over the service of song in Yahweh's house, after the ark came to rest there. They
+ministered with song before the tabernacle of the Tent of Meeting, until Solomon had built Yahweh's
+house in Jerusalem. They performed the duties of their office according to their order* (6:31–32).
+All three wilderness carrying houses of Numbers 3–4 become choirs in symmetrical formation —
+Kohathite [[Heman (son of Joel)]] at the center (6:33–38, through Korah and Samuel), Gershonite
+[[Asaph (son of Berechiah)]] *on his right hand* (6:39–43), and Merarite [[Ethan (son of Kishi)]]
+*on the left hand* (6:44–47). Once the ark rests, carrying gives way to singing. See
+[[The Levites and the Singers]],
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+and [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Source: stored WEB
+1 Chronicles 6:31–47.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -363,6 +378,9 @@ Kings names *the singers* without saying who they were. See [[The Queen of Sheba
 - [[The Song of Deborah]] — Judges 5:1–31; a victory song after the prose account.
 - [[Solomon's Wisdom]] — 1 Kings 4:32; *his songs numbered one thousand five*; Ethan and Heman, the psalmists.
 - [[The Queen of Sheba]] — 1 Kings 10:12; *harps also and stringed instruments for the singers*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:31–47; *whom David set over the service of song
+  in Yahweh's house, after the ark came to rest there* — Heman (center), Asaph (right), Ethan
+  (left).
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*
@@ -378,3 +396,5 @@ Kings names *the singers* without saying who they were. See [[The Queen of Sheba
 - [[Moses]] — leads the first song
 - [[Miriam]] — leads the women with the tambourine and the refrain
 - [[Laban (person)]] — names songs and tambourine first, as a send-off he did not give
+- [[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] — David's
+  three chief Levitical singers (1 Chronicles 6:31–47)

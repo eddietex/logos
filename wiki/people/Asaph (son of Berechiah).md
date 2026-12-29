@@ -1,0 +1,75 @@
+---
+type: person
+also_known_as: [Asaph, Asaph the seer]
+tags: [person]
+---
+# Asaph (son of Berechiah)
+
+## Overview
+
+David's Gershonite chief musician and founder of the enduring guild of *the sons of Asaph*.
+Qualified by his patronymic (*Asaph the son of Berechiah*, 1 Chronicles 6:39; 15:17) against the
+Asaph who fathered Hezekiah's recorder [[Joah (son of Asaph)]] (2 Kings 18:18, 37) and *Asaph the
+keeper of the king's forest* under Artaxerxes (Nehemiah 2:8, WEB checked).
+
+### *Who stood on his right hand* — 1 Chronicles 6:39–43
+
+When [[David]] appoints the Levitical choirs *after the ark came to rest* (6:31), Asaph stands on
+the right hand of Kohathite [[Heman (son of Joel)]], representing [[Gershon]]'s house (here spelled
+*Gershom*, 6:43). His ascending pedigree runs fifteen names back to [[Levi]]: *Asaph → Berechiah →
+Shimea → Michael → Baaseiah → Malchijah → Ethni → Zerah → Adaiah → Ethan → Zimmah → Shimei →
+Jahath → Gershom → Levi* (6:39–43).
+
+**Internal genealogical tension flagged.** Compare Asaph's ascending line (6:41–43) with Gershom's
+descending line twenty verses earlier (6:20–21): 6:20 runs *Gershom → Libni → Jahath → Zimmah*,
+whereas 6:42–43 omits *Libni* and sets *Shimei* (Libni's brother in 6:17) between *Jahath* and
+*Zimmah*, and shifts *Joah → Iddo → Zerah → Jeatherai* (6:21) to *Ethan → Adaiah → Zerah → Ethni*
+(6:41–42). Also note the unequal generation count from Levi: fifteen names for Asaph against
+twenty-two for Heman (6:33–38) and fourteen for Ethan (6:44–47). Recorded without harmonizing.
+
+### Later roles in Chronicles, Ezra, and Nehemiah *(stored WEB and checked WEB; not yet ingested)*
+
+In the ark procession Asaph sounds bronze cymbals beside Heman and Ethan (1 Chronicles 15:17, 19),
+and when the ark enters Jerusalem David appoints *Asaph the chief* to minister continually before
+the ark and first ordains thanksgiving *by the hand of Asaph and his brothers* (16:4–7, 37). In 1
+Chronicles 25:1–2, 6 his four sons prophesy *under the hand of Asaph, who prophesied at the order
+of the king*. Later Chronicles titles him *Asaph the seer*, whose words Hezekiah commands the
+Levites to sing alongside David's (2 Chronicles 29:30, WEB checked), and recalls him with David,
+Heman, and Jeduthun at Solomon's temple dedication and Josiah's Passover (2 Chronicles 5:12; 35:15,
+WEB checked). After the exile, *the Levites the sons of Asaph with cymbals* lead the praise when
+the Second Temple's foundation is laid (Ezra 3:10–11, WEB checked; compare Nehemiah 12:45–46, WEB
+checked). Twelve psalms (Psalms 50 and 73–83) carry Asaph's name in their traditional headings.
+
+See [[The Levites and the Singers]]. Sources: stored WEB 1 Chronicles 6:16–21, 31–32, 39–43;
+15:17, 19; 16:4–7, 37; 25:1–2, 6. Un-ingested WEB checked at bible-api.com (`translation=web`),
+2026-12-28: 2 Chronicles 5:12; 29:25–30; 35:15; Ezra 3:10–11; Nehemiah 2:8; 12:45–46.
+
+## Timeline / key events
+
+- Set by David over *the service of song in Yahweh's house*, standing *on his right hand* beside
+  Heman as the Gershonite chief singer — 1 Chronicles 6:31–32, 39–43, [[The Levites and the Singers]]
+- *(Ahead in 1 Chronicles)*: sounds bronze cymbals at the ark procession (15:17, 19); left as chief
+  minister of thanksgiving before the ark in Jerusalem (16:4–7, 37); prophesies with his four sons
+  at the king's order (25:1–2, 6)
+
+## Appears in
+
+- [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 39–43; Gershonite chief singer on Heman's
+  right hand, traced fifteen names back through *Gershom* to Levi.
+
+## Related people
+
+- [[Gershon]] (*Gershom*) and [[Levi]] — his ancestral house (6:43)
+- [[Heman (son of Joel)]] — Kohathite chief singer at the center (6:33, 39)
+- [[Ethan (son of Kishi)]] — Merarite chief singer on the left hand (6:44)
+- [[David]] — the king who appoints him over the service of song (6:31)
+- [[Joah (son of Asaph)]] — Hezekiah's recorder, whose father Asaph is not identified with this
+  man
+
+## Themes associated
+
+- [[Praise and Song]]
+- [[Priesthood]]
+- [[The Dwelling of God]]
+- [[Prophecy and Vision]] — prophesies at the king's order (1 Chronicles 25:2); *Asaph the seer* (2
+  Chronicles 29:30)

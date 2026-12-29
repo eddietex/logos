@@ -1646,14 +1646,18 @@ and Bathshua are named here and nowhere else in 1 Chronicles; see
 See [[David's Sons in Hebron and Jerusalem]]. Source: stored WEB 1 Chronicles 3:1–9. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-14.
 
-## In 1 Chronicles 4
+## In 1 Chronicles 4 and 6
 
-Named once as the chronological limit of Simeon's southern cities: *These were their cities until
-David's reign* (4:31). Chronicles does not narrate the transfer; compare 1 Samuel 27:6 (Ziklag
-given to David and belonging *to the kings of Judah to this day*) and 30:26–31 (David sending
-plunder from Ziklag to southern towns as *the elders of Judah*). See [[The Sons of Simeon]] and
-[[Simeon's Lot Within Judah - Joshua 15 and 19]]. Source: stored WEB 1 Chronicles 4:28–31; 1 Samuel
-27:6; 30:26–31.
+In chapter 4 David appears once as the chronological limit of Simeon's southern cities: *These were
+their cities until David's reign* (4:31; compare 1 Samuel 27:6; 30:26–31). In chapter 6 he appears
+as the royal founder of Israel's liturgical music: *These are they whom David set over the service
+of song in Yahweh's house, after the ark came to rest there* (6:31), stationing Kohathite
+[[Heman (son of Joel)]] at the center, Gershonite [[Asaph (son of Berechiah)]] on his right hand,
+and Merarite [[Ethan (son of Kishi)]] on the left hand to minister before the tabernacle until
+Solomon built the temple (6:31–47). See [[The Sons of Simeon]], [[The Levites and the Singers]],
+[[Simeon's Lot Within Judah - Joshua 15 and 19]], and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 4:28–31; 6:31–47; 1 Samuel 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2069,6 +2073,8 @@ plunder from Ziklag to southern towns as *the elders of Judah*). See [[The Sons 
 - [[David's Sons in Hebron and Jerusalem]] — 1 Chronicles 3:1–9; *these were the sons of David*; the reign's two
   cities and two lengths.
 - [[The Sons of Simeon]] — 1 Chronicles 4:31; *These were their cities until David's reign*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:31; sets the Levitical choirs over *the service
+  of song in Yahweh's house, after the ark came to rest there*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

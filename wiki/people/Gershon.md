@@ -63,12 +63,19 @@ His sons take the tabernacle after Judah's camp has gone, alongside Merari's son
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1
+### In 1 Chronicles 6:1–48
 
 Named first of *The sons of Levi: Gershon, Kohath, and Merari* (6:1) at the opening of the
-high-priestly genealogy, keeping the Pentateuch spelling *Gershon* before 6:16 switches to *Gershom*
-for the Levitical clans and Asaph's line. See [[The High Priests from Levi to the Exile]]. Source:
-stored WEB 1 Chronicles 6:1, 16.
+high-priestly genealogy, keeping the Pentateuch spelling *Gershon* before 6:16, 20, and 43 switch
+to *Gershom* (distinct from Moses' son [[Gershom]]). Verses 16–17 repeat his two sons *Libni and
+Shimei* (matching Exodus 6:17; Numbers 3:18; against *Ladan* in 1 Chronicles 23:7), verses 20–21
+trace a seven-name descending line through *Libni*, and verses 39–43 trace [[Asaph (son of Berechiah)]]
+*who stood on his right hand* fifteen names back to *Gershom, the son of Levi* — omitting *Libni*
+and placing *Shimei* between *Jahath* and *Zimmah*, alongside shifted intermediate names
+(*Joah*/*Ethan*, *Iddo*/*Adaiah*, *Jeatherai*/*Ethni*; internal tension recorded without
+harmonizing). See [[The High Priests from Levi to the Exile]], [[The Levites and the Singers]], and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1, 16–21, 39–43; 23:7.
 
 ## Timeline / key events
 
@@ -79,7 +86,8 @@ stored WEB 1 Chronicles 6:1, 16.
 - Numbers 3:17–26 — the Gershonite house and its charge over the tabernacle's fabric, [[The Levites and the Firstborn Counted]]
 - Numbers 4:21–28, 38–41 — 2,630 working men carry the fabric, under Ithamar. [[The Service of Kohath, Gershon, and Merari]]
 - Numbers 7:7 — Gershonites given two wagons and four oxen. [[The Offerings of the Twelve Princes]]
-- 1 Chronicles 6:39–43 — Asaph's descent traced to him
+- 1 Chronicles 6:16–21, 39–43 — spelled *Gershom*; Libni and Shimei listed, descending line given,
+  and [[Asaph (son of Berechiah)]]'s right-hand choir traced to him — [[The Levites and the Singers]]
 - Numbers 10:17 — His sons carry the tabernacle, ahead of Reuben's camp. [[The March from Sinai]]
 
 ## Appears in
@@ -98,6 +106,8 @@ stored WEB 1 Chronicles 6:1, 16.
 - [[The March from Sinai]] — Numbers 10:17; his sons carry the structure, second in the column.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1; named first of Levi's three sons
   with the Torah spelling *Gershon* (shifted to *Gershom* at 6:16).
+- [[The Levites and the Singers]] — 1 Chronicles 6:16–17, 20, 43; spelled *Gershom*; father of
+  *Libni and Shimei*; ancestor of [[Asaph (son of Berechiah)]] on Heman's right hand.
 
 ## Related people
 
@@ -106,6 +116,7 @@ stored WEB 1 Chronicles 6:1, 16.
 - [[Jacob]] — his grandfather
 - [[Eliasaph (son of Lael)]] — prince of his house (Numbers 3:24)
 - [[Ithamar]] — the priest over his house (Numbers 4:28)
+- [[Asaph (son of Berechiah)]] — Gershonite chief singer under David (1 Chronicles 6:39–43)
 
 ## Themes associated
 

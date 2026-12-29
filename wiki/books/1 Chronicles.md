@@ -215,6 +215,29 @@ Nehemiah 11:11 (*Meshullam*, *Meraioth*, *Azariah* vs. *Seraiah*) are explicitly
 [[Two Captive Heirs - Jeconiah and Jehozadak in 1 Chronicles 3 and 6]], and
 [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]].
 
+[[The Levites and the Singers]] (6:16–48; WLC 6:1–33) immediately restarts Levi's register with
+*Gershom, Kohath, and Merari* (shifting 6:1's *Gershon* to *Gershom*) and the eight founding clans
+of Exodus 6:16–19 and Numbers 3:17–20, follows three descending tribal lines (6:20–30), pivots on
+[[David]] setting the Levites *over the service of song in Yahweh's house, after the ark came to
+rest there* *until Solomon had built Yahweh's house in Jerusalem* (6:31–32 — returning *Yahweh* in
+worship after 6:15's exile judgment), and arranges the three wilderness carrying houses into
+symmetrical liturgical choirs: Kohathite [[Heman (son of Joel)]] at the center (son of Joel, son of
+Samuel, through [[Korah (son of Izhar)]] back twenty-two names to *Levi, the son of Israel*,
+6:33–38), Gershonite [[Asaph (son of Berechiah)]] *on his right hand* (6:39–43), and Merarite
+[[Ethan (son of Kishi)]] *on the left hand* (6:44–47), closing on *all the service of the
+tabernacle of God's house* (6:48). Internal and external tensions are explicitly flagged without
+harmonizing: *Amminadab* replacing [[Izhar]] at 6:22 against 6:18, 37–38; Exodus 6:24's Korahite
+brothers turned into linear chains; descending vs. ascending divergences across all three houses
+(*Libni*/*Shimei*, *Uriel*–*Shaul* vs. *Zephaniah*–*Joel*, *Mahli* as brother vs. son of *Mushi*,
+and unequal generation counts); Samuel as Kohathite Levite against 1 Samuel 1:1's *an Ephraimite*;
+*Ethan*/*Kishi* against *Kushaiah* (15:17) and *Jeduthun* (16:41–42; 25:1–6); and the singers Heman
+and Ethan kept distinct from [[Heman (the Ezrahite)]] and [[Ethan (the Ezrahite)]] (1 Kings 4:31;
+1 Chronicles 2:6; Psalms 88–89). See
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]],
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]], and
+[[Korah Died but His Sons Lived - Numbers 16 and 26]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -261,7 +284,7 @@ merge, or reorder them freely.
 - [x] [[The Sons of Simeon]] — 1 Chronicles 4:24–43
 - [x] [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1–26
 - [x] [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1–15
-- [ ] The Levites and the Singers — 1 Chronicles 6:16–48
+- [x] [[The Levites and the Singers]] — 1 Chronicles 6:16–48
 - [ ] The Sons of Aaron and Their Cities — 1 Chronicles 6:49–81
 - [ ] Issachar, Benjamin, Naphtali, and Manasseh — 1 Chronicles 7:1–19
 - [ ] Ephraim and Asher — 1 Chronicles 7:20–40
@@ -377,6 +400,10 @@ merge, or reorder them freely.
 - [[Judgment]], [[Providence]], and [[The Names of God]] (6:15) — *Yahweh* returns after 159 verses (second occurrence
   in 1 Chronicles after 2:3, both in judgment) as the direct agent of exile (*when Yahweh carried Judah and Jerusalem
   away by the hand of Nebuchadnezzar*)
+- [[Praise and Song]], [[Priesthood]], and [[The Dwelling of God]] (6:16–48) — *after the ark came to rest*, David
+  sets the three Levitical houses over *the service of song in Yahweh's house* (Heman center, Asaph right, Ethan
+  left) before the tabernacle *until Solomon had built Yahweh's house in Jerusalem*, with *Yahweh* appearing twice in
+  worship (6:31–32) and *the tabernacle of God's house* (6:48)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -484,6 +511,12 @@ merge, or reorder them freely.
   gloss on the second *Azariah* flagged) to Jehozadak's captivity (6:8–15)
 - [[Solomon]] and [[Nebuchadnezzar]] — the builder of the house in Jerusalem (6:10) and Yahweh's hand in carrying Judah
   and Jerusalem into captivity (6:15)
+- [[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] — David's three chief Levitical
+  singers stationed at center (Kohath), right hand (Gershom), and left hand (Merari) (6:31–47; kept distinct from
+  [[Heman (the Ezrahite)]] and [[Ethan (the Ezrahite)]])
+- [[Korah (son of Izhar)]], [[Elkanah (father of Samuel)]], [[Samuel]], [[Joel (son of Samuel)]], and
+  [[Abijah (son of Samuel)]] — placed in Kohath's Korahite line leading to Heman the singer (6:22–28, 33–38;
+  Ephraimite-or-Levite tension flagged)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -522,5 +555,6 @@ merge, or reorder them freely.
 - [[Aroer]], [[Nebo (city)]], [[Baal Meon]], [[The Euphrates]], [[Gilead]], [[Bashan]], [[Salecah]], [[Sharon]] (its
   Transjordanian suburbs), [[Hermon]] (*Baal Hermon, Senir, and Mount Hermon*), [[Assyria]], [[Halah]], [[Habor]],
   *Hara* (hapax), and [[Gozan]] (*the river of Gozan*) — the eastern tribes' pasturelands and Assyrian exile (5:6–26)
-- [[Jerusalem]] — the sole place named in 6:1–15, anchoring both *the house that Solomon built in Jerusalem* (6:10) and
-  *when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar* (6:15)
+- [[Jerusalem]] — the sole place named in 6:1–48, anchoring *the house that Solomon built in Jerusalem* (6:10),
+  Yahweh's exile judgment (*carried Judah and Jerusalem away*, 6:15), and the temple goal of the Levitical singers
+  (*until Solomon had built Yahweh's house in Jerusalem*, 6:32)

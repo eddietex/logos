@@ -18,9 +18,9 @@ Abijah apart from his brother. See [[Israel Asks for a King]] and
 **Name.** *ʾĂḇiyyâ* (WLC), commonly glossed *my father is Yahweh* (a conventional gloss, not verified here).
 In the WLC files searched (Genesis through 2 Kings, Ruth, Psalms) the name occurs here and at 1 Kings 14:1,
 of a son of Jeroboam; this page is qualified by his father so that later Abijahs do not collide with it.
-1 Chronicles 6:28 names him second after Joel (WEB checked at bible-api.com, 2026-11-17; not yet ingested).
-
-Source: stored WEB 1 Samuel 8:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
+[[The Levites and the Singers]] (1 Chronicles 6:28, now ingested) names him second after Joel in
+Samuel's Kohathite register (*the firstborn, Joel, and the second, Abijah*), without mentioning the
+corruption of 1 Samuel 8:3. Source: stored WEB 1 Samuel 8:1–5; 1 Chronicles 6:28. Hebrew WLC (OpenScriptures morphhb), 2026-11-17.
 
 ## Timeline / key events
 
@@ -30,6 +30,7 @@ Source: stored WEB 1 Samuel 8:1–5. Hebrew WLC (OpenScriptures morphhb), 2026-1
 ## Appears in
 - [[Israel Asks for a King]] — 1 Samuel 8:2–5.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:2; not named; *my sons are with you*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:28; Samuel's second son in Kohath's register.
 
 ## Related people
 - [[Samuel]] — his father

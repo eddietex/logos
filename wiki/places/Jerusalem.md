@@ -624,14 +624,16 @@ book is set at Riblah, Mizpah, and Babylon (25:20–30, the last two pericopes s
 [[The Wall of Jerusalem Broken Down - 2 Kings 14.13, 25.10, and Nehemiah 1.3]]. Source: stored WEB 1 Kings 3:1; 2 Kings
 25:8–25. WEB Jeremiah 1:15; 52:13–14 checked at bible-api.com (`translation=web`), 2026-12-14. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
-### *The house that Solomon built in Jerusalem* and the exile — 1 Chronicles 6:10, 15
+### *The house that Solomon built in Jerusalem* and the exile — 1 Chronicles 6:10, 15, 32
 
-Jerusalem is the sole place named in Levi's high-priestly genealogy, and it supplies both of the
-passage's historical anchors: first as the site of First Temple worship (*who executed the priest's
-office in the house that Solomon built in Jerusalem*, 6:10), and then paired with Judah as the
-object of Yahweh's exile judgment (*when Yahweh carried Judah and Jerusalem away by the hand of
-Nebuchadnezzar*, 6:15). See [[The High Priests from Levi to the Exile]]. Source: stored WEB
-1 Chronicles 6:10, 15.
+Jerusalem is the sole place named in both Levi's high-priestly genealogy (6:1–15) and the Levitical
+singers' register (6:16–48). In 6:1–15 it supplies both historical anchors: First Temple worship
+(*who executed the priest's office in the house that Solomon built in Jerusalem*, 6:10) and
+Yahweh's exile judgment (*when Yahweh carried Judah and Jerusalem away by the hand of
+Nebuchadnezzar*, 6:15). In 6:32 it again marks the temple goal of David's Levitical singers: *They
+ministered with song before the tabernacle of the Tent of Meeting, until Solomon had built Yahweh's
+house in Jerusalem*. See [[The High Priests from Levi to the Exile]] and
+[[The Levites and the Singers]]. Source: stored WEB 1 Chronicles 6:10, 15, 32.
 
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
@@ -744,6 +746,8 @@ Nebuchadnezzar*, 6:15). See [[The High Priests from Levi to the Exile]]. Source:
   and thirteen sons.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10, 15; *the house that Solomon built
   in Jerusalem*, and *when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar*.
+- [[The Levites and the Singers]] — 1 Chronicles 6:32; *until Solomon had built Yahweh's house in
+  Jerusalem*, anchoring the Levitical singers' transition from tabernacle to temple.
 
 ## Related places
 

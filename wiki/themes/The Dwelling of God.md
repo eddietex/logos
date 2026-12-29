@@ -1046,6 +1046,17 @@ priest's office* (6:10). Chronicles joins the permanent Eleazarite priesthood di
 house before closing five verses later on Yahweh's deportation of Judah and Jerusalem (6:15). See
 [[The High Priests from Levi to the Exile]]. Source: stored WEB 1 Chronicles 6:10, 15.
 
+### *After the ark came to rest* — 1 Chronicles 6:31–32, 48
+
+Chronicles marks the transition from mobile tabernacle to permanent temple inside Levi's genealogy
+itself: David appoints the singers over *the service of song in Yahweh's house, after the ark came
+to rest there*, and they minister *before the tabernacle of the Tent of Meeting, until Solomon had
+built Yahweh's house in Jerusalem* (6:31–32), while the wider Levites serve *the tabernacle of
+God's house* (6:48). Portable carrying yields to settled liturgical praise. See
+[[The Levites and the Singers]] and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:31–32, 48.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1240,6 +1251,9 @@ house before closing five verses later on Yahweh's deportation of Judah and Jeru
 - [[The Temple Burned]] — 2 Kings 25:9, 13–17; *He burned Yahweh's house*; the bronze broken up and the vessels taken.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:10; *in the house that Solomon built
   in Jerusalem*, the sole structural anchor of the pre-exilic high-priestly chain.
+- [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 48; *after the ark came to rest*,
+  ministering *before the tabernacle of the Tent of Meeting, until Solomon had built Yahweh's house
+  in Jerusalem*, and *the tabernacle of God's house*.
 
 ## Related themes
 

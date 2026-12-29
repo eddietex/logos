@@ -62,11 +62,16 @@ His sons take the tabernacle after Judah's camp has gone, alongside Gershon's so
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1
+### In 1 Chronicles 6:1–48
 
-Named third of *The sons of Levi: Gershon, Kohath, and Merari* (6:1) at the opening of Levi's
-high-priestly register. See [[The High Priests from Levi to the Exile]]. Source: stored WEB
-1 Chronicles 6:1.
+Named third of *The sons of Levi* (6:1, 16) and father of *Mahli and Mushi* (6:19). Verses 29–30
+give a seven-name descending line through *Mahli* (*Libni, Shimei, Uzzah, Shimea, Haggiah, Asaiah*),
+while verses 44–47 trace left-hand chief singer [[Ethan (son of Kishi)]] fourteen names back to
+*Mahli, the son of Mushi, the son of Merari, the son of Levi* — making *Mahli* a son of *Mushi*
+rather than his brother as in 6:19 (compare 1 Chronicles 23:21, 23; flagged without harmonizing).
+See [[The High Priests from Levi to the Exile]], [[The Levites and the Singers]], and
+[[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
+Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47; 23:21, 23.
 
 ## Timeline / key events
 
@@ -76,7 +81,9 @@ high-priestly register. See [[The High Priests from Levi to the Exile]]. Source:
 - Numbers 3:33–37 · 4:29–33 · 7:8 — the Merarite house and its charge over the tabernacle's frame, [[The Levites and the Firstborn Counted]]
 - Numbers 4:29–33, 42–45 — 3,200 working men carry the frame, under Ithamar. [[The Service of Kohath, Gershon, and Merari]]
 - Numbers 7:8 — Merarites given four wagons and eight oxen. [[The Offerings of the Twelve Princes]]
-- 1 Chronicles 6:44–47 — Ethan's descent traced to him
+- 1 Chronicles 6:16, 19, 29–30, 44–47 — Mahli and Mushi listed, descending Mahli register given,
+  and left-hand chief singer [[Ethan (son of Kishi)]] traced to him through Mushi —
+  [[The Levites and the Singers]]
 - Numbers 10:17 — His sons carry the tabernacle, ahead of Reuben's camp. [[The March from Sinai]]
 
 ## Appears in
@@ -95,6 +102,8 @@ high-priestly register. See [[The High Priests from Levi to the Exile]]. Source:
 - [[The March from Sinai]] — Numbers 10:17; his sons carry the structure, second in the column.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:1; third of Levi's three sons at the
   head of chapter 6.
+- [[The Levites and the Singers]] — 1 Chronicles 6:16, 19, 29, 44, 47; father of *Mahli and Mushi*;
+  ancestor of left-hand chief singer [[Ethan (son of Kishi)]].
 
 ## Related people
 
@@ -103,6 +112,7 @@ high-priestly register. See [[The High Priests from Levi to the Exile]]. Source:
 - [[Jacob]] — his grandfather
 - [[Zuriel (son of Abihail)]] — prince of his house (Numbers 3:35)
 - [[Ithamar]] — the priest over his house (Numbers 4:33)
+- [[Ethan (son of Kishi)]] — Merarite chief singer under David (1 Chronicles 6:44–47)
 
 ## Themes associated
 
