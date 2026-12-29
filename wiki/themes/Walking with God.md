@@ -524,6 +524,9 @@ covenant*. See [[Josiah's Reform]]. Source: stored WEB 2 Kings 22:2; 23:3.
 - [[Amon King of Judah]] — 2 Kings 21:21–22; *walked in all the ways that his father walked in*; *didn't walk in the way of Yahweh*.
 - [[The Book of the Law Found]] — 2 Kings 22:2; *walked in all the way of David his father, and didn't turn away to the right hand or to the left*.
 - [[Josiah's Reform]] — 2 Kings 23:3; *to walk after Yahweh … with all his heart, and all his soul*.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:5–6; Yahweh has *gone from tent to tent, and from
+  one tent to another. In all places in which I have walked with all Israel* (sole *walked* in 1
+  Chronicles, reversing the usual metaphor so God walks alongside Israel).
 
 ## Related themes
 

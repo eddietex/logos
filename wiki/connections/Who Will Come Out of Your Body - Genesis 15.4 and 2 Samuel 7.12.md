@@ -13,6 +13,7 @@ tags: [connection]
   your offspring after you* (*wahăqimōṯî … ûḇên zarʿăḵā ʾaḥărêḵā*) (stored WEB; WLC)
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12** — *I will set up your offspring after you, who will proceed out of
   your body* (*wahăqîmōṯî ʾeṯ-zarʿăḵā ʾaḥărêḵā ʾăšer yēṣēʾ mimmēʿêḵā*) (stored WEB; WLC)
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:11** — *I will set up your offspring after you, who will be of your sons* (dropping the *proceed out of your body* idiom, stored WEB)
 - [[Ziba and Shimei]] — **2 Samuel 16:11** *(stored WEB)* — *my son, who came out of my bowels, seeks my life* (*bənî
   ʾăšer-yāṣāʾ mimmēʿay*, WLC)
 - **Acts 2:30** *(not yet ingested; WEB checked)* — *God had sworn with an oath to him that of the fruit of his body …
@@ -61,3 +62,12 @@ imperfect, *who will come out*, and joined to *seeks my life*, the words David u
 says it to refuse Abishai's request to kill Shimei: if the son of the promise's phrase seeks his life, a Benjamite's
 curse is a small thing. See [[Ziba and Shimei]]. Source: stored WEB 1 Samuel 20:1; 22:23; 2 Samuel 7:12; 16:11. Hebrew
 WLC, 2026-12-09.
+
+### 1 Chronicles 17:11 now ingested
+
+In [[Nathan's Oracle to David]], Chronicles keeps *I will set up your offspring after you* (second
+of only two *offspring* uses in stored WEB 1 Chronicles, after 16:13) but replaces Genesis 15:4's
+and 2 Samuel 7:12's bodily idiom (*who will proceed out of your body*) with *who will be of your
+sons* (17:11) — aligning the oracle with David's already-born Jerusalem sons (3:5; 14:4) rather
+than a son yet to be conceived. Source: stored WEB 1 Chronicles 3:5; 14:4; 16:13; 17:11; 2 Samuel
+7:12.

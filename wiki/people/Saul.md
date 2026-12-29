@@ -734,9 +734,9 @@ Nathan's oracle names him as the measure of what will not happen to David's heir
 from him, as I took it from Saul, whom I put away before you* (7:15). The verb, *sûr*, three times in the verse, is the
 one used when *Yahweh's Spirit departed from Saul* (1 Samuel 16:14), when *Yahweh … had departed from Saul* (18:12), and
 in Saul's own *God has departed from me* (28:15) (WLC). Chronicles does not name him: *as I took it from him that was
-before you* (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
+before you* (1 Chronicles 17:13, [[Nathan's Oracle to David]]). See [[Yahweh's Covenant with David]] and
 [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]. Source: stored WEB 1 Samuel 16:14; 18:12;
-28:15–16; 2 Samuel 7:15. WEB 1 Chronicles 17:13 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+28:15–16; 2 Samuel 7:15; 1 Chronicles 17:13. Hebrew WLC, 2026-12-01.
 
 ### *Any who is left of Saul's house* — 2 Samuel 9:1–13
 

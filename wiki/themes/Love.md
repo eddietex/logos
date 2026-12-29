@@ -1022,6 +1022,10 @@ Source: stored WEB Ruth 1:14–16; 1 Kings 19:18–21. WEB Luke 9:61–62 checke
   [[Jeduthun]], and the chosen singers stationed at Gibeon *to give thanks to Yahweh, because his
   loving kindness endures forever* (second of only three *loving kindness* occurrences in 1
   Chronicles, echoing 16:34 across Israel's two sanctuaries).
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:13; *I will not take my loving kindness away
+  from him, as I took it from him that was before you* (third and final *loving kindness* in 1
+  Chronicles, carrying 16:34, 41's sanctuary refrain straight into the dynastic promise without
+  2 Samuel 7:14's chastening clause or Saul's name).
 
 ## Related themes
 

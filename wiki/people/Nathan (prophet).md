@@ -95,6 +95,26 @@ and no word of Yahweh is given. The prophet who promised David an heir (2 Samuel
 present when he is made king. See [[Solomon Anointed at Gihon]]. Source: stored WEB 1 Kings 1:32–45; 2 Samuel 7:12;
 12:25.
 
+### *The word of God came to Nathan* — 1 Chronicles 17:1–15
+
+Nathan enters 1 Chronicles here without introduction as *Nathan the prophet* (17:1 — the first of
+only two singular *prophet* occurrences in 1 Chronicles, ahead of *the history of Nathan the
+prophet* in 29:29; the four earlier *Nathan* mentions in 2:36; 3:5; 11:38; 14:4 belong to other
+men). Answering [[David]]'s contrast between his cedar house and *the ark of Yahweh's covenant*
+in a tent, Nathan drops 2 Samuel 7:3's *Go* and shifts the divine name: *Do all that is in your
+heart; for God is with you* (17:2). *That same night, the word of God came to Nathan* (17:3 —
+sole occurrence of *the word of God* in 1 Chronicles, replacing 2 Samuel 7:4's *Yahweh's word*),
+delivering a flat prohibition (*You shall not build me a house to dwell in*, 17:4) and the
+reshaped dynastic promise climaxing in *I will settle him in my house and in my kingdom forever*
+(17:14, omitting 2 Samuel 7:14's chastening rod and Saul's name). Nathan delivers every word
+*according to all this vision* (17:15 — sole *vision* in 1 Chronicles, WLC *ḥāzôn* vs. 2 Samuel
+7:17's *ḥizzāyôn*). Because Chronicles omits Bathsheba, Uriah, and Adonijah's succession crisis,
+17:1–15 is Nathan's only narrative scene in 1 Chronicles before his record is cited at 29:29. See
+[[Nathan's Oracle to David]],
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]], and
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
+Source: stored WEB 1 Chronicles 2:36; 3:5; 11:38; 14:4; 17:1–15; 29:29; 2 Samuel 7:1–17.
+
 ### What is still ahead
 
 Jonathan's report has him and Zadok *anointed him king in Gihon* (1 Kings 1:45), with a plural verb, where the narrator
@@ -124,6 +144,9 @@ minister, the king's friend*. **Not decided** whether their father is the prophe
   me'?* — 1 Kings 1:11–27, [[Nathan and Bathsheba Before David]].
 - Called back; named with Zadok to anoint Solomon; goes down to Gihon — 1 Kings 1:32–40, [[Solomon Anointed at Gihon]].
 - Reported as anointing Solomon with Zadok — 1 Kings 1:44–45, [[Adonijah Takes Hold of the Altar]].
+- First appearance in Chronicles: answers David *Do all that is in your heart; for God is with
+  you*, receives *the word of God* that same night, and delivers *all this vision* — 1 Chronicles
+  17:1–15, [[Nathan's Oracle to David]].
 
 ## Appears in
 
@@ -146,6 +169,9 @@ minister, the king's friend*. **Not decided** whether their father is the prophe
   have anointed him*.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:5; *the son of Nathan*, twice; this Nathan or David's son.
 - [[Have You Killed and Also Taken Possession - David and Uriah, Ahab and Naboth]]
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–3, 15; *Nathan the prophet* (first appearance in
+  1 Chronicles, first of two singular *prophet* uses); *Do all that is in your heart; for God is
+  with you*; sole *word of God* and sole *vision* in 1 Chronicles.
 
 ## Related people
 

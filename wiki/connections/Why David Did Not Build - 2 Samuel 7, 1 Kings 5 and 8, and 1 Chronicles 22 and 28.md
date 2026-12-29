@@ -9,6 +9,7 @@ tags: [connection]
 
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:1–13** — *Should you build me a house for me to dwell in? … He will
   build a house for my name* (stored WEB)
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:1–12** — *You shall not build me a house to dwell in … He will build me a house* (stored WEB)
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:3–5** (stored WEB) — Solomon to Hiram: *David my father could not build a house for
   the name of Yahweh his God because of the wars which were around him on every side*
 - [[The Ark Brought into the Temple]] — **1 Kings 8:17–19** (stored WEB) — Solomon at the dedication: *you did well that it was in your
@@ -87,3 +88,15 @@ adversary*, the noun chapter 11 will use when *Yahweh raised up an adversary to 
 Nathan's *He will build a house for my name* (2 Samuel 7:13) with the article added — *the house* — and introduced by
 *as Yahweh spoke to David my father*. See [[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB 2 Samuel
 7:1, 13; 1 Kings 5:3–5; 11:14. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 17:1–12 now ingested
+
+In [[Nathan's Oracle to David]], Chronicles turns 2 Samuel 7:5's rhetorical question (*Should you
+build me a house for me to dwell in?*) into a flat prohibition (*You shall not build me a house to
+dwell in*, 17:4), yet gives the **same non-moral rationale** as Samuel: Yahweh has never lived in
+a house, has moved *from tent to tent*, and never asked Israel's *judges* for a cedar house
+(17:5–6). No bloodshed or warfare disqualification appears anywhere in Nathan's oracle — making
+the internal tension within 1 Chronicles sharper when David later quotes *Yahweh's word* / *God*
+as barring him *because you have shed much blood on the earth in my sight* / *because you are a
+man of war, and have shed blood* (22:8; 28:3, stored WEB). Both speeches stand in the same book
+without harmonizing. Source: stored WEB 1 Chronicles 17:1–12; 22:8; 28:3; 2 Samuel 7:1–13.

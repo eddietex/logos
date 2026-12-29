@@ -44520,3 +44520,96 @@ Exodus 29:38–42; Numbers 10:8; 28:1–8; Deuteronomy 12:5, 13–14; Joshua 19:
 [[The Ark Brought into the Temple - 1 Kings 8.1-21 and 2 Chronicles 5.2-6.11]], and [[Jeduthun]].
 WLC was not newly consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 17.1-15 — Nathan's Oracle to David
+
+Unattended run (`/ingest auto`). Target resolved mechanically from `wiki/books/index.md`
+(`1 Chronicles`, in-progress) and `wiki/books/1 Chronicles.md` (next unchecked box: `Nathan's
+Oracle to David — 1 Chronicles 17:1–15`). Raw WEB text already present in
+`raw/bible/1 Chronicles.md` (WEB and WLC verse numbering match across chapter 17; 15 verses
+parallel 2 Samuel 7:1–17's 17 verses by merging 7:1–2 into 17:1 without the rest clause and
+merging 7:14–15 into 17:13 without the chastening clause).
+
+Pages created (2):
+- Passage: [[Nathan's Oracle to David]] (`wiki/passages/1 Chronicles/Nathan's Oracle to David.md`)
+- Connection (1):
+  [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]]
+
+Pages revised:
+- Book: [[1 Chronicles]] (32 / 52 checked, overview, key themes, key people, key places)
+- Passage (1): [[Yahweh's Covenant with David]] (cross-reference updated from *not yet ingested*)
+- Connections (14):
+  [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]],
+  [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+  [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+  [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+  [[The Rod of Discipline - Proverbs 13.24 and the Father's Correction]],
+  [[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]],
+  [[Prince over My People - Nagid from Saul to Hezekiah]],
+  [[Who Will Come Out of Your Body - Genesis 15.4 and 2 Samuel 7.12]],
+  [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]],
+  [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]],
+  [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+  [[Established King over Israel - Saul, David, and Solomon]],
+  [[A Name for Ourselves and a Great Name]], and
+  [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]
+- People (5): [[David]], [[Nathan (prophet)]], [[God]], plus existing Samuel-parallel notes
+  updated on [[Saul]] and [[Solomon]] (both explicitly kept as unnamed references in 17:1–15)
+- Places (1): [[Egypt]] (existing 2 Samuel 7:6 omission note linked to [[Nathan's Oracle to David]];
+  zero geographical place names appear in 17:1–15)
+- Themes (15): [[Kingship and Empire]], [[The Dwelling of God]], [[Covenant]],
+  [[Prophecy and Vision]], [[Adoption]], [[Love]], [[Favor and Grace]], [[Call and Election]],
+  [[Names and Naming]], [[Land and Sojourning]], [[Walking with God]], [[War]],
+  [[Life and Death]], [[Burial and the Grave]] (existing 17:11 comparison linked), and
+  [[The Names of God]]
+- Indexes: `wiki/books/index.md` (32 / 52), `wiki/people/People Index A-E.md`,
+  `wiki/people/People Index N-Z.md`, `wiki/connections/Connections Index D-H.md`,
+  `wiki/connections/Connections Index I-N.md`, `wiki/connections/Connections Index O-S.md`,
+  `wiki/connections/Connections Index T-Z.md`, `wiki/index.md` (716 passages · 722 people · 731
+  places · 88 themes · 1577 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Why David did not build — tent history (17:4–6) vs. bloodshed (22:8; 28:3) vs. wars (1 Kings
+  5:3).** Chronicles hardens 2 Samuel 7:5's rhetorical question into a flat prohibition (*You shall
+  not build me a house to dwell in*, 17:4), yet gives the same non-moral rationale as Samuel
+  (Yahweh moving *from tent to tent, and from one tent to another*, fitting 16:37–42's split
+  sanctuary) without mentioning the abundant bloodshed / *man of war* disqualification David quotes
+  in 22:8 and 28:3.
+- **Unconditional *forever* (17:13–14) vs. Samuel's chastening rod (2 Samuel 7:14) and Chronicles'
+  later *if* (28:7, 9).** Dropping 2 Samuel 7:14's *If he commits iniquity, I will chasten him with
+  the rod of men* removes all mention of royal sin from Nathan's oracle, sharpening the internal
+  contrast with David's conditional charge in 28:7 (*if he continues to do my commandments*) and
+  28:9 (*if you forsake him, he will cast you off forever*).
+- **Rest omitted and shifted to *subdue* (17:1, 10 vs. 2 Samuel 7:1, 11).** Chronicles deletes 2
+  Samuel 7:1's *rest from all his enemies all around* and shifts 7:11's *cause you to rest* to
+  *I will subdue all your enemies* (first of four *subdue*/*subdued* uses, 17:10; 18:1; 20:4;
+  22:18), reserving Deuteronomy 12:10's rest formula for Solomon (22:9, 18).
+- ***In my house and in my kingdom forever* (17:14 vs. 2 Samuel 7:16).** Switching second-person
+  *Your house and your kingdom* to first-person *my house and in my kingdom* (sole *my kingdom* and
+  first two of five *throne* uses in 1 Chronicles) launches Chronicles' *throne of Yahweh* theology
+  (28:5; 29:11, 23; 2 Chronicles 9:8).
+- ***Judges* vs. *tribes* (17:6 vs. 2 Samuel 7:7), *Egypt* omitted (17:5 vs. 2 Samuel 7:6), *Saul*
+  unnamed (*him that was before you*, 17:13), *of your sons* / *go to be with your fathers* (17:11),
+  and *for my name* omitted (17:12).** All preserved alongside Samuel without flattening either
+  text.
+- **Nathan's reversed counsel (17:2–4) and no *covenant* word for the promise.** Nathan's
+  spontaneous *Do all that is in your heart; for God is with you* is reversed *that same night* by
+  *the word of God* (sole in 1 Chronicles) and delivered in full *according to all this vision*
+  (sole *vision*); the oracle uses *covenant* only in 17:1's *ark of Yahweh's covenant* (sixth of
+  nine).
+
+Judgment calls: boundary 17:1–15 and title *Nathan's Oracle to David* kept as planned on
+[[1 Chronicles]] with no title collision. No new person or place pages were required (all named
+figures already have pages, and 17:1–15 names no places). [[Saul]] and [[Solomon]] were updated on
+their existing Samuel-parallel notes without adding named-appearance claims. One new connection
+page was created for Chronicles' *my house and in my kingdom* / *throne of Yahweh* arc, and
+fourteen existing connection pages plus [[Yahweh's Covenant with David]] were updated.
+
+Sources: stored WEB 1 Chronicles 2:36; 3:5; 5:2, 6; 9:33; 10:13; 11:2–3, 9–10, 38; 12:23; 14:1–4;
+15:1, 15, 25–29; 16:1, 22, 34, 37–43; 17:1–27; 18:1; 20:4; 21:12, 30; 22:2, 4, 7–10, 18–19; 23:4;
+26:29; 28:2–9, 18; 29:11, 16, 22–23, 28–29; 2 Samuel 6:20–23; 7:1–17; 23:5; 1 Kings 2:4, 10, 12;
+5:3; 6:12; 9:4–7; 10:9. Verified Hebrew WLC readings and checked WEB 2 Chronicles 9:8 rely on
+previously verified notes in [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]
+and [[The Queen of Sheba's Visit - 1 Kings 10.1-13 and 2 Chronicles 9.1-12]]. WLC was not newly
+consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

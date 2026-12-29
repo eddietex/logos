@@ -748,6 +748,37 @@ Michal's rebuke and childlessness (2 Samuel 6:20b–23). See
 [[The Priests' Trumpets - Numbers 10 from the Camp to the Second Temple]], and
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]].
 
+[[Nathan's Oracle to David]] (17:1–15) is the dynastic centerpiece of David's reign in
+Chronicles, following straight from 16:43's *David returned to bless his house* (without Michal's
+rebuke) into *When David lived in his house* (17:1). Calling [[Nathan (prophet)]] into the book
+for the first time (first of two singular *prophet* occurrences, 17:1; 29:29), David contrasts his
+*house of cedar* with *the ark of Yahweh's covenant* (sixth of nine) sitting *in a tent*; Nathan's
+spontaneous *Do all that is in your heart; for God is with you* (17:2) is reversed *that same
+night* by *the word of God* (sole in 1 Chronicles, 17:3). Reshaping 2 Samuel 7:1–17 across fifteen
+targeted shifts, Chronicles omits 2 Samuel 7:1's *rest* clause (shifting 7:11's *rest* to
+*subdue*, first of four in 1 Chronicles, and reserving rest for Solomon at 22:9, 18), hardens
+7:5's rhetorical question into a flat prohibition (*You shall not build me a house to dwell in*,
+17:4 — still citing Yahweh's mobility *from tent to tent*, fitting 16:37–42's split sanctuary,
+without the bloodshed reason David quotes in 22:8 and 28:3, flagged), omits [[Egypt]] at 17:5
+(zero places named in 17:1–15), reads *judges of Israel* (17:6, matching 17:10 against 2 Samuel
+7:7's *tribes*, flagged), sharpens *make* to *Yahweh will build you a house* (17:10), softens
+*sleep with your fathers* / *proceed out of your body* to *go to be with your fathers* / *of your
+sons* (17:11), drops 2 Samuel 7:14's chastening *rod of men* completely (creating a sharp tension
+with 28:7, 9's *if*, flagged), leaves [[Saul]] unnamed (*him that was before you*, 17:13 — third
+and final *loving kindness* in 1 Chronicles), and pivots 2 Samuel 7:16's *Your house and your
+kingdom* into *I will settle him in my house and in my kingdom forever. His throne will be
+established forever* (17:14 — sole *my kingdom* and first two of five *throne* uses in 1
+Chronicles, launching Chronicles' *throne of Yahweh* theology in 28:5; 29:11, 23; 2 Chronicles
+9:8). Nathan speaks *according to all these words, and according to all this vision* (sole
+*vision*, 17:15). See [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]],
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+[[Taken from Following the Sheep - 1 Samuel 16.11, 2 Samuel 7.8, and Psalm 78.70-72]],
+[[Prince over My People - Nagid from Saul to Hezekiah]], and
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -818,7 +849,7 @@ merge, or reorder them freely.
 - [x] [[The Ark Brought Up with Joy]] — 1 Chronicles 15:25–16:6
 - [x] [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:7–36
 - [x] [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43
-- [ ] Nathan's Oracle to David — 1 Chronicles 17:1–15
+- [x] [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15
 - [ ] David Sits Before Yahweh — 1 Chronicles 17:16–27
 - [ ] David's Victories over the Nations — 1 Chronicles 18:1–17
 - [ ] The Ammonites Shame David's Envoys — 1 Chronicles 19:1–19
@@ -1072,6 +1103,18 @@ merge, or reorder them freely.
   [[Jeduthun]] replacing Ethan with *loving kindness endures forever*, final *trumpets*, sole
   *songs of God*, and Jeduthun's sons at the gate), closing on 2 Samuel 6:19b–20a's dismissal and
   sole *bless his house* without Michal's confrontation
+- [[Kingship and Empire]], [[The Dwelling of God]], [[Covenant]], [[Prophecy and Vision]],
+  [[Adoption]], [[Love]], [[Favor and Grace]], [[Call and Election]], [[Names and Naming]],
+  [[Land and Sojourning]], [[Walking with God]], [[War]], [[Life and Death]], and
+  [[The Names of God]] (17:1–15) — David's cedar house vs. *the ark of Yahweh's covenant* (sixth
+  of nine) in a tent; Nathan's first appearance reversed *that same night* by sole *word of God*
+  (17:3) and delivered as sole *vision* (17:15); flat prohibition *You shall not build me a house
+  to dwell in* (17:4; tent-mobility rationale vs. 22:8; 28:3 bloodshed); *judges of Israel* (17:6)
+  and *sheep pen* / *prince* (17:7); *subdue* replacing *rest* (17:1, 10); *Yahweh will build you
+  a house* (17:10); *go to be with your fathers* and *of your sons* (17:11); father/son promise
+  and final *loving kindness* without 2 Samuel 7:14's chastening rod or Saul's name (17:13); and
+  *I will settle him in my house and in my kingdom forever. His throne will be established
+  forever* (17:14 — sole *my kingdom*, first two of five *throne* uses)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1299,6 +1342,12 @@ merge, or reorder them freely.
   [[Ethan (son of Kishi)]], repeated across 16:41–42, *sons of Jeduthun* at the gate), and
   [[God]] (*Yahweh* 6x, *the songs of God*, 16:37–42) — two-site sanctuary staffing and David's
   return *to bless his house* without Michal (16:37–43)
+- [[David]] (*David my servant* / *my servant David*, only two *my servant* uses in 1 Chronicles),
+  [[Nathan (prophet)]] (first appearance in 1 Chronicles; first of two singular *prophet* uses,
+  17:1, 29:29), and [[God]] (*Yahweh* 4x including second of three *Yahweh of Armies* at 17:7;
+  *God* 2x at 17:2–3 replacing Samuel's *Yahweh*) — dynastic oracle (*my house and in my kingdom*,
+  17:14; [[Saul]] unnamed as *him that was before you*, [[Solomon]] unnamed as *of your sons*,
+  17:1–15)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1408,3 +1457,6 @@ merge, or reorder them freely.
   two positive *high place* uses in 1 Chronicles, hosting Moses' tabernacle, Zadok's continual
   morning/evening burnt offerings, and Heman and Jeduthun's praise while the ark rests in
   Jerusalem)
+- None named in 17:1–15: unlike 2 Samuel 7:6, which names [[Egypt]], 17:5 omits *Egypt* (*since
+  the day that I brought up Israel to this day*), naming only *Israel* as Yahweh's people and *the
+  earth* (17:8); [[Egypt]] returns in David's prayer (17:21).

@@ -22,6 +22,7 @@ tags: [connection]
   above all his house, to appoint me prince over the people of Yahweh, over Israel.* (stored WEB)
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:7** — *I took you from the sheep pen, from following the sheep, to be prince over my people Israel.* (stored WEB)
 - [[Solomon Anointed at Gihon]] — **1 Kings 1:35** — Solomon *prince over Israel and over Judah* (stored WEB)
 - [[Ahijah's Word Against Jeroboam]] — **1 Kings 14:7** — *I exalted you from among the people* (stored WEB)
 - [[Nadab and Baasha of Israel]] — **1 Kings 16:2** — *I exalted you out of the dust* (stored WEB)
@@ -116,10 +117,13 @@ anointed to *save my people out of the hand of the Philistines* (1 Samuel 9:16);
 and this city out of the hand of the king of Assyria* (20:6). Isaiah 38:5 lacks the title. See [[Hezekiah's Illness]].
 Source: stored WEB 2 Kings 20:1–11. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
 
-### 1 Chronicles 11:2 now ingested
+### 1 Chronicles 11:2 and 17:7 now ingested
 
 In [[David Anointed at Hebron and Zion Taken]], *all Israel* expands 2 Samuel 5:2's *prince over
 Israel* to *prince over my people Israel* (11:2) and ties it explicitly to *Yahweh's word by
 Samuel* (11:3) — directly answering Chronicles' own genealogical anticipation in
 [[Reuben, Gad, and the Half-Tribe of Manasseh]], *For Judah prevailed above his brothers, and from
-him came the prince* (5:2). Source: stored WEB 1 Chronicles 5:2; 11:2–3.
+him came the prince* (5:2). In [[Nathan's Oracle to David]] (17:7), Yahweh of Armies speaks the
+same phrase directly to David (*to be prince over my people Israel*, fifth of seven *prince* uses
+in stored WEB 1 Chronicles, ahead of 28:4 and 29:22). Source: stored WEB 1 Chronicles 5:2;
+11:2–3; 17:7; 28:4; 29:22.

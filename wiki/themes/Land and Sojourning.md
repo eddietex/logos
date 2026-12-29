@@ -2107,6 +2107,10 @@ Benjamite houses plus Mikloth's Gibeonite branch settle in [[Jerusalem]] alongsi
   The lot of your inheritance* (sole *land of Canaan* in 1 Chronicles), promised *when you were but
   a few men in number, yes, very few, and foreigners were in it* (first of three *foreigner* uses
   in 1 Chronicles, ahead of 22:2 and 29:15), wandering *from nation to nation*.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:9–10; *I will appoint a place for my people
+  Israel, and will plant them, that they may dwell in their own place, and be moved no more*
+  (sole *plant* in 1 Chronicles), no longer wasted by *the children of wickedness* as from the
+  days of the judges.
 
 ## Related themes
 

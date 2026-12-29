@@ -8,7 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:1–17**
-- **1 Chronicles 17:1–15** *(not yet ingested; WEB checked)* — the same oracle, with Chronicles' differences
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:1–15** — the same oracle, with Chronicles' differences (stored WEB)
+- [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]] — traces 17:14's shift (*my house and in my kingdom*) through 28:5; 29:11, 23; and 2 Chronicles 9:8
 - [[The Ark Brought Up - 2 Samuel 6.12-23 and 1 Chronicles 15-16]] — the chapter before, compared the same way
 - [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] — David's prayer that follows, compared the same
   way
@@ -92,3 +93,20 @@ your father* (6:12). The oracle had an *if* only for chastening (2 Samuel 7:14);
 *if you will walk in my statutes*. See [[The Building of the Temple]] and
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB 2 Samuel 7:13–14; 1 Kings
 6:12.
+
+### 1 Chronicles 17:1–15 now ingested
+
+[[Nathan's Oracle to David]] confirms every divergence in the table above from stored WEB and adds
+book-level context across 1 Chronicles. Placed directly after
+[[Ministers Before the Ark and at Gibeon]] (16:37–43, where David returns *to bless his house*
+without Michal's quarrel while the ark rests in Jerusalem's tent and Moses' tabernacle stands at
+Gibeon), 17:1–5's *ark of Yahweh's covenant is in a tent* (sixth of nine) and *gone from tent to
+tent, and from one tent to another* fit Chronicles' split-sanctuary arrangement. The pass also
+records four book-wide landmarks: *the word of God* (17:3) is a hapax in 1 Chronicles; *I will
+subdue all your enemies* (17:10) opens a four-verse *subdue* arc (17:10; 18:1; 20:4; 22:18) in
+place of *rest*; *loving kindness* (17:13) is the third and final occurrence in 1 Chronicles
+(directly carrying forward 16:34, 41's sanctuary refrain); and *in my house and in my kingdom
+forever* (17:14 — sole *my kingdom* and first two of five *throne* uses) launches Chronicles'
+*throne of Yahweh* theology (28:5; 29:11, 23; 2 Chronicles 9:8). See
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
+Source: stored WEB 1 Chronicles 16:34–43; 17:1–15; 18:1; 20:4; 22:18; 28:5; 29:11, 23.

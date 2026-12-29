@@ -5469,6 +5469,14 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   Israel*, and *give thanks to Yahweh, because his loving kindness endures forever* — first *law*
   and second of three *loving kindness* occurrences in 1 Chronicles) paired with *God* once in
   *the songs of God* (16:42, sole occurrence in 1 Chronicles).
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15; *Yahweh* (4x: *the ark of Yahweh's
+  covenant* [6th of 9], *Yahweh says*, *Yahweh of Armies* [2nd of 3 in 1 Chronicles], *Yahweh
+  will build you a house*) paired with *God* (2x replacing 2 Samuel 7:3–4's *Yahweh*: *God is
+  with you* and sole *the word of God* in 1 Chronicles); prohibits David from building a house to
+  dwell in, recalls walking *from tent to tent*, vows to *subdue* David's enemies and *build* him
+  a house, adopts his heir as son without 2 Samuel 7:14's chastening rod, guarantees unwithdrawn
+  *loving kindness* (3rd and final in 1 Chronicles), and settles him *in my house and in my
+  kingdom forever* (sole *my kingdom* in 1 Chronicles).
 
 ## Related people
 

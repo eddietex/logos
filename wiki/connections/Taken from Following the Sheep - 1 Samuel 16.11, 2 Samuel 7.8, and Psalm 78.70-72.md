@@ -15,6 +15,7 @@ tags: [connection]
 - [[David Anointed at Hebron and Zion Taken]] — **1 Chronicles 11:2** — *Yahweh your God said to you, 'You shall be shepherd of my people Israel, and you shall be prince over my people Israel.'* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:8** — *I took you from the sheep pen, from following the sheep, to be prince over my
   people, over Israel.* (stored WEB)
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:6–7** — *any of the judges of Israel, whom I commanded to be shepherd of my people … I took you from the sheep pen, from following the sheep, to be prince over my people Israel.* (stored WEB)
 - **Psalm 78:70–72** (not yet stored) — *He also chose David his servant, and took him from the sheepfolds; from
   following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his
   inheritance. So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness
@@ -85,11 +86,14 @@ taken from following the sheep to lead; Elisha leaves the oxen to follow. See [[
 7:8; 1 Kings 19:19–21. WEB Amos 7:14–15 checked at bible-api.com, 2026-12-11. Hebrew WLC (OpenScriptures morphhb),
 all 39 files, 2026-12-11.
 
-### 1 Chronicles 11:2 now ingested
+### 1 Chronicles 11:2 and 17:6–7 now ingested
 
 In [[David Anointed at Hebron and Zion Taken]], *all Israel* quotes *Yahweh your God said to you,
 "You shall be shepherd of my people Israel, and you shall be prince over my people Israel"* (11:2)
 and ties it to *Yahweh's word by Samuel* (11:3), even though Chronicles never narrates David
-keeping Jesse's sheep in 1 Samuel 16–17. In stored WEB 1 Chronicles, *shepherd* occurs only here
-(11:2) and in Nathan's oracle (17:6, beside *from the sheep pen, from following the sheep*, 17:7).
-Source: stored WEB 1 Chronicles 11:2–3; 17:6–7.
+keeping Jesse's sheep in 1 Samuel 16–17. In [[Nathan's Oracle to David]] (17:6–7), *shepherd*
+recurs for its second and final time in stored WEB 1 Chronicles (*any of the judges of Israel,
+whom I commanded to be shepherd of my people*), immediately followed by the book's sole *sheep pen*
+(*I took you from the sheep pen, from following the sheep, to be prince over my people Israel*,
+17:7) — grounding 11:2's shepherd-prince title in Yahweh's own voice even without a narrated
+Bethlehem pasture scene. Source: stored WEB 1 Chronicles 11:2–3; 17:6–7.

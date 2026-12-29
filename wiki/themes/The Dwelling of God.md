@@ -1328,6 +1328,12 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
   *high place* uses in 1 Chronicles, staffed by [[Zadok (son of Ahitub)]], [[Heman (son of Joel)]],
   and [[Jeduthun]]). See
   [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]].
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–14; David's *house of cedar* contrasted with
+  *the ark of Yahweh's covenant* in a tent (17:1); flat prohibition *You shall not build me a
+  house to dwell in* (17:4, hardened from 2 Samuel 7:5's question); Yahweh moving *from tent to
+  tent, and from one tent to another* (17:5, fitting 16:37–42's split sanctuary); the son
+  promised *He will build me a house* (17:12) and settled *in my house and in my kingdom forever*
+  (17:14). See [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]].
 
 ## Related themes
 

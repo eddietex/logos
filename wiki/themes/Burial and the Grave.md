@@ -336,7 +336,7 @@ Deuteronomy 21:23 requires. See [[The Murder of Ishbosheth]]. Source: stored WEB
 *Kî yimləʾû yāmêḵā wəšāḵaḇtā ʾeṯ-ʾăḇōṯêḵā* (WLC). The promise of the heir is dated by David's death. *Šāḵaḇ* with
 *fathers* occurs in the WLC files checked at Genesis 47:30 (Jacob) and Deuteronomy 31:16 (Moses), then here; from
 1 Kings 1:21 it becomes the formula for the death of kings, David first (1 Kings 2:10). Chronicles has *go to be with
-your fathers* (1 Chronicles 17:11). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17; Genesis 47:30; Deuteronomy 31:16. Hebrew WLC, 2026-12-01.
+your fathers* (1 Chronicles 17:11, [[Nathan's Oracle to David]]). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17; 1 Chronicles 17:11; Genesis 47:30; Deuteronomy 31:16. Hebrew WLC, 2026-12-01.
 
 ### *Buried in the tomb of his father* — 2 Samuel 17:23
 

@@ -2157,6 +2157,10 @@ WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:8–16; two Philistine raids in
   the valley of Rephaim, David going *out against them*, frontal breach at Baal Perazim, tactical
   mulberry-tree ambush when *God has gone out before you*, and pursuit *from Gibeon even to Gezer*.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:8, 10; *have cut off all your enemies from before
+  you* and *I will subdue all your enemies* (replacing 2 Samuel 7:11's *cause you to rest*, first
+  of four *subdue*/*subdued* uses in 1 Chronicles ahead of 18:1; 20:4; 22:18, while omitting
+  2 Samuel 7:1's *rest from all his enemies all around*).
 
 ## Related themes
 

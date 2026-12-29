@@ -767,6 +767,10 @@ WEB Deuteronomy 10:8; 18:5; 21:5; 1 Chronicles 9:22; 15:2; 23:13.
 - [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:41; *Heman and Jeduthun, and the
   rest who were chosen, who were mentioned by name* (fourth and final *mentioned by name* in 1
   Chronicles) appointed for continual thanksgiving at Gibeon's tabernacle.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:4–7, 11; *David my servant* / *my servant David*
+  (only two *my servant* uses in 1 Chronicles), taken *from the sheep pen, from following the
+  sheep, to be prince over my people Israel* (sole *sheep pen*, paired with *judges* commanded
+  *to be shepherd of my people*), and promised an unnamed heir *who will be of your sons*.
 
 ## Related themes
 

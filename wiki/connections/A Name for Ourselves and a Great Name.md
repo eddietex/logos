@@ -17,6 +17,7 @@ tags: [connection]
   [[A Strong Tower]]
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:9** — *"I will make you a great name, like the name of the great ones who are in the
   earth"*, said to David.
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:8** — *"I will make you a name, like the name of the great ones who are in the earth"* (dropping *great* before *name*, stored WEB).
 - **Isaiah 56:5** — to the eunuchs, *"an everlasting name that will not be cut off"*.
 - **Philippians 2:6–11** — one who did not consider equality with God something to be grasped, and is
   given *"the name which is above every name"*.
@@ -117,3 +118,12 @@ earned a reputation*), *ʿāśâ* and *šēm* as in *let's make a name for ourse
 refrain is *Yahweh gave victory to David wherever he went* (8:6, 14). The narrator puts the two side by side and does not
 reconcile them; the name David makes is the one Yahweh promised to make. See [[David's Victories and Officials]].
 Source: stored WEB Genesis 11:4; 2 Samuel 7:9; 8:6, 13–14. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+
+### 1 Chronicles 17:8 now ingested
+
+In [[Nathan's Oracle to David]], Chronicles drops the adjective *great* from 2 Samuel 7:9's
+*a great name*, reading *I will make you a name, like the name of the great ones who are in the
+earth* (17:8 — sole occurrence of *great ones* in stored WEB 1 Chronicles), and likewise drops
+*for my name* from 17:12 (*He will build me a house*), reserving *for my name* for David's own
+speeches about the temple in 22:7, 8, 10, 19; 28:3; 29:16. Source: stored WEB 2 Samuel 7:9, 13;
+1 Chronicles 17:8, 12; 22:7–10, 19; 28:3; 29:16.

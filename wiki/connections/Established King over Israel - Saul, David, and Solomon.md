@@ -18,6 +18,7 @@ tags: [connection]
   Israel's sake.* Stored WEB.
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12–16** (stored WEB) — *I will establish his kingdom … I will establish the throne of
   his kingdom forever … Your throne will be established forever.*
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:11–12, 14** (stored WEB) — *I will establish his kingdom … I will establish his throne forever … I will settle him in my house and in my kingdom forever. His throne will be established forever.*
 - [[David's Charge to Solomon]] — **1 Kings 2:12** (stored WEB); **2:24** ([[The Death of Adonijah]]); **2:45–46** ([[The Death of Shimei]]) — *his kingdom was firmly established* … *Yahweh lives,
   who has established me* … *the throne of David shall be established before Yahweh forever* … *The kingdom was
   established in the hand of Solomon.*
@@ -104,3 +105,13 @@ kingdom* to passive *for his kingdom was exalted on high* — the first of only 
 *exalted* in stored WEB 1 Chronicles, answered at the book's close when David returns both nouns to
 God: *Yours is the kingdom, Yahweh, and you are exalted as head above all* (29:11). Source: stored
 WEB 2 Samuel 5:12; 1 Chronicles 14:2, 10, 17; 29:11.
+
+### 1 Chronicles 17:11–14 now ingested
+
+[[Nathan's Oracle to David]] carries *establish* forward from 14:2 across three verses for
+David's unnamed heir — *I will establish his kingdom* (17:11), *I will establish his throne
+forever* (17:12), and *His throne will be established forever* (17:14) — while shifting 2 Samuel
+7:16's *Your house and your kingdom will be made sure forever before you* into *I will settle him
+in my house and in my kingdom forever*, preparing for 22:10; 28:5, 7; and 29:23. See
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
+Source: stored WEB 2 Samuel 7:12–16; 1 Chronicles 14:2; 17:11–14; 22:10; 28:5, 7; 29:23.

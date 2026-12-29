@@ -384,7 +384,8 @@ day* (2:34; 4:11), the prophetic word in 1 Samuel closes over a house in battle.
 with you* (7:3). *That same night* Yahweh's word comes to him with a different message, and he delivers it, *according
 to all these words, and according to all this vision* (7:4, 17). The prophet's own judgment is corrected by Yahweh's
 word to the same prophet, and the text does not fault him. *Ḥizzāyôn*, *vision*, occurs in the WLC files checked only
-here and in Isaiah 22:1, 5; Chronicles has the common *ḥāzôn* (1 Chronicles 17:15), and Psalm 89 opens its retelling
+here and in Isaiah 22:1, 5; Chronicles has the common *ḥāzôn* (1 Chronicles 17:15,
+[[Nathan's Oracle to David]]), and Psalm 89 opens its retelling
 with it, *Then you spoke in vision to your saints* (89:19). See [[Yahweh's Covenant with David]]. Source: stored WEB 2 Samuel 7:1–17. Hebrew WLC, 2026-12-01.
 
 ### The prophet sent to the king — 2 Samuel 12:1–15a
@@ -1330,6 +1331,11 @@ WEB 2 Samuel 23:8; 1 Chronicles 11:3, 10; 12:23; 15:15.
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:22; *"Don't touch my anointed ones! Do my
   prophets no harm!"* — first of only three *prophet* occurrences in 1 Chronicles (ahead of Nathan
   at 17:1; 29:29), extending Genesis 20:7's title plurally across the wandering patriarchs.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–4, 15; [[Nathan (prophet)]]'s first appearance
+  in 1 Chronicles (first of two singular *prophet* occurrences, 17:1; 29:29); his spontaneous
+  *Do all that is in your heart; for God is with you* (17:2) is reversed *that same night* by
+  *the word of God* (sole occurrence in 1 Chronicles, 17:3) and delivered in full *according to
+  all this vision* (sole *vision* in 1 Chronicles, 17:15).
 
 ## Related themes
 

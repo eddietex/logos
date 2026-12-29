@@ -1787,10 +1787,21 @@ and [[Hosah (person)]] as doorkeepers (16:37–38) — and [[Gibeon]], leaving
 evening burnt offerings according to *Yahweh's law* alongside [[Heman (son of Joel)]],
 [[Jeduthun]], and *the sons of Jeduthun* (16:39–42); then verse 43 rejoins 2 Samuel 6:19b–20a as
 *All the people departed, each man to his house; and David returned to bless his house* without
-Michal's rebuke. Source: stored WEB 1
+Michal's rebuke. In [[Nathan's Oracle to David]] (17:1–15), settled in his cedar house (omitting
+2 Samuel 7:1's *rest* clause), David speaks to [[Nathan (prophet)]] about *the ark of Yahweh's
+covenant* in a tent; Nathan's *Do all that is in your heart; for God is with you* (17:2) is
+overturned *that same night* by *the word of God* (sole in 1 Chronicles, 17:3). Addressed twice
+as *David my servant* / *my servant David* (the book's only two *my servant* uses, 17:4, 7), David
+receives a flat prohibition (*You shall not build me a house to dwell in*, 17:4 — citing Yahweh's
+tent-to-tent mobility without 22:8 and 28:3's bloodshed reason), a reminder of his call *from the
+sheep pen* to be *prince over my people Israel* (17:7), the promise of *a name*, *subdued*
+enemies (replacing *rest*, 17:10), and a dynastic reversal (*Yahweh will build you a house*,
+17:10) culminating in an unnamed son settled *in my house and in my kingdom forever* with *his
+throne … established forever* (17:11–14, dropping 2 Samuel 7:14's chastening rod and Saul's
+name). Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–29; 16:1–43; 21:7, 26, 30; 22:5; 27:24; 29:11; Deuteronomy 7:5, 25; 10:8;
-18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+14:1–17; 15:1–29; 16:1–43; 17:1–15; 21:7, 26, 30; 22:5, 8; 27:24; 28:3; 29:11; Deuteronomy 7:5,
+25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2049,6 +2060,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   priests with Heman and Jeduthun at Gibeon's tabernacle, dismisses the people, and *returned to
   bless his house* (omitting Michal's quarrel) — 1 Chronicles 16:37–43,
   [[Ministers Before the Ark and at Gibeon]].
+- Contrasts his cedar palace with *the ark of Yahweh's covenant* in a tent before
+  [[Nathan (prophet)]]; prohibited from building a house to dwell in, yet promised subdued
+  enemies, *a name*, a house built by Yahweh, and an unnamed son settled *in my house and in my
+  kingdom forever* — 1 Chronicles 17:1–15, [[Nathan's Oracle to David]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2305,6 +2320,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   and [[Hosah (person)]] continually before the ark in Jerusalem and Zadok's priests with Heman
   and Jeduthun before Yahweh's tabernacle at Gibeon, then *returned to bless his house* without
   Michal's rebuke.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15; *David my servant* / *my servant David*
+  (only two *my servant* uses in 1 Chronicles); prohibited from building Yahweh a house, yet
+  promised *a name*, subdued enemies, a built house, and a son settled *in my house and in my
+  kingdom forever*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -1234,6 +1234,10 @@ and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored 
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:4–7, 11; *Beeliada* preserving
   *-baal* against *Eliada*, *Elpelet*/*Nogah*, and plural *they called* naming *Baal Perazim*
   *after* *Perez Uzza*.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:8, 11–13; *I will make you a name, like the name
+  of the great ones who are in the earth* (dropping *great* from 2 Samuel 7:9's *a great name*
+  and dropping *for my name* from 17:12's *He will build me a house*), while leaving both
+  [[Saul]] (*him that was before you*) and [[Solomon]] (*of your sons*) unnamed.
 
 ## Related themes
 

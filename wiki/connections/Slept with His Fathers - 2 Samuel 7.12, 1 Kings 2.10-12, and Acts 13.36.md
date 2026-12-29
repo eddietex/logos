@@ -10,6 +10,7 @@ tags: [connection]
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:12** — *When your days are fulfilled, and you sleep with your fathers,
   I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom.* Stored
   WEB.
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:11** — *when your days are fulfilled that you must go to be with your fathers* (replacing *sleep with your fathers*, sole occurrence in 1 Chronicles, stored WEB).
 - [[David's Charge to Solomon]] — **1 Kings 2:10–12** — *David slept with his fathers, and was buried in David's city …
   Solomon sat on David his father's throne; and his kingdom was firmly established.* Stored WEB.
 - [[Joseph and the Famine]] — **Genesis 47:30** — *but when I sleep with my fathers, you shall carry me out of Egypt.*
@@ -220,3 +221,11 @@ section above records; Amon's is not used at all. The pattern holds for all thre
 rule the text states. Source: stored WEB 2 Kings 8:24; 9:28; 12:21; 14:20, 22; 15:7, 38; 16:20; 20:21;
 21:18, 23, 26. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 7901 with 1 in 2 Kings at 8:24;
 10:35; 13:9, 13; 14:16, 22, 29; 15:7, 22, 38; 16:20; 20:21; 21:18; 24:6.
+
+### 1 Chronicles 17:11 now ingested — *go to be with your fathers*
+
+In [[Nathan's Oracle to David]], Chronicles drops 2 Samuel 7:12's *and you sleep with your
+fathers* in favor of *that you must go to be with your fathers* (17:11 — sole occurrence in stored
+WEB 1 Chronicles), just as its closing notice for David says *He died at a good old age, full of
+days, riches, and honor* (29:28) rather than 1 Kings 2:10's *David slept with his fathers*. Source:
+stored WEB 2 Samuel 7:12; 1 Kings 2:10; 1 Chronicles 17:11; 29:28.

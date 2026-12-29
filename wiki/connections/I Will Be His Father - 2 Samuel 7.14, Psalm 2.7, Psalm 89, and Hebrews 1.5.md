@@ -11,8 +11,7 @@ tags: [connection]
   WLC)
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:14** — *I will be his father, and he will be my son* (*ʾănî ʾehyeh-lô
   ləʾāḇ wəhûʾ yihyeh-lî ləḇēn*) (stored WEB; WLC)
-- **1 Chronicles 17:13; 22:10; 28:6** *(not yet ingested; WEB checked)* — the same words, and at 28:6 *I have chosen him
-  to be my son, and I will be his father*, of Solomon by name
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:13** (stored WEB), with **1 Chronicles 22:10; 28:6** *(not yet ingested; stored WEB)* — the same words without the rod of discipline, and at 28:6 *I have chosen him to be my son, and I will be his father*, of Solomon by name
 - **Psalm 2:7** *(not yet ingested; WEB checked)* — *You are my son. Today I have become your father* (*bənî ʾattâ ʾănî
   hayyôm yəliḏtîḵā*, WLC)
 - **Psalm 89:26–27** *(not yet ingested; WEB checked)* — *He will call to me, "You are my Father" … I will also appoint
@@ -34,7 +33,7 @@ king is.
 **Father and son, with a rod.** The next words are *If he commits iniquity, I will chasten him* (*wəhōḵaḥtîw*). The verb
 is the one Proverbs uses of a father: *whom Yahweh loves, he reproves* (*yôḵîaḥ*); *even as a father reproves the son in
 whom he delights* (Proverbs 3:12, WLC). The sonship of 7:14 includes correction, and the next verse says the correction
-will not become removal (7:15). Chronicles drops the correction clause in its parallel (1 Chronicles 17:13). See
+will not become removal (7:15). Chronicles drops the correction clause in [[Nathan's Oracle to David]] (1 Chronicles 17:13), passing straight from *he will be my son* to *I will not take my loving kindness away from him* (third and final *loving kindness* in 1 Chronicles). See
 [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]].
 
 **The psalms.** Psalm 2 puts the declaration in the king's mouth as a decree spoken to him: *Yahweh said to me, "You are

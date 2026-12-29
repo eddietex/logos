@@ -9,6 +9,7 @@ tags: [connection]
 
 - [[Yahweh's Covenant with David]] — **2 Samuel 7:14–16** — *If he commits iniquity, I will chasten him … but my loving
   kindness will not depart from him … Your throne will be established forever* (stored WEB)
+- [[Nathan's Oracle to David]] — **1 Chronicles 17:13–14** — omits 2 Samuel 7:14's chastening *if* entirely; *I will not take my loving kindness away from him … I will settle him in my house and in my kingdom forever* (stored WEB)
 - **Psalm 89:3–4, 28–37** *(not yet ingested; WEB checked)* — *I have made a covenant with my chosen one … If his
   children forsake my law … then I will punish their sin with the rod … But I will not completely take my loving kindness
   from him*
@@ -211,3 +212,17 @@ on the page together: the *if* has been broken and its penalty — the land and 
 holds, and that it is a note of finality, are both reported, not adopted. See
 [[For David's Sake - 1 Kings 11.12-13, 15.4, and 2 Kings 19.34]]. Source: stored WEB 2 Samuel 7:15–16; 1 Kings 2:4;
 9:7; 2 Kings 25:9, 16, 21, 27–30.
+
+### 1 Chronicles 17:13–14 now ingested — *forever* without even a chastening *if*
+
+[[Nathan's Oracle to David]] sharpens the tension inside 1 Chronicles itself. Where 2 Samuel
+7:14–15 already kept the throne unconditional while including a discipline clause (*If he commits
+iniquity, I will chasten him with the rod of men*), 1 Chronicles 17:13 drops that clause
+completely — passing directly from *I will be his father, and he will be my son* to *I will not
+take my loving kindness away from him* and *I will settle him in my house and in my kingdom
+forever. His throne will be established forever* (17:13–14). Yet eleven chapters later in the same
+book, David quotes God with a direct condition on permanence (*I will establish his kingdom
+forever if he continues to do my commandments and my ordinances, as it is today*, 28:7) and warns
+Solomon (*if you forsake him, he will cast you off forever*, 28:9). Both claims stand side by side
+in 1 Chronicles without resolution. Source: stored WEB 2 Samuel 7:14–16; 1 Chronicles 17:13–14;
+28:7, 9.

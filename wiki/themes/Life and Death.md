@@ -1980,6 +1980,9 @@ David's kingdom without narrating either man's death. See
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:19, 26, 41; David refuses to drink
   *the blood of these men who have put their lives in jeopardy*; Asahel and Uriah stand in the
   founding roster with neither death narrated in Chronicles.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:11; *when your days are fulfilled that you must
+  go to be with your fathers* (sole occurrence in 1 Chronicles, softening 2 Samuel 7:12's *sleep
+  with your fathers* as the hinge from David's death to his son's eternal throne).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

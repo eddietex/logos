@@ -958,6 +958,10 @@ WEB 1 Chronicles 4:10; 5:26; 13:2; 15:1–3, 12–15, 24–29; 16:4, 36; 22:6; 2
   16:37–41: *ark of Yahweh's covenant*, *Yahweh's tabernacle*, *to Yahweh*, *Yahweh's law*, *thanks
   to Yahweh*) paired with *God* once in *the songs of God* (16:42, sole occurrence in 1
   Chronicles).
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15; *Yahweh* (4x: *the ark of Yahweh's
+  covenant* [6th of 9], *Yahweh says*, *Yahweh of Armies* [2nd of 3 in 1 Chronicles, 17:7], and
+  *Yahweh will build you a house*) paired with *God* (2x replacing 2 Samuel 7:3–4's *Yahweh*: *God
+  is with you*, 17:2, and sole *the word of God* in 1 Chronicles, 17:3).
 
 ## Related themes
 

@@ -120,10 +120,10 @@ The formula listed above is now ingested. *ʾĂnî ʾehyeh-lô ləʾāḇ wəhû
 *God* and *people*. It is spoken of David's unnamed heir, not of David, and it is followed at once by discipline:
 *If he commits iniquity, I will chasten him with the rod of men*, *hôḵîaḥ*, the verb of Proverbs 3:12, *even as a father
 reproves the son in whom he delights* (WLC). The sonship survives the discipline: *my loving kindness will not depart
-from him* (7:15). Chronicles keeps the formula and drops the discipline (1 Chronicles 17:13), and names Solomon as the
-son (28:6). See [[Yahweh's Covenant with David]] and
-[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:1–17; Proverbs 3:12. WEB 1 Chronicles
-17:13; 28:6 checked at bible-api.com, 2026-12-01. Hebrew WLC, 2026-12-01.
+from him* (7:15). Chronicles keeps the formula and drops the discipline (1 Chronicles 17:13,
+[[Nathan's Oracle to David]]), and names Solomon as the
+son (28:6). See [[Yahweh's Covenant with David]], [[Nathan's Oracle to David]], and
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:1–17; 1 Chronicles 17:13; 28:6; Proverbs 3:12. Hebrew WLC, 2026-12-01.
 
 ### *He was with her hidden in Yahweh's house six years* — 2 Kings 11:2–3
 
@@ -165,6 +165,9 @@ Chronicles 22:11 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[The Birth of Obed]] — Ruth 4:16; Naomi lays the child in her bosom and becomes his nurse — read by some as adoption (cf. Genesis 30:3; 50:23); the page records the reading without adopting it.
 - [[Solomon's Adversaries]] — 1 Kings 11:20; Genubath *in Pharaoh's house among the sons of Pharaoh*.
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:2–3; Jehosheba hides and keeps her nephew Joash.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:13; *I will be his father, and he will be my son*,
+  dropping 2 Samuel 7:14's chastening *rod of men* and passing straight to unwithdrawn *loving
+  kindness* and settlement *in my house and in my kingdom forever*.
 
 ## Related themes
 

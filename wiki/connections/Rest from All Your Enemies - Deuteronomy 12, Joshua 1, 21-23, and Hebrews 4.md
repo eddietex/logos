@@ -20,6 +20,7 @@ tags: [connection]
   (stored WEB); 14:15 repeats the clause in [[Caleb Claims Hebron]] (stored WEB).
 - [[Yahweh's Covenant with David]] — 2 Samuel 7:1, 11; *Yahweh had given him rest from all his enemies all around*; *I will cause you to
   rest from all your enemies* (stored WEB).
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1, 10; omits 2 Samuel 7:1's rest clause entirely and shifts 7:11's *cause you to rest* to *I will subdue all your enemies* (reserving rest for Solomon in 22:9, 18, stored WEB).
 - Psalm 95:11 — *"They won't enter into my rest"* *(WEB via bible-api.com, not yet ingested)*.
 - Hebrews 4:8–9 — *"if Joshua had given them rest"* *(WEB via bible-api.com, not yet ingested)*.
 - [[Solomon Blesses the Assembly]] — 1 Kings 8:56; *Blessed be Yahweh, who has given rest to his people Israel,
@@ -163,3 +164,15 @@ the prayer closes instead on Yahweh's own *resting place* (2 Chronicles 6:41; Ps
 [[Not One Word Has Failed - Joshua 21.45, 23.14, 1 Kings 8.56, and 2 Kings 10.10]]. Source: stored WEB Deuteronomy
 12:9–11; Joshua 21:45; 23:14; 1 Kings 5:4; 8:56. 1 Chronicles 22:9; Psalm 132:8 checked at bible-api.com, 2026-12-11.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
+
+### 1 Chronicles 17:1, 10 now ingested — *rest* omitted and replaced with *subdue*
+
+[[Nathan's Oracle to David]] removes both of 2 Samuel 7's rest clauses: 17:1 opens simply *When
+David lived in his house* (omitting *and Yahweh had given him rest from all his enemies all
+around*), and 17:10 replaces *I will cause you to rest from all your enemies* with *I will subdue
+all your enemies* — launching a four-verse *subdue*/*subdued* arc across David's wars (17:10;
+18:1; 20:4; 22:18). By removing rest from David's chapter 17 oracle, Chronicles aligns its own
+narrative with 22:9 (*a man of peace. I will give him rest from all his enemies all around*) and
+22:18 (*Hasn't he given you rest on every side? … the land is subdued*), reserving Deuteronomy
+12:10's rest formula for Solomon's temple-building reign. Source: stored WEB 2 Samuel 7:1, 11;
+1 Chronicles 17:1, 10; 18:1; 20:4; 22:9, 18.

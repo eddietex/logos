@@ -2718,6 +2718,13 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
 - [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43; David organizes perpetual
   worship across both Jerusalem (ark) and Gibeon (tabernacle and altar), dismisses *all the
   people*, and returns *to bless his house* without Michal's confrontation.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15; Yahweh prohibits David from building a
+  house to dwell in, promises *Yahweh will build you a house* (17:10), drops 2 Samuel 7:14's
+  chastening rod and Saul's name (17:13), and shifts 2 Samuel 7:16's *Your house and your
+  kingdom* to *I will settle him in my house and in my kingdom forever. His throne will be
+  established forever* (17:14 — sole *my kingdom* and first two of five *throne* uses in 1
+  Chronicles, launching Chronicles' *throne of Yahweh* theology). See
+  [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
 
 ## Related themes
 

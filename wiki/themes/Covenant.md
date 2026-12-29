@@ -1384,6 +1384,12 @@ while leaving its terms and Hebron's sanctuary unstated. See
 - [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37; *before the ark of Yahweh's
   covenant* (fifth of nine occurrences in 1 Chronicles), where [[Asaph (son of Berechiah)]] and
   his brothers minister continually while Zadok's priests keep the daily burnt offering at Gibeon.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15; opens on *the ark of Yahweh's covenant*
+  (17:1, sixth of nine occurrences in 1 Chronicles, replacing 2 Samuel 7:2's *God's ark*) and
+  delivers the unconditional dynastic promise (*Yahweh will build you a house … forever*,
+  17:10–14) without naming the promise a *covenant* and without 2 Samuel 7:14's chastening clause
+  (standing in tension with 1 Chronicles 28:7, 9's *if*). See
+  [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

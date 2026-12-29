@@ -35,7 +35,9 @@ are small and several of them change who or what is in view.
 
 **Flagged: the throne.** In Kings the queen speaks of *the throne of Israel*; in Chronicles of *his throne* — Yahweh's —
 and of Solomon as *king for Yahweh your God*. Chronicles says the same of Solomon in its own narration: *Solomon sat on
-the throne of Yahweh as king instead of David his father* (1 Chronicles 29:23, WEB checked). The two are not in
+the throne of Yahweh as king instead of David his father* (1 Chronicles 29:23, stored WEB), grounded in Nathan's oracle
+in [[Nathan's Oracle to David]] (*I will settle him in my house and in my kingdom forever*, 1 Chronicles 17:14; see
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]]). The two are not in
 contradiction, but the Chronicler's queen says what the Chronicler says; Kings' queen does not.
 
 **Flagged: *ʿōlāṯô* or *ʿălîyāṯô*.** Kings' noun is the ordinary word for *burnt offering*, and the clause can mean *his

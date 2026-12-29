@@ -499,6 +499,9 @@ unexplained. See [[Jehoiachin Released from Prison]] and [[Lift Up Your Head - O
 - [[David Anointed King over Judah]] — 2 Samuel 2:5–6; *this kindness* of Jabesh to Saul; *loving kindness and truth*.
 - [[The Death of Elisha]] — 2 Kings 13:23; *Yahweh was gracious to them*.
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–28; *lifted up the head … out of prison*; *spoke kindly to him*; no reason given.
+- [[Nathan's Oracle to David]] — 1 Chronicles 17:13; *I will not take my loving kindness away
+  from him, as I took it from him that was before you* (third and final *loving kindness* in 1
+  Chronicles, omitting 2 Samuel 7:14's chastening clause and leaving Saul unnamed).
 
 ## Related themes
 

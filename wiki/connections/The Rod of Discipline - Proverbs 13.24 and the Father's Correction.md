@@ -152,9 +152,9 @@ bəhaʿăwōṯô wəhōḵaḥtîw bəšēḇeṭ ʾănāšîm* (WLC): *I will 
 will chasten him with the rod of men*. *Hôḵîaḥ* is the verb of Proverbs 3:12, *as a father reproves the son*, and
 *šēḇeṭ* the *rod* of 13:24 (WLC). The correction has a limit: *but my loving kindness will not depart from him* (7:15).
 Proverbs 3:12 grounds the father's reproof in love; 2 Samuel 7:14–15 sets it inside a promise that will not be
-withdrawn. Chronicles leaves the discipline clause out of its parallel (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
+withdrawn. Chronicles leaves the discipline clause out of its parallel in [[Nathan's Oracle to David]] (1 Chronicles 17:13). See [[Yahweh's Covenant with David]] and
 [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]]. Source: stored WEB 2 Samuel 7:14–15;
-Proverbs 3:12; 13:24. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `Prov`, 2026-12-01.
+1 Chronicles 17:13; Proverbs 3:12; 13:24. Hebrew WLC (OpenScriptures morphhb), files `2Sam` and `Prov`, 2026-12-01.
 
 ### The father who never asked — 1 Kings 1:6
 

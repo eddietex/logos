@@ -253,12 +253,17 @@ kingdom forever. I will be his father, and he will be my son. If he commits iniq
 men* (7:12–14). The text does not say which of David's sons is meant. Chronicles names him, *his name shall be
 Solomon* (1 Chronicles 22:9), and Solomon claims the promise for himself twice, to Hiram (*Your son, whom I will set on
 your throne in your place shall build the house for my name*, 1 Kings 5:5) and at the dedication (8:19–20) (WEB checked).
-Later texts make his throne conditional on obedience (1 Kings 9:4–7; 1 Chronicles 28:7), where 2 Samuel 7 does not. See
-[[Yahweh's Covenant with David]], [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]], and
+Later texts make his throne conditional on obedience (1 Kings 9:4–7; 1 Chronicles 28:7), where 2 Samuel 7 does not.
+In [[Nathan's Oracle to David]] (1 Chronicles 17:11–14), Solomon remains unnamed (*your offspring
+after you, who will be of your sons*), the chastening rod of 2 Samuel 7:14 is omitted, and Yahweh
+promises to *settle him in my house and in my kingdom forever*, launching Chronicles' *throne of
+Yahweh* arc (28:5; 29:23). See [[Yahweh's Covenant with David]],
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]], and
 [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]].
 
-Source: stored WEB 2 Samuel 7:12–15. WEB 1 Kings 5:5; 8:19–20; 9:4–7; 1 Chronicles 22:9; 28:7 checked at bible-api.com
-(`translation=web`), 2026-12-01.
+Source: stored WEB 2 Samuel 7:12–15; 1 Kings 5:5; 8:19–20; 9:4–7; 1 Chronicles 17:11–14; 22:9;
+28:5, 7; 29:23.
 
 ### Born, loved, and named — 2 Samuel 12:24–25
 
