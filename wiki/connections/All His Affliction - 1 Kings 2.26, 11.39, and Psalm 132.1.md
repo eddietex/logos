@@ -65,3 +65,15 @@ In [[Why Israel Was Exiled]] the verb is said of *all the offspring of Israel*: 
 Israel, afflicted them, and delivered them into the hands of raiders, until he had cast them out of his sight* (17:20).
 1 Kings 11:39 had said *I will afflict the offspring of David … but not forever*; for the offspring of Israel Kings
 gives no *but*. Source: stored WEB 1 Kings 11:39; 2 Kings 17:20.
+
+### 1 Chronicles 22:14 now ingested — *in my affliction I have prepared for Yahweh's house*
+
+In [[David Prepares for the House]], David uses the sole occurrence of *affliction* in stored WEB
+1 Chronicles (and the sole exact phrase *in my affliction* across all stored WEB) to describe his
+temple preparations: *Now, behold, in my affliction I have prepared for Yahweh's house one hundred
+thousand talents of gold, one million talents of silver, and brass and iron without weight*
+(22:14). Like Psalm 132:1–5 (linking David's affliction to finding a dwelling for Yahweh) and 1
+Kings 2:26 (binding David's affliction to bearing the ark), Chronicles sets David's hardship right
+inside his labor for the sanctuary — here without naming which affliction he means (the noun's
+Hebrew root was not newly checked in this pass). Source: stored WEB 1 Kings 2:26; 1 Chronicles
+22:14.

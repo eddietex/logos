@@ -1397,6 +1397,10 @@ while leaving its terms and Hebron's sanctuary unstated. See
   *forever*s with no *covenant* word and no *if*. See
   [[I Will Take You as My People - The Covenant Formula]] and
   [[Let Your Word Be Confirmed - 2 Samuel 7.25-29, 1 Kings 8.25-26, and 1 Chronicles 17.23-27]].
+- [[David Prepares for the House]] — 1 Chronicles 22:10, 13, 19; David restates the unconditional
+  Davidic sonship and throne promise (*establish the throne of his kingdom over Israel for ever*,
+  22:10) beside conditional Mosaic prosperity (22:13), and summons the princes to bring *the ark of
+  Yahweh's covenant* (7th of 9 in 1 Chronicles) into *the sanctuary of Yahweh God* (22:19).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

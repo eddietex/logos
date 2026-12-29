@@ -2761,6 +2761,13 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   refuses to take a subject's property for Yahweh without paying *the full price* (600 shekels of
   gold by weight) and designates *the house of Yahweh God, and this is the altar of burnt offering
   for Israel* (closing 1 Chronicles' David's-reign movement, 11:1–22:1).
+- [[David Prepares for the House]] — 1 Chronicles 22:2–19; aged David prepares *before his death*
+  for *young and tender* Solomon, quotes Yahweh promising to *establish the throne of his kingdom
+  over Israel for ever* (3rd of 5 *throne* uses in 1 Chronicles), prays Yahweh *put you in charge
+  of Israel*, and commands *all the princes of Israel* (1st of 3 in 1 Chronicles) to help build
+  *the sanctuary of Yahweh God*. See
+  [[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
+  [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]].
 
 ## Related themes
 

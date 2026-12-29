@@ -1121,6 +1121,24 @@ launching the temple preparations of chapters 22–29. See
 and [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]. Source: stored WEB
 1 Chronicles 16:37–42; 21:26–22:1.
 
+### Preparing an *exceedingly magnificent* house — 1 Chronicles 22:2–19
+
+Directly after naming Ornan's floor *the house of Yahweh God* (22:1), [[David Prepares for the House]]
+frames the temple across chapter 22 as Israel's crowning architectural and covenantal project:
+*dressed stones* cut by foreign quarrymen, iron *nails* and *couplings*, *brass in abundance
+without weight*, and innumerable Sidonian and Tyrian cedar, prepared *abundantly before his death*
+because *the house that is to be built for Yahweh must be exceedingly magnificent, of fame and of
+glory throughout all countries* (22:2–5 — transferring 14:17's *fame of David* onto Yahweh's
+house). Four clauses bind the structure to Yahweh's *name* (22:7, 8, 10, 19), while David closes
+by aligning temple construction with the Numbers 32:22 / Joshua 18:1 conquest-to-sanctuary sequence
+(*the land is subdued before Yahweh … Arise therefore, and build the sanctuary of Yahweh God, to
+bring the ark of Yahweh's covenant and the holy vessels of God into the house that is to be built
+for Yahweh's name*, 22:18–19 — framing chapter 22 in a *Yahweh God* inclusio with 22:1 and matching
+1 Kings 8:4's *holy vessels*). See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
+[[The Tent Established at Shiloh - Exodus 40 and Joshua 18]]. Source: stored WEB Numbers 32:22;
+Joshua 18:1; 1 Kings 8:4; 1 Chronicles 14:17; 22:1–19.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1365,6 +1383,11 @@ and [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]. So
   Gibeon*, bypassed out of fear of the angel's sword as David names Ornan's fire-answered floor
   *the house of Yahweh God, and this is the altar of burnt offering for Israel* (sole occurrences
   of both phrases in stored WEB).
+- [[David Prepares for the House]] — 1 Chronicles 22:2–19; *dressed stones*, iron *nails* and
+  *couplings*, unweighed brass, innumerable Sidonian/Tyrian cedar, *exceedingly magnificent, of
+  fame and of glory throughout all countries*, four *house for/to the name* clauses, and *build the
+  sanctuary of Yahweh God, to bring the ark of Yahweh's covenant and the holy vessels of God*
+  (framing chapter 22 with 22:1 and echoing Joshua 18:1's subdued-land sanctuary).
 
 ## Related themes
 

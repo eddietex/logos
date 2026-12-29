@@ -41,8 +41,9 @@ their altars*). The tomb is recognised by the men of the city: *It is the tomb o
 and proclaimed these things that you have done against the altar of Bethel* (23:17).
 
 **The name.** *Yōʾšiyyāhû* stands first in the WLC at 1 Kings 13:2; the king enters the narrative at 2 Kings 21:24.
-Children named by God before their birth are few — Isaac (Genesis 17:19), Solomon (1 Chronicles 22:9), Cyrus (Isaiah
-44:28; 45:1), John and Jesus (Luke 1:13, 31) — and Josiah is the only one named to an altar he will destroy. That the
+Children named by God before their birth are few — Isaac (Genesis 17:19), Solomon (1 Chronicles
+22:9, [[David Prepares for the House]]), Cyrus (Isaiah 44:28; 45:1), John and Jesus (Luke 1:13,
+31) — and Josiah is the only one named to an altar he will destroy. That the
 name was written into the oracle after the reform is widely proposed (reported, not adopted); the wiki records the text
 as it stands.
 

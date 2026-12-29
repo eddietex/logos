@@ -51,3 +51,17 @@ scene where that ground is not mentioned. See [[War]], [[Saul]], and
 Sources: stored WEB Deuteronomy 1:21, 28; 31:8; Joshua 1:9; 8:1; 10:25; 11:22; 1 Samuel 17:11, 26. Hebrew from the
 Westminster Leningrad Codex (OpenScriptures morphhb) `Gen` through `2Sam` and `Ruth` XML, downloaded 2026-11-21; the
 occurrence count covers only those files, and lemma claims follow morphhb's tagging.
+
+### 1 Chronicles 22:13 now ingested — Joshua's command transferred to Solomon
+
+In [[David Prepares for the House]], David revives Joshua 1:9's exact fourfold formula for Solomon
+at the threshold of building the temple: *Be strong and courageous. Don't be afraid, and don't be
+dismayed* (22:13 — repeated publicly at 28:20, the only two occurrences of *strong and courageous*
+and *dismayed* in stored WEB 1 Chronicles). Across all stored WEB (Genesis–1 Chronicles, Job,
+Proverbs, Ecclesiastes, Song of Solomon), *Be strong and courageous* combined with *afraid* and
+*dismayed* in one verse occurs only in Joshua 1:9, 1 Chronicles 22:13, and 1 Chronicles 28:20.
+Inside 1 Chronicles, 22:13 pivots directly from David's own fear at Chidon and Ornan (13:12;
+21:30 — the first two of the book's four *afraid* uses) into his twice-spoken command *Don't be
+afraid* to his son (22:13; 28:20). See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]]. Source: stored WEB Joshua
+1:9; 8:1; 10:25; 1 Chronicles 13:12; 21:30; 22:13; 28:20.

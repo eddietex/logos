@@ -51,7 +51,8 @@ Josiah on Jerusalem's throne.
 second of five verse-clusters using *talent*/*talents* — immediately after Hanun's *one thousand
 talents of silver* hired against David (19:6; see
 [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]), and far dwarfed by
-David's and Israel's later temple offerings (1 Chronicles 22:14; 29:4, 7).
+David's and Israel's later temple offerings (1 Chronicles 22:14, [[David Prepares for the House]] —
+*one hundred thousand talents of gold, one million talents of silver*; and 29:4, 7).
 
 ## Significance
 

@@ -99,6 +99,13 @@ The census circuit goes *around to Sidon* (24:6) after Dan Jaan, the northernmos
 (*even to great Sidon*, Joshua 19:28) but is not said to have been taken; the text does not say whether its people were
 counted or the route only skirted it. See [[David's Census and the Threshing Floor]]. Source: stored WEB 2 Samuel 24:1–25. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *The Sidonians and the people of Tyre* — 1 Chronicles 22:4
+
+In [[David Prepares for the House]], *the Sidonians and the people of Tyre brought cedar trees in
+abundance to David* (22:4) — the sole mention of *Sidonians* in 1 Chronicles (after *Sidon his
+firstborn* in the Table of Nations at 1:13), pairing Sidon's people with Tyre in supplying David's
+temple stockpile. See [[The Sidonians]] and [[Tyre]]. Source: stored WEB 1 Chronicles 1:13; 22:4.
+
 ## Appears in
 - [[The Widow of Zarephath]] — 1 Kings 17:9; *Zarephath, which belongs to Sidon*, where Elijah is sent.
 - [[David's Census and the Threshing Floor]] — 2 Samuel 24:6; *around to Sidon*, on the census route.
@@ -119,6 +126,7 @@ counted or the route only skirted it. See [[David's Census and the Threshing Flo
   Joshua 19:10–16 actually gives Zebulun lies inland in lower Galilee and reaches neither the sea nor
   Sidon**, a mismatch neither book remarks on. The wiki records it and does not harmonise it
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:13; *Sidon his firstborn*, without the border that ran from it
+- [[David Prepares for the House]] — 1 Chronicles 22:4; *the Sidonians and the people of Tyre brought cedar trees in abundance to David* (sole *Sidonians* in 1 Chronicles).
 
 ## Related places
 

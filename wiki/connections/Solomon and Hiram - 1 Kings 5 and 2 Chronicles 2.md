@@ -10,8 +10,8 @@ tags: [connection]
 - [[Solomon's Treaty with Hiram]] — **1 Kings 5:1–18** (stored WEB; WLC 5:15–32)
 - **2 Chronicles 2:1–18** *(not yet ingested; WEB checked)* — *Now Solomon decided to build a house for Yahweh's name …
   Solomon sent to Huram the king of Tyre* (2:1, 3)
-- **1 Chronicles 22:2–4** *(not yet ingested; WEB checked)* — David gathers *the foreigners who were in the land of
-  Israel* to cut stone, and *the Sidonians and the people of Tyre brought cedar trees in abundance to David*
+- [[David Prepares for the House]] — **1 Chronicles 22:2–4** (stored WEB) — David gathers *the foreigners who were in the land of
+  Israel* to cut dressed stones, and *the Sidonians and the people of Tyre brought cedar trees in abundance to David* (without naming Hiram)
 
 ## Analysis
 
@@ -81,3 +81,13 @@ gold (9:11–14); Chronicles: *the cities which Huram had given to Solomon* (8:2
 sends *his servants, sailors* (9:26–27); Chronicles: *Huram sent him ships and servants* (8:18). The gold from Ophir is
 420 talents in Kings and 450 in Chronicles. See [[Solomon's Cities and Fleet - 1 Kings 9.10-28 and 2 Chronicles 8]] and
 [[Solomon's Cities, Forced Labor, and Fleet]]. Source: stored WEB 1 Kings 9:10–28. WEB 2 Chronicles 8:1–18 checked at bible-api.com, 2026-12-11.
+
+### 1 Chronicles 22:2–4 now ingested
+
+[[David Prepares for the House]] confirms from stored WEB that David's preparation launches both
+strands Chronicles will carry into 2 Chronicles 2: gathering *the foreigners who were in the land
+of Israel* to cut *dressed stones* (22:2 — sole exact phrase in stored WEB, preparing 2 Chronicles
+2:17's foreign-only census against 1 Kings 5:13's Israelite levy) and receiving *cedar trees
+without number, for the Sidonians and the people of Tyre brought cedar trees in abundance to
+David* (22:4 — sole *Sidonians* and final *Tyre* and *cedar* in 1 Chronicles, naming neither Hiram
+nor any treaty or payment). Source: stored WEB 1 Chronicles 22:2–4; 1 Kings 5:1–18.

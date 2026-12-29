@@ -1942,6 +1942,22 @@ accession clauses with Mosaic sanctuary obedience). See
 WEB Exodus 25:14–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5; 1 Chronicles 11:3, 10; 12:23;
 15:2, 13–15; 22:13; 23:31; 24:19; 28:7.
 
+### Keeping Moses' statutes to prosper — 1 Chronicles 22:12–13, 19
+
+In [[David Prepares for the House]], David binds temple building and royal prosperity directly to
+the law of Moses in Joshua 1:7–8's pattern: *May Yahweh give you discretion and understanding, and
+put you in charge of Israel; that so you may keep the law of Yahweh your God. Then you will
+prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning
+Israel* (22:12–13 — supplying the **2nd and final** genuine *law* in 1 Chronicles after 16:40,
+2nd of 3 *statutes*, 2nd of 5 *ordinances*, and 1st of 2 *observe* uses). To Israel's princes he
+adds the inward Deuteronomic summons: *Now set your heart and your soul to follow Yahweh your God*
+(22:19 — sole *soul*, *follow*, and *set your heart* in 1 Chronicles). Standing directly after
+22:10's unconditional *for ever*, 22:13's *if* prepares 28:7's conditional permanence. See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]],
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]], and
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]]. Source: stored WEB
+Joshua 1:7–8; 1 Kings 2:3; 1 Chronicles 16:40; 22:10, 12–13, 19; 28:7–8.
+
 ## Key passages
 - [[Amnon and Tamar]] — 2 Samuel 13:12–16; *no such thing ought to be done in Israel*; a half-sister marriage proposed
   against Leviticus 18; *sending me away*.
@@ -2369,6 +2385,10 @@ WEB Exodus 25:14–15; Numbers 4:15; 7:9; Deuteronomy 10:8; 18:5; 1 Chronicles 1
   at the saying of Gad, which he spoke in Yahweh's name*), *Yahweh commanded the angel, and he put
   his sword back into its sheath*, and Chronicles anchors Gibeon's sanctuary in *Yahweh's
   tabernacle, which Moses made in the wilderness*.
+- [[David Prepares for the House]] — 1 Chronicles 22:12–13, 19; *keep the law of Yahweh your God*
+  (2nd/final genuine *law* in 1 Chronicles), *prosper, if you observe to do the statutes and the
+  ordinances which Yahweh gave Moses concerning Israel*, and *set your heart and your soul to
+  follow Yahweh your God* (sole *soul*, *follow*, and *set your heart* in 1 Chronicles).
 
 ## Related themes
 

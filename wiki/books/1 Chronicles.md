@@ -1019,6 +1019,54 @@ Israel* (22:1 — third of six *Yahweh God* uses and sole occurrences of both ph
 [[God Was Entreated for the Land - 2 Samuel 21.14 and 24.25]], and
 [[Did Saul Inquire of Yahweh - 1 Samuel 28.6 and 1 Chronicles 10.13-14]].
 
+[[David Prepares for the House]] (22:2–19) opens the book's final movement (*The preparations for
+the house*, 22:2–29:30 — Chronicles' extended temple-preparation block with no narrative parallel
+in Samuel or Kings). Directly after naming Ornan's floor *the house of Yahweh God* (22:1), David
+gathers *the foreigners who were in the land of Israel* (2nd of 3 *foreigner*s in 1 Chronicles) and
+sets masons (2nd/final after 14:1) to cut *dressed stones* (sole in stored WEB), stockpiles iron
+for gate *nails* and *couplings*, *brass in abundance without weight*, and *cedar trees without
+number* brought by [[The Sidonians]] (sole *Sidonians* in 1 Chronicles) and the people of [[Tyre]]
+(2nd/final, without naming Hiram), and prepares *abundantly before his death* (sole noun *death* in
+1 Chronicles) because [[Solomon]] — entering the narrative directly for the first time — is *young
+and tender* (first of two, with 29:1) while the house must be *exceedingly magnificent, of fame and
+of glory throughout all countries* (22:2–5 — transferring 14:17's *fame of David* to Yahweh's
+house). Summoning Solomon, David quotes *Yahweh's word* (6th/final in 1 Chronicles) barring him for
+*shed blood abundantly* and *great wars* (flagged against 17:4–6, 2 Samuel 7:5–7, and 1 Kings 5:3;
+8:18–19 without harmonizing) and promising an unborn son named in advance as *a man of peace* (*for
+his name shall be Solomon, and I will give peace and quietness to Israel in his days*, 22:8–9 —
+final two of 9 *peace* uses; flagged against 2 Samuel 12:24–25's birth-naming / *Jedidiah* and 1
+Kings 11:14–25's adversaries), adopted as Yahweh's son (*he will be my son, and I will be his
+father*) on an eternal throne (22:10 — 3rd of 5 *throne* uses). David then casts Solomon's
+commission in Moses-to-Joshua terms: presence, *discretion and understanding* (sole in stored WEB),
+keeping *the law of Yahweh your God* (2nd/final genuine *law*), conditional prosperity (*prosper,
+if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning Israel*,
+flagged beside 22:10's unconditional *for ever* and 28:7), and Joshua 1:9's fourfold formula (*Be
+strong and courageous. Don't be afraid, and don't be dismayed*, 22:11–13 — pivoting directly from
+David's own fear at 21:30). Tallying what he prepared *in my affliction* (sole *affliction*) — *one
+hundred thousand talents of gold, one million talents of silver* (2nd/final *million* after 21:5's
+census; flagged beside 1 Kings 5–7 and 29:2–7), *brass and iron without weight*, timber, stone, and
+skilled workmen (*Arise and be doing*, 22:14–16) — David then commands *all the princes of Israel*
+(1st of 3) to help Solomon, appealing to *rest on every side* and *the land is subdued before
+Yahweh* (22:17–18 — closing the four-verse *subdue* arc and matching Numbers 32:22 verbatim, ahead
+of Joshua 18:1's sanctuary pattern) and calling them to *set your heart and your soul to follow
+Yahweh your God* (sole *soul* and *follow*) and build *the sanctuary of Yahweh God* for *the ark of
+Yahweh's covenant* (7th of 9) and *the holy vessels of God* (22:19 — matching 1 Kings 8:4, framing
+chapter 22 with 22:1's *Yahweh God*). See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]],
+[[Afraid and Dismayed - Deuteronomy 1.21, Joshua 1.9, and 1 Samuel 17.11]],
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]],
+[[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]],
+[[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]],
+[[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+[[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+[[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]],
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]], and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -1099,7 +1147,7 @@ merge, or reorder them freely.
 
 ### The preparations for the house (22:2–29)
 
-- [ ] David Prepares for the House — 1 Chronicles 22:2–19
+- [x] [[David Prepares for the House]] — 1 Chronicles 22:2–19
 - [ ] The Divisions of the Levites — 1 Chronicles 23:1–32
 - [ ] The Twenty-Four Courses of the Priests — 1 Chronicles 24:1–19
 - [ ] The Rest of the Sons of Levi — 1 Chronicles 24:20–31
@@ -1423,6 +1471,26 @@ merge, or reorder them freely.
   and 11 *sword* uses; Moses' wilderness tabernacle *in the high place at Gibeon* (final *Gibeon*,
   *high place*, *wilderness*, *inquire*) bypassed in fear (second *afraid* after 13:12); and *This
   is the house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1)
+- [[The Dwelling of God]], [[Blood]], [[War]], [[Strife and Peacemaking]], [[Names and Naming]],
+  [[Kingship and Empire]], [[Adoption]], [[Law and Obedience]], [[Wisdom]],
+  [[Wealth and Possessions]], [[Work]], [[The Nations]], [[The Fear of God]], [[Suffering]],
+  [[The Names of God]], [[The Glory of God]], [[Holiness]], [[Covenant]], and [[Life and Death]]
+  (22:2–19) — resident foreigners and masons cutting *dressed stones* (sole in stored WEB); iron
+  *nails* and *couplings*, brass *without weight*, and innumerable cedar from *the Sidonians*
+  (sole) and *Tyre* (final, Hiram unnamed); *young and tender* Solomon (1st of 2) and *before his
+  death* (sole noun *death*); *exceedingly magnificent, of fame and of glory throughout all
+  countries* (transferring 14:17's *fame*); *Yahweh's word* (final) barring David for shedding
+  *blood abundantly* and *great wars* while naming Solomon before birth as *a man of peace*
+  (*peace* final 2x, *quietness* sole); reversed son-before-father adoption and *throne* (3rd of
+  5); Moses-to-Joshua commissioning (*discretion and understanding*, 2nd/final genuine *law*,
+  *prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses*, *Be
+  strong and courageous. Don't be afraid, and don't be dismayed* pivoting from 21:30); *in my
+  affliction* stockpile of 100,000 gold and 1,000,000 silver talents (2nd/final *million* after
+  21:5) with skilled workmen (*Arise and be doing*); and *all the princes of Israel* (1st of 3)
+  charged on *rest on every side* and *the land is subdued before Yahweh* (closing the *subdue*
+  arc, matching Numbers 32:22) to *set your heart and your soul to follow Yahweh your God* and
+  bring *the ark of Yahweh's covenant* (7th of 9) and *the holy vessels of God* into *the sanctuary
+  of Yahweh God* (framing ch. 22 with 22:1)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1711,6 +1779,18 @@ merge, or reorder them freely.
   of six *Yahweh God* at 22:1; answers by fire from the sky and commands the angel to sheath his
   sword), and [[Moses]] (*Yahweh's tabernacle, which Moses made in the wilderness*, 21:29) —
   buying Ornan's threshing floor, fire from the sky, and naming the temple site (21:18–22:1)
+- [[David]] (gathers resident foreigners and masons for *dressed stones*, stockpiles unweighed
+  brass, iron, Sidonian/Tyrian cedar, and *in my affliction* 100,000 gold and 1,000,000 silver
+  talents *before his death*, quotes *Yahweh's word* barring him for bloodshed, charges Solomon in
+  Moses-to-Joshua terms, and commands *all the princes of Israel*, 22:2–19), [[Solomon]] (first
+  present-tense narrative scene, silent; *young and tender*, named before birth as *a man of
+  peace*, adopted as Yahweh's son on an eternal throne, blessed with *discretion and
+  understanding*, 22:5–17), [[God]] (*Yahweh* 17x, *God* 9x, including 2nd/final *Yahweh my God*,
+  4 of 7 *Yahweh your God*, 4th of 6 *Yahweh God* framing ch. 22 with 22:1, and 6th/final
+  *Yahweh's word*), [[Moses]] (mediator of *the statutes and the ordinances*, 5th of 9 mentions,
+  22:13), and [[The Sidonians]] (sole mention in 1 Chronicles, bringing abundant cedar with the
+  people of Tyre; [[Hiram (king of Tyre)]] unnamed, 22:4) — temple preparations and charges to
+  Solomon and the princes (22:2–19)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1858,3 +1938,9 @@ merge, or reorder them freely.
   Israel*, 22:1) and [[Gibeon]] (*the high place at Gibeon*, 21:29 — seventh/final *Gibeon* and
   second/final *high place* in 1 Chronicles, housing Moses' wilderness tabernacle; [[Moriah]] not
   yet named until 2 Chronicles 3:1) — transfer of Israel's central altar (21:18–22:1).
+- [[Tyre]] (*the people of Tyre*, 2nd and final mention in 1 Chronicles after 14:1, without naming
+  Hiram, 22:4) and [[Sidon (city)]] (referenced via *the Sidonians*, sole *Sidonians* in 1
+  Chronicles, bringing abundant cedar to David, 22:4; neither [[Jerusalem]] nor
+  [[The Threshing Floor of Araunah]] is named in 22:2–19, which speaks of *the land of Israel*,
+  *all countries*, *the earth*, and *the land* subdued before Yahweh) — geography of David's
+  temple preparations (22:2–19).

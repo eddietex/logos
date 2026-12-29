@@ -176,3 +176,18 @@ narrative with 22:9 (*a man of peace. I will give him rest from all his enemies 
 22:18 (*Hasn't he given you rest on every side? … the land is subdued*), reserving Deuteronomy
 12:10's rest formula for Solomon's temple-building reign. Source: stored WEB 2 Samuel 7:1, 11;
 1 Chronicles 17:1, 10; 18:1; 20:4; 22:9, 18.
+
+### 1 Chronicles 22:9, 18 now ingested — *man of peace* and *rest on every side*
+
+[[David Prepares for the House]] delivers both sides of Chronicles' rest theology in one chapter
+— and leaves an internal tension visible on the page. In 22:9, David quotes *Yahweh's word*
+reserving rest for Solomon before birth: *a man of peace* (*ʾîš mənûḥâ*). *I will give him rest
+from all his enemies all around; for his name shall be Solomon, and I will give peace and
+quietness to Israel in his days* (supplying the final two of nine *peace* occurrences in 1
+Chronicles and sole *man of peace* and *peace and quietness* in stored WEB). Yet nine verses later
+David already addresses Israel's princes in the present tense: *Hasn't he given you rest on every
+side? For he has delivered the inhabitants of the land into my hand; and the land is subdued before
+Yahweh, and before his people* (22:18 — closing Chronicles' four-verse *subdue* arc and matching
+Numbers 32:22 verbatim, directly ahead of building *the sanctuary of Yahweh God* as in Joshua
+18:1). Source: stored WEB Numbers 32:22; Joshua 18:1; 1 Chronicles 17:1, 10; 18:1; 20:4; 22:9,
+18–19.

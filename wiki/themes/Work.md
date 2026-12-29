@@ -1218,6 +1218,11 @@ Chronicles 2:55; 4:14, 21, 23.
   and his brothers left *to minister before the ark continually, as every day's work required*
   (sole *every day's work* in 1 Chronicles, treating continual sanctuary praise as ordered daily
   labor).
+- [[David Prepares for the House]] — 1 Chronicles 22:2–4, 14–16; resident foreigners and masons
+  (2nd/final after 14:1) set to cut *dressed stones* (sole in stored WEB), iron gate *nails* and
+  *couplings*, abundant *workmen … cutters and workers of stone and timber, and all kinds of men
+  who are skillful in every kind of work* (sole *workmen* and *cutters*), and David's charge
+  *Arise and be doing* (sole phrase in stored WEB).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

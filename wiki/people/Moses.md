@@ -1795,7 +1795,14 @@ sanctuary standing at Gibeon directly as Israel's central altar shifts to Jerusa
 tabernacle, which Moses made in the wilderness, and the altar of burnt offering, were at that time
 in the high place at Gibeon* (fourth and final *wilderness* in 1 Chronicles; see
 [[The Ark in Jerusalem and the Tabernacle at Gibeon - 1 Chronicles 16.37-42, 21.29, and 2 Chronicles 1.3-6]]).
-Source: stored WEB 1 Chronicles 6:3, 49; 11:3; 15:15; 21:29; Exodus 25:14–15; Numbers 4:15; 7:9.
+In [[David Prepares for the House]] (22:13 — 5th of 9 *Moses* mentions in 1 Chronicles), David
+binds Solomon's prosperity directly to Moses' law in Joshua-commissioning language: *Then you will
+prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning
+Israel. Be strong and courageous. Don't be afraid, and don't be dismayed* (see
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
+[[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]]).
+Source: stored WEB 1 Chronicles 6:3, 49; 11:3; 15:15; 21:29; 22:13; Exodus 25:14–15; Numbers 4:15;
+7:9; Joshua 1:6–9.
 
 ## Timeline / key events
 
@@ -2075,6 +2082,9 @@ out. See [[Offerings in the Land and Sins of Ignorance]].
 - [[The Threshing Floor of Ornan]] — 1 Chronicles 21:29; remembered as the maker of *Yahweh's
   tabernacle, which Moses made in the wilderness*, standing with *the altar of burnt offering* at
   Gibeon directly as Israel's central altar shifts to Ornan's threshing floor.
+- [[David Prepares for the House]] — 1 Chronicles 22:13; remembered as the mediator of *the statutes
+  and the ordinances which Yahweh gave Moses concerning Israel* (5th of 9 *Moses* mentions in 1
+  Chronicles), tying Solomon's prosperity to Mosaic obedience in Joshua-commissioning terms.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; *according to all that Moses the
   servant of God had commanded* (first canonical occurrence of *Moses the servant of God*).
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:15; *the children of the Levites bore

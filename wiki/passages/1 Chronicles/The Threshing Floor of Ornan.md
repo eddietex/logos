@@ -317,11 +317,14 @@ without harmonizing (compare [[David's Census - 2 Samuel 24 and 1 Chronicles 21.
   full price* from Ephron the Hittite
 - [[The Eighth Day and the Appearing Glory]] (Leviticus 9:24) and [[Elijah on Mount Carmel]] (1
   Kings 18:24, 38) — fire from Yahweh answering and consuming the burnt offering
-- 1 Chronicles 22:2–19; 28:14–20; 29:20, 29; 2 Chronicles 1:3–6; 3:1; 7:1 *(not yet ingested; 1
-  Chronicles in stored WEB)* — temple preparations directly following 22:1; gold and silver *by
-  weight* (28:14–18); *Don't be afraid* to Solomon (22:13; 28:20); assembly bowing (29:20); *the
-  history of Gad the seer* (29:29); Gibeon tabernacle (2 Chronicles 1:3–6); *Mount Moriah* (2
-  Chronicles 3:1); fire from heaven at temple dedication (2 Chronicles 7:1)
+- [[David Prepares for the House]] (1 Chronicles 22:2–19) — directly following pericope opening
+  Movement 5 (*The preparations for the house*), pivoting from 21:30's fear to *Don't be afraid,
+  and don't be dismayed* (22:13) and framing chapter 22 with *the sanctuary of Yahweh God* (22:19)
+- 1 Chronicles 28:14–20; 29:20, 29; 2 Chronicles 1:3–6; 3:1; 7:1 *(not yet ingested; 1 Chronicles
+  in stored WEB)* — gold and silver *by weight* (28:14–18); *Don't be afraid* to Solomon (28:20);
+  assembly bowing (29:20); *the history of Gad the seer* (29:29); Gibeon tabernacle (2 Chronicles
+  1:3–6); *Mount Moriah* (2 Chronicles 3:1); fire from heaven at temple dedication (2 Chronicles
+  7:1)
 
 ## Notes
 

@@ -62,3 +62,13 @@ by God. See [[Solomon]], [[Strife and Peacemaking]],
 
 Sources: stored WEB 1 Kings 5:4; 11:11, 14, 21, 23, 25; Ecclesiastes 9:11; Numbers 22:22, 32; 1 Samuel 29:4; 2 Samuel
 19:22. Hebrew WLC (OpenScriptures morphhb), all 39 files, lemma 7854 (*śāṭān*) and 6294 (*pegaʿ*), 2026-12-10.
+
+### 1 Chronicles 22:9, 18 now ingested — *peace and quietness to Israel in his days*
+
+In [[David Prepares for the House]], David quotes *Yahweh's word* promising that Solomon will be
+*a man of peace* with *rest from all his enemies all around* and *peace and quietness to Israel in
+his days* (22:9), and tells the princes Yahweh has already given *rest on every side* (22:18). That
+oracle stands alongside 1 Kings 5:4's *rest on every side. There is no enemy* (*ʾên śāṭān*) — and
+sharply beside 1 Kings 11:14–25's notice of Hadad and Rezon (*an adversary to Israel all the days
+of Solomon*, 11:25), which Chronicles never narrates. Source: stored WEB 1 Kings 5:4; 11:14–25; 1
+Chronicles 22:9, 18.

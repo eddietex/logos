@@ -71,3 +71,14 @@ Chronicles 29:26–28) gives the same forty years and *a good old age*, and in t
 [[The Days Drew Near to Die - Genesis 47.29, Deuteronomy 31.14, and 1 Kings 2.1]] and
 [[Slept with His Fathers - 2 Samuel 7.12, 1 Kings 2.10-12, and Acts 13.36]]. Source: stored WEB 1 Kings 2:1–12; Joshua
 23:14. 1 Chronicles 29:26–28 at bible-api.com, 2026-12-10. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
+
+### 1 Chronicles 22:5–19 now ingested — David's pre-death temple charge beside 1 Kings 2:1–9
+
+[[David Prepares for the House]] supplies Chronicles' first major charge from David to Solomon
+(*So David prepared abundantly before his death*, 22:5 — sole occurrence of the noun *death* in 1
+Chronicles). Where [[David's Charge to Solomon]] (1 Kings 2:1–9) pairs Mosaic law-keeping with
+deathbed political instructions concerning Joab, Barzillai's sons, and Shimei, Chronicles keeps the
+entire charge focused on building *the sanctuary of Yahweh God* and restores Joshua 1:9's full
+commissioning formula (*Be strong and courageous. Don't be afraid, and don't be dismayed*, 22:13).
+See [[Be Strong and Courageous - Moses to Joshua and David to Solomon]]. Source: stored WEB 1 Kings
+2:1–9; 1 Chronicles 22:5–19.

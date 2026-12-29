@@ -14,9 +14,9 @@ tags: [connection]
   the name of Yahweh his God because of the wars which were around him on every side*
 - [[The Ark Brought into the Temple]] — **1 Kings 8:17–19** (stored WEB) — Solomon at the dedication: *you did well that it was in your
   heart. Nevertheless, you shall not build the house*
-- **1 Chronicles 22:7–10** *(not yet ingested; WEB checked)* — David to Solomon: *You have shed blood abundantly, and have
+- [[David Prepares for the House]] — **1 Chronicles 22:7–10** (stored WEB) — David to Solomon: *You have shed blood abundantly, and have
   made great wars. You shall not build a house to my name*
-- **1 Chronicles 28:2–7** *(not yet ingested; WEB checked)* — David to the assembly: *because you are a man of war, and
+- **1 Chronicles 28:2–7** *(not yet ingested; stored WEB)* — David to the assembly: *because you are a man of war, and
   have shed blood*
 - **Acts 7:46–50** *(not yet ingested; WEB checked)* — Stephen: *But Solomon built him a house. However, the Most High
   doesn't dwell in temples made with hands*
@@ -100,3 +100,18 @@ the internal tension within 1 Chronicles sharper when David later quotes *Yahweh
 as barring him *because you have shed much blood on the earth in my sight* / *because you are a
 man of war, and have shed blood* (22:8; 28:3, stored WEB). Both speeches stand in the same book
 without harmonizing. Source: stored WEB 1 Chronicles 17:1–12; 22:8; 28:3; 2 Samuel 7:1–13.
+
+### 1 Chronicles 22:7–10 now ingested
+
+[[David Prepares for the House]] places the bloodshed disqualification at the head of Chronicles'
+temple-preparation movement, sharpening three book-wide contrasts. First, *Yahweh's word* at 22:8
+is the **sixth and final** occurrence of *Yahweh's word* in 1 Chronicles (after 10:13; 11:3, 10;
+12:23; 15:15), giving the bloodshed bar full prophetic weight even though 17:1–15 never narrates
+it. Second, *abundantly* appears in 1 Chronicles only twice — *So David prepared abundantly before
+his death* (22:5) and *You have shed blood abundantly* (22:8) — setting David's abundant
+preparation directly beside his abundant bloodshed, while *blood* (22:8 [2x]) and *shed* (22:8
+[2x]) pair with 11:19 and 28:3. Third, 22:8 stands directly inside the same speech that invokes
+David's conquests (*he has delivered the inhabitants of the land into my hand; and the land is
+subdued before Yahweh*, 22:18) and supplies unweighed brass (already linked to Hadadezer's cities
+at 18:8): Chronicles bars the warrior's hands while consecrating his war spoil. Source: stored WEB
+1 Chronicles 11:19; 17:1–15; 18:8; 22:3, 5, 7–10, 18; 28:3.

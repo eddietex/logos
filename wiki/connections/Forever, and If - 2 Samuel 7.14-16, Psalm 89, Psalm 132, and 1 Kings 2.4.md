@@ -231,5 +231,12 @@ may continue forever before you; for you, Yahweh, have blessed, and it is blesse
 only two occurrences in stored WEB 1 Chronicles: 17:27; 28:7) inside a direct condition on
 permanence (*I will establish his kingdom forever if he continues to do my commandments and my
 ordinances, as it is today*, 28:7) and warns Solomon (*if you forsake him, he will cast you off
-forever*, 28:9). Both claims stand side by side in 1 Chronicles without resolution. Source:
-stored WEB 2 Samuel 7:14–16, 24–29; 1 Chronicles 17:13–14, 22–27; 28:7, 9.
+forever*, 28:9). Both claims
+stand side by side in 1 Chronicles without resolution. In [[David Prepares for the House]], the
+two voices meet inside a single charge: David's quotation of the oracle keeps the dynasty
+unconditional (*I will establish the throne of his kingdom over Israel for ever*, 22:10), while
+three verses later David conditions Solomon's prosperity on Mosaic law-keeping (*Then you will
+prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning
+Israel*, 22:13), bridging chapter 17's unconditional *forever* and chapter 28's explicit *if* on
+the kingdom. Source: stored WEB 2 Samuel 7:14–16, 24–29; 1 Chronicles 17:13–14, 22–27; 22:10, 13;
+28:7, 9.

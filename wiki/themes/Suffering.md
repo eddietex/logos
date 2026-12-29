@@ -674,6 +674,10 @@ city-builder [[Sheerah]] (7:24) and Israel's conqueror [[Joshua (son of Nun)]] (
 - [[Ephraim and Asher]] — 1 Chronicles 7:21–23; Ephraim's bereavement from the Gath raid, *mourned
   many days*, comforted by his brothers, and naming [[Beriah (son of Ephraim)]] *because there was
   trouble with his house*.
+- [[David Prepares for the House]] — 1 Chronicles 22:14; *in my affliction I have prepared for
+  Yahweh's house* — sole occurrence of *affliction* in 1 Chronicles and sole *in my affliction*
+  across all stored WEB, tying David's hardship directly to his temple preparations (see
+  [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]]).
 
 ## Related themes
 

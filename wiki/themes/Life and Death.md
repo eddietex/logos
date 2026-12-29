@@ -1983,6 +1983,9 @@ David's kingdom without narrating either man's death. See
 - [[Nathan's Oracle to David]] — 1 Chronicles 17:11; *when your days are fulfilled that you must
   go to be with your fathers* (sole occurrence in 1 Chronicles, softening 2 Samuel 7:12's *sleep
   with your fathers* as the hinge from David's death to his son's eternal throne).
+- [[David Prepares for the House]] — 1 Chronicles 22:5; *So David prepared abundantly before his
+  death* — the sole occurrence of the noun *death* in stored WEB 1 Chronicles, framing all of
+  David's closing temple preparations as pre-death stewardship for *young and tender* Solomon.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

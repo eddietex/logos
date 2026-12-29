@@ -883,6 +883,31 @@ and [[The Temple Burned]] (2 Kings 25:13–17). See
 and [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]].
 Source: stored WEB 1 Chronicles 18:8; 1 Kings 7:15–47; 2 Kings 25:13–17.
 
+### *Young and tender*, *a man of peace* — 1 Chronicles 22:2–19
+
+In [[David Prepares for the House]], Solomon enters Chronicles' narrative directly as a present
+character for the first time (though he does not speak). David reflects that *Solomon my son is
+young and tender* (22:5 — first of two occurrences in all stored WEB, with 29:1; resonating with
+Solomon's own *I am just a little child* at Gibeon in 1 Kings 3:7, yet contrasting with 1 Kings
+2:6, 9 calling him already *a wise man*), summons him, and commands him to build *a house for
+Yahweh, the God of Israel* (22:6). Quoting *Yahweh's word*, David reveals a pre-birth naming and
+etymology absent from Samuel and Kings: *Behold, a son shall be born to you, who shall be a man of
+peace. I will give him rest from all his enemies all around; for his name shall be Solomon, and I
+will give peace and quietness to Israel in his days* (22:9 — WLC *ʾîš mənûḥâ*, *šəlōmōh*,
+*šālôm wāšeqeṭ*; flagged against 2 Samuel 12:24–25's birth-naming / *Jedidiah* and 1 Kings
+11:14–25's adversaries), followed by reversed-order sonship (*he will be my son, and I will be his
+father*) and an eternal throne (22:10). David then commissions him in Moses-to-Joshua terms —
+praying for *discretion and understanding* to keep *the law of Yahweh your God*, conditioning
+prosperity on observing Moses' statutes and ordinances, commanding *Be strong and courageous. Don't
+be afraid, and don't be dismayed* (22:11–13), handing over his vast stockpile and skilled workmen
+(*Arise and be doing, and may Yahweh be with you*, 22:14–16), and charging *all the princes of
+Israel* to help him (22:17). See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]],
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]], and
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]]. Source: stored WEB
+1 Chronicles 22:2–19; 29:1; 2 Samuel 12:24–25; 1 Kings 2:6, 9; 3:7; 11:14–25.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -972,6 +997,11 @@ Source: stored WEB 1 Chronicles 18:8; 1 Kings 7:15–47; 2 Kings 25:13–17.
 - First named in Chronicles, fourth of Bathshua's four — 1 Chronicles 3:5, [[David's Sons in Hebron and Jerusalem]]
 - Head of the royal line traced from Rehoboam past the exile to Anani — 1 Chronicles 3:10–24,
   [[The Kings of Judah and the Line After the Exile]]
+- Called *young and tender*, summoned and charged by David to build *a house for Yahweh, the God of
+  Israel*, revealed as named before birth as *a man of peace* (*Solomon*, *peace and quietness*),
+  commissioned in Moses-to-Joshua terms (*Be strong and courageous. Don't be afraid, and don't be
+  dismayed*), handed David's vast stockpile and skilled workmen (*Arise and be doing*), and
+  commended to *all the princes of Israel* — 1 Chronicles 22:2–19, [[David Prepares for the House]]
 
 ## Appears in
 
@@ -1155,6 +1185,12 @@ Source: stored WEB 1 Chronicles 18:8; 1 Kings 7:15–47; 2 Kings 25:13–17.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:8; first narrative mention in 1
   Chronicles, making *the bronze sea, the pillars, and the vessels of brass* from Hadadezer's
   bronze (unique to Chronicles).
+- [[David Prepares for the House]] — 1 Chronicles 22:2–19; first present-tense narrative scene in
+  1 Chronicles (silent); called *young and tender*, summoned and commanded to build Yahweh's house,
+  revealed as named before birth as *a man of peace* (*Solomon*, *peace and quietness*), adopted as
+  Yahweh's son on an eternal throne, charged in Moses-to-Joshua terms (*Be strong and courageous.
+  Don't be afraid, and don't be dismayed*), handed David's stockpile and skilled workmen (*Arise
+  and be doing*), and commended to *all the princes of Israel*.
 
 ## Related people
 

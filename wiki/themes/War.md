@@ -2186,6 +2186,11 @@ WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
   Israelite and 470,000 Judahite *men who drew a sword* (without Levi and Benjamin), answered by
   *the sword of your enemies*, *the sword of Yahweh*, and the angel's *drawn sword* over Jerusalem
   (7 of 1 Chronicles' 11 *sword* occurrences cluster in chapter 21).
+- [[David Prepares for the House]] — 1 Chronicles 22:8, 18; David's *great wars* (sole *great
+  wars* in 1 Chronicles) and abundant bloodshed disqualify him from building Yahweh's house, yet
+  those conquests (*delivered the inhabitants of the land into my hand; and the land is subdued
+  before Yahweh*, closing Chronicles' four-verse *subdue* arc and matching Numbers 32:22) clear the
+  ground and furnish the unweighed bronze for Solomon's sanctuary.
 
 ## Related themes
 

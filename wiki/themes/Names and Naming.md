@@ -949,6 +949,20 @@ right before David burns the Philistines' *gods* with fire (14:12). See
 and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored WEB 2 Samuel
 5:14–16, 20; 1 Chronicles 3:5–8; 13:11; 14:4–7, 11–12.
 
+### *His name shall be Solomon* — pre-birth naming and the house for the Name (1 Chronicles 22:7–10, 19)
+
+In [[David Prepares for the House]], David quotes *Yahweh's word* naming Solomon before his birth
+with an explicit peace etymology: *Behold, a son shall be born to you, who shall be a man of peace.
+I will give him rest from all his enemies all around; for his name shall be Solomon, and I will
+give peace and quietness to Israel in his days* (22:9 — WLC *šəlōmōh* beside *šālôm*). This places
+Solomon among Scripture's rare pre-birth namings (beside Isaac at Genesis 17:19 and Josiah at 1
+Kings 13:2) and stands in unharmonized contrast with 2 Samuel 12:24–25, where David names him at
+birth with no prior oracle and Nathan adds *Jedidiah* (*beloved of Yah*, absent from Chronicles).
+Four surrounding clauses also tether the temple itself to Yahweh's *name* (22:7, 8, 10, 19). See
+[[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]] and
+[[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]]. Source: stored WEB
+Genesis 17:19; 2 Samuel 12:24–25; 1 Kings 13:2; 1 Chronicles 22:7–10, 19.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:8, 18, 22; *These are the names*; *had a name among the three*.
 - [[David Mourns for Absalom]] — 2 Samuel 18:28–33; *šālôm* and *ʾAḇšālôm*.
@@ -1247,6 +1261,10 @@ and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored 
   *David made a name* while preserving Chronicles' distinct name forms (*Gath and its towns*,
   *Tibhath*, *Cun*, *Tou*, *Hadoram*, *Abimelech*, and *Shavsha*). See
   [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
+- [[David Prepares for the House]] — 1 Chronicles 22:7–10, 19; Yahweh names Solomon before birth
+  with an explicit peace etymology (*for his name shall be Solomon, and I will give peace and
+  quietness*, 22:9 — flagged against 2 Samuel 12:24–25's birth-naming / *Jedidiah*), surrounded by
+  four *house for/to the name* clauses (22:7, 8, 10, 19).
 
 ## Related themes
 

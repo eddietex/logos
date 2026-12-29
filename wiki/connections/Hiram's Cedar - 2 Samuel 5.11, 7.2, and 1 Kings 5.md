@@ -107,16 +107,18 @@ king *with a cedar ceiling* (Jeremiah 22:14); see
 [[Paneled with Cedar - 1 Kings 7.1-12, Jeremiah 22.13-15, and Haggai 1.4]] and [[Solomon's Palace]]. Source: stored WEB
 2 Samuel 7:2; 1 Kings 6:38; 7:1–12. WEB Jeremiah 22:14 checked at bible-api.com, 2026-12-10.
 
-### 1 Chronicles 14:1 and 17:1, 6 now ingested
+### 1 Chronicles 14:1, 17:1, 6, and 22:2, 4, 15 now ingested
 
 [[David's House and the Philistines Defeated]] opens with the **sole mention of Hiram** in 1
 Chronicles (*Hiram king of Tyre sent messengers to David with cedar trees, masons, and carpenters,
 to build him a house*, 14:1), reversing 2 Samuel 5:11's *carpenters, and masons* and shifting *and
-they built David a house* to the purpose clause *to build him a house*. Inside 1 Chronicles, *cedar*
-occurs four times: at 14:1, in [[Nathan's Oracle to David]] (17:1, 6 — David's *house of cedar*
-contrasted with *the ark of Yahweh's covenant* in a tent, and Yahweh's reply to *the judges of
-Israel*, *Why have you not built me a house of cedar?*), and in David's temple preparations (*cedar
-trees without number, for the Sidonians and the people of Tyre brought cedar trees in abundance to
-David*, 22:4 — naming Tyre without Hiram), while *masons* recurs once at 22:2 (*set masons to cut
-dressed stones to build God's house*). Source: stored WEB 2 Samuel 5:11; 7:2, 7; 1 Chronicles
-14:1; 17:1, 6; 22:2, 4.
+they built David a house* to the purpose clause *to build him a house*. Inside stored WEB 1
+Chronicles, *cedar* occurs **five times across four verses**: at 14:1, in
+[[Nathan's Oracle to David]] (17:1, 6 — David's *house of cedar* contrasted with *the ark of
+Yahweh's covenant* in a tent, and Yahweh's reply to *the judges of Israel*, *Why have you not
+built me a house of cedar?*), and twice in [[David Prepares for the House]] (*cedar trees without
+number, for the Sidonians and the people of Tyre brought cedar trees in abundance to David*, 22:4
+— closing *cedar* and *Tyre* in 1 Chronicles without naming Hiram), while *masons* makes its
+second and final appearance at 22:2 (*set masons to cut dressed stones to build God's house*) and
+22:15 echoes 2 Samuel 5:11's *ḥārāšê ʾeḇen* with *cutters and workers of stone and timber*.
+Source: stored WEB 2 Samuel 5:11; 7:2, 7; 1 Chronicles 14:1; 17:1, 6; 22:2, 4, 15.

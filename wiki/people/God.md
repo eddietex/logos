@@ -5506,6 +5506,13 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   offerings *from the sky by fire on the altar of burnt offering* (21:26 — second and final *fire*
   in 1 Chronicles after 14:12), commands the angel to put *his sword back into its sheath*
   (21:27), and has his house and altar for Israel designated on Ornan's threshing floor (22:1).
+- [[David Prepares for the House]] — 1 Chronicles 22:2–19; *Yahweh* (17x) and *God* (9x), including
+  *Yahweh, the God of Israel* (22:6), *Yahweh my God* (22:7, 2nd/final), *Yahweh your God* (22:11,
+  12, 18, 19 — 4 of 7 in 1 Chronicles), and *Yahweh God* (22:19 — 4th of 6, framing chapter 22 with
+  22:1); quoted via *Yahweh's word* (22:8–10, 6th/final) barring David for shedding blood
+  abundantly, naming Solomon before birth as *a man of peace*, adopting him as son (*he will be my
+  son, and I will be his father*), and establishing his throne forever, and invoked as giver of
+  *discretion and understanding*, *rest on every side*, and subdued land before his sanctuary.
 
 ## Related people
 

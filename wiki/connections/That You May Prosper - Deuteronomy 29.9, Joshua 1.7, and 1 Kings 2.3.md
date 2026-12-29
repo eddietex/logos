@@ -71,3 +71,17 @@ verb, *with all his heart, and prospered* (*hiṣlîaḥ*, 2 Chronicles 31:21), 
 [[Hezekiah King of Judah]]. Source: stored WEB Joshua 1:8; 1 Samuel 18:14; 1 Kings 2:3; 2 Kings 18:6–7. WEB 2 Chronicles
 31:21 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files,
 2026-12-13.
+
+### 1 Chronicles 22:11–13 now ingested — *prosper, if you observe to do* Moses' statutes
+
+In [[David Prepares for the House]], David repeats the Joshua 1:7–8 and 1 Kings 2:3 transfer for
+Solomon as temple builder: *may Yahweh be with you and prosper you* (22:11), *keep the law of
+Yahweh your God. Then you will prosper, if you observe to do the statutes and the ordinances which
+Yahweh gave Moses concerning Israel. Be strong and courageous. Don't be afraid, and don't be
+dismayed* (22:12–13). Inside stored WEB 1 Chronicles, *prosper* occurs only three times — in
+David's wish (22:11), in his Mosaic condition (22:13), and in the book's closing verdict when
+Solomon sits on Yahweh's throne *and prospered* (29:23). Where 1 Kings 2:2–3 drops *and
+courageous* and turns to Joab and Shimei, 1 Chronicles 22:13 restores Joshua 1:9's complete
+courage formula around Moses' law. See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]]. Source: stored WEB Joshua
+1:7–9; 1 Kings 2:2–3; 1 Chronicles 22:11–13; 29:23.

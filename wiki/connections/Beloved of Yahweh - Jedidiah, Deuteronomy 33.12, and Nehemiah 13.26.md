@@ -84,3 +84,13 @@ connects it to Solomon's *Jedidiah* beyond the root; the two names stand at eith
 the first son born to David and Bathsheba after the death of their child, and the mother of the last king Kings
 praises without reserve. The bracket is the wiki's observation. See [[Jedidah]]. Source: stored WEB 2 Samuel 12:24–25;
 2 Kings 22:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14. Lemma 3040 only at 2 Kings 22:1.
+
+### 1 Chronicles 22:9 now ingested — *Solomon*, *a man of peace*, without *Jedidiah*
+
+[[David Prepares for the House]] gives Solomon a naming account absent from 2 Samuel 12:24–25:
+David quotes *Yahweh's word* naming Solomon *before birth* with an explicit peace etymology
+(*Behold, a son shall be born to you, who shall be a man of peace … for his name shall be Solomon,
+and I will give peace and quietness to Israel in his days*, 22:9), while Chronicles never mentions
+the birth-name *Jedidiah* (*beloved of Yah*) or Nathan's embassy at his birth. Both accounts stand
+recorded side by side without harmonizing. Source: stored WEB 2 Samuel 12:24–25; 1 Chronicles
+22:9.

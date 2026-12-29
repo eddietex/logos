@@ -37,3 +37,14 @@ Sources: stored WEB Exodus 40:17–19, 34–35 and Joshua 18:1–10; comparisons
 
 [[The Dwelling of God]] and [[Land and Sojourning]] meet at a named place: the sanctuary
 anchors the assembly where the remaining inheritance is divided.
+
+### Echo in 1 Chronicles 22:18–19 — *the land is subdued before Yahweh* before building the sanctuary
+
+In [[David Prepares for the House]], David repeats the exact conquest-to-sanctuary sequence of
+Numbers 32:22 and Joshua 18:1 to Israel's princes: *and the land is subdued before Yahweh, and
+before his people … Arise therefore, and build the sanctuary of Yahweh God, to bring the ark of
+Yahweh's covenant and the holy vessels of God into the house that is to be built for Yahweh's name*
+(22:18–19). As Joshua 18:1 set up the Tent of Meeting at Shiloh once *The land was subdued before
+them*, Chronicles builds the Jerusalem temple once *the land is subdued before Yahweh*. See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]]. Source: stored WEB Numbers
+32:22; Joshua 18:1; 1 Chronicles 22:18–19.

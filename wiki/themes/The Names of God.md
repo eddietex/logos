@@ -650,6 +650,19 @@ after 17:16–17 and ahead of 22:19; 28:20; 29:1, and the **sole** occurrence of
 God* in all stored WEB). Source: stored WEB 1 Chronicles 16:2; 17:16–17; 21:18–22:1; 22:19; 28:20;
 29:1.
 
+### *Yahweh your God* and the *Yahweh God* inclusio — 1 Chronicles 22:2–19
+
+Across [[David Prepares for the House]] (22:2–19), *Yahweh* occurs **17 times** and *God* occurs
+**9 times**, concentrating four major Chronicles titles into David's two charges: *Yahweh, the God
+of Israel* (22:6 — 5th of 9 in 1 Chronicles), *Yahweh my God* (22:7 — 2nd and final, pairing with
+David's confession at 21:17), *Yahweh your God* (22:11, 12, 18, 19 — **4 of all 7** occurrences in
+1 Chronicles, shifting covenant ownership from David to Solomon and Israel's princes), and *Yahweh
+God* (22:19 — 4th of 6, forming an exact inclusio across chapter 22 with 22:1's *the house of
+Yahweh God* as *the sanctuary of Yahweh God*, sole exact phrase in stored WEB). Four clauses bind
+the house to Yahweh's *name* (22:7, 8, 10, 19), and 22:8 carries the **6th and final** *Yahweh's
+word* in 1 Chronicles. Source: stored WEB 1 Chronicles 11:2; 17:16–17; 21:17; 22:1–19; 28:8, 20;
+29:1, 20.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -983,6 +996,11 @@ God* in all stored WEB). Source: stored WEB 1 Chronicles 16:2; 17:16–17; 21:18
   *in Yahweh's name* (21:19, second/final in 1 Chronicles after 16:2) and *the house of Yahweh
   God* (22:1, third of six *Yahweh God* in 1 Chronicles and sole *house of Yahweh God* in stored
   WEB).
+- [[David Prepares for the House]] — 1 Chronicles 22:2–19; *Yahweh* (17x) and *God* (9x),
+  including *Yahweh, the God of Israel* (22:6), *Yahweh my God* (22:7, 2nd/final), *Yahweh your
+  God* (22:11, 12, 18, 19 — 4 of 7 in 1 Chronicles), *Yahweh God* (22:19 — 4th of 6, framing
+  chapter 22 with 22:1 as *the sanctuary of Yahweh God*), 6th/final *Yahweh's word* (22:8), and
+  four *house for/to the name* clauses.
 
 ## Related themes
 

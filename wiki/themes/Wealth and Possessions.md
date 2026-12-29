@@ -1358,6 +1358,24 @@ at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Da
 [[The Temple Burned]] and [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]]. Source: stored WEB 1 Kings 7:47;
 2 Kings 24:13; 25:13–17.
 
+### Prepared *in my affliction*, *without weight* and *without number* — 1 Chronicles 22:3–4, 14–16
+
+In [[David Prepares for the House]], temple provision moves beyond the 600 weighed gold shekels of
+Ornan's floor (21:25) to measureless scale: *brass in abundance without weight* (22:3, 14 — sole
+two *without weight* occurrences in all stored WEB), *cedar trees without number* (22:4), and
+David's tally *in my affliction* of *one hundred thousand talents of gold, one million talents of
+silver* (22:14 — sole *one million talents* in stored WEB, and the **2nd and final** *million* in
+1 Chronicles, pivoting directly from the census's *one million one hundred thousand* swordsmen at
+21:5 to a million talents of silver for Yahweh's house), closing *of the gold, the silver, the
+brass, and the iron, there is no number* (22:16). Chronicles records these vast figures alongside
+David's later personal offering (3,000 gold and 7,000 silver talents, 29:4), the leaders' gifts
+(5,000 gold and 10,000 silver talents, 29:7), and Solomon's 666-talent annual gold revenue (1 Kings
+10:14) without smoothing the scale. See
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]],
+[[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]], and
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]. Source: stored WEB 1
+Kings 10:14; 1 Chronicles 21:5, 25; 22:3–4, 14–16; 29:4, 7.
+
 ## Key passages
 - [[Ziba and Shimei]] — 2 Samuel 16:4; *all that belongs to Mephibosheth is yours*, on one man's word.
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; a crown of a talent of gold; *a great quantity of plunder*.
@@ -1765,6 +1783,11 @@ at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Da
   by weight for the place* (sole *shekels*, *sell*, *buy*, and *nothing* in 1 Chronicles; first of
   ten *by weight* uses ahead of 28:14–18; standing beside 2 Samuel 24:24's *fifty shekels of
   silver*). See [[For the Full Price - Machpelah and the Threshing Floor]].
+- [[David Prepares for the House]] — 1 Chronicles 22:3–4, 14–16; *brass in abundance without
+  weight* (sole two *without weight* uses in stored WEB), *cedar trees without number*, and David's
+  stockpile *in my affliction* of *one hundred thousand talents of gold, one million talents of
+  silver* (2nd/final *million* in 1 Chronicles after 21:5's census; sole *one million talents* in
+  stored WEB; recorded alongside 1 Kings 5–7 and 1 Chronicles 29:4, 7 without harmonizing).
 
 ## Related themes
 

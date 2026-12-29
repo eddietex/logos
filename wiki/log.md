@@ -45154,3 +45154,104 @@ Sources: stored WEB Genesis 23:9–16; Leviticus 9:24; Numbers 16:48; 25:8; 1 Sa
 [[Fire Consumed the Burnt Offering - Leviticus 9.24, 1 Kings 18.38, and 2 Chronicles 7.1]]; WLC
 was not newly consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 22.2-19 — David Prepares for the House
+
+Unattended `/ingest auto` pass on [[David Prepares for the House]] (1 Chronicles 22:2–19, opening
+Movement 5, *The preparations for the house*, 22:2–29:30).
+
+Pages created:
+- Passage (1): [[David Prepares for the House]] (`wiki/passages/1 Chronicles/David Prepares for the House.md`)
+- Connection (1): [[Be Strong and Courageous - Moses to Joshua and David to Solomon]]
+
+Pages revised:
+- Book (1): [[1 Chronicles]] (Overview, Pericopes box checked, Key themes, Key people, Key places)
+- Passage (1): [[The Threshing Floor of Ornan]]
+- Connections (19):
+  [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+  [[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]],
+  [[Afraid and Dismayed - Deuteronomy 1.21, Joshua 1.9, and 1 Samuel 17.11]],
+  [[That You May Prosper - Deuteronomy 29.9, Joshua 1.7, and 1 Kings 2.3]],
+  [[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]],
+  [[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]],
+  [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]],
+  [[The Throne of Yahweh's Kingdom - 1 Chronicles 17.14, 28.5, 29.23, and 2 Chronicles 9.8]],
+  [[Forever, and If - 2 Samuel 7.14-16, Psalm 89, Psalm 132, and 1 Kings 2.4]],
+  [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]],
+  [[All His Affliction - 1 Kings 2.26, 11.39, and Psalm 132.1]],
+  [[Josiah by Name - 1 Kings 13.2 and 2 Kings 23.15-18]],
+  [[Beloved of Yahweh - Jedidiah, Deuteronomy 33.12, and Nehemiah 13.26]],
+  [[No Adversary - 1 Kings 5.4 and 11.14-25]],
+  [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]],
+  [[A Talent of Gold - Exodus 25.39, 2 Samuel 12.30, 1 Chronicles 20.2, and 2 Kings 23.33]],
+  [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]],
+  [[The Tent Established at Shiloh - Exodus 40 and Joshua 18]], and
+  [[The Last Words of David - 2 Samuel 23.1, 1 Kings 2.1-10, and 1 Chronicles 23.27]]
+- People (5): [[David]], [[Solomon]], [[God]], [[Moses]], and [[The Sidonians]]
+- Places (2): [[Tyre]] and [[Sidon (city)]]
+- Themes (19): [[The Dwelling of God]], [[Blood]], [[War]], [[Strife and Peacemaking]],
+  [[Names and Naming]], [[Kingship and Empire]], [[Adoption]], [[Law and Obedience]], [[Wisdom]],
+  [[Wealth and Possessions]], [[Work]], [[The Nations]], [[The Fear of God]], [[Suffering]],
+  [[The Names of God]], [[The Glory of God]], [[Holiness]], [[Covenant]], and [[Life and Death]]
+- Indexes (12): `wiki/books/index.md` (39 / 52), `wiki/connections/Connections Index A-C.md`,
+  `D-H.md`, `I-N.md`, `O-S.md`, `T-Z.md`, `wiki/people/People Index A-E.md`, `F-M.md`, `N-Z.md`,
+  `wiki/places/index.md`, `wiki/themes/index.md`, `wiki/index.md` (723 passages · 723 people · 731
+  places · 88 themes · 1584 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Why David did not build — bloodshed and great wars (22:8; 28:3) vs. 2 Samuel 7:5–7, 1
+  Chronicles 17:4–6, and 1 Kings 5:3; 8:18–19.** David quotes *Yahweh's word* (6th and final in 1
+  Chronicles) barring him *because you have shed much blood on the earth in my sight* and *have
+  made great wars* (22:8 — 2nd and 3rd of 4 *blood* uses across 3 verses, 1st and 2nd of 3 *shed*
+  uses, and 2nd of 2 *abundantly* uses contrasting *prepared abundantly* at 22:5 with *shed blood
+  abundantly* at 22:8), an oracle nowhere narrated in 2 Samuel 7 or 1 Chronicles 17. Inside the
+  same speech, Chronicles consecrates David's war spoil and subdued land for the sanctuary (22:3,
+  14, 18).
+- **Solomon named before birth as *a man of peace* (22:9) vs. birth-naming / *Jedidiah* (2 Samuel
+  12:24–25) and Solomon's adversaries (1 Kings 11:14–25).** 22:9 quotes Yahweh promising an unborn
+  son (*Behold, a son shall be born to you*, contrasting with 17:11's *of your sons*) named in
+  advance with an explicit etymology (*for his name shall be Solomon, and I will give peace and
+  quietness to Israel in his days*, final two of 9 *peace* uses in 1 Chronicles), without naming
+  *Jedidiah* and standing beside 1 Kings 11:14–25's Hadad and Rezon (*all the days of Solomon*).
+- **Who received *rest* (22:9, 18 vs. 2 Samuel 7:1, 11) and unconditional *for ever* (22:10) beside
+  conditional *prosper, if* (22:13).** Chronicles reserves rest for Solomon (22:9) yet has David
+  tell the princes Yahweh already gave *rest on every side* (22:18), while 22:10's unconditional
+  sonship (reversed son-before-father order) and eternal throne stand three verses before 22:13's
+  conditional Mosaic prosperity (*prosper, if you observe to do*, bridging 17:14 and 28:7).
+- **David's vast pre-stockpile and foreign quarrymen (22:2–4, 14–16) vs. 1 Kings 5–7 and 1
+  Chronicles 29:2–7.** David gathers *the foreigners who were in the land of Israel* (2nd of 3
+  *foreigner*s) for *dressed stones* (sole in stored WEB), receives innumerable cedar from
+  *the Sidonians* (sole) and *the people of Tyre* (final, Hiram unnamed), and tallies *in my
+  affliction* (sole *affliction*) *one hundred thousand talents of gold, one million talents of
+  silver* (2nd/final *million* after 21:5's census; sole *one million talents* and *without weight*
+  [2x] in stored WEB) alongside skilled workmen (*Arise and be doing*). All figures stand alongside
+  1 Kings 5–7, 10:14, and 1 Chronicles 29:4, 7 without harmonizing.
+- **Moses-to-Joshua commissioning and *young and tender* Solomon (22:5, 11–13, 18–19) vs. 1 Kings
+  2:1–9.** David calls Solomon *young and tender* (1st of 2, with 29:1, echoing 1 Kings 3:7 rather
+  than 1 Kings 2:6, 9's *wise man*), omits Joab and Shimei, revives Joshua 1:9's exact fourfold
+  formula (*Be strong and courageous. Don't be afraid, and don't be dismayed*, 22:13 — pivoting
+  from David's dread at 21:30; joining Joshua 1:9 and 28:20 as the sole 3 verses in stored WEB
+  combining all three), and grounds temple building in *the land is subdued before Yahweh* (22:18 —
+  closing the 4-verse *subdue* arc and matching Numbers 32:22 verbatim ahead of Joshua 18:1's
+  sanctuary sequence) and *the sanctuary of Yahweh God* (22:19 — framing chapter 22 with 22:1's
+  *Yahweh God*, holding 17 *Yahweh* + 9 *God*, 2nd/final *Yahweh my God*, and 4 of 7 *Yahweh your
+  God*).
+
+Judgment calls: boundary 22:2–19 and title *David Prepares for the House* kept as planned on
+[[1 Chronicles]] with no title collision (keeping 1 Kings 2:1–12's [[David's Charge to Solomon]]
+distinct); unnamed collective groups (*the foreigners who were in the land of Israel*, *masons* /
+*workmen*, and *all the princes of Israel*) receive no separate person pages.
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]] created as a new typological
+connection page capturing Chronicles' Moses-to-Joshua commissioning model across 1 Chronicles 22
+and 28.
+
+Sources: stored WEB Numbers 32:22, 29; Deuteronomy 29:9; 31:2, 6–8, 23; Joshua 1:5–9; 8:1; 10:25;
+18:1; 2 Samuel 7:1–16; 12:24–25; 1 Kings 2:1–12; 3:7–9; 5:1–18; 7:47, 51; 8:4, 17–19; 10:14;
+11:14–25; 1 Chronicles 1:13; 2:4; 4:40; 11:4, 19; 13:12; 14:1, 17; 16:19, 40; 17:1–15; 18:8;
+19:6, 13; 20:2, 4; 21:5, 17, 30; 22:1–19; 23:1–2; 28:1–21; 29:1–30. Verified Hebrew WLC readings
+rely on previously verified notes in
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]],
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]], and
+[[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]]; WLC was not newly consulted in
+this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

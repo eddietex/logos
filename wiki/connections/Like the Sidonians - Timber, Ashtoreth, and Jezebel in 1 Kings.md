@@ -73,3 +73,11 @@ In [[Josiah's Reform]] the last Sidonian thing in Kings is removed: *the high pl
 had built for Ashtoreth the abomination of the Sidonians* (23:13). *The goddess of the Sidonians* (1 Kings 11:5, 33)
 becomes *the abomination* (*šiqquṣ*); the alliance that began with timber for the temple ends with the defilement of a
 high place beside the city. Source: stored WEB 1 Kings 11:5, 33; 2 Kings 23:13.
+
+### 1 Chronicles 22:4 now ingested — abundant cedar for David, without Kings' sequel
+
+In [[David Prepares for the House]], *the Sidonians* make their sole appearance in 1 Chronicles
+wholly on the positive side of Kings' thread: *cedar trees without number, for the Sidonians and
+the people of Tyre brought cedar trees in abundance to David* (22:4 — naming neither Hiram nor
+1 Kings 11 and 16's Sidonian wives, Ashtoreth, or Jezebel). Source: stored WEB 1 Chronicles 22:4;
+1 Kings 5:6; 11:1, 5; 16:31.

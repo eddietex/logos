@@ -1865,10 +1865,31 @@ sheaths his sword (21:26–27), sacrifices there because he is *afraid because o
 Yahweh's angel* and cannot go before Moses' tabernacle at Gibeon *to inquire of God* (21:28–30 —
 echoing his fear at Chidon's floor in 13:12; see
 [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]), and names the site
-*the house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1). Source:
+*the house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1). In
+[[David Prepares for the House]] (22:2–19), opening Chronicles' final temple-preparation movement,
+David gathers *the foreigners who were in the land of Israel* and sets masons to cut *dressed
+stones*, stockpiles iron for gate nails and couplings, *brass in abundance without weight*, and
+innumerable cedar from [[The Sidonians]] and the people of [[Tyre]] (without naming Hiram), and
+prepares *abundantly before his death* (sole noun *death* in 1 Chronicles) because [[Solomon]] is
+*young and tender* while Yahweh's house must be *exceedingly magnificent, of fame and of glory
+throughout all countries* (22:2–5). Summoning Solomon, David recounts *Yahweh's word* (6th/final
+in 1 Chronicles) barring him for shedding *blood abundantly* and making *great wars* (flagged
+against 17:4–6 and 2 Samuel 7:5–7) and naming Solomon before birth as *a man of peace* (*Solomon*,
+*peace and quietness*, 22:6–10 — flagged against 2 Samuel 12:24–25's birth-naming / *Jedidiah*);
+blesses Solomon with *discretion and understanding*, Mosaic law-keeping (*observe to do the
+statutes and the ordinances which Yahweh gave Moses concerning Israel*), and Joshua 1:9's fourfold
+courage charge (*Be strong and courageous. Don't be afraid, and don't be dismayed*, 22:11–13 —
+pivoting directly from David's own fear at 21:30); tallies what he prepared *in my affliction*
+(sole *affliction* in 1 Chronicles: 100,000 talents of gold, 1,000,000 talents of silver,
+unweighed brass and iron, timber, stone, and skilled workmen, 22:14–16); and commands *all the
+princes of Israel* to help Solomon, appealing to *rest on every side* and *the land is subdued
+before Yahweh* (22:17–19 — matching Numbers 32:22 and Joshua 18:1's sanctuary pattern). See
+[[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
+[[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]]. Source:
 stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40;
-13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:1–30; 22:1, 5, 8; 27:24;
-28:3; 29:10–19; Genesis 23:9; Deuteronomy 7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 21:1–30; 22:1–19; 27:24;
+28:3, 20; 29:1–19; Genesis 23:9; Numbers 32:22; Deuteronomy 7:5, 25; 10:8; 18:5; Joshua 1:6–9;
+18:1; 1 Samuel 14:18; 25:1; 27:6; 30:26–31; 2 Samuel 7:5–7; 12:24–25.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2158,6 +2179,13 @@ stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13
   sky as the angel sheaths his sword, sacrifices there out of fear of the sword instead of going
   to Gibeon, and declares *This is the house of Yahweh God, and this is the altar of burnt
   offering for Israel* — 1 Chronicles 21:18–22:1, [[The Threshing Floor of Ornan]].
+- Gathers resident foreigners, masons, iron, unweighed brass, and Sidonian/Tyrian cedar; reflects
+  that Solomon is *young and tender* and prepares *abundantly before his death*; recounts
+  *Yahweh's word* barring him for shedding blood abundantly and naming Solomon as *a man of peace*;
+  charges Solomon in Moses-to-Joshua terms (*Be strong and courageous. Don't be afraid, and don't
+  be dismayed*) with his *in my affliction* stockpile (100,000 talents of gold, 1,000,000 talents
+  of silver); and commands *all the princes of Israel* to help build *the sanctuary of Yahweh God*
+  — 1 Chronicles 22:2–19, [[David Prepares for the House]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2447,6 +2475,13 @@ stored WEB 1 Chronicles 3:4; 4:10, 28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13
   what *costs me nothing*), builds an altar and calls on Yahweh (answered *from the sky by fire*),
   sacrifices there out of fear of the angel's sword rather than going to Gibeon's tabernacle, and
   declares *This is the house of Yahweh God, and this is the altar of burnt offering for Israel*.
+- [[David Prepares for the House]] — 1 Chronicles 22:2–19; gathers resident foreigners and masons
+  to cut *dressed stones*, stockpiles iron, brass *without weight*, and Sidonian/Tyrian cedar,
+  prepares *abundantly before his death* for *young and tender* Solomon, recounts *Yahweh's word*
+  barring him for shedding blood abundantly and naming Solomon as *a man of peace*, charges Solomon
+  in Moses-to-Joshua terms (*Be strong and courageous. Don't be afraid, and don't be dismayed*)
+  with his *in my affliction* stockpile (100,000 gold and 1,000,000 silver talents), and commands
+  *all the princes of Israel* to help build *the sanctuary of Yahweh God*.
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

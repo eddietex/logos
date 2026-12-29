@@ -670,6 +670,21 @@ you, and peace be to your helpers; for your God helps you"* (12:18) — and Davi
 *captains of the band*. See [[Do You Come Peaceably - 1 Samuel 16.4 and 1 Kings 2.13]]. Source:
 stored WEB 1 Chronicles 12:16–18.
 
+### *A man of peace* and *rest on every side* — 1 Chronicles 22:9, 18
+
+In [[David Prepares for the House]], David quotes *Yahweh's word* defining Solomon's identity and
+reign through peace and rest: *Behold, a son shall be born to you, who shall be a man of peace. I
+will give him rest from all his enemies all around; for his name shall be Solomon, and I will give
+peace and quietness to Israel in his days* (22:9 — WLC *ʾîš mənûḥâ*, *šəlōmōh*, *šālôm wāšeqeṭ*,
+supplying the **8th and 9th (final)** occurrences of *peace* in stored WEB 1 Chronicles and the
+sole *man of peace* and *peace and quietness* across all stored WEB). Nine verses later David
+invokes *rest on every side* as already granted to Israel's princes (22:18), standing beside both
+2 Samuel 7:1 (which gave rest to David) and 1 Kings 11:14–25 (where Hadad and Rezon serve as
+adversaries *all the days of Solomon*). See
+[[Rest from All Your Enemies - Deuteronomy 12, Joshua 1, 21-23, and Hebrews 4]] and
+[[No Adversary - 1 Kings 5.4 and 11.14-25]]. Source: stored WEB 2 Samuel 7:1; 1 Kings 5:4;
+11:14–25; 1 Chronicles 22:9, 18.
+
 ## Key passages
 - [[Sheba's Revolt]] — 2 Samuel 20:1, 16–22; *We have no portion in David*; *those who are peaceable and faithful in Israel*.
 - [[Barzillai and the Quarrel over the King]] — 2 Samuel 19:41–43; *Why then did you despise us?*; *the words of the men
@@ -902,6 +917,10 @@ stored WEB 1 Chronicles 12:16–18.
   themselves odious* (*hiṯbāʾăšû*, sole *odious* in 1 Chronicles) to David, while Hadadezer's
   defeated servants *made peace with David* personally (sole *made peace* in 1 Chronicles, against
   2 Samuel 10:19's *with Israel*). See [[Made Odious - Baash from Shechem to Absalom]].
+- [[David Prepares for the House]] — 1 Chronicles 22:9, 18; Solomon named before birth as *a man of
+  peace* (*ʾîš mənûḥâ*), promised *rest from all his enemies all around* and *peace and quietness
+  to Israel in his days* (final two of 9 *peace* uses in 1 Chronicles; sole *man of peace* and
+  *peace and quietness* in stored WEB), followed by *rest on every side* for Israel's princes.
 
 ## Related themes
 

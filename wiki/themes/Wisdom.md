@@ -1387,6 +1387,10 @@ Source: stored WEB Genesis 49:14–15; 1 Chronicles 7:1–5; 12:23, 32.
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:32; Issachar's 200 heads *who had
   understanding of the times, to know what Israel ought to do*, with *all their brothers … at their
   command*.
+- [[David Prepares for the House]] — 1 Chronicles 22:12, 15; David prays *May Yahweh give you
+  discretion and understanding* (sole *discretion* in 1 Chronicles and sole *discretion and
+  understanding* in stored WEB; 2nd of 3 *understanding* uses) so Solomon may keep Yahweh's law,
+  and supplies *all kinds of men who are skillful in every kind of work* (3rd of 4 *skillful*).
 
 ## Related themes
 

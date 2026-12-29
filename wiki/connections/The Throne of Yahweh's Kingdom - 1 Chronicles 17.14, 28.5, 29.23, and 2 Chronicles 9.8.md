@@ -39,7 +39,9 @@ only five times — and traces a deliberate progression from the heir's throne t
 1. **17:12** — *He will build me a house, and I will establish his throne forever.*
 2. **17:14** — *but I will settle him in my house and in my kingdom forever. His throne will be
    established forever.* (Sole occurrence of *my kingdom* in 1 Chronicles.)
-3. **22:10** — *I will establish the throne of his kingdom over Israel for ever.*
+3. **22:10** ([[David Prepares for the House]]) — *I will establish the throne of his kingdom over
+   Israel for ever.* (Uses *his kingdom* beside 17:14's *my kingdom* and 28:5's *Yahweh's kingdom*,
+   and the book's sole two-word *for ever* beside 22 *forever* uses.)
 4. **28:5** — *he has chosen Solomon my son to sit on the throne of Yahweh's kingdom over Israel.*
    (Sole occurrence of *Yahweh's kingdom* in 1 Chronicles.)
 5. **29:23** — *Then Solomon sat on the throne of Yahweh as king instead of David his father.*

@@ -1176,6 +1176,10 @@ stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
 - [[The Threshing Floor of Ornan]] — 1 Chronicles 21:26–22:1; a Jebusite's working wheat threshing
   floor is consecrated by fire *from the sky* on the altar of burnt offering and declared *the
   house of Yahweh God, and this is the altar of burnt offering for Israel* (22:1).
+- [[David Prepares for the House]] — 1 Chronicles 22:19; David charges Israel's princes to *build
+  the sanctuary of Yahweh God, to bring the ark of Yahweh's covenant and the holy vessels of God
+  into the house that is to be built for Yahweh's name* (2nd of 4 *sanctuary* uses in 1 Chronicles;
+  sole *sanctuary of Yahweh God* in stored WEB; *holy vessels* matching 1 Kings 8:4).
 
 ## Related themes
 

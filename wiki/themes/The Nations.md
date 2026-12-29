@@ -1728,6 +1728,12 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
   mentions of [[The Jebusites]] in 1 Chronicles) sees the angel while threshing wheat, bows to
   David, offers the floor, oxen, wood, and wheat freely (*I give it all*), and sells *the place*
   for 600 shekels of gold by weight so a Jebusite's floor becomes *the house of Yahweh God*.
+- [[David Prepares for the House]] — 1 Chronicles 22:2, 4–5, 18; *the foreigners who were in the
+  land of Israel* (2nd of 3 *foreigner*s in 1 Chronicles, between 16:19 and 29:15) gathered to cut
+  dressed stones; *the Sidonians* (sole in 1 Chronicles) and *the people of Tyre* (final) bringing
+  abundant cedar; the temple intended to be *of fame and of glory throughout all countries*
+  (transferring 14:17's *fame*); and *the inhabitants of the land* (2nd/final after 11:4) delivered
+  and subdued.
 
 ## Related themes
 

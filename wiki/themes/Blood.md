@@ -605,10 +605,27 @@ In [[The Mighty Men Who Strengthened David]], David pours out Bethlehem's well-w
 and refuses to drink it: *My God forbid me, that I should do this! Shall I drink the blood of these
 men who have put their lives in jeopardy? For they risked their lives to bring it* (11:19).
 Chronicles adds the explicit verb *Shall I drink* against 2 Samuel 23:17 (*Isn't this the blood*)
-and introduces **the first of only three occurrences of *blood*** in stored WEB 1 Chronicles — the
-other two being Yahweh's word barring David from building the temple because he shed blood
-abundantly (22:8; 28:3). See [[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]].
-Source: stored WEB 2 Samuel 23:16–17; 1 Chronicles 11:18–19; 22:8; 28:3.
+and introduces **the first of four occurrences of *blood* across three verses** in stored WEB 1
+Chronicles — the other three being Yahweh's word barring David from building the temple because he
+shed blood abundantly (22:8 [2x]; 28:3). See
+[[Drew Water and Poured It Out - 1 Samuel 7.6 and 2 Samuel 23.16]]. Source: stored WEB 2 Samuel
+23:16–17; 1 Chronicles 11:18–19; 22:8; 28:3.
+
+### *You have shed blood abundantly* — 1 Chronicles 22:8
+
+In [[David Prepares for the House]], David quotes *Yahweh's word* (6th and final in 1 Chronicles)
+giving Chronicles' distinctive reason why David may not build the temple: *You have shed blood
+abundantly, and have made great wars. You shall not build a house to my name, because you have shed
+much blood on the earth in my sight* (22:8 — supplying the 2nd and 3rd of 4 *blood* uses and the
+1st and 2nd of 3 *shed* uses in 1 Chronicles, ahead of 28:3; *abundantly* appears in 1 Chronicles
+only at 22:5 and 22:8, setting abundant preparation directly beside abundant bloodshed). Neither
+2 Samuel 7:5–7 nor 1 Chronicles 17:4–6 contains this bloodshed disqualification; both the internal
+tension inside 1 Chronicles and the contrast with 1 Kings 5:3 and 8:18–19 stand recorded without
+harmonizing, alongside Chronicles' simultaneous consecration of David's war spoil (18:8; 22:3, 14,
+18). See [[Why David Did Not Build - 2 Samuel 7, 1 Kings 5 and 8, and 1 Chronicles 22 and 28]] and
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
+Source: stored WEB 2 Samuel 7:5–7; 1 Kings 5:3; 8:18–19; 1 Chronicles 17:4–6; 18:8; 22:3, 5, 8,
+14, 18; 28:3.
 
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:17; *Isn't this the blood of the men who risked their lives to go?*
@@ -740,8 +757,12 @@ See [[Blood Reserved from Food - Genesis 9 and Leviticus 3]] for the food prohib
 - [[Manasseh King of Judah]] — 2 Kings 21:16; innocent blood filling Jerusalem.
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:4; *he filled Jerusalem with innocent blood*.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:19; *Shall I drink the blood of these
-  men who have put their lives in jeopardy?* (first of three *blood* occurrences in 1 Chronicles,
-  ahead of 22:8 and 28:3).
+  men who have put their lives in jeopardy?* (first of four *blood* occurrences across three verses
+  in 1 Chronicles, ahead of 22:8 [2x] and 28:3).
+- [[David Prepares for the House]] — 1 Chronicles 22:8; *You have shed blood abundantly, and have
+  made great wars. You shall not build a house to my name, because you have shed much blood on the
+  earth in my sight* (2nd and 3rd of 4 *blood* uses and 1st and 2nd of 3 *shed* uses in 1
+  Chronicles; recorded beside 2 Samuel 7:5–7 and 1 Chronicles 17:4–6 without harmonizing).
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

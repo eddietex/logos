@@ -742,6 +742,19 @@ directly by David's twin charges to Solomon, *Don't be afraid, and don't be dism
 28:20). See [[Two Threshing Floors - Chidon and Ornan in 2 Samuel and 1 Chronicles]]. Source:
 stored WEB 1 Chronicles 13:12; 21:20, 26–30; 22:13; 28:20.
 
+### From David's dread to Solomon's courage — 1 Chronicles 22:13
+
+Directly thirteen verses after David cannot go to Gibeon *for he was afraid because of the sword of
+Yahweh's angel* (21:30), [[David Prepares for the House]] turns the book's third occurrence of
+*afraid* into Moses' and Yahweh's commissioning command to Joshua: *Be strong and courageous. Don't
+be afraid, and don't be dismayed* (22:13 — repeated publicly at 28:20, the only two occurrences of
+*strong and courageous* and *dismayed* in 1 Chronicles, and joining Joshua 1:9 as the only three
+verses in all stored WEB combining all three expressions). The fear that halted David at the two
+threshing floors (13:12; 21:30) gives way to fearless obedience in building the house Yahweh has
+chosen. See [[Be Strong and Courageous - Moses to Joshua and David to Solomon]] and
+[[Afraid and Dismayed - Deuteronomy 1.21, Joshua 1.9, and 1 Samuel 17.11]]. Source: stored WEB
+Joshua 1:9; 1 Chronicles 13:12; 21:30; 22:13; 28:20.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:3; *who rules in the fear of God*.
 - [[Uzzah and the Ark]] — 2 Samuel 6:9; *David was afraid of Yahweh that day*; *How could Yahweh's ark come to me?*
@@ -1061,6 +1074,9 @@ stored WEB 1 Chronicles 13:12; 21:20, 26–30; 22:13; 28:20.
   of the angel (sole *hid*), and David *couldn't go before [Gibeon's tabernacle] to inquire of
   God; for he was afraid because of the sword of Yahweh's angel* (second of four *afraid* uses in
   1 Chronicles, pairing with 13:12 ahead of 22:13 and 28:20).
+- [[David Prepares for the House]] — 1 Chronicles 22:13; *Be strong and courageous. Don't be
+  afraid, and don't be dismayed* — 3rd of 4 *afraid* uses in 1 Chronicles, pivoting directly from
+  David's dread at Ornan's floor (21:30) into Joshua 1:9's commissioning command for Solomon.
 
 ## Related themes
 

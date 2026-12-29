@@ -53,12 +53,24 @@ they give Israel a queen, and Baal comes with her. *Meleḵ ṣîḏōnîm*, *ki
 (5:1), and the text does not say whether the titles name one realm. See [[Ahab King over Israel]] and
 [[Like the Sidonians - Timber, Ashtoreth, and Jezebel in 1 Kings]]. Source: stored WEB 1 Kings 5:1, 6; 11:5; 16:31.
 
+### Cedar in abundance for David — 1 Chronicles 22:4
+
+In [[David Prepares for the House]], *the Sidonians and the people of Tyre brought cedar trees in
+abundance to David* (22:4 — the **sole occurrence of *Sidonians*** in 1 Chronicles, naming neither
+[[Hiram (king of Tyre)]] nor 1 Kings 11 and 16's idolatrous sequel). Unlike 1 Kings 5:6, where
+Solomon later negotiates with Hiram for Sidonian timber-cutters, Chronicles places the Sidonians'
+abundant cedar deliveries directly into David's own temple stockpile before his death. See
+[[Solomon and Hiram - 1 Kings 5 and 2 Chronicles 2]] and
+[[Hiram's Cedar - 2 Samuel 5.11, 7.2, and 1 Kings 5]]. Source: stored WEB 1 Chronicles 22:4; 1
+Kings 5:6.
+
 ## Timeline / key events
 
 - Name Hermon *Sirion* — [[The Defeat of Og Recounted]].
 - Their land is part of the land still remaining — [[The Land That Remains]].
 - Left to test Israel — [[The Nations Left to Test Israel]].
 - Listed by Yahweh as a people he saved Israel from — [[Israel's Repentance Under Ammon]].
+- Bring *cedar trees in abundance to David* alongside *the people of Tyre* for the temple — [[David Prepares for the House]] (1 Chronicles 22:4).
 - Cut the cedar for the temple, *like the Sidonians* — [[Solomon's Treaty with Hiram]].
 - Among Solomon's foreign wives; their goddess Ashtoreth followed by him — [[Solomon's Wives Turn His Heart]].
 
@@ -72,6 +84,7 @@ they give Israel a queen, and Baal comes with her. *Meleḵ ṣîḏōnîm*, *ki
 - [[Solomon's Wives Turn His Heart]] — 1 Kings 11:1, 5; Sidonian wives; *Ashtoreth the goddess of the Sidonians*.
 - [[Ahijah's Torn Garment]] — 1 Kings 11:33; *Ashtoreth the goddess of the Sidonians*.
 - [[Ahab King over Israel]] — 1 Kings 16:31; *Jezebel the daughter of Ethbaal king of the Sidonians*.
+- [[David Prepares for the House]] — 1 Chronicles 22:4; sole mention of *Sidonians* in 1 Chronicles; bring *cedar trees in abundance to David* with *the people of Tyre*.
 
 ## Related people
 

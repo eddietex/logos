@@ -14,9 +14,10 @@ tags: [connection]
   Ammon sent one thousand talents of silver to hire chariots and horsemen out of Mesopotamia, out
   of Aram-maacah, and out of Zobah. So they hired for themselves thirty-two thousand chariots,
   and the king of Maacah with his people, who came and encamped near Medeba.* *(stored WEB)*
-- Compare **1 Chronicles 22:14; 29:4, 7** *(not yet ingested; stored WEB)* — David's *one million
-  talents of silver*, *seven thousand talents of refined silver*, and the leaders' *ten thousand
-  talents* of silver for Yahweh's house.
+- Compare [[David Prepares for the House]] (**1 Chronicles 22:14**, stored WEB — *one million
+  talents of silver*, alongside *one hundred thousand talents of gold*, sole *one million talents*
+  in stored WEB) and **1 Chronicles 29:4, 7** *(not yet ingested; stored WEB)* — *seven thousand
+  talents of refined silver*, and the leaders' *ten thousand talents* of silver for Yahweh's house.
 - Compare **Esther 3:9** *(not yet ingested; previously verified in WLC notes on
   [[Menahem, Pekahiah, and Pekah]])* — Haman's *ten thousand talents of silver* offered to
   destroy the Jews.

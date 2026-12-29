@@ -20,8 +20,10 @@ tags: [connection]
   vessels of brass* (18:8), and records David dedicating Hadoram's vessels and the silver and gold
   *carried away from all the nations; from Edom, from Moab, from the children of Ammon, from the
   Philistines, and from Amalek* (18:11).
-- **1 Chronicles 22:3, 14** *(not yet ingested; stored WEB)* — David prepares *brass in abundance
-  without weight* alongside gold, silver, iron, timber, and stone for Yahweh's house.
+- [[David Prepares for the House]] — **1 Chronicles 22:3, 8, 14, 18** (stored WEB) — David
+  prepares *brass in abundance without weight* alongside *one hundred thousand talents of gold, one
+  million talents of silver*, iron, timber, and stone for Yahweh's house directly alongside 22:8's
+  bloodshed bar and 22:18's *the land is subdued before Yahweh*.
 - **1 Chronicles 26:20, 26–28** *(not yet ingested; stored WEB)* — Levitical treasurers over *all
   the treasures of the dedicated things*, explicitly specifying: *They dedicated some of the
   plunder won in battles to repair Yahweh's house. All that Samuel the seer, and Saul the son of

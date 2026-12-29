@@ -168,6 +168,10 @@ Chronicles 22:11 checked at bible-api.com (`translation=web`), 2026-12-13.
 - [[Nathan's Oracle to David]] — 1 Chronicles 17:13; *I will be his father, and he will be my son*,
   dropping 2 Samuel 7:14's chastening *rod of men* and passing straight to unwithdrawn *loving
   kindness* and settlement *in my house and in my kingdom forever*.
+- [[David Prepares for the House]] — 1 Chronicles 22:10; David quotes *Yahweh's word* applying
+  royal sonship directly to Solomon by name in reversed son-before-father order: *he will be my
+  son, and I will be his father; and I will establish the throne of his kingdom over Israel for
+  ever*. See [[I Will Be His Father - 2 Samuel 7.14, Psalm 2.7, Psalm 89, and Hebrews 1.5]].
 
 ## Related themes
 

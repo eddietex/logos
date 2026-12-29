@@ -314,6 +314,10 @@ mantle, as Moses was covered by Yahweh's hand (Exodus 33:22). See [[Elijah at Ho
   *Declare his glory among the nations*, *Honor and majesty are before him*, and *ascribe to Yahweh
   glory and strength! Ascribe to Yahweh the glory due to his name* (first four of six *glory* uses
   and first *majesty* in 1 Chronicles).
+- [[David Prepares for the House]] — 1 Chronicles 22:5; *the house that is to be built for Yahweh
+  must be exceedingly magnificent, of fame and of glory throughout all countries* (5th of 6 *glory*
+  uses in 1 Chronicles, between 16:10–29 and 29:11; sole *magnificent* and sole *fame and of glory*
+  in stored WEB).
 
 ## Related themes
 
