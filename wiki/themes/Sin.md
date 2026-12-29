@@ -1059,6 +1059,16 @@ the gods of the peoples of the land, whom God destroyed before them* (5:25). Whe
 corporate *maʿal* brings Assyrian deportation *to this day* (5:26). See [[Reuben, Gad, and the Half-Tribe of Manasseh]].
 Source: stored WEB 1 Chronicles 5:1, 25–26.
 
+### Judah exiled *for their disobedience* (*maʿal*) — 1 Chronicles 9:1
+
+At the hinge between Israel's tribal genealogies and Jerusalem's post-exilic resettlement,
+Chronicles sums up the Babylonian captivity in nine words: *Judah was carried away captive to
+Babylon for their disobedience* (9:1). This is the book's third occurrence of ***maʿal***
+(*trespass / unfaithfulness*; WEB *disobedience*), standing directly between the eastern tribes'
+exile (5:25–26) and Saul's death *for his trespass* (10:13). Chronicles offers no catalogue of
+specific kings' sins here — *maʿal* alone names the covenant breach behind exile. See
+[[Those Who Dwelt in Jerusalem]]. Source: stored WEB 1 Chronicles 2:7; 5:25; 9:1; 10:13.
+
 ## Key passages
 - [[Shimei and Mephibosheth Meet the King]] — 2 Samuel 19:19–20; *that which your servant did perversely*; *I have sinned*.
 - [[Nathan's Parable]] — 2 Samuel 12:9–13; *Why have you despised Yahweh's word?*; *I have sinned against Yahweh*.
@@ -1402,6 +1412,9 @@ Source: stored WEB 1 Chronicles 5:1, 25–26.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:7; Achar's *maʿal*, the first in the book.
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:1, 25–26; Reuben defiles his father's couch; the
   eastern tribes' corporate *maʿal* (*They trespassed against the God of their fathers*) brings Assyrian exile.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1; *Judah was carried away captive to Babylon
+  for their disobedience* — Chronicles' third *maʿal*, between the eastern tribes (5:25) and Saul
+  (10:13).
 
 ## Related themes
 

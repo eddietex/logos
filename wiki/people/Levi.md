@@ -301,7 +301,7 @@ Numbers now gives the tribe a rite of its own. The Levites are sprinkled, shaved
 
 See [[The Lamps and the Levites Cleansed]]. Source: stored WEB Numbers 8.
 
-## In 1 Chronicles 2 and 6
+## In 1 Chronicles 2, 6, and 9
 
 Named third of *the sons of Israel* (2:1–2), in Chronicles' own order of the twelve; see
 [[The Twelve Sons and the Lists That Reorder Them]] and [[The Sons of Israel and the Line to David]].
@@ -324,8 +324,17 @@ across Israel's tribes (6:54–81; 48 stated across the four lots, 42 named, Dan
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
 [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]],
-and [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]]. Source: stored WEB 1
-Chronicles 2:1–17; 6:1–81.
+and [[The Sons of Levi - Genesis 46, Exodus 6, and Numbers 3 and 26]]. In [[Those Who Dwelt in Jerusalem]]
+(9:2, 14–34), Levi dominates the post-exilic Jerusalem register: Levites stand among *the first
+inhabitants* (9:2), four clans appear ([[Merari]], [[Asaph (son of Berechiah)]], [[Jeduthun]], and
+Netophathite *Berechiah*, 9:14–16), 212 Korahite gatekeepers guard *the camp of the children of
+Levi* and *the gates of Yahweh's house, even the house of the tent* on four sides in seven-day
+village rotations under four chief gatekeepers over rooms and treasuries (9:17–27), Levites
+manage counted vessels, sanctuary stores, pan-baked offerings (*Mattithiah*), and Sabbath
+showbread (*the sons of the Kohathites*) while priests mix spices (9:28–32), and resident singers
+minister *day and night* (9:33), sealing chapters 2–9 with *These were heads of fathers'
+households of the Levites … These lived at Jerusalem* (9:34). Source: stored WEB 1 Chronicles
+2:1–17; 6:1–81; 9:2, 14–34.
 
 ## Timeline / key events
 
@@ -482,6 +491,10 @@ Chronicles 2:1–17; 6:1–81.
   and *their brothers the Levites* appointed over the tabernacle's service.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:64, 77; *The children of Israel gave to the
   Levites the cities with their suburbs* (48 stated across the four houses, 42 named).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:2, 14–34; Levites among *the first
+  inhabitants*, Merari/Asaph/Jeduthun/Netophathite lines, 212 Korahite gatekeepers (*the camp of
+  the children of Levi*), counted vessels, pan-baking, Kohathite Sabbath showbread, day-and-night
+  singers, and closing colophon (9:34).
 
 ## Related people
 

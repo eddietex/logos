@@ -62,7 +62,7 @@ His sons take the tabernacle after Judah's camp has gone, alongside Gershon's so
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–81
+### In 1 Chronicles 6:1–81 and 9:14
 
 Named third of *The sons of Levi* (6:1, 16) and father of *Mahli and Mushi* (6:19). Verses 29–30
 give a seven-name descending line through *Mahli* (*Libni, Shimei, Uzzah, Shimea, Haggiah, Asaiah*),
@@ -76,7 +76,10 @@ keep four. See [[The High Priests from Levi to the Exile]], [[The Levites and th
 [[The Sons of Aaron and Their Cities]],
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
 and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 23:21, 23.
+In [[Those Who Dwelt in Jerusalem]] (9:14), Merari heads Jerusalem's returning Levites via
+*Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, of the sons of Merari*
+(parallel Nehemiah 11:15 adds *the son of Bunni* and drops *of the sons of Merari*). Source:
+stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 9:14; 23:21, 23.
 
 ## Timeline / key events
 
@@ -111,6 +114,8 @@ Source: stored WEB 1 Chronicles 6:1, 16, 19, 29–30, 44–47, 63, 77–81; 23:2
   ancestor of left-hand chief singer [[Ethan (son of Kishi)]].
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:63, 77–81; twelve cities stated from
   Reuben, Gad, and Zebulun, ten named (only *Rimmono* and *Tabor* from Zebulun).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:14; heads the Jerusalem Levitical register
+  through *Shemaiah* (*of the sons of Merari*).
 
 ## Related people
 

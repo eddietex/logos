@@ -139,6 +139,16 @@ that began as a builders' project against scattering (Genesis 11:4) is where the
 observations are the wiki's. See [[Jehoiachin Released from Prison]] and [[Evilmerodach]]. Source: stored WEB Genesis 11:4; 2 Kings 20:12;
 25:27–30.
 
+### *Judah was carried away captive to Babylon for their disobedience* — 1 Chronicles 9:1
+
+Babylon's first mention in 1 Chronicles arrives at the hinge of the nine-chapter genealogical
+prologue (6:15 named [[Nebuchadnezzar]] without naming the city): *Judah was carried away captive
+to Babylon for their disobedience* (9:1). In nine words Chronicles compresses the fall of 2 Kings
+24–25 under its signature word *maʿal* (*disobedience / trespass*, third use in the book after 2:7
+and 5:25) and immediately crosses to *the first inhabitants* dwelling again in their cities and in
+[[Jerusalem]] (9:2–3). See [[Those Who Dwelt in Jerusalem]]. Source: stored WEB 1 Chronicles 6:15;
+9:1–3.
+
 ## Appears in
 
 - [[The Table of Nations]] — Genesis 10:10: named as the first city of the first kingdom
@@ -152,6 +162,7 @@ observations are the wiki's. See [[Jehoiachin Released from Prison]] and [[Evilm
 - [[The Temple Burned]] — 2 Kings 25:8–21; *king of Babylon*; *carried the brass pieces to Babylon*
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:22–24; *Nebuchadnezzar king of Babylon*; *serve the king of Babylon*
 - [[Jehoiachin Released from Prison]] — 2 Kings 25:27–30; *Evilmerodach king of Babylon*; *the kings who were with him in Babylon*
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1; *Judah was carried away captive to Babylon for their disobedience*, Babylon's first mention in 1 Chronicles.
 
 ## Related places
 
@@ -174,3 +185,4 @@ observations are the wiki's. See [[Jehoiachin Released from Prison]] and [[Evilm
 - Zedekiah, blinded and in fetters, carried here — 2 Kings 25:7, [[Jerusalem Besieged and Zedekiah Captured]]
 - The bronze of Yahweh's house carried here, broken up — 2 Kings 25:13, [[The Temple Burned]]
 - Jehoiachin released from prison, given a throne above the other captive kings, and fed for life — 2 Kings 25:27–30, [[Jehoiachin Released from Prison]]
+- Named as the destination of Judah's captivity *for their disobedience* at the hinge of Chronicles' genealogies — 1 Chronicles 9:1, [[Those Who Dwelt in Jerusalem]]

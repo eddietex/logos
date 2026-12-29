@@ -1064,6 +1064,22 @@ sacred zones exclusively onto Aaron and his sons: *the altar of burnt offering*,
 incense*, and *all the work of the most holy place* *to make atonement for Israel*. See
 [[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 6:48–49.
 
+### *The gates of Yahweh's house, even the house of the tent* — 1 Chronicles 9:11, 13, 19–29, 33
+
+In [[Those Who Dwelt in Jerusalem]], Chronicles bridges the exile by fusing the wilderness
+tabernacle and the Jerusalem temple into one continuous dwelling. Priests and Levites minister in
+*God's house* (9:11, 13, 26–27) and *the sanctuary* (9:29), yet the Korahite gatekeepers who
+previously served in *the king's gate eastward* (9:18) are described simultaneously as *keepers of
+the thresholds of the tent* whose fathers kept *Yahweh's camp* under [[Phinehas (son of Eleazar)]]
+(9:19–20), *gatekeeper of the door of the Tent of Meeting* (9:21), and overseers of *the gates of
+Yahweh's house, even the house of the tent, by wards* (9:23). Four cardinal sides (*east, west,
+north, and south*, 9:24) echo the wilderness camp around the tabernacle (Numbers 2–3); four chief
+gatekeepers oversee *the rooms* and *the treasuries* and open *God's house* *morning by morning*
+(9:26–27); and chief singers live inside the rooms *day and night* (9:33). See
+[[Those Who Dwelt in Jerusalem]] and
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
+1 Chronicles 9:11, 13, 18–29, 33; Numbers 2–3.
+
 ## Key passages
 - [[David's Song of Deliverance]] — 2 Samuel 22:7–12; *his temple*; *Thick darkness was under his feet*; *He rode on a cherub*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:24–29; the ark sent back into the city; *show me both it, and his habitation*.
@@ -1263,6 +1279,9 @@ incense*, and *all the work of the most holy place* *to make atonement for Israe
   in Jerusalem*, and *the tabernacle of God's house*.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49; Aaron's exclusive ministry at *the
   altar of burnt offering*, *the altar of incense*, and *the most holy place*.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11, 13, 18–29, 33; *God's house*, *Yahweh's
+  camp*, *Tent of Meeting*, and *Yahweh's house, even the house of the tent* fused into one
+  continuous post-exilic sanctuary with rooms, treasuries, and four cardinal gates.
 
 ## Related themes
 

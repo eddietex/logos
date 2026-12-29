@@ -28,11 +28,12 @@ Shemer → Mahli → Mushi → Merari → Levi* (6:44–47).
    separate from the descending Mahli register of 6:29–30.
 2. ***Kishi* (6:44) vs. *Kushaiah* (15:17).** In the ark procession, 1 Chronicles 15:17 names him
    *Ethan the son of Kushaiah*, sounding bronze cymbals alongside Heman and Asaph (15:19).
-3. ***Ethan* vs. *Jeduthun* across Chronicles.** After 6:44 and 15:17, 19, Chronicles consistently
-   names the third chief musician *Jeduthun* alongside Asaph and Heman (1 Chronicles 16:41–42;
-   25:1, 3, 6; 2 Chronicles 5:12; 35:15, WEB checked; compare the *Jeduthun* headings of Psalms 39,
-   62, and 77). Whether Ethan and Jeduthun are two names for the same Merarite head or two distinct
-   men (such as predecessor and successor) is not stated in the text and is left unresolved.
+3. ***Ethan* vs. [[Jeduthun]] across Chronicles.** After 6:44 and 15:17, 19, Chronicles names the
+   third chief musician [[Jeduthun]] alongside Asaph and Heman — starting in the post-exilic
+   Jerusalem list of [[Those Who Dwelt in Jerusalem]] (1 Chronicles 9:16), then in 1 Chronicles
+   16:41–42; 25:1, 3, 6; 2 Chronicles 5:12; 35:15 (WEB checked; compare Psalms 39, 62, 77).
+   Whether Ethan and Jeduthun are two names for the same Merarite head or two distinct men (such as
+   predecessor and successor) is not stated in the text and is left unresolved.
 4. **Relation to [[Ethan (the Ezrahite)]].** Whether the Merarite singer is the same man as the
    sage *Ethan the Ezrahite* of 1 Kings 4:31 (*sons of Mahol*), the Judahite *son of Zerah* of 1
    Chronicles 2:6, or the psalmist named in the Hebrew heading of Psalm 89 is not settled. See
@@ -62,6 +63,8 @@ Un-ingested WEB checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chro
 - [[David]] — the king who appoints him over the service of song (6:31)
 - [[Ethan (the Ezrahite)]] — sage of 1 Kings 4:31 and Judahite *son of Zerah* in 1 Chronicles 2:6;
   identification with this Ethan left open
+- [[Jeduthun]] — third chief musician alongside Asaph and Heman from 1 Chronicles 9:16 onward;
+  relation to Ethan left open
 
 ## Themes associated
 

@@ -65,14 +65,18 @@ honouring an obligation, and from the child of that night.** Genesis attaches no
 Chronicles, and Matthew all name her anyway. **The wiki records that the text does not apologise for
 this and does not celebrate it either.**
 
-## In 1 Chronicles 2 and 4
+## In 1 Chronicles 2, 4, and 9
 
 *Tamar his daughter-in-law bore him Perez and Zerah* (2:4); *The sons of Perez: Hezron and Hamul* (2:5), as Genesis
 46:12. His sons are given in one verse, and then Zerah's line takes three (2:6–8) before the passage comes back to
 Hezron (2:9). The line to David runs through him, as in Ruth 4:18. See [[The Sons of Israel and the Line to David]].
 At 4:1 he again heads the reopened Judah register, *The sons of Judah: Perez, Hezron, Carmi, Hur, and Shobal* — five
-generations compressed into a single row; see [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1
-Chronicles 2:1–17; 4:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+generations compressed into a single row; see [[The Clans of Judah and the Prayer of Jabez]]. In the Jerusalem
+resettlement register (9:4, [[Those Who Dwelt in Jerusalem]]), his branch heads Judah's returning inhabitants via
+*Uthai the son of Ammihud, the son of Omri, the son of Imri, the son of Bani, of the children of Perez the son of
+Judah* (compare Nehemiah 11:4, 6's *Athaiah* and 468 valiant men; see
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]). Source: stored WEB 1 Chronicles
+2:1–17; 4:1; 9:4. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -104,6 +108,8 @@ Chronicles 2:1–17; 4:1. Hebrew WLC (OpenScriptures morphhb), all 39 files, 202
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:4–5; *Hezron and Hamul*.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:1; heads the compressed five-generation list of
   Judah's clans.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:4; heads Judah's Jerusalem inhabitants via *Uthai* (compare
+  Nehemiah 11:4, 6's *Athaiah* and 468 men).
 
 ## Related people
 

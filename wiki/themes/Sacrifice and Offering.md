@@ -1237,6 +1237,20 @@ God said (1 Kings 13:2) at the altar where Jeroboam *sacrificed* (12:32). See [[
 [[Topheth - 2 Kings 23.10 and Jeremiah 7.31-32, 19.6-14]]. Source: stored WEB 1 Kings 12:32; 13:2; 2 Kings 16:3; 17:17;
 21:6; 23:10, 20.
 
+### Counted vessels, spices, pan-baked offerings, and weekly showbread — 1 Chronicles 9:28–32
+
+At the close of [[Those Who Dwelt in Jerusalem]], Chronicles inventories the practical logistics
+of sanctuary offerings: Levites bring *the vessels of service* in and out *by count* (9:28) and
+guard *the furniture*, *all the vessels of the sanctuary*, and *the fine flour, the wine, the oil,
+the frankincense, and the spices* (9:29). The tasks preserve the Mosaic priestly boundary: *Some
+of the sons of the priests prepared the mixing of the spices* (9:30; compare Exodus 30:22–38),
+while Korahite *Mattithiah* holds *the office of trust over the things that were baked in pans*
+(9:31; compare Leviticus 2:5; 6:21; 7:9) and *the sons of the Kohathites* prepare *the show bread
+… every Sabbath* (9:32; compare Exodus 25:30; Leviticus 24:5–9; 1 Chronicles 23:29). See
+[[Those Who Dwelt in Jerusalem]] and [[The Bread of the Presence - David's Hunger and Matthew 12]].
+Source: stored WEB 1 Chronicles 9:28–32; 23:29; Exodus 25:30; 30:22–38; Leviticus 2:5; 6:21; 7:9;
+24:5–9.
+
 ## Key passages
 - [[David's Mighty Men]] — 2 Samuel 23:16; *poured it out to Yahweh*, water as a drink offering (*nāsaḵ*).
 - [[Absalom's Conspiracy]] — 2 Samuel 15:12; *while he was offering the sacrifices*; the invited guests.
@@ -1553,6 +1567,8 @@ God said (1 Kings 13:2) at the altar where Jeroboam *sacrificed* (12:32). See [[
 - [[Hezekiah King of Judah]] — 2 Kings 18:4; incense burned to the bronze serpent.
 - [[Manasseh King of Judah]] — 2 Kings 21:6; *made his son to pass through the fire*.
 - [[Josiah's Reform]] — 2 Kings 23:10, 20; Topheth defiled; the priests of the high places *sacrificed* on their altars.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:28–32; counted service vessels, flour/wine/oil/frankincense/spices,
+  priestly spice-mixing, Korahite pan-baked offerings, and Kohathite Sabbath showbread.
 
 ## Related themes
 

@@ -647,6 +647,21 @@ drive out the Jebusites, Chronicles records substantial Benjamite settlement ins
 before chapter 9's post-exilic Jerusalem register (9:3, 7–9). Source: stored WEB Joshua 18:28;
 Judges 1:21; 1 Chronicles 8:28, 32; 9:3, 7–9, 38.
 
+### Post-exilic resettlement and continuous sanctuary watch — 1 Chronicles 9:1–34
+
+Closing the nine-chapter genealogical prologue immediately after Judah's Babylonian captivity (9:1),
+[[Those Who Dwelt in Jerusalem]] centers post-exilic Israel on Jerusalem's temple community: *In
+Jerusalem lived of the children of Judah, of the children of Benjamin, and of the children of
+Ephraim and Manasseh* (9:3; the heading announces four tribes though only Judah and Benjamin are
+enumerated in 9:4–9, against parallel Nehemiah 11:4's two tribes — flagged). Priests (1,760 under
+*Azariah … ruler of God's house*), Levites (Merari, Asaph, Jeduthun, and Netophathite villages),
+212 Korahite gatekeepers guarding all four sides of *Yahweh's house, even the house of the tent*,
+and resident day-and-night singers inhabit the city, sealed by a Levitical colophon matching 8:28:
+*These were heads of fathers' households of the Levites, throughout their generations, chief men.
+These lived at Jerusalem* (9:34). See [[Those Who Dwelt in Jerusalem]] and
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
+1 Chronicles 8:28; 9:1–34.
+
 ## Appears in
 - [[The Death of Shimei]] — 1 Kings 2:36–41; *Build yourself a house in Jerusalem*; *Shimei lived in Jerusalem many
   days*; *gone from Jerusalem to Gath*.
@@ -763,6 +778,9 @@ Judges 1:21; 1 Chronicles 8:28, 32; 9:3, 7–9, 38.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:28, 32; Benjamite clan heads and
   Mikloth's Gibeonite branch live *in Jerusalem*, *with their brothers in Jerusalem, near their
   brothers*.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:3, 34; post-exilic resettlement heading naming
+  Judah, Benjamin, Ephraim, and Manasseh (only Judah and Benjamin listed), 1,760 priests, Levites,
+  212 Korahite gatekeepers, and day-and-night singers; closing colophon *These lived at Jerusalem*.
 
 ## Related places
 
@@ -861,3 +879,4 @@ Judges 1:21; 1 Chronicles 8:28, 32; 9:3, 7–9, 38.
 - Besieged by Nebuchadnezzar's servants; Jehoiachin goes out to the king of Babylon; the treasures taken; *all Jerusalem* carried away, the poorest left; Mattaniah made king as Zedekiah — 2 Kings 24:8–17, [[Jehoiachin Taken to Babylon]]
 - Besieged by Nebuchadnezzar from the tenth month of Zedekiah's ninth year; famine; breached in his eleventh; the king flees by night by the gate between the two walls — 2 Kings 25:1–4, [[Jerusalem Besieged and Zedekiah Captured]]
 - Nebuzaradan burns Yahweh's house, the king's house, and every great house; the walls are broken down; the residue carried away — 2 Kings 25:8–11, [[The Temple Burned]]
+- Resettled after exile by Judah, Benjamin (heading also names Ephraim and Manasseh), 1,760 priests, Levites, 212 Korahite gatekeepers, and resident day-and-night singers around *God's house* — 1 Chronicles 9:3–34, [[Those Who Dwelt in Jerusalem]]

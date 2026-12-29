@@ -560,7 +560,13 @@ Judah and Jerusalem away by the hand of Nebuchadnezzar*. At 6:55 and 6:65 *the l
 children of Judah* supply cities for Aaron's sons alongside Simeon and Benjamin (eight cities named from Judah and
 Simeon against Joshua 21:13–16's nine, omitting *Juttah* and substituting *Hilen* and *Ashan*). See [[The Sons of Simeon]],
 [[Reuben, Gad, and the Half-Tribe of Manasseh]], [[The High Priests from Levi to the Exile]], and
-[[The Sons of Aaron and Their Cities]]. Source: stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65.
+[[The Sons of Aaron and Their Cities]]. At the close of the tribal genealogies (9:1–6,
+[[Those Who Dwelt in Jerusalem]]), *Judah was carried away captive to Babylon for their disobedience*
+(Chronicles' third *maʿal*) and immediately stands first among Jerusalem's post-exilic inhabitants
+with all three surviving clans represented: [[Perez]] (*Uthai*), *the Shilonites*
+([[Shelah (son of Judah)]], *Asaiah*), and [[Zerah]] (*Jeuel*, 690 men; compare Nehemiah 11:4–6,
+24). See [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source:
+stored WEB 1 Chronicles 2:1–17; 4:1–43; 5:1–2, 17; 6:15, 55, 65; 9:1–6.
 
 ## Timeline / key events
 
@@ -745,6 +751,9 @@ Simeon against Joshua 21:13–16's nine, omitting *Juttah* and substituting *Hil
   Jerusalem away by the hand of Nebuchadnezzar*.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:55, 65; *Hebron in the land of Judah* and
   priestly cities allotted by lot from Judah, Simeon, and Benjamin.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1, 3–6; *carried away captive to Babylon for
+  their disobedience* (*maʿal*); represented in Jerusalem by Perez, Shelah (*Shilonites*), and
+  Zerah (690 men).
 
 ## Related people
 

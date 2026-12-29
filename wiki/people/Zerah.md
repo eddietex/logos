@@ -86,13 +86,18 @@ made by either text.
 **The Edomite Zerah is already on the wiki inside [[The Descendants of Esau]]** and has no page of his
 own, so **no collision arises here**; if he is ever given one, both take a qualifier.
 
-## In 1 Chronicles 2
+## In 1 Chronicles 2 and 9
 
 *The sons of Zerah: Zimri, Ethan, Heman, Calcol, and Dara; five of them in all* (2:6), followed by Carmi's son Achar
 (2:7) and Ethan's son Azariah (2:8). His line is given in three verses before his twin's is followed. Joshua 7:1 has
 *Achan, the son of Carmi, the son of Zabdi, the son of Zerah*; Chronicles gives Carmi without a father and puts
 *Zimri* first among Zerah's sons. That Zimri is Joshua's Zabdi — *zmry* and *zbdy*, *mem* / *bet* and *resh* /
-*dalet* — is likely from the sequence and not stated by either text. See [[The Sons of Israel and the Line to David]]. Source: stored WEB 1 Chronicles 2:1–17. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+*dalet* — is likely from the sequence and not stated by either text. In 1 Chronicles 9:6 ([[Those Who Dwelt in Jerusalem]]),
+*Of the sons of Zerah: Jeuel and their brothers, six hundred ninety* represent Zerah among Jerusalem's post-exilic
+inhabitants (where the parallel Nehemiah 11:4–6 omits Zerah from the settlement list and names Zerahite *Pethahiah*
+only at 11:24 *at the king's hand*). See [[The Sons of Israel and the Line to David]] and
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB 1 Chronicles 2:1–17;
+9:6. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -123,6 +128,8 @@ own, so **no collision arises here**; if he is ever given one, both take a quali
 - [[Solomon's Wisdom]] — 1 Kings 4:31; not named; four of his sons' names in 1 Chronicles 2:6 are the sages Solomon
   surpasses.
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:4, 6–8; five sons; Achar and Azariah his descendants.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:6; *Jeuel and their brothers, six hundred ninety* in Jerusalem
+  (absent from Nehemiah 11:4–6; compare Nehemiah 11:24's *Pethahiah*).
 
 ## Related people
 

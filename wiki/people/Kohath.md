@@ -81,7 +81,7 @@ See [[The Offerings of the Twelve Princes]]. Source: stored WEB Numbers 7.
 
 See [[The March from Sinai]]. Source: stored WEB Numbers 10.
 
-### In 1 Chronicles 6:1–81
+### In 1 Chronicles 6:1–81 and 9:32
 
 Named second of Levi's three sons (6:1, 16) and father of *Amram, Izhar, Hebron, and Uzziel*
 (6:2, 18, omitting Exodus 6:18's 133-year lifespan), heading both the high-priestly branch through
@@ -97,7 +97,11 @@ two cities (*Elteke*, *Gibbethon*) dropped and *Aner* and *Bileam* standing in J
 [[The Levites and the Singers]], [[The Sons of Aaron and Their Cities]],
 [[From Carrying the Tent to Singing Before It - The Three Levitical Houses in Numbers 3-4 and 1 Chronicles 6]],
 and [[Forty-Eight Stated, Forty-Two Named - The Levitical Cities in Joshua 21 and 1 Chronicles 6]].
-Source: stored WEB 1 Chronicles 6:1–81.
+In [[Those Who Dwelt in Jerusalem]] (9:32), *Some of their brothers, of the sons of the
+Kohathites, were over the show bread, to prepare it every Sabbath* — assigning Leviticus 24:5–9's
+weekly Sabbath showbread preparation explicitly to non-priestly Kohathite Levites (compare 1
+Chronicles 23:29). See [[The Bread of the Presence - David's Hunger and Matthew 12]]. Source:
+stored WEB 1 Chronicles 6:1–81; 9:32; 23:29; Leviticus 24:5–9.
 
 ## Timeline / key events
 
@@ -134,6 +138,8 @@ Source: stored WEB 1 Chronicles 6:1–81.
   ancestor of Samuel and central chief singer [[Heman (son of Joel)]].
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:54, 61, 66, 70; Aaron's Kohathite lot (13
   stated, 11 named) and the rest of Kohath's cities (10 stated, 8 named; Dan omitted).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:32; *the sons of the Kohathites* prepare *the
+  show bread … every Sabbath*.
 
 ## Related people
 

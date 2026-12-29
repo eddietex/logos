@@ -52,7 +52,7 @@ and [[Shelah (son of Arpachshad)]], **renamed from `Shelah.md` in the pass that 
 `Shelah.md` without a word, while Obsidian picked one of them for every inbound link — **the silent
 double failure that `AGENTS.md` makes the qualifier mandatory for.**
 
-## In 1 Chronicles 2 and 4
+## In 1 Chronicles 2, 4, and 9
 
 Third of the three *born to him of Shua's daughter the Canaanitess* (2:3). His line is held back while Perez's and
 Zerah's lines fill ninety-six verses; then *The sons of Shelah the son of Judah* close Judah's entire genealogy at
@@ -62,9 +62,13 @@ His line also includes *Laadah the father of Mareshah* (beside Caleb's *Mareshah
 of those who worked fine linen, of the house of Ashbea*, *the men of Cozeba* (almost certainly [[Chezib]], Shelah's
 birthplace in Genesis 38:5), *Joash, and Saraph, who had dominion in Moab* (an unexplained memory; *bāʿal* can also
 mean *married*, reported), the antiquarian aside *These records are ancient*, and *the potters, and the inhabitants of
-Netaim and Gederah: they lived there with the king for his work* (4:21–23). See
-[[The Sons of Israel and the Line to David]] and [[The Clans of Judah and the Prayer of Jabez]]. Source: stored WEB 1
-Chronicles 2:1–17; 4:21–23. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+Netaim and Gederah: they lived there with the king for his work* (4:21–23). In the post-exilic Jerusalem register
+(9:5, [[Those Who Dwelt in Jerusalem]]), his descendants reappear beside Perez and Zerah as *the Shilonites: Asaiah
+the firstborn, and his sons* (WEB spells *Shilonites* here and in Nehemiah 11:5, where the head is *Maaseiah* —
+distinct from the Ephraimite town [[Shiloh]]). See [[The Sons of Israel and the Line to David]],
+[[The Clans of Judah and the Prayer of Jabez]], and
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB 1 Chronicles 2:1–17;
+4:21–23; 9:5. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 
@@ -93,6 +97,8 @@ Chronicles 2:1–17; 4:21–23. Hebrew WLC (OpenScriptures morphhb), all 39 file
 - [[The Sons of Israel and the Line to David]] — 1 Chronicles 2:3; third son; his line given last of Judah's.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:21–23; closes Judah's genealogy with Er, Mareshah,
   linen-workers, Cozeba, dominion in Moab, and royal potters.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:5; *Of the Shilonites: Asaiah the firstborn, and his sons*
+  among Jerusalem's returning Judahites (compare Nehemiah 11:5's *Maaseiah*).
 
 ## Related people
 

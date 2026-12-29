@@ -27,6 +27,14 @@ whereas 6:42–43 omits *Libni* and sets *Shimei* (Libni's brother in 6:17) betw
 (6:41–42). Also note the unequal generation count from Levi: fifteen names for Asaph against
 twenty-two for Heman (6:33–38) and fourteen for Ethan (6:44–47). Recorded without harmonizing.
 
+### In post-exilic Jerusalem — 1 Chronicles 9:15
+
+In [[Those Who Dwelt in Jerusalem]] (9:15), Asaph's house stands among Jerusalem's returning
+Levites right ahead of [[Jeduthun]]'s line: *Mattaniah the son of Mica, the son of Zichri, the
+son of Asaph* (parallel Nehemiah 11:17 reads *Zabdi* for *Zichri* and designates Mattaniah *the
+chief to begin the thanksgiving in prayer*; see
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]).
+
 ### Later roles in Chronicles, Ezra, and Nehemiah *(stored WEB and checked WEB; not yet ingested)*
 
 In the ark procession Asaph sounds bronze cymbals beside Heman and Ethan (1 Chronicles 15:17, 19),
@@ -56,12 +64,16 @@ See [[The Levites and the Singers]]. Sources: stored WEB 1 Chronicles 6:16–21,
 
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–32, 39–43; Gershonite chief singer on Heman's
   right hand, traced fifteen names back through *Gershom* to Levi.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:15; *Mattaniah the son of Mica, the son of
+  Zichri, the son of Asaph* among Jerusalem's Levites.
 
 ## Related people
 
 - [[Gershon]] (*Gershom*) and [[Levi]] — his ancestral house (6:43)
 - [[Heman (son of Joel)]] — Kohathite chief singer at the center (6:33, 39)
 - [[Ethan (son of Kishi)]] — Merarite chief singer on the left hand (6:44)
+- [[Jeduthun]] — stands beside Asaph's line in 1 Chronicles 9:15–16 and later Chronicles' singer
+  triad (relation to Ethan left open)
 - [[David]] — the king who appoints him over the service of song (6:31)
 - [[Joah (son of Asaph)]] — Hezekiah's recorder, whose father Asaph is not identified with this
   man

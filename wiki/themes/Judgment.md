@@ -1742,6 +1742,15 @@ See [[The High Priests from Levi to the Exile]] and
 [[Carried Away Out of His Land - Amos 7.11, 17, 2 Kings 17.23, and 25.21]]. Source: stored WEB
 1 Chronicles 2:3; 6:15; 2 Kings 25:21.
 
+### *Carried away captive to Babylon for their disobedience* — 1 Chronicles 9:1
+
+Closing the tribal genealogies at 9:1, [[Those Who Dwelt in Jerusalem]] sums up Judah's exile in
+nine words: *Judah was carried away captive to Babylon for their disobedience.* Where 1 Chronicles
+6:15 named Yahweh as the active agent (*when Yahweh carried Judah and Jerusalem away by the hand of
+Nebuchadnezzar*), 9:1 names the moral cause under Chronicles' signature word *maʿal* (*disobedience
+/ trespass*) and immediately moves across the exile to *the first inhabitants* resettling their
+cities and Jerusalem (9:2–3). Source: stored WEB 1 Chronicles 6:15; 9:1–3.
+
 ## Key passages
 - [[The Counsel of Ahithophel and Hushai]] — 2 Samuel 16:22; 17:14; Nathan's sentence carried out on the roof; *evil on Absalom*.
 - [[Absalom's Conspiracy]] — 2 Samuel 15:2–6; *no man deputized by the king to hear you*; *Oh that I were made judge*.
@@ -2254,6 +2263,8 @@ See [[The High Priests from Levi to the Exile]] and
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:26; the remnant goes to Egypt, *for they were afraid of the Chaldeans*.
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:15; *when Yahweh carried Judah and
   Jerusalem away by the hand of Nebuchadnezzar* (second *Yahweh* in 1 Chronicles, both in judgment).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1; *Judah was carried away captive to Babylon
+  for their disobedience* (*maʿal*), compressing the exile into nine words before resettlement.
 
 ## Related themes
 - [[Theft and Restitution]] — Exodus 22:1–15

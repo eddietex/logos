@@ -1004,6 +1004,19 @@ See [[The Sons of Benjamin and the House of Saul]],
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]].
 Source: stored WEB 1 Chronicles 7:6–12; 8:1–40; 9:35–44.
 
+### *Written in the book of the kings of Israel* — 1 Chronicles 9:1, 22, 34
+
+[[Those Who Dwelt in Jerusalem]] seals the nine-chapter genealogical archive with Chronicles' first
+citation of a written royal source — *So all Israel were listed by genealogies; and behold, they
+are written in the book of the kings of Israel* (9:1) — and extends written memory across the
+Babylonian exile into *their villages* (*These were listed by genealogy in their villages*, 9:22)
+and the closing colophon mirroring 8:28 (*These were heads of fathers' households of the Levites,
+throughout their generations, chief men. These lived at Jerusalem*, 9:34). Even where 9:3's
+four-tribe heading (*Judah … Benjamin … Ephraim and Manasseh*) outruns the Judah-and-Benjamin list
+in 9:4–9, Chronicles keeps the full twelve-tribe horizon alive on the far side of captivity. See
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
+1 Chronicles 8:28; 9:1–34.
+
 ## Key passages
 - [[The Death of Absalom]] — 2 Samuel 18:18; *I have no son to keep my name in memory*; *Absalom's monument, to this day*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; Jehoshaphat the *mazkîr*, *recorder*.
@@ -1348,6 +1361,9 @@ Source: stored WEB 1 Chronicles 7:6–12; 8:1–40; 9:35–44.
   in *Uzzen Sheerah* (7:24), *Serah* kept a third time (7:30), and Asher's roll of 26,000 (7:40).
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40; Benjamin's second archive
   kept beside 7:6–12, local clan histories preserved, and Saul's posterity traced ten generations.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1, 22, 34; Chronicles' first royal-source
+  citation (*written in the book of the kings of Israel*), village genealogies, and the closing
+  seal of chapters 1–9.
 
 ## Related themes
 

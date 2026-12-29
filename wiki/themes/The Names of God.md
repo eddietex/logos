@@ -539,6 +539,19 @@ notably *-baal* (*Baal*, *Eshbaal*, *Merib Baal*, 8:30, 33–34) preserved where
 [[Eshbaal, Merib Baal, and Jerubbesheth - Baal and Bosheth Names in Judges, Samuel, and Chronicles]].
 Source: stored WEB 1 Chronicles 6:49; 7:1–8:40.
 
+### Breaking 122 verses of silence — *God's house*, *Yahweh's camp*, and *Yahweh was with him* — 1 Chronicles 9:11, 13, 19–20, 23, 26–27
+
+[[Those Who Dwelt in Jerusalem]] ends the longest stretch without a divine name in Chronicles.
+After *Moses the servant of God* in 6:49, **122 consecutive verses** (6:50–9:10 — the Levitical
+cities, all of chapters 7 and 8, and 9:1–10) contain neither *God* nor *Yahweh*. *God* returns at
+9:11 and 9:13 (*God's house*, repeated at 9:26–27). Then, after **147 consecutive verses** without
+the covenant name (6:33–9:18), *Yahweh* returns three times in five verses inside the Korahite
+gatekeeper section: *Yahweh's camp* (9:19), *Phinehas the son of Eleazar was ruler over them in
+time past, and Yahweh was with him* (9:20), and *the gates of Yahweh's house* (9:23). *Yahweh was
+with him* is the **first statement in 1 Chronicles of Yahweh's personal presence with an
+individual**, spoken of [[Phinehas (son of Eleazar)]] before it is spoken of David (11:9). Source:
+stored WEB 1 Chronicles 6:31–49; 7:1–9:27; 11:9.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1–5; *the God of Jacob*; *the God of Israel*; *the Rock of Israel*.
@@ -815,6 +828,9 @@ Source: stored WEB 1 Chronicles 6:49; 7:1–8:40.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40; neither *Yahweh* nor *God*
   appears (extending silence to 80 verses, 7:1–8:40), while personal names preserve *-el*, *-yah*,
   and *-baal* (*Baal*, *Eshbaal*, *Merib Baal*).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11, 13, 19–20, 23, 26–27; breaks 122 verses
+  of divine-name silence (6:50–9:10) with *God's house* and 147 verses without *Yahweh* (6:33–9:18)
+  with *Yahweh's camp*, *Yahweh was with him* (Phinehas — first in Chronicles), and *Yahweh's house*.
 
 ## Related themes
 

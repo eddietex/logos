@@ -24,9 +24,10 @@ itself. That the town lay near Bethlehem is drawn from this pairing and from the
   *Heled* at 1 Chronicles 11:30). See [[David's Mighty Men]] and [[The Thirty]].
 - *Seraiah the son of Tanhumeth the Netophathite*, among the captains who came to Gedaliah at Mizpah (2 Kings 25:23).
   See [[Gedaliah Governor of Judah]] and [[Seraiah (son of Tanhumeth)]].
-- Levites who *lived in the villages of the Netophathites* (1 Chronicles 9:16), and captains of the tenth and twelfth
-  months, *Maharai the Netophathite, of the Zerahites* and *Heldai the Netophathite, of Othniel* (27:13, 15) (not yet
-  ingested).
+- Levites who *lived in the villages of the Netophathites* (1 Chronicles 9:16, now ingested in
+  [[Those Who Dwelt in Jerusalem]]: *Berechiah the son of Asa, the son of Elkanah*), and captains
+  of the tenth and twelfth months, *Maharai the Netophathite, of the Zerahites* and *Heldai the
+  Netophathite, of Othniel* (27:13, 15, not yet ingested).
 
 Source: stored WEB 1 Chronicles 2:51, 54; 9:16; 11:30; 27:13, 15; 2 Samuel 23:28–29; 2 Kings 25:23. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-14: lemma 5200 (*nᵉṭōp̄āṯî*, ten verses: 2 Samuel 23:28, 29; 2 Kings
@@ -35,6 +36,7 @@ Source: stored WEB 1 Chronicles 2:51, 54; 9:16; 11:30; 27:13, 15; 2 Samuel 23:28
 ## Appears in
 
 - [[The Clans of Hezron]] — 1 Chronicles 2:54; *the Netophathites*, sons of Salma.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:16; *Berechiah the son of Asa, the son of Elkanah, who lived in the villages of the Netophathites* (absent from the parallel Nehemiah 11:15–18).
 
 ## Related places
 

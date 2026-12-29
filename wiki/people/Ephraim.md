@@ -304,8 +304,15 @@ the son of Israel lived in these*, omitting every non-expulsion notice of Joshua
 1, and recording no military count for Ephraim. See [[Ephraim and Asher]],
 [[Joshua's Genealogy - Ephraim, Elishama, and Ten Generations to the Conquest]],
 [[Beth Horon Built Twice - Sheerah in 1 Chronicles 7 and Solomon in Kings and Chronicles]], and
-[[Named for Sorrow - Benoni, Ichabod, and Jabez]]. Source: stored WEB 1 Chronicles 7:6–8, 20–29;
-Numbers 26:35–36.
+[[Named for Sorrow - Benoni, Ichabod, and Jabez]].
+
+In 1 Chronicles 9:3 ([[Those Who Dwelt in Jerusalem]]), *the children of Ephraim and Manasseh* are
+named in the heading of those who lived in [[Jerusalem]] alongside Judah and Benjamin — expressing
+Chronicles' all-Israel resettlement vision — yet **zero Ephraimite or Manassite names appear** in
+the list that follows (9:4–9, while parallel Nehemiah 11:4 names only Judah and Benjamin). The
+internal and external tension is flagged without smoothing. See
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
+1 Chronicles 7:6–8, 20–29; 9:3–9; Numbers 26:35–36.
 
 ## Timeline / key events
 
@@ -343,6 +350,8 @@ Numbers 26:35–36.
 - [[Ephraim and Asher]] — 1 Chronicles 7:20–29; Shuthelah chain, Gath livestock raid, mourning and
   consolation, birth and naming of [[Beriah (son of Ephraim)]], [[Sheerah]] building Beth Horon and
   Uzzen Sheerah, Joshua's sole genealogy, and settlements (*Bethel, Naaran, Gezer, Shechem, Azzah*).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:3; named in the Jerusalem settlement heading
+  alongside Judah, Benjamin, and Manasseh, with no Ephraimite names listed in 9:4–9 (flagged).
 - [[The Cities of Refuge Appointed]] — Joshua 20:1–9.
 - [[Joshua's Own Inheritance]] — Joshua 19:49–51.
 - [[The Land Surveyed at Shiloh]] — Joshua 18:1–10.

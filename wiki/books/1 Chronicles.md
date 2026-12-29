@@ -339,6 +339,36 @@ See [[Benjamin's Sons in Four Lists - Genesis 46, Numbers 26, 1 Chronicles 7, an
 [[The House of Saul in Samuel and Chronicles - 1 Samuel 9 and 14, 2 Samuel 9 and 21, and 1 Chronicles 8-9]],
 and [[Two Beriahs and Gath - Ephraim's Loss and Benjamin's Victory in 1 Chronicles 7-8]].
 
+[[Those Who Dwelt in Jerusalem]] (9:1–34) is the hinge and climax of chapters 1–9: it summarizes
+*all Israel* as *written in the book of the kings of Israel* (Chronicles' first royal-source
+citation), states the Babylonian exile in nine words under the book's third *maʿal* (*Judah was
+carried away captive to Babylon for their disobedience*, 9:1 — Babylon's first mention in 1
+Chronicles), and immediately resettles *the first inhabitants* (*Israel, the priests, the Levites,
+and the temple servants*, first canonical appearance of [[The Temple Servants]], 9:2) in
+[[Jerusalem]]. Verse 3 announces four tribes (*Judah, Benjamin, Ephraim, and Manasseh*) though
+verses 4–9 enumerate only Judah (all three surviving clans: Perez, *Shilonites*/Shelah, and 690
+Zerahites) and Benjamin (four heads totaling 956), against Nehemiah 11:4's two tribes — flagged
+alongside every divergence between 9:2–17 and Nehemiah 11:3–19. Priests total 1,760 under *Azariah
+the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub,
+the ruler of God's house* (9:10–13, diverging from both 1 Chronicles 6:11–14 and Nehemiah 11:11);
+Levites name Merari, Asaph, [[Jeduthun]] (first canonical appearance, sharpening the
+*Ethan*/*Jeduthun* tension), and Netophathite *Berechiah* (9:14–16). Leaving Nehemiah behind,
+9:17–34 expands on 212 Korahite gatekeepers under *Shallum* (and *Zechariah son of Meshelemiah*,
+vs. 26:1–2, 14's *Asaph* for *Ebiasaph*), fusing wilderness tabernacle and Jerusalem temple
+(*Yahweh's camp*, *Tent of Meeting*, *the gates of Yahweh's house, even the house of the tent*),
+breaking 122 verses of divine-name silence with *God's house* (9:11) and 147 verses without
+*Yahweh* with *Yahweh's camp*, *Phinehas … and Yahweh was with him* (9:20, first personal presence
+statement in Chronicles; Numbers 3:32 tension flagged), and *Yahweh's house* (9:23), crediting
+[[David]] and [[Samuel]] *the seer* with ordaining the gatekeepers (9:22; major chronological
+tension with 1 Samuel 25:1 flagged), detailing four cardinal gates, seven-day rotations, counted
+vessels, priestly spice-mixing, Korahite pan-baking, Kohathite Sabbath showbread, and resident
+day-and-night singers (9:24–33), and sealing chapters 1–9 on 9:34's colophon mirroring 8:28. See
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]],
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]],
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+[[Wholly Given - Netunim in Numbers and the Temple Servants]], and
+[[The Bread of the Presence - David's Hunger and Matthew 12]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -390,7 +420,7 @@ merge, or reorder them freely.
 - [x] [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:1–19
 - [x] [[Ephraim and Asher]] — 1 Chronicles 7:20–40
 - [x] [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:1–40
-- [ ] Those Who Dwelt in Jerusalem — 1 Chronicles 9:1–34
+- [x] [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1–34
 - [ ] Saul's Line at Gibeon — 1 Chronicles 9:35–44
 
 ### Saul's death (10)
@@ -531,6 +561,14 @@ merge, or reorder them freely.
   wives in Moab; *Shemed* building [[Ono]] and [[Lod]]; Benjamite *Beriah* routing [[Gath]] from
   [[Aijalon]]; Jerusalem heads; Saul's Gibeonite pedigree traced ten generations to 150 archers;
   eighty consecutive verses without a divine name (7:1–8:40)
+- [[The Dwelling of God]], [[Priesthood]], [[Sin]], [[Judgment]], [[Hope]], [[Praise and Song]],
+  [[Sabbath]], [[Sacrifice and Offering]], [[The Names of God]], [[City and Civilization]],
+  [[Remembrance]], and [[Prophecy and Vision]] (9:1–34) — first royal-source citation (*book of the
+  kings of Israel*), third *maʿal* (*Judah … carried away captive to Babylon*), four-tribe
+  Jerusalem heading with two listed, first *temple servants*, 1,760 priests and 212 Korahite
+  gatekeepers fusing *Tent of Meeting* with *Yahweh's house*, *God's house* ending 122-verse
+  divine-name silence and *Yahweh was with him* (Phinehas) ending 147-verse *Yahweh* silence,
+  *David and Samuel the seer* ordaining gatekeepers, Sabbath showbread, and day-and-night singers
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -665,6 +703,13 @@ merge, or reorder them freely.
   Benjamin's five numbered sons and nine of Bela, Geba's *sons of Ehud*, Shaharaim in Moab, Shemed
   and Benjamite Beriah, Jerusalem heads, and Saul's Gibeonite house traced ten generations to Azel
   and Ulam's 150 archers (8:1–40; [[Abiel (father of Kish)]] absent)
+- [[Judah]], [[Perez]], [[Shelah (son of Judah)]] (*Shilonites*), [[Zerah]], [[Benjamin]],
+  [[Ephraim]], [[Manasseh (son of Joseph)]], [[Levi]], [[The Temple Servants]] (first canonical
+  appearance), [[Hilkiah (high priest)]], [[Zadok (son of Ahitub)]], [[Merari]],
+  [[Asaph (son of Berechiah)]], [[Jeduthun]] (first canonical appearance; [[Ethan (son of Kishi)]]
+  absent), [[Korah (son of Izhar)]], [[Kohath]], [[Eleazar (son of Aaron)]],
+  [[Phinehas (son of Eleazar)]], [[David]], and [[Samuel]] (*the seer*) — Jerusalem's post-exilic
+  inhabitants, priests, Levites, Korahite gatekeepers, and day-and-night singers (9:1–34)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -725,3 +770,6 @@ merge, or reorder them freely.
   [[Gath]], [[Jerusalem]], and [[Gibeon]] — Geba's removal to Manahath, Shaharaim in Moab, Ono and
   Lod built by Shemed, Aijalon routing Gath, Benjamite heads in Jerusalem, and Saul's ancestral seat
   at Gibeon ([[Gibeah (Benjamin)]] absent, 8:6–32)
+- [[Babel]] (*Babylon*, first mention in 1 Chronicles), [[Jerusalem]] (post-exilic settlement
+  heading and closing colophon *These lived at Jerusalem*), and [[Netophah]] (*the villages of the
+  Netophathites*) (9:1, 3, 16, 34)

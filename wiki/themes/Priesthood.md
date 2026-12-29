@@ -1175,6 +1175,25 @@ across the four lots, 42 named, Dan omitted). See [[The Sons of Aaron and Their 
 and [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
 Source: stored WEB 1 Chronicles 6:48–81.
 
+### Post-exilic priests, Levites, temple servants, and gatekeepers — 1 Chronicles 9:2, 10–34
+
+Closing the genealogical prologue in [[Those Who Dwelt in Jerusalem]], Chronicles populates
+post-exilic [[Jerusalem]] around an unbroken sanctuary hierarchy: *Israel, the priests, the
+Levites, and the temple servants* ([[The Temple Servants]], first canonical appearance at 9:2);
+**1,760** priests under *Azariah … the ruler of God's house* (9:10–13, diverging in name and count
+from Nehemiah 11:10–14); Levites of Merari, Asaph, [[Jeduthun]], and Netophah's villages
+(9:14–16); **212** Korahite gatekeepers guarding all four sides of *Yahweh's house, even the house
+of the tent* in seven-day village rotations, anchored retrospectively in [[Phinehas (son of Eleazar)]]
+(*Yahweh was with him*, 9:20) and in joint ordination by [[David]] and [[Samuel]] *the seer* (9:22;
+both tensions flagged); and a clear division of sanctuary tasks — priests mixing the sacred spices
+(9:30), Korahite *Mattithiah* baking pan-offerings (9:31), [[Kohath]]ite Levites preparing weekly
+Sabbath showbread (9:32), and chief singers living in the temple rooms exempt from other service
+to minister *day and night* (9:33–34). See [[Those Who Dwelt in Jerusalem]],
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]],
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]], and
+[[Wholly Given - Netunim in Numbers and the Temple Servants]]. Source: stored WEB 1 Chronicles
+9:2, 10–34.
+
 ## Key passages
 
 - [[Sheba's Revolt]] — 2 Samuel 20:25–26; *Zadok and Abiathar were priests*; *Ira the Jairite was chief minister* (*kōhēn*).
@@ -1449,6 +1468,10 @@ Source: stored WEB 1 Chronicles 6:48–81.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:49–81; Aaron's exclusive charge over both
   altars, the most holy place, and atonement (6:49), condensed Eleazarite chain to Ahimaaz
   (6:50–53), and the Levitical cities opening with Aaron's lot (6:54–81).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:2, 10–34; 1,760 priests under *the ruler of
+  God's house*, Levites, [[The Temple Servants]], 212 Korahite gatekeepers under Phinehas and
+  David/Samuel, priestly spice-mixing, Levitical baking and Sabbath showbread, and day-and-night
+  singers.
 
 ## Related themes
 

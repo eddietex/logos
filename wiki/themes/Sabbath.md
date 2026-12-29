@@ -317,6 +317,18 @@ assembly, or a covered passage for the guard that changed on the Sabbath (11:5�
 11:5–9; 16:18). See [[Ahaz King of Judah]]. Source: stored WEB 2 Kings 4:23; 11:5–9; 16:18. Hebrew WLC (OpenScriptures
 morphhb), all 39 files, 2026-12-13: lemma 4329 only 2 Kings 16:18; lemma 7676 in 2 Kings at 4:23; 11:5, 7, 9; 16:18.
 
+### Seven-day gatekeeper rotations and Sabbath showbread — 1 Chronicles 9:25, 32
+
+In [[Those Who Dwelt in Jerusalem]], the weekly Sabbath rhythm structures two distinct Levitical
+ministries in *God's house*. First, the village brothers of the four chief gatekeepers *were to
+come in every seven days from time to time to be with them* (9:25; compare 2 Kings 11:5–9's
+Sabbath guard shifts). Second, *Some of their brothers, of the sons of the Kohathites, were over
+the show bread, to prepare it every Sabbath* (9:32; compare 1 Chronicles 23:29) — naming
+non-priestly [[Kohath]]ite Levites as the weekly bakers of Leviticus 24:5–9's twelve Sabbath
+loaves. See [[Those Who Dwelt in Jerusalem]] and
+[[The Bread of the Presence - David's Hunger and Matthew 12]]. Source: stored WEB Leviticus
+24:5–9; 2 Kings 11:5–9; 1 Chronicles 9:25, 32; 23:29.
+
 ## Key passages
 
 - [[Ziba and Shimei]] — 2 Samuel 16:14; *he refreshed himself there*, the Sabbath's verb.
@@ -403,6 +415,8 @@ morphhb), all 39 files, 2026-12-13: lemma 4329 only 2 Kings 16:18; lemma 7676 in
 - [[Plucking a Neighbor's Grain - Deuteronomy 23.24-25 and the Sabbath Grain Fields]] — Deuteronomy 23:25 as the permission behind the disciples' plucking; the objection recorded is the Sabbath alone (Matthew 12:1–2; Mark 2:23–24).
 - [[Athaliah Overthrown and Joash Crowned]] — 2 Kings 11:5–9; *a third of you, who come in on the Sabbath*; *all who go out on the Sabbath*.
 - [[Ahaz King of Judah]] — 2 Kings 16:18; *the covered way for the Sabbath*, changed *because of the king of Assyria*.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:25, 32; seven-day gatekeeper rotations from
+  the villages and Kohathite Levites preparing *the show bread … every Sabbath*.
 
 ## Related themes
 

@@ -65,6 +65,18 @@ Ephraimite* instead; the two claims are kept side by side on [[Elkanah (father o
 [[The Levites and the Singers]] and [[Korah Died but His Sons Lived - Numbers 16 and 26]]. Source:
 stored WEB 1 Chronicles 6:22–28, 33–38; Exodus 6:24; Numbers 26:11.
 
+### Korahite gatekeepers and pan-baked offerings — 1 Chronicles 9:19, 31
+
+In [[Those Who Dwelt in Jerusalem]], Korah's spared line through *Ebiasaph* again holds central
+sanctuary office: *Shallum the son of Kore, the son of Ebiasaph, the son of Korah, and his
+brothers, of his father's house, the Korahites, were over the work of the service, keepers of the
+thresholds of the tent* (9:19), and *Mattithiah, one of the Levites, who was the firstborn of
+Shallum the Korahite, had the office of trust over the things that were baked in pans* (9:31).
+(Compare 1 Chronicles 26:1, which reads *Meshelemiah the son of Kore, of the sons of Asaph* —
+*Asaph* vs. *Ebiasaph* and *Meshelemiah* vs. *Shallum* flagged without harmonizing.) See
+[[Those Who Dwelt in Jerusalem]] and [[Korah Died but His Sons Lived - Numbers 16 and 26]]. Source:
+stored WEB 1 Chronicles 9:19, 31; 26:1.
+
 ### The revolt and its later retrospective
 
 In Numbers 16 he leads a revolt of Levites, with Reubenites, against Moses and Aaron, and the ground
@@ -107,6 +119,9 @@ See [[The Levites and the Firstborn Counted]]. Source: stored WEB Numbers 3.
 - [[The Levites and the Firstborn Counted]] — Numbers 3:14–51; his father's clan among the Kohathites.
 - [[The Levites and the Singers]] — 1 Chronicles 6:22, 37; ancestor of Samuel and Heman the Kohathite
   chief singer (listed under *Amminadab* at 6:22 and under *Izhar* at 6:37–38).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:19, 31; ancestor of chief gatekeeper *Shallum*
+  (*son of Kore, son of Ebiasaph, son of Korah*) and *the Korahites* guarding the thresholds, plus
+  *Mattithiah* over pan-baked offerings.
 
 ## Related people
 

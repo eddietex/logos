@@ -43465,3 +43465,85 @@ Sources: stored WEB 1 Chronicles 1:40, 44, 46; 2:52, 54; 3:6, 8, 10–24; 4:14, 
 Hosea 2:16–17; 9:10, Jeremiah 3:24; 11:13, and Acts 9:32, 35, 38 cited by reference (Nehemiah
 11:35 previously verified on [[Ge Harashim]]). WLC and Septuagint were not consulted directly in
 this pass. `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-28] ingest | 1 Chronicles 9.1-34 — Those Who Dwelt in Jerusalem
+
+Unattended ingest (`/ingest auto`). Created passage page [[Those Who Dwelt in Jerusalem]]
+(1 Chronicles 9:1–34). Created two person/group pages: [[Jeduthun]] (first canonical appearance at
+9:16; third chief musician beside Asaph and Heman) and [[The Temple Servants]] (Hebrew *nəṯînîm*,
+first canonical appearance at 9:2). Created two connection pages:
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]] and
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]. Updated five
+existing connection pages:
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+[[Wholly Given - Netunim in Numbers and the Temple Servants]],
+[[Korah Died but His Sons Lived - Numbers 16 and 26]],
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]], and
+[[The Bread of the Presence - David's Hunger and Matthew 12]]. Updated nineteen existing person
+pages: [[Judah]], [[Perez]], [[Shelah (son of Judah)]], [[Zerah]], [[Benjamin]], [[Ephraim]],
+[[Manasseh (son of Joseph)]], [[Levi]], [[Hilkiah (high priest)]], [[Zadok (son of Ahitub)]],
+[[Merari]], [[Asaph (son of Berechiah)]], [[Ethan (son of Kishi)]], [[Korah (son of Izhar)]],
+[[Kohath]], [[Eleazar (son of Aaron)]], [[Phinehas (son of Eleazar)]], [[David]], and [[Samuel]].
+Updated three existing place pages: [[Babel]], [[Jerusalem]], and [[Netophah]]. Updated twelve
+existing theme pages: [[The Dwelling of God]], [[Priesthood]], [[Sin]], [[Judgment]], [[Hope]],
+[[Praise and Song]], [[Sabbath]], [[Sacrifice and Offering]], [[The Names of God]],
+[[City and Civilization]], [[Remembrance]], and [[Prophecy and Vision]]. Updated book page
+[[1 Chronicles]] (box checked, overview paragraph, key themes, people, and places). Indexes:
+[[books/index|Books]] (19 / 52); people (6 extended in A–E, 1 new row and 7 extended in F–M, 1 new
+row and 6 extended in N–Z); places (3 extended); themes (12 extended); connections (1 extended in
+A–C, 1 new row and 2 extended in D–H, 1 new row and 1 extended in I–N, 1 extended in T–Z); and
+[[index|Wiki Index]] counts (17 / 66 started, 16 complete; 703 passages, 717 people, 731 places,
+88 themes, 1566 connections).
+
+**Tensions and textual notes explicitly flagged:**
+- **Four tribes announced in Jerusalem heading, two listed (9:3 vs. 9:4–9 and Nehemiah 11:4).**
+  Verse 3 names *Judah*, *Benjamin*, *Ephraim*, and *Manasseh* as Jerusalem residents, yet 9:4–9
+  lists only Judah (Perez, Shilonites/Shelah, Zerah) and Benjamin, with zero Ephraimite or
+  Manassite names; parallel Nehemiah 11:4 lists only Judah and Benjamin.
+- **Full parallel divergences between 1 Chronicles 9:2–17 and Nehemiah 11:3–19.** Recorded side by
+  side without harmonizing: four classes vs. five (Nehemiah adds *children of Solomon's servants*),
+  Judah's 690 Zerahites vs. 468 Perezites (Zerah absent from Nehemiah 11:4–6, appearing at 11:24),
+  Benjamin's 956 vs. 928 and Sallu's completely different pedigree, priests' single total 1,760 vs.
+  three subtotals 822 + 242 + 128 = 1,192 and *Jedaiah, Jehoiarib* vs. *Jedaiah the son of
+  Joiarib*, Levites' omitted total + Netophathite *Berechiah* vs. 284 + *Shabbethai and Jozabad*,
+  and gatekeepers' four heads / 212 vs. two heads / 172.
+- **High-priestly pedigree tensions (9:11 vs. 1 Chronicles 6:6–14 and Nehemiah 11:11).** *Meshullam*
+  for 6:12–13's *Shallum*, *Meraioth* placed between *Ahitub* and *Zadok* (against 6:6–7), and
+  *Azariah the son of Hilkiah* here against Nehemiah 11:11's *Seraiah the son of Hilkiah*.
+- ***Jeduthun* vs. [[Ethan (son of Kishi)]] (9:16 vs. 6:44; 15:17).** [[Jeduthun]] enters canonical
+  order beside Asaph without naming Ethan; kept as separate pages with relation left open.
+- **Korahite gatekeeper pedigree tensions (9:19, 21 vs. 1 Chronicles 26:1–2, 14).** *Shallum the
+  son of Kore, the son of Ebiasaph, the son of Korah* and *Zechariah the son of Meshelemiah* stand
+  beside 26:1–2, 14's *Meshelemiah*/*Shelemiah* *the son of Kore, of the sons of Asaph* (*Asaph*
+  vs. *Ebiasaph* and *Shallum* vs. *Meshelemiah* left unresolved).
+- **[[Phinehas (son of Eleazar)]] over Korahite gatekeepers (9:20 vs. Numbers 3:32).** Numbers 3:32
+  sets [[Eleazar (son of Aaron)]] as *prince of the princes of the Levites* without recording
+  Phinehas ruling Korahite gatekeepers; 9:20 also introduces Chronicles' first *Yahweh was with
+  him*.
+- **[[David]] and [[Samuel]] *the seer* jointly ordaining gatekeepers (9:22 vs. 1 Samuel 25:1).**
+  Samuel dies in 1 Samuel 25:1 while David is still a fugitive, years before David reigns or takes
+  Jerusalem, and 1–2 Samuel records no joint sanctuary ordination; flagged alongside 1 Chronicles
+  26:28 and 29:29 without harmonizing.
+- **Divine-name silence broken (9:11, 13, 19–20, 23, 26–27).** *God's house* (9:11) ends **122
+  consecutive verses** without any divine name (6:50–9:10); *Yahweh's camp*, *Yahweh was with him*,
+  and *Yahweh's house* (9:19–20, 23) end **147 consecutive verses** without *Yahweh* (6:33–9:18).
+
+Judgment calls: boundary 9:1–34 kept as planned (opens on 9:1's all-Israel summary and exile
+watershed and closes on 9:34's Levitical Jerusalem colophon matching 8:28, before 9:35–44 repeats
+Saul's Gibeonite line). Title kept from plan; checked against all passage titles, no collision.
+Created [[Jeduthun]] (first canonical appearance; recurs across 1–2 Chronicles, Nehemiah 11, and
+Psalms 39, 62, 77) and [[The Temple Servants]] (first canonical appearance; recurs throughout
+Ezra–Nehemiah). Deferred creating separate person pages for gatekeepers *Shallum* (son of Kore)
+and *Zechariah* (son of *Meshelemiah*) until 1 Chronicles 26:1–19, and left chapter-9-only heads
+without separate pages while distinguishing homonyms on the passage page.
+
+Sources: stored WEB 1 Chronicles 2:7, 54; 4:21; 5:25–26; 6:1–48; 8:28; 9:1–34; 10:13; 11:9;
+15:17–21; 16:38–42; 23:29; 24:7–17; 25:1–6; 26:1–19, 28; 29:29; Exodus 6:24; 25:30; 30:22–38;
+Leviticus 2:5; 6:21; 7:9; 24:5–9; Numbers 2–3; 26:11, 20; Judges 20:27–28; 1 Samuel 9:9–19; 19:18;
+21:6; 25:1; 2 Samuel 2:4; 5:6–9; 6; 2 Kings 11:5–9; 24–25. Un-ingested WEB checked at
+bible-api.com (`translation=web`), 2026-12-28: Nehemiah 3:26; 11:1–24; Ezra 8:20; 2 Chronicles
+29:14; 35:15. Ezra 1:7–11; 2:43; 8:24–34; Nehemiah 12:28; 2 Chronicles 16:7, 10; and Psalms 39,
+62, 77 cited by reference. WLC and Septuagint were not consulted directly in this pass (*maʿal*
+and *nəṯînîm* previously verified in WLC notes on [[Sin]] and
+[[Wholly Given - Netunim in Numbers and the Temple Servants]]). `scripts/link-check.sh` clean
+(baseline 49 not-yet-started book pages).

@@ -127,7 +127,7 @@ Chronicles' high-priestly line, *Zadok … Ahimaaz … Azariah* (1 Chronicles 6:
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. Source: stored WEB
 2 Samuel 20:25; 1 Kings 2:35; 4:2, 4; 1 Chronicles 6:8–9. Hebrew WLC (OpenScriptures morphhb), 2026-12-10.
 
-### Eleazar's line to Zadok — 1 Chronicles 6:4–12 and 6:50–53
+### Eleazar's line to Zadok — 1 Chronicles 6:4–12, 6:50–53, and 9:11
 
 1 Chronicles 6:4–8 is now ingested and sets Zadok explicitly inside [[Eleazar (son of Aaron)]]'s
 line through [[Phinehas (son of Eleazar)]]: *Eleazar → Phinehas → Abishua → Bukki → Uzzi →
@@ -139,11 +139,15 @@ that Solomon built in Jerusalem* falls not on Zadok's grandson *Azariah* (6:9) b
 exact three-name triplet *Amariah → Ahitub → Zadok* (6:7–8 and 6:11–12), while Ezra 7:3 omits the
 entire 6:7–10a segment (including this Zadok). Verses 50–53 repeat the Eleazarite chain verbatim
 from Eleazar through *Zadok his son, and Ahimaaz his son* and stop at David's horizon before the
-Levitical cities. See [[The High Priests from Levi to the Exile]],
-[[The Sons of Aaron and Their Cities]], and
+Levitical cities. In [[Those Who Dwelt in Jerusalem]] (9:11; compare Nehemiah 11:11), the
+post-exilic priestly ruler *Azariah* traces back through *Meshullam, the son of Zadok, the son of
+Meraioth, the son of Ahitub* — inserting *Meraioth* between *Ahitub* and *Zadok* against 6:6–12
+(flagged without harmonizing; whether this *Zadok* is David's priest or 6:12's later namesake is
+left open). See [[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]],
+[[Those Who Dwelt in Jerusalem]], and
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:4–15, 50–53; WEB Ezra 7:1–5 checked at bible-api.com
-(`translation=web`), 2026-12-28.
+Source: stored WEB 1 Chronicles 6:4–15, 50–53; 9:11; WEB Ezra 7:1–5; Nehemiah 11:11 checked at
+bible-api.com (`translation=web`), 2026-12-28.
 
 ## Timeline / key events
 - Priest in David's court, with Ahimelech the son of Abiathar — 2 Samuel 8:17, [[David's Victories and Officials]]
@@ -180,6 +184,8 @@ Source: stored WEB 1 Chronicles 6:4–15, 50–53; WEB Ezra 7:1–5 checked at b
   pair at 6:11–12.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:53; *Zadok his son, and Ahimaaz his son*,
   closing the repeated Eleazarite chain before the Levitical cities.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11; *son of Zadok, the son of Meraioth, the
+  son of Ahitub* (*Meraioth* between Ahitub and Zadok flagged against 6:6–12).
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

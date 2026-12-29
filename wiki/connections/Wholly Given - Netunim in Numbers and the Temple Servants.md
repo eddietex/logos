@@ -10,10 +10,11 @@ tags: [connection]
 - [[The Generations of Aaron and the Levites Given]] — Numbers 3:9; *wholly given to him*
 - [[The Lamps and the Levites Cleansed]] — Numbers 8:16, 19; *wholly given to me*, and *as a gift to Aaron*
 - Numbers 18:6 — *a gift to you, dedicated to Yahweh* *(not yet ingested; stored WEB)*
-- 1 Chronicles 6:48 (WLC 6:33) — *Their brothers the Levites were appointed* *(not yet ingested; WEB
-  verified at bible-api.com)*
-- 1 Chronicles 9:2; Ezra 2:43; 8:20 — the *temple servants* *(not yet ingested; WEB verified at
-  bible-api.com)*
+- [[The Levites and the Singers]] — 1 Chronicles 6:48 (WLC 6:33); *Their brothers the Levites were
+  appointed* (stored WEB)
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:2; *the temple servants* (first canonical
+  appearance, stored WEB; see [[The Temple Servants]])
+- Ezra 2:43; 8:20 — the *temple servants* *(not yet ingested; WEB verified at bible-api.com)*
 
 ## Analysis
 
@@ -40,5 +41,5 @@ checked against a named lexicon.
 ## Significance
 
 - A tribe's standing is stated in the passive: the Levites hold their place by being given. See
-  [[Levi]] and [[Priesthood]].
+  [[Levi]], [[The Temple Servants]], and [[Priesthood]].
 - Hebrew from the WLC (morphhb), 2026-10-31. WEB from `raw/bible/` and bible-api.com.

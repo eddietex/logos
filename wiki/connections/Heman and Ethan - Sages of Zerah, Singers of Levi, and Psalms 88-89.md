@@ -14,6 +14,9 @@ tags: [connection]
 - [[The Levites and the Singers]] — 1 Chronicles 6:33–38, 44–47; Kohathite *Heman the singer, the
   son of Joel, the son of Samuel* and Merarite *Ethan the son of Kishi* (plus a Gershonite ancestor
   *Ethan* at 6:42).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:15–16; first canonical appearance of
+  [[Jeduthun]] beside [[Asaph (son of Berechiah)]] in Jerusalem's Levitical register, with no
+  mention of Ethan.
 - **1 Chronicles 15:17, 19; 16:41–42; 25:1–6; 2 Chronicles 5:12; 35:15** *(1 Chronicles stored WEB,
   not yet ingested; 2 Chronicles checked WEB)* — *Heman, Asaph, and Ethan* (*son of Kushaiah*,
   15:17), then *Asaph, Heman, and Jeduthun*.
@@ -48,12 +51,13 @@ wiki maintains separate pages for [[Heman (the Ezrahite)]] and [[Ethan (the Ezra
 triad of chief musicians shifts names after 1 Chronicles 15:19:
 - 1 Chronicles 6:33–47 and 15:17, 19 name **Heman, Asaph, and Ethan** (*son of Kishi* at 6:44;
   *son of Kushaiah* at 15:17).
-- 1 Chronicles 16:41–42, 25:1–6, and 2 Chronicles 5:12, 35:15 name **Asaph, Heman, and Jeduthun**
-  (compare the *Jeduthun* headings of Psalms 39, 62, and 77).
+- 1 Chronicles 9:16 ([[Those Who Dwelt in Jerusalem]]), 16:41–42, 25:1–6, and 2 Chronicles 5:12,
+  35:15 name **[[Jeduthun]]** alongside Asaph and Heman (compare the *Jeduthun* headings of Psalms
+  39, 62, and 77).
 
-Whether *Jeduthun* is an alternate name for *Ethan* (the common harmonization) or a distinct
-Merarite colleague or successor is never stated in Scripture; the wiki records both names without
-collapsing them.
+Whether [[Jeduthun]] is an alternate name for [[Ethan (son of Kishi)]] (the common harmonization)
+or a distinct Merarite colleague or successor is never stated in Scripture; the wiki keeps
+separate pages and records both names without collapsing them.
 
 Sources: stored WEB 1 Kings 4:31; 1 Chronicles 2:6; 6:33–47; 15:17, 19; 16:41–42; 25:1–6.
 Un-ingested WEB checked at bible-api.com (`translation=web`), 2026-12-28: 2 Chronicles 5:12; 35:15.

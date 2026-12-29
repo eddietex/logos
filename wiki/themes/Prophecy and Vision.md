@@ -946,6 +946,20 @@ deportation (24:13), it cites no word at the second. See [[Jerusalem Besieged an
 [[He Will Not See It - Jeremiah 32.4, 34.3, Ezekiel 12.13, and 2 Kings 25.7]]. Source: stored WEB 2 Kings 24:13;
 25:4–7. WEB Jeremiah 34:3; 38:18; Ezekiel 12:12–14 checked at bible-api.com (`translation=web`), 2026-12-14.
 
+### *Samuel the seer* co-ordaining temple gatekeepers — 1 Chronicles 9:22
+
+In [[Those Who Dwelt in Jerusalem]], Chronicles invokes [[Samuel]] by his archaic 1 Samuel 9:9–19
+title — ***Samuel the seer*** (*rōʾeh*) — as co-founder of Jerusalem's 212 Levitical gatekeepers:
+*whom David and Samuel the seer ordained in their office of trust* (9:22; compare 1 Chronicles
+26:28 and 29:29, where *Samuel the seer* dedicates war spoil and heads David's prophetic
+chroniclers). **Tension flagged:** 1 Samuel 25:1 reports Samuel's death while David is still a
+fugitive, years before David becomes king or takes Jerusalem, and 1–2 Samuel never records joint
+David–Samuel sanctuary organization. Chronicles roots temple worship in prophetic as well as royal
+and priestly authority (compare *Jeduthun the king's seer*, 2 Chronicles 35:15, and *Asaph the
+seer*, 2 Chronicles 29:30). See
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]. Source: stored
+WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 9:22; 26:28; 29:29.
+
 ## Key passages
 - [[David's Last Words]] — 2 Samuel 23:1–3; *David the son of Jesse says*; *Yahweh's Spirit spoke by me*; the oracle formula of Balaam.
 - [[Nathan's Parable]] — 2 Samuel 12:1–15a; *Yahweh sent Nathan*; *You are the man*; *This is what Yahweh says*.
@@ -1282,6 +1296,9 @@ deportation (24:13), it cites no word at the second. See [[Jerusalem Besieged an
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *by his servants the prophets*; Jeremiah's oracles on the two kings (tension at 24:6).
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; *as Yahweh had said*.
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:4–7; the capture and blinding told without citation, as Jeremiah and Ezekiel had said.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:22; *whom David and Samuel the seer ordained
+  in their office of trust* (first *Samuel the seer* in Chronicles; tension with 1 Samuel 25:1
+  flagged).
 
 ## Related themes
 

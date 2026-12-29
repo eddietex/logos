@@ -12,6 +12,9 @@ tags: [connection]
 - [[The Heads of the Fathers' Houses]]
 - [[The Levites and the Singers]] — 1 Chronicles 6:22–28, 33–38; Korah's surviving line through
   *Ebiasaph* produces both [[Samuel]] and David's central chief singer [[Heman (son of Joel)]].
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:19, 31; chief gatekeeper *Shallum the son of
+  Kore, the son of Ebiasaph, the son of Korah* and *the Korahites* guard the sanctuary thresholds,
+  and Shallum's firstborn *Mattithiah* holds the office of trust over pan-baked offerings.
 
 ## Analysis
 
@@ -41,5 +44,5 @@ deaths in the rebellion narrative. In [[The Levites and the Singers]] (1 Chronic
 33–38), that survival bears its most striking fruit in Israel's worship: through *Ebiasaph, the son
 of Korah* (compare Exodus 6:24's *Abiasaph*), Korah's line yields both the prophet [[Samuel]] and
 David's central Kohathite chief musician [[Heman (son of Joel)]] (alongside the Korahite psalms
-and the temple gatekeepers of 1 Chronicles 9:19). Source: stored WEB 1 Chronicles 6:22–28, 33–38;
-9:19.
+and the temple gatekeepers and bakers of [[Those Who Dwelt in Jerusalem]], 1 Chronicles 9:19, 31).
+Source: stored WEB 1 Chronicles 6:22–28, 33–38; 9:19, 31.

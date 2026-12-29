@@ -331,6 +331,19 @@ Kohathite [[Heman (son of Joel)]] at the center (6:33–38, through Korah and Sa
 and [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Source: stored WEB
 1 Chronicles 6:31–47.
 
+### Singers employed *day and night* in Jerusalem — 1 Chronicles 9:15–16, 33
+
+In [[Those Who Dwelt in Jerusalem]], the post-exilic Levitical register names descendants of
+[[Asaph (son of Berechiah)]] (9:15) and — for the first time in canonical order — [[Jeduthun]]
+(9:16, flagging the unresolved *Ethan*/*Jeduthun* tension against 6:44 and 15:17). At the climax
+of the temple-duty survey, verse 33 sets the singers apart from every other Levitical class:
+*These are the singers, heads of fathers' households of the Levites, who lived in the rooms and
+were free from other service; for they were employed in their work day and night.* Freed from
+rotating duties, the chief singers reside inside the temple complex so praise continues without
+interruption. See [[Those Who Dwelt in Jerusalem]] and
+[[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Source: stored WEB
+1 Chronicles 6:31–47; 9:15–16, 33.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:1; *the sweet psalmist of Israel*.
@@ -381,6 +394,9 @@ and [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Sou
 - [[The Levites and the Singers]] — 1 Chronicles 6:31–47; *whom David set over the service of song
   in Yahweh's house, after the ark came to rest there* — Heman (center), Asaph (right), Ethan
   (left).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:15–16, 33; Asaph and [[Jeduthun]] (first
+  canonical appearance); chief singers living in the temple rooms, *free from other service; for
+  they were employed in their work day and night*.
 
 ## Related themes
 - [[The Fear of God]] — *"fearful in praises"*
@@ -398,3 +414,5 @@ and [[Heman and Ethan - Sages of Zerah, Singers of Levi, and Psalms 88-89]]. Sou
 - [[Laban (person)]] — names songs and tambourine first, as a send-off he did not give
 - [[Heman (son of Joel)]], [[Asaph (son of Berechiah)]], and [[Ethan (son of Kishi)]] — David's
   three chief Levitical singers (1 Chronicles 6:31–47)
+- [[Jeduthun]] — third chief singer beside Asaph and Heman from 1 Chronicles 9:16 onward (relation
+  to Ethan left open)

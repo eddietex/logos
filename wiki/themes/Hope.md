@@ -245,6 +245,19 @@ Jonathan (1 Samuel 20:42) endured and multiplied long after the kingdom passed t
 and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Source: stored WEB
 1 Chronicles 3:17–24; 8:34–40; 1 Samuel 20:42; 2 Samuel 9:12; 21:7.
 
+### Resettling Jerusalem immediately after exile — 1 Chronicles 9:1–34
+
+In [[Those Who Dwelt in Jerusalem]], Chronicles does not linger on Babylonian captivity: verse 1
+states *Judah was carried away captive to Babylon for their disobedience*, and verse 2 moves at
+once to *the first inhabitants who lived in their possessions in their cities* — Israel, priests,
+Levites, and [[The Temple Servants]]. Verse 3 projects an all-Israel return to [[Jerusalem]]
+(*Judah … Benjamin … Ephraim and Manasseh*, even though only Judah and Benjamin are listed in
+9:4–9), and verses 10–34 depict the entire liturgical order — priests, Levites, 212 Korahite
+gatekeepers guarding *Yahweh's house, even the house of the tent*, Sabbath showbread, and
+day-and-night singers — standing unbroken across the exile. See
+[[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored WEB
+1 Chronicles 9:1–34.
+
 ## Key passages
 
 - [[David's Last Words]] — 2 Samuel 23:5; *all my salvation, and all my desire, although he doesn't make it grow*.
@@ -384,6 +397,9 @@ and [[Kindness to My House Forever - Jonathan's Covenant and Mephibosheth]]. Sou
   captive* through Zerubbabel to Anani.
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:34–40; Saul's house traced ten
   generations past Jonathan's spared son *Merib Baal* and *Micah* to Azel and Ulam's 150 archers.
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:1–34; immediately after Judah's Babylonian
+  captivity (9:1), *the first inhabitants* settle their cities and Jerusalem (naming Judah,
+  Benjamin, Ephraim, and Manasseh) with unbroken sanctuary worship day and night.
 
 ## Related themes
 

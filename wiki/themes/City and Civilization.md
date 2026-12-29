@@ -270,6 +270,17 @@ inside [[Jerusalem]] (*These lived in Jerusalem*, 8:28), names *the father of Gi
 near their brothers* (8:32). See [[The Sons of Benjamin and the House of Saul]]. Source: stored WEB
 1 Chronicles 7:24; 8:12, 28–32.
 
+### Cities, villages, and Jerusalem resettled around God's house — 1 Chronicles 9:2–3, 16, 22, 25, 34
+
+Immediately after the Babylonian exile (9:1), [[Those Who Dwelt in Jerusalem]] pairs rural
+holdings with urban sanctuary life: *the first inhabitants who lived in their possessions in their
+cities* (9:2), *In Jerusalem lived…* (9:3), Levites living *in the villages of the Netophathites*
+([[Netophah]], 9:16), and gatekeepers *listed by genealogy in their villages* who rotate into
+[[Jerusalem]] *every seven days* while four chief gatekeepers stay around *God's house* and chief
+singers live inside its rooms (9:22, 25–27, 33–34). The closing colophon (*These lived at
+Jerusalem*, 9:34) echoes Benjamin's colophon at 8:28, sealing chapters 1–9 on the resettled holy
+city. Source: stored WEB 1 Chronicles 8:28; 9:1–34.
+
 ## Key passages
 
 - [[David Takes Jerusalem]] — 2 Samuel 5:6–11; the stronghold of Zion taken and named *David's city*; built from the Millo inward.
@@ -336,6 +347,9 @@ near their brothers* (8:32). See [[The Sons of Benjamin and the House of Saul]].
 - [[The Sons of Benjamin and the House of Saul]] — 1 Chronicles 8:12, 28–32; *Shemed* builds
   [[Ono]] and [[Lod]] *with its towns*; Benjamite heads and Mikloth's house live in [[Jerusalem]];
   *the father of Gibeon* in [[Gibeon]].
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:2–3, 16, 22, 25, 34; *first inhabitants* in
+  their cities and [[Jerusalem]], Netophathite villages, seven-day village-to-temple rotations,
+  and resident singers.
 
 ## Related themes
 

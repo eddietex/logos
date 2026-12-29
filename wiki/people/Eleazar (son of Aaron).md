@@ -253,7 +253,10 @@ from *Eleazar his son* to [[Ahimaaz (son of Zadok)]] without naming Nadab, Abihu
 immediately before the Levitical cities (omitting Joshua 21:1's Shiloh appearance of Eleazar). See
 [[The High Priests from Levi to the Exile]], [[The Sons of Aaron and Their Cities]], and
 [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:3–15, 50–53.
+In [[Those Who Dwelt in Jerusalem]] (9:20), he is named in his son's patronymic (*Phinehas the son
+of Eleazar was ruler over them in time past, and Yahweh was with him* — where Numbers 3:32 gave
+Eleazar himself the title *prince of the princes of the Levites*; tension flagged on
+[[Phinehas (son of Eleazar)]]). Source: stored WEB 1 Chronicles 6:3–15, 50–53; 9:20; Numbers 3:32.
 
 ## Timeline / key events
 
@@ -432,6 +435,8 @@ See [[The Service of Kohath, Gershon, and Merari]]. Source: stored WEB Numbers 4
   unbroken Eleazarite high-priestly chain through Phinehas and Zadok to Jehozadak.
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:50; heads the condensed Eleazarite chain
   repeated from Aaron to Ahimaaz (6:50–53).
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:20; named as father of *Phinehas the son of
+  Eleazar*, ruler over the Korahite gatekeepers in time past.
 
 ## Related people
 

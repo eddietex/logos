@@ -64,16 +64,20 @@ the chief priest his grandson: *Hilkiah became the father of Azariah. Azariah be
 the usual identification (reported, not adopted). See [[The Temple Burned]] and [[Seraiah (chief priest)]]. Source:
 stored WEB 2 Kings 23:4; 25:18–21; 1 Chronicles 6:13–15. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
-### In 1 Chronicles 6:13
+### In 1 Chronicles 6:13 and 9:11
 
 *Shallum became the father of Hilkiah. Hilkiah became the father of Azariah* (6:13). Chronicles
 places Hilkiah twentieth from Aaron in Eleazar's high-priestly chain, without narrating the
-discovery of the book of the law; 1 Chronicles 9:11 and Nehemiah 11:11 call his father *Meshullam*
-rather than *Shallum*, and Nehemiah 11:11 names *Seraiah* directly as Hilkiah's son (omitting
-*Azariah*). See [[The High Priests from Levi to the Exile]] and
-[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]].
-Source: stored WEB 1 Chronicles 6:12–14; 9:11; WEB Ezra 7:1; Nehemiah 11:11 checked at
-bible-api.com (`translation=web`), 2026-12-28.
+discovery of the book of the law. In [[Those Who Dwelt in Jerusalem]] (1 Chronicles 9:11), his
+son stands as *Azariah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of
+Meraioth, the son of Ahitub, the ruler of God's house* — reading *Meshullam* for 6:12–13's
+*Shallum*, inserting *Meraioth* between *Ahitub* and *Zadok*, and diverging from parallel
+Nehemiah 11:11, which names *Seraiah the son of Hilkiah* directly (omitting *Azariah*). See
+[[The High Priests from Levi to the Exile]], [[Those Who Dwelt in Jerusalem]],
+[[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]],
+and [[The Inhabitants of Jerusalem - 1 Chronicles 9.1-34 and Nehemiah 11.1-24]]. Source: stored
+WEB 1 Chronicles 6:12–14; 9:11; WEB Ezra 7:1; Nehemiah 11:11 checked at bible-api.com
+(`translation=web`), 2026-12-28.
 
 ## Timeline / key events
 - Counts the money for the temple repair — 2 Kings 22:4, [[The Book of the Law Found]]
@@ -91,6 +95,9 @@ bible-api.com (`translation=web`), 2026-12-28.
 - [[The Temple Burned]] — 2 Kings 25:18; related: his three ranks taken to Riblah; Seraiah his grandson in Chronicles' line
 - [[The High Priests from Levi to the Exile]] — 1 Chronicles 6:13; *Shallum became the father of
   Hilkiah. Hilkiah became the father of Azariah.*
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:11; *Azariah the son of Hilkiah, the son of
+  Meshullam … the ruler of God's house* (*Meshullam* vs. 6:12–13's *Shallum*; *Azariah* vs.
+  Nehemiah 11:11's *Seraiah*).
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

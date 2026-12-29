@@ -327,7 +327,7 @@ sentence on Eli's house delivered as a boy (3:11–18), was fulfilled in a Phili
 same day (4:11, 18); so is his last. See [[The Death of Saul and His Sons]] and
 [[In One Day - The Sons of Eli and the Sons of Saul]]. Source: stored WEB 1 Samuel 3:11–18; 4:11, 18; 28:19; 31:1–6.
 
-### In 1 Chronicles 6:28, 33
+### In 1 Chronicles 6:28, 33 and 9:22
 
 Chronicles places Samuel in the Kohathite Korahite lineage of [[Levi]] (standing beside 1 Samuel
 1:1's *an Ephraimite*, recorded without harmonizing): in the descending list of 6:22–28, verse 28
@@ -335,9 +335,18 @@ reads *The sons of Samuel: the firstborn, Joel, and the second, Abijah* (omittin
 son* after *Elkanah his son* in 6:27), and in Heman's ascending pedigree (6:33–38), *Heman the
 singer* is *the son of Joel, the son of Samuel, the son of Elkanah*, carrying Samuel's house into
 the center of David's liturgical choir without mentioning his sons' corruption in 1 Samuel 8:1–5.
-See [[The Levites and the Singers]] and
-[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]]. Source: stored WEB
-1 Chronicles 6:22–28, 33–38.
+In [[Those Who Dwelt in Jerusalem]] (9:22), Chronicles introduces him by his archaic title from 1
+Samuel 9:9–19 — ***Samuel the seer*** (*rōʾeh*) — as co-founder of the Levitical gatekeepers:
+*All these who were chosen to be gatekeepers in the thresholds were two hundred twelve. These were
+listed by genealogy in their villages, whom David and Samuel the seer ordained in their office of
+trust.* **Major chronological and narrative tension flagged:** 1–2 Samuel never records Samuel
+organizing temple gatekeepers with [[David]], and Samuel dies in 1 Samuel 25:1 while David is
+still a hunted fugitive — years before David becomes king or takes Jerusalem (compare 1 Chronicles
+26:28 and 29:29, where *Samuel the seer* again dedicates temple spoil and heads David's chroniclers).
+See [[The Levites and the Singers]], [[Those Who Dwelt in Jerusalem]],
+[[Ephraimite or Levite - Samuel's Genealogy in 1 Samuel 1 and 1 Chronicles 6]], and
+[[David and Samuel the Seer - 1 Samuel 9 and 25 and 1 Chronicles 9, 26, and 29]]. Source: stored
+WEB 1 Samuel 9:9–19; 25:1; 1 Chronicles 6:22–28, 33–38; 9:22; 26:28; 29:29.
 
 ## Timeline / key events
 
@@ -368,6 +377,9 @@ See [[The Levites and the Singers]] and
 - Not present; his sentence of 28:19 fulfilled on Gilboa — 31:1–6, [[The Death of Saul and His Sons]].
 - Placed in Kohath's Korahite line as father of Joel and Abijah and grandfather of chief singer
   [[Heman (son of Joel)]] — 1 Chronicles 6:28, 33, [[The Levites and the Singers]].
+- Credited as *Samuel the seer* alongside [[David]] with ordaining the 212 Levitical gatekeepers
+  *in their office of trust* (chronological tension with 1 Samuel 25:1 flagged) — 1 Chronicles
+  9:22, [[Those Who Dwelt in Jerusalem]].
 
 ## Appears in
 - [[The Death of Saul and His Sons]] — 1 Samuel 31:1–6; not present; his sentence on Saul and his sons fulfilled.
@@ -394,6 +406,9 @@ See [[The Levites and the Singers]] and
 - [[Saul's Sacrifice at Gilgal]] — 1 Samuel 13:8–15; *What have you done?*, and the sentence on Saul's kingdom.
 - [[The Levites and the Singers]] — 1 Chronicles 6:28, 33; placed in Kohath's Korahite line as
   father of Joel and Abijah and grandfather of [[Heman (son of Joel)]].
+- [[Those Who Dwelt in Jerusalem]] — 1 Chronicles 9:22; *whom David and Samuel the seer ordained
+  in their office of trust* (first *Samuel the seer* in Chronicles; tension with 1 Samuel 25:1
+  flagged).
 
 ## Related people
 

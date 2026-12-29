@@ -15,6 +15,9 @@ tags: [connection]
   [[The Lamps and the Bread Before Yahweh]].
 - **1 Samuel 21:1–6** — at [[Nob]], [[Ahimelech (son of Ahitub)]] gives [[David]] *"holy bread; for there was no bread
   there but the show bread that was taken from before Yahweh"* — [[David at Nob]]
+- **1 Chronicles 9:32** — *Some of their brothers, of the sons of the Kohathites, were over the show
+  bread, to prepare it every Sabbath* — [[Those Who Dwelt in Jerusalem]] (compare 1 Chronicles
+  23:29, stored WEB)
 - **Matthew 12:3–8** (compare Mark 2:25–26) — *"Haven't you read what David did, when he was hungry …
   how he entered into God's house, and ate the show bread, which was not lawful for him to eat …?"*
   *(not yet ingested)*
@@ -99,6 +102,16 @@ See [[The Furnishings Made]]. Source: the cited Exodus verses checked in local r
   Ahimelech nor David here; the Abiathar discrepancy in Mark 2:26 stands as recorded above.
 
 Source: stored WEB 1 Samuel 21:1–7; Leviticus 24:5–9.
+
+### Kohathite preparation every Sabbath — 1 Chronicles 9:32
+
+[[Those Who Dwelt in Jerusalem]] adds an institutional detail not stated in Exodus or Leviticus:
+*Some of their brothers, of the sons of the Kohathites, were over the show bread, to prepare it
+every Sabbath* (1 Chronicles 9:32; compare 1 Chronicles 23:29). Leviticus 24:5–9 commands twelve
+loaves set out every Sabbath and reserves their eating to Aaron and his sons without specifying
+who baked them; Chronicles assigns that weekly Sabbath preparation explicitly to non-priestly
+[[Kohath]]ite Levites inside the post-exilic Jerusalem sanctuary order. Source: stored WEB
+1 Chronicles 9:32; 23:29; Leviticus 24:5–9.
 
 ## Significance
 
