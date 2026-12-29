@@ -76,6 +76,8 @@ Carites are the Cherethites under another spelling is reported, not adopted. See
 - [[Sheba's Revolt]] — 2 Samuel 20:7, 23; go out after Sheba with Joab's men; *Benaiah … over the Cherethites*.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Cherethites, and all the Pelethites, and all the Gittites*.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*, under Benaiah.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:17; *Benaiah the son of Jehoiada was
+  over the Cherethites and the Pelethites* (sole appearance in 1 Chronicles, with explicit *over*).
 - [[David Recovers the Captives of Ziklag]] — 1 Samuel 30:14; *the South of the Cherethites*, raided by Amalek.
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44; in Jonathan's report; *and the Cherethites and the Pelethites*.
 

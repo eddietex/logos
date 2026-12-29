@@ -695,6 +695,9 @@ Philistines; and Yahweh saved them by a great victory* (11:14, shifting 2 Samuel
   of Egypt*, singular verb with *God* against 2 Samuel 7:23's plural, and sole exodus mention of
   [[Egypt]] in the book). See
   [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
+- [[David's Victories over the Nations]] — 1 Chronicles 18:6, 13; twofold *Yahweh gave victory*
+  (*yōšaʿ*, *saved*) *to David wherever he went*, crediting every campaign deliverance to Yahweh.
+  See [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
 
 ## Related themes
 - [[Birthright and the Firstborn]] — the firstborn redeemed

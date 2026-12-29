@@ -870,6 +870,19 @@ listed ahead of sequence in the narrative of David's reign. See
 [[David's Sons in Four Lists - 2 Samuel 3.2-5 and 5.14-16, and 1 Chronicles 3.1-9 and 14.4-7]].
 Source: stored WEB 2 Samuel 5:14; 1 Chronicles 3:5; 14:4–7.
 
+### *The bronze sea, the pillars, and the vessels of brass* — 1 Chronicles 18:8
+
+In [[David's Victories over the Nations]] (18:8), Chronicles inserts a temple-building bridge
+absent from 2 Samuel 8:8: *From Tibhath and from Cun, cities of Hadadezer, David took very much
+brass, with which Solomon made the bronze sea, the pillars, and the vessels of brass.* This is
+Solomon's first narrative appearance in 1 Chronicles outside genealogies (3:5, 10; 14:4) and
+Levitical horizons (6:10, 32), and carries the book's sole occurrences of *bronze*, *bronze sea*,
+and *pillars*, linking David's northern war directly to [[Hiram's Bronze Work]] (1 Kings 7:15–47)
+and [[The Temple Burned]] (2 Kings 25:13–17). See
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]]
+and [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]].
+Source: stored WEB 1 Chronicles 18:8; 1 Kings 7:15–47; 2 Kings 25:13–17.
+
 ## Timeline / key events
 
 - 2 Samuel 5:14 — named fourth among the sons born to David in Jerusalem, before his birth is narrated.
@@ -1139,6 +1152,9 @@ Source: stored WEB 2 Samuel 5:14; 1 Chronicles 3:5; 14:4–7.
   Jerusalem*.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:4; fourth of David's thirteen
   Jerusalem sons, with no mothers named.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:8; first narrative mention in 1
+  Chronicles, making *the bronze sea, the pillars, and the vessels of brass* from Hadadezer's
+  bronze (unique to Chronicles).
 
 ## Related people
 

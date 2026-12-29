@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[David's Victories and Officials]] — 2 Samuel 8:13–14; *the Syrians in the Valley of Salt*, then garrisons in Edom.
-- 1 Chronicles 18:12–13 *(not yet ingested)* — *Abishai the son of Zeruiah struck eighteen thousand of the Edomites*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:12–13; *Abishai the son of Zeruiah struck eighteen thousand of the Edomites* (stored WEB).
 - Psalm 60, title (WLC 60:1–2) *(not yet ingested)* — *when Joab returned, and struck of Edom in the Valley of Salt
   twelve thousand*.
 - [[Amaziah King of Judah]] — 2 Kings 14:7; Amaziah's ten thousand Edomites; *took Sela by war*. 2 Chronicles 25:11–12 *(not yet
@@ -78,3 +78,14 @@ Chronicles and Psalm 60; the number, ten thousand, stands against eighteen thous
 thousand, taken alive and thrown *from the top of the rock* (2 Chronicles 25:12), and calls the dead *the children of
 Seir*. See [[Sela]] and [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]. Source: stored WEB 2 Kings 14:7–10.
 WEB 2 Chronicles 25:11–12 checked at bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 18:12–13 now ingested
+
+Now ingested in [[David's Victories over the Nations]] from stored WEB `raw/bible/1 Chronicles.md`.
+18:12 is the sole occurrence of *Valley of Salt* in 1 Chronicles and reads *Moreover Abishai the
+son of Zeruiah struck eighteen thousand of the Edomites in the Valley of Salt*, dropping 2 Samuel
+8:13's *David made a name* while keeping *He put garrisons in Edom; and all the Edomites became
+servants to David. Yahweh gave victory to David wherever he went* (18:13). The three-way divergence
+across Samuel (David / Syrians / 18,000), Chronicles (Abishai / Edomites / 18,000), and Psalm 60's
+title (Joab / Edom / 12,000) remains recorded without harmonizing. Source: stored WEB 2 Samuel
+8:13–14; 1 Chronicles 18:12–13.

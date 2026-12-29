@@ -24,8 +24,10 @@ evidence divides:
   has *Zadok and Abiathar were priests* (20:25), and Solomon's the same (1 Kings 4:4). Abiathar is with David as priest
   through Absalom's revolt (15:24–35) and until Solomon removes him (1 Kings 2:26–27). On that evidence 8:17 has
   inverted the names.
-- **Chronicles' parallel** to this verse reads *Abimelech the son of Abiathar* (*ʾăḇîmeleḵ*, 1 Chronicles 18:16, WLC),
-  a third spelling.
+- **Chronicles' parallel** to this verse reads *Abimelech the son of Abiathar* (*ʾăḇîmeleḵ*,
+  [[David's Victories over the Nations]], 1 Chronicles 18:16, now ingested), a third spelling —
+  and the sole occurrence of *Abimelech* in stored WEB 1 Chronicles, diverging even from 1
+  Chronicles 24:3, 6, 31's own *Ahimelech* (*Ahimelech the son of Abiathar*, 24:6).
 
 The wiki records all of it and does not choose. Mark 2:26's *Abiathar the high priest* at the show bread, where 1 Samuel
 21 names Ahimelech, is a separate question, recorded on [[Ahimelech (son of Ahitub)]].
@@ -41,6 +43,8 @@ bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Ahimelech the son of Abiathar*, priest.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:16; *Abimelech the son of Abiathar*,
+  priest beside Zadok (diverging from 24:3, 6, 31's *Ahimelech*).
 
 ## Related people
 - [[Abiathar]] — his father by this verse; or the same pair with the names inverted

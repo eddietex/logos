@@ -2731,6 +2731,12 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   which is done to your servant* (17:18), and closes declaring *The house of David your servant
   is established before you* and already *blessed forever* (17:24, 27). See
   [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]].
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1–17; compass-sweep subjugation from
+  *Gath and its towns* and Edom to Hamath and *the river Euphrates*, garrisons and tribute,
+  *David reigned over all Israel* (first of two in 1 Chronicles, 18:14; 29:26) executing sole
+  *justice and righteousness*, and a six-office court replacing 2 Samuel 8:18's *kōhănîm* with
+  *chief officials serving the king* (18:15–17). See
+  [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]].
 
 ## Related themes
 

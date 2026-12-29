@@ -5484,6 +5484,11 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   Chronicles and sole *God to Israel*, 17:24); praised as incomparable redeemer of Israel *out of
   Egypt* (singular *God went*, sole two *redeem* uses in 1 Chronicles) whose spoken word and
   dynastic blessing already stand *forever* (17:27).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:6, 11, 13; named exclusively as
+  *Yahweh* three times (zero *God*/*ʾĕlōhîm* directly after chapter 17's heavy alternation): twice
+  giving victory (*yōšaʿ*) to David *wherever he went* (18:6, 13) and once receiving the dedicated
+  vessels and war spoil of Edom, Moab, Ammon, Philistia, and Amalek (18:11 — first of six
+  *dedicated* uses in 1 Chronicles).
 
 ## Related people
 

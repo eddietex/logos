@@ -12,7 +12,8 @@ tags: [connection]
 - [[The Stolen Blessing]] — **Genesis 27:40** — *you will serve your brother. It will happen, when you will break loose,
   that you shall shake his yoke from off your neck*
 - [[Edom Refuses Passage]] — **Numbers 20:14–21** — *the king of Edom* refuses Israel passage
-- [[David's Victories and Officials]] — **2 Samuel 8:14** — *all the Edomites became servants to David*
+- [[David's Victories and Officials]] — **2 Samuel 8:14** (and [[David's Victories over the Nations]],
+  **1 Chronicles 18:13**) — *all the Edomites became servants to David*
 - [[Solomon's Adversaries]] — **1 Kings 11:14** — *Hadad the Edomite. He was one of the king's offspring in Edom*
 - [[Jehoshaphat King of Judah]] — **1 Kings 22:47** — *There was no king in Edom. A deputy ruled*
 - [[The Campaign Against Moab]] — **2 Kings 3:9** — *the king of Israel went with the king of Judah and the king of
@@ -90,5 +91,8 @@ Now ingested in [[The Sons of Esau and the Kings of Edom]]. The verse is Genesis
 *Now these are the kings who reigned in the land of Edom, before any king reigned over the children of Israel: Bela the
 son of Beor* (1:43). It is the first mention of kingship in Chronicles, and Chronicles closes the list Genesis left
 open — *Then Hadad died* (1:51) — before the chiefs of Edom. The thread's later stages are in Chronicles too: David's
-garrisons, *all the Edomites became servants to David* (18:13), and Edom's revolt under Jehoram (2 Chronicles 21:8–10),
-not yet ingested. The flag on 2 Kings 3:9 stands. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+garrisons, *all the Edomites became servants to David* ([[David's Victories over the Nations]],
+18:13 — now ingested, following Abishai's 18,000 Edomites in the Valley of Salt at 18:12), and
+Edom's revolt under Jehoram (2 Chronicles 21:8–10), not yet ingested. The flag on 2 Kings 3:9
+stands. Source: stored WEB 1 Chronicles 1:35–54; 18:12–13; Genesis 36:1–43. Hebrew WLC
+(OpenScriptures morphhb), all 39 files, 2026-12-14.

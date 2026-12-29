@@ -41,6 +41,8 @@ See [[Solomon's Officials and Provisions]] and
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:24; *Jehoshaphat the son of Ahilud was the recorder*.
 - [[David's Victories and Officials]] — 2 Samuel 8:16; *was recorder*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:15; *Jehoshaphat the son of Ahilud was
+  recorder* (sole appearance of both man and *recorder* in 1 Chronicles).
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:3; *Jehoshaphat the son of Ahilud, the recorder*.
 
 ## Related people

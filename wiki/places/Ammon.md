@@ -303,6 +303,8 @@ after Josiah defiled the high place Solomon built for *Milcom the abomination of
 - [[Rehoboam's Reign in Judah]] — 1 Kings 14:21, 31; *His mother's name was Naamah the Ammonitess*.
 - [[Josiah's Reform]] — 2 Kings 23:13; *Milcom the abomination of the children of Ammon*, his high place before Jerusalem defiled
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the children of Ammon*
+- [[David's Victories over the Nations]] — 1 Chronicles 18:11; *from the children of Ammon* in
+  David's dedicated spoil list, ahead of chapters 19–20's Ammonite war.
 
 ## Related places
 

@@ -8,8 +8,8 @@ tags: [connection]
 ## Passages involved
 
 - [[David's Victories and Officials]] — 2 Samuel 8:1–18; the wars, the dedicated spoil, and the officials.
-- 1 Chronicles 18:1–17 *(not yet ingested)* — the same summary, verse for verse (WEB checked at bible-api.com,
-  2026-12-01).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1–17; the same summary, seventeen verses for
+  eighteen (stored WEB).
 - [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] and
   [[A House for My Name - 2 Samuel 7.1-17 and 1 Chronicles 17.1-15]] — the parallels just before.
 - [[The War with Ammon and Aram]] and [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] — the war
@@ -66,3 +66,17 @@ Chronicles to [[Abishai]]; the title of Psalm 60 to [[Joab]]. See
   given to Yahweh, and Samuel's *dedicated* becomes in 1 Kings 7:51 the treasuries of the house.
 - **Samuel keeps what Chronicles softens.** The Moabite line, the name David made, and the sons called *priests* stand in
   Samuel's text and not in the parallel.
+
+### 1 Chronicles 18:1–17 now ingested
+
+Now ingested in [[David's Victories over the Nations]] from stored WEB `raw/bible/1 Chronicles.md`,
+confirming every divergence in the table above (including *to Greet him* at 18:10, the omission of
+Hadadezer's patronymic *son of Rehob* and plunder clause at 18:3, 11, and the exclusive use of
+*Yahweh* three times with zero *God* across the chapter). Chronicles' unique temple bridge at 18:8
+introduces [[Solomon]]'s first narrative appearance and the book's sole occurrences of *bronze*,
+*bronze sea*, and *pillars*, while 18:11 introduces the first of six *dedicated* occurrences in 1
+Chronicles; see
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
+18:14 holds the sole occurrences of both *justice* and *righteousness* in stored WEB 1 Chronicles,
+and 18:16's *Abimelech the son of Abiathar* diverges even from 1 Chronicles 24:3, 6, 31's own
+*Ahimelech*. Source: stored WEB 2 Samuel 8:1–18; 1 Chronicles 18:1–17; 24:3, 6, 31.

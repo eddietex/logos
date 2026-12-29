@@ -828,6 +828,8 @@ tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1�
   *Beeliada* and *Eliphelet*).
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:3; David assembles *all Israel at
   Jerusalem, to bring up Yahweh's ark to its place, which he had prepared for it*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:7; destination of the gold shields
+  taken from Hadadezer's servants.
 
 ## Related places
 

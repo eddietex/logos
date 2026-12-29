@@ -1243,6 +1243,10 @@ and [[Yahweh Broke Out - Perez, Baal Perazim, and Perez Uzzah]]. Source: stored 
   name be established and magnified forever* (adding *established* / *yēʾāmēn* and introducing
   the first of three *magnified* uses in 1 Chronicles, ahead of 22:5 and 29:25). See
   [[A Name for Ourselves and a Great Name]].
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1, 8–10, 12, 16; drops 2 Samuel 8:13's
+  *David made a name* while preserving Chronicles' distinct name forms (*Gath and its towns*,
+  *Tibhath*, *Cun*, *Tou*, *Hadoram*, *Abimelech*, and *Shavsha*). See
+  [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
 
 ## Related themes
 

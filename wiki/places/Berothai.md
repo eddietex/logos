@@ -13,11 +13,14 @@ and the text does not explain the difference. A *Berothah* on Ezekiel's northern
 (Ezekiel 47:16) is often identified with it (recalled, not checked). It is not [[Beeroth]], the Benjamite town of
 Ishbosheth's murderers (2 Samuel 4:2), though the names share a root, *wells* (recalled, not checked).
 
-See [[David's Victories and Officials]]. Source: stored WEB 2 Samuel 4:2; 8:8. WEB 1 Chronicles 18:8 checked at
-bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+See [[David's Victories and Officials]] and [[David's Victories over the Nations]]. Source: stored
+WEB 2 Samuel 4:2; 8:8; 1 Chronicles 18:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:8; a city of Hadadezer; bronze taken.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:8; called *Cun* (sole mention in 1
+  Chronicles); its bronze used by Solomon for *the bronze sea, the pillars, and the vessels of
+  brass*.
 
 ## Related places
 - [[Betah]] — named with it (8:8)

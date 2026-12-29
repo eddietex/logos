@@ -7,6 +7,11 @@ tags: [connection]
 
 ## Passages involved
 
+- [[David's Victories over the Nations]] — **1 Chronicles 18:8, 11** (stored WEB) — David
+  dedicates Tou's vessels and the silver and gold carried away from Edom, Moab, Ammon, the
+  Philistines, and Amalek (first of six *dedicated* uses in 1 Chronicles), ahead of 26:26–28; see
+  also [[David's Victories and Officials]] (2 Samuel 8:11–12) and
+  [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
 - [[Hiram's Bronze Work]] — **1 Kings 7:51** — *Solomon brought in the things which David his father had dedicated, the
   silver, the gold, and the vessels, and put them in the treasuries of Yahweh's house.* Stored WEB.
 - [[Rehoboam's Reign in Judah]] — **1 Kings 14:25–26** — Shishak *took away the treasures of Yahweh's house, and the

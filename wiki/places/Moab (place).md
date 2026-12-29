@@ -527,6 +527,8 @@ of the seven sons born there carry Transjordanian names (*Mesha*, shared with th
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:22, 46; *the two sons of Ariel of
   Moab* killed by Benaiah, and *Ithmah the Moabite* in Chronicles' sixteen-name continuation of
   David's mighty men.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:2, 11; defeated and made tributary
+  *servants to David* (omitting 2 Samuel 8:2's measuring line); listed in David's dedicated spoil.
 
 ## Related places
 

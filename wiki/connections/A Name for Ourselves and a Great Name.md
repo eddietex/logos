@@ -24,7 +24,8 @@ tags: [connection]
 - [[David's Prayer Before Yahweh]] — **2 Samuel 7:23, 26** — *to make himself a name*; *Let your name be magnified forever*
 - [[David Sits Before Yahweh]] — **1 Chronicles 17:21, 24** (stored WEB) — *to make you a name*;
   *Let your name be established and magnified forever*
-- [[David's Victories and Officials]] — **2 Samuel 8:13** — *David made a name* (WEB *earned a reputation*)
+- [[David's Victories and Officials]] — **2 Samuel 8:13** — *David made a name* (WEB *earned a reputation*);
+  omitted in [[David's Victories over the Nations]] (1 Chronicles 18:12)
 
 ## Analysis
 
@@ -132,5 +133,8 @@ David's prayer shifts 2 Samuel 7:23's third-person *to make himself a name* (*l�
 second-person *to make you a name by great and awesome things* (*ləḵā*, 17:21 — reading naturally
 of Yahweh's name, though ambiguous in English) and doubles 7:26's petition into *Let your name be
 established and magnified forever* (17:24 — adding *yēʾāmēn* and introducing the first of three
-*magnified* uses in 1 Chronicles, ahead of 22:5 and 29:25). Source: stored WEB 2 Samuel 7:9, 13,
-23, 26; 1 Chronicles 17:8, 12, 21, 24; 22:5, 7–10, 19; 28:3; 29:16, 25.
+*magnified* uses in 1 Chronicles, ahead of 22:5 and 29:25). One chapter later, in
+[[David's Victories over the Nations]] (18:12), Chronicles omits 2 Samuel 8:13's *David made a
+name* altogether, crediting the Valley of Salt battle to Abishai instead and leaving the name
+language of chapter 17 wholly with Yahweh. Source: stored WEB 2 Samuel 7:9, 13, 23, 26; 8:13; 1
+Chronicles 17:8, 12, 21, 24; 18:12; 22:5, 7–10, 19; 28:3; 29:16, 25.

@@ -45,6 +45,13 @@ in the table above. If *Shisha* is this man, the scribe's office passed from fat
 it, and the wiki does not decide it. See [[Solomon's Officials and Provisions]]. Source: stored WEB 1 Kings 4:3. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-10.
 
+### *Shavsha was scribe* — 1 Chronicles 18:16
+
+In [[David's Victories over the Nations]] (18:16, now ingested), Chronicles spells the scribe's
+name *Shavsha* — its sole occurrence in Scripture. Whether *Seraiah*, *Sheva*, *Shavsha*, and
+*Shisha* are one man under four spellings or more than one scribe remains open. Source: stored
+WEB 1 Chronicles 18:16.
+
 ## Timeline / key events
 - Scribe in David's court — 2 Samuel 8:17, [[David's Victories and Officials]]
 - *Sheva* scribe after Absalom's revolt — 2 Samuel 20:25, [[Sheba's Revolt]]
@@ -52,6 +59,8 @@ WLC (OpenScriptures morphhb), 2026-12-10.
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:25; *Sheva was scribe* (written *šyʾ*, read *šəwāʾ*).
 - [[David's Victories and Officials]] — 2 Samuel 8:17; *Seraiah was scribe*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:16; *Shavsha was scribe* (sole
+  occurrence in Scripture).
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:3; *Shisha*, father of Solomon's two scribes, if the same man.
 
 ## Related people

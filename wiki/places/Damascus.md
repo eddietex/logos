@@ -149,6 +149,9 @@ morphhb), all 39 files, 2026-12-13.
   reigns.
 - [[Jeroboam the Son of Joash]] — 2 Kings 14:28; *how he recovered Damascus, and Hamath*.
 - [[Ahaz King of Judah]] — 2 Kings 16:9–12; taken by Assyria; its people to Kir; its altar copied.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:5–6; *Syrians of Damascus* (22,000
+  struck) and *Syria of Damascus* garrisoned into tributary servants (sole two mentions of
+  Damascus in 1 Chronicles).
 
 ## Related places
 

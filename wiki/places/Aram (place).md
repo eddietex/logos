@@ -272,6 +272,10 @@ WEB Jeremiah 35:11 checked at bible-api.com (`translation=web`), 2026-12-14.
 - [[The Clans of Hezron]] — 1 Chronicles 2:23; with Geshur, takes the towns of Jair.
 - [[Issachar, Benjamin, Naphtali, and Manasseh]] — 1 Chronicles 7:14; Manasseh's *concubine the
   Aramitess*, mother of Asriel and Machir.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:5–6; 22,000 *Syrians of Damascus*
+  struck when helping Hadadezer; *Syria of Damascus* garrisoned and made tributary servants (sole
+  *Syria* in 1 Chronicles; omitted from 18:11's spoil list and 18:12's Valley of Salt, where
+  Chronicles reads *Edom*/*Edomites*).
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·

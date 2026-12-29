@@ -1811,9 +1811,24 @@ and only two *redeem* uses in 1 Chronicles, dropping *and their gods*), prays *b
 Israel*, third and final *Yahweh of Armies*), notes he *found courage to pray before you* (sole
 verb *pray* to God in 1 Chronicles, dropping *and your words are truth*), and closes not in
 petition but in accomplished declaration (*Now it has pleased you to bless … for you, Yahweh,
-have blessed, and it is blessed forever*, 17:27). Source: stored WEB 1
+have blessed, and it is blessed forever*, 17:27). In [[David's Victories over the Nations]]
+(18:1–17), *After this* opens a compass-sweep summary of David's foreign wars (3 *Yahweh*, 0
+*God*): subduing the Philistines and taking *Gath and its towns* (replacing *the bridle of the
+mother city*), defeating Moab without Samuel's measuring line, defeating Hadadezer *to Hamath*
+toward *the river Euphrates* (capturing 1,000 chariots, 7,000 horsemen, and 20,000 footmen, and
+hamstringing the chariot horses except for 100 chariots), striking 22,000 Syrians of Damascus and
+setting garrisons while *Yahweh gave victory to David wherever he went* (18:6, 13), taking gold
+shields to Jerusalem and vast bronze from *Tibhath* and *Cun* explicitly earmarked for Solomon's
+*bronze sea, the pillars, and the vessels of brass* (18:8), receiving *Tou* king of Hamath's son
+*Hadoram* as *king David*, dedicating vessels and spoil from Edom, Moab, Ammon, Philistia, and
+Amalek to Yahweh (first of six *dedicated* uses in 1 Chronicles, 18:11), garrisoning Edom after
+[[Abishai]] strikes 18,000 Edomites in the Valley of Salt (dropping 2 Samuel 8:13's *David made a
+name*), reigning *over all Israel* while executing *justice and righteousness for all his people*
+(sole occurrences of both words in stored WEB 1 Chronicles, 18:14), and presiding over six royal
+offices where *the sons of David were chief officials serving the king* (replacing 2 Samuel
+8:18's *kōhănîm*, 18:15–17). Source: stored WEB 1
 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–29; 16:1–43; 17:1–27; 21:7–8, 26, 30; 22:5, 8; 27:24; 28:3; 29:10–19; Deuteronomy
+14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 21:7–8, 26, 30; 22:5, 8; 27:24; 28:3; 29:10–19; Deuteronomy
 7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
@@ -2082,6 +2097,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   that Yahweh's word and name *be established* and *magnified forever*, and closes in settled
   declaration (*you, Yahweh, have blessed, and it is blessed forever*) — 1 Chronicles 17:16–27,
   [[David Sits Before Yahweh]].
+- Subdues Philistia (taking Gath), Moab, Hadadezer of Zobah, Damascus, and Edom; takes Tibhath
+  and Cun's bronze for Solomon's bronze sea, pillars, and vessels; dedicates Tou's gifts and the
+  spoil of five nations to Yahweh; reigns over all Israel executing *justice and righteousness*
+  with his six royal offices — 1 Chronicles 18:1–17, [[David's Victories over the Nations]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2347,6 +2366,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   ten times (10 of 11 total in 1 Chronicles), *all this greatness* (first of two, ahead of 29:11),
   *found courage to pray before you* (sole verb *pray* to God in 1 Chronicles), and closes
   declaring his house already *blessed forever*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1–17; subdues surrounding nations
+  (*Gath and its towns*, Moab without measuring line, Hadadezer to Hamath/Euphrates, Damascus,
+  Edom via Abishai); earmarks bronze for Solomon's temple (18:8); dedicates spoil to Yahweh
+  (first of six *dedicated* uses, 18:11); executes *justice and righteousness* (sole occurrences
+  in 1 Chronicles, 18:14); *sons of David* as *chief officials serving the king* (18:17).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

@@ -1164,6 +1164,9 @@ blessing even as the surrounding verses shift toward *God*. See
   Israel our father, forever and ever*). See
   [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-27]] and
   [[Who Am I and What Is My House - David's Two Prayers in 1 Chronicles 17 and 29]].
+- [[David's Victories over the Nations]] — 1 Chronicles 18:10; *Tou king of Hamath* sends
+  *Hadoram his son to king David, to Greet him, and to bless him* with vessels of gold, silver,
+  and brass after David strikes Hadadezer.
 
 ## Related themes
 

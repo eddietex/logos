@@ -20,9 +20,12 @@ and vessels of brass*, and David dedicates them to Yahweh with the rest (8:10–
 speak, and is not said to become a servant or pay tribute; the text calls his gifts neither tribute nor a treaty.
 
 [[Hamath]] was the northern reference point of the land, *the entrance of Hamath* (Numbers 13:21; 34:8). Its king sends to
-bless the king of Israel, as [[Hiram (king of Tyre)]] sent cedar (5:11). See [[David's Victories and Officials]].
-Source: stored WEB Numbers 13:21; 34:8; 2 Samuel 5:11; 8:9–11. WEB 1 Chronicles 18:9–11 checked at bible-api.com,
-2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+bless the king of Israel, as [[Hiram (king of Tyre)]] sent cedar (5:11). In
+[[David's Victories over the Nations]] (1 Chronicles 18:9–10, now ingested), he is *Tou king of
+Hamath*, sending *Hadoram his son to king David, to Greet him, and to bless him* with *all kinds
+of vessels of gold and silver and brass*. See [[David's Victories and Officials]] and
+[[David's Victories over the Nations]]. Source: stored WEB Numbers 13:21; 34:8; 2 Samuel 5:11;
+8:9–11; 1 Chronicles 18:9–11. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Timeline / key events
 - Hears of Hadadezer's defeat and sends his son to greet and bless David with vessels of silver, gold, and bronze —
@@ -30,6 +33,8 @@ Source: stored WEB Numbers 13:21; 34:8; 2 Samuel 5:11; 8:9–11. WEB 1 Chronicle
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:9–10; *king of Hamath*; *Hadadezer had wars with Toi*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:9–10; *Tou king of Hamath*; sends
+  *Hadoram his son* with gold, silver, and brass vessels.
 
 ## Related people
 - [[Joram (son of Toi)]] — his son and envoy (8:10)

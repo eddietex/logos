@@ -23,10 +23,13 @@ naming God or citing Exodus 17:14 or Deuteronomy 25:17–19. See [[The Sons of S
 
 *The sons of Eliphaz: Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek* (1:36). Genesis 36:12 named his mother and
 counted him among *the sons of Adah*; Chronicles names no mother and sets Timna beside him in the list of sons — the
-disagreement is flagged on [[Timna]]. The chiefs of 36:16, *chief Amalek* among them, are not copied. Chronicles names
-him twice more: *the remnant of the Amalekites who escaped*, struck from Mount Seir by five hundred Simeonites (4:42–43, [[The Sons of Simeon]]),
-and among the nations whose silver and gold David dedicated (18:11). See [[The Sons of Esau and the Kings of Edom]] and
-[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Chronicles 1:35–54; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+disagreement is flagged on [[Timna]]. The chiefs of 36:16, *chief Amalek* among them, are not copied. Chronicles names him twice more: *the remnant of the Amalekites who escaped*, struck from Mount
+Seir by five hundred Simeonites (4:42–43, [[The Sons of Simeon]]), and last among the nations whose
+silver and gold David dedicated (18:11, [[David's Victories over the Nations]] — now ingested,
+third and final mention in 1 Chronicles). See [[The Sons of Esau and the Kings of Edom]] and
+[[Amalek - From a Concubine's Son to Israel's First Enemy]]. Source: stored WEB 1 Chronicles
+1:35–54; 4:42–43; 18:11; Genesis 36:1–43. Hebrew WLC (OpenScriptures morphhb), all 39 files,
+2026-12-14.
 
 ### The raid on Ziklag, and the four hundred on camels — 1 Samuel 30:1–20
 
@@ -312,6 +315,9 @@ See [[Amalek - From a Concubine's Son to Israel's First Enemy]].
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:36; the last of seven, with Timna in the list of sons.
 - [[The Sons of Simeon]] — 1 Chronicles 4:42–43; *the remnant of the Amalekites who escaped*, struck
   at Mount Seir by five hundred Simeonites.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:11; *and from Amalek*, last in the list
+  of nations whose silver and gold David dedicated to Yahweh (third and final mention in 1
+  Chronicles).
 
 ## Related people
 

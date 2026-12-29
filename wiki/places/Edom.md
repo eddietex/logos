@@ -403,6 +403,9 @@ morphhb), all 39 files, 2026-12-13.
 - [[The Sons of Esau and the Kings of Edom]] — 1 Chronicles 1:43, 51, 54; the land of the eight kings and the chiefs, never tied to Esau by name.
 - [[The Sons of Simeon]] — 1 Chronicles 4:42–43; *Mount Seir*, where five hundred Simeonites strike
   *the remnant of the Amalekites who escaped* and live *to this day*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:11–13; heads David's dedicated spoil
+  list (replacing 2 Samuel 8:12's *Syria*), 18,000 Edomites struck by Abishai in the Valley of
+  Salt (against Samuel's David/Syrians), garrisoned and made *servants to David*.
 
 ## Related places
 

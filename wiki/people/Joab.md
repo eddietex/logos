@@ -483,6 +483,9 @@ Samuel 23:37's Qere) — yet never listed among the mighty men himself. Source: 
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:20, 26, 39; named three times as
   brother of Abishai and Asahel and master of *Naharai the Berothite, the armor bearer of Joab the
   son of Zeruiah*; not listed himself.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:15; *Joab the son of Zeruiah was over
+  the army* (while 18:12 credits the Valley of Salt victory to his brother Abishai, against Psalm
+  60's title).
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

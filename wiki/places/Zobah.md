@@ -58,6 +58,9 @@ not say what became of Zobah itself. See [[Solomon's Adversaries]] and [[Rezon]]
 - [[David's Mighty Men]] — 2 Samuel 23:36; *Igal the son of Nathan of Zobah*, one of the Thirty.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:6, 8; *the Syrians of Zobah*, hired by Ammon.
 - [[David's Victories and Officials]] — 2 Samuel 8:3, 5, 12; Hadadezer's kingdom.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:3, 5, 9; Hadadezer's kingdom (first
+  three of four mentions in 1 Chronicles, ahead of 19:6); *son of Rehob* and closing spoil clause
+  omitted.
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, among Saul's enemies.
 - [[Solomon's Adversaries]] — 1 Kings 11:23–24; *Hadadezer king of Zobah*; *when David killed them of Zobah*.
 

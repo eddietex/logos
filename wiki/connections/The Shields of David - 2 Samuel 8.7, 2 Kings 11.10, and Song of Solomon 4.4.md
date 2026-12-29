@@ -8,7 +8,7 @@ tags: [connection]
 ## Passages involved
 
 - [[David's Victories and Officials]] — **2 Samuel 8:7** — *David took the shields of gold that were on the servants of
-  Hadadezer, and brought them to Jerusalem.* (stored WEB; parallel 1 Chronicles 18:7)
+  Hadadezer, and brought them to Jerusalem.* (stored WEB; parallel [[David's Victories over the Nations]], 1 Chronicles 18:7, now ingested)
 - [[Athaliah Overthrown and Joash Crowned]] — **2 Kings 11:10** — *The priest delivered to the captains over hundreds
   the spears and shields that had been king David's, which were in Yahweh's house.* (parallel 2 Chronicles 23:9)
 - **Song of Solomon 4:4** *(not yet ingested; stored WEB)* — *Your neck is like David's tower built for an armory,
@@ -42,6 +42,7 @@ The weapons that guard the last heir of David's house are David's own, taken in 
 that restores his line is armed from his spoil. See [[David]], [[Joash (son of Ahaziah)]], [[Jehoiada (priest)]],
 [[Jerusalem]], and [[War]].
 
-Sources: stored WEB 2 Samuel 8:7, 11; 23:8; 1 Kings 7:51; 14:26–28; 2 Kings 11:10; Song of Solomon 4:4. WEB 2
-Chronicles 23:9 checked at bible-api.com (`translation=web`), 2026-12-13. 1 Chronicles 18:7; Jeremiah 51:11; Ezekiel
-27:11 from the WLC only. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+Sources: stored WEB 2 Samuel 8:7, 11; 23:8; 1 Kings 7:51; 14:26–28; 2 Kings 11:10; 1 Chronicles
+18:7, 11; Song of Solomon 4:4. WEB 2 Chronicles 23:9 checked at bible-api.com (`translation=web`),
+2026-12-13. Jeremiah 51:11; Ezekiel 27:11 from the WLC only. Hebrew WLC (OpenScriptures morphhb),
+all 39 files, 2026-12-13.

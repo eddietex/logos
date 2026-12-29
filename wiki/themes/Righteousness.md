@@ -800,6 +800,11 @@ in its own voice at 10:30–31 (not yet ingested). See [[The Slaughter of Ahab's
 - [[The Queen of Sheba]] — 1 Kings 10:9; *he made you king, to do justice and righteousness*.
 - [[The Slaughter of Ahab's House]] — 2 Kings 10:9, 15; *You are righteous*, said over two heaps of heads; *Is your
   heart right?*
+- [[David's Victories over the Nations]] — 1 Chronicles 18:14; *David reigned over all Israel; and
+  he executed justice and righteousness for all his people* — the **sole occurrences of both
+  *justice* and *righteousness* in stored WEB 1 Chronicles**, left unchallenged because Chronicles
+  omits Bathsheba, Tamar, and Absalom's gate-charge. See
+  [[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]].
 
 ## Related themes
 

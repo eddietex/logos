@@ -1384,6 +1384,9 @@ Source: stored WEB 1 Chronicles 8:29–40; 9:35–44.
   *remember*** in 1 Chronicles: *Remember his marvelous works ... his wonders, and the judgments of
   his mouth* (16:12) and *Remember his covenant forever* (16:15, turning Psalm 105:8's *He has
   remembered* into Israel's liturgical obligation).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:15; *Jehoshaphat the son of Ahilud was
+  recorder* (*mazkîr*, *the one who causes to remember* — sole appearance of both *recorder* and
+  Jehoshaphat son of Ahilud in 1 Chronicles).
 
 ## Related themes
 

@@ -169,6 +169,8 @@ their livestock were multiplied in the land of Gilead* (5:9). Here the river mar
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:7; *from the brook of Egypt to the river Euphrates*
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:9; *the entrance of the wilderness from the river
   Euphrates*, far horizon of Reuben's herds.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:3; *by the river Euphrates* (written
+  explicitly against 2 Samuel 8:3's *qere*; second and final mention in 1 Chronicles).
 
 ## Related places
 

@@ -569,6 +569,9 @@ Deuteronomy 7:5, 25; 2 Samuel 5:17–25; 1 Chronicles 10:10; 14:8–16.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:8–16; hearing David is anointed
   *over all Israel*, make two raids in the valley of Rephaim, lose *their gods* to the fire at Baal
   Perazim, and are struck *from Gibeon even to Gezer*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1, 11; defeated and subdued (first of
+  three *subdued* uses in 1 Chronicles), losing *Gath and its towns* (replacing 2 Samuel 8:1's
+  *bridle of the mother city*), and listed among the nations whose silver and gold David dedicated.
 
 ## Related people
 

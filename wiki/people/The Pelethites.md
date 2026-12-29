@@ -47,6 +47,8 @@ Named with the Cherethites in Jonathan's account of the escort, *and they have c
 - [[Sheba's Revolt]] — 2 Samuel 20:7, 23; go out after Sheba with Joab's men; under Benaiah.
 - [[David Flees Jerusalem]] — 2 Samuel 15:18; *all the Pelethites*, passing before the king.
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *the Cherethites and the Pelethites*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:17; *Benaiah the son of Jehoiada was
+  over the Cherethites and the Pelethites* (sole appearance in 1 Chronicles, with explicit *over*).
 - [[Adonijah Takes Hold of the Altar]] — 1 Kings 1:44; in Jonathan's report.
 
 ## Related people

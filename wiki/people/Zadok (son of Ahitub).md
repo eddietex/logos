@@ -242,6 +242,8 @@ and [[The Continual Burnt Offering - Exodus 29, Numbers 28, and Daniel 8]]. Sour
   brothers the priests*, left before *Yahweh's tabernacle in the high place that was at Gibeon*
   to offer continual morning and evening burnt offerings according to *Yahweh's law* ([[Abiathar]]
   absent).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:16; *Zadok the son of Ahitub, and
+  Abimelech the son of Abiathar, were priests* in David's court roster.
 - [[The High-Priestly Line - 1 Chronicles 6.1-15, 6.50-53, 9.11, Ezra 7.1-5, and Nehemiah 11.11]]
 
 ## Related people

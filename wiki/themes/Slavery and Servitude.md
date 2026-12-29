@@ -1046,6 +1046,9 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[David Sits Before Yahweh]] — 1 Chronicles 17:17–27; *your servant* ten times in eleven verses
   (ten of eleven total *your servant* occurrences in 1 Chronicles, answering Yahweh's sole two
   *my servant* uses in 17:4, 7), set beside Israel's redemption *out of Egypt* (17:21).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:2, 6, 13; Moabites, Syrians of
+  Damascus, and *all the Edomites* become *servants to David* (the only three *servants to David*
+  occurrences in 1 Chronicles), Moab and Syria bringing *tribute* (sole two *tribute* uses).
 
 ## Related themes
 

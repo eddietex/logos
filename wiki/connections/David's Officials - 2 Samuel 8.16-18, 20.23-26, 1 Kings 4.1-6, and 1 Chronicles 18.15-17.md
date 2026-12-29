@@ -10,7 +10,7 @@ tags: [connection]
 - [[David's Victories and Officials]] — 2 Samuel 8:16–18; the first list.
 - [[Sheba's Revolt]] — 2 Samuel 20:23–26; the list after Absalom's and Sheba's revolts.
 - [[Solomon's Officials and Provisions]] — 1 Kings 4:1–6; Solomon's *princes*.
-- 1 Chronicles 18:15–17 *(not yet ingested)* — the parallel to 2 Samuel 8 (WEB checked).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:15–17; the parallel to 2 Samuel 8 (stored WEB).
 - [[Saul's Wars and Household]] — 1 Samuel 14:50; Saul's one named officer, *Abner the son of Ner*.
 
 ## Analysis
@@ -83,3 +83,14 @@ The *Carites* whose name stands in the written text of 2 Samuel 20:23 now have a
 [[Athaliah Overthrown and Joash Crowned]], where they serve with *the guard* in the coup that crowns Joash (11:4, 19). Whether they are the
 Cherethites under another spelling remains reported, not adopted. Source: stored WEB 2 Samuel 20:23; 2 Kings 11:4, 19.
 Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-13.
+
+### 1 Chronicles 18:15–17 now ingested
+
+Now ingested in [[David's Victories over the Nations]] from stored WEB `raw/bible/1 Chronicles.md`.
+The three verses hold the sole occurrences in 1 Chronicles of *recorder*, *Jehoshaphat the son of
+Ahilud*, *Abimelech*, *Shavsha*, *Cherethites*, *Pelethites*, and *chief officials* (*chief
+officials serving the king*, replacing 2 Samuel 8:18's *kōhănîm*). Two internal Chronicles notes
+stand out: 18:16's *Abimelech the son of Abiathar* diverges even from 1 Chronicles 24:3, 6, 31's
+*Ahimelech* (*Ahimelech the son of Abiathar*, 24:6), and 18:17 supplies explicit *over* (*ʿal*)
+before *the Cherethites and the Pelethites* (matching 2 Samuel 20:23 against 2 Samuel 8:18).
+Source: stored WEB 2 Samuel 8:16–18; 20:23–26; 1 Chronicles 18:15–17; 24:3, 6, 31.

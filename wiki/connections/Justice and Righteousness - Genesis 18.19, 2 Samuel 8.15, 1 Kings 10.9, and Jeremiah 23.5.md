@@ -15,7 +15,7 @@ tags: [connection]
 - [[Solomon Judges Between Two Mothers]] — 1 Kings 3:28; *the wisdom of God was in him, to do justice* (*laʿăśôṯ mišpāṭ*, without *ṣədāqâ*).
 - Jeremiah 22:3, 15; 23:5; 33:15 *(not yet ingested)* — the charge to Judah's kings and the righteous Branch (WEB checked
   for 22:3 and 23:5).
-- 1 Chronicles 18:14 *(not yet ingested)* — the parallel to 2 Samuel 8:15.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:14; the parallel to 2 Samuel 8:15 (stored WEB).
 
 ## Analysis
 
@@ -71,3 +71,13 @@ Half the pair, at the close of Solomon's first judgment: *they saw that the wisd
 Proverbs 21:7. At 10:9 the queen of Sheba will complete it, *to do justice and righteousness*; at 3:28 the people say
 only *justice*, and say it of a single case. See [[Solomon Judges Between Two Mothers]]. Source: stored WEB 1 Kings 3:28; 8:59; 10:9. Hebrew WLC
 (OpenScriptures morphhb), all 39 files, 2026-12-10.
+
+### 1 Chronicles 18:14 now ingested
+
+In [[David's Victories over the Nations]] (18:14), *David reigned over all Israel; and he executed
+justice and righteousness for all his people* holds the **sole occurrences of both *justice* and
+*righteousness* in all of stored WEB 1 Chronicles**, and the first of two *reigned over all Israel*
+summaries (18:14; 29:26). Unlike Samuel — where Bathsheba, Tamar, and Absalom's gate-charge
+(2 Samuel 15:3–4) immediately test the verdict — 1 Chronicles omits the domestic revolt narratives,
+leaving 18:14 standing unchallenged as the book's summary of David's rule. Source: stored WEB
+2 Samuel 8:15; 15:3–4; 1 Chronicles 18:14; 29:26.

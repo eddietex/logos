@@ -1169,6 +1169,10 @@ stored WEB Exodus 19:22; 1 Chronicles 15:12–15; 23:13.
 - [[David's Psalm of Thanksgiving]] — 1 Chronicles 16:10, 29, 35; *Glory in his holy name*,
   *Worship Yahweh in holy array* (sole *worship* in 1 Chronicles), and *give thanks to your holy
   name* — the first applications of *holy* to God's name and worship in 1 Chronicles.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:11; *King David also dedicated these to
+  Yahweh* — the **first of six *dedicated* (*hiqdîš*) uses in 1 Chronicles** (18:11; 26:20, 26–28;
+  28:12), consecrating Tou's vessels and silver and gold from five nations to Yahweh. See
+  [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
 
 ## Related themes
 

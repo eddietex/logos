@@ -23,12 +23,13 @@ Source: stored WEB 2 Samuel 10:9–14; 18:2; 20:6–10.
 
 ### The Valley of Salt in Chronicles — 1 Chronicles 18:12
 
-2 Samuel 8 does not name him. Its parallel does: *Moreover Abishai the son of Zeruiah struck eighteen thousand of the
-Edomites in the Valley of Salt* (1 Chronicles 18:12, WEB checked), where Samuel has *David … striking down eighteen
+2 Samuel 8 does not name him. Its parallel in [[David's Victories over the Nations]] (now
+ingested) does: *Moreover Abishai the son of Zeruiah struck eighteen thousand of the Edomites in
+the Valley of Salt* (1 Chronicles 18:12), where Samuel has *David … striking down eighteen
 thousand men of the Syrians* (8:13) and the title of Psalm 60 has Joab and twelve thousand. See
-[[David's Victories and Officials]] and
-[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source: stored WEB 2 Samuel
-8:13. WEB 1 Chronicles 18:12 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+[[David's Victories and Officials]], [[David's Victories over the Nations]], and
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]]. Source:
+stored WEB 2 Samuel 8:13; 1 Chronicles 18:12. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ### Named in Abner's death — 2 Samuel 3:30, 39
 
@@ -180,11 +181,15 @@ gives the same spear-lifting feat and number (300) to Jashobeam at 11:11. Source
 - Kills Ishbibenob, who had nearly killed the faint king — 2 Samuel 21:16–17, [[The Philistine Giants Fall]].
 - Chief of the three, three hundred slain with the spear; *he wasn't included as one of the three* — 2 Samuel 23:18–19, [[David's Mighty Men]]
 - Chief of the three, *more honorable than the two*, *not included in the three* — 1 Chronicles 11:20–21, [[The Mighty Men Who Strengthened David]]
+- Strikes 18,000 Edomites in the Valley of Salt (against Samuel's David/Syrians and Psalm 60's
+  Joab/12,000) — 1 Chronicles 18:12, [[David's Victories over the Nations]]
 
 ## Appears in
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:20–21; *chief of the three; for he
   lifted up his spear against three hundred*; *more honorable than the two*; *wasn't included in
   the three*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:12; *Abishai the son of Zeruiah struck
+  eighteen thousand of the Edomites in the Valley of Salt*.
 - [[David's Mighty Men]] — 2 Samuel 23:18–19; *chief of the three*; *lifted up his spear against three hundred*; *he
   wasn't included as one of the three*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *helped him, and struck the Philistine, and killed him*.

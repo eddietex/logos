@@ -7,6 +7,10 @@ tags: [connection]
 
 ## Passages involved
 
+- [[David's Victories over the Nations]] — **1 Chronicles 18:8** (stored WEB) — Chronicles' unique
+  addition naming the source of the metal: *From Tibhath and from Cun, cities of Hadadezer, David
+  took very much brass, with which Solomon made the bronze sea, the pillars, and the vessels of
+  brass* (sole *bronze*, *bronze sea*, and *pillars* in stored WEB 1 Chronicles).
 - [[Hiram's Bronze Work]] — **1 Kings 7:15–47** — the two pillars, *the molten sea*, and the ten bases cast; *Solomon
   left all the vessels unweighed, because there were so many of them* (7:47)
 - **1 Chronicles 22:3, 14** *(not yet ingested; WEB checked)* — David's *brass in abundance without weight*
@@ -97,3 +101,13 @@ didn't take when he carried away captive Jeconiah* (Jeremiah 27:19–20). That d
 The gold went then; the bronze — the pillars, the sea, the bases — stayed, as Jeremiah says, until the burning (25:13).
 See [[The Vessels of Gold - 2 Kings 24.13, 25.15, Daniel 5.2-3, and Ezra 1.7-11]]. Source: stored WEB 2 Kings 24:13;
 25:13. WEB Jeremiah 27:19–20 checked at bible-api.com (`translation=web`), 2026-12-14.
+
+### 1 Chronicles 18:8 now ingested — the origin of the bronze
+
+In [[David's Victories over the Nations]], Chronicles inserts the single clause absent from 2
+Samuel 8:8: *From Tibhath and from Cun, cities of Hadadezer, David took very much brass, with
+which Solomon made the bronze sea, the pillars, and the vessels of brass* (18:8). It is the only
+occurrence of *bronze*, *bronze sea*, and *pillars* in stored WEB 1 Chronicles and traces the
+unweighed bronze of 1 Kings 7:47 and 2 Kings 25:13–17 straight back to David's northern campaign.
+See [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
+Source: stored WEB 1 Chronicles 18:8; 22:3, 14; 1 Kings 7:15–47; 2 Kings 25:13–17.

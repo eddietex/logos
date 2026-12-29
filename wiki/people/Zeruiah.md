@@ -101,9 +101,11 @@ anywhere. See [[The Sons of Israel and the Line to David]]. In [[David Anointed 
 (11:6), she is named again in her son's matronymic when *Joab the son of Zeruiah went up first,
 and was made chief* at the capture of Zion. In [[The Mighty Men Who Strengthened David]] (11:39),
 she is named once in *Naharai the Berothite, the armor bearer of Joab the son of Zeruiah* (dropped
-from Abishai's notice at 11:20, against 2 Samuel 23:18). Source: stored WEB 1 Chronicles 2:1–17;
-11:6, 20, 39. Hebrew
-WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
+from Abishai's notice at 11:20, against 2 Samuel 23:18). In [[David's Victories over the Nations]]
+(18:12, 15), she is named twice in her sons' matronymics — *Abishai the son of Zeruiah* striking
+18,000 Edomites in the Valley of Salt (18:12, absent from 2 Samuel 8:13) and *Joab the son of
+Zeruiah* over the army (18:15). Source: stored WEB 1 Chronicles 2:1–17; 11:6, 20, 39; 18:12, 15.
+Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 
 ## Timeline / key events
 - Named as the mother of Abishai (and brother Joab) in David's fugitive camp — 1 Samuel 26:6.
@@ -146,6 +148,8 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
   Zeruiah went up first, and was made chief*.
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:39; not present; *the armor bearer of
   Joab the son of Zeruiah* (dropped at 11:20).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:12, 15; not present; named twice in
+  *Abishai the son of Zeruiah* (Valley of Salt) and *Joab the son of Zeruiah* (over the army).
 
 ## Related people
 - [[Abigail (sister of Zeruiah)]] — her sister, mother of Amasa (2 Samuel 17:25; 1 Chronicles 2:16)

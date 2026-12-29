@@ -74,6 +74,7 @@ established by the stored texts and is retained only as an interpretive possibil
 | Numbers 34:7–9 | Mount Hor / Lebo-hamath | the working survey; roughly Canaan proper |
 | Joshua 13–19 | tribal allotments | smaller still; the coast and valleys unconquered |
 | 2 Samuel 8:3–6 | *at the River* (*Euphrates* a *qere*) | Hadadezer beaten on his way there; garrisons in Damascus, not at the river |
+| 1 Chronicles 18:3–6 | *by the river Euphrates* (written explicitly) | [[David's Victories over the Nations]]: Hadadezer beaten *to Hamath* on the way *to establish his dominion*; second and final *Euphrates* in 1 Chronicles |
 | 1 Kings 4:21, 24 | *"from the River"* | tribute-paying vassals, not settled territory, for one reign |
 | Ezekiel 47:15–20 | Lebo-hamath again | the restoration draws Numbers 34, not Genesis 15 |
 

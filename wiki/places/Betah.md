@@ -17,12 +17,15 @@ as *Beṭaḥ* in a different order, and Chronicles' *Ṭiḇḥaṯ* follows th
 *Tebah* stood at 2 Samuel 8:8; the WEB and the WLC both have *Betah*, and those pages were corrected when this one was
 made. Whether the three names are one place is not stated in the text, and the wiki does not decide it.
 
-See [[David's Victories and Officials]] and [[Nahor's Line and the Burial of Sarah]]. Source: stored WEB Genesis 22:24;
-2 Samuel 8:8. WEB 1 Chronicles 18:8 checked at bible-api.com, 2026-12-01. Hebrew WLC (OpenScriptures morphhb),
-2026-12-01.
+See [[David's Victories and Officials]], [[David's Victories over the Nations]], and
+[[Nahor's Line and the Burial of Sarah]]. Source: stored WEB Genesis 22:24; 2 Samuel 8:8; 1
+Chronicles 18:8. Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:8; a city of Hadadezer; bronze taken.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:8; called *Tibhath* (sole mention in 1
+  Chronicles); its bronze used by Solomon for *the bronze sea, the pillars, and the vessels of
+  brass*.
 
 ## Related places
 - [[Berothai]] — named with it (8:8)

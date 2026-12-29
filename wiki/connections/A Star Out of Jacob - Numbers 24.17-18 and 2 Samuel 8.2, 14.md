@@ -11,6 +11,9 @@ tags: [connection]
   Moab … Edom shall be a possession*.
 - [[David's Victories and Officials]] — 2 Samuel 8:2, 14; Moab struck and made servants; *all the Edomites became
   servants to David*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:2, 12–13; Moab made tributary servants
+  (omitting the measuring line), Abishai strikes 18,000 Edomites in the Valley of Salt, and *all
+  the Edomites became servants to David*.
 - [[Jacob and Esau and the Sold Birthright]] — Genesis 25:23; *the elder will serve the younger*.
 - [[The Stolen Blessing]] — Genesis 27:40; *you will serve your brother*.
 

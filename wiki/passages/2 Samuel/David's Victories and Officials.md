@@ -363,6 +363,8 @@ are already named (3:2–4).
 - [[Micah's Idol and Levite]] (Judges 17:3) — *I most certainly dedicate the silver to Yahweh*
 - [[Nahor's Line and the Burial of Sarah]] (Genesis 22:24) — *Tebah*, the consonants of *Betah* reordered
 - [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]] — the parallel, point by point
+- [[David's Victories over the Nations]] (1 Chronicles 18:1–17) — the Chronicles parallel, now ingested
+- [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]] — the war-spoil dedication thread into Solomon's temple
 - 2 Samuel 10:1–19 *(not yet ingested)* — Hadadezer and the Arameans *beyond the River*; the war with Ammon
 - [[Sheba's Revolt]] (2 Samuel 20:23–26); [[Solomon's Officials and Provisions]] (1 Kings 4:1–6) — the later lists of officials
 - [[Abiathar Banished and Joab Killed]] (1 Kings 2:35) — Benaiah and Zadok in Joab's and Abiathar's places

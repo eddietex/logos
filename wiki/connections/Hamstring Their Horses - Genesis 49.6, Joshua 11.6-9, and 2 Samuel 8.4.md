@@ -13,7 +13,7 @@ tags: [connection]
 - [[David's Victories and Officials]] — 2 Samuel 8:4; *David hamstrung all the chariot horses, but reserved of them for
   one hundred chariots*.
 - [[The Law for the King]] — Deuteronomy 17:16; *he shall not multiply horses to himself*.
-- 1 Chronicles 18:4 *(not yet ingested)* — the parallel.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:4; *David hamstrung all the chariot horses, but reserved of them enough for one hundred chariots* (stored WEB; sole occurrence of *hamstrung* in 1 Chronicles).
 
 ## Analysis
 

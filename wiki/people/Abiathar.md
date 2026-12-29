@@ -224,6 +224,9 @@ and 1 Kings, Zadok is named first and Abiathar second. Source: stored WEB 1 Chro
 - [[The Levites Prepare to Carry the Ark]] — 1 Chronicles 15:11–14; first mention in 1 Chronicles
   (*Zadok and Abiathar the priests*), called with six Levitical chiefs to sanctify themselves for
   bringing up the ark.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:16; named only as the father of
+  *Abimelech the son of Abiathar*, priest beside Zadok (second of four mentions in 1 Chronicles;
+  name tension with 1 Samuel 22:20 and 1 Chronicles 24:6 recorded).
 
 ## Related people
 - [[Jonathan (son of Abiathar)]] — his son, David's messenger (15:27, 36)

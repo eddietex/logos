@@ -177,6 +177,9 @@ Chronicles 11:22–25, 31; 20:5.
   spear; *David set him over his guard*.
 - [[Sheba's Revolt]] — 2 Samuel 20:23; *over the Cherethites and over the Pelethites* (written *hakkārî*, read *hakkərēṯî*).
 - [[David's Victories and Officials]] — 2 Samuel 8:18; *and the Cherethites and the Pelethites*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:17; *Benaiah the son of Jehoiada was
+  over the Cherethites and the Pelethites* (explicit *over*, sole appearance of the guard in 1
+  Chronicles).
 - [[Nathan and Bathsheba Before David]] — 1 Kings 1:26; *Benaiah the son of Jehoiada*, not called.
 - [[Solomon Anointed at Gihon]] — 1 Kings 1:32, 36–38; *Amen. May Yahweh, the God of my lord the king, say so*; *even so may he be with
   Solomon*.

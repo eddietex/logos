@@ -1535,6 +1535,12 @@ Source: stored WEB 1 Chronicles 15:2–24; Numbers 4:15; 7:9; 10:8; Deuteronomy 
   priest, and his brothers the priests* ([[Abiathar]] absent) at Gibeon's tabernacle altar plus
   [[Heman (son of Joel)]], [[Jeduthun]] (replacing [[Ethan (son of Kishi)]]), and *the sons of
   Jeduthun* at the gate.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:16–17; *Zadok the son of Ahitub, and
+  Abimelech the son of Abiathar, were priests* (*Abimelech* diverging from 2 Samuel 8:17 and 1
+  Chronicles 24:3, 6, 31's *Ahimelech*), and Chronicles replaces 2 Samuel 8:18's *David's sons
+  were priests* (*kōhănîm*) with *the sons of David were chief officials serving the king*,
+  preserving Aaron's exclusive priesthood (6:49). See
+  [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]].
 
 ## Related themes
 

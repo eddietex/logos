@@ -159,6 +159,8 @@ life there. See [[The Shunammite's Land Restored]] and
 - [[The Shunammite's Land Restored]] — 2 Kings 8:2–3; where the Shunammite sojourns seven years in the famine.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:9; news of Saul's death sent *into the land of
   the Philistines all around, to carry the news to their idols, and to the people*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1, 11; Philistine territory subdued
+  with *Gath and its towns* taken *out of the hand of the Philistines*.
 
 ## Related places
 

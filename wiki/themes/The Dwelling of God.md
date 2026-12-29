@@ -1338,6 +1338,12 @@ poles, as Moses commanded according to Yahweh's word* (15:12–15), David organi
   Yahweh* (unnamed setting, implicitly before the ark's Jerusalem tent of 16:1 and 17:1) and
   recalls *that you will build him a house* (17:25, matching 17:10's *build* directly without 2
   Samuel 7:11's shift from *make* to *build*).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:8, 11; Chronicles' unique addition
+  explicitly links Hadadezer's bronze from *Tibhath* and *Cun* to the temple (*with which Solomon
+  made the bronze sea, the pillars, and the vessels of brass* — sole *bronze*, *bronze sea*, and
+  *pillars* in 1 Chronicles), beside David's first dedication of war spoil to Yahweh (18:11). See
+  [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]]
+  and [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]].
 
 ## Related themes
 

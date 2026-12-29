@@ -143,6 +143,9 @@ Source: stored WEB 1 Chronicles 13:5; 1 Kings 8:65.
 - [[The Sons of Japheth, Ham, and Shem]] — 1 Chronicles 1:16; *the Hamathite*, last of Canaan's sons
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:5; *even to the entrance of Hamath*,
   northern limit of David's ark assembly.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:3, 9; Hadadezer defeated *to Hamath*;
+  *Tou king of Hamath* sends Hadoram to greet and bless David (second and final mentions in 1
+  Chronicles).
 
 ## Related places
 

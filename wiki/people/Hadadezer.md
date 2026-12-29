@@ -49,9 +49,15 @@ He does not speak, and the chapter does not say what became of him. He returns i
 11:23–24 names [[Rezon]] *the son of Eliada, who had fled from his lord
 Hadadezer king of Zobah*, and who reigned in [[Damascus]] as Solomon's adversary; see the next section.
 
-See [[David's Victories and Officials]] and [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]]. Source:
-stored WEB 2 Samuel 8:3–12; 10:16–19. WEB 1 Chronicles 18:3–10; 1 Kings 11:23–24 checked at bible-api.com, 2026-12-01.
-Hebrew WLC (OpenScriptures morphhb), 2026-12-01.
+See [[David's Victories and Officials]], [[David's Victories over the Nations]], and
+[[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]]. In 1 Chronicles 18:3–10 (now
+ingested from stored WEB), Hadadezer's patronymic *the son of Rehob* and closing plunder clause
+(2 Samuel 8:12) are dropped; he is defeated *to Hamath* as he goes *to establish his dominion by
+the river Euphrates*, losing *one thousand chariots, seven thousand horsemen, and twenty thousand
+footmen* (against Samuel's 1,700 horsemen), gold shields, and *very much brass* from *Tibhath*
+and *Cun*, *with which Solomon made the bronze sea, the pillars, and the vessels of brass* (18:8).
+Source: stored WEB 2 Samuel 8:3–12; 10:16–19; 1 Chronicles 18:3–10; 1 Kings 11:23–24. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-01.
 
 ### *Who had fled from his lord* — 1 Kings 11:23–24
 
@@ -77,6 +83,10 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   servants to Hadadezer* make peace with Israel.
 - [[David's Victories and Officials]] — 2 Samuel 8:3–12; *the son of Rehob, king of Zobah*; beaten; his shields, bronze,
   and plunder taken; *had wars with Toi*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:3–10; *king of Zobah* (*son of Rehob*
+  dropped); defeated *to Hamath* toward the Euphrates; 1,000 chariots, 7,000 horsemen, 20,000
+  footmen taken; bronze from *Tibhath* and *Cun* earmarked for Solomon's bronze sea, pillars, and
+  vessels; *had wars with Tou*.
 - [[Solomon's Adversaries]] — 1 Kings 11:23; *who had fled from his lord Hadadezer king of Zobah*.
 
 ## Related people

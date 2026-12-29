@@ -1744,6 +1744,11 @@ at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Da
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 23:33, 35; the fine; the land assessed and the silver and gold exacted for Pharaoh.
 - [[Jehoiachin Taken to Babylon]] — 2 Kings 24:13; the treasuries emptied the last time; Solomon's gold cut in pieces.
 - [[The Temple Burned]] — 2 Kings 25:13–17; the bronze, gold, and silver of the house taken; *not weighed*.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:7–11; Hadadezer's gold shields brought
+  to Jerusalem, *very much brass* from *Tibhath* and *Cun* earmarked for Solomon's bronze sea,
+  pillars, and vessels, *Tou*'s gold, silver, and brass vessels, and silver and gold *carried
+  away* from five nations dedicated to Yahweh. See
+  [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
 
 ## Related themes
 

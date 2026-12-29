@@ -44703,3 +44703,97 @@ on previously verified notes in
 [[Sitting Before the Prophet - 2 Kings 4.38, 6.1, Ezekiel 8.1, 33.31, and Zechariah 3.8]]. WLC was
 not newly consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 18.1-17 — David's Victories over the Nations
+
+Unattended ingest (`/ingest auto`). Target resolved mechanically as the first unchecked pericope
+on [[1 Chronicles]] (34 / 52). Full WEB text quoted verbatim from `raw/bible/1 Chronicles.md`
+(including `to Greet him` at 18:10; WEB and WLC verse numbering match across 18:1–17, paralleling
+2 Samuel 8:1–18 with 2 Samuel 8:11–12 combined into 18:11).
+
+Created (2):
+- Passage: [[David's Victories over the Nations]] (`wiki/passages/1 Chronicles/David's Victories over the Nations.md`)
+- Connection: [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]]
+
+Revised:
+- Book: [[1 Chronicles]] (overview, checked 34 / 52, Key themes, Key people, Key places)
+- Passage (1): [[David's Victories and Officials]] (linked [[David's Victories over the Nations]]
+  and new war-spoil connection page)
+- Connections (14): [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]],
+  [[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]],
+  [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+  [[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]],
+  [[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]],
+  [[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]],
+  [[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]],
+  [[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+  [[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]],
+  [[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]],
+  [[The Elder Will Serve the Younger - Genesis 25.23 in Malachi and Romans]],
+  [[From the River of Egypt to the Euphrates]],
+  [[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]], and
+  [[A Name for Ourselves and a Great Name]]
+- People (19): [[David]], [[God]], [[The Philistines]], [[Hadadezer]], [[Solomon]], [[Toi]],
+  [[Joram (son of Toi)]], [[Amalek]], [[Abishai]], [[Zeruiah]], [[Joab]],
+  [[Jehoshaphat (son of Ahilud)]], [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]],
+  [[Abiathar]], [[Seraiah (scribe of David)]], [[Benaiah (son of Jehoiada)]], [[The Cherethites]],
+  and [[The Pelethites]]
+- Places (14): [[The Land of the Philistines]], [[Gath]], [[Moab (place)]], [[Zobah]],
+  [[Hamath]], [[The Euphrates]], [[Aram (place)]], [[Damascus]], [[Jerusalem]], [[Betah]],
+  [[Berothai]], [[Ammon]], [[The Valley of Salt]], and [[Edom]]
+- Themes (13): [[Kingship and Empire]], [[War]], [[The Nations]], [[Righteousness]], [[Holiness]],
+  [[The Dwelling of God]], [[Wealth and Possessions]], [[Slavery and Servitude]], [[Priesthood]],
+  [[Redemption]], [[Remembrance]], [[Blessing]], and [[Names and Naming]]
+- Indexes: `wiki/books/index.md` (34 / 52), `wiki/people/People Index A-E.md`,
+  `wiki/people/People Index F-M.md`, `wiki/people/People Index N-Z.md`, `wiki/places/index.md`,
+  `wiki/connections/Connections Index D-H.md`, `wiki/connections/Connections Index I-N.md`,
+  `wiki/connections/Connections Index O-S.md`, `wiki/connections/Connections Index T-Z.md`,
+  `wiki/index.md` (718 passages · 722 people · 731 places · 88 themes · 1579 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Chariots and horsemen (18:4 vs. 2 Samuel 8:4).** 1,000 chariots, 7,000 horsemen, and 20,000
+  footmen against Samuel's 1,700 horsemen and 20,000 footmen (both keep 100 chariots after
+  hamstringing — sole *hamstrung* in 1 Chronicles).
+- **Valley of Salt — commander, enemy, and count (18:12 vs. 2 Samuel 8:13 vs. Psalm 60 title).**
+  [[Abishai]] striking 18,000 *Edomites* against Samuel's [[David]] (*made a name*, omitted here)
+  striking 18,000 *Syrians*, Psalm 60's [[Joab]] striking 12,000 *Edom*, and 1 Kings 11:15–16's
+  six-month Edom campaign under Joab.
+- ***Abimelech the son of Abiathar* (18:16) vs. *Ahimelech the son of Abiathar* (2 Samuel 8:17; 1
+  Chronicles 24:6) vs. *Abiathar the son of Ahimelech* (1 Samuel 22:20).** 18:16 supplies the sole
+  *Abimelech* in stored WEB 1 Chronicles, diverging even from 1 Chronicles 24:3, 6, 31's own
+  *Ahimelech*, alongside 2 Samuel 20:25 / 1 Kings 4:4's *Zadok and Abiathar*.
+- **Non-Levitical priesthood removed (18:17 vs. 2 Samuel 8:18).** Chronicles replaces *David's sons
+  were priests* (*kōhănîm*) with *the sons of David were chief officials serving the king*
+  (*hāriʾšōnîm ləyaḏ hammeleḵ*), and adds explicit *over* (*ʿal*) for Benaiah over the Cherethites
+  and Pelethites (sole appearance of both groups in 1 Chronicles).
+- **Chronicles' temple bridge and war-spoil paradox (18:8, 11 vs. 22:8; 28:3).** 18:8 uniquely
+  ties *Tibhath* and *Cun*'s bronze to Solomon's *bronze sea, the pillars, and the vessels of
+  brass* (Solomon's first narrative appearance and sole *bronze*, *bronze sea*, and *pillars* in 1
+  Chronicles), while 18:11 introduces the first of six *dedicated* uses (with *Edom* replacing
+  Samuel's *Syria*, dropping Hadadezer's plunder clause, and listing *Ammon* ahead of chapters
+  19–20) — standing beside Chronicles' later bloodshed bar against David building the house.
+- **Name variants and three omissions:** *Gath and its towns* vs. *bridle of the mother city*,
+  Moab without Samuel's measuring line, *to Hamath* and explicit *river Euphrates* (dropping
+  *son of Rehob*), *Tibhath*/*Cun* vs. *Betah*/*Berothai*, *Tou*/*Hadoram* vs. *Toi*/*Joram*,
+  *Shavsha* vs. *Seraiah*/*Sheva*/*Shisha*, and *David made a name* omitted; *Yahweh* 3x and
+  *God* 0x; 18:14 holds the sole occurrences of both *justice* and *righteousness* in stored WEB
+  1 Chronicles.
+
+Judgment calls: boundary 18:1–17 and title *David's Victories over the Nations* kept as planned on
+[[1 Chronicles]] with no title collision. No new person or place pages were created because every
+figure and site already had an established page (with Chronicles' alternate spellings *Tou*,
+*Hadoram*, *Abimelech*, *Shavsha*, *Tibhath*, and *Cun* already recorded as aliases; patronymic
+*Ahilud* receives no page). One new connection page was created —
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]]
+— while fourteen existing connection pages and [[David's Victories and Officials]] were updated.
+
+Sources: stored WEB 1 Chronicles 1:36; 2:16; 3:5, 10; 4:22, 43; 5:9; 6:10, 32, 49; 11:6, 16, 20,
+22; 13:5; 14:4; 15:11, 29; 17:1–27; 18:1–17; 19:1–19; 20:1–8; 22:3, 8, 14, 18; 24:3, 6, 31;
+26:20, 26–28; 27:32–34; 28:3, 12; 29:2, 7, 26; 2 Samuel 8:1–18; 20:23–26; 1 Kings 4:1–6; 7:15–51;
+11:15–16, 23–25; 2 Kings 11:10; 14:7; 25:13–17; Joshua 6:19, 24. Verified Hebrew WLC readings rely
+on previously verified notes in [[David's Victories and Officials]],
+[[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]],
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]], and
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. WLC
+was not newly consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

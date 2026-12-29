@@ -181,6 +181,8 @@ to Philistine [[Gath]] or Levitical [[Gath Rimmon]] (1 Chronicles 6:69; Joshua 2
   [[Aijalon]] *put to flight the inhabitants of Gath*.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:13; *Obed-Edom the Gittite* (Philistine
   Gath vs. Levitical Gath Rimmon left open).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1; *Gath and its towns* taken *out of
+  the hand of the Philistines* (replacing 2 Samuel 8:1's *the bridle of the mother city*).
 
 ## Related places
 - [[Ekron]] — where the ark is sent next (5:10).
@@ -211,3 +213,5 @@ to Philistine [[Gath]] or Levitical [[Gath Rimmon]] (1 Chronicles 6:69; Joshua 2
 - *Obed-Edom the Gittite's house* shelters God's ark for three months and is blessed — 1 Chronicles
   13:13–14, [[The Ark Brought from Kiriath Jearim]] (if *the Gittite* means Philistine Gath rather
   than Gath Rimmon)
+- *Gath and its towns* taken by David *out of the hand of the Philistines* — 1 Chronicles 18:1,
+  [[David's Victories over the Nations]]

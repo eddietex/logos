@@ -1706,6 +1706,12 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
   nations from before your people, whom you redeem out of Egypt* (sole *driving out* in 1
   Chronicles, omitting foreign gods). See
   [[What One Nation Is Like Your People - Deuteronomy 4, Deuteronomy 33.29, and 2 Samuel 7.23]].
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1–13; Philistia (*Gath and its towns*),
+  Moab (without Samuel's measuring line), Zobah, Damascus/Syria, Hamath (*Tou* and *Hadoram*
+  sending greetings and vessels), Edom (replacing Syria in 18:11–12), Ammon (ahead of chapters
+  19–20), and Amalek (third and final mention in 1 Chronicles) brought under tribute, diplomatic
+  blessing, or dedicated spoil. See
+  [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
 
 ## Related themes
 

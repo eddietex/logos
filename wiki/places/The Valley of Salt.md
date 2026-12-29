@@ -43,6 +43,8 @@ bible-api.com (`translation=web`), 2026-12-13. Hebrew WLC (OpenScriptures morphh
 
 ## Appears in
 - [[David's Victories and Officials]] — 2 Samuel 8:13; eighteen thousand struck.
+- [[David's Victories over the Nations]] — 1 Chronicles 18:12; *Abishai the son of Zeruiah struck
+  eighteen thousand of the Edomites in the Valley of Salt* (sole mention in 1 Chronicles).
 - [[Amaziah King of Judah]] — 2 Kings 14:7; ten thousand Edomites.
 - [[Amaziah's Reign - 2 Kings 14.1-22 and 2 Chronicles 25]]
 

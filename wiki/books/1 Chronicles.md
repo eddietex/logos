@@ -810,6 +810,53 @@ Yahweh*). See [[Who Am I, Lord Yahweh - 2 Samuel 7.18-29 and 1 Chronicles 17.16-
 [[I Will Take You as My People - The Covenant Formula]], and
 [[No God in Israel - 1 Samuel 17.46, 1 Kings 18.36, 2 Kings 1.3, and 5.15]].
 
+[[David's Victories over the Nations]] (18:1–17) turns with *After this* from David's seated
+prayer to a compass-sweep summary of his foreign wars and six-office court roster — combining 2
+Samuel 8:11–12 into 18:11 (17 verses for 18), naming *Yahweh* three times (18:6, 11, 13) and
+*God* zero times, and reshaping Samuel across names, numbers, temple ties, and three softer
+omissions. West, David subdues [[The Philistines]] and takes *Gath and its towns* (replacing *the
+bridle of the mother city*, 18:1); east, he defeats [[Moab (place)]] into tributary servants
+(omitting Samuel's measuring line, 18:2); north, he defeats [[Hadadezer]] *king of Zobah to
+Hamath* (dropping *son of Rehob*) *as he went to establish his dominion by the river Euphrates*
+(written explicitly against Samuel's *qere*, second and final *Euphrates* in 1 Chronicles, 18:3),
+captures *one thousand chariots, seven thousand horsemen, and twenty thousand footmen* (against 2
+Samuel 8:4's *1,700 horsemen*, flagged), hamstrings the chariot horses except for 100 chariots
+(sole *hamstrung*, 18:4), strikes 22,000 relieving Syrians of [[Damascus]] (sole two *Damascus*
+mentions, 18:5–6), and sets garrisons while *Yahweh gave victory to David wherever he went*
+(18:6, 13). Hadadezer's gold shields go to [[Jerusalem]] (18:7), and from *Tibhath* ([[Betah]])
+and *Cun* ([[Berothai]]) David takes *very much brass, with which Solomon made the bronze sea,
+the pillars, and the vessels of brass* (18:8 — Chronicles' unique temple bridge, introducing
+[[Solomon]]'s first narrative appearance and the book's sole *bronze*, *bronze sea*, and
+*pillars*). [[Toi]] (*Tou*) king of [[Hamath]] sends his son [[Joram (son of Toi)]] (*Hadoram*)
+with gold, silver, and brass vessels, which *king David* dedicates to Yahweh (first of six
+*dedicated* uses in 1 Chronicles) alongside silver and gold *carried away* from [[Edom]], Moab,
+[[Ammon]] (ahead of chapters 19–20), the Philistines, and [[Amalek]] (third and final mention;
+Edom replacing Samuel's *Syria*, 18:9–11). South, [[Abishai]] *the son of Zeruiah* strikes 18,000
+Edomites in [[The Valley of Salt]] (dropping *David made a name*, flagged against 2 Samuel 8:13's
+David/Syrians and Psalm 60's Joab/12,000) and garrisons Edom into servants (18:12–13). Turning
+inward, *David reigned over all Israel* (first of two, 18:14; 29:26) *and he executed justice and
+righteousness for all his people* (sole *justice* and *righteousness* in stored WEB 1 Chronicles,
+18:14), over a court of [[Joab]], [[Jehoshaphat (son of Ahilud)]] (*recorder*, sole mention in 1
+Chronicles), [[Zadok (son of Ahitub)]] and [[Ahimelech (son of Abiathar)]] (*Abimelech the son of
+Abiathar*, diverging from 24:3, 6, 31's *Ahimelech*, flagged), [[Seraiah (scribe of David)]]
+(*Shavsha* as scribe), [[Benaiah (son of Jehoiada)]] *over* [[The Cherethites]] and
+[[The Pelethites]] (sole mentions in 1 Chronicles), and *the sons of David* as *chief officials
+serving the king* (replacing 2 Samuel 8:18's non-Levitical *kōhănîm*, 18:15–17). See
+[[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]],
+[[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]],
+[[The Valley of Salt - 2 Samuel 8.13, 1 Chronicles 18.12, Psalm 60, and 2 Kings 14.7]],
+[[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]],
+[[The Pillars, the Sea, and the Bases - 1 Kings 7, Jeremiah 27.19-22, and 2 Kings 25.13-17]],
+[[The Treasures of Yahweh's House - 1 Kings 7.51 to 2 Kings 24.13]],
+[[The Shields of David - 2 Samuel 8.7, 2 Kings 11.10, and Song of Solomon 4.4]],
+[[Hamstring Their Horses - Genesis 49.6, Joshua 11.6-9, and 2 Samuel 8.4]],
+[[Justice and Righteousness - Genesis 18.19, 2 Samuel 8.15, 1 Kings 10.9, and Jeremiah 23.5]],
+[[A Star Out of Jacob - Numbers 24.17-18 and 2 Samuel 8.2, 14]],
+[[No King in Edom - Genesis 36.31, 1 Kings 22.47, and 2 Kings 8.20-22]],
+[[From the River of Egypt to the Euphrates]],
+[[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]], and
+[[A Name for Ourselves and a Great Name]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -882,7 +929,7 @@ merge, or reorder them freely.
 - [x] [[Ministers Before the Ark and at Gibeon]] — 1 Chronicles 16:37–43
 - [x] [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15
 - [x] [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27
-- [ ] David's Victories over the Nations — 1 Chronicles 18:1–17
+- [x] [[David's Victories over the Nations]] — 1 Chronicles 18:1–17
 - [ ] The Ammonites Shame David's Envoys — 1 Chronicles 19:1–19
 - [ ] Rabbah Taken and the Giants of Gath — 1 Chronicles 20:1–8
 - [ ] Satan Moves David to Take a Census — 1 Chronicles 21:1–17
@@ -1159,6 +1206,18 @@ merge, or reorder them freely.
   to Israel* (final *Yahweh of Armies*, sole *God to Israel*), *found courage to pray before you*
   (sole verb *pray* to God; zero *truth* in 1 Chronicles), and closes in settled declaration
   (*you, Yahweh, have blessed, and it is blessed forever*, five *forever*s, zero *if*s)
+- [[Kingship and Empire]], [[War]], [[The Nations]], [[Righteousness]], [[Holiness]],
+  [[The Dwelling of God]], [[Wealth and Possessions]], [[Slavery and Servitude]], [[Priesthood]],
+  [[Redemption]], [[Remembrance]], [[Blessing]], and [[Names and Naming]] (18:1–17) — compass
+  sweep of victories and twofold refrain *Yahweh gave victory to David wherever he went* (3
+  *Yahweh*, 0 *God*); *Gath and its towns* without *bridle of the mother city*; Moab subdued
+  without Samuel's measuring line; Hadadezer's 1,000 chariots / 7,000 horsemen / 20,000 footmen
+  and sole *hamstrung* horses; Tibhath and Cun bronze earmarked for Solomon's *bronze sea, the
+  pillars, and the vessels of brass* (sole *bronze*, *bronze sea*, *pillars*); first of six
+  *dedicated* uses for war spoil from five nations (Edom replacing Syria); Abishai's 18,000
+  Edomites in the Valley of Salt (dropping *David made a name*); sole *justice* and
+  *righteousness* in 1 Chronicles (18:14); and six royal offices replacing *kōhănîm* with *chief
+  officials serving the king* (18:15–17)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1397,6 +1456,17 @@ merge, or reorder them freely.
   six; *my God* second of nine; *Yahweh of Armies* third and final; sole *God to Israel*; *Lord
   Yahweh* 0x) — David's seated prayer answering Nathan's oracle and declaring his house already
   *blessed forever* (17:16–27)
+- [[David]], [[God]] (*Yahweh* 3x at 18:6, 11, 13; *God* 0x), [[The Philistines]], [[Hadadezer]]
+  (*king of Zobah*, *son of Rehob* dropped), [[Solomon]] (first narrative mention, making *the
+  bronze sea, the pillars, and the vessels of brass*, 18:8), [[Toi]] (*Tou*),
+  [[Joram (son of Toi)]] (*Hadoram*), [[Amalek]] (third and final mention, 18:11), [[Abishai]]
+  (striking 18,000 Edomites in the Valley of Salt, 18:12), [[Zeruiah]] (named for Abishai and
+  Joab, 18:12, 15), [[Joab]], [[Jehoshaphat (son of Ahilud)]] (*recorder*, sole mention in 1
+  Chronicles, 18:15), [[Zadok (son of Ahitub)]], [[Ahimelech (son of Abiathar)]] (*Abimelech the
+  son of Abiathar*, diverging from 24:3, 6, 31's *Ahimelech*, 18:16), [[Abiathar]] (second of
+  four mentions, 18:16), [[Seraiah (scribe of David)]] (*Shavsha*, sole mention, 18:16),
+  [[Benaiah (son of Jehoiada)]], and [[The Cherethites]] and [[The Pelethites]] (sole mentions in
+  1 Chronicles, 18:17) — foreign victories, dedicated spoil, and royal court roster (18:1–17)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1512,3 +1582,12 @@ merge, or reorder them freely.
 - [[Egypt]] (*whom you redeem out of Egypt*, 17:21) — sole mention of Egypt as the land of the
   exodus in 1 Chronicles (the only other *Egypt* is 13:5's *brook of Egypt*) and the sole
   geographical place name in all of chapter 17 (paired with the book's only two *redeem* uses).
+- [[The Land of the Philistines]], [[Gath]] (*Gath and its towns*, replacing *the bridle of the
+  mother city*, 18:1), [[Moab (place)]] (18:2, 11), [[Zobah]] (18:3, 5, 9), [[Hamath]] (18:3, 9,
+  second and final mentions after 13:5), [[The Euphrates]] (written explicitly, second and final
+  mention after 5:9, 18:3), [[Aram (place)]] (*Syrians*, *Syria*, 18:5–6), [[Damascus]] (sole two
+  mentions in 1 Chronicles, 18:5–6), [[Jerusalem]] (gold shields brought here, 18:7), [[Betah]]
+  (*Tibhath*, sole mention, 18:8), [[Berothai]] (*Cun*, sole mention, 18:8), [[Ammon]] (in spoil
+  list ahead of chapters 19–20, 18:11), [[The Valley of Salt]] (sole mention in 1 Chronicles,
+  18:12), and [[Edom]] (replaces Syria in 18:11–12, garrisoned in 18:13) — geography of David's
+  imperial sweep (18:1–13).

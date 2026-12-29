@@ -8,8 +8,9 @@ tags: [connection]
 ## Passages involved
 
 - [[Saul's Wars and Household]] — 1 Samuel 14:47–52; *Wherever he turned himself, he defeated them*.
-- [[David's Victories and Officials]] — 2 Samuel 8:1–18; David's wars and officials; *Yahweh gave victory to David
-  wherever he went* (stored WEB).
+- [[David's Victories and Officials]] — 2 Samuel 8:1–18 (and [[David's Victories over the Nations]],
+  1 Chronicles 18:1–17); David's wars and officials; *Yahweh gave victory to David wherever he
+  went* (stored WEB).
 - Judges 2:14, 16 — *their enemies all around*; *saved them out of the hand of those who plundered them* (stored
   WEB).
 

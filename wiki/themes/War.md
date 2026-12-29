@@ -2161,6 +2161,12 @@ WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
   you* and *I will subdue all your enemies* (replacing 2 Samuel 7:11's *cause you to rest*, first
   of four *subdue*/*subdued* uses in 1 Chronicles ahead of 18:1; 20:4; 22:18, while omitting
   2 Samuel 7:1's *rest from all his enemies all around*).
+- [[David's Victories over the Nations]] — 1 Chronicles 18:1–13; Philistines *subdued* (18:1),
+  Hadadezer defeated with 1,000 chariots, 7,000 horsemen, and 20,000 footmen (against Samuel's
+  1,700 horsemen) and chariot horses *hamstrung* except for 100 chariots (sole *hamstrung* in 1
+  Chronicles, 18:4), 22,000 Syrians of Damascus struck, Abishai striking 18,000 Edomites in the
+  Valley of Salt (18:12), and the twofold refrain *Yahweh gave victory to David wherever he went*
+  (18:6, 13). See [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
 
 ## Related themes
 
