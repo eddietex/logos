@@ -34,11 +34,18 @@ back. The WEB renders *Syria*. See [[Absalom's Conspiracy]]. Source: stored WEB 
 *the king of Maacah*, and *the men of Tob* (10:6). They stand *by themselves in the field* and flee before Joab
 (10:8, 13). Then [[Hadadezer]] brings out *the Syrians who were beyond the River* under [[Shobach]] to [[Helam]], and
 David defeats them (10:16–18). *All the kings who were servants to Hadadezer* make peace with Israel *and served them*,
-*and the Syrians were afraid to help the children of Ammon any more* (10:19). Chronicles calls the sources *Mesopotamia*
-(*ʾăram nahărayim*), *Aram-maacah*, and *Zobah* (1 Chronicles 19:6). See [[The War with Ammon and Aram]].
+*and the Syrians were afraid to help the children of Ammon any more* (10:19). Chronicles calls the sources *Mesopotamia* (*ʾăram nahărayim*), *Aram-maacah*, and *Zobah*
+(1 Chronicles 19:6, [[The Ammonites Shame David's Envoys]] — now ingested from stored WEB, the
+final ten of thirteen *Syrians* mentions in 1 Chronicles), adding *one thousand talents of
+silver*, 32,000 chariots encamped near [[Medeba]], *the Syrians* themselves calling out
+trans-Euphrates forces under *Shophach* (omitting [[Helam]]), 7,000 chariots and 40,000 *footmen*
+slain (against Samuel's 700 charioteers and 40,000 *horsemen*), *the servants of Hadadezer* making
+peace with *David* personally and serving *him*, and *The Syrians would not help the children of
+Ammon any more* (19:6–19). See [[The War with Ammon and Aram]] and
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
 
-Source: stored WEB 2 Samuel 10:6–19. WEB 1 Chronicles 19:6 checked at bible-api.com, 2026-12-02. Hebrew WLC
-(OpenScriptures morphhb), 2026-12-02.
+Source: stored WEB 2 Samuel 10:6–19; 1 Chronicles 19:6–19. Hebrew WLC (OpenScriptures morphhb),
+2026-12-02.
 
 ### The gods of Syria — Judges 10:6
 
@@ -276,6 +283,11 @@ WEB Jeremiah 35:11 checked at bible-api.com (`translation=web`), 2026-12-14.
   struck when helping Hadadezer; *Syria of Damascus* garrisoned and made tributary servants (sole
   *Syria* in 1 Chronicles; omitted from 18:11's spoil list and 18:12's Valley of Salt, where
   Chronicles reads *Edom*/*Edomites*).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6, 10–19; *Mesopotamia*, *Aram-maacah*,
+  and *Zobah* hired for 1,000 talents of silver (32,000 chariots near Medeba); routed by Joab;
+  call out trans-Euphrates forces under *Shophach*; lose 7,000 chariots and 40,000 footmen to
+  David; make peace with David and *would not help* Ammon any more (final *Syrians* mentions in
+  1 Chronicles).
 
 ## Related places
 - [[Pethor]] · [[Aram Naharaim]] · [[Zobah]] · [[Damascus]] · [[The Valley of Salt]] · [[Rehob]] · [[Maacath]] · [[Tob]] ·

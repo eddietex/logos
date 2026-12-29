@@ -1826,10 +1826,19 @@ Amalek to Yahweh (first of six *dedicated* uses in 1 Chronicles, 18:11), garriso
 name*), reigning *over all Israel* while executing *justice and righteousness for all his people*
 (sole occurrences of both words in stored WEB 1 Chronicles, 18:14), and presiding over six royal
 offices where *the sons of David were chief officials serving the king* (replacing 2 Samuel
-8:18's *kōhănîm*, 18:15–17). Source: stored WEB 1
-Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40; 13:1–14;
-14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 21:7–8, 26, 30; 22:5, 8; 27:24; 28:3; 29:10–19; Deuteronomy
-7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
+8:18's *kōhănîm*, 18:15–17). In [[The Ammonites Shame David's Envoys]] (19:1–19), jumping straight
+from 18:17 into *After this* without 2 Samuel 9 (Mephibosheth), David resolves *I will show
+kindness to Hanun the son of Nahash, because his father showed kindness to me* (the book's only
+two human occurrences of *kindness* / *ḥeseḏ*, 19:2); shelters his shaved, stripped, and *greatly
+humiliated* messengers at Jericho *until your beards have grown* (19:5); dispatches Joab and *all
+the army of the mighty men* against Hanun's 1,000-talent coalition of 32,000 chariots encamped
+near Medeba (19:6–8); and when Aram rallies reinforcements from beyond the River under *Shophach*,
+personally gathers *all Israel*, crosses the Jordan, sets the battle in array himself (19:17),
+kills 7,000 chariots, 40,000 footmen, and Shophach (19:18), and receives personal peace and
+service from *the servants of Hadadezer* (*made peace with David, and served him*, 19:19). Source:
+stored WEB 1 Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47; 12:1–40;
+13:1–14; 14:1–17; 15:1–29; 16:1–43; 17:1–27; 18:1–17; 19:1–19; 21:7–8, 26, 30; 22:5, 8; 27:24;
+28:3; 29:10–19; Deuteronomy 7:5, 25; 10:8; 18:5; 1 Samuel 14:18; 25:1; 27:6; 30:26–31.
 
 ## Timeline / key events
 - 2 Samuel 19:31–43 — offers to sustain Barzillai in Jerusalem; takes Chimham; kisses and blesses Barzillai; crosses to
@@ -2101,6 +2110,11 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   and Cun's bronze for Solomon's bronze sea, pillars, and vessels; dedicates Tou's gifts and the
   spoil of five nations to Yahweh; reigns over all Israel executing *justice and righteousness*
   with his six royal offices — 1 Chronicles 18:1–17, [[David's Victories over the Nations]].
+- Sends condolence messengers to Hanun (*I will show kindness*); shelters his humiliated men at
+  Jericho; sends Joab against Ammon and 32,000 hired Aramean chariots; personally gathers *all
+  Israel*, crosses the Jordan, sets the array, kills 7,000 chariots, 40,000 footmen, and Shophach,
+  and receives peace and service from Hadadezer's servants — 1 Chronicles 19:1–19,
+  [[The Ammonites Shame David's Envoys]].
 
 ## Appears in
 - [[Sheba's Revolt]] — 2 Samuel 20:1–6, 21–26; *no portion in David*; the concubines *living in widowhood*; *more harm than
@@ -2371,6 +2385,10 @@ Chronicles 3:4; 4:28–31; 5:2; 6:31–47; 7:2; 9:20, 22; 10:13–14; 11:1–47;
   Edom via Abishai); earmarks bronze for Solomon's temple (18:8); dedicates spoil to Yahweh
   (first of six *dedicated* uses, 18:11); executes *justice and righteousness* (sole occurrences
   in 1 Chronicles, 18:14); *sons of David* as *chief officials serving the king* (18:17).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19; offers the book's sole human
+  *kindness* (*ḥeseḏ*, 19:2); shelters humiliated envoys at Jericho; sends Joab; leads *all
+  Israel* across the Jordan, sets the battle in array himself, kills 7,000 chariots, 40,000
+  footmen, and Shophach, and receives Hadadezer's servants' personal peace and service (19:17–19).
 
 ## Related people
 - [[Hushai]] — *David's friend*, sent back to defeat Ahithophel's counsel (2 Samuel 15:32–37)

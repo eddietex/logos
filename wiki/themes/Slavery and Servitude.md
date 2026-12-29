@@ -1049,6 +1049,9 @@ WLC (OpenScriptures morphhb), all 39 files, 2026-12-14.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:2, 6, 13; Moabites, Syrians of
   Damascus, and *all the Edomites* become *servants to David* (the only three *servants to David*
   occurrences in 1 Chronicles), Moab and Syria bringing *tribute* (sole two *tribute* uses).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:19; *the servants of Hadadezer*
+  (dropping 2 Samuel 10:19's *all the kings*) *made peace with David, and served him* (sole
+  *served him* in 1 Chronicles, personalizing Samuel's *served them*).
 
 ## Related themes
 

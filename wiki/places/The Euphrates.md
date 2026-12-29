@@ -170,7 +170,10 @@ their livestock were multiplied in the land of Gilead* (5:9). Here the river mar
 - [[Reuben, Gad, and the Half-Tribe of Manasseh]] — 1 Chronicles 5:9; *the entrance of the wilderness from the river
   Euphrates*, far horizon of Reuben's herds.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:3; *by the river Euphrates* (written
-  explicitly against 2 Samuel 8:3's *qere*; second and final mention in 1 Chronicles).
+  explicitly against 2 Samuel 8:3's *qere*; second and final mention of *Euphrates* in 1
+  Chronicles).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:16; *the Syrians who were beyond the
+  River* (sole *beyond the River* in 1 Chronicles).
 
 ## Related places
 

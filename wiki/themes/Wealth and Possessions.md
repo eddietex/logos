@@ -1277,10 +1277,10 @@ pledges*, the hostages, is in the WLC only here and in Chronicles' copy. See [[A
 [[Menahem]] pays [[Pul (king of Assyria)]] *one thousand talents of silver*, and raises it by a levy on *all the mighty
 men of wealth*, *from each man fifty shekels of silver* (15:19–20). Where earlier kings stripped the temple and the
 palace treasuries to buy off an enemy (1 Kings 15:18; 2 Kings 12:18), Menahem taxes the men of Israel by head. *Fifty
-shekels of silver* is the law's valuation of a man between twenty and sixty years old (Leviticus 27:3). *A thousand
-talents of silver* is the sum Hanun of Ammon paid to hire Aramean chariots against David (1 Chronicles 19:6). The text
-does not judge the tax. See [[Menahem, Pekahiah, and Pekah]]. Source: stored WEB Leviticus 27:3; 1 Kings 15:18; 2 Kings 12:18; 15:19–20. WEB 1
-Chronicles 19:6 checked at bible-api.com (`translation=web`), 2026-12-13.
+shekels of silver* is the law's valuation of a man between twenty and sixty years old (Leviticus 27:3). *A thousand talents of silver* is the sum Hanun of Ammon paid to hire Aramean chariots against
+David (1 Chronicles 19:6, [[The Ammonites Shame David's Envoys]]; see
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]). The text
+does not judge the tax. See [[Menahem, Pekahiah, and Pekah]]. Source: stored WEB Leviticus 27:3; 1 Kings 15:18; 2 Kings 12:18; 15:19–20; 1 Chronicles 19:6.
 
 ### *Sent it for a present to the king of Assyria* — 2 Kings 16:8
 
@@ -1749,6 +1749,11 @@ at 24:13, a tension recorded on [[The Vessels of Gold - 2 Kings 24.13, 25.15, Da
   pillars, and vessels, *Tou*'s gold, silver, and brass vessels, and silver and gold *carried
   away* from five nations dedicated to Yahweh. See
   [[Plunder Dedicated to the House - Joshua 6.19, 2 Samuel 8.11, 1 Chronicles 18.8-11 and 26.26-28, and 1 Kings 7.51]].
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6–7; Chronicles' added price tag —
+  *Hanun and the children of Ammon sent one thousand talents of silver* (first of ten
+  *talent*/*talents* uses in 1 Chronicles, ahead of 20:2; 22:14; 29:4, 7) to hire 32,000 Aramean
+  chariots and Maacah's king. See
+  [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].
 
 ## Related themes
 

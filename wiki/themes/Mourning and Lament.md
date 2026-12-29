@@ -867,6 +867,10 @@ wife, and names the newborn [[Beriah (son of Ephraim)]] *because there was troub
   receives his brothers' comfort, and names [[Beriah (son of Ephraim)]] for *trouble with his house*.
 - [[Saul Died for His Trespass]] — 1 Chronicles 10:12; the valiant men of Jabesh Gilead bury Saul
   and his sons under the oak *and fasted seven days*.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:2–3; David sends messengers *to comfort*
+  Hanun concerning his dead father Nahash (*comforters* sole occurrence, and the only *comfort*
+  uses in 1 Chronicles outside Ephraim's brothers comforting him at 7:22), only for Ammon's
+  princes to read condolence as espionage.
 
 ## Related themes
 

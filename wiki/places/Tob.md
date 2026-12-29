@@ -13,10 +13,11 @@ tags: [place]
 standing with them in the field (10:8). The older English *Ish-tob* reads the two words as a name (recalled, not
 checked); morphhb tags *ṭôḇ* as the place of Judges 11 (lemma 2897), and in the WLC files checked the place occurs only
 in Judges 11:3, 5 and here. The land where Jephthah gathered outlaws and from which Gilead fetched him to fight Ammon
-now sells soldiers to Ammon. Chronicles does not name it (1 Chronicles 19:6–7). See [[The War with Ammon and Aram]].
+now sells soldiers to Ammon. Chronicles does not name it (1 Chronicles 19:6–7, [[The Ammonites Shame David's Envoys]]). See
+[[The War with Ammon and Aram]].
 
-Source: stored WEB Judges 11:3, 5; 2 Samuel 10:6, 8. WEB 1 Chronicles 19:6–7 checked at bible-api.com, 2026-12-02.
-Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+Source: stored WEB Judges 11:3, 5; 2 Samuel 10:6, 8; 1 Chronicles 19:6–7. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-02.
 
 ### Where Jephthah fled — Judges 11:3, 5
 

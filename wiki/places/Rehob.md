@@ -25,7 +25,9 @@ files the name here, as an alias, rather than on a page of its own. See [[The Da
 Zobah, Maacah, and Tob; at 10:8 the same contingent is *Rehob* (*rəḥôḇ*). morphhb tags 10:6 with the lemma of Judges
 18:28 (1050), and in the WLC files checked that lemma occurs only in those two verses. The text calls this Beth Rehob
 Aramean, and Judges sets the Beth Rehob near Laish; whether they are one place is not stated, and the wiki keeps both
-here, as it keeps the spies' Rehob. See [[The War with Ammon and Aram]].
+here, as it keeps the spies' Rehob. Chronicles omits Beth Rehob entirely, naming *Mesopotamia*,
+*Aram-maacah*, and *Zobah* instead (1 Chronicles 19:6, [[The Ammonites Shame David's Envoys]]). See
+[[The War with Ammon and Aram]].
 
 **A collision held off.** 2 Samuel 8:3, 12 has *Hadadezer the son of Rehob*. When 2 Samuel 8 was
 ingested the man got no page: he is named only in his son's patronymic. If he ever gets one, this page

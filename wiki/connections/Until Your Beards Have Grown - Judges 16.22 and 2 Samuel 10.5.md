@@ -11,7 +11,9 @@ tags: [connection]
   *However the hair of his head began to grow again after he was shaved.* *(stored WEB)*
 - [[The War with Ammon and Aram]] — **2 Samuel 10:4–5** — *Hanun took David's servants, shaved off one half of their
   beards*; *Wait at Jericho until your beards have grown, and then return.* *(stored WEB)*
-- 1 Chronicles 19:4–5 *(not yet ingested)* — the parallel, *shaved them*; *until your beards have grown*.
+- [[The Ammonites Shame David's Envoys]] — **1 Chronicles 19:4–5** — *So Hanun took David's
+  servants, shaved them*; *Stay at Jericho until your beards have grown, and then return.* *(stored
+  WEB)*
 
 ## Analysis
 
@@ -47,6 +49,14 @@ humiliation of David's envoys to the low point of Samson, and both to the wider 
 marks of vow, mourning, and honor. See [[Nakedness and Covering]] and
 [[Shaved Heads and Fulfilled Days - Numbers 6 and Acts 18 and 21]].
 
-Source: stored WEB Genesis 2:5, 9; 41:6; Leviticus 19:27; 21:5; Judges 16:17–22; 2 Samuel 10:4–5; 14:26. WEB 1 Chronicles
-19:4–5; Isaiah 15:2; 45:8; 61:11; Jeremiah 33:15; 48:37 checked at bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures
-morphhb), files as listed above, 2026-12-02.
+Source: stored WEB Genesis 2:5, 9; 41:6; Leviticus 19:27; 21:5; Judges 16:17–22; 2 Samuel 10:4–5;
+14:26; 1 Chronicles 19:4–5. WEB Isaiah 15:2; 45:8; 61:11; Jeremiah 33:15; 48:37 checked at
+bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures morphhb), files as listed above, 2026-12-02.
+
+### 1 Chronicles 19:4–5 now ingested
+
+Now ingested in [[The Ammonites Shame David's Envoys]] from stored WEB `raw/bible/1 Chronicles.md`.
+Chronicles drops Samuel's *one half of their beards* in 19:4 — writing simply *shaved them* — yet
+keeps *until your beards have grown* in 19:5, presupposing the shaved beards it did not specify a
+verse earlier. *Shaved*, *garments*, *buttocks*, *humiliated*, and *beards* are all sole
+occurrences in stored WEB 1 Chronicles.

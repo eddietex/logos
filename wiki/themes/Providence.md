@@ -1155,6 +1155,11 @@ stored WEB 2 Samuel 5:12, 24; 1 Chronicles 14:2, 15, 17.
 - [[David's House and the Philistines Defeated]] — 1 Chronicles 14:2, 15, 17; David perceives
   Yahweh established him and exalted his kingdom *for his people Israel's sake*, *God has gone out
   before you* at the mulberry trees, and *Yahweh brought the fear of him on all nations*.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:13; Joab's battlefield charge (*Be
+  courageous, and let us be strong for our people and for the cities of our God. May Yahweh do
+  that which seems good to him*) is chapter 19's sole verse naming *God* or *Yahweh*, the first of
+  three *courageous* uses in 1 Chronicles (ahead of 22:13; 28:20), and the second and final *seems
+  good* (after 13:2). See [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]].
 
 ## Related themes
 

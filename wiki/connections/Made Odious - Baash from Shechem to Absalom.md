@@ -18,6 +18,9 @@ tags: [connection]
   utterly to abhor him. Therefore he will be my servant forever.* *(stored WEB)*
 - [[The War with Ammon and Aram]] — **2 Samuel 10:6** — *When the children of Ammon saw that they had become odious to
   David*, they hired Syrian armies. *(stored WEB)*
+- [[The Ammonites Shame David's Envoys]] — **1 Chronicles 19:6** — *When the children of Ammon saw
+  that they had made themselves odious to David*, Hanun and the children of Ammon sent 1,000
+  talents of silver to hire Aramean chariots. *(stored WEB)*
 - [[The Counsel of Ahithophel and Hushai]] — **2 Samuel 16:21** — [[Ahithophel]] to Absalom: *Go in to your father's concubines … Then all Israel will hear that you are
   abhorred by your father. Then the hands of all who are with you will be strong.* *(stored WEB)*
 
@@ -56,10 +59,12 @@ reputation).
 
 Ingested 2026-12-02. The niphal *niḇʾăšû ḇəḏāwiḏ* follows the shaming of David's comforters (10:4), and the narrator
 gives it as Ammon's own perception: *the children of Ammon saw that they had become odious*. The consequence is
-immediate, the hiring of four Aramean armies. The Chronicles parallel has the hithpael, *hiṯbāʾăšû ʿim-dāwîḏ*
-(1 Chronicles 19:6, WLC), the only hithpael of the verb in the files checked. See [[The War with Ammon and Aram]]. Source: stored WEB 2 Samuel
-10:1–6. Hebrew WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`, `Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`,
-`1Chr`, `Isa`, `Jer`, 2026-12-02.
+immediate, the hiring of four Aramean armies. The Chronicles parallel has the hithpael, *hiṯbāʾăšû ʿim-dāwîḏ* (1 Chronicles 19:6, WLC), the only
+hithpael of the verb in the files checked, now ingested in [[The Ammonites Shame David's Envoys]]
+(sole occurrence of *odious* in stored WEB 1 Chronicles, where Hanun joins *the children of Ammon*
+in sending 1,000 talents of silver). See [[The War with Ammon and Aram]]. Source: stored WEB 2
+Samuel 10:1–6; 1 Chronicles 19:6. Hebrew WLC (OpenScriptures morphhb), files `Gen`, `Exod`, `Lev`,
+`Deut`, `Josh`, `Judg`, `1Sam`, `2Sam`, `1Kgs`, `1Chr`, `Isa`, `Jer`, 2026-12-02.
 
 ## Significance
 

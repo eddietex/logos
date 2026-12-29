@@ -9,8 +9,11 @@ tags: [connection]
 
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–19; the insult to David's comforters, the battle at the gate, and the
   battle at Helam.
-- 1 Chronicles 19:1–19 *(not yet ingested)* — the same account, verse for verse (WEB checked at bible-api.com,
-  2026-12-02).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19; the same account, nineteen verses
+  for nineteen (stored WEB), splitting 2 Samuel 10:6 across 19:6–7 and combining 2 Samuel
+  10:15–16 into 19:16.
+- [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]] — Chronicles' added
+  price for the hired Aramean chariots.
 - [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]] — the parallel just before, whose Aramean war this
   one may or may not retell.
 
@@ -74,5 +77,26 @@ hired here, flees from a sound it takes for *the kings of the Hittites and the k
   taken from Hadadezer; 1 Chronicles 18:4 has 1,000 chariots, 7,000 horsemen, and 20,000 footmen. The wiki leaves the
   four figures where the texts put them. See [[Hadadezer]].
 
-Source: stored WEB 2 Samuel 8:4; 10:1–19. WEB 1 Chronicles 18:4; 19:1–19 checked at bible-api.com, 2026-12-02. Hebrew WLC
+Source: stored WEB 2 Samuel 8:4; 10:1–19; 1 Chronicles 18:4; 19:1–19; 20:1. Hebrew WLC
 (OpenScriptures morphhb), files `2Sam` and `1Chr`, 2026-12-02.
+
+### 1 Chronicles 19:1–19 now ingested
+
+Now ingested in [[The Ammonites Shame David's Envoys]] from stored WEB `raw/bible/1 Chronicles.md`.
+Four further contrasts emerge from Chronicles' wider frame:
+- **Flanked by two structural omissions.** Chronicles omits 2 Samuel 9 (Mephibosheth) before 19:1
+  — making 19:2 (*I will show kindness to Hanun the son of Nahash, because his father showed
+  kindness to me*) the **only two human occurrences of *kindness* (*ḥeseḏ*)** in all of stored WEB
+  1 Chronicles — and omits 2 Samuel 11–12 (Bathsheba, Uriah, and Nathan) after 19:19, jumping
+  straight into 20:1's *Joab struck Rabbah, and overthrew it* (answering the princes' false charge
+  *to overthrow* at 19:3, the only two occurrences of the verb in 1 Chronicles).
+- **Divine names concentrated in Joab's charge.** 19:13 (*for the cities of our God. May Yahweh do
+  that which seems good to him*) is the sole verse in chapter 19 naming either *God* or *Yahweh*,
+  and introduces the first of three *courageous* uses in 1 Chronicles (ahead of 22:13; 28:20).
+- **Shifted actors in the second battle (19:16–19).** *The Syrians* (not Hadadezer directly) call
+  out the trans-Euphrates army; *David* (not the Syrians) sets the battle in array at 19:17; *the
+  servants of Hadadezer* (dropping *all the kings*) make peace with *David* personally and *served
+  him*; and the Syrians *would not* (not *were afraid to*) help Ammon any more.
+- **First talent in Chronicles.** 19:6's *one thousand talents of silver* opens 1 Chronicles' ten
+  *talent*/*talents* occurrences (19:6; 20:2; 22:14; 29:4, 7) and matches 2 Kings 15:19 verbatim;
+  see [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].

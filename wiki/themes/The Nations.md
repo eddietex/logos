@@ -1712,6 +1712,12 @@ stored WEB 1 Chronicles 1:5–23; 14:1, 8–17; 16:24, 31, 35; 17:21; 18:11; 22:
   19–20), and Amalek (third and final mention in 1 Chronicles) brought under tribute, diplomatic
   blessing, or dedicated spoil. See
   [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19; Ammon shames David's comforters
+  and spends 1,000 talents of silver hiring Aramean chariots from *Mesopotamia*
+  ([[Aram Naharaim]]), *Aram-maacah*, and [[Zobah]] (fourth/final mention), plus trans-Euphrates
+  reinforcements under *Shophach*, until Hadadezer's servants submit to David and *The Syrians
+  would not help the children of Ammon any more* (final *Syrians* mentions in 1 Chronicles). See
+  [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
 
 ## Related themes
 

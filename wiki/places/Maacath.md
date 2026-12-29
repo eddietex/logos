@@ -11,11 +11,13 @@ tags: [place]
 
 Ammon hires *the king of Maacah with one thousand men* (10:6), who stands with Zobah, Rehob, and Tob in the field (10:8).
 The WEB spells the land *Maacah* here, *maʿăḵâ* (WLC), and *Maacath* in Joshua 13:13, *maʿăḵāṯ*; morphhb gives both
-the same lemma (4601), which it also uses for the women and men named Maacah. Chronicles calls it *Aram-maacah*
-(1 Chronicles 19:6). The king is not named. Geshur, always paired with this land, is the kingdom of Talmai, whose
+the same lemma (4601), which it also uses for the women and men named Maacah. Chronicles calls it *Aram-maacah* (1 Chronicles 19:6, sole occurrence of *Aram-maacah* in 1
+Chronicles) and has Ammon hire *thirty-two thousand chariots, and the king of Maacah with his
+people, who came and encamped near Medeba* (19:7, dropping Samuel's *one thousand men*; see
+[[The Ammonites Shame David's Envoys]]). The king is not named. Geshur, always paired with this land, is the kingdom of Talmai, whose
 daughter [[Maacah (daughter of Talmai)]] bore Absalom (3:3); the text does not connect the two Maacahs. See [[The War with Ammon and Aram]].
 
-Source: stored WEB Joshua 13:13; 2 Samuel 3:3; 10:6, 8. WEB 1 Chronicles 19:6–7 checked at bible-api.com, 2026-12-02.
+Source: stored WEB Joshua 13:13; 2 Samuel 3:3; 10:6, 8; 1 Chronicles 19:6–7.
 Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
 ### Eastern allotments — Joshua 13:8–33
@@ -46,6 +48,9 @@ lemma 4602 in eight verses.
 - [[Gedaliah Governor of Judah]] — 2 Kings 25:23; possibly, through *Jaazaniah the son of the Maacathite*; not decided.
 - [[The Clans of Judah and the Prayer of Jabez]] — 1 Chronicles 4:19; possibly, through *Eshtemoa the Maacathite*;
   whether this land or a Judahite clan is not decided.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6–7; *Aram-maacah* (sole occurrence in
+  1 Chronicles) and *the king of Maacah with his people*, hired by Ammon and encamped near Medeba
+  (Samuel's *one thousand men* omitted).
 
 ## Related places
 - [[Geshur]] — always paired with it. · [[Bashan]] · [[Argob]]

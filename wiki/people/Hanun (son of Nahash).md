@@ -23,13 +23,18 @@ off their garments in the middle, even to their buttocks, and sent them away* (1
 *greatly ashamed* (10:5) and that *the children of Ammon* saw *they had become odious to David* (10:6), but does not say
 whether the princes were right about David's purpose; nothing in chapters 8–10 suggests they were.
 
-After 10:4 Hanun is not named again. Samuel speaks of *the children of Ammon*; Chronicles keeps him in the hiring, *Hanun
-and the children of Ammon sent one thousand talents of silver* (1 Chronicles 19:6). At the fall of Rabbah David takes
+After 10:4 Hanun is not named again. Samuel speaks of *the children of Ammon*; Chronicles
+([[The Ammonites Shame David's Envoys]], 1 Chronicles 19:1–6, now ingested from stored WEB) defers
+his name from v. 1 to v. 2, drops *one half of their beards* at 19:4 (*shaved them*), and keeps
+him active in the hiring: *Hanun and the children of Ammon sent one thousand talents of silver to
+hire chariots and horsemen out of Mesopotamia, out of Aram-maacah, and out of Zobah* (19:6 — his
+five occurrences in 19:2–4, 6 are his only mentions in 1 Chronicles; see
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]). At the fall of Rabbah David takes
 *the crown of their king from off his head* (12:30), and that king is not named. Two chapters later, *Shobi the son of
 Nahash of Rabbah of the children of Ammon* brings supplies to David at Mahanaim (17:27); if he is Hanun's brother, the
 text does not say. See [[The War with Ammon and Aram]].
 
-Source: stored WEB 2 Samuel 10:1–6; 12:30; 17:27. WEB 1 Chronicles 19:1–6 checked at bible-api.com, 2026-12-02. Hebrew
+Source: stored WEB 2 Samuel 10:1–6; 12:30; 17:27; 1 Chronicles 19:1–6. Hebrew
 WLC (OpenScriptures morphhb), 2026-12-02.
 
 ### *The crown of their king*, unnamed — 2 Samuel 12:30
@@ -60,6 +65,9 @@ See [[David at Mahanaim]]. Source: stored WEB 2 Samuel 10:1–4; 17:27–29.
 
 ## Appears in
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–4; *Hanun the son of Nahash*; shames David's servants.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–4, 6; shaves and strips David's
+  servants and joins *the children of Ammon* in sending 1,000 talents of silver to hire Aramean
+  chariots (all five mentions in 1 Chronicles).
 - [[The Capture of Rabbah]] — 2 Samuel 12:30; not named; whether *their king* is he, the text does not say.
 - [[Their King or Milcom - 2 Samuel 12.30, Jeremiah 49.1-3, Amos 1.15, and Zephaniah 1.5]]
 

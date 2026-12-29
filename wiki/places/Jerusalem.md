@@ -830,6 +830,8 @@ tabernacle remains at [[Gibeon]] (16:39). Source: stored WEB 1 Chronicles 15:1�
   Jerusalem, to bring up Yahweh's ark to its place, which he had prepared for it*.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:7; destination of the gold shields
   taken from Hadadezer's servants.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:15; *Then Joab came to Jerusalem* after
+  the first battle against Ammon and Aram.
 
 ## Related places
 

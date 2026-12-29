@@ -647,6 +647,9 @@ Here: the boundary from which the loss is measured.
   had overflowed all its banks* by eleven Gadite captains joining David (echoing Joshua 3:15; 4:19).
 - [[The Armies That Came to Hebron]] — 1 Chronicles 12:37; *on the other side of the Jordan*,
   120,000 armed men of Reuben, Gad, and half-Manasseh come to Hebron to make David king.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:17; David gathers *all Israel* and
+  *passed over the Jordan* (sole *passed over* and fourth of five *Jordan* verses in 1 Chronicles)
+  to meet the trans-Euphrates Syrians under Shophach.
 
 ## Related places
 

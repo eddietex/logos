@@ -22,8 +22,11 @@ the siege of Samaria *the kings of Syria*' army hears horses and chariots and im
 kings of the Egyptians* hired against it.
 
 **The irony of *hired*.** *Śāḵar* with *meleḵ* is the Ammonites hiring Syrian chariots and horsemen against David
-(2 Samuel 10:6; 1 Chronicles 19:6–7). Then Syria was hired; now it fears hirelings. See
-[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+(2 Samuel 10:6; 1 Chronicles 19:6–7, [[The Ammonites Shame David's Envoys]] — paying *one thousand
+talents of silver* for 32,000 chariots and *the king of Maacah with his people*). Then Syria was
+hired; now it fears hirelings. See
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] and
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].
 
 **History.** *The kings of the Hittites* in the ninth century are usually taken for the Neo-Hittite states of northern
 Syria (reported, not adopted); the text gives only the name. No Egyptian army is otherwise recorded in Kings at this
@@ -35,5 +38,7 @@ time, and the text does not say there was one: the kings exist only in the Syria
   successors' northern capital.
 - See [[The Hittites]], [[Egypt]], [[Aram (place)]], and [[Kingship and Empire]].
 
-Source: stored WEB 2 Samuel 10:6; 1 Kings 10:28–29; 2 Kings 7:6. WEB 2 Chronicles 1:17 as recorded on [[The Hittites]];
-2 Chronicles 1:16 and 1 Chronicles 19:6–7 cited from the WLC, WEB not checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12; occurrence claims cover those files.
+Source: stored WEB 2 Samuel 10:6; 1 Kings 10:28–29; 2 Kings 7:6; 1 Chronicles 19:6–7. WEB 2
+Chronicles 1:17 as recorded on [[The Hittites]]; 2 Chronicles 1:16 cited from the WLC, WEB not
+checked. Hebrew WLC (OpenScriptures morphhb), all 39 files, 2026-12-12; occurrence claims cover
+those files.

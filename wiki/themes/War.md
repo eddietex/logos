@@ -2167,6 +2167,12 @@ WEB 2 Samuel 5:17–25; 1 Chronicles 14:8–16.
   Chronicles, 18:4), 22,000 Syrians of Damascus struck, Abishai striking 18,000 Edomites in the
   Valley of Salt (18:12), and the twofold refrain *Yahweh gave victory to David wherever he went*
   (18:6, 13). See [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]].
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6–19; Ammon hires 32,000 chariots and
+  Maacah's king for 1,000 talents of silver (encamped near Medeba); Joab and Abishai break a
+  two-front trap *before and behind*; David gathers *all Israel*, crosses the Jordan, sets the
+  battle in array himself (19:17), and kills 7,000 chariots, 40,000 footmen, and *Shophach*
+  (against 2 Samuel 10:18's 700 charioteers and 40,000 horsemen). See
+  [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
 
 ## Related themes
 

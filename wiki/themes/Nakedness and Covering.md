@@ -339,6 +339,11 @@ Source: stored WEB 2 Samuel 6:20; 10:4–5. WEB Isaiah 20:4 checked at bible-api
 - [[Marriage Accusations and Sexual Offenses]] — Deuteronomy 22:17, 30; the cloth spread before the elders; the father's skirt uncovered.
 - [[Divorce, Remarriage, and the Newlywed]] — Deuteronomy 24:1; *ʿerwat dābār*, *"some unseemly thing"*.
 - [[Justice, Family Duty, Honest Weights, and Amalek]] — Deuteronomy 25:11–12; the seized private parts and the hand cut off.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:4–5; Hanun *shaved* David's envoys
+  (dropping 2 Samuel 10:4's *one half of their beards*) and cut off their garments *in the middle
+  at their buttocks*; David shelters the *greatly humiliated* men at Jericho *until your beards
+  have grown* (sole *shaved*, *garments*, *buttocks*, *humiliated*, and *beards* in 1 Chronicles).
+  See [[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]].
 
 ## Related themes
 

@@ -7,6 +7,17 @@ tags: [place]
 
 ## Overview
 
+### Hired by Ammon — 1 Chronicles 19:6
+
+In [[The Ammonites Shame David's Envoys]] (1 Chronicles 19:6), *Hanun and the children of Ammon
+sent one thousand talents of silver to hire chariots and horsemen out of Mesopotamia, out of
+Aram-maacah, and out of Zobah* — rendering *ʾăram nahărayim* as *Mesopotamia* (sole mention in
+1 Chronicles). 2 Samuel 10:6 names Beth Rehob, Zobah, Maacah, and Tob without *Aram Naharaim*;
+both accounts are kept without reconciling. See
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] and
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]. Source: stored WEB
+1 Chronicles 19:6; 2 Samuel 10:6.
+
 ### Cushan Rishathaim's kingdom — Judges 3:7–11
 
 *Cushan Rishathaim king of Mesopotamia* (8, 10, stored WEB). Verse 8 has the full name, *melek ʾăram
@@ -129,6 +140,9 @@ left behind: *"Your fathers lived of old time beyond the River … and they serv
 - [[The Assembly and the Holy Camp]] — Deuteronomy 23:4; Balaam's home, WEB *"Mesopotamia"*.
 - [[First Fruits and the Tithe Declaration]] — Deuteronomy 26:5; unnamed, but behind *ʾărammî*, *"My father was a Syrian ready to perish"*.
 - [[Othniel the First Judge]] — Judges 3:8, 10; the kingdom of Cushan Rishathaim, Israel's first oppressor.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6; *Mesopotamia* (*ʾăram nahărayim*),
+  first of three Aramean regions from which Ammon hires chariots and horsemen for 1,000 talents
+  of silver (sole mention in 1 Chronicles; absent from 2 Samuel 10:6).
 
 ## Related places
 
@@ -167,3 +181,5 @@ left behind: *"Your fathers lived of old time beyond the River … and they serv
   [[Return to Bethel; the Deaths of Rachel and Isaac]]
 - Cushan Rishathaim, its king, rules Israel eight years and is defeated by Othniel — Judges 3:8–10,
   [[Othniel the First Judge]]
+- Chariots and horsemen hired out of *Mesopotamia* by Hanun and Ammon against David — 1
+  Chronicles 19:6–7, [[The Ammonites Shame David's Envoys]]

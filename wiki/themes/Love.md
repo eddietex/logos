@@ -1026,6 +1026,11 @@ Source: stored WEB Ruth 1:14–16; 1 Kings 19:18–21. WEB Luke 9:61–62 checke
   from him, as I took it from him that was before you* (third and final *loving kindness* in 1
   Chronicles, carrying 16:34, 41's sanctuary refrain straight into the dynastic promise without
   2 Samuel 7:14's chastening clause or Saul's name).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:2; *I will show kindness to Hanun the
+  son of Nahash, because his father showed kindness to me* — with 2 Samuel 9 (Mephibosheth)
+  omitted in Chronicles, the only two human occurrences of *kindness* (*ḥeseḏ*) in stored WEB 1
+  Chronicles (beside Yahweh's three *loving kindness* uses at 16:34, 41; 17:13). See
+  [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]].
 
 ## Related themes
 

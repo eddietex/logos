@@ -49,10 +49,13 @@ Source: stored WEB 2 Samuel 11:1, 16–25; 12:26–31. Hebrew WLC, 2026-12-09.
 
 The children of Ammon draw up *at the entrance of the gate* (*petaḥ haššāʿar*, 10:8), and after the Arameans flee they
 *entered into the city* (10:14). Chapter 10 does not name it. At 11:1 Joab *besieged Rabbah*, and at 12:26–27 it is
-*Rabbah of the children of Ammon … the royal city … the city of waters*; the wiki takes the city of chapter 10 to be
-Rabbah on that basis, as an inference from the next chapter, not a statement of this one. See [[The War with Ammon and Aram]].
+*Rabbah of the children of Ammon … the royal city … the city of waters*; the wiki takes the city of chapter 10 to be Rabbah on that basis, as an inference from the next
+chapter, not a statement of this one. In [[The Ammonites Shame David's Envoys]] (1 Chronicles
+19:7, 9, 15, now ingested from stored WEB), the hired Aramean coalition encamps *near Medeba*
+before Ammon draws up *at the gate of the city* and flees *into the city*, leaving open whether
+chapter 19's unnamed *city* is Rabbah (named at 20:1) or Medeba. See [[The War with Ammon and Aram]].
 
-Source: stored WEB 2 Samuel 10:8, 14; 11:1; 12:26–27.
+Source: stored WEB 2 Samuel 10:8, 14; 11:1; 12:26–27; 1 Chronicles 19:7, 9, 15; 20:1.
 
 ### Eastern allotments — Joshua 13:8–33
 
@@ -72,6 +75,8 @@ Source: stored WEB Deuteronomy 3:1–11.
 - [[The Fall of Rabbah - 2 Samuel 11.1 and 12.26-31 and 1 Chronicles 20.1-3]]
 - [[David and Bathsheba]] — 2 Samuel 11:1, 16–25; besieged by Joab; Uriah dies at its wall.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:8, 14; not named; *the city* whose gate Ammon holds.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:9, 15; not named; *the gate of the
+  city* / *entered into the city* (set beside 19:7's Medeba camp and 20:1's Rabbah).
 - [[The Inheritance Beyond the Jordan]] — Joshua 13:8–33.
 - [[The Defeat of Og Recounted]] — Deuteronomy 3:1–11
 

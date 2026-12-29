@@ -19,6 +19,8 @@ tags: [connection]
 - Compare [[David's Kindness to Mephibosheth]] — **2 Samuel 9:1, 7** — *that I may show him kindness for Jonathan's
   sake*; *I will surely show you kindness for Jonathan your father's sake*
 - [[The War with Ammon and Aram]] — 2 Samuel 10:2; kindness offered to Hanun for his dead father's sake, and refused.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:2; with 2 Samuel 9 omitted in Chronicles,
+  the only two human occurrences of *kindness* (*ḥeseḏ*) in stored WEB 1 Chronicles.
 
 ## Analysis
 
@@ -71,9 +73,13 @@ construction, *ʿāśâ ʿim … ḥeseḏ*, are those of Naomi's blessing in Ru
 
 The next chapter repeats the shape across a border: *I will show kindness to Hanun the son of Nahash, as his father
 showed kindness to me* (10:2), with the same *ʿāśâ ḥeseḏ ʿim* (WLC). The dead father is the reason, and the living son
-is offered it, as with Mephibosheth; this time it is refused, and the comforters are shamed (10:3–4). The kindness that
-grounds the offer, Nahash's to David, is never narrated. See [[The War with Ammon and Aram]]. Source: stored WEB 2 Samuel 10:1–4. Hebrew WLC,
-2026-12-02.
+is offered it, as with Mephibosheth; this time it is refused, and the comforters are shamed (10:3–4). The kindness that grounds the offer, Nahash's to David, is never narrated. In Chronicles
+([[The Ammonites Shame David's Envoys]], 1 Chronicles 19:2), 2 Samuel 9 (Mephibosheth) is omitted
+altogether, so David's offer to Hanun (*I will show kindness to Hanun the son of Nahash, because
+his father showed kindness to me*) stands alone as the **only two human occurrences of *kindness***
+in stored WEB 1 Chronicles (the book's other three *kindness* uses are Yahweh's *loving kindness*
+at 16:34, 41; 17:13). See [[The War with Ammon and Aram]]. Source: stored WEB 2 Samuel 10:1–4; 1
+Chronicles 16:34, 41; 17:13; 19:1–4. Hebrew WLC, 2026-12-02.
 
 ## Significance
 

@@ -13,7 +13,9 @@ tags: [connection]
   us be strong for our people, and for the cities of our God; and may Yahweh do what seems good to him.* *(stored WEB)*
 - [[David Flees Jerusalem]] — **2 Samuel 15:26** — David leaving Jerusalem, sending the ark back: *but if he says, 'I
   have no delight in you;' behold, here am I. Let him do to me as seems good to him.* *(stored WEB)*
-- 1 Chronicles 19:13 *(not yet ingested)* — Joab's words again, in the parallel.
+- [[The Ammonites Shame David's Envoys]] — **1 Chronicles 19:13** — Joab's words again in the
+  parallel: *Be courageous, and let us be strong for our people and for the cities of our God. May
+  Yahweh do that which seems good to him.* *(stored WEB)*
 
 ## Analysis
 
@@ -73,3 +75,14 @@ same word against a house gets the same kind of answer, but Hezekiah's is about 
 chooses, and he goes on to *peace and truth … in my days*. Shimei answered Solomon's terms with *What you say is
 good* (1 Kings 2:38). See [[Envoys from Babylon]] and [[Behold, the Days Come - 1 Samuel 2.31 and 2 Kings 20.17]].
 Source: stored WEB 1 Samuel 3:18; 1 Kings 2:38; 2 Kings 20:17–19.
+
+### 1 Chronicles 19:13 now ingested
+
+Now ingested in [[The Ammonites Shame David's Envoys]] from stored WEB `raw/bible/1 Chronicles.md`.
+In 1 Chronicles 19, Joab's battlefield charge is the **only verse in the entire chapter** that
+names either *God* or *Yahweh* (*for the cities of our God. May Yahweh do that which seems good to
+him*). Inside 1 Chronicles itself, *seems good* occurs only here and at 13:2 (David to the assembly
+before fetching the ark: *If it seems good to you, and if it is of Yahweh our God*), while *Be
+courageous* is the first of three occurrences of *courageous* in the book — the other two being
+David's temple charges to Solomon (22:13; 28:20). Source: stored WEB 1 Chronicles 13:2; 19:13;
+22:13; 28:20.

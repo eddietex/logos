@@ -24,10 +24,15 @@ and the whole of Saul's reign lies between 1 Samuel 11 and 2 Samuel 10. Recorded
 
 David's reason for the embassy is *as his father showed kindness to me*, *kaʾăšer ʿāśâ ʾāḇîw ʿimmāḏî ḥeseḏ* (10:2,
 WLC). No kindness of Nahash to David is narrated in the books ingested; the Nahash the reader knows demanded the right
-eyes of Jabesh. The text does not explain it, and the wiki does not supply an explanation. His son answers the embassy by
-shaving the envoys (10:4). See [[The War with Ammon and Aram]] and [[Hanun (son of Nahash)]].
+eyes of Jabesh. The text does not explain it, and the wiki does not supply an explanation. His son answers the embassy by shaving the envoys (10:4). In [[The Ammonites Shame David's Envoys]]
+(1 Chronicles 19:1–2, now ingested from stored WEB), Chronicles names *Nahash the king of the
+children of Ammon* directly in verse 1 (deferring Hanun to verse 2) and, having omitted 2 Samuel 9
+/ Mephibosheth, leaves Nahash's unrecorded *kindness* and David's reply as the only two human
+occurrences of *kindness* (*ḥeseḏ*) in 1 Chronicles (his sole personal mentions in the book,
+beside the town-name *Ir Nahash* at 4:12). See [[The War with Ammon and Aram]] and
+[[Hanun (son of Nahash)]].
 
-Source: stored WEB 2 Samuel 10:1–19. WEB 1 Chronicles 19 checked at bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures
+Source: stored WEB 2 Samuel 10:1–19; 1 Chronicles 4:12; 19:1–2. Hebrew WLC (OpenScriptures
 morphhb), 2026-12-02.
 
 ### The right eyes of Jabesh — 1 Samuel 11:1–11
@@ -66,6 +71,9 @@ bible-api.com (WEB), 2026-11-18. Hebrew WLC (OpenScriptures morphhb), 2026-11-18
 - [[Saul Rescues Jabesh Gilead]] — 1 Samuel 11:1–11.
 - [[Samuel's Farewell Address]] — 1 Samuel 12:12; *Nahash the king of the children of Ammon*.
 - [[The War with Ammon and Aram]] — 2 Samuel 10:1–2; dies; *Hanun the son of Nahash*; *his father showed kindness to me*.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–2; named outright at 19:1 (*Nahash the
+  king of the children of Ammon died*); his unrecorded *kindness* to David (sole personal mentions
+  in 1 Chronicles).
 
 ## Related people
 - [[Hanun (son of Nahash)]] — his son and successor (2 Samuel 10:1–2)

@@ -827,6 +827,10 @@ from Shihor to the entrance of Hamath (13:5). Source: stored WEB 1 Chronicles 12
   for the three-day feast.
 - [[The Ark Brought from Kiriath Jearim]] — 1 Chronicles 13:2; David sends word to *our brothers
   who are left in all the land of Israel* with the priests and Levites to bring back the ark.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:11–12, 15; Joab commits the second
+  front against Ammon *into the hand of Abishai his brother* with a pact of mutual rescue (*If the
+  Syrians are too strong for me, then you are to help me; but if the children of Ammon are too
+  strong for you, then I will help you*), and Ammon flees before *Abishai his brother*.
 
 ## Related themes
 

@@ -486,6 +486,11 @@ Samuel 23:37's Qere) — yet never listed among the mighty men himself. Source: 
 - [[David's Victories over the Nations]] — 1 Chronicles 18:15; *Joab the son of Zeruiah was over
   the army* (while 18:12 credits the Valley of Salt victory to his brother Abishai, against Psalm
   60's title).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:8–15; leads *all the army of the mighty
+  men* against Ammon and Aram's 32,000 hired chariots, splits the force with *Abishai his
+  brother*, speaks chapter 19's sole verse naming *God* or *Yahweh* (*for the cities of our God.
+  May Yahweh do that which seems good to him*, 19:13), routes the Syrians, and returns to
+  Jerusalem.
 
 ## Related people
 - [[Amasa]] — his first cousin, set over Absalom's army in his place (17:25)

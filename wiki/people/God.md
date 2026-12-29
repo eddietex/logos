@@ -5489,6 +5489,10 @@ set of commands and a fact: anoint Hazael, Jehu, and Elisha; *Yet I reserved sev
   giving victory (*yōšaʿ*) to David *wherever he went* (18:6, 13) and once receiving the dedicated
   vessels and war spoil of Edom, Moab, Ammon, Philistia, and Amalek (18:11 — first of six
   *dedicated* uses in 1 Chronicles).
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:13; named once as *our God* (*the
+  cities of our God*, sole occurrence in 1 Chronicles) and once as *Yahweh* (*May Yahweh do that
+  which seems good to him*, second and final *seems good* after 13:2) — both inside Joab's
+  battlefield charge and nowhere else in chapter 19.
 
 ## Related people
 

@@ -898,6 +898,10 @@ stored WEB 1 Chronicles 12:16–18.
 - [[Those Who Came to David at Ziklag]] — 1 Chronicles 12:17–18; David's threshold test (*If you
   have come peaceably to me to help me, my heart will be united with you*) answered by Amasai's
   Spirit-spoken threefold *Peace, peace be to you, and peace be to your helpers*.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6, 19; Ammon sees they have *made
+  themselves odious* (*hiṯbāʾăšû*, sole *odious* in 1 Chronicles) to David, while Hadadezer's
+  defeated servants *made peace with David* personally (sole *made peace* in 1 Chronicles, against
+  2 Samuel 10:19's *with Israel*). See [[Made Odious - Baash from Shechem to Absalom]].
 
 ## Related themes
 

@@ -28,11 +28,16 @@ becomes of him is again not said.
 and twenty thousand footmen*; 10:18 has *seven hundred charioteers … and forty thousand horsemen* killed, and Chronicles
 *one thousand chariots, seven thousand horsemen, and twenty thousand footmen* (18:4) and *seven thousand chariots, and
 forty thousand footmen* (19:18). Whether chapter 8 summarizes this war or an earlier one, the text does not say; the
-four sets of numbers are recorded, not reconciled. See [[The War with Ammon and Aram]] and
+four sets of numbers are recorded, not reconciled. In [[The Ammonites Shame David's Envoys]] (1 Chronicles 19:16, 19, now ingested from stored WEB —
+his final two of nine mentions in 1 Chronicles), *the Syrians* rather than Hadadezer directly
+summon the trans-Euphrates army under *Shophach the captain of the army of Hadadezer* (omitting
+[[Helam]]), David kills 7,000 chariots, 40,000 footmen, and Shophach, and *the servants of
+Hadadezer* (dropping *all the kings*) *made peace with David, and served him*. See
+[[The War with Ammon and Aram]] and
 [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
 
-Source: stored WEB 2 Samuel 8:3–8; 10:6–19. WEB 1 Chronicles 18:4; 19:16–19 checked at bible-api.com, 2026-12-02.
-Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+Source: stored WEB 2 Samuel 8:3–8; 10:6–19; 1 Chronicles 18:4; 19:6, 16–19. Hebrew WLC
+(OpenScriptures morphhb), 2026-12-02.
 
 ### Beaten on the way to the River — 2 Samuel 8:3–12
 
@@ -87,6 +92,9 @@ Hebrew WLC (OpenScriptures morphhb), 2026-12-11.
   dropped); defeated *to Hamath* toward the Euphrates; 1,000 chariots, 7,000 horsemen, 20,000
   footmen taken; bronze from *Tibhath* and *Cun* earmarked for Solomon's bronze sea, pillars, and
   vessels; *had wars with Tou*.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:16, 19; *Shophach the captain of the
+  army of Hadadezer* leads trans-Euphrates Syrians; *the servants of Hadadezer* make peace with
+  David personally and serve him (final mentions in 1 Chronicles).
 - [[Solomon's Adversaries]] — 1 Kings 11:23; *who had fled from his lord Hadadezer king of Zobah*.
 
 ## Related people

@@ -44797,3 +44797,91 @@ on previously verified notes in [[David's Victories and Officials]],
 [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]]. WLC
 was not newly consulted in this pass.
 `scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).
+
+## [2026-12-29] ingest | 1 Chronicles 19.1-19 — The Ammonites Shame David's Envoys
+
+Unattended ingest (`/ingest auto`) of 1 Chronicles 19:1–19 from stored WEB
+`raw/bible/1 Chronicles.md`.
+
+Pages created (2):
+- Passage: [[The Ammonites Shame David's Envoys]] (`wiki/passages/1 Chronicles/The Ammonites Shame David's Envoys.md`)
+- Connection: [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]]
+  (`wiki/connections/One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6.md`)
+
+Pages revised (54, plus `wiki/log.md`):
+- Book: [[1 Chronicles]] (Overview, Pericopes checked 35 / 52, Key themes, Key people, Key places)
+- Passages (2): [[The War with Ammon and Aram]] (resolved `(not yet ingested)` parallel link),
+  [[Menahem, Pekahiah, and Pekah]] (linked new 1,000-talent connection and Chronicles passage)
+- Connections (7): [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]],
+  [[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+  [[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]],
+  [[Made Odious - Baash from Shechem to Absalom]],
+  [[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]],
+  [[Yahweh Gave Victory to David - 2 Samuel 8 and 1 Chronicles 18]], and
+  [[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]]
+- People (8): [[Nahash (king of Ammon)]], [[Hanun (son of Nahash)]], [[David]], [[Joab]],
+  [[Abishai]], [[God]], [[Hadadezer]], and [[Shobach]]
+- Places (14): [[Ammon]], [[Jericho]], [[Aram Naharaim]], [[Maacath]], [[Zobah]], [[Medeba]],
+  [[Aram (place)]], [[Jerusalem]], [[The Euphrates]], [[The Jordan]], [[Rabbah]], plus parallel
+  omission updates on [[Helam]], [[Rehob]], and [[Tob]]
+- Themes (12): [[Love]], [[Mourning and Lament]], [[Deception]], [[Nakedness and Covering]],
+  [[Wealth and Possessions]], [[War]], [[Brotherhood]], [[Providence]], [[Strife and Peacemaking]],
+  [[Slavery and Servitude]], [[The Nations]], and [[Kingship and Empire]]
+- Indexes: `wiki/books/index.md` (35 / 52), `wiki/connections/Connections Index I-N.md`,
+  `wiki/connections/Connections Index O-S.md`, `wiki/connections/Connections Index T-Z.md`,
+  `wiki/people/People Index A-E.md`, `wiki/people/People Index F-M.md`,
+  `wiki/people/People Index N-Z.md`, `wiki/places/index.md`, `wiki/themes/index.md`,
+  `wiki/index.md` (719 passages · 722 people · 731 places · 88 themes · 1580 connections)
+
+Tensions and textual notes recorded without harmonizing:
+- **Hired Aramean coalition — price, force, and sources (19:6–7 vs. 2 Samuel 10:6).** *Hanun and
+  the children of Ammon* spend *one thousand talents of silver* (first of ten *talent*/*talents*
+  uses in 1 Chronicles, matching 2 Kings 15:19 verbatim) to hire *thirty-two thousand chariots,
+  and the king of Maacah with his people* from *Mesopotamia* ([[Aram Naharaim]]), *Aram-maacah*,
+  and *Zobah*, encamped *near Medeba* — against Samuel's 33,000 infantry from Beth Rehob, Zobah,
+  Maacah, and Tob with no price and no Medeba camp ([[Rehob]] and [[Tob]] omitted from Chronicles).
+- **Second battle casualties and arms (19:18 vs. 2 Samuel 10:18 vs. chapter 8 / 18).** 7,000
+  chariots and 40,000 *footmen* slain against Samuel's 700 *charioteers* and 40,000 *horsemen*,
+  alongside the separate Hadadezer figures of 2 Samuel 8:4 and 1 Chronicles 18:4.
+- ***Shophach* vs. *Shobach* and omitted [[Helam]] (19:16–18 vs. 2 Samuel 10:16–18).** Chronicles
+  spells the army captain *Shophach* (*šôp̄aḵ*), omits *Helam* (*came to them*, 19:17), has *the
+  Syrians* (not Hadadezer directly) call out trans-Euphrates forces, has *David* (not the Syrians)
+  set the battle in array, and has *the servants of Hadadezer* (dropping *all the kings*) make
+  peace with *David* personally and *served him* (vs. *Israel* / *them*) while Aram *would not*
+  (vs. *were afraid to*) help Ammon any more.
+- **Medeba camp beside *the gate of the city* (19:7, 9, 15).** The hired coalition encamps *near
+  Medeba*, yet Ammon draws up *at the gate of the city* and flees *into the city* (unnamed here;
+  inferred to be [[Rabbah]] from 20:1, leaving its relation to Medeba unstated).
+- **Flanked by two structural omissions (2 Samuel 9 and 11–12).** Omitting Mephibosheth before
+  19:1 leaves 19:2 as the only two human occurrences of *kindness* (*ḥeseḏ*) in stored WEB 1
+  Chronicles (beside Yahweh's three *loving kindness* uses at 16:34, 41; 17:13); omitting
+  Bathsheba and Uriah after 19:19 puts 19:3's false accusation *to overthrow* directly ahead of
+  20:1's *Joab struck Rabbah, and overthrew it* (the only two occurrences of the verb in 1
+  Chronicles).
+- **Other textual landmarks:** *Nahash* named outright at 19:1 (deferring *Hanun* to 19:2;
+  relation to 1 Samuel 11's Nahash and his unrecorded kindness left open); *shaved them* at 19:4
+  drops *one half of their beards* while 19:5 keeps *until your beards have grown*; 19:13 is the
+  sole verse naming *God* or *Yahweh* in chapter 19 (sole *cities of our God*, first of three
+  *courageous* ahead of 22:13 and 28:20, second/final *seems good* after 13:2); 19:8–15 runs one
+  verse ahead of 2 Samuel 10:7–14 before 19:16 combines 2 Samuel 10:15–16 to realign 19:17–19.
+
+Judgment calls: boundary 19:1–19 and title *The Ammonites Shame David's Envoys* kept as planned on
+[[1 Chronicles]] with no title collision. No new person or place pages were created because every
+named figure and site already had an established page (*Shophach*, *Mesopotamia*, and
+*Aram-maacah* already recorded as aliases on [[Shobach]], [[Aram Naharaim]], and [[Maacath]];
+unnamed *princes of the children of Ammon* and *king of Maacah* receive no pages). One new
+connection page was created —
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]] — while seven existing
+connection pages and two existing passage pages were updated.
+
+Sources: stored WEB 1 Chronicles 1:48; 4:12; 6:78; 7:22; 8:34; 9:40; 13:2; 16:34, 41; 17:13;
+18:1–17; 19:1–19; 20:1–8; 22:13–14; 28:9, 20; 29:4, 7; 2 Samuel 8:3–12; 9:1–13; 10:1–19; 11:1;
+12:26–31; 1 Samuel 3:18; 11:1–11; 12:12; 2 Kings 7:6; 15:19–20, 29; Joshua 13:9, 16; Judges 16:19,
+22; Leviticus 27:3; Numbers 21:30. Verified Hebrew WLC readings rely on previously verified notes
+in [[The War with Ammon and Aram]],
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]],
+[[Made Odious - Baash from Shechem to Absalom]], and [[Menahem, Pekahiah, and Pekah]]. WLC was
+not newly consulted in this pass.
+`scripts/link-check.sh` clean (baseline 49 not-yet-started book pages).

@@ -12,9 +12,13 @@ tags: [place]
 Ammon hires *the Syrians of Beth Rehob, and the Syrians of Zobah, twenty thousand footmen* (10:6); they stand in the field
 with Rehob, Tob, and Maacah and flee before Joab (10:8, 13). Zobah's king [[Hadadezer]] then brings out *the Syrians who
 were beyond the River* to [[Helam]], where they are beaten and his commander [[Shobach]] dies (10:16–18). Zobah is not
-named in 10:16–19; Hadadezer is. See [[The War with Ammon and Aram]].
+named in 10:16–19; Hadadezer is. In [[The Ammonites Shame David's Envoys]] (1 Chronicles 19:6, Zobah's fourth and final mention in
+1 Chronicles after 18:3, 5, 9), Zobah stands third in Ammon's 1,000-talent hiring list (*out of
+Mesopotamia, out of Aram-maacah, and out of Zobah*), with *Beth Rehob* and *Tob* omitted and
+[[Helam]] absent from the second battle. See [[The War with Ammon and Aram]].
 
-Source: stored WEB 2 Samuel 10:1–19. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+Source: stored WEB 2 Samuel 10:1–19; 1 Chronicles 19:6, 16–19. Hebrew WLC (OpenScriptures
+morphhb), 2026-12-02.
 
 ### Hadadezer's kingdom — 2 Samuel 8:3–12
 
@@ -61,6 +65,8 @@ not say what became of Zobah itself. See [[Solomon's Adversaries]] and [[Rezon]]
 - [[David's Victories over the Nations]] — 1 Chronicles 18:3, 5, 9; Hadadezer's kingdom (first
   three of four mentions in 1 Chronicles, ahead of 19:6); *son of Rehob* and closing spoil clause
   omitted.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:6; third source of Ammon's hired
+  chariots and horsemen (fourth and final mention of Zobah in 1 Chronicles).
 - [[Saul's Wars and Household]] — 1 Samuel 14:47; *the kings of Zobah*, among Saul's enemies.
 - [[Solomon's Adversaries]] — 1 Kings 11:23–24; *Hadadezer king of Zobah*; *when David killed them of Zobah*.
 

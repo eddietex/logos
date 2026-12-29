@@ -857,6 +857,43 @@ serving the king* (replacing 2 Samuel 8:18's non-Levitical *kōhănîm*, 18:15�
 [[Saul's Wars and David's Wars - 1 Samuel 14.47-52 and 2 Samuel 8]], and
 [[A Name for Ourselves and a Great Name]].
 
+[[The Ammonites Shame David's Envoys]] (19:1–19) turns straight from chapter 18's court roster
+into the Ammonite–Aramean war (*After this*, 19:1), bypassing 2 Samuel 9 (Mephibosheth) completely
+— which leaves 19:2 (*I will show kindness to Hanun the son of Nahash, because his father showed
+kindness to me*) as the **only two human occurrences of *kindness* (*ḥeseḏ*)** in 1 Chronicles
+(the book's other three are Yahweh's *loving kindness*, 16:34, 41; 17:13). Chronicles names
+[[Nahash (king of Ammon)]] outright at 19:1 (deferring [[Hanun (son of Nahash)]] to 19:2), has
+Ammon's princes accuse David's comforters of coming *to search, to overthrow, and to spy out the
+land* (19:3 — sole *spy*, and *overthrow* answered ironically when Joab *overthrew* Rabbah at
+20:1), shaves and strips the envoys (dropping Samuel's *one half of their beards* while keeping
+*until your beards have grown* at [[Jericho]], 19:4–5 — sole *shaved*, *garments*, *buttocks*,
+*humiliated*, and *beards* in 1 Chronicles), and records Chronicles' unique price and coalition:
+*Hanun and the children of Ammon* — seeing they have *made themselves odious* (sole *odious*,
+19:6) — send *one thousand talents of silver* (first of ten *talent*/*talents* uses in 1
+Chronicles, matching 2 Kings 15:19 verbatim) to hire *thirty-two thousand chariots, and the king
+of Maacah with his people* from *Mesopotamia* ([[Aram Naharaim]]), *Aram-maacah* ([[Maacath]]),
+and [[Zobah]] (fourth and final mention), encamping near [[Medeba]] (sole mention; Samuel's
+[[Rehob]], [[Tob]], and 33,000 infantry omitted, 19:6–7, flagged). Caught *before and behind*,
+[[Joab]] splits *all the army of the mighty men* with [[Abishai]] *his brother* and speaks the
+chapter's sole verse naming *God* or *Yahweh*: *Be courageous, and let us be strong for our people
+and for the cities of our God. May Yahweh do that which seems good to him* (19:13 — sole *cities
+of our God*, first of three *courageous* ahead of 22:13 and 28:20, second/final *seems good* after
+13:2). After the first rout and Joab's return to [[Jerusalem]], the Syrians summon reinforcements
+*beyond the River* under [[Shobach]] (*Shophach*, 19:16; [[Helam]] omitted); [[David]] gathers
+*all Israel*, crosses [[The Jordan]], sets the battle in array himself (19:17), kills *seven
+thousand chariots, and forty thousand footmen* (against 2 Samuel 10:18's 700 charioteers and
+40,000 horsemen, flagged) and *Shophach* (19:18), and receives personal peace and service from
+*the servants of Hadadezer* (*made peace with David, and served him*, 19:19 — final mention of
+[[Hadadezer]] and *Syrians* in 1 Chronicles), leaving Ammon alone for chapter 20's Bathsheba-free
+capture of [[Rabbah]]. See
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]],
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]],
+[[What Seems Good to Him - 1 Samuel 3.18, 2 Samuel 10.12, and 15.26]],
+[[Until Your Beards Have Grown - Judges 16.22 and 2 Samuel 10.5]],
+[[Made Odious - Baash from Shechem to Absalom]],
+[[Kindness to the Dead - Genesis 47.29, Ruth 1.8 and 2.20, and 2 Samuel 2.5]], and
+[[Kings of the Hittites and of Egypt - 1 Kings 10.28-29 and 2 Kings 7.6]].
+
 ## Structure
 
 1. **From Adam to Israel** (1) — Adam to Noah's sons; the nations from Japheth, Ham, and Shem; Shem to Abram; the sons
@@ -930,7 +967,7 @@ merge, or reorder them freely.
 - [x] [[Nathan's Oracle to David]] — 1 Chronicles 17:1–15
 - [x] [[David Sits Before Yahweh]] — 1 Chronicles 17:16–27
 - [x] [[David's Victories over the Nations]] — 1 Chronicles 18:1–17
-- [ ] The Ammonites Shame David's Envoys — 1 Chronicles 19:1–19
+- [x] [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19
 - [ ] Rabbah Taken and the Giants of Gath — 1 Chronicles 20:1–8
 - [ ] Satan Moves David to Take a Census — 1 Chronicles 21:1–17
 - [ ] The Threshing Floor of Ornan — 1 Chronicles 21:18–22:1
@@ -1218,6 +1255,18 @@ merge, or reorder them freely.
   Edomites in the Valley of Salt (dropping *David made a name*); sole *justice* and
   *righteousness* in 1 Chronicles (18:14); and six royal offices replacing *kōhănîm* with *chief
   officials serving the king* (18:15–17)
+- [[Love]], [[Mourning and Lament]], [[Deception]], [[Nakedness and Covering]],
+  [[Wealth and Possessions]], [[War]], [[Brotherhood]], [[Providence]], [[Strife and Peacemaking]],
+  [[Slavery and Servitude]], [[The Nations]], and [[Kingship and Empire]] (19:1–19) — sole two
+  human *kindness* (*ḥeseḏ*) uses in 1 Chronicles (2 Samuel 9 omitted); condolence misread as
+  *search, overthrow, and spy*; envoys shaved and stripped (sole *shaved*, *garments*, *buttocks*,
+  *humiliated*, *beards*); Ammon *made themselves odious* and spent *one thousand talents of
+  silver* (first of ten *talent*/*talents* uses, matching 2 Kings 15:19) to hire 32,000 Aramean
+  chariots encamped near Medeba; Joab and Abishai's two-front pact and the chapter's sole
+  divine-name verse (*cities of our God*, *May Yahweh do that which seems good to him*, first of
+  three *courageous*, 19:13); David crossing the Jordan to kill 7,000 chariots, 40,000 footmen,
+  and Shophach; and Hadadezer's servants personally making peace with David and serving him
+  (19:19)
 
 ## Key people
 - [[Adam (person)]] — the book's first word (1:1)
@@ -1467,6 +1516,13 @@ merge, or reorder them freely.
   four mentions, 18:16), [[Seraiah (scribe of David)]] (*Shavsha*, sole mention, 18:16),
   [[Benaiah (son of Jehoiada)]], and [[The Cherethites]] and [[The Pelethites]] (sole mentions in
   1 Chronicles, 18:17) — foreign victories, dedicated spoil, and royal court roster (18:1–17)
+- [[Nahash (king of Ammon)]] (named outright at 19:1, sole personal mentions in 1 Chronicles),
+  [[Hanun (son of Nahash)]] (all five mentions in 1 Chronicles, kept active in hiring at 19:6),
+  [[David]], [[Joab]] (two-front pact and sole theological speech at 19:13), [[Abishai]] (*his
+  brother* twice, 19:11, 15), [[God]] (1 *God*, 1 *Yahweh*, both in 19:13 only), [[Hadadezer]]
+  (final two of nine mentions, 19:16, 19), and [[Shobach]] (*Shophach*, killed by David, sole two
+  occurrences in Scripture, 19:16, 18) — shamed comforters, hired Aramean coalition, and two-stage
+  war (19:1–19)
 
 ## Key places
 - None named in 1:1–4, and none named as a place in 1:5–23: the names that are also lands — [[Egypt]], [[Cush]],
@@ -1591,3 +1647,10 @@ merge, or reorder them freely.
   list ahead of chapters 19–20, 18:11), [[The Valley of Salt]] (sole mention in 1 Chronicles,
   18:12), and [[Edom]] (replaces Syria in 18:11–12, garrisoned in 18:13) — geography of David's
   imperial sweep (18:1–13).
+- [[Ammon]], [[Jericho]] (second and final mention after 6:78, 19:5), [[Aram Naharaim]]
+  (*Mesopotamia*, sole mention, 19:6), [[Maacath]] (*Aram-maacah*, sole occurrence, 19:6–7),
+  [[Zobah]] (fourth and final mention, 19:6), [[Medeba]] (sole mention, hired coalition camp,
+  19:7), [[Aram (place)]] (final *Syrians* mentions, 19:10–19), [[Jerusalem]] (19:15),
+  [[The Euphrates]] (*beyond the River*, sole phrase, 19:16), [[The Jordan]] (19:17), and
+  [[Rabbah]] (unnamed *gate of the city* / *into the city*, 19:9, 15; [[Rehob]], [[Tob]], and
+  [[Helam]] omitted) — geography of the Ammonite–Aramean war (19:1–19).

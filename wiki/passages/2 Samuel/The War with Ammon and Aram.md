@@ -318,7 +318,8 @@ holds the story of Bathsheba and Uriah between its two halves (11:1; 12:26–31)
 - [[David Flees Jerusalem]] (2 Samuel 15:26) — *Let him do to me as seems good to him*
 - [[David at Mahanaim]] (2 Samuel 17:27) — *Shobi the son of Nahash of Rabbah*
 - [[David Mourns for Absalom]] (2 Samuel 19:3) — *as people who are ashamed steal away*
-- 1 Chronicles 19:1–19 *(not yet ingested)* — the parallel
+- [[The Ammonites Shame David's Envoys]] (1 Chronicles 19:1–19) — the Chronicles parallel
+- [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]] — Chronicles' added price for the hired Arameans
 - Isaiah 20:4 *(not yet ingested)* — *with buttocks uncovered, to the shame of Egypt*
 - [[Solomon's Adversaries]] (1 Kings 11:23) — Rezon, *who had fled from his lord Hadadezer*
 

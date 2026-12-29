@@ -1082,6 +1082,10 @@ Source: stored WEB 2 Kings 18:29–30; 19:10. WEB Isaiah 37:10; 2 Chronicles 32:
 - [[Jehu Destroys the Worship of Baal]] — 2 Kings 10:19; *But Jehu did deceptively, intending to destroy the worshipers of Baal*.
 - [[Sennacherib Threatens Jerusalem]] — 2 Kings 18:29–32; *Don't let Hezekiah deceive you*; *when he persuades you*.
 - [[Hezekiah's Prayer]] — 2 Kings 19:10; the charge of deception made against God.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:3; Ammon's princes charge that David's
+  comforters came *to search, to overthrow, and to spy out the land* (sole *spy* in 1 Chronicles,
+  first of two *search* uses ahead of 28:9, and *overthrow* ironically fulfilled when Joab
+  *overthrew* Rabbah at 20:1).
 
 ## Related themes
 

@@ -2737,6 +2737,12 @@ with worship ordered *as Moses commanded according to Yahweh's word* (15:15). Se
   *justice and righteousness*, and a six-office court replacing 2 Samuel 8:18's *kōhănîm* with
   *chief officials serving the king* (18:15–17). See
   [[David's Officials - 2 Samuel 8.16-18, 20.23-26, 1 Kings 4.1-6, and 1 Chronicles 18.15-17]].
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19; Nahash dies and Hanun succeeds
+  him, hires *the kings who had come* with 1,000 talents of silver, and draws David personally
+  across the Jordan with *all Israel*, where *the servants of Hadadezer* transfer their peace and
+  service directly to David (*made peace with David, and served him*, 19:19). See
+  [[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]] and
+  [[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].
 
 ## Related themes
 

@@ -183,6 +183,9 @@ gives the same spear-lifting feat and number (300) to Jashobeam at 11:11. Source
 - Chief of the three, *more honorable than the two*, *not included in the three* — 1 Chronicles 11:20–21, [[The Mighty Men Who Strengthened David]]
 - Strikes 18,000 Edomites in the Valley of Salt (against Samuel's David/Syrians and Psalm 60's
   Joab/12,000) — 1 Chronicles 18:12, [[David's Victories over the Nations]]
+- Commands the rest of the army against Ammon under *Joab*'s mutual-rescue pact; Ammon flees
+  before *Abishai his brother* into the city — 1 Chronicles 19:11–12, 15,
+  [[The Ammonites Shame David's Envoys]]
 
 ## Appears in
 - [[The Mighty Men Who Strengthened David]] — 1 Chronicles 11:20–21; *chief of the three; for he
@@ -190,6 +193,9 @@ gives the same spear-lifting feat and number (300) to Jashobeam at 11:11. Source
   the three*.
 - [[David's Victories over the Nations]] — 1 Chronicles 18:12; *Abishai the son of Zeruiah struck
   eighteen thousand of the Edomites in the Valley of Salt*.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:11–12, 15; *Abishai his brother* (both
+  19:11 and 19:15) leads the second front against Ammon in Joab's pact of mutual help; Ammon flees
+  before him into the city.
 - [[David's Mighty Men]] — 2 Samuel 23:18–19; *chief of the three*; *lifted up his spear against three hundred*; *he
   wasn't included as one of the three*.
 - [[The Philistine Giants Fall]] — 2 Samuel 21:17; *helped him, and struck the Philistine, and killed him*.

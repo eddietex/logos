@@ -57,12 +57,20 @@ Seeing *they had become odious to David*, the children of Ammon hire Aramean arm
 (10:6), and draw up *at the entrance of the gate* of their city (10:8). They flee before Abishai *into the city* (10:14),
 which is not named and not taken; at 11:1 it is [[Rabbah]]. After Helam, *the Syrians were afraid to help the children
 of Ammon any more* (10:19). Deuteronomy's ground for excluding Ammon from the assembly was that *they hired against you
-Balaam* (23:4); here they hire an army. The plunder *of the children of Ammon* already listed at 8:12 belongs, in the
-narrative, to the war that begins here and ends at 12:26–31. See [[The War with Ammon and Aram]] and
-[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]].
+Balaam* (23:4); here they hire an army. The plunder *of the children of Ammon* already listed at 8:12 belongs, in the narrative, to the
+war that begins here and ends at 12:26–31. In [[The Ammonites Shame David's Envoys]] (1 Chronicles
+19:1–19, now ingested from stored WEB), Chronicles names *Nahash* outright at 19:1, changes the
+princes' charge from *the city* to *the land* (reordering to *search, overthrow, and spy out*,
+with *overthrow* ironically answered at 20:1), keeps *Hanun* active in sending *one thousand
+talents of silver* (matching 2 Kings 15:19) to hire 32,000 chariots and Maacah's king from
+*Mesopotamia*, *Aram-maacah*, and *Zobah* encamped near [[Medeba]], adds *The children of Ammon
+gathered themselves together from their cities*, and closes on *The Syrians would not help the
+children of Ammon any more* (19:6–7, 19). See [[The War with Ammon and Aram]],
+[[Shaved Envoys and Hired Armies - 2 Samuel 10 and 1 Chronicles 19]], and
+[[One Thousand Talents of Silver - 2 Kings 15.19 and 1 Chronicles 19.6]].
 
-Source: stored WEB Deuteronomy 23:4; 2 Samuel 8:12; 10:1–19; 11:1; 12:26–31. WEB 1 Chronicles 19 checked at
-bible-api.com, 2026-12-02. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
+Source: stored WEB Deuteronomy 23:4; 2 Samuel 8:12; 10:1–19; 11:1; 12:26–31; 1 Chronicles
+18:11; 19:1–19; 20:1. Hebrew WLC (OpenScriptures morphhb), 2026-12-02.
 
 ### In the plunder list — 2 Samuel 8:12
 
@@ -305,6 +313,9 @@ after Josiah defiled the high place Solomon built for *Milcom the abomination of
 - [[Jehoahaz and Jehoiakim]] — 2 Kings 24:2; *bands of the children of Ammon*
 - [[David's Victories over the Nations]] — 1 Chronicles 18:11; *from the children of Ammon* in
   David's dedicated spoil list, ahead of chapters 19–20's Ammonite war.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:1–19; Nahash dies, Hanun shames David's
+  comforters, Hanun and Ammon spend 1,000 talents of silver on 32,000 Aramean chariots at Medeba,
+  Ammon flees before Abishai into the city, and Aram refuses further help.
 
 ## Related places
 

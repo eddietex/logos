@@ -20,10 +20,12 @@ David's envoys, half-shaved and in cut garments, are told *Wait at Jericho until
 return* (10:5). The town lies on the road from Ammon to Jerusalem, west of the Jordan crossing. Joshua cursed the man who
 would rebuild it (Joshua 6:26), and its rebuilding is recorded under Ahab (1 Kings 16:34, WEB checked); between them
 it is *the city of palm trees* (Judges 1:16; 3:13). The text does not say what stood there in David's day; it is a place
-for the men to wait out of sight. Chronicles has the same words (1 Chronicles 19:5). See [[The War with Ammon and Aram]].
+for the men to wait out of sight. Chronicles has *Stay at Jericho until your beards have grown, and then return* (1 Chronicles 19:5,
+[[The Ammonites Shame David's Envoys]] — Jericho's second and final mention in 1 Chronicles after
+6:78's geographical bearing). See [[The War with Ammon and Aram]].
 
-Source: stored WEB Joshua 6:26; Judges 1:16; 3:13; 2 Samuel 10:5. WEB 1 Kings 16:34; 1 Chronicles 19:5 checked at
-bible-api.com, 2026-12-02.
+Source: stored WEB Joshua 6:26; Judges 1:16; 3:13; 2 Samuel 10:5; 1 Kings 16:34; 1 Chronicles
+6:78; 19:5.
 
 ### Possessed by Moab — Judges 3:13
 
@@ -316,6 +318,8 @@ plural construct before 3405 only Joshua 4:13; 5:10; 2 Kings 25:5; Jeremiah 39:5
 - [[Jerusalem Besieged and Zedekiah Captured]] — 2 Kings 25:5; *overtook him in the plains of Jericho*
 - [[The Sons of Aaron and Their Cities]] — 1 Chronicles 6:78; *beyond the Jordan at Jericho*
   locating Reuben's Merarite cities.
+- [[The Ammonites Shame David's Envoys]] — 1 Chronicles 19:5; *Stay at Jericho until your beards
+  have grown* (second and final mention in 1 Chronicles).
 
 ## Related places
 
